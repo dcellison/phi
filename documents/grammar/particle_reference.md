@@ -188,6 +188,7 @@ Causative: mia lopia ka nulae.    (I make the child sleep.)
 Base:      thia nophi shelomu.      (You understand the story.)
 Causative: mia thia nophi ka shelomu. (I make you understand the story.)
 ```
+**Edges**: with three bare phrases before the verb, `ku` opens only the last. Where the causer and the one made to act are hard to tell apart, the caused event is said as a clause under `pilewa`: `phao tha lopia melu ku shelu theo tho pilewa.` (The parent has the child's friend read the book.) With a verb that takes no object, the one made to act takes `ku`: `wheo ku melu lopia ka nulae.` (The elder puts the friend's child to sleep.)
 **Combinations**: the voice pair is fixed `se ka` (`lopia se ka nulae.` — The child is made to sleep.); with modals, voice precedes modality (`ka na` must make, `ka po` can make); `ka ma` denies the causation itself.
 
 ### Evidentiality Particles
@@ -296,7 +297,7 @@ These particles appear **immediately before** the specific word they modify (nou
 
 #### `ku` - Object Opener (OBJ)
 **Function**: Announces that the direct object begins here, or the complement before `nai` and `kelu`
-**Usage**: Optional wherever a subject is said, and needed when an object stands alone (canon: *The lone phrase is the subject*). `ku` stands at the outer edge of the object phrase, before `we` or `li` and before any possessor. Everything from `ku` to the Slot 1 stack, or to the verb when there is no stack, is the object; the subject, every adjunct, and in a causative the one made to act stand before it. Before `nai` or `kelu` the phrase it opens is the complement: `mia phao ku telo nai` (my parent is a farmer). One per clause.
+**Usage**: Optional wherever a subject is said, and needed when an object stands alone (canon: *The lone phrase is the subject*). `ku` stands at the outer edge of the object phrase, before `we` or `li` and before any possessor. Everything from `ku` to the Slot 1 stack, or to the verb when there is no stack, is the object; the subject, every adjunct, and in a causative the one made to act stand before it. Before `nai` or `kelu` the phrase it opens is the complement: `mia phao ku weru nai` (my parent is a poet). One per clause.
 **Example**:
 ```
 phao lopia ku shelu theo.

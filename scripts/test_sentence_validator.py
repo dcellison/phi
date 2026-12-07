@@ -608,6 +608,11 @@ class SentenceParserTest(unittest.TestCase):
             "mia melu ku weru to kelu.",
             "mia noru ku hiso ka kelu.",
             "ku telo nai.",
+            "mia phao ku weru nai.",
+            # The causative seam: a clause of its own, or ku on the one made to act.
+            "phao tha lopia melu ku shelu theo tho pilewa.",
+            "phao lopia tha melu ku sulai kelu tho to pilewa.",
+            "wheo ku melu lopia ka nulae.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)

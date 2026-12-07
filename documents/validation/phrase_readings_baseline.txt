@@ -84,7 +84,7 @@ manual/part4_grammar/ch14_verbs_time/06_event_nouns.md	7	1	4	1	0	1	0	0	0
 manual/part4_grammar/ch14_verbs_time/07_the_words_of_time.md	21	8	8	3	0	1	1	0	0
 manual/part4_grammar/ch14_verbs_time/08_the_turning_of_a_life.md	11	3	4	0	0	2	1	0	0
 manual/part4_grammar/ch15_voice_possibility/01_the_passive_se.md	9	1	1	0	0	0	0	0	0
-manual/part4_grammar/ch15_voice_possibility/02_the_causative_ka.md	13	6	7	0	0	0	0	0	0
+manual/part4_grammar/ch15_voice_possibility/02_the_causative_ka.md	14	6	7	0	0	0	0	0	0
 manual/part4_grammar/ch15_voice_possibility/03_possibility_po.md	10	0	0	3	0	1	0	0	0
 manual/part4_grammar/ch15_voice_possibility/04_necessity_na.md	8	0	0	2	0	0	0	0	0
 manual/part4_grammar/ch15_voice_possibility/05_negation_ma.md	11	0	1	5	0	0	0	0	0
@@ -276,4 +276,4 @@ texts/the_mended_wall.md	57	25	45	2	0	1	1	0	0
 texts/the_report_at_dusk.md	56	30	47	3	0	2	2	0	0
 texts/the_worth_of_a_fallen_branch.md	56	26	42	0	0	1	1	0	0
 texts/velveteen_rabbit.md	530	223	323	24	4	376	158	25	0
-vocabulary/	1607	653	1013	72	2	0	0	0	0
+vocabulary/	1608	653	1013	72	2	0	0	0	0
