@@ -33,7 +33,6 @@
 | `norathu` | procedure | noun |
 | `nowiso` | interface | noun |
 | `palethu` | tactile | adjective |
-| `pharomu` | exclude | verb |
 | `phelotu` | format | noun |
 | `pushali` | overload | verb |
 | `ralemi` | independent | adjective |
@@ -48,6 +47,7 @@
 | `sirelu` | disclose | verb |
 | `sitheku` | transcribe | verb |
 | `somaki` | test | verb |
+| `sulema` | exclude | verb |
 | `thekasi` | caption | verb |
 | `thewuni` | legible | adjective |
 | `thimelo` | pace | noun |
@@ -92,7 +92,6 @@
 | `parelu` | deserve | verb |
 | `pashenu` | petition | verb |
 | `phanuli` | allocate | verb |
-| `pharomu` | exclude | verb |
 | `phenori` | ownership | noun |
 | `pilora` | exploit | verb |
 | `punoki` | institution | noun |
@@ -109,6 +108,7 @@
 | `sirelu` | disclose | verb |
 | `sithora` | role | noun |
 | `soneho` | tradeoff | noun |
+| `sulema` | exclude | verb |
 | `temu` | guild | noun |
 | `theluo` | steward | noun |
 | `thereo` | mediator | noun |
@@ -172,8 +172,8 @@
 | `somethi` | monitor | verb |
 | `soneho` | tradeoff | noun |
 | `sumeri` | temperature | noun |
+| `telame` | amphibian | noun |
 | `telo` | farmer | noun |
-| `teluno` | amphibian | noun |
 | `terura` | system | noun |
 | `thapori` | thresh | verb |
 | `theluo` | steward | noun |
@@ -314,7 +314,7 @@
 | `kithela` | valid | adjective |
 | `letharo` | consistent | adjective |
 | `manawi` | compromise | verb |
-| `mothare` | premise | noun |
+| `mothime` | premise | noun |
 | `natheri` | entail | verb |
 | `norethi` | confident | adjective |
 | `parelu` | deserve | verb |
@@ -331,7 +331,7 @@
 | `soneho` | tradeoff | noun |
 | `taleri` | virtuous | adjective |
 | `thaweno` | reward | noun |
-| `themore` | argument | noun |
+| `themone` | argument | noun |
 | `whakeru` | object | verb |
 | `whamoi` | doubt | verb |
 | `whekate` | refute | verb |
@@ -436,7 +436,7 @@
 | `phanu` | canvas | noun |
 | `phoselu` | power | noun |
 | `pilora` | exploit | verb |
-| `piru` | trader | noun |
+| `pirumo` | trader | noun |
 | `pokera` | competent | adjective |
 | `poruli` | efficient | adjective |
 | `poweshi` | voltage | noun |

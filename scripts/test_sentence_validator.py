@@ -49,7 +49,7 @@ class SentenceParserTest(unittest.TestCase):
     def test_basic_predicate_frames(self):
         for text in (
             "lopia thalo.",
-            "phao nuora pilewa.",
+            "phao nuore pilewa.",
             "womu thiku nai.",
             "thepalu thiku to nai.",
             "shia noalu ki kelu.",
@@ -104,11 +104,11 @@ class SentenceParserTest(unittest.TestCase):
 
     def test_numbers_quantifiers_and_classifiers(self):
         for text in (
-            "wi himo piru shua.",
+            "wi himo pirumo shua.",
             "ta shao lipha shiro thuroa.",
-            "wi rei wi lau wi phoi wi shao wi silero keru nai.",
+            "wi rei wi lau wi phoi wi shao wi silero kerui nai.",
             "shao philo teku nai.",
-            "theli phemi ta themo noru howela.",
+            "theli phemi ta themo norola howela.",
             "nu ta shao philo mua shemu nai.",
             "wia himo miona so shua.",
         ):
@@ -153,7 +153,7 @@ class SentenceParserTest(unittest.TestCase):
             "mia whu thia to pilewa sulopa nuola.",
             "whu mia mua to thalo shelira mioru nai.",
             "whu ha nai ha nai.",
-            "shia mua nupira whu shia mua shareo to ki sahu sheloi tiso themore ki themio.",
+            "shia mua nupira whu shia mua shareo to ki sahu sheloi tiso themone ki themio.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
@@ -288,7 +288,7 @@ class SentenceParserTest(unittest.TestCase):
         self.assertInvalid("theli himo miona shua.", "PHS116")
         self.assertInvalid("nu mu philo mua shemu nai.", "PHS114")
         self.assertInvalid("mia nurako mua wepu.", "PHS121")
-        self.assertInvalid("lila mia thoru sulopa wo sukaro nai.", "PHS060")
+        self.assertInvalid("lila mia thoruna sulopa wo sukaro nai.", "PHS060")
 
     def test_interrogative_position(self):
         for text in (
@@ -400,7 +400,7 @@ class SentenceParserTest(unittest.TestCase):
             ("shia taleri ro phoa.", "taleri"),
             ("howeli mo kema to whesu.", "kema"),
             ("lo miona ha ru kuewa so nila.", "kuewa"),
-            ("shia shena nela thaemu to haolu.", "thaemu"),
+            ("shia shena nela thamei to haolu.", "thamei"),
             ("mia tha shia pakiro to whano tho remo.", "pakiro"),
         ):
             with self.subTest(text=text):
@@ -531,7 +531,7 @@ class SentenceParserTest(unittest.TestCase):
                 self.assertValid(text)
         for text in (
             "pheo thena kohura mosha to nai.",
-            "pheo ha sileta to pa keru loa.",
+            "pheo ha sileta to pa kerui loa.",
             "pheo ha mia soli thimu to maeli manolu.",
             "phoe ha mia mawha thimu ru rashowe to nai.",
             "shia pheo hasumi nurome to ro wile.",
@@ -606,7 +606,7 @@ class SentenceParserTest(unittest.TestCase):
             "mia ku phao telo nai.",
             "shia mirae ku palowe kerou to nai.",
             "mia melu ku weru to kelu.",
-            "mia noru ku hiso ka kelu.",
+            "mia norola ku hiso ka kelu.",
             "ku telo nai.",
             "mia phao ku weru nai.",
             # The causative seam: a clause of its own, or ku on the one made to act.
@@ -620,7 +620,7 @@ class SentenceParserTest(unittest.TestCase):
             ("mia we ku shelu theo.", "PHS111"),
             ("mia ku shelu wei melu to loa.", "PHS118"),
             ("mia mua ku womu nulae.", "PHS118"),
-            ("mia ku shelu ku noru phelu.", "PHS118"),
+            ("mia ku shelu ku norola phelu.", "PHS118"),
             ("mia ku to nila.", "PHS118"),
             ("mia to ku shelu theo.", "PHS118"),
             ("mia ku mua womu nai.", "PHS118"),

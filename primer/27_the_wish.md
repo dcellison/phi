@@ -5,14 +5,14 @@
 ## I
 
 > **su thia welao nai.**
-> **su thia wolu nai.**
+> **su thia wolumi nai.**
 > **su thia siora phelu.**
 > **su lo thia shea phelu.**
 
 | new word | say it | it means |
 |---|---|---|
 | su | su | (at the front: may it be, let it be) |
-| wolu | wo · lu | healthy |
+| wolumi | wo · lu · mi | healthy |
 | shea | she · a | peace |
 
 *May you be well. May you be healthy. May you have joy. May you all have peace. The sentences underneath are ordinary; the little word at the front changes what they are for.*

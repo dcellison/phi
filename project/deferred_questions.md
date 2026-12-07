@@ -143,11 +143,11 @@ D141 coins `tumana` (bend), `sotira` (hang), `rikina` (twist), `supili` (wrap), 
 
 Several of these units are in certified works and need fresh source-blind derivation under D102 if they change. The teaching documents do not teach these nine words or `manushi` (sign). Two parked pamphlet pages name the quotative frame verbs as four and now understate canon, which lists `manushi` as a fifth: `pamphlets/spoken_punctuation/03_the_quotation_marks.md` and `pamphlets/complementizers/05_quotative_sha_sho.md`.
 
-D142 coins `pemuki` (pig), `kokapi` (chicken), `tamoha` (thigh), `nesile` (eyebrow), and `tariki` (fox), and registers `kaelo kirae` (sugar), `nuora phireo` (vegetable), `whila nireku` (louse), and `mirae whila` (eyelash). The same parking applies and nothing in the texts was changed. No source line says sugar, spice, pig, fox, lizard, turtle, louse, or thigh.
+D142 coins `pemuki` (pig), `kokapi` (chicken), `tamoha` (thigh), `nesile` (eyebrow), and `tariki` (fox), and registers `kaelo kirae` (sugar), `nuore phireo` (vegetable), `whila nireku` (louse), and `mirae whila` (eyelash). The same parking applies and nothing in the texts was changed. No source line says sugar, spice, pig, fox, lizard, turtle, louse, or thigh.
 
 - The fowl-house, written `pelori womu` (bird house), now `kokapi womu`: `velveteen_rabbit` 317, 329.
 - Knit his brows, written with `komeri` (forehead), to be read for `nesile`: `news_from_nowhere/chapter_04` 102. The brow that is mopped or written upon is the forehead and rightly keeps `komeri`: `gibran/on_work` 11; `north_wind_and_sun` 13.
-- Cabbages and turnips, written `kosha nuora` (field food), to be read against `nuora phireo`: `news_from_nowhere/chapter_06` 11.
+- Cabbages and turnips, written `kosha nuore` (field food), to be read against `nuore phireo`: `news_from_nowhere/chapter_06` 11.
 
 The teaching documents do not teach these five words or the four compounds.
 
@@ -177,6 +177,14 @@ D130 and D131 settle how Phi says again, still, already, not yet, no longer, eve
 - Until with a clause that was dropped: `news_from_nowhere/chapter_01` 68 and `velveteen_rabbit` 225. The noun forms elsewhere (`tei thia luwi`) remain grammatical.
 
 Three of these texts are certified. A changed unit there needs fresh source-blind derivation under D102, and the sweep is the place for it. What brings this back: the maintainer's word that the language-level items of the November 2026 assessment are settled.
+
+### Pairs one sound apart that the letter count had not seen
+
+Status: Parked. Raised by D146 on 2026-12-07.
+
+Until D146 the validator's collision rule compared letters, so a fricative digraph against an unrelated consonant passed as two changes. Counting sounds brought 199 pairs into view that were already in the lexicon, such as `kelu` (become) against `phelu` (hold) and `shelu` (book). They are grandfathered in a dated section of `documents/validation/minimal_pairs_baseline.txt`, which may only shrink.
+
+None has been judged. Most set a fricative against a stop, a nasal, or a liquid, which is a stronger contrast than `l` against `r`. The ones worth a look are those that also share a part of speech and a field of use, the test D146 used. Take them up on the maintainer's word.
 
 ### Lexical relations between content words
 

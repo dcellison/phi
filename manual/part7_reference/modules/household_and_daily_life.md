@@ -14,10 +14,10 @@ The module words enter a crowded house. Phi already names the dwelling, its peop
 |---|---|
 | Dwelling and company | `womu` home, `menui` dwell, `manolu` stay, `shuroa` shelter, `lumani` family, `melu` friend, `phemi` guest, `phemila` host, `phewani` neighbor |
 | Interior and furniture | `nuroa` kitchen, `nuwera` bed, `wonepa` table, `meipa` seat, `ponu` door, `wira` window, `moru` wall, `tomae` floor, `toru` roof, `tholu` space |
-| Food and vessels | `nuora` food, `napa` bread, `sulopa` soup, `phialu` water, `nuola` eat, `milau` drink, `pharelo` cook, `noru` bowl, `soeli` cup, `palu` plate, `tomi` pot, `lopha` vessel, `molu` container, `wiru` basket |
+| Food and vessels | `nuore` food, `napa` bread, `sulopa` soup, `phialu` water, `nuola` eat, `milau` drink, `pharelo` cook, `norola` bowl, `soeli` cup, `palu` plate, `tomi` pot, `lopha` vessel, `molune` container, `wiru` basket |
 | Cloth, rest, and temperature | `wetha` cloth, `liru` fabric, `wethalu` garment, `wosanu` absorb, `nulae` sleep, `therilu` rest, `sukaro` hot, `sulae` warm, `wuloe` soft, `kurathi` dry, `wirua` wet |
 | Upkeep and repair | `sawa` wash, `hewe` wipe, `hiso` clean, `muhena` dust, `phuri` brush, `shiroka` repair, `talome` restore, `tenoa` tool, `thinu` put, `phelu` hold |
-| Choice and relations | `mirewu` private, `kanu` choose, `lesawi` consent, `nawo` agree, `naweri` refuse, `theama` care, `phowe` share, `nuawe` together |
+| Choice and relations | `mirewu` private, `kanu` choose, `lesawi` consent, `nawo` agree, `rilano` refuse, `theama` care, `phowe` share, `nuawe` together |
 | Plans and open matters | `winora` plan, `hasoru` pending, `sirami` record |
 | Materials and conditions | `muralo` material, `panuri` resource, `howenu` weather, `phelure` store |
 | Pressure and reprisal | `kawhera` coerce, `whepelo` retaliate |
@@ -58,7 +58,7 @@ Privacy is a chosen limit on access or attention. It can belong to a room with a
 | `phemiru` | verb | visit a person or place for a bounded time | `menui` dwells; a visitor still has departure in view. |
 | `kirato` | noun | lock holding a closure in place | `tapu` closes; `kirato` is the mechanism that keeps it closed. |
 | `phelasi` | noun | shelf holding things above the floor | A table invites use around it; a shelf keeps objects along an edge. |
-| `lirupa` | noun | flexible bag for carrying or keeping | `molu` is any container; a bag can collapse when empty. |
+| `lirupa` | noun | flexible bag for carrying or keeping | `molune` is any container; a bag can collapse when empty. |
 | `molupa` | noun | rigid box made from flat sides | The general container gains panels and a shape that stays. |
 | `lophani` | noun | narrow-necked bottle | `lopha` is any liquid vessel; a bottle is shaped for keeping and pouring. |
 | `tapulo` | noun | wide-mouthed jar for storage | A jar opens wider than a bottle and often meets a separate lid. |
@@ -73,8 +73,8 @@ Privacy is a chosen limit on access or attention. It can belong to a room with a
 | `lupaki` | verb | fold one part of flexible material over another | Folding places layers without separating the material. |
 | `wethamo` | noun | blanket laid over a person or bed for warmth | A garment moves with the dressed body; a blanket lies over it. |
 | `komalu` | noun | pillow supporting the head or body at rest | The bed is the sleeping place; the pillow supports one smaller point. |
-| `norupe` | noun | spoon with a small bowl at the end of a handle | `noru` is the separate bowl; a spoon carries its hollow in the hand. |
-| `nurome` | noun | meal eaten in one occasion | `nuora` is food; a meal gathers some of it into a sitting. |
+| `norupe` | noun | spoon with a small bowl at the end of a handle | `norola` is the separate bowl; a spoon carries its hollow in the hand. |
+| `nurome` | noun | meal eaten in one occasion | `nuore` is food; a meal gathers some of it into a sitting. |
 | `phareme` | noun | ingredient chosen for a dish or drink | Food becomes an ingredient through its relation to a preparation. |
 | `thekopa` | noun | recipe giving instructions for prepared food | `norae` is any method; a recipe connects ingredients to a dish. |
 | `pheomu` | noun | leftovers remaining after a meal | Food remains before anyone decides that it is waste. |
@@ -135,7 +135,7 @@ PROX shelf book hold.
 `lirupa` bag and `molupa` box begin from two different kinds of container. The bag yields around what it carries and folds afterward. The box keeps its own edges.
 
 ```
-mia mua ha lirupa nuora phelu.
+mia mua ha lirupa nuore phelu.
 1SG LOC PROX bag food hold.
 (I keep food in this bag.)
 ```
@@ -175,7 +175,7 @@ PROX lid pot close.
 `kolupe` bucket carries its load from a handle and remains open for the next filling. That makes it useful for water, ash, garden soil, or laundry without turning every handled container into the same thing.
 
 ```
-mia roe ha kolupe phialu kolua.
+mia roe ha kolupe phialu kolame.
 1SG INS PROX bucket water carry.
 (I carry water with this bucket.)
 ```
@@ -270,7 +270,7 @@ mia roe norupe sulopa nuola.
 (I eat soup with a spoon.)
 ```
 
-An ingredient is food seen from inside a preparation. The onion in the basket is `nuora`; the onion chosen for soup is also `phareme` ingredient.
+An ingredient is food seen from inside a preparation. The onion in the basket is `nuore`; the onion chosen for soup is also `phareme` ingredient.
 
 ```
 mia ha phareme kanu.
@@ -299,7 +299,7 @@ PROX leftovers LOC jar be.
 Condition can close that possibility. `mukesi` spoil is the practical judgment that a perishable thing no longer suits the intended eating or use. The reason may need more evidence than smell alone.
 
 ```
-ha nuora to mukesi.
+ha nuore to mukesi.
 PROX food PST spoil.
 (This food spoiled.)
 ```
@@ -365,13 +365,13 @@ Some familiar objects and arrangements are clearer with their parts showing.
 | Concept | Phi strategy | What the composition keeps visible |
 |---|---|---|
 | Chair, stool, bench, or sitting cushion | `meipa` seat with material, height, back, or shape where needed | The existing word already covers whatever is made for sitting. |
-| General container | `molu` container | Shape matters only when a bag, box, bottle, jar, bucket, or named vessel is intended. |
+| General container | `molune` container | Shape matters only when a bag, box, bottle, jar, bucket, or named vessel is intended. |
 | Basket | `wiru` basket | Its woven, self-supporting construction already has a core word. |
 | Cupboard, pantry, or closet | `tholupi`, `phelasi`, `molupa`, and `tapu` around the actual arrangement | The room, shelf, container, and closure remain separate enough to describe many designs. |
 | Morning or evening meal | `nurome` with `kelua` morning, `howai` evening, or another time phrase | The language does not impose one culture's meal schedule. |
 | Household chore | Work `riporu` task with the concrete action | Assignment, acceptance, workload, and drudgery stay available when the work is contested. |
 | Frying, roasting, steaming, or another named method | `pharelo` cook with a Phi description or the source method preserved beside it | The heat source, vessel, liquid, and movement can be explained without pretending the methods are identical. |
-| Bathing place or washing fixture | `sawa`, `tholupi`, `noru`, `molu`, and source information as needed | The action, room, basin, water path, and exact fixture remain separate rather than implying one assumed design. |
+| Bathing place or washing fixture | `sawa`, `tholupi`, `norola`, `molune`, and source information as needed | The action, room, basin, water path, and exact fixture remain separate rather than implying one assumed design. |
 | Household membership or domestic role | `womuri` with Commons `wemari` member or `sithora` role when those relations are claimed | Sharing a dwelling does not silently assign authority or work. |
 | Rent, tenancy, lease, or exact address | Commons relations beside the source document or address | The legal category, exact terms, and identity of the place keep their source force. |
 

@@ -19,7 +19,7 @@ Four of the shapes carry two sounds each, because Phi's four digraphs (`ph`, `th
 | s | silmë nuquerna | `silero` (star) |
 | h | hyarmen | `hurao` (patient) |
 | w | vala | `woru` (keeper) |
-| l | lambë | `lei` (harmony) |
+| l | lambë | `leini` (harmony) |
 
 Two of these rows hide a choice, and both choices are settled for you before you ever pick up a pen. Silmë has a plain form and a nuquerna form (the "inverted" shape written low enough to carry a tehta underneath it comfortably), and chapter 6 explains why Phi always writes the second one. Rómen and órë are one sound wearing two positions: the `r` that opens a word and the `r` that never does. Speech may trill or tap either one freely; the page does not care. Chapter 5 is where the difference becomes a rule you can apply without listening for it first.
 

@@ -5,8 +5,8 @@
 ## I
 
 > **lu pheralu lepa. lo mia mua womu therilu.**
-> **lu sileta keru loa. lo mia kau luphore wepu.**
-> **lu howeli shua. lo mia mua womu nuora pharelo.**
+> **lu sileta kerui loa. lo mia kau luphore wepu.**
+> **lu howeli shua. lo mia mua womu nuore pharelo.**
 
 | new word | say it | it means |
 |---|---|---|

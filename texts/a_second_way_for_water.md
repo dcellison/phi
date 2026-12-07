@@ -75,7 +75,7 @@ phialu kau saphei melothe to kamo. lo weoli roa ha melothe to thuroa.
 water ALL shallow pond PST arrive. PL reed AROUND PROX pond PST grow.
 (The water reached a shallow pond. Reeds grew around it.)
 
-weoli tumeki muphia to phelu. ha tumeki phialu sheru to ka kelu.
+weoli tumeki muphia to phelu. ha tumeki phialu sheramu to ka kelu.
 reed root mud PST hold. PROX root water slow PST CAUS become.
 (The reeds' roots held the mud. They slowed the water.)
 
@@ -167,7 +167,7 @@ lopia sha wa phialu wi shoeka po phelu sho to haolu.
 child QUOT.COMP Q water two route POT hold QUOT.COMP.CLOSE PST speak.
 (The child asked, "Can water hold two routes?")
 
-wheo to seniku. shia sha phialu ta shoeka to ma seru sho to haolu.
+wheo to seniku. shia sha phialu ta shoeka to ma seruni sho to haolu.
 elder PST smile. 3SG QUOT.COMP water one route PST NEG commit QUOT.COMP.CLOSE PST speak.
 (The elder smiled. "The water did not commit to one route," they said.)
 
@@ -203,7 +203,7 @@ lo miona mua pukate phialu selu to somela. lo shia mua wirua menuro weoli nela t
 PL person LOC break water flow PST observe. PL 3SG LOC wet habitat reed COORD frog PST observe.
 (At the break, they watched the water flow. They observed the reeds and the frog in the wet habitat.)
 
-phialu lue thula to kolu selu. telo roe manuwe ha selu to morae.
+phialu lue thula to koluno selu. telo roe manuwe ha selu to morae.
 water ABL spring PST steady flow. farmer INS hand PROX flow PST sense.
 (Water flowed steadily from the spring. The farmer felt the current with a hand.)
 
@@ -275,7 +275,7 @@ pheo mueri to se pumeli mueri sulae to kelu. muphia nia lo miona manuwe to nai.
 POST clay PST PASS knead clay warm PST become. mud ON PL person hand PST be.
 (After the clay had been kneaded, the clay became warm. Mud was on the people's hands.)
 
-toru whori miona lue serao toru mueta to thola. lopia thiku mueta to kolua.
+toru whori miona lue serao toru mueta to thola. lopia thiku mueta to kolame.
 roof mend person ABL old roof ceramic PST bring. child small ceramic PST carry.
 (The roof mender brought tiles from the old roof. The child carried the small ones.)
 
@@ -311,7 +311,7 @@ lo miona to hola. wheo sha lo mia ha shorema kelomi sho to haolu.
 PL person PST laugh. elder QUOT.COMP PL 1SG PROX contribute accept QUOT.COMP.CLOSE PST speak.
 (The people laughed. The elder said, "We accept this contribution.")
 
-lo miona phialu to leiro. ha paloi kire phialu sheru to ka kelu.
+lo miona phialu to leiro. ha paloi kire phialu sheramu to ka kelu.
 PL person water PST release. PROX foot shape water slow PST CAUS become.
 (The people released the water. The hoofprint slowed it.)
 
@@ -319,7 +319,7 @@ soli phialu mue shoeka to selu. ne samira roe mueri ha lokue to whori.
 SOME water OUT.OF route PST flow. NAME samira INS clay PROX place PST mend.
 (Some water escaped the channel. samira mended that place with clay.)
 
-phialu sio heru thepalu to sholei. heru muila wirua to kelu. phialu thue whalo shoeka to selu.
+phialu sio heruna thepalu to sholei. heruna muila wirua to kelu. phialu thue whalo shoeka to selu.
 water BESIDE herb garden PST gather. herb earth wet PST become. water THROUGH large route PST flow.
 (Water gathered beside the herb garden. The earth around the herbs became wet. Water flowed through the larger channel.)
 
@@ -335,7 +335,7 @@ shomelu nia phialu to nai. phialu phou mueta neri to nai.
 shadow ON water PST be. water BELOW ceramic cool PST be.
 (Shade lay across the water. Beneath the tiles, the water was cool.)
 
-phialu lorui mua wi shoeka to kolu selu. lo miona tenoa to nomira.
+phialu lorui mua wi shoeka to koluno selu. lo miona tenoa to nomira.
 water afternoon LOC two route PST steady flow. PL person tool PST collect.
 (By afternoon, water flowed steadily through both channels. The people gathered their tools.)
 
@@ -351,7 +351,7 @@ ne samira pheo soli philo kau shoeka to turema. shia lue thula wea wi shoeka to 
 NAME samira POST SOME day ALL route PST return. 3SG ABL spring TOWARD two route PST walk.
 (After several days, samira returned to the channel. They walked from the spring towards the two routes.)
 
-wirua menuro phialu to phelu. weoli kolu to manolu. tuleno mua shomelu to manolu.
+wirua menuro phialu to phelu. weoli koluno to manolu. tuleno mua shomelu to manolu.
 wet habitat water PST hold. reed steady PST stay. frog LOC shadow PST stay.
 (The wet habitat held water. The reeds remained steady. The frog stayed in the shade.)
 
@@ -383,7 +383,7 @@ howeli lue shiro ta lirowa to leiro. lirowa nia phialu to lepa.
 wind ABL tree one leaf PST release. leaf ON water PST fall.
 (The wind released one leaf from a tree. The leaf fell onto the water.)
 
-lirowa mua phialu sorui to roke. shia roa thiku mueta to roke.
+lirowa mua phialu sorule to roke. shia roa thiku mueta to roke.
 leaf LOC water circle PST move. 3SG AROUND small ceramic PST move.
 (The leaf circled in the water. It turned around a small tile.)
 

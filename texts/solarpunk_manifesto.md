@@ -24,7 +24,7 @@ solarpunk: "Solarpunk is a movement in speculative fiction, art, fashion, and ac
 ### An aesthetic of joined contrasts
 
 ```
-ha moenu senalu towe kelitho nela mioru shemoli. shia towe noporu nela liro pheno thuroa shemoli. shia keru welisha mioru nela phea muila patoku muralo mioru shemoli.
+ha moenu senalu towe kelitho nela mioru shemoli. shia towe noporu nela liro pheno thuroa shemoli. shia kerui welisha mioru nela phea muila patoku muralo mioru shemoli.
 PROX culture style well function COORD beautiful harmonize. 3SG well design COORD green full grow harmonize. 3SG bright color beautiful COORD AS earth solid material beautiful harmonize.
 (This cultural style functions well and harmonizes beautifully. It harmonizes good design with the full growth of greenery. It harmonizes the beauty of bright color with beauty like that of solid earthen material.)
 solarpunk: "The aesthetics of solarpunk merge the practical with the beautiful, the well-designed with the green and lush, the bright and colorful with the earthy and solid."
@@ -35,7 +35,7 @@ solarpunk: "The aesthetics of solarpunk merge the practical with the beautiful, 
 ### Hope amid calamity
 
 ```
-ha moenu mioru wireo weni po nai. shia li wiroa po nai sola shia wea mo welao muila lo whu miona meloa keiro po theama thona shia mawha peloma wireo weni nai. lao mua lo mia muila ru pukeri nela ru kipona si shua lo mia lo keiro phelona. li lo pukea shanewi henoi ma nai.
+ha moenu mioru wireo weni po nai. shia li wirona po nai sola shia wea mo welao muila lo whu miona meloa keiro po theama thona shia mawha peloma wireo weni nai. lao mua lo mia muila ru pukeri nela ru kipona si shua lo mia lo keiro phelona. li lo pukea shanewi henoi ma nai.
 PROX culture beautiful future imagine POT be. 3SG RESTR hopeful POT be DISJ 3SG TOWARD CMPR good earth PL REL person persevere way POT care ADVRS 3SG NONE harmful future imagine be. BECAUSE LOC PL 1SG earth INTS damage COORD INTS pain IPFV come PL 1SG PL way require. RESTR PL danger notify ENOUGH NEG be.
 (This culture can be a beautiful imagining of the future. It may be merely hopeful, or it may care for the ways people persevere toward a better earth, but it is not an imagining of a harmful future. Because great damage and pain are coming to our earth, we need ways. Warnings about dangers alone are not enough.)
 solarpunk: "Solarpunk can be utopian, just optimistic, or concerned with the struggles en route to a better world ,  but never dystopian. As our world roils with calamity, we need solutions, not only warnings."
@@ -57,7 +57,7 @@ solarpunk: "Solutions to thrive without fossil fuels, to equitably manage real s
 ### Four things at once
 
 ```
-ha moenu wireo lunai nela phenui whu lo miona ka remo thena nela liona keiro nela lo whu se po phoa repora nai. lila lo mia mua ha wireo kamo lo shia se po phoa.
+ha moenu wireo lunale nela phenima whu lo miona ka remo thena nela liona keiro nela lo whu se po phoa repora nai. lila lo mia mua ha wireo kamo lo shia se po phoa.
 PROX culture future vision COORD thoughtful REL PL person CAUS think thing COORD live way COORD PL REL PASS POT do propose be. PURP PL 1SG LOC PROX future arrive PL 3SG PASS POT do.
 (This culture is a vision of the future, a thoughtful thing that gets people thinking, a way to live, and proposals that can be put into practice. They can be carried out so that we reach this future.)
 solarpunk: "Solarpunk is at once a vision of the future, a thoughtful provocation, a way of living and a set of achievable proposals to get there."
@@ -72,7 +72,7 @@ solarpunk: "Solarpunk is at once a vision of the future, a thoughtful provocatio
 ### 1. Taking hope back
 
 ```
-lao lue lo mia wiroa to se pilu lo mia ha moenu wemari nai. lo mia tha lo mia ha wiroa talome tho mesatu.
+lao lue lo mia wirona to se pilu lo mia ha moenu wemari nai. lo mia tha lo mia ha wirona talome tho mesatu.
 BECAUSE ABL PL 1SG hopeful PST PASS take PL 1SG PROX culture member be. PL 1SG DECL.COMP PL 1SG PROX hopeful restore DECL.COMP.CLOSE try.
 (Because hope was taken from us, we are members of this culture. We try to restore this hope.)
 solarpunk: "We are solarpunks because optimism has been taken away from us and we are trying to take it back."
@@ -83,7 +83,7 @@ solarpunk: "We are solarpunks because optimism has been taken away from us and w
 ### 2. The other paths
 
 ```
-lao li wi keiro ra nai lo mia ha moenu wemari nai. ta keiro theloa naweri. nu wi keiro whuo soliru liona.
+lao li wi keiro ra nai lo mia ha moenu wemari nai. ta keiro theloa rilano. nu wi keiro whuo soliru liona.
 BECAUSE RESTR two way DIST be PL 1SG PROX culture member be. one way truth refuse. ORD two way WITHOUT hope live.
 (Because there are only two ways, we are members of this culture. One way refuses truth. The second way lives without hope.)
 solarpunk: "We are solarpunks because the only other options are denial or despair."
@@ -94,7 +94,7 @@ solarpunk: "We are solarpunks because the only other options are denial or despa
 ### 3. The future at its core
 
 ```
-ha moenu korua wireo lunai nai. shia mo ko welao whu theula miona po phoa thena weni. mua ha wireo lo panuri henoi nai. mawha karami noa leo phirae karami noa nai. phenori wei miona pilora karami ma loa. theula miona miso phea woeli lioru monaki nila. lo whu pesenu ma phoa kenua se sephori. lo whu lue tholua lioru se phelure kenua te se sephori.
+ha moenu korua wireo lunale nai. shia mo ko welao whu theula miona po phoa thena weni. mua ha wireo lo panuri henoi nai. mawha karami noa leo phirae karami noa nai. phenori wei miona pilora karami ma loa. theula miona miso phea woeli lioru monaki nila. lo whu pesenu ma phoa kenua se sephori. lo whu lue tholua lioru se phelure kenua te se sephori.
 PROX culture heart future vision be. 3SG CMPR FOC good REL UNIV person POT do thing imagine. LOC PROX future PL resource ENOUGH be. NONE authority position ABOVE different authority position be. ownership DAT person exploit authority NEG give. UNIV person REFL AS natural life component see. PL REL pollute NEG do energy PASS supply. PL REL ABL ancient life PASS store energy CESS PASS supply.
 (The heart of this culture is a vision of the future. It imagines the best thing everyone can do. The resources in this future are enough. No position of authority is above another. Ownership does not give a person authority to exploit. Everyone sees themselves as a component of natural life. Forms of energy that do not pollute are supplied. Forms of energy stored from ancient life stop being supplied.)
 solarpunk: "At its core, Solarpunk is a vision of a future that embodies the best of what humanity can achieve: a post-scarcity, post-hierarchy, post-capitalistic world where humanity sees itself as part of nature and clean energy replaces fossil fuels."
@@ -105,7 +105,7 @@ solarpunk: "At its core, Solarpunk is a vision of a future that embodies the bes
 ### 4. The punk direction
 
 ```
-ha moenu phiora lo punoki karami naweri. shia lue whu phenori wei miona pilora karami loa punoa wepu. shia lue whu lo wuero punoki mua karami phelu punoa wepu. shia rashowe nela kesu nai. shia wea phirae ruela wepu. shelami miona ruela wea whu lo miona mo sukima ka phaelo keiro si helui.
+ha moenu phiora lo punoki karami rilano. shia lue whu phenori wei miona pilora karami loa punoa wepu. shia lue whu lo wuero punoki mua karami phelu punoa wepu. shia rashowe nela kesu nai. shia wea phirae ruela wepu. shelami miona ruela wea whu lo miona mo sukima ka phaelo keiro si helui.
 PROX culture spirit PL institution authority refuse. 3SG ABL REL ownership DAT person exploit authority give society go. 3SG ABL REL PL far institution LOC authority hold society go. 3SG excited COORD determined be. 3SG TOWARD different path go. MOST person path TOWARD REL PL person CMPR fear CAUS feel way IPFV change.
 (The spirit of this culture rejects the authority of institutions. It moves away from a society where ownership gives a person authority to exploit. It moves away from a society over which distant institutions hold authority. It is excited and determined. It heads toward a different path. Most people's path is changing toward a way that makes people feel more fear.)
 solarpunk: "The “punk” in Solarpunk is about rebellion, counterculture, post-capitalism, decolonialism and enthusiasm. It is about going in a different direction than the mainstream, which is increasingly going in a scary direction."
@@ -149,7 +149,7 @@ solarpunk: "Solarpunk provides a valuable new perspective, a paradigm and a voca
 ### 8. What this futurism values
 
 ```
-lo mia wireo weni theula rolia nela soliru ma naweri. shia lue whu wea luera karami po shua keiro wepu. shia phisoe thesani nela kealo nela ralemi nela sila sone.
+lo mia wireo weni theula rolia nela soliru ma rilano. shia lue whu wea luera karami po shua keiro wepu. shia phisoe thesani nela kealo nela ralemi nela sila sone.
 PL 1SG future imagine UNIV worth COORD hope NEG refuse. 3SG ABL REL TOWARD past authority POT come way go. 3SG creative skill COORD create COORD independent COORD community value.
 (We do not reject all the worth and hope in imagining the future. It moves away from a way that can come toward the authority of the past. It values creative skill, creation, independence, and community.)
 solarpunk: "Our futurism is not nihilistic like cyberpunk and it avoids steampunk’s potentially quasi-reactionary tendencies: it is about ingenuity, generativity, independence, and community."
@@ -215,7 +215,7 @@ solarpunk: "Solarpunk recognizes science fiction as not just entertainment but a
 ### 14. Three futures countered
 
 ```
-ha moenu tha lila ta shao wireo weni ma shua shia phoa tho rinu. mua ta weni muila sheru lumeo. nu wi weni thei sheloi panuri phelu miona nela phina panuri phelu miona ta whu se po ma phae kopharu phelu. mua nu ta shao weni lo phenori phelu punoki punoa karami phelu. ha porua woe wireo ma nai. lo mia shia po ruweli.
+ha moenu tha lila ta shao wireo weni ma shua shia phoa tho rinu. mua ta weni muila sheramu lumeo. nu wi weni thei sheloi panuri phelu miona nela phina panuri phelu miona ta whu se po ma phae kopharu phelu. mua nu ta shao weni lo phenori phelu punoki punoa karami phelu. ha porua woe wireo ma nai. lo mia shia po ruweli.
 PROX culture DECL.COMP PURP one three-group future imagine NEG come 3SG do DECL.COMP.CLOSE want. LOC one imagine earth slow die. ORD two imagine BETWEEN MANY resource hold person COORD FEW resource hold person one REL PASS POT NEG open barrier hold. LOC ORD one three-group imagine PL ownership hold institution society authority hold. PROX purpose FAR future NEG be. PL 1SG 3SG POT access.
 (This culture wants to act so that three imaginings of the future do not come. In one imagining, the earth dies slowly. The second imagining holds one barrier that cannot be opened between a person holding many resources and a person holding few. In the third imagining, institutions that hold ownership hold society's authority. This purpose is not far in the future. We can access it.)
 solarpunk: "Solarpunk wants to counter the scenarios of a dying earth, an insuperable gap between rich and poor, and a society controlled by corporations. Not in hundreds of years, but within reach."
@@ -248,7 +248,7 @@ solarpunk: "Solarpunk culture includes all cultures, religions, abilities, sexes
 ### 17. Beyond mere tolerance
 
 ```
-ha moenu remole tha theula miona punoa ka po molei tho nai. ha molei li tha lo phirae miona se ma pharomu tho ma sone. shia mo losha ruesha nela mo losha kelomi sone.
+ha moenu remole tha theula miona punoa ka po molei tho nai. ha molei li tha lo phirae miona se ma sulema tho ma sone. shia mo losha ruesha nela mo losha kelomi sone.
 PROX culture concept DECL.COMP UNIV person society CAUS POT evolve DECL.COMP.CLOSE be. PROX evolve RESTR DECL.COMP PL different person PASS NEG exclude DECL.COMP.CLOSE NEG value. 3SG CMPR wide compassionate COORD CMPR wide accept value.
 (This culture's concept is that everyone can cause society to evolve. This evolution does not value only the fact that different people are not excluded. It values broader compassion and broader acceptance.)
 solarpunk: "Solarpunk is the idea of humanity achieving a social evolution that embraces not just mere tolerance, but a more expansive compassion and acceptance."
@@ -266,7 +266,7 @@ solarpunk: "The visual aesthetics of Solarpunk are open and evolving. As it stan
 ```
 
 ```
-ha senalu phora thimu nela norui lokue liona nai thona shia mo sheloi kolua keli phelu. ha lo keli wi rolu phelu.
+ha senalu phora thimu nela norui lokue liona nai thona shia mo sheloi kolame keli phelu. ha lo keli wi rolu phelu.
 PROX style sail time COORD boundary place live be ADVRS 3SG CMPR MANY carry device hold. PROX PL device two wheel hold.
 (This style is about time under sail and living in boundary places, but it has many more transport devices. These devices have two wheels.)
 solarpunk: "1800s age-of-sail/frontier living (but with more bicycles)"
@@ -287,7 +287,7 @@ solarpunk: "Appropriate technology"
 ```
 
 ```
-shaemu selu sena shela.
+shaemu selu senami shela.
 organic flow pattern art.
 (Art of organic flow patterns.)
 solarpunk: "Art Nouveau"
@@ -308,7 +308,7 @@ solarpunk: "Jugaad-style innovation from the non-Western world"
 ```
 
 ```
-lo whu lo whu se kupe ruka keli monaki phelu terura lo siloma phiro thirulo phelu.
+lo whu lo whu se kupe ruka keli monaki phelu terura lo siloma phirole thirulo phelu.
 PL REL PL REL PASS hide complex device component hold system PL simple elegant output hold.
 (Systems that contain hidden components of complex devices have simple, elegant outputs.)
 solarpunk: "High-tech backends with simple, elegant outputs"
@@ -341,7 +341,7 @@ solarpunk: "Solarpunk envisions a built environment creatively adapted for solar
 ### 21. From overlords to gardeners
 
 ```
-lila lo mia muila te ka sheru pukeri lo mia lue peloma ruela theali thimu to wepu. lo mia lo whu roe lo thesori somaki sano phue phoa keiro ki shonela. lo mia roe ha sano lo mia liona mo welao ka kelu. lo mia phea muila monaki nai. lo mia muila karami te phelu. lo mia lo theluo nai. lo mia lo whu thepalu temoe miona nai.
+lila lo mia muila te ka sheramu pukeri lo mia lue peloma ruela theali thimu to wepu. lo mia lo whu roe lo thesori somaki sano phue phoa keiro ki shonela. lo mia roe ha sano lo mia liona mo welao ka kelu. lo mia phea muila monaki nai. lo mia muila karami te phelu. lo mia lo theluo nai. lo mia lo whu thepalu temoe miona nai.
 PURP PL 1SG earth CESS CAUS slow damage PL 1SG ABL harmful path fitting time PST go. PL 1SG PL REL INS PL evidence test know wise do way PFV learn. PL 1SG INS PROX know PL 1SG live CMPR good CAUS become. PL 1SG AS earth component be. PL 1SG earth authority CESS hold. PL 1SG PL steward be. PL 1SG PL REL garden tend person be.
 (We left a harmful path at a suitable time to stop causing slow damage to the earth. We have learned ways to act wisely using knowledge from testing evidence. With this knowledge, we make the way we live better. We are part of the earth. We stop holding authority over the earth. We are stewards. We are people who tend gardens.)
 solarpunk: "In Solarpunk we’ve pulled back just in time to stop the slow destruction of our planet. We’ve learned to use science wisely, for the betterment of our life conditions as part of our planet. We’re no longer overlords. We’re caretakers. We’re gardeners."
@@ -397,21 +397,21 @@ sileta kenua wireo moenu lo sherewa.
 
 ha sileta kenua wireo moenu lo wireo weni nophi nela shela nela wetha senalu nela shaweri sila rinoka nai. shia pha lo whu miso thenoki punoa phea hina nai pho solae mesatu. shia pha lo mia thela mua ha wireo po kamo pho solae mesatu. shia ha keiro liona mesatu.
 
-ha moenu senalu towe kelitho nela mioru shemoli. shia towe noporu nela liro pheno thuroa shemoli. shia keru welisha mioru nela phea muila patoku muralo mioru shemoli.
+ha moenu senalu towe kelitho nela mioru shemoli. shia towe noporu nela liro pheno thuroa shemoli. shia kerui welisha mioru nela phea muila patoku muralo mioru shemoli.
 
-ha moenu mioru wireo weni po nai. shia li wiroa po nai sola shia wea mo welao muila lo whu miona meloa keiro po theama thona shia mawha peloma wireo weni nai. lao mua lo mia muila ru pukeri nela ru kipona si shua lo mia lo keiro phelona. li lo pukea shanewi henoi ma nai.
+ha moenu mioru wireo weni po nai. shia li wirona po nai sola shia wea mo welao muila lo whu miona meloa keiro po theama thona shia mawha peloma wireo weni nai. lao mua lo mia muila ru pukeri nela ru kipona si shua lo mia lo keiro phelona. li lo pukea shanewi henoi ma nai.
 
 ha lo keiro ha lo porua phelu. lo mia whuo lo whu lue tholua lioru se phelure kenua welira. lu lo panuri henoi ma nai. lo mia lo shia thua phanuli. lu lo panuri lorua nai. lo mia lo shia phowe. lu lo panuri henoi nai. lo mia tha lo shia henoi ma nai tho sherewa ma panoru. lu lo panuri lorua ma nai. lo mia tha lo shia lorua nai tho sherewa ma panoru. lo mia wei wiso nela wei whu lo mia phowe muila mo phena phoa.
 
-ha moenu wireo lunai nela phenui whu lo miona ka remo thena nela liona keiro nela lo whu se po phoa repora nai. lila lo mia mua ha wireo kamo lo shia se po phoa.
+ha moenu wireo lunale nela phenima whu lo miona ka remo thena nela liona keiro nela lo whu se po phoa repora nai. lila lo mia mua ha wireo kamo lo shia se po phoa.
 
-lao lue lo mia wiroa to se pilu lo mia ha moenu wemari nai. lo mia tha lo mia ha wiroa talome tho mesatu.
+lao lue lo mia wirona to se pilu lo mia ha moenu wemari nai. lo mia tha lo mia ha wirona talome tho mesatu.
 
-lao li wi keiro ra nai lo mia ha moenu wemari nai. ta keiro theloa naweri. nu wi keiro whuo soliru liona.
+lao li wi keiro ra nai lo mia ha moenu wemari nai. ta keiro theloa rilano. nu wi keiro whuo soliru liona.
 
-ha moenu korua wireo lunai nai. shia mo ko welao whu theula miona po phoa thena weni. mua ha wireo lo panuri henoi nai. mawha karami noa leo phirae karami noa nai. phenori wei miona pilora karami ma loa. theula miona miso phea woeli lioru monaki nila. lo whu pesenu ma phoa kenua se sephori. lo whu lue tholua lioru se phelure kenua te se sephori.
+ha moenu korua wireo lunale nai. shia mo ko welao whu theula miona po phoa thena weni. mua ha wireo lo panuri henoi nai. mawha karami noa leo phirae karami noa nai. phenori wei miona pilora karami ma loa. theula miona miso phea woeli lioru monaki nila. lo whu pesenu ma phoa kenua se sephori. lo whu lue tholua lioru se phelure kenua te se sephori.
 
-ha moenu phiora lo punoki karami naweri. shia lue whu phenori wei miona pilora karami loa punoa wepu. shia lue whu lo wuero punoki mua karami phelu punoa wepu. shia rashowe nela kesu nai. shia wea phirae ruela wepu. shelami miona ruela wea whu lo miona mo sukima ka phaelo keiro si helui.
+ha moenu phiora lo punoki karami rilano. shia lue whu phenori wei miona pilora karami loa punoa wepu. shia lue whu lo wuero punoki mua karami phelu punoa wepu. shia rashowe nela kesu nai. shia wea phirae ruela wepu. shelami miona ruela wea whu lo miona mo sukima ka phaelo keiro si helui.
 
 ha moenu lo nophi moenu nela sila rinoka kolo nai. shia li lo nophi ma reo. shia reo pha lo mia thela kau ha wireo po kamo pho we pharune.
 
@@ -419,7 +419,7 @@ ha moenu lo phirae norae kelomi. li ta theali keiro ma nai. lo phirae sila mua t
 
 ha moenu newu nila keiro nela reteru nela lo phelui loa. ha newu nila keiro rolia phelu. roe ha lo thena miona ta wireo thelima. ha moenu luera wireo weni ma lomare. shia li wireo nila. ha wireo phirae wireo ma nai. shia po shua.
 
-lo mia wireo weni theula rolia nela soliru ma naweri. shia lue whu wea luera karami po shua keiro wepu. shia phisoe thesani nela kealo nela ralemi nela sila sone.
+lo mia wireo weni theula rolia nela soliru ma rilano. shia lue whu wea luera karami po shua keiro wepu. shia phisoe thesani nela kealo nela ralemi nela sila sone.
 
 ha moenu lo litero thenoki ko sone. shia punoa theloma ko sone.
 
@@ -431,35 +431,35 @@ ha moenu tha sui luera kowanu nela lo thesori somaki sano weni nophi wiso to ka 
 
 lo thesori somaki sano weni nophi lo miona monelu ka po kelu thona lo shia we shaweri keiro nai. ha moenu ha lo thena miratu.
 
-ha moenu tha lila ta shao wireo weni ma shua shia phoa tho rinu. mua ta weni muila sheru lumeo. nu wi weni thei sheloi panuri phelu miona nela phina panuri phelu miona ta whu se po ma phae kopharu phelu. mua nu ta shao weni lo phenori phelu punoki punoa karami phelu. ha porua woe wireo ma nai. lo mia shia po ruweli.
+ha moenu tha lila ta shao wireo weni ma shua shia phoa tho rinu. mua ta weni muila sheramu lumeo. nu wi weni thei sheloi panuri phelu miona nela phina panuri phelu miona ta whu se po ma phae kopharu phelu. mua nu ta shao weni lo phenori phelu punoki punoa karami phelu. ha porua woe wireo ma nai. lo mia shia po ruweli.
 
 ha moenu helia pilewa moenu nela lo pai sila keiro nela lo pai sila thewaki sekaru phaliso nela lo miso ketora terura kealo keiro sone. ha lo terura kelitho. ha moenu muila lothea.
 
 ha moenu theula moenu nela theula phiora therema nela theula sowelu miona nela theula phirae weloni nela theula whu lo miona miso thelima keiro nela theula whu lo miona lothea keiro nela theula tewema keiro pharune.
 
-ha moenu remole tha theula miona punoa ka po molei tho nai. ha molei li tha lo phirae miona se ma pharomu tho ma sone. shia mo losha ruesha nela mo losha kelomi sone.
+ha moenu remole tha theula miona punoa ka po molei tho nai. ha molei li tha lo phirae miona se ma sulema tho ma sone. shia mo losha ruesha nela mo losha kelomi sone.
 
 ha moenu whu se nila senalu lo newu thena po pharune. shia si molei. mua nosa shia ha lo keiro nuawe pharune.
 
-ha senalu phora thimu nela norui lokue liona nai thona shia mo sheloi kolua keli phelu. ha lo keli wi rolu phelu.
+ha senalu phora thimu nela norui lokue liona nai thona shia mo sheloi kolame keli phelu. ha lo keli wi rolu phelu.
 
 mua nosa lo sila panoru terura lo newu porua phisoe howela. pheo muila to ru pukeri soli keiro shua. soli keiro mua kuewa nosa nai.
 
 theali lo keli nela lo norae.
 
-shaemu selu sena shela.
+shaemu selu senami shela.
 
 ha miona nophi shela.
 
 lo whu nua phina panuri phisoe phoa norae lue lo phirae muila sila shua.
 
-lo whu lo whu se kupe ruka keli monaki phelu terura lo siloma phiro thirulo phelu.
+lo whu lo whu se kupe ruka keli monaki phelu terura lo siloma phirole thirulo phelu.
 
 lila lo miona mua lo silawo thalo mua ha wireo lo silawo se noporu nela lorima. lo shia litero thenoki.
 
 ha moenu lo whu lo miona lorima lokue weni. lila lo lokue sileta kenua ruweli lo miona roe lo phirae keli nela norae lo shia phisoe hinolu. lo miona wei lo phirae porua lo shia we hinolu. porua tha lo sila miso thenoki nela lo shia mua woeli henora liona tho nai.
 
-lila lo mia muila te ka sheru pukeri lo mia lue peloma ruela theali thimu to wepu. lo mia lo whu roe lo thesori somaki sano phue phoa keiro ki shonela. lo mia roe ha sano lo mia liona mo welao ka kelu. lo mia phea muila monaki nai. lo mia muila karami te phelu. lo mia lo theluo nai. lo mia lo whu thepalu temoe miona nai.
+lila lo mia muila te ka sheramu pukeri lo mia lue peloma ruela theali thimu to wepu. lo mia lo whu roe lo thesori somaki sano phue phoa keiro ki shonela. lo mia roe ha sano lo mia liona mo welao ka kelu. lo mia phea muila monaki nai. lo mia muila karami te phelu. lo mia lo theluo nai. lo mia lo whu thepalu temoe miona nai.
 
 ha moenu ha lo sherewa phelu.
 

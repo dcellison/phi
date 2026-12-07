@@ -1,28 +1,29 @@
 {
-  "word": "phiro",
+  "word": "phirole",
   "gloss": "elegant",
-  "ipa": "/ˈɸi.ro̞/",
+  "ipa": "/ɸi.ˈro̞.le̞/",
   "syllables": [
     "phi",
-    "ro"
+    "ro",
+    "le"
   ],
   "pos": "adjective",
   "search_terms": [
     "refined",
     "understated"
   ],
-  "description": "An arrangement is 'phiro' when careful proportion and economy make it feel refined. A garden path may earn the word because each turn seems considered, while a quiet piece of joinery may earn it by leaving no clumsy joint to catch the eye. 'mioru' (beautiful) gives the broader aesthetic judgement, while 'luwae' (graceful) follows movement and flowing form.",
-  "articulatory_notes": "Bring the lips close without sealing them and pass voiceless air through the gap for 'ph', then raise the tongue into high-front unrounded 'i'. Make a tap or short trill at the alveolar ridge for 'r' and finish with rounded true-mid back 'o'. Stress falls on 'phi'.",
-  "sound_symbolism": "The narrow, breathy opening gives way to one rounded syllable and stops cleanly. That compact contour recalls a form refined until nothing protrudes by accident.",
-  "usage_notes": "The adjective works for appearance and manner. A solution whose arrangement shows restraint may also be 'phiro'. 'mioru' covers beauty more broadly, and 'kiro' (precise) deals with exactness.",
+  "description": "An arrangement is 'phirole' when careful proportion and economy make it feel refined. A garden path may earn the word because each turn seems considered, while a quiet piece of joinery may earn it by leaving no clumsy joint to catch the eye. 'mioru' (beautiful) gives the broader aesthetic judgement, while 'luwae' (graceful) follows movement and flowing form.",
+  "articulatory_notes": "Bring the lips close without sealing them and pass voiceless air through the gap for 'ph', then raise the tongue into high-front unrounded 'i'. Make a tap or short trill at the alveolar ridge for 'r' and round into stressed true-mid back 'o'. The tongue tip returns to the ridge for lateral 'l', and the word ends on true-mid front 'e'.",
+  "sound_symbolism": "The narrow, breathy opening gives way to one rounded syllable, and the lateral lets it down onto a light front vowel. That smooth descent recalls a form refined until nothing protrudes by accident.",
+  "usage_notes": "The adjective works for appearance and manner. A solution whose arrangement shows restraint may also be 'phirole'. 'mioru' covers beauty more broadly, and 'kiro' (precise) deals with exactness.",
   "examples": [
     {
-      "phi": "thepalu phiro nai.",
+      "phi": "thepalu phirole nai.",
       "translation": "The garden is elegant."
     }
   ],
   "pillars": {
-    "art-nouveau-aesthetics": "Art Nouveau joinery and ornament often let one line answer another. 'phiro' fits the refinement of that relation, not ornament merely because it is elaborate."
+    "art-nouveau-aesthetics": "Art Nouveau joinery and ornament often let one line answer another. 'phirole' fits the refinement of that relation, not ornament merely because it is elaborate."
   },
   "semantic_domains": {
     "aesthetic": "refinement perceived in the proportion, economy, or manner of a form"

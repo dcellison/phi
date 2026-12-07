@@ -1559,7 +1559,7 @@
       "placement": "base expression",
       "summary": "The existing circle noun already describes a circular form through the ordinary noun-describes rule, and active text has used the expression naturally.",
       "expressions": [
-        "sorui kire"
+        "sorule kire"
       ],
       "batches": [
         "aesthetic-and-formal-qualities",
@@ -1878,10 +1878,10 @@
       "concept": "premise, proposition, assumption, and hypothesis",
       "status": "compositional",
       "placement": "base grammar with Philosophical Reasoning vocabulary",
-      "summary": "`sherewa` puts a proposition forward as a claim, `mothare` gives a proposition a starting role inside an argument, evidential `ho` marks assumption as a claimed source, and `hoshemi` names a proposed account under examination. The roles can overlap in one discussion without becoming synonyms.",
+      "summary": "`sherewa` puts a proposition forward as a claim, `mothime` gives a proposition a starting role inside an argument, evidential `ho` marks assumption as a claimed source, and `hoshemi` names a proposed account under examination. The roles can overlap in one discussion without becoming synonyms.",
       "expressions": [
         "sherewa",
-        "mothare",
+        "mothime",
         "ho",
         "hoshemi"
       ],
@@ -1894,10 +1894,10 @@
       "concept": "sound arguments, invalidity, fallacies, and ordinary proof",
       "status": "compositional",
       "placement": "base reasoning words with Philosophical Reasoning",
-      "summary": "A sound argument states a `kithela themore` and true premises. Negated validity reports invalidity, `kanelu` identifies an error in the reasoning, and `whekate` records a successful refutation. Exact named fallacies and formal proofs retain the source boundary in `CV-EPIST-02`.",
+      "summary": "A sound argument states a `kithela themone` and true premises. Negated validity reports invalidity, `kanelu` identifies an error in the reasoning, and `whekate` records a successful refutation. Exact named fallacies and formal proofs retain the source boundary in `CV-EPIST-02`.",
       "expressions": [
-        "kithela themore",
-        "shewo mothare",
+        "kithela themone",
+        "shewo mothime",
         "kithela ma",
         "kanelu",
         "whekate"
@@ -1911,10 +1911,10 @@
       "concept": "theory, explanatory framework, and model in ordinary discussion",
       "status": "compositional",
       "placement": "Philosophical Reasoning and Systems vocabulary",
-      "summary": "A speaker can present an organised explanation through `solae`, state its supporting `themore`, place its hypotheses under examination, and use `reteru` when a bounded representation of a system is intended. These relations are clearer than one root that copies every English use of theory or framework.",
+      "summary": "A speaker can present an organised explanation through `solae`, state its supporting `themone`, place its hypotheses under examination, and use `reteru` when a bounded representation of a system is intended. These relations are clearer than one root that copies every English use of theory or framework.",
       "expressions": [
         "solae",
-        "themore",
+        "themone",
         "hoshemi",
         "reteru",
         "terura"
@@ -2155,7 +2155,7 @@
       "placement": "base vision, claim, sign, future, and evidential vocabulary",
       "summary": "A vision can be reported as a vision, a prophecy as a future claim, and an omen as a sign under a stated interpretation. The evidential keeps the claimed route visible, while exact inherited categories remain source material.",
       "expressions": [
-        "lunai",
+        "lunale",
         "wireo sherewa",
         "kiroa",
         "ti"
@@ -3165,7 +3165,7 @@
       "expressions": [
         "mueri kerou",
         "shumeko muralo",
-        "thero muralo",
+        "therona muralo",
         "theru pelua",
         "welotu keluo"
       ],
@@ -3370,9 +3370,9 @@
       "concept": "a general vehicle or transport device",
       "status": "compositional",
       "placement": "base expression",
-      "summary": "`phaero keli` identifies an object by its transport function without claiming a particular power source, wheel arrangement, ownership relation, or service. Direct boat and wagon nouns remain available when their form is already known.",
+      "summary": "`phaneo keli` identifies an object by its transport function without claiming a particular power source, wheel arrangement, ownership relation, or service. Direct boat and wagon nouns remain available when their form is already known.",
       "expressions": [
-        "phaero keli"
+        "phaneo keli"
       ],
       "batches": [
         "tools-travel-and-practical-objects",
@@ -3463,8 +3463,8 @@
         "haluma kire",
         "haluma senalu",
         "haluma haoni welisha",
-        "haluma sena",
-        "thekiro sena",
+        "haluma senami",
+        "thekiro senami",
         "shemui"
       ],
       "batches": [
@@ -4217,7 +4217,7 @@
         "mirewu",
         "ruweli",
         "pharune",
-        "pharomu"
+        "sulema"
       ],
       "batches": [
         "commons-collective-governance-module-prose",
@@ -4264,7 +4264,7 @@
         "karami",
         "peshu",
         "pilora",
-        "pharomu",
+        "sulema",
         "kawhera",
         "whepelo",
         "lothoni"
@@ -4391,7 +4391,7 @@
         "riporu",
         "rilowa",
         "kelomi",
-        "naweri",
+        "rilano",
         "ritako",
         "rimawu",
         "pilora",
@@ -4699,7 +4699,7 @@
         "hinawu",
         "kanu",
         "lesawi",
-        "naweri"
+        "rilano"
       ],
       "batches": [
         "accessibility-participation-module-prose",
@@ -4881,7 +4881,7 @@
         "panoru",
         "theama",
         "lesawi",
-        "naweri",
+        "rilano",
         "thiru"
       ],
       "batches": [
@@ -4920,7 +4920,7 @@
       "summary": "Phi names exclusion, category-shaped harm, coercion, and retaliation, then states the complaint, appeal, review, or repair being sought. The account still says what happened and who bears responsibility for changing it.",
       "expressions": [
         "wheparu",
-        "pharomu",
+        "sulema",
         "kawhera",
         "whepelo",
         "whakeru",
@@ -5020,7 +5020,7 @@
         "noporu",
         "mesatu",
         "riporu",
-        "seru",
+        "seruni",
         "sholu",
         "whu"
       ],
@@ -5148,9 +5148,9 @@
         "riporu",
         "shorema",
         "molawi",
-        "pheloma",
+        "phelamo",
         "kelomi",
-        "naweri",
+        "rilano",
         "ritako",
         "rimawu"
       ],
@@ -5337,7 +5337,7 @@
       "summary": "'wethalu' (garment) named the thing and nothing put it on a body, so a coat over the arm and a coat on the shoulders were one description. The narrative diagnostic had to state a wet garment and a cold apprentice as two separate facts where the thought was one. Inchoative 'pa wenuha' and cessative 'te wenuha' supply dressing and undressing without further roots.",
       "expressions": [
         "wethalu",
-        "kolua",
+        "kolame",
         "phelu"
       ],
       "implementation": {
@@ -5538,7 +5538,7 @@
         "wero",
         "noemi",
         "letharo",
-        "seru"
+        "seruni"
       ],
       "implementation": {
         "words": [
@@ -5798,8 +5798,8 @@
       "placement": "base person, clothing, artifact, and relative-clause vocabulary",
       "summary": "A headed relative of the form 'whu X wenuha miona' names a person who wears X. The relation lasts only as long as the clause claims and needs no wearer or bearer root. In the Ring Verse refusal, a universal quantifier over people wearing different finger-rings identifies the affected group, while 'lo shia' retains it in later lines.",
       "expressions": [
-        "whu thumai sorui wenuha miona",
-        "theula whu phirae thumai sorui wenuha miona",
+        "whu thumai sorule wenuha miona",
+        "theula whu phirae thumai sorule wenuha miona",
         "lo shia"
       ],
       "batches": [
@@ -5903,7 +5903,7 @@
         "ma kaeli",
         "whuo kaeli",
         "ma rinu",
-        "naweri",
+        "rilano",
         "kophinu"
       ],
       "batches": [
@@ -6007,7 +6007,7 @@
       "placement": "base speech, blessing, appreciation, song, and ritual vocabulary beside exact source traditions",
       "summary": "A prayer can bless, ask, thank, grieve, attend, or address a sacred referent; praise can appreciate, honour, celebrate, or sing. Phi states the act and its addressee instead of giving unlike practices one universal religious label, while a source keeps the inherited category and formula exact.",
       "expressions": [
-        "thorai",
+        "thoreni",
         "woraka",
         "whaline",
         "keluro",
@@ -6299,11 +6299,11 @@
       "id": "CV-ORD-06",
       "concept": "promise",
       "status": "compositional",
-      "placement": "base `seru` and `korei`",
-      "summary": "`seru` (commit) is a self-binding undertaking to a stated course, which is a promise, and `korei` (fulfill) keeps it. The texts already render promise this way. The gap was a missing search term.",
+      "placement": "base `seruni` and `korei`",
+      "summary": "`seruni` (commit) is a self-binding undertaking to a stated course, which is a promise, and `korei` (fulfill) keeps it. The texts already render promise this way. The gap was a missing search term.",
       "expressions": [
-        "mia tha mia so shua tho seru",
-        "shia miso seru to korei"
+        "mia tha mia so shua tho seruni",
+        "shia miso seruni to korei"
       ],
       "batches": [
         "ordinary-words-first-set"
@@ -6329,11 +6329,11 @@
       "id": "CV-ORD-08",
       "concept": "suffer",
       "status": "compositional",
-      "placement": "base `kipona` with `phaelo`, and `pheru`",
-      "summary": "`kipona` is bodily or emotional pain and already renders suffering in the Heart Sutra. Feeling it is `kipona phaelo`, and remaining through it is `pheru`. The gap was a missing search term.",
+      "placement": "base `kipona` with `phaelo`, and `pheruli`",
+      "summary": "`kipona` is bodily or emotional pain and already renders suffering in the Heart Sutra. Feeling it is `kipona phaelo`, and remaining through it is `pheruli`. The gap was a missing search term.",
       "expressions": [
         "shia kipona phaelo",
-        "shia sui laeno thimu to pheru"
+        "shia sui laeno thimu to pheruli"
       ],
       "batches": [
         "ordinary-words-first-set"
@@ -6449,7 +6449,7 @@
       "concept": "avoid",
       "status": "implemented",
       "placement": "base activity vocabulary",
-      "summary": "`phesari` leaves a present danger, `naweri` answers an offer, and module `makelu` is a formal abstention; nothing said keeping clear of a thing or an outcome on purpose. Transitive `hanelo` takes what is avoided as its object, and an act refrained from stands there as an event noun.",
+      "summary": "`phesari` leaves a present danger, `rilano` answers an offer, and module `makelu` is a formal abstention; nothing said keeping clear of a thing or an outcome on purpose. Transitive `hanelo` takes what is avoided as its object, and an act refrained from stands there as an event noun.",
       "implementation": {
         "words": [
           "hanelo"
@@ -6639,11 +6639,11 @@
       "id": "CV-ORD-28",
       "concept": "survive",
       "status": "compositional",
-      "placement": "base `lima` with `manolu`, and `pheru`",
-      "summary": "Coming through alive is staying alive, `lima manolu`, and lasting through a hardship is `pheru`. The entry for `manolu` already lets a descriptor before it give the quality that continues.",
+      "placement": "base `lima` with `manolu`, and `pheruli`",
+      "summary": "Coming through alive is staying alive, `lima manolu`, and lasting through a hardship is `pheruli`. The entry for `manolu` already lets a descriptor before it give the quality that continues.",
       "expressions": [
         "theula miona to lima manolu",
-        "mia shero pheru"
+        "mia shero pheruli"
       ],
       "batches": [
         "ordinary-words-second-set"
@@ -7098,11 +7098,11 @@
       "id": "CV-ORD-56",
       "concept": "shine",
       "status": "compositional",
-      "placement": "registered compound `keru loa`",
-      "summary": "To shine is to give brightness, a registered compound that four text lines use. Readers took `sileta keru loa` as the sun shines at 93 percent. Shine becomes a search term on `keru`.",
+      "placement": "registered compound `kerui loa`",
+      "summary": "To shine is to give brightness, a registered compound that four text lines use. Readers took `sileta kerui loa` as the sun shines at 93 percent. Shine becomes a search term on `kerui`.",
       "expressions": [
-        "keru loa",
-        "sileta keru loa"
+        "kerui loa",
+        "sileta kerui loa"
       ],
       "batches": [
         "ordinary-words-fifth-set"
@@ -7247,11 +7247,11 @@
       "id": "CV-ORD-65",
       "concept": "vegetable",
       "status": "compositional",
-      "placement": "registered compound `nuora phireo`",
-      "summary": "A vegetable is a plant grown to be eaten. Readers took `nuora phireo` (food plant) as vegetables at 85 percent, with crops in general as the other reading. The kitchen's line between vegetable, fruit, and grain is left to the cook; the deferred `CV-PLANT-03` keeps the finer food categories.",
+      "placement": "registered compound `nuore phireo`",
+      "summary": "A vegetable is a plant grown to be eaten. Readers took `nuore phireo` (food plant) as vegetables at 85 percent, with crops in general as the other reading. The kitchen's line between vegetable, fruit, and grain is left to the cook; the deferred `CV-PLANT-03` keeps the finer food categories.",
       "expressions": [
-        "nuora phireo",
-        "lo mia mua thepalu ku nuora phireo sorila"
+        "nuore phireo",
+        "lo mia mua thepalu ku nuore phireo sorila"
       ],
       "batches": [
         "ordinary-words-sixth-set"
@@ -7290,7 +7290,7 @@
       "concept": "turtle and lizard",
       "status": "compositional",
       "placement": "base `keshoa` with a description",
-      "summary": "By the species test neither earns a root: no text turns on one and neither belongs to the daily round. Readers took `kethua rokai keshoa` (hard-back reptile) as a turtle at 85 percent and `thiku keshoa` (small reptile) as a lizard at 75 and 78. Both descriptions rest on `keshoa` (reptile), which was a word of the ecological module; by the maintainer's instruction of 2026-12-07 it returns to base vocabulary, so that a speaker with only base words can say them. `moreke` (mammal) and `teluno` (amphibian) stay in the module.",
+      "summary": "By the species test neither earns a root: no text turns on one and neither belongs to the daily round. Readers took `kethua rokai keshoa` (hard-back reptile) as a turtle at 85 percent and `thiku keshoa` (small reptile) as a lizard at 75 and 78. Both descriptions rest on `keshoa` (reptile), which was a word of the ecological module; by the maintainer's instruction of 2026-12-07 it returns to base vocabulary, so that a speaker with only base words can say them. `moreke` (mammal) and `telame` (amphibian) stay in the module.",
       "expressions": [
         "kethua rokai keshoa",
         "thiku keshoa"
@@ -7303,11 +7303,11 @@
       "id": "CV-ORD-69",
       "concept": "spice",
       "status": "compositional",
-      "placement": "base `heru`",
-      "summary": "`heru` is a plant or plant part used for flavour, scent, or a familiar remedy, which takes in dried seed, bark, and root as well as leaf. Readers took `sheloi heru` in food as many herbs, with heavily seasoned as the other reading. Spice becomes a search term.",
+      "placement": "base `heruna`",
+      "summary": "`heruna` is a plant or plant part used for flavour, scent, or a familiar remedy, which takes in dried seed, bark, and root as well as leaf. Readers took `sheloi heruna` in food as many herbs, with heavily seasoned as the other reading. Spice becomes a search term.",
       "expressions": [
-        "heru",
-        "ha nuora sheloi heru phelu"
+        "heruna",
+        "ha nuore sheloi heruna phelu"
       ],
       "batches": [
         "ordinary-words-sixth-set"
@@ -7354,7 +7354,7 @@
       "concept": "photograph",
       "status": "implemented",
       "placement": "base verb whose event noun is the picture",
-      "summary": "Readers took `keru kire` (bright drawing) as a photograph at 62 and 55, and `nila sirami` (sight record) at 75 and 75. Canon's *A work is its making* makes a work the event noun of its verb, so by the maintainer's ruling of 2026-12-07 `kimopa` is a transitive verb, to take an image of something by its light with a device, and the photograph is its event noun.",
+      "summary": "Readers took `kerui kire` (bright drawing) as a photograph at 62 and 55, and `nila sirami` (sight record) at 75 and 75. Canon's *A work is its making* makes a work the event noun of its verb, so by the maintainer's ruling of 2026-12-07 `kimopa` is a transitive verb, to take an image of something by its light with a device, and the photograph is its event noun.",
       "implementation": {
         "words": [
           "kimopa"
@@ -7460,11 +7460,11 @@
       "id": "CV-ORD-79",
       "concept": "battery",
       "status": "compositional",
-      "placement": "registered compound `thewaki molu`, with `thewaki` moved to base",
-      "summary": "Readers took `thewaki molu` (electricity container) as a battery at 88 and 88 percent, `kenua phelure keli` (energy-storing device) at 90 and 85, and `kenua molu` (energy container) at 82 with a fuel tank beside it. The shortest of the three leaned on `thewaki` (electricity), a root of four modules, so the set first registered the long phrase. On 2026-12-07 the maintainer moved `thewaki` to base vocabulary, and `thewaki molu` replaced it. Two confirmation readers then read it as a battery in four passages at 90 to 95 percent.",
+      "placement": "registered compound `thewaki molune`, with `thewaki` moved to base",
+      "summary": "Readers took `thewaki molune` (electricity container) as a battery at 88 and 88 percent, `kenua phelure keli` (energy-storing device) at 90 and 85, and `kenua molune` (energy container) at 82 with a fuel tank beside it. The shortest of the three leaned on `thewaki` (electricity), a root of four modules, so the set first registered the long phrase. On 2026-12-07 the maintainer moved `thewaki` to base vocabulary, and `thewaki molune` replaced it. Two confirmation readers then read it as a battery in four passages at 90 to 95 percent.",
       "expressions": [
-        "thewaki molu",
-        "ha thewaki molu whemoa nai"
+        "thewaki molune",
+        "ha thewaki molune whemoa nai"
       ],
       "batches": [
         "ordinary-words-seventh-set"

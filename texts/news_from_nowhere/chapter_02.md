@@ -19,7 +19,7 @@ mia tha mia roe lo paloi lo nuwera wethamo to ki pesa tho to nila.
 (I saw that I had pushed the bed's blankets off with my feet.)
 morris: "and found that I had kicked my bedclothes off;"
 
-tholupi sukaro to nai. sileta keru to keru loa. thelao ha mu wakomi to nai.
+tholupi sukaro to nai. sileta kerui to kerui loa. thelao ha mu wakomi to nai.
 room hot PST be. sun bright PST bright give. CONS PROX zero surprise PST be.
 (The room was hot, and the sun shone brightly. This was no surprise.)
 morris: "and no wonder, for it was hot and the sun shining brightly."
@@ -88,17 +88,17 @@ SIMUL 1SG LOC past night PST INCH sleep winter PST be.
 (When I went to sleep last night, it was winter.)
 morris: "for it was winter when I went to bed the last night,"
 
-whu sio luphore whano lo shiro wei mia ha to ka nila. whekai nosa keloi nai. mioru keru kelua to nai. kelua lue keloi thorui to ke nai.
+whu sio luphore whano lo shiro wei mia ha to ka nila. whekai nosa keloi nai. mioru kerui kelua to nai. kelua lue keloi thorui to ke nai.
 REL BESIDE river stand PL tree DAT 1SG PROX PST CAUS see. CONTR now summer be. beautiful bright morning PST be. morning ABL summer beginning PST INFER be.
 (The trees beside the river showed me this. But now it was summer. It was a beautiful, bright morning, apparently at the beginning of summer.)
 morris: "and now, by witness of the river-side trees, it was summer, a beautiful bright morning seemingly of early June."
 
-whekai luphore to manolu. luphore phou sileta to keru tiripe. lunisa pai pheno to nai.
+whekai luphore to manolu. luphore phou sileta to kerui tiripe. lunisa pai pheno to nai.
 CONTR river PST stay. river BELOW sun PST bright quiver. tide NEAR full PST be.
 (But the river remained. It quivered brightly beneath the sun, and the tide was nearly full.)
 morris: "However, there was still the Thames sparkling under the sun, and near high water,"
 
-mia mua luera shero tha luphore phou lunei keru tiripe tho to ki hi nila.
+mia mua luera shero tha luphore phou lunei kerui tiripe tho to ki hi nila.
 1SG LOC past night DECL.COMP river BELOW moon bright quiver DECL.COMP.CLOSE PST PFV DIR see.
 (Last night I had seen, with my own eyes, the river quivering brightly under the moon.)
 morris: "as last night I had seen it gleaming under the moon."
@@ -139,7 +139,7 @@ mia tha mia we ha phoa tho to remo.
 (I thought that I would do the same.)
 morris: "I thought I would do no less."
 
-mia wei miso sha kelua ru thorui ke nai. whekai mia mua mia thueli lokue whu mia kolua miona so ho hekawi. sho to haolu.
+mia wei miso sha kelua ru thorui ke nai. whekai mia mua mia thueli lokue whu mia kolame miona so ho hekawi. sho to haolu.
 1SG DAT REFL QUOT.COMP morning INTS beginning INFER be. CONTR 1SG LOC 1SG intend place REL 1SG carry person FUT ASSUM find. QUOT.COMP.CLOSE PST speak.
 (I said to myself, "It seems very early, but I assume I shall find someone to carry me at the place I intend to reach.")
 morris: "It seems very early, quoth I to myself, but I daresay I shall find someone at Biffin's to take me."
@@ -307,7 +307,7 @@ CONTR POST 2SG PST journey 2SG LOC PROX morning DECL.COMP water cold be DECL.COM
 (But after your journey, you may feel this morning that the water is cold.)
 morris: "but perhaps you find the water cold this morning, after your journey."
 
-wa mia nosa kau kerime thia kolua sola phoe thia kelua nurome nuola thia wea luphore lumae wepu rinu.
+wa mia nosa kau kerime thia kolame sola phoe thia kelua nurome nuola thia wea luphore lumae wepu rinu.
 Q 1SG now ALL shore 2SG carry DISJ ANT 2SG morning meal eat 2SG TOWARD river end go want.
 (Shall I carry you to the shore now, or do you want to go toward the end of the river before you eat breakfast?)
 morris: "Shall I put you ashore at once, or would you like to go down to Putney before breakfast?\""
@@ -403,7 +403,7 @@ mia tha tiwa tapu teshilo nai tho to morae. teshilo lo selu kire to phelu. teshi
 (I noticed the belt's steel clasp. It held flowing shapes, beautifully cut.)
 morris: "and I noticed that its clasp was of damascened steel beautifully wrought."
 
-shia phea whu mua raelu punoa noa nai ru kema nela phiro limu miona to ke nai. shia wei siora luphonu riola to ke phoa.
+shia phea whu mua raelu punoa noa nai ru kema nela phirole limu miona to ke nai. shia wei siora luphonu riola to ke phoa.
 3SG AS REL LOC tall society position be INTS strong COORD elegant young person PST INFER be. 3SG DAT joy boat labor PST INFER do.
 (They seemed to be a very strong, elegant young person of high social position. It seemed that they did boat work for joy.)
 morris: "In short, he seemed to be like some specially manly and refined young gentleman, playing waterman for a spree,"
@@ -560,7 +560,7 @@ bridge SUFF tall PST be. PL boat BELOW bridge PST POT smooth go.
 (The bridge was high enough for boats to pass smoothly beneath it.)
 morris: "high enough also to let ordinary river traffic through easily."
 
-leo repha moru sheloi kuewa wiero thiku womu to whano.
+leo repha moru sheloi kuewa wiame thiku womu to whano.
 ABOVE bridge wall MANY strange imaginative small home PST stand.
 (Many strange, fanciful little buildings stood on the wall above the bridge.)
 morris: "Over the parapet showed quaint and fanciful little buildings,"
@@ -609,7 +609,7 @@ PL TOWARD river beginning bridge THAN PROX bridge CMPR small be. PROX size diffe
 (The upstream bridges are much smaller than this one, but they could be no more graceful than this bridge.)
 morris: "Even the up-stream bridges, which are so much smaller, are scarcely daintier,"
 
-lo wea luphore lumae repha sheo ha repha mo thunoa nela phiro po ma nai.
+lo wea luphore lumae repha sheo ha repha mo thunoa nela phirole po ma nai.
 PL TOWARD river end bridge THAN PROX bridge CMPR dignified COORD elegant POT NEG be.
 (The downstream bridges could be no more dignified or elegant than this one.)
 morris: "and the down-stream ones are scarcely more dignified and stately.\""
@@ -740,7 +740,7 @@ CONS PURP PL person 1SG think tie NEG see 1SG PST speak.
 (So that the others would not see my tangled thoughts, I spoke:)
 morris: "so to hide my confusion I said,"
 
-pi no mia nosa kau kerime kolua. mia kelua nurome rinu.
+pi no mia nosa kau kerime kolame. mia kelua nurome rinu.
 POL IMP 1SG now ALL shore carry. 1SG morning meal want.
 ("Please take me ashore now: I want to get my breakfast.")
 morris: "\"Please take me ashore now: I want to get my breakfast.\""
@@ -771,7 +771,7 @@ shia to hasi. ha mia to ma wakomi.
 (They waited. This did not surprise me.)
 morris: "and of course I was not surprised to see him wait,"
 
-mia tha shia whu pheo wei punoa miona pheloma na kamo thena hasi tho to ho remo.
+mia tha shia whu pheo wei punoa miona phelamo na kamo thena hasi tho to ho remo.
 1SG DECL.COMP 3SG REL POST DAT society person serve NEC arrive thing wait DECL.COMP.CLOSE PST ASSUM think.
 (I assumed that they were waiting for whatever must follow service to another member of society.)
 morris: "as if for the inevitable after-piece that follows the doing of a service to a fellow-citizen."
@@ -861,7 +861,7 @@ mia tha mia thia remo sano tho remo.
 ("I think I know what you mean.")
 morris: "\"I think I know what you mean."
 
-thia tha mia thia to pheloma tho remo. thelao thia tha thia wei mia thena na loa tho phaelo.
+thia tha mia thia to phelamo tho remo. thelao thia tha thia wei mia thena na loa tho phaelo.
 2SG DECL.COMP 1SG 2SG PST serve DECL.COMP.CLOSE think. CONS 2SG DECL.COMP 2SG DAT 1SG thing NEC give DECL.COMP.CLOSE feel.
 (You think that I have served you, so you feel that you must give me something.)
 morris: "You think that I have done you a service; so you feel yourself bound to give me something"
@@ -881,7 +881,7 @@ POL PROX custom DAT PL 1SG hard COORD AS tie path custom INFER be. PL 1SG INT.CO
 (Please understand that this custom seems difficult to us, like a tangled path. We do not know how to follow it.)
 morris: "but pardon me for saying, that it seems to us a troublesome and roundabout custom; and we don't know how to manage it."
 
-mia thue phialu miona kolua. mia roa phialu lo miona we kolua. ha mia riola nai. mia wei theula miona ha ro phoa.
+mia thue phialu miona kolame. mia roa phialu lo miona we kolame. ha mia riola nai. mia wei theula miona ha ro phoa.
 1SG THROUGH water person carry. 1SG AROUND water PL person ALSO carry. PROX 1SG labor be. 1SG DAT UNIV person PROX HAB do.
 (I carry people across the water. I also carry people around the water. This is my work. I regularly do this for everyone.)
 morris: "And you see this ferrying and giving people casts about the water is my _business_, which I would do for anybody;"
@@ -956,7 +956,7 @@ BESIDE boat wall PL small large cat COORD PL flower shape stand. UNIV PST PASS c
 (Small great-cats and flower shapes stood beside the boat's wall. They were all carefully cut.)
 morris: "and little leopards and fleurs-de-lys all along the gunwale, so delicately worked."
 
-shia sha thia nila. sho roe la thoru seniku to haolu.
+shia sha thia nila. sho roe la thoruna seniku to haolu.
 3SG QUOT.COMP 2SG see. QUOT.COMP.CLOSE INS ATTEN proud smile PST speak.
 (They said with a slightly proud smile, "You see.")
 morris: "You see,\" he said, with something of a smirk,"
@@ -967,7 +967,7 @@ INS gold COORD PL thin metal labor DAT 1SG joyful be. PROX close 1SG young make 
 morris: "\"I am fond of working in gold and fine metals; this buckle here is an early piece of mine.\""
 ```
 
-**Notes:** `wia`, how many, leaves its object unstated, so Dick answers with the quantity he can see: the tide. Both speakers call the boat work `pheloma`, service, rather than reducing it to `naphe`, a particular act of help. The narrator's second attempt is `wei thia hina na loa`, what must I give you. Obligation falls on the giving because payment has no Phi root. Coins remain small metal things and the museum a remembering-house. The rulers stay in Morris's lines; Phi describes a recent age, a person in a ship, little great-cats, and flower-shapes. Dick has heard of payment, but his joke about storing friendship-remembrances leaves the awkwardness unresolved. When the narrator considers hiring him, the Phi makes the proposed exchange explicit: if Dick accepts the metal pieces, he might accept the narrator's request for guidance. Dick calls the custom `kethua`, difficult, and likens its roundabout course to a tied path. The narrator's psychiatric judgement remains his own inference, the clasp is an early `pilewa`, a thing of its maker's making, and the silver's air-change and black-stove color now appear in the Phi rather than lingering only in the source line.
+**Notes:** `wia`, how many, leaves its object unstated, so Dick answers with the quantity he can see: the tide. Both speakers call the boat work `phelamo`, service, rather than reducing it to `naphe`, a particular act of help. The narrator's second attempt is `wei thia hina na loa`, what must I give you. Obligation falls on the giving because payment has no Phi root. Coins remain small metal things and the museum a remembering-house. The rulers stay in Morris's lines; Phi describes a recent age, a person in a ship, little great-cats, and flower-shapes. Dick has heard of payment, but his joke about storing friendship-remembrances leaves the awkwardness unresolved. When the narrator considers hiring him, the Phi makes the proposed exchange explicit: if Dick accepts the metal pieces, he might accept the narrator's request for guidance. Dick calls the custom `kethua`, difficult, and likens its roundabout course to a tied path. The narrator's psychiatric judgement remains his own inference, the clasp is an early `pilewa`, a thing of its maker's making, and the silver's air-change and black-stove color now appear in the Phi rather than lingering only in the source line.
 
 ## kulo — The guide
 
@@ -1067,7 +1067,7 @@ POST short moment 3SG ALSO PST speak.
 (A moment later, they added:)
 morris: "He added presently:"
 
-shewo nai. mia tha mia wei whelina sholei wea luphore thorui kau soli phirae melu wepu tho to ki seru.
+shewo nai. mia tha mia wei whelina sholei wea luphore thorui kau soli phirae melu wepu tho to ki seruni.
 true be. 1SG DECL.COMP 1SG DAT grass gather TOWARD river beginning ALL SOME different friend go DECL.COMP.CLOSE PST PFV commit.
 ("It is true that I have promised to go upstream to some other friends for the hay harvest.)
 morris: "\"It is true that I have promised to go up-stream to some special friends of mine, for the hay-harvest;"
@@ -1148,7 +1148,7 @@ BECAUSE two REL mistaken think hold person FRONT clear think person AS PROX NONE
 (For two people who held mistaken thoughts would never act like this before a clear-minded person.)
 morris: "for no two madmen ever behaved as they did before a sane man."
 
-shia wethalu kire phea rewa miona wethalu kire to nai. whekai wethalu mo keru welisha to nai.
+shia wethalu kire phea rewa miona wethalu kire to nai. whekai wethalu mo kerui welisha to nai.
 3SG garment shape AS oar person garment shape PST be. CONTR garment CMPR bright color PST be.
 (Their clothing had the same shape as the rower's, but it was brighter.)
 morris: "His dress also was of the same cut as the first man's, though somewhat gayer,"
@@ -1223,7 +1223,7 @@ VOC neighbor. 2SG COORD friend NAME kulo luck hold. PL 2SG LOC PROX day good tim
 ("Neighbour, you and my friend Guide are fortunate. You will both have a good time today, and so will I.")
 morris: "\"Neighbour, both you and friend Dick are lucky, and will have a good time to-day, as indeed I shall too."
 
-no lo thia nosa nua mia muo womu wepu. no soli nuora pilu. teo. lo thia mua siora nurome po sahu.
+no lo thia nosa nua mia muo womu wepu. no soli nuore pilu. teo. lo thia mua siora nurome po sahu.
 IMP PL 2SG now COM 1SG INTO home go. IMP SOME food take. watch out. PL 2SG LOC joy meal POT forget.
 (Come into the house with me now, both of you, and take some food. Take care, or you may forget the meal while you are enjoying yourselves.)
 morris: "But you had better both come in with me at once and get something to eat, lest you should forget your dinner in your amusement."

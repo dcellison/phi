@@ -31,10 +31,10 @@ The profile uses these ordinary Phi resources without moving them into the modul
 | Dwelling and company | `womu` home, `menui` dwell, `manolu` stay, `shuroa` shelter, `lumani` family, `melu` friend, `phemi` guest, `phemila` host, `phewani` neighbor | Speakers can describe a place of belonging and the people who live, stay, or arrive there before choosing the narrower household word. |
 | Interior and furniture | `nuroa` kitchen, `nuwera` bed, `wonepa` table, `meipa` seat, `ponu` door, `wira` window, `moru` wall, `tomae` floor, `toru` roof, `tholu` space | The main parts and furnishings of a dwelling already have direct words. |
 | Size, weight, shape, and fit | `ponalu` size, `waleru` length, `hirawo` distance, `raeli` height, `lonai` width, `nusho` depth, `pamolu` weight, `tekari` straight, `masue` measure | A box can be compared with its shelf, two baskets by weight, cloth with the place it must cover, and furniture with the passage to its room before any exact source value is needed. A cord or edge can be called straight without confusing shape with a direct route. |
-| Food and vessels | `nuora` food, `napa` bread, `sulopa` soup, `phialu` water, `nuola` eat, `milau` drink, `pharelo` cook, `noru` bowl, `soeli` cup, `palu` plate, `tomi` pot, `lopha` vessel, `molu` container, `wiru` basket | General eating, cooking, and holding remain core; the module adds recurring forms and preparation distinctions around them. |
+| Food and vessels | `nuore` food, `napa` bread, `sulopa` soup, `phialu` water, `nuola` eat, `milau` drink, `pharelo` cook, `norola` bowl, `soeli` cup, `palu` plate, `tomi` pot, `lopha` vessel, `molune` container, `wiru` basket | General eating, cooking, and holding remain core; the module adds recurring forms and preparation distinctions around them. |
 | Cloth, rest, and temperature | `wetha` cloth, `liru` fabric, `wethalu` garment, `wosanu` absorb, `nulae` sleep, `therilu` rest, `sukaro` hot, `sulae` warm, `wuloe` soft, `kurathi` dry, `wirua` wet | Cloth can take in water without making absorption a household-only action, and bodily conditions remain available beyond domestic use. |
 | Upkeep and repair | `sawa` wash, `hewe` wipe, `hiso` clean, `shumeko` sticky, `selawi` slippery, `muhena` dust, `phuri` brush, `pukeri` damage, `rohemi` wear down, `shiroka` repair, `talome` restore, `tenoa` tool, `thinu` put, `phelu` hold | The core can identify sticky residue or a slippery surface, distinguish damage from gradual wear, and describe the work that follows. |
-| Choice and relations | `mirewu` private, `kanu` choose, `lesawi` consent, `nawo` agree, `naweri` refuse, `theama` care, `phowe` share, `nuawe` together | Privacy, consent, refusal, care, and sharing remain independent of family, ownership, and domestic role. |
+| Choice and relations | `mirewu` private, `kanu` choose, `lesawi` consent, `nawo` agree, `rilano` refuse, `theama` care, `phowe` share, `nuawe` together | Privacy, consent, refusal, care, and sharing remain independent of family, ownership, and domestic role. |
 | Plans and open matters | `winora` plan, `hasoru` pending, `sirami` record | A household can organize an intended action, leave a request unresolved, or keep a durable account without treating daily life as specialist work or governance. |
 | Materials and conditions | `muralo` material, `patoku` solid, `larewu` liquid, `heshowa` gas, `panuri` resource, `howenu` weather, `phelure` store | A medicine instruction or fuel notice can classify material before ecological or systems analysis begins. |
 | Pressure and reprisal | `kawhera` coerce, `whepelo` retaliate | Harmful pressure and reprisal can be named inside intimate or domestic relations without requiring an institution as the setting. |
@@ -82,7 +82,7 @@ Three source-led words now join the household path. `shireku` sifts loose materi
 | Concept | Phi strategy | Reason to keep the parts visible |
 |---|---|---|
 | Chair, stool, bench, or sitting cushion | Use `meipa` seat with material, height, back, or shape where useful | The existing root already covers whatever is made for sitting. |
-| General container | Use `molu` container | A dedicated form matters only when a bag, box, bottle, jar, bucket, or another named vessel is intended. |
+| General container | Use `molune` container | A dedicated form matters only when a bag, box, bottle, jar, bucket, or another named vessel is intended. |
 | Basket | Use `wiru` basket | Its woven, self-supporting construction already has a direct core word. |
 | Cupboard, pantry, or closet | Use `tholupi`, `phelasi`, `molupa`, and `tapu` around the actual arrangement | Rooms, shelves, boxes, and closures combine differently across dwellings. |
 | Morning or evening meal | Use `nurome` with `kelua` morning, `howai` evening, or another time phrase | The meal remains available without imposing a universal daily schedule. |
@@ -91,10 +91,10 @@ Three source-led words now join the household path. `shireku` sifts loose materi
 | Household chore | Use Work `riporu` task with the concrete action | Assignment, acceptance, workload, and drudgery stay separate from the cleaning or cooking itself. |
 | Frying, roasting, steaming, or another cooking method | Use `pharelo` with a Phi description or preserve the exact source method | Heat source, vessel, liquid, and movement may matter more than an approximate inherited label. |
 | Food preservation and cold storage | Use `phelure`, `nelore`, dryness, temperature, salt, closure, and condition around the food | A jar, cellar, drying rack, cold store, or refrigerator can share the relation without becoming the universal device. |
-| Bathing place or washing fixture | Use `sawa`, `tholupi`, `noru`, `molu`, and source information where needed | Action, room, basin, water path, and exact fixture remain separately describable. |
+| Bathing place or washing fixture | Use `sawa`, `tholupi`, `norola`, `molune`, and source information where needed | Action, room, basin, water path, and exact fixture remain separately describable. |
 | Household utilities and service accounts | Use Systems words for water, heat, electricity, supply, faults, and outages while retaining exact records | Provider names, accounts, meter readings, equipment identities, and repair instructions remain usable in their source form. |
 | Rent, tenancy, lease, or exact address | Use Commons relations and preserve the source document or address | Legal force, exact terms, and place identity belong to the source artifact. |
-| Rice, tea, nuts, and other culturally situated staples | Use `nuora` food with the source name until a dedicated Phi word is wanted | A familiar food may be coined later without pretending one household's staple is universal. |
+| Rice, tea, nuts, and other culturally situated staples | Use `nuore` food with the source name until a dedicated Phi word is wanted | A familiar food may be coined later without pretending one household's staple is universal. |
 
 ## Before-state scenario: The old table
 
@@ -109,11 +109,11 @@ B: lo mia ha wonepa shiroka.
 PL 1SG PROX table repair.
 (We repair this table.)
 
-A: nuora nia wonepa nai.
+A: nuore nia wonepa nai.
 food ON table be.
 (Food is on the table.)
 
-B: lo mia nuora nuola.
+B: lo mia nuore nuola.
 PL 1SG food eat.
 (We eat food.)
 

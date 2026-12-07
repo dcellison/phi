@@ -1,11 +1,11 @@
 {
-  "word": "lunai",
+  "word": "lunale",
   "gloss": "vision",
-  "ipa": "/lu.ˈn̪ä.i/",
+  "ipa": "/lu.ˈn̪ä.le̞/",
   "syllables": [
     "lu",
     "na",
-    "i"
+    "le"
   ],
   "pos": "noun",
   "search_terms": [
@@ -13,18 +13,18 @@
     "artistic vision",
     "imagined possibility"
   ],
-  "description": "Before anything is built, an artist or community may hold a coherent image of what could exist. That guiding possibility is a 'lunai' (vision). 'weni' (imagine) forms what is not present, while 'whemura' (dream) includes sleep experience and waking possibility held as a dream.",
-  "articulatory_notes": "Touch the tongue tip to the alveolar ridge for voiced 'l' and round the lips into high-back 'u'. Place the tongue tip at the upper teeth for dental 'n', then open into stressed central 'a'. Raise the tongue into a separate high-front 'i' across the 'a.i' hiatus.",
-  "usage_notes": "Possible futures, works, places, and social arrangements can be placed ahead of 'lunai'. Ordinary eyesight uses 'nila' (see); a claimed revelatory vision is accompanied by its evidential basis and exact source term. A vision can guide work without yet being a plan.",
+  "description": "Before anything is built, an artist or community may hold a coherent image of what could exist. That guiding possibility is a 'lunale' (vision). 'weni' (imagine) forms what is not present, while 'whemura' (dream) includes sleep experience and waking possibility held as a dream.",
+  "articulatory_notes": "Touch the tongue tip to the alveolar ridge for voiced 'l' and round the lips into high-back 'u'. Place the tongue tip at the upper teeth for dental 'n', then open into stressed central 'a'. Return the tongue tip to the ridge for a second 'l' and finish on mid-front 'e'.",
+  "usage_notes": "Possible futures, works, places, and social arrangements can be placed ahead of 'lunale'. Ordinary eyesight uses 'nila' (see); a claimed revelatory vision is accompanied by its evidential basis and exact source term. A vision can guide work without yet being a plan.",
   "examples": [
     {
-      "phi": "mia wireo lunai phelu.",
+      "phi": "mia wireo lunale phelu.",
       "translation": "I have a vision of the future."
     }
   ],
   "pillars": {
     "solarpunk-values": "A shared vision makes a possible future available for discussion before a plan fixes the route. People can ask whose flourishing it includes and what present work it invites.",
-    "art-nouveau-aesthetics": "Artistic vision can hold a room, book, garden, or vessel in the mind before material gives it form. 'lunai' keeps that imagined coherence distinct from the craft that later realises it."
+    "art-nouveau-aesthetics": "Artistic vision can hold a room, book, garden, or vessel in the mind before material gives it form. 'lunale' keeps that imagined coherence distinct from the craft that later realises it."
   },
   "semantic_domains": {
     "cognition": "a coherent imagined possibility held as a guide",

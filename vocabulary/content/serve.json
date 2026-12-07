@@ -1,11 +1,11 @@
 {
-  "word": "pheloma",
+  "word": "phelamo",
   "gloss": "serve",
-  "ipa": "/ɸe̞.ˈlo̞.mä/",
+  "ipa": "/ɸe̞.ˈlä.mo̞/",
   "syllables": [
     "phe",
-    "lo",
-    "ma"
+    "la",
+    "mo"
   ],
   "pos": "verb",
   "valency": "transitive",
@@ -13,12 +13,12 @@
     "provide service",
     "work for"
   ],
-  "description": "A keeper opens the tool library each morning so neighbours can use it. 'pheloma' is doing work for the use or benefit of a person, group, purpose, or continuing activity. Service may be freely chosen or imposed; the verb reports who the work is for rather than judging the arrangement.",
-  "articulatory_notes": "Bring the lips close without sealing them and pass unvoiced air through the gap for 'ph', then spread them for middle-height front 'e'. Touch the tongue tip to the alveolar ridge for voiced 'l', let air pass along its sides, and round the lips for stressed middle-height back 'o'. Close the lips for voiced 'm', keep the airflow nasal, and finish with open central unrounded 'a'. Keep the initial airflow continuous: a full lip closure would produce the 'p' heard in 'peloma' (harmful).",
+  "description": "A keeper opens the tool library each morning so neighbours can use it. 'phelamo' is doing work for the use or benefit of a person, group, purpose, or continuing activity. Service may be freely chosen or imposed; the verb reports who the work is for rather than judging the arrangement.",
+  "articulatory_notes": "Bring the lips close without sealing them and pass unvoiced air through the gap for 'ph', then spread them for middle-height front 'e'. Touch the tongue tip to the alveolar ridge for voiced 'l', let air pass along its sides, and open into stressed central unrounded 'a'. Close the lips for voiced 'm', keep the airflow nasal, and finish with middle-height back rounded 'o'.",
   "usage_notes": "Whatever the work serves is the direct object. The event-noun rule supplies service. 'naphe' (help) assists a particular activity, while 'shorema' (contribute) adds something to shared work. A clause with 'phelona' (require) states that the service was required; 'kawhera' (coerce) names constrained choice.",
   "examples": [
     {
-      "phi": "mia sila pheloma.",
+      "phi": "mia sila phelamo.",
       "translation": "I serve the community."
     }
   ],

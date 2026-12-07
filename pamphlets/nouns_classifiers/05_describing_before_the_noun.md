@@ -41,4 +41,4 @@ The adjective walked into the object position and became the thing loved. One le
 3. Many good friends.
 4. Say that you love fairness.
 
-Answers: 1 `welao nuora.` 2 `serao mioru shelu`; the age frames the beauty, an old thing that is beautiful, and reversing the order would frame the age instead. 3 `sheloi welao melu`, the quantity claim first, then the description, then the noun. 4 `mia thua lothea.` The adjective stands in the object position and means the quality entire.
+Answers: 1 `welao nuore.` 2 `serao mioru shelu`; the age frames the beauty, an old thing that is beautiful, and reversing the order would frame the age instead. 3 `sheloi welao melu`, the quantity claim first, then the description, then the noun. 4 `mia thua lothea.` The adjective stands in the object position and means the quality entire.

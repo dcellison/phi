@@ -16,8 +16,8 @@ The module does not replace what Phi already says about making and mending. It a
 | Repair and continuity | `shiroka` repair, `whori` mend, `talome` restore, `thiranu` maintain, `thenoki` sustain, `whoa` whole, `pukate` break, `helui` change |
 | Tools and materials | `tenoa` tool, `keli` device, `toka` hammer, `katiru` knife, `tisu` needle, `rolu` wheel, `wolea` wood, `kerou` stone, `mueri` clay, `keluo` metal |
 | Learning and knowledge | `norae` method, `thole` practice, `thumela` teach, `shonela` learn, `thunai` student, `solae` explain, `somela` observe, `shelomu` understand, `sano` know |
-| Choice and responsibility | `lesawi` consent, `kanu` choose, `nawo` agree, `naweri` refuse, `kelomi` accept, `thekao` acknowledge, `seru` commit, `thonai` willingly responsible, `ralu` free |
-| Shared activity | `shorema` contribute, `wenola` collaborate, `molawi` cooperate, `naphe` help, `panoru` support, `phowe` share, `pheloma` serve |
+| Choice and responsibility | `lesawi` consent, `kanu` choose, `nawo` agree, `rilano` refuse, `kelomi` accept, `thekao` acknowledge, `seruni` commit, `thonai` willingly responsible, `ralu` free |
+| Shared activity | `shorema` contribute, `wenola` collaborate, `molawi` cooperate, `naphe` help, `panoru` support, `phowe` share, `phelamo` serve |
 | Evidence and conditions | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `masue` measure, `somela` observe, `siru` marker, `kiro` precise, `lu` condition, `po` possibility, `na` necessity, `ma` negation |
 | Planning and open status | `winora` plan, `hasoru` pending |
 
@@ -38,7 +38,7 @@ Nineteen roots place the module's task and evaluation vocabulary among workshops
 | `phanu` | canvas; strong cloth used as a painting surface | Canvas names a particular material in a particular artistic use. |
 | `moloi` | apprentice; a person learning a craft through guided practice | Apprenticeship combines a learning role with work done by hand. |
 | `kima` | scribe; a person who writes or copies records | The role is narrower than writer and carries the practical work of preserving documents. |
-| `piru` | trader; a person who exchanges goods | Trader names a work role; exchange itself remains in base vocabulary. |
+| `pirumo` | trader; a person who exchanges goods | Trader names a work role; exchange itself remains in base vocabulary. |
 | `nunoa` | forager; a worker who gathers food from the wild | Practical knowledge of land grounds the work; Ecological Systems teaches the same role through its living relations. |
 | `telo` | farmer; a person whose work is growing food on cultivated land | Farming is sustained work in living material systems, which gives the word its ecological classification. |
 | `temu` | guild; a craft or professional association | A guild connects practical learning with collective organization, which gives it a second home in Commons. |
@@ -179,7 +179,7 @@ council DAT 1SG PROX task assign.
 Acceptance and refusal keep their own verbs, and either can answer an assignment.
 
 ```
-mia ha riporu naweri.
+mia ha riporu rilano.
 1SG PROX task refuse.
 (I refuse this task.)
 ```
@@ -305,7 +305,7 @@ mia ha ritako ma kelomi.
 `rimawu` is work that drains and means nothing to the one doing it. It is a report from inside the work, and it deserves the standing of any testimony: whose experience, under what conditions. It is not a verdict on all repetition; a potter's hundredth bowl may be practice or drudgery, and the potter's account is central to that distinction. Phi's warm word for labor, `riola`, must never be laid over that report to silence it.
 
 ```
-mia ha rimawu naweri.
+mia ha rimawu rilano.
 1SG PROX drudgery refuse.
 (I refuse the drudgery.)
 ```

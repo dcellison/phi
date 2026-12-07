@@ -58,7 +58,7 @@ The title LORD remains in the citation. Phi introduces the actor one sentence ea
 The Ring Verse refusal makes the other promise. Its first purpose becomes a present accusation:
 
 ```
-ta thumai sorui theula whu phirae thumai sorui wenuha miona kawhera.
+ta thumai sorule theula whu phirae thumai sorule wenuha miona kawhera.
 one finger circle UNIV REL different finger circle wear person coerce.
 (One finger-ring coerces everyone who wears a different finger-ring.)
 ```
@@ -95,11 +95,11 @@ The division of labor matters. Machines are excellent at refusing the same mista
 
 The translation of "The North Wind and the Sun" needs an ordinary distinction. Aesop's moral contrasts kind persuasion with force and bluster. `kawhera`, coerce, names the latter; it cannot do the former's work. Kind speech describes manner without saying that one person is trying to move another. Phi's base verb `sharemi`, persuade, carries that attempt while leaving an answer available. The story then complicates its own moral: the Sun's burning heat eventually sends the traveler fleeing. Aesop supplies the distinction, and his plot makes Phi test it.
 
-Direct roots prevent other passages from walking around distinctions their sources already make. The same fable uses `mesatu`, try, `komeri`, forehead, and `phesari`, flee. The Metta Sutta has direct words for searching, burden, wanting, and weakness. Morris's river uses `lunisa`, tide, while his boatman's work uses `pheloma`, serve. Each word earns its place by restoring something the source carries, not by arriving later than the composition it replaces.
+Direct roots prevent other passages from walking around distinctions their sources already make. The same fable uses `mesatu`, try, `komeri`, forehead, and `phesari`, flee. The Metta Sutta has direct words for searching, burden, wanting, and weakness. Morris's river uses `lunisa`, tide, while his boatman's work uses `phelamo`, serve. Each word earns its place by restoring something the source carries, not by arriving later than the composition it replaces.
 
 Sometimes the pressure runs the other way. Schleicher's horses and sheep are animal objects of `kawhera`, coerce, and `pilora`, exploit. The definitions have to cover that use. Changing animals into people for the convenience of dictionary prose would repair the wrong thing.
 
-Modules receive the same test. The Solarpunk Manifesto uses thirty-three optional roots across all eight modules because it moves through politics and technical proposals while making claims about access, ecology, and craft. *The Velveteen Rabbit* uses seventeen optional roots across six modules. The Ring Verse refusal needs none: its four-line answer uses sixteen base and function forms. The count reaches seventeen only when the title `naweri` is counted too. A module is useful when a text reaches for a specialist distinction, not when the module is lonely and would like to be mentioned.
+Modules receive the same test. The Solarpunk Manifesto uses thirty-three optional roots across all eight modules because it moves through politics and technical proposals while making claims about access, ecology, and craft. *The Velveteen Rabbit* uses seventeen optional roots across six modules. The Ring Verse refusal needs none: its four-line answer uses sixteen base and function forms. The count reaches seventeen only when the title `rilano` is counted too. A module is useful when a text reaches for a specialist distinction, not when the module is lonely and would like to be mentioned.
 
 That is what *laboratory* means here. Literature supplies sustained, inspectable pressure. It can reveal a missing common word, an overbroad gloss, a dishonest back-translation, or a specialist distinction that earns its place. It cannot tell the project how often an unaffiliated speaker would need the same word. That question requires people Phi does not yet have.
 

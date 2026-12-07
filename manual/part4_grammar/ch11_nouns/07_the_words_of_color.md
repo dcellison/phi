@@ -48,9 +48,9 @@ mia kerou welisha waero nila.
 (I see the stone-colored, gray sky.)
 ```
 
-The compound registry records **kerou welisha** (stone color, gray), **thero welisha** (fire color, orange), **horathe welisha** (dawn color, pink), and **norawhi welisha** (dusk color, violet). The pattern remains productive when another anchor is clearer: **hesura welisha** is ash color, and **lunei welisha** moonlight color.
+The compound registry records **kerou welisha** (stone color, gray), **therona welisha** (fire color, orange), **horathe welisha** (dawn color, pink), and **norawhi welisha** (dusk color, violet). The pattern remains productive when another anchor is clearer: **hesura welisha** is ash color, and **lunei welisha** moonlight color.
 
-This method has a cost. It takes more words, and an anchor can vary across places or materials. A speaker choosing **thero welisha** relies on the fire color shared in that conversation; an exact technical color specification stays with its source notation. What the compound gains is a comparison the listener can inspect.
+This method has a cost. It takes more words, and an anchor can vary across places or materials. A speaker choosing **therona welisha** relies on the fire color shared in that conversation; an exact technical color specification stays with its source notation. What the compound gains is a comparison the listener can inspect.
 
 ## Light and shade
 
@@ -62,7 +62,7 @@ water dark blue be.
 (The water is dark blue.)
 ```
 
-**keru rulo** is bright red, and **whilo shilu** pale blue.
+**kerui rulo** is bright red, and **whilo shilu** pale blue.
 
 Hue stays apart from illumination. **nuko** names black; **nuelo** names darkness or low illumination. A black bowl in full sun remains **nuko** without being **nuelo**, while a white wall at dusk may be **nuelo** without becoming black. One describes the surface color. The other describes the light reaching it.
 

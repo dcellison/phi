@@ -89,7 +89,7 @@ CONS NONE person 3SG mistaken see.
 legge: "no one finds fault with him."
 ```
 
-`whakeru`, object, narrows Legge's wrangling to raising a problem with the low position; unlike `themore`, it does not turn the exchange into a structure of premises and conclusion. Legge's finding fault is broader than `phelira nila`. The Phi phrase sees someone as mistaken, while the cited English retains the reproach.
+`whakeru`, object, narrows Legge's wrangling to raising a problem with the low position; unlike `themone`, it does not turn the exchange into a structure of premises and conclusion. Legge's finding fault is broader than `phelira nila`. The Phi phrase sees someone as mistaken, while the cited English retains the reproach.
 
 ### Chapter 11: the use of what is not there
 
@@ -167,13 +167,13 @@ PL person LOC ORD one three-group one time PL 3SG PST small see.
 (In the fourth time, people saw them as small.)
 legge: "in the next they despised them."
 
-lu [whu punoa karami phelu] lo miona keiro to ma themui. lo miona lo shia to ma themui.
+lu [whu punoa karami phelu] lo miona keiro to ma themuna. lo miona lo shia to ma themuna.
 COND [REL society authority hold] PL person way PST NEG faith. PL person PL 3SG PST NEG faith.
 (When the people who held authority lacked faith in the way, the people lacked faith in them.)
 legge: "Thus it was that when faith (in the Tao) was deficient (in the rulers) a want of faith in them ensued (in the people)."
 ```
 
-Legge's rulers are not called guides here. They are people who hold `karami`, authority, in society. The word reports a claimed or recognized power without deciding whether it deserves obedience. Phi's ternary ordinals keep the four ages in order. Praise is spoken rather than folded into honour: the people speak `woraka phelui`, words of appreciation. `themui` shapes faith as sustained confidence in a process.
+Legge's rulers are not called guides here. They are people who hold `karami`, authority, in society. The word reports a claimed or recognized power without deciding whether it deserves obedience. Phi's ternary ordinals keep the four ages in order. Praise is spoken rather than folded into honour: the people speak `woraka phelui`, words of appreciation. `themuna` shapes faith as sustained confidence in a process.
 
 ```
 lo miona tha lo shia norethi ma nai tho to nila. lo shia thiku to haolu. lo shia miso lo phelui to sone.
@@ -255,7 +255,7 @@ legge: "Therefore the sage, while he never does what is great, is able on that a
 Phi has `kethua`, hard, for a task or condition that demands substantial effort, but it has no separate adjective for easy. Negating `kethua` supplies the other side without making it a second root. `phoe` places preparation before affairs become difficult. Legge's master is a person who practices this way; `phewo` appears only where the source has a sage.
 
 ```
-[whu muko seru] miona phina seru ro korei.
+[whu muko seruni] miona phina seruni ro korei.
 [REL careless commit] person few commit HAB fulfill.
 (A person who commits carelessly usually fulfils few commitments.)
 legge: "3. He who lightly promises is sure to keep but little faith;"
@@ -271,7 +271,7 @@ CONC labor hard PASS NEG see sage labor hard see. CONS sage NONE time hard hold.
 legge: "Therefore the sage sees difficulty even in what seems easy, and so never has any difficulties."
 ```
 
-Legge's light promise is a `muko seru`, a careless commitment, rather than low physical weight borrowed through an English homonym. `ro` turns poor fulfilment into a pattern without claiming logical certainty. The last pair uses `kethua` first for difficult work and then as the quality noun difficulty. The final sentence makes the relation possessive: the sage never has it.
+Legge's light promise is a `muko seruni`, a careless commitment, rather than low physical weight borrowed through an English homonym. `ro` turns poor fulfilment into a pattern without claiming logical certainty. The last pair uses `kethua` first for difficult work and then as the quality noun difficulty. The final sentence makes the relation possessive: the sage never has it.
 
 ### Chapter 76: the soft outlasts the hard
 
@@ -336,7 +336,7 @@ womu welao mua theali lokue nai. remo welao mua nulo moesha nai. phiremo welao n
 
 ta lau ta shao rolu monaki lue rolu shuna wea ta kesho welura. lo shia mua ta kesho koluma. rolu kelitho wei tekari kema thena whemoa tholu pherami. miona muo lo lopha mueri kire. lo lopha kelitho whemoa tholu pherami. lila miona tholupi kire miona lue lo moru ponu tholu nela lo wira kati. tholupi kelitho mua shia whemoa tholu pherami. [whu nai] lo thena se po hinolu. whemoa tholu lo shia kelasu ka nai.
 
-lo miona mua mo ko tholua thimu tha [whu punoa karami phelu] lo miona nai tho to ma sano. lo miona mua nu wi thimu lo shia to lothea. lo miona wei lo shia woraka phelui to haolu. lo miona mua nu ta shao thimu wea lo shia sukima to phaelo. lo miona mua nu ta shao ta thimu lo shia to thiku nila. lu [whu punoa karami phelu] lo miona keiro to ma themui. lo miona lo shia to ma themui.
+lo miona mua mo ko tholua thimu tha [whu punoa karami phelu] lo miona nai tho to ma sano. lo miona mua nu wi thimu lo shia to lothea. lo miona wei lo shia woraka phelui to haolu. lo miona mua nu ta shao thimu wea lo shia sukima to phaelo. lo miona mua nu ta shao ta thimu lo shia to thiku nila. lu [whu punoa karami phelu] lo miona keiro to ma themuna. lo miona lo shia to ma themuna.
 
 lo miona tha lo shia norethi ma nai tho to nila. lo shia thiku to haolu. lo shia miso lo phelui to sone. lo shia riola sholu to nai. lo shia lo rinoka to korei. theula miona sha lo mia lue miso phea lo mia nai sho to haolu.
 
@@ -344,7 +344,7 @@ miona whuo phoa remo phoa. miona lo riola phoa. shia tupeka ma phaelo. miona the
 
 phoe lo riola kethua kelu [whu ha keiro thole] miona lo riola thilonu. [whu ha keiro thole] miona [whu so whalo kelu] lo thiku thena phoa. theula [whu kethua nai] muila thena lue [whu kethua ma nai] mirela shua. theula whalo thena lue thiku thena shua. phewo whalo thena mawha thimu phoa. thelao phewo lo mo ko whalo thena po korei.
 
-[whu muko seru] miona phina seru ro korei. [whu tha lo riola kethua ma nai tho theula thimu remo] miona [whu kethua nai] lo riola ro hekawi. shai riola kethua se ma nila phewo riola kethua nila. thelao phewo mawha thimu kethua phelu.
+[whu muko seruni] miona phina seruni ro korei. [whu tha lo riola kethua ma nai tho theula thimu remo] miona [whu kethua nai] lo riola ro hekawi. shai riola kethua se ma nila phewo riola kethua nila. thelao phewo mawha thimu kethua phelu.
 
 miona mua thowia thimu luwi nela huwa nai. miona mua lumeo thimu tinako nela kema nai. theula thena we phea ha nai. lo shiro nela lo phireo mua limu thuroa thimu wuloe nela welua nai. lo shia mua lumeo thimu kurathi nai. lo shia mua lumeo thimu ki kureno.
 

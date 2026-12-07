@@ -71,7 +71,7 @@ No quota shaped these totals. Philosophical Reasoning and Accessibility and Part
 | `kiru` chisel, `weloa` loom | None | These are craft-specific tools that a work learner may need but a base paraphrase can describe. |
 | `kolai` pigment, `phanu` canvas | None | Their definitions locate them inside material artistic practice rather than color and cloth in general. |
 | `moloi` apprentice | None | Apprenticeship is a bounded craft-learning role. Base Phi still has student, learning, practice, and person. |
-| `kima` scribe, `piru` trader | None | These are work roles built around writing records or exchanging goods. The underlying actions remain base vocabulary. |
+| `kima` scribe, `pirumo` trader | None | These are work roles built around writing records or exchanging goods. The underlying actions remain base vocabulary. |
 | `nunoa` forager, `telo` farmer | Ecological Systems and Material Life | These roles organize sustained work through wild gathering or cultivation and also depend directly on material ecological relations. |
 | `temu` guild | Commons and Collective Governance | The association joins shared craft to an organized collective form. |
 
@@ -79,7 +79,7 @@ No quota shaped these totals. Philosophical Reasoning and Accessibility and Part
 
 | Roots | Also classified in | Placement reason |
 |---|---|---|
-| `keshoa` reptile, `moreke` mammal, `teluno` amphibian | None | The entries define broad biological classes through explicit criteria. Familiar creature words such as bird, fish, insect, and fungus remain available in base nature vocabulary. |
+| `keshoa` reptile, `moreke` mammal, `telame` amphibian | None | The entries define broad biological classes through explicit criteria. Familiar creature words such as bird, fish, insect, and fungus remain available in base nature vocabulary. |
 | `shaemu` organic | None | Its living-derived and growth-formed senses belong directly to ecological material discussion, while `woeli` natural remains the broad base adjective. |
 | `nunoa` forager, `telo` farmer | Work, Craft, and Repair | Gathering and cultivation place these roles in material relations with land, food, and living systems. |
 | `theluo` steward | Commons and Collective Governance | Stewardship in the existing definition concerns land, resources, communities, and future use together. |
@@ -118,7 +118,7 @@ The ordinary dwelling remains in base vocabulary: its kitchen and bed, its doors
 | `pina` sew, `selomi` weave, `toka` hammer, `tisu` needle, `phuri` brush, `katiru` knife | These are familiar actions and tools. Work uses them, but they also support household tasks, art, stories, and direct physical description. |
 | `muraki` harvest, `thophe` sow, `sorila` cultivate, `muroa` fertile | The concrete actions and condition stay base even though farmer and forager move. A speaker can grow or gather food without taking an occupational role. |
 | `nireku` insect, `tokemi` fungus, `pelori` bird, `shalu` fish | These already work as familiar beings in nature writing and stories. The ecological module supplies the analytical relations around them. |
-| `phoka` lens, `tolu` staff, `heru` herb, `phaero` transit | Each crosses several ordinary settings or carries more than one established sense. One module label would make the base filter hide useful unrelated readings. |
+| `phoka` lens, `tolena` staff, `heruna` herb, `phaneo` transit | Each crosses several ordinary settings or carries more than one established sense. One module label would make the base filter hide useful unrelated readings. |
 | `kipona` pain, `mokela` sick, `nepha` medicine, `lesawi` consent, `sowelu` disabled, `mirewu` private | Bodily self-report, safety, identity, autonomy, and personal boundaries remain available before optional study. |
 | `sherewa` claim, `thesori` evidence, `remotha` reason, `kirema` criterion, `sirami` record, `kawhera` coerce, `whepelo` retaliate | These words support ordinary judgment, testimony, and protection across every domain. Their profile origins do not make them specialist terms. |
 

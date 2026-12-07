@@ -250,7 +250,7 @@ wi lipha powea nela ta shao lipha powea sholei. ta shao wi lipha powea kelai.
 two LIFE.CLF egg COORD one three-group LIFE.CLF egg gather. one three-group two LIFE.CLF egg equals.
 (Two eggs plus three eggs results in five eggs.)
 
-ta shao themo noru nela wi welura. wi shao themo noru kelai.
+ta shao themo norola nela wi welura. wi shao themo norola kelai.
 one three-group THING.CLF bowl COORD two spread. two three-group THING.CLF bowl equals.
 (Three bowls multiplied by two results in six bowls.)
 ```

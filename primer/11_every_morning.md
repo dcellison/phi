@@ -21,7 +21,7 @@
 
 > **wheo ro rihe.**
 > **wheo mua thepalu ro whunei.**
-> **phao ro rihe. phao nuora ro pharelo.**
+> **phao ro rihe. phao nuore ro pharelo.**
 > **lopia ro nulae.**
 > **lohau ro shua.**
 > **misheko ro nulae.**
@@ -37,7 +37,7 @@
 
 > **lopia rihe.**
 > **lo miona pa nuola.**
-> **sileta keru pa loa.**
+> **sileta kerui pa loa.**
 > **philo pa shua.** *One new word early:* philo, *day. The day begins to arrive. Chapter twelve will make much of it.*
 
 *Breakfast begins; the light begins; the day begins. Three beginnings, one particle, and the household is underway.*

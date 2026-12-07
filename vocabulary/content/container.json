@@ -1,22 +1,23 @@
 {
-  "word": "molu",
+  "word": "molune",
   "gloss": "container",
-  "ipa": "/ˈmo̞.lu/",
+  "ipa": "/mo̞.ˈlu.n̪e̞/",
   "syllables": [
     "mo",
-    "lu"
+    "lu",
+    "ne"
   ],
   "pos": "noun",
   "search_terms": [
     "receptacle",
     "holder"
   ],
-  "description": "When the exact design does not matter, 'molu' refers to an object used to receive, hold, store, or carry contents. It includes boxes, bags, bottles, pots, and many other forms. 'lopha' (vessel) selects a formed hollow receptacle, especially one holding a substance; Household words distinguish narrower designs.",
-  "articulatory_notes": "Close the lips for voiced nasal 'm' and open into stressed mid-back rounded 'o'. Place the tongue tip at the alveolar ridge for lateral 'l', then raise the back of the tongue and keep the lips rounded for 'u'.",
+  "description": "When the exact design does not matter, 'molune' refers to an object used to receive, hold, store, or carry contents. It includes boxes, bags, bottles, pots, and many other forms. 'lopha' (vessel) selects a formed hollow receptacle, especially one holding a substance; Household words distinguish narrower designs.",
+  "articulatory_notes": "Close the lips for voiced nasal 'm' and open into mid-back rounded 'o'. Place the tongue tip at the alveolar ridge for lateral 'l', then raise the back of the tongue and keep the lips rounded for stressed 'u'. Move the tongue tip to the upper teeth for dental 'n' and finish on true-mid front 'e'.",
   "usage_notes": "The contents can precede the container when a stable compound or context needs them. Capacity and closure may matter; material and safe use can be stated alongside them.",
   "examples": [
     {
-      "phi": "ha molu whemoa nai.",
+      "phi": "ha molune whemoa nai.",
       "translation": "This container is empty."
     }
   ],

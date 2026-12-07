@@ -79,7 +79,7 @@ Turn each statement into a direct yes-or-no question by adding `wa` in its canon
 ```
 1. thia shalu nuola.
 2. lo shia kau silawo so thalo.
-3. shia loami kolua.
+3. shia loami kolame.
 ```
 
 Then decide whether each English sentence needs direct `wa`, a gap-word, or embedded `pha ... pho` before you render it.
@@ -88,4 +88,4 @@ Then decide whether each English sentence needs direct `wa`, a gap-word, or embe
 5. "Where is the dog?"
 6. "I wonder whether the child is asleep."
 
-Answers: 1 `wa thia shalu nuola.` 2 `wa lo shia kau silawo so thalo.` 3 `wa shia loami kolua.` 4 `wa phialu sulae nai.` 5 `lohau kua nai.` The gap-word sits where the place answer would stand. 6 `mia pha lopia nulae pho phaelo.` The embedded question is bounded by its own pair, and the feeling predicate remains outside it.
+Answers: 1 `wa thia shalu nuola.` 2 `wa lo shia kau silawo so thalo.` 3 `wa shia loami kolame.` 4 `wa phialu sulae nai.` 5 `lohau kua nai.` The gap-word sits where the place answer would stand. 6 `mia pha lopia nulae pho phaelo.` The embedded question is bounded by its own pair, and the feeling predicate remains outside it.

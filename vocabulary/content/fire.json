@@ -1,22 +1,23 @@
 {
-  "word": "thero",
+  "word": "therona",
   "gloss": "fire",
-  "ipa": "/ˈθe̞.ro̞/",
+  "ipa": "/θe̞.ˈro̞.n̪ä/",
   "syllables": [
     "the",
-    "ro"
+    "ro",
+    "na"
   ],
   "pos": "noun",
   "search_terms": [
     "flame",
     "combustion"
   ],
-  "description": "Sustained combustion, with its heat and often visible flame, is 'thero'. A fire may warm a room, cook food, alter material, or spread beyond control. 'thape' (burn) presents the process as an event; 'moeli' (hearth) is a place made to hold a tended fire.",
-  "articulatory_notes": "The tongue tip rests behind the upper teeth while unvoiced air passes for dental 'th', then releases into stressed front 'e'. A tap or brief trill turns the voice into final rounded 'o'.",
-  "usage_notes": "The noun can refer to one fire or to fire as a phenomenon. 'thero muralo' is registered for material used as fuel; the particular fuel and any safety limits can be named when they matter.",
+  "description": "Sustained combustion, with its heat and often visible flame, is 'therona'. A fire may warm a room, cook food, alter material, or spread beyond control. 'thape' (burn) presents the process as an event; 'moeli' (hearth) is a place made to hold a tended fire.",
+  "articulatory_notes": "The tongue tip rests behind the upper teeth while unvoiced air passes for dental 'th', then releases into front 'e'. A tap or brief trill turns the voice into stressed rounded 'o'. The tongue tip returns to the teeth for voiced dental 'n', and the mouth opens on final 'a'.",
+  "usage_notes": "The noun can refer to one fire or to fire as a phenomenon. 'therona muralo' is registered for material used as fuel; the particular fuel and any safety limits can be named when they matter.",
   "examples": [
     {
-      "phi": "mia thero temoe.",
+      "phi": "mia therona temoe.",
       "translation": "I tend the fire."
     }
   ],

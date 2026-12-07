@@ -62,7 +62,7 @@ fruit mature become.
 ```
 
 ```
-mia noru hiso ka kelu.
+mia norola hiso ka kelu.
 1SG bowl clean CAUS become.
 (I clean the bowl.)
 ```

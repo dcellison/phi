@@ -11,11 +11,11 @@
     "dish",
     "flat dish"
   ],
-  "description": "Food is served or eaten from 'palu', a shallow, mostly flat dish. Its low rim or broad surface distinguishes it from 'noru' (bowl). Material and size stay open, as does shared or individual use.",
+  "description": "Food is served or eaten from 'palu', a shallow, mostly flat dish. Its low rim or broad surface distinguishes it from 'norola' (bowl). Material and size stay open, as does shared or individual use.",
   "articulatory_notes": "Close both lips for unvoiced 'p', release into stressed open 'a', then place the tongue tip at the alveolar ridge for lateral 'l' and finish with high-back rounded 'u'.",
   "examples": [
     {
-      "phi": "palu nuora phelu.",
+      "phi": "palu nuore phelu.",
       "translation": "The plate holds food."
     }
   ],

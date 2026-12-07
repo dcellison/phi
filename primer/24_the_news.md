@@ -32,7 +32,7 @@
 
 > phao: **suliwa ki ho wepu. suliwa lo miona ma lothea.**
 > wheo: **lia. suliwa maeli nolika nai.**
-> **lo mia mua phitura phialu kolua. mawha suliwa.**
+> **lo mia mua phitura phialu kolame. mawha suliwa.**
 
 | new word | say it | it means |
 |---|---|---|

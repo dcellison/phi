@@ -204,7 +204,7 @@ mia keloe ha phaelo we to ke phowe.
 (My companion also seemed to share the feeling.)
 morris: "My companion seemed to share in my feelings,"
 
-shia kalora to ka mo sheru wepu nela to ka mo sheru wepu.
+shia kalora to ka mo sheramu wepu nela to ka mo sheramu wepu.
 3SG horse PST CAUS CMPR slow go COORD PST CAUS CMPR slow go.
 (They made the horse go more and more slowly.)
 morris: "and let the horse go slower and slower"
@@ -219,13 +219,13 @@ shia liro shelira lo whinu to whinu.
 (They smelled the scents of the green forest.)
 morris: "the green forest scents,"
 
-thoa lo whinu sio ruela whu lo paloi to rohi ko phero whinu to nai.
+thoa lo whinu sio ruela whu lo paloi to rohi ko pheroni whinu to nai.
 AMONG PL smell BESIDE path REL PL foot PST rub FOC fern smell PST be.
 (Chief among them was the scent of fern rubbed underfoot beside the path.)
 morris: "chief amongst which was the smell of the trodden bracken near the wayside."
 ```
 
-**Notes:** Morris's place names stay in his lines. Phi begins with the wood's short southward reach, then follows it north and west. The north-east turn, narrow strip, and high ground above the wet plains come next. The neighbouring forest still holds out its hand. Morris names oak, sweet chestnut, plane, and sycamore; Phi uses the broader tree-kind where no direct species word exists and names the sycamore with `pilomu`. The arcade becomes a beautiful roof above the footpath with many stone arches. Morris supplies the plaster, with no invented colour or texture from Phi. The forest's "romance" is its wonder, and the naturalists are nature-scholars. At the end of the road, Guide smells green forest scents, chiefly `phero`, fern, rubbed underfoot.
+**Notes:** Morris's place names stay in his lines. Phi begins with the wood's short southward reach, then follows it north and west. The north-east turn, narrow strip, and high ground above the wet plains come next. The neighbouring forest still holds out its hand. Morris names oak, sweet chestnut, plane, and sycamore; Phi uses the broader tree-kind where no direct species word exists and names the sycamore with `pilomu`. The arcade becomes a beautiful roof above the footpath with many stone arches. Morris supplies the plaster, with no invented colour or texture from Phi. The forest's "romance" is its wonder, and the naturalists are nature-scholars. At the end of the road, Guide smells green forest scents, chiefly `pheroni`, fern, rubbed underfoot.
 
 ## lo lopia mua shelira — The children in the wood
 
@@ -275,12 +275,12 @@ PL shelter ON grass PST PASS CAUS stand.
 (The shelters had been pitched on the grass.)
 morris: "pitched on the greensward,"
 
-pai soli shuroa lo thero to thape.
+pai soli shuroa lo therona to thape.
 NEAR SOME shelter PL fire PST burn.
 (Fires burned beside some of the shelters.)
 morris: "and by some of these fires were burning,"
 
-lo tomi leo lo thero to nai.
+lo tomi leo lo therona to nai.
 PL pot ABOVE PL fire PST be.
 (Pots were above the fires.)
 morris: "with pots hanging over them gipsy fashion."
@@ -516,7 +516,7 @@ mia sha mia ra phelui phea limu miona thumela terura to shemui sho to haolu.
 (I said, "I used that word to mean a system for teaching young people.")
 morris: "\"I was using the word in the sense of a system of education.\""
 
-ne kulo sha wa thia ra phelui shemui sho to phenui thilou.
+ne kulo sha wa thia ra phelui shemui sho to phenima thilou.
 NAME kulo QUOT.COMP Q 2SG DIST word utter QUOT.COMP.CLOSE PST thoughtful inquire.
 (Guide thoughtfully asked, "That word?")
 morris: "\"Education?\" said he, meditatively,"
@@ -702,7 +702,7 @@ MANY REL beautiful NEG be write do what help.
 (What good is there in making a great quantity of ugly writing?)
 morris: "and what's the use of a lot of ugly writing being done,"
 
-keli mueli thekiro po reshi kealo.
+keli muene thekiro po reshi kealo.
 device plain write POT fast create.
 (A device can quickly produce plain writing.)
 morris: "when rough printing can be done so easily."
@@ -978,7 +978,7 @@ CONTR PL 3SG blocked choose NEG help.
 (But blocking their choice does no good.)
 morris: "but it's no use thwarting them;"
 
-sheloi shemu ha teku thimu li ro pheru.
+sheloi shemu ha teku thimu li ro pheruli.
 MANY moment PROX short time RESTR HAB endure.
 (Often this lasts only a short while.)
 morris: "and very often it doesn't last long with them,"
@@ -1034,7 +1034,7 @@ mia roe lo mirae to ru nila.
 (I looked intently.)
 morris: "Besides, I was using my eyes with all my might,"
 
-whau serao kalora sheru to wepu mia to weni.
+whau serao kalora sheramu to wepu mia to weni.
 SIMUL old horse slow PST go 1SG PST imagine.
 (As the old horse went slowly, I wondered.)
 morris: "wondering as the old horse jogged on,"
@@ -1054,7 +1054,7 @@ CONTR 1SG companion PROX concept CESS POT NEG think.
 (But my companion could not stop thinking about this subject.)
 morris: "But my companion couldn't let his subject quite drop,"
 
-shia phenui to pa haolu.
+shia phenima to pa haolu.
 3SG thoughtful PST INCH speak.
 (They thoughtfully began to speak again.)
 morris: "and went on meditatively:"
@@ -1280,7 +1280,7 @@ CONTR one REL PL ancient thing preserve strange community PST REP be.
 (But I am told there was a curious community devoted to preserving old things.)
 morris: "but there was, I am told, a queer antiquarian society,"
 
-mua luera shia phina pheloma to phoa.
+mua luera shia phina phelamo to phoa.
 LOC past 3SG FEW serve PST do.
 (In earlier times, it had done some service.)
 morris: "which had done some service in past times,"
@@ -1422,7 +1422,7 @@ morris: "while in many others a limit does seem possible.\""
 | Source detail | Phi treatment |
 |---|---|
 | Kensington and the named route through London and its forests | Morris keeps every place name. Phi gives the directions, hills, narrow strip, high ground, wet plains, and neighbouring forest. |
-| Oak, sweet chestnut, plane, sycamore, and bracken | `pilomu` names the sycamore and `phero` the fern. The remaining species keep their exact identities in Morris. |
+| Oak, sweet chestnut, plane, sycamore, and bracken | `pilomu` names the sycamore and `pheroni` the fern. The remaining species keep their exact identities in Morris. |
 | Plaster, arcade, cottages, gipsy fashion, and the named forests | Phi gives another building material, a roof on stone arches, small homes with an old name, temporary shelters, and two source-named forests. Morris supplies the precise labels. |
 | School, education, Latin *educere*, and the herring and painting senses | Phi refers to the source word, carries each stated meaning, and describes the institution as a teaching system. The English and Latin forms remain in Morris's wording. |
 | French, German, English, Welsh, Irish, Latin, and Greek | Their identities stay in the source, and Phi describes their relations. |

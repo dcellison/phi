@@ -25,7 +25,7 @@ child walk.
 **P03 · The transitive sentence.** `[subject] [object] [verb].` — the acted-on stands between doer and doing; order alone tells who acts. Taught in ch. 2.
 
 ```
-phao nuora pilewa.
+phao nuore pilewa.
 parent food make.
 (The parent makes food.)
 ```
@@ -59,7 +59,7 @@ child bed good be.
 **P07 · All and none.** `theula [noun]` gathers every one of a kind; `mawha [noun]` empties it. Taught in ch. 12 and 13.
 
 ```
-mawha nuora nia wonepa nai.
+mawha nuore nia wonepa nai.
 NONE food ON table be.
 (There is no food on the table.)
 ```
@@ -67,7 +67,7 @@ NONE food ON table be.
 **P08 · Counting.** `[numeral] ([classifier]) [noun]` — how many, optionally followed by the selected category, then the thing. Classifiers are always optional: himo (people), lipha (living things), themo (detached or crafted objects), nophe (ideas, times, events). Taught in ch. 15.
 
 ```
-wi himo piru mua silawo nai.
+wi himo pirumo mua silawo nai.
 two HUM.CLF trader LOC village be.
 (Two traders are in the village.)
 ```
@@ -391,7 +391,7 @@ FOC child PST come.
 **P47 · Restriction.** `li [word]` — fences the claim to that one and shuts the others out. It never counts; a numeral does that work. Taught in ch. 30.
 
 ```
-misheko li nuora rinu.
+misheko li nuore rinu.
 cat RESTR food want.
 (The cat wants only food.)
 ```

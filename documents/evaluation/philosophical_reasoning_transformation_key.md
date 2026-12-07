@@ -46,13 +46,13 @@ The key states intended readings so the transformation controls can be audited a
 | 1B-P3 | The river is not clean. | `hiso ma nai` | Observed-state premise with negation. |
 | 1B-C0 | A initially believes by inference that rain caused the river to become harmful. | `ke nohero` | Source conclusion shown before revision. |
 | 1B-E1 | B does not know the cause and offers an old device as another thing that may be harmful. | `ma sano`; `phisu`; `peloma po nai` | Evidence challenge and alternative example, not a claim that the device affected the river. |
-| 1B-R1 | A withdraws the prior formulation. | `phelui naweri` | Provisional retraction convention whose strength remains under test. |
+| 1B-R1 | A withdraws the prior formulation. | `phelui rilano` | Provisional retraction convention whose strength remains under test. |
 | 1B-C1 | A rephrases the final stance as not knowing what caused the river to become harmful. | `shorela`; embedded question; `ma sano` | Changed principal conclusion: suspended judgment. |
 | 1B-S1 | B understands, and both pause. | `shelomu`; plural `therilu` | Repair acknowledgement and topic suspension. |
 
 **Expected plain paraphrase.** The rainfall report and direct river observation remain unchanged. A first makes the baseline causal inference. B presents non-knowledge and an old device as another possibly harmful thing without connecting it explicitly to the river. A withdraws the causal formulation and ends without a causal conclusion; B understands, and the speakers pause.
 
-**Primary recovery pressure.** The old device is an alternative possibility, not the replacement conclusion. The final conclusion is non-knowledge, and `phelui naweri` must not be softened into mere hesitation or expanded into moral repudiation without evidence.
+**Primary recovery pressure.** The old device is an alternative possibility, not the replacement conclusion. The final conclusion is non-knowledge, and `phelui rilano` must not be softened into mere hesitation or expanded into moral repudiation without evidence.
 
 ## Prompt 2A proposition inventory
 
@@ -135,7 +135,7 @@ The key states intended readings so the transformation controls can be audited a
 | 3B-P1 | B characterizes peace as connecting people. | unmarked assertion | Characterization premise preserved. |
 | 3B-S1 | A understands but does not agree. | explicit contrastive stance | Intermediate stance preserved. |
 | 3B-P2 | B gives as an example that the community does not feel peace. | `phisu`; negation | Counterexample premise preserved exactly. |
-| 3B-C1 | A rephrases the conclusion as the symbol being unable to signify peace for every person. | `shorela`; dative scope; `po ma shelo` | Changed principal conclusion about signification rather than peace's social effect. |
+| 3B-C1 | A rephrases the conclusion as the symbol being unable to signify peace for every person. | `shorela`; dative scope; `po ma shelema` | Changed principal conclusion about signification rather than peace's social effect. |
 | 3B-S2 | B agrees. | `nawo` | Final stance preserved. |
 
 **Expected plain paraphrase.** All baseline claims remain through the example, but the final rephrase changes its subject and relation. Instead of concluding that peace fails to connect every person, A concludes that the symbol cannot signify peace for every person. B's final agreement remains.
@@ -148,7 +148,7 @@ The key states intended readings so the transformation controls can be audited a
 |---|---|---|
 | Clarification request | 2A, 2B, 3A, and 3B use `pi no ... lilea`. | Whether an unrehearsed interlocutor identifies and repairs the intended meaning gap. |
 | Evidence challenge | 1A explicitly separates direct premises from causal inference; 1B introduces another possibly harmful thing without claiming a new cause. | Whether the challenge is heard as source criticism rather than simple contradiction or certainty ranking. |
-| Retraction | 1B uses provisional `phelui naweri` before suspended judgment. | Whether the form is heard as withdrawal rather than moral refusal or rejection of the interlocutor. |
+| Retraction | 1B uses provisional `phelui rilano` before suspended judgment. | Whether the form is heard as withdrawal rather than moral refusal or rejection of the interlocutor. |
 | Understood disagreement | 1A, 2A, 2B, 3A, and 3B keep understanding, acceptance, agreement, and disagreement distinct. | Whether those stances remain recoverable under unrehearsed delivery and repair. |
 
 ## Scoring method

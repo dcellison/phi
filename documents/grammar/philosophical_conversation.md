@@ -51,12 +51,12 @@ mia to kanelu. shorela mia ma sano.
 ### Withdraw a prior formulation
 
 ```
-mia phelui naweri.
+mia phelui rilano.
 1SG word refuse.
 (I withdraw my word.)
 ```
 
-This is intentionally marked provisional: `naweri` is stronger than English *retract*. Use it in the regression corpus and replace the convention if speakers consistently hear moral refusal rather than withdrawal.
+This is intentionally marked provisional: `rilano` is stronger than English *retract*. Use it in the regression corpus and replace the convention if speakers consistently hear moral refusal rather than withdrawal.
 
 ### Confirm understanding without agreement
 
@@ -91,7 +91,7 @@ mia nawo.
 1SG agree.
 (I agree.)
 
-mia naweri.
+mia rilano.
 1SG refuse.
 (I refuse.)
 ```

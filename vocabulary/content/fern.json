@@ -1,17 +1,18 @@
 {
-  "word": "phero",
+  "word": "pheroni",
   "gloss": "fern",
-  "ipa": "/ˈɸe̞.ro̞/",
+  "ipa": "/ɸe̞.ˈro̞.n̪i/",
   "syllables": [
     "phe",
-    "ro"
+    "ro",
+    "ni"
   ],
   "pos": "noun",
-  "description": "A vascular plant with fronds and spores rather than seeds is a 'phero', a fern. Shade and moisture suit many ferns without defining the whole group. Family and species can come from the botanical account in use.",
-  "articulatory_notes": "Unvoiced air passes between nearly closed lips into stressed front 'e'. The tongue then taps or briefly trills at the alveolar ridge before the lips round for final 'o'.",
+  "description": "A vascular plant with fronds and spores rather than seeds is a 'pheroni', a fern. Shade and moisture suit many ferns without defining the whole group. Family and species can come from the botanical account in use.",
+  "articulatory_notes": "Unvoiced air passes between nearly closed lips into front 'e'. The tongue then taps or briefly trills at the alveolar ridge before the lips round for stressed 'o'. The tongue tip meets the upper teeth for voiced dental 'n', and the word ends on high-front 'i'.",
   "examples": [
     {
-      "phi": "phero phou shiro thuroa.",
+      "phi": "pheroni phou shiro thuroa.",
       "translation": "A fern grows beneath the tree."
     }
   ],

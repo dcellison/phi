@@ -49,7 +49,7 @@ Long? Yes, deliberately: counting eggs into the bowl aloud is exactly this long 
 In multiplication, the first operand may name what is counted and the second is a bare factor. The product inherits the first operand's referent:
 
 ```text
-ta shao themo noru nela wi welura. wi shao themo noru kelai.
+ta shao themo norola nela wi welura. wi shao themo norola kelai.
 one three-group THING.CLF bowl COORD two spread. two three-group THING.CLF bowl equals.
 (Three bowls multiplied by two results in six bowls.)
 ```

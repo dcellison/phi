@@ -41,12 +41,12 @@ A bell may be struck or shaken, a drum keeps rhythm, and a flute carries an air 
 Concord has a verb of its own, and it is intransitive, because harmony is something voices do together rather than something done to them:
 
 ```
-lo haoni lei.
+lo haoni leini.
 PL voice harmony.
 (The voices harmonize.)
 ```
 
-*shemoli* (harmonize, transitive) tunes one thing to another; *koru* (harmonious) describes the result; and *sena* (pattern) is *telui*'s spatial sibling, repetition laid out in space rather than time.
+*shemoli* (harmonize, transitive) tunes one thing to another; *koru* (harmonious) describes the result; and *senami* (pattern) is *telui*'s spatial sibling, repetition laid out in space rather than time.
 
 ## The makers
 
@@ -62,7 +62,7 @@ Every work these verbs produce is named by the rule you already know: a weaving,
 
 ## What the making is for
 
-*shela* (art) is the category. *mioru* means beautiful, and its quality noun supplies beauty without claiming that every work must pursue it. *lunai* (vision) names what guides a work. Celebration brings *pharuki* (celebrate), *kela* (rejoice), *holia* (festival), and *rotiku* (dance) into the same square.
+*shela* (art) is the category. *mioru* means beautiful, and its quality noun supplies beauty without claiming that every work must pursue it. *lunale* (vision) names what guides a work. Celebration brings *pharuki* (celebrate), *kela* (rejoice), *holia* (festival), and *rotiku* (dance) into the same square.
 
 ```
 sila holia thilonu.

@@ -21,7 +21,7 @@ Prepositions over clauses are the five hiatus-shaped clause relators `lao` (BECA
 | `sio` | BESIDE | beside, alongside | `lo peloru sio ruela thuroa.` (The flowers grow beside the path.) |
 | `thei` | BETWEEN | between (two) | `womu thei wi shiro nai.` (The house stands between two trees.) |
 | `thoa` | AMONG | among (many) | `wheo thoa lo lopia nai.` (The elder is among the children.) |
-| `roa` | AROUND | around, encircling | `lo lopia roa thero rotiku.` (The children dance around the fire.) |
+| `roa` | AROUND | around, encircling | `lo lopia roa therona rotiku.` (The children dance around the fire.) |
 
 ## Motion
 
@@ -30,7 +30,7 @@ Prepositions over clauses are the five hiatus-shaped clause relators `lao` (BECA
 | `kau` | ALL | to, the goal of motion (arrival promised) | `mia kau silawo wepu.` (I go to the village.) |
 | `lue` | ABL | from, source | `melu lue nitho shua.` (The friend comes from the north.) |
 | `wea` | TOWARD | toward, without promised arrival | `mia wea sileta thorui thalo.` (I walk toward the east.) |
-| `phei` | AWAY | away from, receding | `lohau phei thero thalo.` (The dog walks away from the fire.) |
+| `phei` | AWAY | away from, receding | `lohau phei therona thalo.` (The dog walks away from the fire.) |
 | `muo` | INTO | into, entering | `mia muo shelira wepu.` (I go into the forest.) |
 | `mue` | OUT.OF | out of, exiting | `mia mue womu wepu.` (I go out of the house.) |
 | `thue` | THROUGH | through, by way of | `shalu thue phialu wepu.` (The fish goes through the water.) |

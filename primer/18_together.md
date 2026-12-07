@@ -32,7 +32,7 @@
 
 > **lo mia nuawe riola.**
 > **phao nela sulae moru nuawe shiroka.**
-> **lopia nela siora lo kerou nuawe kolua.**
+> **lopia nela siora lo kerou nuawe kolame.**
 > **we lohau nuawe riola.** *In the dog's assessment.*
 > **misheko lo miona nila.**
 

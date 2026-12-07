@@ -30,7 +30,7 @@
 ## III
 
 > **phialu pe neri nai.**
-> **thero pe kema nai.**
+> **therona pe kema nai.**
 > **tomi wo tumoa nai.**
 
 | new word | say it | it means |

@@ -23,7 +23,7 @@ Date the entry in ternary if you like (`nu ta shao philo`, the third day), ident
 A useful form gives one line to each of three jobs:
 
 1. Witness something seen or heard, marked `hi` when direct perception itself matters.
-2. Name a feeling with `phaelo`: `shea`, `nuhe`, `siora`, or the registered `korua thero`. A feeling may need a transparent description instead of one label.
+2. Name a feeling with `phaelo`: `shea`, `nuhe`, `siora`, or the registered `korua therona`. A feeling may need a transparent description instead of one label.
 3. Write a wish in the optative: `su mia moli thumela.` (May I teach gently.) `su lo mia therilu.` (May we rest.)
 
 The lines often move from a past witness through a present feeling to a future wish. That order is a journaling form, not a rule of Phi, and each clause carries only the tense it actually needs.

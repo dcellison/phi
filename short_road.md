@@ -132,7 +132,7 @@ Morris wrote "How much?" Phi's `wia.` means "how many", but the sentence supplie
 
 Phi has seven coined color adjectives. Other hues show their source in registered compounds: `kerou welisha`, stone color, is gray; `horathe welisha`, dawn color, is pink.
 
-The same method reaches beyond color. East is `sileta thorui`, the sun's beginning, and west is `sileta lumae`, its end. `korua thero`, heart-fire, names anger; `thiku nila`, seeing-small, names contempt. These are canonical expressions made from lexicon words, not extra dictionary entries hiding under the floorboards.
+The same method reaches beyond color. East is `sileta thorui`, the sun's beginning, and west is `sileta lumae`, its end. `korua therona`, heart-fire, names anger; `thiku nila`, seeing-small, names contempt. These are canonical expressions made from lexicon words, not extra dictionary entries hiding under the floorboards.
 
 Two conversion rules widen the vocabulary without changing a word's shape. A verb can name its event: `remo` means *think* and also *a thought*, while `thalo` means *walk* and *a walk*. An adjective can name its quality, so `siloma` means *simple* and *simplicity*. Position and surrounding grammar tell the readings apart.
 

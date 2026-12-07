@@ -44,7 +44,7 @@
 | `henoi` | ENOUGH | /he̞.ˈn̪o̞.i/ | quantifier |
 | `henora` | capacity | /he̞.ˈn̪o̞.rä/ | noun |
 | `herani` | trend | /he̞.ˈrä.n̪i/ | noun |
-| `heru` | herb | /ˈhe̞.ru/ | noun |
+| `heruna` | herb | /he̞.ˈru.n̪ä/ | noun |
 | `heshowa` | gas | /he̞.ˈʃo̞.wä/ | noun |
 | `hesura` | ash | /he̞.ˈsu.rä/ | noun |
 | `hewasu` | audible | /he̞.ˈwä.su/ | adjective |
@@ -83,7 +83,7 @@
 | `ka` | CAUS | /ˈkä/ | particle |
 | `kaeli` | like | /kä.ˈe̞.li/ | verb |
 | `kaelo` | sweet | /kä.ˈe̞.lo̞/ | adjective |
-| `kaero` | phase | /kä.ˈe̞.ro̞/ | noun |
+| `kaena` | phase | /kä.ˈe̞.n̪ä/ | noun |
 | `kaeshu` | bold | /kä.ˈe̞.ʃu/ | adjective |
 | `kalei` | climb | /kä.ˈle̞.i/ | verb |
 | `kalora` | horse | /kä.ˈlo̞.rä/ | noun |
@@ -137,7 +137,7 @@
 | `kerithe` | ice | /ke̞.ˈri.θe̞/ | noun |
 | `kerone` | peninsula | /ke̞.ˈro̞.n̪e̞/ | noun |
 | `kerou` | stone | /ke̞.ˈro̞.u/ | noun |
-| `keru` | bright | /ˈke̞.ru/ | adjective |
+| `kerui` | bright | /ke̞.ˈru.i/ | adjective |
 | `keruko` | sturdy | /ke̞.ˈru.ko̞/ | adjective |
 | `keruma` | illumination | /ke̞.ˈru.mä/ | noun |
 | `kesho` | middle | /ˈke̞.ʃo̞/ | noun |
@@ -184,10 +184,10 @@
 | `kohura` | noise | /ko̞.ˈhu.rä/ | noun |
 | `kokapi` | chicken | /ko̞.ˈkä.pi/ | noun |
 | `kolai` | pigment | /ko̞.ˈlä.i/ | noun |
+| `kolame` | carry | /ko̞.ˈlä.me̞/ | verb |
 | `kolo` | equal | /ˈko̞.lo̞/ | adjective |
-| `kolu` | steady | /ˈko̞.lu/ | adjective |
-| `kolua` | carry | /ko̞.ˈlu.ä/ | verb |
 | `koluma` | unite | /ko̞.ˈlu.mä/ | verb |
+| `koluno` | steady | /ko̞.ˈlu.n̪o̞/ | adjective |
 | `kolupe` | bucket | /ko̞.ˈlu.pe̞/ | noun |
 | `koluri` | reliable | /ko̞.ˈlu.ri/ | adjective |
 | `koma` | head | /ˈko̞.mä/ | noun |
@@ -238,7 +238,7 @@
 | `lau` | twenty-seven-group | /ˈlä.u/ | noun |
 | `lawe` | left | /ˈlä.we̞/ | noun |
 | `le` | HON.ROLE | /ˈle̞/ | particle |
-| `lei` | harmony | /ˈle̞.i/ | verb |
+| `leini` | harmony | /le̞.ˈi.n̪i/ | verb |
 | `leiro` | release | /le̞.ˈi.ro̞/ | verb |
 | `leko` | surface | /ˈle̞.ko̞/ | noun |
 | `lemi` | thin | /ˈle̞.mi/ | adjective |
@@ -321,7 +321,7 @@
 | `lumira` | descendant | /lu.ˈmi.rä/ | noun |
 | `lumishe` | mentor | /lu.ˈmi.ʃe̞/ | noun |
 | `lumoi` | lantern | /lu.ˈmo̞.i/ | noun |
-| `lunai` | vision | /lu.ˈn̪ä.i/ | noun |
+| `lunale` | vision | /lu.ˈn̪ä.le̞/ | noun |
 | `lunei` | moon | /lu.ˈn̪e̞.i/ | noun |
 | `lunisa` | tide | /lu.ˈn̪i.sä/ | noun |
 | `lunoa` | month | /lu.ˈn̪o̞.ä/ | noun |
@@ -414,8 +414,8 @@
 | `moli` | gentle | /ˈmo̞.li/ | adjective |
 | `molira` | hill | /mo̞.ˈli.rä/ | noun |
 | `moloi` | apprentice | /mo̞.ˈlo̞.i/ | noun |
-| `molu` | container | /ˈmo̞.lu/ | noun |
 | `moluki` | transform | /mo̞.ˈlu.ki/ | verb |
+| `molune` | container | /mo̞.ˈlu.n̪e̞/ | noun |
 | `molupa` | box | /mo̞.ˈlu.pä/ | noun |
 | `monae` | integral | /mo̞.ˈn̪ä.e̞/ | adjective |
 | `monaki` | component | /mo̞.ˈn̪ä.ki/ | noun |
@@ -436,12 +436,12 @@
 | `moshaki` | bored | /mo̞.ˈʃä.ki/ | adjective |
 | `motha` | foundation | /ˈmo̞.θä/ | noun |
 | `mothami` | baseline | /mo̞.ˈθä.mi/ | noun |
-| `mothare` | premise | /mo̞.ˈθä.re̞/ | noun |
+| `mothime` | premise | /mo̞.ˈθi.me̞/ | noun |
 | `motu` | humble | /ˈmo̞.t̪u/ | adjective |
 | `mu` | zero | /ˈmu/ | numeral |
 | `mua` | LOC | /ˈmu.ä/ | preposition |
 | `mue` | OUT.OF | /ˈmu.e̞/ | preposition |
-| `mueli` | plain (unadorned) | /mu.ˈe̞.li/ | adjective |
+| `muene` | plain (unadorned) | /mu.ˈe̞.n̪e̞/ | adjective |
 | `mueri` | clay | /mu.ˈe̞.ri/ | noun |
 | `muero` | autumn | /mu.ˈe̞.ro̞/ | noun |
 | `mueta` | ceramic | /mu.ˈe̞.t̪ä/ | noun |
@@ -489,7 +489,6 @@
 | `nathoku` | contraindicated | /n̪ä.ˈθo̞.ku/ | adjective |
 | `natu` | pull | /ˈn̪ä.t̪u/ | verb |
 | `nawea` | respect | /n̪ä.ˈwe̞.ä/ | verb |
-| `naweri` | refuse | /n̪ä.ˈwe̞.ri/ | verb |
 | `naweso` | consensus | /n̪ä.ˈwe̞.so̞/ | noun |
 | `nawo` | agree | /ˈn̪ä.wo̞/ | verb |
 | `ne` | NAME | /ˈn̪e̞/ | particle |
@@ -512,7 +511,7 @@
 | `nila` | see | /ˈn̪i.lä/ | verb |
 | `nilaki` | inspect | /n̪i.ˈlä.ki/ | verb |
 | `nilua` | shy | /n̪i.ˈlu.ä/ | adjective |
-| `nira` | cord | /ˈn̪i.rä/ | noun |
+| `nirame` | cord | /n̪i.ˈrä.me̞/ | noun |
 | `nireku` | insect | /n̪i.ˈre̞.ku/ | noun |
 | `nirelo` | pleasant | /n̪i.ˈre̞.lo̞/ | adjective |
 | `niro` | web | /ˈn̪i.ro̞/ | noun |
@@ -550,7 +549,7 @@
 | `norea` | soul | /n̪o̞.ˈre̞.ä/ | noun |
 | `norelu` | form | /n̪o̞.ˈre̞.lu/ | verb |
 | `norethi` | confident | /n̪o̞.ˈre̞.θi/ | adjective |
-| `noru` | bowl | /ˈn̪o̞.ru/ | noun |
+| `norola` | bowl | /n̪o̞.ˈro̞.lä/ | noun |
 | `norui` | boundary | /n̪o̞.ˈru.i/ | noun |
 | `norulo` | jurisdiction | /n̪o̞.ˈru.lo̞/ | noun |
 | `norupe` | spoon | /n̪o̞.ˈru.pe̞/ | noun |
@@ -582,7 +581,7 @@
 | `nunoa` | forager | /n̪u.ˈn̪o̞.ä/ | noun |
 | `nuo` | um | /ˈn̪u.o̞/ | interjection |
 | `nuola` | eat | /n̪u.ˈo̞.lä/ | verb |
-| `nuora` | food | /n̪u.ˈo̞.rä/ | noun |
+| `nuore` | food | /n̪u.ˈo̞.re̞/ | noun |
 | `nuphari` | fog | /n̪u.ˈɸä.ri/ | noun |
 | `nupira` | shame | /n̪u.ˈpi.rä/ | noun |
 | `nurako` | railway | /n̪u.ˈrä.ko̞/ | noun |
@@ -642,12 +641,12 @@
 | `phaelo` | feel | /ɸä.ˈe̞.lo̞/ | verb |
 | `phaelu` | peaceful | /ɸä.ˈe̞.lu/ | adjective |
 | `phaeno` | week | /ɸä.ˈe̞.n̪o̞/ | noun |
-| `phaero` | transit | /ɸä.ˈe̞.ro̞/ | noun |
 | `phaewi` | studio | /ɸä.ˈe̞.wi/ | noun |
 | `phaliso` | network | /ɸä.ˈli.so̞/ | noun |
 | `phaluwe` | flood | /ɸä.ˈlu.we̞/ | verb |
 | `phamo` | console | /ˈɸä.mo̞/ | verb |
 | `phamori` | symptom | /ɸä.ˈmo̞.ri/ | noun |
+| `phaneo` | transit | /ɸä.ˈn̪e̞.o̞/ | noun |
 | `phanoi` | portion | /ɸä.ˈn̪o̞.i/ | verb |
 | `phanu` | canvas | /ˈɸä.n̪u/ | noun |
 | `phanuli` | allocate | /ɸä.ˈn̪u.li/ | verb |
@@ -657,15 +656,14 @@
 | `phareme` | ingredient | /ɸä.ˈre̞.me̞/ | noun |
 | `phari` | pen | /ˈɸä.ri/ | noun |
 | `pharoe` | chest | /ɸä.ˈro̞.e̞/ | noun |
-| `pharomu` | exclude | /ɸä.ˈro̞.mu/ | verb |
 | `pharuki` | celebrate | /ɸä.ˈru.ki/ | verb |
 | `pharune` | include | /ɸä.ˈru.n̪e̞/ | verb |
 | `phea` | AS | /ˈɸe̞.ä/ | preposition |
 | `phei` | AWAY | /ˈɸe̞.i/ | preposition |
+| `phelamo` | serve | /ɸe̞.ˈlä.mo̞/ | verb |
 | `phelasi` | shelf | /ɸe̞.ˈlä.si/ | noun |
 | `phelira` | mistaken | /ɸe̞.ˈli.rä/ | adjective |
 | `phelo` | light | /ˈɸe̞.lo̞/ | adjective |
-| `pheloma` | serve | /ɸe̞.ˈlo̞.mä/ | verb |
 | `phelona` | require | /ɸe̞.ˈlo̞.n̪ä/ | verb |
 | `phelotu` | format | /ɸe̞.ˈlo̞.t̪u/ | noun |
 | `phelu` | hold | /ˈɸe̞.lu/ | verb |
@@ -676,15 +674,15 @@
 | `phemila` | host | /ɸe̞.ˈmi.lä/ | noun |
 | `phemiru` | visit | /ɸe̞.ˈmi.ru/ | verb |
 | `phena` | kind | /ˈɸe̞.n̪ä/ | adjective |
+| `phenima` | thoughtful | /ɸe̞.ˈn̪i.mä/ | adjective |
 | `pheno` | full | /ˈɸe̞.n̪o̞/ | adjective |
 | `phenori` | ownership | /ɸe̞.ˈn̪o̞.ri/ | noun |
-| `phenui` | thoughtful | /ɸe̞.ˈn̪u.i/ | adjective |
 | `pheo` | POST | /ˈɸe̞.o̞/ | conjunction |
 | `pheomu` | leftovers | /ɸe̞.ˈo̞.mu/ | noun |
 | `pheralu` | rain | /ɸe̞.ˈrä.lu/ | noun |
 | `pherami` | depend | /ɸe̞.ˈrä.mi/ | verb |
-| `phero` | fern | /ˈɸe̞.ro̞/ | noun |
-| `pheru` | endure | /ˈɸe̞.ru/ | verb |
+| `pheroni` | fern | /ɸe̞.ˈro̞.n̪i/ | noun |
+| `pheruli` | endure | /ɸe̞.ˈru.li/ | verb |
 | `phesari` | flee | /ɸe̞.ˈsä.ri/ | verb |
 | `phesua` | inspire | /ɸe̞.ˈsu.ä/ | verb |
 | `phewani` | neighbor | /ɸe̞.ˈwä.n̪i/ | noun |
@@ -706,7 +704,7 @@
 | `phirena` | meditate | /ɸi.ˈre̞.n̪ä/ | verb |
 | `phirenu` | snow | /ɸi.ˈre̞.n̪u/ | noun |
 | `phireo` | plant | /ɸi.ˈre̞.o̞/ | noun |
-| `phiro` | elegant | /ˈɸi.ro̞/ | adjective |
+| `phirole` | elegant | /ɸi.ˈro̞.le̞/ | adjective |
 | `phisoe` | creative | /ɸi.ˈso̞.e̞/ | adjective |
 | `phisu` | EXMP | /ˈɸi.su/ | discourse |
 | `phisuri` | sample | /ɸi.ˈsu.ri/ | noun |
@@ -747,7 +745,7 @@
 | `pilu` | take | /ˈpi.lu/ | verb |
 | `pina` | sew | /ˈpi.n̪ä/ | verb |
 | `pio` | hehe | /ˈpi.o̞/ | interjection |
-| `piru` | trader | /ˈpi.ru/ | noun |
+| `pirumo` | trader | /pi.ˈru.mo̞/ | noun |
 | `pisha` | split | /ˈpi.ʃä/ | verb |
 | `po` | POT | /ˈpo̞/ | particle |
 | `pokera` | competent | /po̞.ˈke̞.rä/ | adjective |
@@ -801,6 +799,7 @@
 | `rewa` | oar | /ˈre̞.wä/ | noun |
 | `rihe` | rise | /ˈri.he̞/ | verb |
 | `rikina` | twist | /ri.ˈki.n̪ä/ | verb |
+| `rilano` | refuse | /ri.ˈlä.n̪o̞/ | verb |
 | `rilowa` | assign | /ri.ˈlo̞.wä/ | verb |
 | `rimawu` | drudgery | /ri.ˈmä.wu/ | noun |
 | `rinoka` | project | /ri.ˈn̪o̞.kä/ | noun |
@@ -860,8 +859,8 @@
 | `seluto` | pour | /se̞.ˈlu.t̪o̞/ | verb |
 | `seluwhe` | outage | /se̞.ˈlu.ʍe̞/ | noun |
 | `seme` | easy | /ˈse̞.me̞/ | adjective |
-| `sena` | pattern | /ˈse̞.n̪ä/ | noun |
 | `senalu` | style | /se̞.ˈn̪ä.lu/ | noun |
+| `senami` | pattern | /se̞.ˈn̪ä.mi/ | noun |
 | `senao` | same | /se̞.ˈn̪ä.o̞/ | adjective |
 | `seniku` | smile | /se̞.ˈn̪i.ku/ | verb |
 | `sephaki` | current | /se̞.ˈɸä.ki/ | noun |
@@ -870,7 +869,7 @@
 | `serao` | old | /se̞.ˈrä.o̞/ | adjective |
 | `serathi` | principled | /se̞.ˈrä.θi/ | adjective |
 | `seroli` | mature | /se̞.ˈro̞.li/ | adjective |
-| `seru` | commit | /ˈse̞.ru/ | verb |
+| `seruni` | commit | /se̞.ˈru.n̪i/ | verb |
 | `sethoni` | handoff | /se̞.ˈθo̞.n̪i/ | verb |
 | `sewaro` | transmit | /se̞.ˈwä.ro̞/ | verb |
 | `sha` | QUOT.COMP | /ˈʃä/ | complementizer |
@@ -895,9 +894,9 @@
 | `shela` | art | /ˈʃe̞.lä/ | noun |
 | `shelami` | MOST | /ʃe̞.ˈlä.mi/ | quantifier |
 | `shelao` | SUMM | /ʃe̞.ˈlä.o̞/ | discourse |
+| `shelema` | signify | /ʃe̞.ˈle̞.mä/ | verb |
 | `sheli` | impatient | /ˈʃe̞.li/ | adjective |
 | `shelira` | forest | /ʃe̞.ˈli.rä/ | noun |
-| `shelo` | signify | /ˈʃe̞.lo̞/ | verb |
 | `sheloa` | bloom | /ʃe̞.ˈlo̞.ä/ | verb |
 | `sheloi` | MANY | /ʃe̞.ˈlo̞.i/ | quantifier |
 | `shelomu` | understand | /ʃe̞.ˈlo̞.mu/ | verb |
@@ -911,11 +910,11 @@
 | `sheo` | THAN | /ˈʃe̞.o̞/ | preposition |
 | `sheori` | communicate | /ʃe̞.ˈo̞.ri/ | verb |
 | `sheraki` | search | /ʃe̞.ˈrä.ki/ | verb |
+| `sheramu` | slow | /ʃe̞.ˈrä.mu/ | adjective |
 | `sherelo` | right (normative) | /ʃe̞.ˈre̞.lo̞/ | noun |
 | `shereni` | entitlement | /ʃe̞.ˈre̞.n̪i/ | noun |
 | `sherewa` | claim | /ʃe̞.ˈre̞.wä/ | verb |
 | `shero` | night | /ˈʃe̞.ro̞/ | noun |
-| `sheru` | slow | /ˈʃe̞.ru/ | adjective |
 | `shewo` | true | /ˈʃe̞.wo̞/ | adjective |
 | `shia` | 3SG | /ˈʃi.ä/ | pronoun |
 | `shila` | winter | /ˈʃi.lä/ | noun |
@@ -941,8 +940,8 @@
 | `shorela` | REPH | /ʃo̞.ˈre̞.lä/ | discourse |
 | `shorema` | contribute | /ʃo̞.ˈre̞.mä/ | verb |
 | `shorenu` | immune | /ʃo̞.ˈre̞.n̪u/ | adjective |
-| `shoru` | dull | /ˈʃo̞.ru/ | adjective |
 | `shorui` | weary | /ʃo̞.ˈru.i/ | adjective |
+| `shorune` | dull | /ʃo̞.ˈru.n̪e̞/ | adjective |
 | `shorupo` | protect | /ʃo̞.ˈru.po̞/ | verb |
 | `shua` | come | /ˈʃu.ä/ | verb |
 | `shumeko` | sticky | /ʃu.ˈme̞.ko̞/ | adjective |
@@ -996,11 +995,11 @@
 | `soneho` | tradeoff | /so̞.ˈn̪e̞.ho̞/ | noun |
 | `sonu` | alone | /ˈso̞.n̪u/ | adjective |
 | `sophae` | cotton | /so̞.ˈɸä.e̞/ | noun |
-| `sorai` | insight | /so̞.ˈrä.i/ | noun |
+| `sorame` | insight | /so̞.ˈrä.me̞/ | noun |
 | `soranu` | screen | /so̞.ˈrä.n̪u/ | verb |
 | `sorila` | cultivate | /so̞.ˈri.lä/ | verb |
 | `soriu` | yellow | /so̞.ˈri.u/ | adjective |
-| `sorui` | circle | /so̞.ˈru.i/ | noun |
+| `sorule` | circle | /so̞.ˈru.le̞/ | noun |
 | `sotira` | hang | /so̞.ˈt̪i.rä/ | verb |
 | `sowelu` | disabled | /so̞.ˈwe̞.lu/ | adjective |
 | `soweri` | reach | /so̞.ˈwe̞.ri/ | verb |
@@ -1013,6 +1012,7 @@
 | `sukima` | fear | /su.ˈki.mä/ | noun |
 | `sulae` | warm | /su.ˈlä.e̞/ | adjective |
 | `sulai` | musician | /su.ˈlä.i/ | noun |
+| `sulema` | exclude | /su.ˈle̞.mä/ | verb |
 | `suliwa` | snake | /su.ˈli.wä/ | noun |
 | `sulopa` | soup | /su.ˈlo̞.pä/ | noun |
 | `suloru` | fever | /su.ˈlo̞.ru/ | noun |
@@ -1040,11 +1040,11 @@
 | `tei` | UNTIL | /ˈt̪e̞.i/ | preposition |
 | `tekari` | straight | /t̪e̞.ˈkä.ri/ | adjective |
 | `teku` | short | /ˈt̪e̞.ku/ | adjective |
+| `telame` | amphibian | /t̪e̞.ˈlä.me̞/ | noun |
 | `teli` | bell | /ˈt̪e̞.li/ | noun |
 | `telo` | farmer | /ˈt̪e̞.lo̞/ | noun |
 | `telua` | accurate | /t̪e̞.ˈlu.ä/ | adjective |
 | `telui` | rhythm | /t̪e̞.ˈlu.i/ | noun |
-| `teluno` | amphibian | /t̪e̞.ˈlu.n̪o̞/ | noun |
 | `temoe` | tend | /t̪e̞.ˈmo̞.e̞/ | verb |
 | `temu` | guild | /ˈt̪e̞.mu/ | noun |
 | `teneki` | tight | /t̪e̞.ˈn̪e̞.ki/ | adjective |
@@ -1060,12 +1060,12 @@
 | `tewema` | partner | /t̪e̞.ˈwe̞.mä/ | noun |
 | `tha` | DECL.COMP | /ˈθä/ | complementizer |
 | `thaemo` | precious | /θä.ˈe̞.mo̞/ | adjective |
-| `thaemu` | sincere | /θä.ˈe̞.mu/ | adjective |
 | `thaeso` | midday | /θä.ˈe̞.so̞/ | noun |
 | `thalo` | walk | /ˈθä.lo̞/ | verb |
 | `thalume` | ancestor | /θä.ˈlu.me̞/ | noun |
 | `thaluni` | kin | /θä.ˈlu.n̪i/ | noun |
 | `thaluro` | ocean | /θä.ˈlu.ro̞/ | noun |
+| `thamei` | sincere | /θä.ˈme̞.i/ | adjective |
 | `thape` | burn | /ˈθä.pe̞/ | verb |
 | `thapori` | thresh | /θä.ˈpo̞.ri/ | verb |
 | `thasu` | modest | /ˈθä.su/ | adjective |
@@ -1083,13 +1083,13 @@
 | `thekopa` | recipe | /θe̞.ˈko̞.pä/ | noun |
 | `thela` | how | /ˈθe̞.lä/ | interrogative |
 | `thelai` | balm | /θe̞.ˈlä.i/ | noun |
+| `thelane` | dialogue | /θe̞.ˈlä.n̪e̞/ | verb |
 | `thelao` | CONS | /θe̞.ˈlä.o̞/ | discourse |
 | `theli` | EACH | /ˈθe̞.li/ | quantifier |
 | `thelima` | describe | /θe̞.ˈli.mä/ | verb |
 | `theloa` | truth | /θe̞.ˈlo̞.ä/ | noun |
 | `theloma` | justice | /θe̞.ˈlo̞.mä/ | noun |
 | `thelomi` | lake | /θe̞.ˈlo̞.mi/ | noun |
-| `thelu` | dialogue | /ˈθe̞.lu/ | verb |
 | `thelui` | sanctuary | /θe̞.ˈlu.i/ | noun |
 | `thelumo` | ritual | /θe̞.ˈlu.mo̞/ | noun |
 | `theluo` | steward | /θe̞.ˈlu.o̞/ | noun |
@@ -1097,8 +1097,8 @@
 | `themio` | reflect | /θe̞.ˈmi.o̞/ | verb |
 | `themo` | THING.CLF | /ˈθe̞.mo̞/ | classifier |
 | `themoka` | treasure | /θe̞.ˈmo̞.kä/ | noun |
-| `themore` | argument | /θe̞.ˈmo̞.re̞/ | noun |
-| `themui` | faith | /θe̞.ˈmu.i/ | verb |
+| `themone` | argument | /θe̞.ˈmo̞.n̪e̞/ | noun |
+| `themuna` | faith | /θe̞.ˈmu.n̪ä/ | verb |
 | `thena` | thing | /ˈθe̞.n̪ä/ | noun |
 | `thenari` | deer | /θe̞.ˈn̪ä.ri/ | noun |
 | `thenoi` | falls-short | /θe̞.ˈn̪o̞.i/ | verb |
@@ -1114,7 +1114,7 @@
 | `thereo` | mediator | /θe̞.ˈre̞.o̞/ | noun |
 | `theriko` | frost | /θe̞.ˈri.ko̞/ | noun |
 | `therilu` | rest | /θe̞.ˈri.lu/ | verb |
-| `thero` | fire | /ˈθe̞.ro̞/ | noun |
+| `therona` | fire | /θe̞.ˈro̞.n̪ä/ | noun |
 | `theru` | thick | /ˈθe̞.ru/ | adjective |
 | `therua` | eager | /θe̞.ˈru.ä/ | adjective |
 | `thesa` | careful | /ˈθe̞.sä/ | adjective |
@@ -1156,12 +1156,12 @@
 | `thonuki` | fail | /θo̞.ˈn̪u.ki/ | verb |
 | `thophe` | sow | /ˈθo̞.ɸe̞/ | verb |
 | `thorae` | facilitator | /θo̞.ˈrä.e̞/ | noun |
-| `thorai` | bless | /θo̞.ˈrä.i/ | verb |
 | `thorea` | ceremony | /θo̞.ˈre̞.ä/ | noun |
 | `thorelu` | converse | /θo̞.ˈre̞.lu/ | verb |
+| `thoreni` | bless | /θo̞.ˈre̞.n̪i/ | verb |
 | `thorima` | taste | /θo̞.ˈri.mä/ | verb |
-| `thoru` | proud | /ˈθo̞.ru/ | adjective |
 | `thorui` | beginning | /θo̞.ˈru.i/ | noun |
+| `thoruna` | proud | /θo̞.ˈru.n̪ä/ | adjective |
 | `thosami` | compatible | /θo̞.ˈsä.mi/ | adjective |
 | `thowia` | born | /θo̞.ˈwi.ä/ | verb |
 | `thua` | fair | /ˈθu.ä/ | adjective |
@@ -1200,8 +1200,8 @@
 | `toka` | hammer | /ˈt̪o̞.kä/ | noun |
 | `tokemi` | fungus | /t̪o̞.ˈke̞.mi/ | noun |
 | `tolae` | leg | /t̪o̞.ˈlä.e̞/ | noun |
+| `tolena` | staff | /t̪o̞.ˈle̞.n̪ä/ | noun |
 | `toloi` | messenger | /t̪o̞.ˈlo̞.i/ | noun |
-| `tolu` | staff | /ˈt̪o̞.lu/ | noun |
 | `tomae` | floor | /t̪o̞.ˈmä.e̞/ | noun |
 | `tomewu` | urine | /t̪o̞.ˈme̞.wu/ | noun |
 | `tomi` | pot | /ˈt̪o̞.mi/ | noun |
@@ -1214,7 +1214,7 @@
 | `tua` | no | /ˈt̪u.ä/ | interjection |
 | `tukelu` | recycle | /t̪u.ˈke̞.lu/ | verb |
 | `tukiro` | review | /t̪u.ˈki.ro̞/ | verb |
-| `tuko` | sour | /ˈt̪u.ko̞/ | adjective |
+| `tukoni` | sour | /t̪u.ˈko̞.n̪i/ | adjective |
 | `tulawe` | reversible | /t̪u.ˈlä.we̞/ | adjective |
 | `tuleno` | frog | /t̪u.ˈle̞.n̪o̞/ | noun |
 | `tulira` | tail | /t̪u.ˈli.rä/ | noun |
@@ -1311,14 +1311,14 @@
 | `whinu` | smell | /ˈʍi.n̪u/ | verb |
 | `whishela` | whisper | /ʍi.ˈʃe̞.lä/ | verb |
 | `whoa` | whole | /ˈʍo̞.ä/ | adjective |
-| `whola` | invite | /ˈʍo̞.lä/ | verb |
+| `wholeo` | invite | /ʍo̞.ˈle̞.o̞/ | verb |
 | `whori` | mend | /ˈʍo̞.ri/ | verb |
 | `whu` | REL | /ˈʍu/ | complementizer |
 | `whunei` | breathe | /ʍu.ˈn̪e̞.i/ | verb |
 | `whuo` | WITHOUT | /ˈʍu.o̞/ | preposition |
 | `wi` | two | /ˈwi/ | numeral |
 | `wia` | how many | /ˈwi.ä/ | interrogative |
-| `wiero` | imaginative | /wi.ˈe̞.ro̞/ | adjective |
+| `wiame` | imaginative | /wi.ˈä.me̞/ | adjective |
 | `wilanu` | dissolve | /wi.ˈlä.n̪u/ | verb |
 | `wilao` | long-for | /wi.ˈlä.o̞/ | verb |
 | `wile` | play | /ˈwi.le̞/ | verb |
@@ -1333,7 +1333,7 @@
 | `wireki` | prognosis | /wi.ˈre̞.ki/ | noun |
 | `wireo` | future | /wi.ˈre̞.o̞/ | noun |
 | `wiresu` | postpone | /wi.ˈre̞.su/ | verb |
-| `wiroa` | hopeful | /wi.ˈro̞.ä/ | adjective |
+| `wirona` | hopeful | /wi.ˈro̞.n̪ä/ | adjective |
 | `wiru` | basket | /ˈwi.ru/ | noun |
 | `wirua` | wet | /wi.ˈru.ä/ | adjective |
 | `wishe` | swim | /ˈwi.ʃe̞/ | verb |
@@ -1344,7 +1344,7 @@
 | `woeli` | natural | /wo̞.ˈe̞.li/ | adjective |
 | `woenu` | tame | /wo̞.ˈe̞.n̪u/ | adjective |
 | `wolea` | wood | /wo̞.ˈle̞.ä/ | noun |
-| `wolu` | healthy | /ˈwo̞.lu/ | adjective |
+| `wolumi` | healthy | /wo̞.ˈlu.mi/ | adjective |
 | `womu` | home | /ˈwo̞.mu/ | noun |
 | `womuri` | household | /wo̞.ˈmu.ri/ | noun |
 | `wonepa` | table | /wo̞.ˈn̪e̞.pä/ | noun |

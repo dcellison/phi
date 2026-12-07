@@ -1,10 +1,11 @@
 {
-  "word": "tolu",
+  "word": "tolena",
   "gloss": "staff",
-  "ipa": "/ˈt̪o̞.lu/",
+  "ipa": "/t̪o̞.ˈle̞.n̪ä/",
   "syllables": [
     "to",
-    "lu"
+    "le",
+    "na"
   ],
   "pos": "noun",
   "search_terms": [
@@ -12,11 +13,11 @@
     "walking stick",
     "support pole"
   ],
-  "description": "Held in the hand, a long pole is 'tolu' when it supports balance, tests the ground, or steadies walking. A ceremonial staff can take the same noun when its pole form matters, but a group's workers or members are named through their roles rather than this English homonym.",
-  "articulatory_notes": "Touch the tongue tip to the upper teeth for dental 't' and release into stressed mid-back rounded 'o'. Place the tongue tip at the alveolar ridge for lateral 'l', then raise the back of the tongue and keep the lips rounded for 'u'.",
+  "description": "Held in the hand, a long pole is 'tolena' when it supports balance, tests the ground, or steadies walking. A ceremonial staff can take the same noun when its pole form matters, but a group's workers or members are named through their roles rather than this English homonym.",
+  "articulatory_notes": "Touch the tongue tip to the upper teeth for dental 't' and release into mid-back rounded 'o'. Place the tongue tip at the alveolar ridge for lateral 'l' and spread the lips for stressed mid-front 'e'. Bring the tongue tip back to the teeth for voiced dental 'n' and open into central 'a'.",
   "examples": [
     {
-      "phi": "mia roe tolu thalo.",
+      "phi": "mia roe tolena thalo.",
       "translation": "I walk with a staff."
     }
   ],
