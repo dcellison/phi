@@ -124,7 +124,7 @@
 
 ## Ecological Systems and Material Life
 
-*58 words in this learning path.*
+*57 words in this learning path.*
 
 | Word | Gloss | Part of speech |
 |---|---|---|
@@ -177,7 +177,6 @@
 | `terura` | system | noun |
 | `thapori` | thresh | verb |
 | `theluo` | steward | noun |
-| `thewaki` | electricity | noun |
 | `thirulo` | output | noun |
 | `tukelu` | recycle | verb |
 | `turelo` | feedback | noun |
@@ -189,7 +188,7 @@
 
 ## Household and Daily Life
 
-*47 words in this learning path.*
+*46 words in this learning path.*
 
 | Word | Gloss | Part of speech |
 |---|---|---|
@@ -230,7 +229,6 @@
 | `tapuri` | lid | noun |
 | `thekopa` | recipe | noun |
 | `therapi` | boil | verb |
-| `thewaki` | electricity | noun |
 | `tholupi` | room | noun |
 | `tukelu` | recycle | verb |
 | `welotu` | mix | verb |
@@ -341,7 +339,7 @@
 
 ## Systems and Shared Infrastructure
 
-*50 words in this learning path.*
+*49 words in this learning path.*
 
 | Word | Gloss | Part of speech |
 |---|---|---|
@@ -387,7 +385,6 @@
 | `sumeri` | temperature | noun |
 | `takori` | load | noun |
 | `terura` | system | noun |
-| `thewaki` | electricity | noun |
 | `thirulo` | output | noun |
 | `thonuki` | fail | verb |
 | `thosami` | compatible | adjective |
@@ -398,7 +395,7 @@
 
 ## Work, Craft, and Repair
 
-*77 words in this learning path.*
+*76 words in this learning path.*
 
 | Word | Gloss | Part of speech |
 |---|---|---|
@@ -465,7 +462,6 @@
 | `thapori` | thresh | verb |
 | `thaweno` | reward | noun |
 | `thesani` | skill | noun |
-| `thewaki` | electricity | noun |
 | `thimelo` | pace | noun |
 | `thimora` | schedule | noun |
 | `thonuki` | fail | verb |

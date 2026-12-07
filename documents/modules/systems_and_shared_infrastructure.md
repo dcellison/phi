@@ -1,6 +1,6 @@
 # Systems and Shared Infrastructure
 
-**Status:** **Established vocabulary module** with 33 module roots coined here, 50 current memberships, and base-vocabulary `phelure` store; ordinary Phi grammar.
+**Status:** **Established vocabulary module** with 32 module roots coined here, 49 current memberships, and base-vocabulary `phelure` store and `thewaki` electricity; ordinary Phi grammar.
 
 ## Charter
 
@@ -61,13 +61,13 @@ The target-prose review migrates every inherited Systems entry and returns to th
 
 | Family | Roots added in this pass | What the pass now distinguishes |
 |---|---|---|
-| Electrical phenomena | `thewaki` electricity, `rishonu` electric charge, `sephaki` electric current | Electricity as the broad physical field; charge as a property of matter; current as charge in motion; `thewaki kenua` as electrical energy rather than electricity, supply, and energy becoming one vague category. |
+| Electrical phenomena | `rishonu` electric charge, `sephaki` electric current | Charge as a property of matter; current as charge in motion. Base `thewaki` electricity is the broad physical field, with `thewaki kenua` as electrical energy rather than electricity, supply, and energy becoming one vague category. |
 | Electrical parameters and rates | `poweshi` voltage, `phoselu` technical power | Potential difference between two stated points; rate of energy transfer or conversion; exact readings and units remain in their source records. |
 | Analytical relations | `wuneri` variable, `hosari` correlation | A named feature that may take different values; an observed relation between variables that supplies no cause. |
 | Whole-level change | `harusi` emergence | A pattern at the level of a whole that arises through component interactions; novelty or surprise alone falls short. |
 | Anticipatory control | `naropu` feedforward | Control that acts from an observed or expected input before output returns, distinct from feedback and prediction alone. |
 
-`harusi` and `hosari` also join Philosophical Reasoning and Ecological Systems and Material Life; `hosari` and `wuneri` join Medical and Bodily Care where observations are compared without collapsing a variable into its value. The Ecological completeness pass adds `sumeri` temperature, `wimura` humidity, and `keruma` illumination to Systems as environmental parameters. Electrical terms enter every established learning path that genuinely needs them. Membership changes where a learner encounters a word, not what the word means.
+`harusi` and `hosari` also join Philosophical Reasoning and Ecological Systems and Material Life; `hosari` and `wuneri` join Medical and Bodily Care where observations are compared without collapsing a variable into its value. The Ecological completeness pass adds `sumeri` temperature, `wimura` humidity, and `keruma` illumination to Systems as environmental parameters. Electrical terms enter every established learning path that genuinely needs them. Membership changes where a learner encounters a word, not what the word means. `thewaki` electricity, coined in this pass and classified in four learning paths, became base vocabulary on 2026-12-07 under D144, because electricity is an ordinary word of daily life and a battery, `thewaki molu`, is said with it.
 
 ## Concepts Kept Compositional
 

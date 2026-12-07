@@ -153,7 +153,7 @@ A registered compound can be used when its recorded analysis fits. Free composit
 | `newu shane` | new telling | news | News is whatever someone tells that the listener has not heard yet. Because `shane` is a verb of telling, there is always a teller to ask how they know. |
 | `howeli rolu` | wind wheel | windmill; wind turbine | The wind turns the wheel, and the phrase stops there. Grinding grain or making electricity is what the wheel is then put to. |
 | `roke keli` | moving device | motor; engine | The motor is the device that makes the rest move. What feeds it can stand in front. |
-| `kenua phelure keli` | energy-storing device | battery | A battery takes energy in now and gives it back later. It may be one cell in a lamp or a bank of them under a roof. |
+| `thewaki molu` | electricity container | battery | A battery holds electricity for later, as a jar holds grain. It may be one cell in a lamp or a bank of them under a roof. |
 | `kimopa keli` | photographing device | camera | The camera is named for the one thing it is for. |
 | `roke kimopa` | moving photograph | film; video | A film is photographs shown fast enough to move, whether they sit on a reel or a screen. |
 | `morume muila` | rotted earth | compost | Kitchen scraps and fallen leaves rot down into something dark that goes back on the garden. The phrase follows that material from the heap to the bed. |
