@@ -326,7 +326,7 @@
 | `weno` | when |
 | `wia` | how many |
 
-## noun (591)
+## noun (596)
 
 | Word | Gloss |
 |---|---|
@@ -408,6 +408,7 @@
 | `kitenu` | corner |
 | `koewi` | input |
 | `kohura` | noise |
+| `kokapi` | chicken |
 | `kolai` | pigment |
 | `kolupe` | bucket |
 | `koma` | head |
@@ -573,6 +574,7 @@
 | `nekuma` | meat |
 | `neparu` | cloud |
 | `nepha` | medicine |
+| `nesile` | eyebrow |
 | `nira` | cord |
 | `nireku` | insect |
 | `niro` | web |
@@ -631,6 +633,7 @@
 | `pelowa` | meadow |
 | `pelua` | paper |
 | `pemaru` | hazard |
+| `pemuki` | pig |
 | `penuwa` | page |
 | `perola` | rose |
 | `peshiro` | infection |
@@ -794,8 +797,10 @@
 | `suro` | rope |
 | `takori` | load |
 | `talua` | shoulder |
+| `tamoha` | thigh |
 | `tapulo` | jar |
 | `tapuri` | lid |
+| `tariki` | fox |
 | `teli` | bell |
 | `telo` | farmer |
 | `telui` | rhythm |

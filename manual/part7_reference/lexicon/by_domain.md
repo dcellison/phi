@@ -1436,7 +1436,7 @@
 | `wero` | honest | a person's choice not to deceive in speech or conduct |
 | `whepelo` | retaliate | a harmful reprisal directed at someone for an earlier act |
 
-## nature (250)
+## nature (253)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -1470,6 +1470,7 @@
 | `kewati` | thorn | a stiff sharp point growing from a plant structure |
 | `kirae` | crystal | ordered mineral or other solid structures found in natural settings |
 | `kirua` | sand | loose grains transported and deposited by water, wind, or gravity |
+| `kokapi` | chicken | the familiar yard bird kept for its eggs |
 | `koremu` | bark | protective outer tissue on woody stems and roots |
 | `kosha` | field | open land managed for crops, grazing, or another land practice |
 | `koshira` | grove | a small stand of trees considered as one place |
@@ -1570,6 +1571,7 @@
 | `peloru` | flower | the reproductive structure of a flowering plant |
 | `pelowa` | meadow | open land dominated by grasses and other non-woody plants |
 | `pelui` | cold | low temperature in air, water, weather, or a season |
+| `pemuki` | pig | a familiar farm animal and its wild kin in the woods |
 | `perawi` | expose | an ecological relation among organisms, places, materials, and energy |
 | `perola` | rose | a rose shrub or its flower, resolved by context |
 | `pesenu` | pollute | harmful change in ecological media, conditions, or use |
@@ -1631,6 +1633,7 @@
 | `sunai` | health | the condition of life-sustaining functions in an organism or living system |
 | `sunoe` | regenerate | regrowth or replenishment in a living system |
 | `talome` | restore | ecological work towards a selected reference condition |
+| `tariki` | fox | a familiar wild animal of fields and woods, and of fables |
 | `telo` | farmer | work through soil and water, shaped by weather, seed, and living growth |
 | `teluno` | amphibian | a vertebrate class that includes frogs, salamanders, and caecilians |
 | `temoe` | tend | regular work with a garden, animal, or other living thing |
@@ -1691,7 +1694,7 @@
 | `wosanu` | absorb | soil or a living body taking in water or another material |
 | `wotami` | shrub | a usually low woody plant with several stems near the ground |
 
-## physical (532)
+## physical (534)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -1763,7 +1766,7 @@
 | `kiru` | chisel | a tool that concentrates guided pressure at a shaped cutting edge |
 | `kirua` | sand | a granular material of small durable particles |
 | `kishu` | thirsty | the need for water or another drink as felt in the body |
-| `kitenu` | corner | the part of a table, a cloth, or a building where two of its sides turn |
+| `kitenu` | corner | the part of a table or a building where two of its sides turn |
 | `kiwate` | bite | tooth contact strong enough to grip or mark |
 | `koewi` | input | matter or energy crossing into a selected system |
 | `kohura` | noise | sound heard as irregular, indistinct, or interfering in context |
@@ -1907,6 +1910,7 @@
 | `nepha` | medicine | a substance used to prevent, relieve, or treat a health condition |
 | `nephoru` | treat | an action directed towards bodily or health change |
 | `neri` | cool | temperature below warm but milder than cold |
+| `nesile` | eyebrow | the hair on the ridge above the eye |
 | `newai` | fresh | retention of an expected recent quality before spoilage or fading |
 | `nila` | see | perception through sight |
 | `nira` | cord | several strands held together as a flexible line |
@@ -2108,6 +2112,7 @@
 | `suro` | rope | multiple strands constructed into a flexible line |
 | `takori` | load | a demand placed on material support, transmission, or processing |
 | `talua` | shoulder | the joint and region where an arm meets the torso |
+| `tamoha` | thigh | the upper leg, between the hip and the knee |
 | `tapu` | close | a door, lid, or container moved into closure |
 | `tapulo` | jar | a holder reached through an opening wider than a bottle neck |
 | `tapuri` | lid | a separate object that meets the rim of a container |

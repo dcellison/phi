@@ -139,6 +139,14 @@ D141 coins `tumana` (bend), `sotira` (hang), `rikina` (twist), `supili` (wrap), 
 
 Several of these units are in certified works and need fresh source-blind derivation under D102 if they change. The teaching documents do not teach these nine words or `manushi` (sign). Two parked pamphlet pages name the quotative frame verbs as four and now understate canon, which lists `manushi` as a fifth: `pamphlets/spoken_punctuation/03_the_quotation_marks.md` and `pamphlets/complementizers/05_quotative_sha_sho.md`.
 
+D142 coins `pemuki` (pig), `kokapi` (chicken), `tamoha` (thigh), `nesile` (eyebrow), and `tariki` (fox), and registers `kaelo kirae` (sugar), `nuora phireo` (vegetable), `whila nireku` (louse), and `mirae whila` (eyelash). The same parking applies and nothing in the texts was changed. No source line says sugar, spice, pig, fox, lizard, turtle, louse, or thigh.
+
+- The fowl-house, written `pelori womu` (bird house), now `kokapi womu`: `velveteen_rabbit` 317, 329.
+- Knit his brows, written with `komeri` (forehead), to be read for `nesile`: `news_from_nowhere/chapter_04` 102. The brow that is mopped or written upon is the forehead and rightly keeps `komeri`: `gibran/on_work` 11; `north_wind_and_sun` 13.
+- Cabbages and turnips, written `kosha nuora` (field food), to be read against `nuora phireo`: `news_from_nowhere/chapter_06` 11.
+
+The teaching documents do not teach these five words or the four compounds.
+
 ### Text lines awaiting the small-words sweep
 
 Status: Parked by the maintainer's instruction of 2026-11-24 that the language is settled first and the texts are swept once afterwards.
