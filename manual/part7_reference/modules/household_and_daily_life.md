@@ -304,7 +304,7 @@ PROX food PST spoil.
 (This food spoiled.)
 ```
 
-Ecological `morume` decompose follows the material process, while `mukesi` follows the lost household use. A spoiled food may decompose, but the two claims answer different questions.
+Core `morume` decompose follows the material process, while `mukesi` follows the lost household use. A spoiled food may decompose, but the two claims answer different questions.
 
 ## Heat, mixing, sifting, and kneading
 

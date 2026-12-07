@@ -1,0 +1,37 @@
+{
+  "word": "sinaro",
+  "gloss": "internet",
+  "ipa": "/si.ˈn̪ä.ro̞/",
+  "syllables": [
+    "si",
+    "na",
+    "ro"
+  ],
+  "pos": "noun",
+  "search_terms": [
+    "the net",
+    "online",
+    "world network"
+  ],
+  "description": "The letter that took a week by boat now arrives before the tea is poured. 'sinaro' is the internet, the one network of devices that reaches around the earth, over which people write to one another and read what others have set down. Any other network is a 'phaliso' (network), and a particular site or address keeps its own name beside the Phi.",
+  "articulatory_notes": "The tongue blade rises toward the ridge and air hisses through the gap for 's', then the vowel is high front 'i'. For dental 'n' the tip touches behind the upper teeth, and it drops for stressed open central 'a'. One tap of the tip gives 'r' before mid back 'o'.",
+  "usage_notes": "Being online is a matter of place: 'mua sinaro' (on the internet). What travels over it goes 'thue sinaro' (through the internet).",
+  "examples": [
+    {
+      "phi": "mia mua sinaro ha nophi to theo.",
+      "translation": "I read this story on the internet."
+    },
+    {
+      "phi": "lo mia thue sinaro wei wheo ku milaro sepho.",
+      "translation": "We send the elder messages over the internet."
+    },
+    {
+      "phi": "ha womu sinaro ma phelu.",
+      "translation": "This home has no internet."
+    }
+  ],
+  "semantic_domains": {
+    "communication": "the worldwide network people use to write to and read one another",
+    "creation": "a made system of connected devices that spans the earth"
+  }
+}

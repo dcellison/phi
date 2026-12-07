@@ -1242,6 +1242,27 @@
         "CV-ORD-68",
         "CV-ORD-69"
       ]
+    },
+    {
+      "id": "ordinary-words-seventh-set",
+      "heading": "Ordinary words, seventh set",
+      "migration_status": "complete",
+      "decision_status": "closed",
+      "candidate_ids": [
+        "CV-ORD-70",
+        "CV-ORD-71",
+        "CV-ORD-72",
+        "CV-ORD-73",
+        "CV-ORD-74",
+        "CV-ORD-75",
+        "CV-ORD-76",
+        "CV-ORD-77",
+        "CV-ORD-78",
+        "CV-ORD-79",
+        "CV-ORD-80",
+        "CV-ORD-81",
+        "CV-ORD-82"
+      ]
     }
   ],
   "candidates": [
@@ -3363,7 +3384,7 @@
       "concept": "cycles, powered road vehicles, public transport vehicles, aircraft, and other transport classes",
       "status": "deferred",
       "placement": "Systems, Accessibility, Built Environment, Ecological, base, or exact source material according to connected use",
-      "summary": "A bicycle and bus do not ask the same thing of a route, body, energy source, or shared service, and an aircraft differs again. Existing vocabulary can describe their movement, construction, carrying role, and source of energy until one class repeatedly needs a direct Phi word.",
+      "summary": "A bicycle and bus do not ask the same thing of a route, body, energy source, or shared service, and an aircraft differs again. Existing vocabulary can describe their movement, construction, carrying role, and source of energy until one class repeatedly needs a direct Phi word. The bicycle met that test on 2026-12-07, because its description could not be counted, and has `tiliku` under `CV-ORD-70`.",
       "revisit_when": "a connected mobility, access, infrastructure, ecological, repair, or literary scenario repeatedly loses one transport distinction in transparent description",
       "batches": [
         "tools-travel-and-practical-objects",
@@ -4013,11 +4034,11 @@
       "id": "CV-ECO-05",
       "concept": "organic matter, compost, and direct reuse",
       "status": "compositional",
-      "placement": "Ecological material and process expressions",
-      "summary": "Living-derived material, managed decomposing garden material, and a returned input preserve three different material histories. Recycling keeps its separate transformation process. Exact compost grades and organic fractions retain their source terminology.",
+      "placement": "Ecological material and process expressions; compost is registered base `morume muila` under `CV-ORD-82`",
+      "summary": "Living-derived material, compost as rotted earth, and a returned input preserve three different material histories. Recycling keeps its separate transformation process. Exact compost grades and organic fractions retain their source terminology.",
       "expressions": [
         "shaemu muralo",
-        "thepalu morume muralo",
+        "morume muila",
         "turema koewi"
       ],
       "batches": [
@@ -6378,11 +6399,11 @@
     },
     {
       "id": "CV-ORD-13",
-      "concept": "the remaining ordinary words listed by the November 2026 assessment",
+      "concept": "the ordinary words on the November 2026 assessment's list that the maintainer set aside",
       "status": "deferred",
       "placement": "base vocabulary, each to be decided as covered, composed, coined, or refused",
-      "summary": "Not yet examined one by one: compost, farm, bicycle, battery, turbine, engine, internet, street, shop, hospital, news, photograph. Set aside by the maintainer and not to be examined until the maintainer raises them: destroy and ugly (2026-11-25), and steal, win, law, god, and pray (2026-12-07). The first six sets showed that about half of such items are covered and lack only a search term, a registered compound, or a line of usage, so the list is a set of questions and not a set of coinages.",
-      "revisit_when": "The maintainer commissions the next ordinary-vocabulary set for assessment recommendation 22.",
+      "summary": "The seven sets under assessment recommendation 22 have examined every other word on the list. Set aside by the maintainer and not to be examined until the maintainer raises them: destroy and ugly (2026-11-25), and steal, win, law, god, and pray (2026-12-07).",
+      "revisit_when": "The maintainer raises one of the seven set-aside words.",
       "batches": [
         "ordinary-words-first-set"
       ]
@@ -7290,6 +7311,206 @@
       ],
       "batches": [
         "ordinary-words-sixth-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-70",
+      "concept": "bicycle",
+      "status": "implemented",
+      "placement": "base travel vocabulary",
+      "summary": "Readers took `wi rolu keli` (two-wheel device) as a bicycle at 85 percent, but a phrase that opens with a numeral cannot be counted: three of them would read as five wheel-devices. `paloi rolu keli` read at 80 and 70, with scooter and skates beside it. By the maintainer's ruling of 2026-12-07 noun `tiliku` is the pedalled cycle. This settles the cycle part of `CV-TRAVEL-03`; the other transport classes stay deferred there.",
+      "implementation": {
+        "words": [
+          "tiliku"
+        ],
+        "files": [
+          "vocabulary/content/bicycle.json"
+        ]
+      },
+      "batches": [
+        "ordinary-words-seventh-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-71",
+      "concept": "shop",
+      "status": "implemented",
+      "placement": "base place vocabulary, beside the refusal of buying and selling",
+      "summary": "Readers took `wisola womu` as market at 72 and shop at 62, and `thiku wisola lokue` as shop at 60 and small market at 50. A shop whose goods wait for whoever needs them is also no exchange. By the maintainer's ruling of 2026-12-07 noun `kepuno` is a standing place where goods are kept ready for people to come and get. The word says nothing of a return, market stays `wisola lokue`, and canon's *The economy is a gift* records the line.",
+      "implementation": {
+        "words": [
+          "kepuno"
+        ],
+        "files": [
+          "vocabulary/content/shop.json"
+        ]
+      },
+      "batches": [
+        "ordinary-words-seventh-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-72",
+      "concept": "photograph",
+      "status": "implemented",
+      "placement": "base verb whose event noun is the picture",
+      "summary": "Readers took `keru kire` (bright drawing) as a photograph at 62 and 55, and `nila sirami` (sight record) at 75 and 75. Canon's *A work is its making* makes a work the event noun of its verb, so by the maintainer's ruling of 2026-12-07 `kimopa` is a transitive verb, to take an image of something by its light with a device, and the photograph is its event noun.",
+      "implementation": {
+        "words": [
+          "kimopa"
+        ],
+        "files": [
+          "vocabulary/content/photograph.json"
+        ]
+      },
+      "batches": [
+        "ordinary-words-seventh-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-73",
+      "concept": "camera, and film or video",
+      "status": "compositional",
+      "placement": "registered compounds `kimopa keli` and `roke kimopa`",
+      "summary": "Noticed while photograph was examined. In the confirmation read both readers took `kimopa keli` (photographing device) as a camera at 93 percent and `roke kimopa` (moving photograph) as a film at 88 and 86.",
+      "expressions": [
+        "kimopa keli",
+        "roke kimopa",
+        "lo lopia mua womu ku roke kimopa nila"
+      ],
+      "batches": [
+        "ordinary-words-seventh-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-74",
+      "concept": "internet",
+      "status": "implemented",
+      "placement": "base communication vocabulary",
+      "summary": "Four readers took `muila phaliso` (earth network) as the internet at 80, 75, 70, and 65 percent; the other reading was a network in or along the ground. By the maintainer's ruling of 2026-12-07 noun `sinaro` is the one worldwide network. Other networks stay `phaliso`, and sites, services, and addresses stay source-bound under `CV-NET-02`.",
+      "implementation": {
+        "words": [
+          "sinaro"
+        ],
+        "files": [
+          "vocabulary/content/internet.json"
+        ]
+      },
+      "batches": [
+        "ordinary-words-seventh-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-75",
+      "concept": "farm",
+      "status": "compositional",
+      "placement": "registered compound `sorila lokue`",
+      "summary": "A farm is the place where cultivating is done. Readers took `sorila lokue` as a farm at 90 and 88 percent before registration and at 93 after. `telo lokue` (farmer place) read at 85 and leans on a module word.",
+      "expressions": [
+        "sorila lokue",
+        "ta wheo mua sorila lokue menui"
+      ],
+      "batches": [
+        "ordinary-words-seventh-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-76",
+      "concept": "street",
+      "status": "compositional",
+      "placement": "registered compound `silawo ruela`",
+      "summary": "`CV-TRAVEL-01` already gives `ruela` for any traversable line. Readers took `silawo ruela` (village path) as a street at 90 and 85 percent, and `womu ruela` (home path) at 50 and 45, with driveway and the way home beside it. Street becomes a search term on `ruela`.",
+      "expressions": [
+        "silawo ruela",
+        "lo lopia mua silawo ruela wile"
+      ],
+      "batches": [
+        "ordinary-words-seventh-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-77",
+      "concept": "news",
+      "status": "compositional",
+      "placement": "registered compound `newu shane`",
+      "summary": "News is a new telling. Readers took `newu shane` as news at 90 and 85 percent before registration and at 95 after; `newu sute` (new happening) read at 85 and can be one event.",
+      "expressions": [
+        "newu shane",
+        "wa thia newu shane ki hea"
+      ],
+      "batches": [
+        "ordinary-words-seventh-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-78",
+      "concept": "hospital and clinic",
+      "status": "compositional",
+      "placement": "registered compound `theala lokue`",
+      "summary": "`CV-MED-09` already describes a care place by what happens there. Readers took `theala lokue` (healing place) as a hospital at 85 percent before registration and at 90 after; `theama lokue` (care place) read at 78 and 80, with a care home beside it. It matches `whu theala miona` for doctor.",
+      "expressions": [
+        "theala lokue",
+        "shia mua theala lokue nai"
+      ],
+      "batches": [
+        "ordinary-words-seventh-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-79",
+      "concept": "battery",
+      "status": "compositional",
+      "placement": "registered compound `kenua phelure keli`",
+      "summary": "Readers took `kenua phelure keli` (energy-storing device) as a battery at 90 and 85 percent. The shorter `kenua molu` (energy container) read at 82 with a fuel tank beside it, and `thewaki molu` (electricity container) at 88 but leans on module word `thewaki`.",
+      "expressions": [
+        "kenua phelure keli",
+        "ha kenua phelure keli whemoa nai"
+      ],
+      "batches": [
+        "ordinary-words-seventh-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-80",
+      "concept": "wind turbine and windmill",
+      "status": "compositional",
+      "placement": "registered compound `howeli rolu`",
+      "summary": "The wind turns a wheel. Three readers took `howeli rolu` as a windmill or wind turbine at 85 to 88 percent before registration, and a fourth was sure of the wheel and unsure, at 60, which of the two was meant. Both confirmation readers gave 94. Turbine in general is a technical class and is described by what turns it.",
+      "expressions": [
+        "howeli rolu",
+        "lo howeli rolu mua molira ku thewaki pilewa"
+      ],
+      "batches": [
+        "ordinary-words-seventh-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-81",
+      "concept": "engine, motor, and machine",
+      "status": "compositional",
+      "placement": "registered compound `roke keli`, and base `keli`",
+      "summary": "`keli` already covers a machine, and the texts use it so. Readers took `roke keli` (moving device) as a motor at 82 and 85 percent before registration and at 90 and 92 after; `kenua keli` (energy device) read at 75 and 80 with a battery beside it.",
+      "expressions": [
+        "roke keli",
+        "keli",
+        "ha luphonu roke keli phelu"
+      ],
+      "batches": [
+        "ordinary-words-seventh-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-82",
+      "concept": "compost",
+      "status": "compositional",
+      "placement": "registered compound `morume muila`, with `morume` moved to base",
+      "summary": "`CV-ECO-05` composed compost as `thepalu morume muralo`. All four readers read compost in both phrases; `morume muila` (rotted earth) stood at 80 and 85 percent, and at 92 and 93 once registered and marked with `ku`. Both lean on `morume` (decompose), a root of the ecological module, so by the maintainer's ruling of 2026-12-07 `morume` is base vocabulary and `morume muila` is the phrase.",
+      "expressions": [
+        "morume muila",
+        "lo mia wei thepalu ku morume muila loa"
+      ],
+      "batches": [
+        "ordinary-words-seventh-set"
       ]
     }
   ],

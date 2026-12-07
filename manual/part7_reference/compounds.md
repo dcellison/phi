@@ -5,7 +5,7 @@
 
 # The Compound Registry
 
-*86 canonized compounds.*
+*96 canonized compounds.*
 
 Canonized compound idioms are multi-word expressions with a stable reading in Phi. Each entry records what the expression means and why its visible parts remain useful.
 
@@ -147,3 +147,13 @@ A registered compound can be used when its recorded analysis fits. Free composit
 | `norui ponu` | boundary door | gate | A gate is the movable closure at a boundary. The compound does not decide who set that boundary, who holds a key, or who may pass. |
 | `norui moru` | boundary wall | fence; enclosing wall | A fence gives a boundary material form, whether its construction is open or solid. Material and height can distinguish wire, rails, woven panels, masonry, or another local form. |
 | `thumiro ruela` | smoke route | chimney; flue | A chimney gives smoke a made route out of an occupied place. Draft, heat, soot, and exact safe construction remain part of the source guidance for the structure in use. |
+| `sorila lokue` | cultivating-place | farm | The farm takes its name from the work done on it. Its fields and its animals have their own words when one of them is meant. |
+| `theala lokue` | healing-place | hospital; clinic | People go there to be healed, and that is all the name says. How large the place is and who runs it are for the sentence to add. |
+| `silawo ruela` | village path | street | A street is a path with a settlement along it. Bare `ruela` still serves once the houses are in view. |
+| `newu shane` | new telling | news | News is whatever someone tells that the listener has not heard yet. Because `shane` is a verb of telling, there is always a teller to ask how they know. |
+| `howeli rolu` | wind wheel | windmill; wind turbine | The wind turns the wheel, and the phrase stops there. Grinding grain or making electricity is what the wheel is then put to. |
+| `roke keli` | moving device | motor; engine | The motor is the device that makes the rest move. What feeds it can stand in front. |
+| `kenua phelure keli` | energy-storing device | battery | A battery takes energy in now and gives it back later. It may be one cell in a lamp or a bank of them under a roof. |
+| `kimopa keli` | photographing device | camera | The camera is named for the one thing it is for. |
+| `roke kimopa` | moving photograph | film; video | A film is photographs shown fast enough to move, whether they sit on a reel or a screen. |
+| `morume muila` | rotted earth | compost | Kitchen scraps and fallen leaves rot down into something dark that goes back on the garden. The phrase follows that material from the heap to the bed. |

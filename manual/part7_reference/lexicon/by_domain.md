@@ -684,7 +684,7 @@
 | `wuneri` | variable | a selected feature used in models, records, tests, and comparisons |
 | `wurashi` | crave | attention repeatedly pulled towards satisfying a persistent desire |
 
-## communication (144)
+## communication (146)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -702,6 +702,7 @@
 | `keloa` | rough | an abrasive texture extended to the delivery of a voice or utterance |
 | `keluro` | honor | respect or tribute deliberately expressed to others |
 | `kima` | scribe | writing or copying another person's words and public records |
+| `kimopa` | photograph | a picture that shows others what was there to be seen |
 | `kiroa` | sign | a perceivable form used to convey information or instruction |
 | `kirothe` | define | making a proposed usage boundary explicit for others |
 | `kirowi` | signal | a technical communication relation that does not guarantee shared meaning |
@@ -790,6 +791,7 @@
 | `shorema` | contribute | contributing words or information to a shared exchange |
 | `sikanu` | certify | an attributed statement that selected criteria were met |
 | `sikuno` | list | items set down one after another so that they can be read back or checked |
+| `sinaro` | internet | the worldwide network people use to write to and read one another |
 | `sirami` | record | an account preserved in a form that others can receive later |
 | `sirelu` | disclose | making information known to a new recipient |
 | `siru` | marker | an agreed object that can indicate a location, boundary, or stage |
@@ -833,7 +835,7 @@
 | `whola` | invite | communicating an opening to enter or take part |
 | `wisola` | exchange | exchanging stories, knowledge, or other communicative material |
 
-## community (277)
+## community (278)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -858,6 +860,7 @@
 | `kelomi` | accept | admitting another person's presence or participation |
 | `keluro` | honor | visible recognition of a person, contribution, or relationship |
 | `keno` | custom | a social group treating a pattern as its customary way |
+| `kepuno` | shop | a place where a village's goods are kept for whoever needs them |
 | `kima` | scribe | a recognised role in keeping durable records |
 | `kiranu` | qualified | eligibility defined by a social or institutional source |
 | `kirethu` | legitimate | evaluation of an authority, role, rule, or decision within a social relation |
@@ -1115,7 +1118,7 @@
 | `womuri` | household | a person or group sharing domestic arrangements |
 | `woru` | keeper | a person recognised as responsible for stated continuing care |
 
-## creation (177)
+## creation (179)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -1139,6 +1142,7 @@
 | `keruko` | sturdy | construction able to withstand its expected use |
 | `ketora` | control | a designed relation used to influence system behavior |
 | `kima` | scribe | the skilled production and reproduction of written documents |
+| `kimopa` | photograph | making an image of what stands in front of a device |
 | `kiphira` | fault | a condition relevant to diagnosis, repair, and maintained function |
 | `kirato` | lock | a fitted mechanism made to hold a closure |
 | `kire` | shape | giving an object or image its outline and surface form |
@@ -1248,6 +1252,7 @@
 | `shorema` | contribute | contributing material or work to a made result |
 | `sileo` | silk | an animal-produced filament made into thread and fabric |
 | `sima` | thread | a fine strand used to sew or assemble textile material |
+| `sinaro` | internet | a made system of connected devices that spans the earth |
 | `sitheku` | transcribe | making a stable textual rendering of language |
 | `solai` | gold | a corrosion-resistant metal worked into thin forms and coatings |
 | `sophae` | cotton | a plant fibre spun or assembled into textile material |
@@ -1694,7 +1699,7 @@
 | `wosanu` | absorb | soil or a living body taking in water or another material |
 | `wotami` | shrub | a usually low woody plant with several stems near the ground |
 
-## physical (534)
+## physical (535)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -2156,6 +2161,7 @@
 | `thuroa` | grow | change in bodily or material size |
 | `thuroi` | resilient | return toward workable form or function after stress |
 | `thusemi` | point | a hand or finger extended to indicate a thing or place |
+| `tiliku` | bicycle | a two-wheeled vehicle driven by its rider's legs |
 | `tinako` | rigid | resistance to bending, twisting, or rearrangement under force |
 | `tinoa` | dye | a colourant taken into the receiving material instead of lying there as loose particles |
 | `tiphori` | tingling | a dispersed prickling sensation felt in a body region |
@@ -2314,7 +2320,7 @@
 | `whekelu` | magic | magic described within a personal or inherited practice |
 | `whunei` | breathe | breath used as an observable object in meditation practice |
 
-## spatial (191)
+## spatial (193)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -2327,6 +2333,7 @@
 | `kalei` | climb | travel from a lower position towards a higher one |
 | `kamo` | arrive | arrival at a destination |
 | `kelo` | frame | a structure defining the extent of an opening |
+| `kepuno` | shop | a standing place that people go to for goods |
 | `kerime` | shore | the shifting edge and wider coastal strip between land and water |
 | `keritha` | workshop | a room, building, or bounded work area |
 | `kerone` | peninsula | a water-framed extension that remains connected to larger land |
@@ -2482,6 +2489,7 @@
 | `thorui` | beginning | the opening endpoint or portion of a path or extended thing |
 | `thula` | spring | a source place from which surface water may begin to flow |
 | `thunepa` | sacred place | a particular site regarded as sacred |
+| `tiliku` | bicycle | a way of getting along paths and streets faster than walking |
 | `tomae` | floor | the lower usable plane within a room or occupied structure |
 | `tomora` | mountain | prominent high ground used in orientation and route finding |
 | `torali` | tower | a built form defined by substantial vertical extent |

@@ -1,0 +1,43 @@
+{
+  "word": "kimopa",
+  "gloss": "photograph",
+  "ipa": "/ki.ˈmo̞.pä/",
+  "syllables": [
+    "ki",
+    "mo",
+    "pa"
+  ],
+  "pos": "verb",
+  "valency": "transitive",
+  "search_terms": [
+    "take a picture",
+    "photo",
+    "snapshot"
+  ],
+  "description": "A parent holds a small device up to a child's first steps, and the steps are kept. 'kimopa' takes an image of something by its light with a device, so that it can be looked at later as it stood. 'kire' (shape) is drawing, where a hand decides every line, and in a photograph the light does that work.",
+  "articulatory_notes": "The word starts at the soft palate, where the back of the tongue holds the air for 'k' before high front 'i'. The lips come together for 'm' with the voice in the nose and open, rounded, on stressed mid back 'o'. They shut once more for unvoiced 'p' and part on open central 'a'.",
+  "sound_symbolism": "A speaker may hear a shutter in it: the lips close on 'm' and again on 'p' before the word opens on its last vowel.",
+  "usage_notes": "The thing photographed is the direct object. The device is a 'kimopa keli' and takes instrumental 'roe'. In noun position 'kimopa' is the act or the photograph itself, with whoever it shows in front: 'mia phao kimopa' (a photograph of my parent). A moving picture is 'roke kimopa'.",
+  "examples": [
+    {
+      "phi": "mia lo peloru kimopa.",
+      "translation": "I photograph the flowers."
+    },
+    {
+      "phi": "ha mia phao kimopa nai. phao mua ha kimopa limu nai.",
+      "translation": "This is a photograph of my parent. In this photograph my parent is young."
+    },
+    {
+      "phi": "wheo roe serao kimopa keli lo lopia to kimopa.",
+      "translation": "The elder photographed the children with an old camera."
+    },
+    {
+      "phi": "lo lopia mua womu ku roke kimopa nila.",
+      "translation": "The children watch a film at home."
+    }
+  ],
+  "semantic_domains": {
+    "communication": "a picture that shows others what was there to be seen",
+    "creation": "making an image of what stands in front of a device"
+  }
+}

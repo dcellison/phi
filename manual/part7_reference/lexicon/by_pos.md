@@ -326,7 +326,7 @@
 | `weno` | when |
 | `wia` | how many |
 
-## noun (596)
+## noun (599)
 
 | Word | Gloss |
 |---|---|
@@ -382,6 +382,7 @@
 | `keno` | custom |
 | `kenoa` | hemp |
 | `kenua` | energy |
+| `kepuno` | shop |
 | `kerime` | shore |
 | `keritha` | workshop |
 | `kerithe` | ice |
@@ -774,6 +775,7 @@
 | `silero` | star |
 | `sileta` | sun |
 | `sima` | thread |
+| `sinaro` | internet |
 | `siru` | marker |
 | `sitawi` | inventory |
 | `sithora` | role |
@@ -857,6 +859,7 @@
 | `thumiro` | smoke |
 | `thunai` | student |
 | `thunepa` | sacred place |
+| `tiliku` | bicycle |
 | `tinemu` | ant |
 | `tinoa` | dye |
 | `tiphori` | tingling |
@@ -1036,7 +1039,7 @@
 | `theula` | UNIV |
 | `wheli` | ANY |
 
-## verb (379)
+## verb (380)
 
 *The last column says what each verb takes. A verb marked either way lets the thing affected stand alone as its subject or be the object of whoever acts on it.*
 
@@ -1083,6 +1086,7 @@
 | `kethira` | infer | a subject and an object |
 | `ketora` | control | a subject and an object |
 | `ketumi` | hiccup | a subject |
+| `kimopa` | photograph | a subject and an object |
 | `kire` | shape | a subject and an object |
 | `kirothe` | define | a subject and an object |
 | `kisome` | assess | a subject and an object |

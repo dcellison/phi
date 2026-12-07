@@ -4,7 +4,7 @@ Dye runs from a workshop into a stream, and a fish downstream carries it in its 
 
 Like every module, the specialized words are optional and use ordinary Phi grammar. A speaker who has not learned them can always ask for a core paraphrase. Learning them does not make anyone a scientist, a landholder, or an authority on what should be done.
 
-The chapter table below introduces 30 module roots. Current classifications and later source-led additions bring the optional learning list to 59 words; base weather, material, and resource are taught alongside it. The complete list is under [Ecological Systems and Material Life in the module lexicon](../lexicon/by_module.md#ecological-systems-and-material-life).
+The chapter table below introduces 29 module roots. Current classifications and later source-led additions bring the optional learning list to 58 words; base weather, material, and resource are taught alongside it. The complete list is under [Ecological Systems and Material Life in the module lexicon](../lexicon/by_module.md#ecological-systems-and-material-life).
 
 ## Core vocabulary used by the module
 
@@ -15,7 +15,7 @@ The module does not replace what Phi already says about land, water, weather, an
 | Land and water | `muila` earth or soil, `phialu` water, `luphore` river, `phuliro` stream, `thelomi` lake, `moriwhe` sea, `thula` spring, `kosha` field |
 | Sky and immediate conditions | `pheralu` rain, `sileta` sun, `howeli` wind, `neparu` cloud, `kurisha` storm, `howenu` weather, `sukaro` hot, `sulae` warm, `neri` cool, `pelui` cold, `wirua` wet, `kurathi` dry |
 | Living beings and places | `lima` alive, `lioru` life, `limoe` creature, `nolika` animal, `keshoa` reptile, `phireo` plant, `shiro` tree, `shelira` forest, `koshira` grove, `thepalu` garden, `tokemi` fungus |
-| Relations and transformations | `menui` dwell, `nuola` eat, `lumera` nourish, `panoru` support, `lorea` connect, `selu` flow, `kelu` become, `thuroa` grow, `lumeo` die, `nuri` cycle, `turema` return |
+| Relations and transformations | `menui` dwell, `nuola` eat, `lumera` nourish, `panoru` support, `lorea` connect, `selu` flow, `kelu` become, `thuroa` grow, `lumeo` die, `morume` decompose, `nuri` cycle, `turema` return |
 | Care and renewal | `theama` care, `shorupo` protect, `thenoki` sustain, `talome` restore, `sunoe` regenerate, `thiranu` maintain, `shiroka` repair |
 | Evidence and decisions | `masue` measure, `somela` observe, `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `na` necessity, `sone` value, `soneho` tradeoff |
 | Matter and use | `muralo` material, `panuri` resource |
@@ -77,7 +77,6 @@ None of these three words belongs to a module. Weather decides whether a trip le
 | `nomiki` | noun | concentration; amount of an agent per stated medium | Concentration is always a ratio against a named medium, never a bare total. |
 | `perawi` | verb | expose; come into relevant contact with an agent | Exposure is contact; contact alone supplies neither dose nor harm. |
 | `whemori` | noun | waste; material or energy assigned no further intended use | Waste is relational too: the same fallen branch can be waste to one process and habitat to another. |
-| `morume` | verb | decompose; break down through biological or chemical processes | Decomposition is breakdown itself, not disappearance, and not the same as death. |
 | `lurepa` | noun | nutrient; material required or used for biological function | A nutrient is defined by biological function, narrower than food in general. |
 | `tukelu` | verb | recycle; process discarded material into new input or material | Recycling requires real processing, distinct from simple direct reuse. |
 | `phisuri` | noun | sample; selected portion or observation for examination | A sample's worth rests on how it was selected, never on being precisely measured alone. |
@@ -89,7 +88,7 @@ None of these three words belongs to a module. Weather decides whether a trip le
 | `wimura` | noun | humidity; water vapour in air | Humidity selects an atmospheric parameter; `wirua` can still describe damp air as it feels. |
 | `keruma` | noun | illumination; light received at a place or surface | Illumination concerns received light; brightness and radiance describe the source or visible result. |
 
-The verbs in this table receive their event or result nouns through Phi's ordinary event-noun rule: `wheraku` can name erosion, `phaluwe` a flood, `pesenu` pollution, `perawi` exposure, `morume` decomposition, `tukelu` recycling, and `somethi` monitoring. The adjective `pekira` likewise names toxicity through the quality-noun rule; its entry stays adjective-only, as the lexicon requires.
+The verbs in this table receive their event or result nouns through Phi's ordinary event-noun rule: `wheraku` can name erosion, `phaluwe` a flood, `pesenu` pollution, `perawi` exposure, `tukelu` recycling, and `somethi` monitoring. The adjective `pekira` likewise names toxicity through the quality-noun rule; its entry stays adjective-only, as the lexicon requires.
 
 ## Temperature, humidity, and illumination
 
@@ -299,7 +298,7 @@ PROX manure PROX field support.
 (This manure supports this field.)
 ```
 
-`morume` is the breakdown itself, biological or chemical; `lurepa` names a material by the biological function it serves. Decomposition can release nutrients, bind them, or carry them elsewhere, and the two words track different things even when they meet in the same pile of leaves.
+Core `morume` is the breakdown itself, biological or chemical; `lurepa` names a material by the biological function it serves. Decomposition can release nutrients, bind them, or carry them elsewhere, and the two words track different things even when they meet in the same pile of leaves.
 
 ```
 ha wolea si morume.
@@ -385,7 +384,7 @@ Some ecological expressions remain clearer as combinations because their parts e
 | `leiro thirulo` | emission; released output | Keeps the source, the agent, and the destination part of the sentence. |
 | `pesenu muralo` | pollutant; polluting material | Requires an actual pollution relation, not mere contamination. |
 | `shaemu muralo` | organic matter | Reuses existing vocabulary; exact fractions stay in the source record. |
-| `thepalu morume muralo` | compost; garden decomposing material | Keeps its managed condition distinct from decomposition in general. |
+| `morume muila` | compost; rotted earth | Comes from base vocabulary; how the heap is managed and how far it has rotted are said beside it. |
 | `turema koewi` | reused material; returned input | Separates direct reuse from recycling through processing. |
 | `nuola phaliso` | food web; eating network | Keeps organisms and feeding directions available to name. |
 | `litero henora` or `menuro henora` | ecological carrying capacity | Requires the population, function, and conditions to be stated. |

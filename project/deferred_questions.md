@@ -147,6 +147,18 @@ D142 coins `pemuki` (pig), `kokapi` (chicken), `tamoha` (thigh), `nesile` (eyebr
 
 The teaching documents do not teach these five words or the four compounds.
 
+D143 coins `tiliku` (bicycle), `kepuno` (shop), `kimopa` (photograph), and `sinaro` (internet), and registers ten compounds, among them `silawo ruela` (street), `sorila lokue` (farm), and `newu shane` (news). The same parking applies and nothing in the texts was changed. Each list is a word match on the source line. No source line says compost, hospital, battery, turbine, windmill, photograph, camera, or film, and the one match for internet is a false one.
+
+- Shop and shops, written `wisola womu`, `loa nela pilu womu`, or `wisola lokue`, now `kepuno`; this is the whole of the shopping scene in chapter 6: `news_from_nowhere/chapter_02` 105; `chapter_05` 117; `chapter_06` 1, 10, 12, 30, 47, 53, 61, 87, 99. Market rightly keeps `wisola lokue`.
+- Street, written bare `ruela` or `womu ruela`, to be read against `silawo ruela`: `news_from_nowhere/chapter_04` 4, 99; `chapter_05` 8, 194; `chapter_06` 1, 3.
+- Bicycles, described as transport devices with two wheels, now `tiliku`: `solarpunk_manifesto` 24. The work is certified.
+- Farmhouse and farm, written `telo womu` and by a description, to be read against `sorila lokue`: `news_from_nowhere/chapter_03` 53; `chapter_05` 96.
+- Good news, written with `haolu`, to be read against `newu shane`: `news_from_nowhere/chapter_03` 93.
+- Machine and engine, which the texts already render with `keli` and which need only a confirming read: `news_from_nowhere/chapter_02` 97; `chapter_03` 159, 160; `velveteen_rabbit` 14.
+- Picture and picture book, which rightly keep `kire` because nothing says they are photographs: `news_from_nowhere/chapter_02` 71; `chapter_03` 162; `velveteen_rabbit` 289, 316, 329.
+
+The teaching documents do not teach these four words or the ten compounds.
+
 ### Text lines awaiting the small-words sweep
 
 Status: Parked by the maintainer's instruction of 2026-11-24 that the language is settled first and the texts are swept once afterwards.
