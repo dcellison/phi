@@ -1262,7 +1262,7 @@ class PhiParser:
         slot1_indices: Sequence[int],
         nested: set[int],
     ) -> None:
-        """ku opens the direct object, and the object runs to the verb group."""
+        """ku opens the direct object, or the complement of nai or kelu, and the phrase runs to the verb group."""
         marks = [
             index
             for index in range(start, predicate_index)
@@ -1280,14 +1280,8 @@ class PhiParser:
             )
         mark = marks[0]
         boundary = slot1_indices[0] if slot1_indices else predicate_index
-        predicate = self._word(predicate_index)
-        if predicate in PREDICATIVE_VERBS:
-            self._error(
-                "PHS119",
-                f"'{predicate}' takes a complement, not an object; ku does not stand before it",
-                mark,
-            )
-            return
+        # Before nai or kelu the phrase ku opens is the complement, and the
+        # same edge rules hold: canon, "ku opens the object", extended 2026-12-07.
         if any(self._word(index) == "se" for index in slot1_indices):
             self._error(
                 "PHS119",
@@ -1298,7 +1292,7 @@ class PhiParser:
         if mark >= boundary:
             self._error(
                 "PHS118",
-                "ku opens the object phrase, which stands before the Slot 1 stack",
+                "ku opens the object or complement phrase, which stands before the Slot 1 stack",
                 mark,
             )
             return
@@ -1323,7 +1317,7 @@ class PhiParser:
         ) and not lone_deictic and not any(
             mark < opener < boundary for opener in self.frame_close
         ):
-            self._error("PHS118", "ku needs an object phrase after it", mark)
+            self._error("PHS118", "ku needs an object or complement phrase after it", mark)
         for index in object_words:
             word = self._word(index)
             if index in self.name_atoms:
@@ -1335,7 +1329,7 @@ class PhiParser:
             ):
                 self._error(
                     "PHS118",
-                    f"everything from ku to the verb is the object; the adjunct opened by "
+                    f"everything from ku to the verb is one phrase; the adjunct opened by "
                     f"'{word}' stands before ku",
                     index,
                 )

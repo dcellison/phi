@@ -87,6 +87,6 @@ Most verbs take a subject and an object, and let the object go unsaid when it is
 
 A smaller group works either way round. **wolea to thape** is "the wood burned," and **mia wolea to thape** is "I burned the wood": the thing affected is the subject when it stands alone and the object when someone acts on it. With these verbs a lone phrase is the affected thing on either reading, so nothing needs marking.
 
-**nai** and **kelu** stand apart. What comes before them is a complement, what the subject is or becomes, and never an object.
+**nai** and **kelu** stand apart. What comes before them is a complement, what the subject is or becomes, and never an object. Its edge can be just as hard to hear. **mia phao telo nai** is "my parent is a farmer" to one listener and "I am the parent's farmer" to the next, because **phao telo** is a perfectly good phrase. So **ku** opens a complement as it opens an object: **mia phao ku telo nai** says the first, and **mia ku phao telo nai** the second.
 
 Word order supplies the ordinary roles, particles mark a departure, and the final verb completes the relation. When those cues are still not enough, a second sentence is better than pretending the first one could never be misunderstood.

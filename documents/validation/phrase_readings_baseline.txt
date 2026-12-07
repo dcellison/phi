@@ -63,7 +63,7 @@ manual/part4_grammar/ch10_mindful_sentence/05_questions_requests_conditions.md	1
 manual/part4_grammar/ch10_mindful_sentence/06_exercises.md	34	24	25	5	0	0	0	0	0
 manual/part4_grammar/ch11_nouns/02_zero_article_system.md	2	2	2	0	0	0	0	0	0
 manual/part4_grammar/ch11_nouns/03_plural_marking.md	1	1	1	0	0	0	0	0	0
-manual/part4_grammar/ch11_nouns/06_expressing_possession.md	5	2	4	0	0	0	0	0	0
+manual/part4_grammar/ch11_nouns/06_expressing_possession.md	7	3	5	0	0	0	0	0	0
 manual/part4_grammar/ch11_nouns/07_the_words_of_color.md	5	3	5	0	0	0	0	0	0
 manual/part4_grammar/ch11_nouns/08_the_words_of_place.md	21	5	9	0	0	3	3	0	0
 manual/part4_grammar/ch11_nouns/09_the_words_of_the_body.md	12	6	6	0	0	1	0	0	0
@@ -276,4 +276,4 @@ texts/the_mended_wall.md	57	25	45	2	0	1	1	0	0
 texts/the_report_at_dusk.md	56	30	47	3	0	2	2	0	0
 texts/the_worth_of_a_fallen_branch.md	56	26	42	0	0	1	1	0	0
 texts/velveteen_rabbit.md	530	223	323	24	4	376	158	25	0
-vocabulary/	1604	653	1012	72	2	0	0	0	0
+vocabulary/	1607	653	1013	72	2	0	0	0	0
