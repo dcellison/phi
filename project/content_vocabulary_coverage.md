@@ -57,6 +57,7 @@ Work package states in the next table use the [roadmap status vocabulary](roadma
 | Ordinary words, third set | **DONE** | Base `mipi` (baby) fills the one gap among the people and places; owner, doctor, leader, city and town, school, world, and crowd and group were already sayable and gain search terms or a line of usage. The rest of the assessment's list still waits under `CV-ORD-13`. |
 | Ordinary words, fourth set | **DONE** | Base `hopu` (hole), `riti` (line), `lakari` (map), `ripati` (ladder), `mepe` (half), `kitenu` (corner), and `sikuno` (list) fill seven gaps among ordinary things; gate, fence, and stairs were already registered compounds and ore composes, and all four gain search terms or a line of usage. The rest of the assessment's list still waits under `CV-ORD-13`. |
 | Ordinary words, fifth set | **DONE** | Base `tumana` (bend), `sotira` (hang), `rikina` (twist), `supili` (wrap), `teneki` (tight), `mohula` (loose), `soleki` (follow), `narine` (blind), and `mihonu` (deaf) fill nine gaps among ordinary actions and qualities, and `manushi` (sign, in a signed language) follows from the entry for deaf; lift, fill, bury, shine, and translate were already sayable and gain search terms or a line of usage, with `shoraku` moved to base vocabulary. Destroy and ugly were set aside by the maintainer and wait with the rest under `CV-ORD-13`. |
+| Ordinary words, sixth set | **DONE** | Base `pemuki` (pig), `kokapi` (chicken), `tamoha` (thigh), `nesile` (eyebrow), and `tariki` (fox) fill five gaps among food and animals; sugar, vegetable, louse, and eyelash become registered compounds, and turtle, lizard, and spice were already sayable. The maintainer set aside steal, win, law, god, and pray, which wait with destroy and ugly under `CV-ORD-13`. |
 | Core speech and conversation | **DONE** | Fourteen inherited base verbs now use the target prose contract. Their speech distinctions remain covered, while a direct verb for meeting another person has its own open decision. |
 | Knowledge, understanding, belief, and memory | **DONE** | Six inherited base verbs now use the target prose contract. Knowledge, comprehension, belief, memory, forgetting, and recognition remain distinct; losing or misplacing a held thing no longer hides among them. |
 | Attention, observation, reflection, and imagination | **DONE** | Eight inherited base verbs now use the target prose contract. Directed attention, observation, reflection, contemplation, meditation, intuition, imagination, and dreaming remain distinct, and base `mewali` now names sustained interest. |
@@ -2016,6 +2017,26 @@ The fifth set takes the actions and qualities on the November 2026 assessment's 
 
 The batch adds ten base roots, moves one module word to base vocabulary, revises one canon ruling, and adds search terms or a line of usage on twelve existing entries. It changes no text; the affected lines are listed in `project/deferred_questions.md`.
 
+## Ordinary words, sixth set
+
+The sixth set takes the food and animal words on the November 2026 assessment's list: vegetable, sugar, spice, pig, chicken, fox, lizard, turtle, louse, thigh, and eyebrow. The register had no earlier decision for any of them, and the texts put little pressure on them. Ten compositions from existing words were given to two source-blind readers before sorting. Three read well, one read middling, four read weakly, and pig and fox had no composition to test. The maintainer approved the forms on 2026-12-07, ruled that fox is coined, and ruled that the compositions that held stay composed. On the same day the maintainer set aside steal, win, law, god, and pray.
+
+| Conceptual test | Present resources or decision | Status | Finding |
+|---|---|---|---|
+| Pig | new base `pemuki` and `CV-ORD-59` | **IMPLEMENTED** | Cow, goat, and sheep had roots. An animal of the daily round, with nothing to compose it from. |
+| Chicken, hen, fowl | new base `kokapi` and `CV-ORD-60` | **IMPLEMENTED** | `womu pelori` (home bird) read as chickens at 55 and 60 percent. An animal of the daily round. |
+| Thigh | new base `tamoha` and `CV-ORD-61` | **IMPLEMENTED** | `raelu tolae` (tall leg) read as thigh at 62 and 72 percent. |
+| Eyebrow | new base `nesile` and `CV-ORD-62` | **IMPLEMENTED** | `komeri whila` (forehead hair) read as eyebrows at 60 and 68 percent, with a fringe as the other reading. |
+| Fox | new base `tariki` and `CV-ORD-63` | **IMPLEMENTED** | No source line says fox and nothing composes it. Coined by the maintainer's ruling, on the ground of the fable tradition. |
+| Sugar | registered `kaelo kirae`, under `CV-ORD-64` | **COMPOSITIONAL** | Sweet crystal read as sugar at 88 percent. |
+| Vegetable | registered `nuora phireo`, under `CV-ORD-65` | **COMPOSITIONAL** | Food plant read as vegetables at 85 percent. |
+| Louse | registered `whila nireku`, under `CV-ORD-66` | **COMPOSITIONAL** | Hair insect read as lice at 62 and 65 percent before the object was marked, and at 85 with `ku`. |
+| Eyelash | registered `mirae whila`, under `CV-ORD-67` | **COMPOSITIONAL** | Noticed beside eyebrow. Eye hair read as eyelashes at 75 percent before registration and at 88 and 92 after. |
+| Turtle, lizard | `kethua rokai keshoa` and `thiku keshoa`, under `CV-ORD-68` | **COMPOSITIONAL** | By the species test neither earns a root. Both rest on `keshoa` (reptile), which the maintainer returned from the ecological module to base vocabulary for this reason. |
+| Spice | `heru`, under `CV-ORD-69` | **COMPOSITIONAL** | The entry already takes in any plant part used for flavour. A search term was missing. |
+
+The batch adds five base roots and four registered compounds, returns one module word to base vocabulary, and adds search terms or a line of usage on nine existing entries. It changes no text; the affected lines are listed in `project/deferred_questions.md`.
+
 ## Resolved review decisions
 
 Corpus pressure and the sharper semantic map support four base roots. None carries a module field because each distinction belongs in ordinary material, household, ecological, and reflective speech.
@@ -2107,4 +2128,4 @@ The gate applies only to content vocabulary. Phi's closed grammar remains closed
 
 ## Resume point
 
-The decision queue is closed. The register holds 104 implemented decisions and 161 compositional decisions. It also preserves 32 deferrals with return conditions, 44 source boundaries, and 4 deliberate refusals; no candidate is open or accepted but unfinished. All eight module paths and all 1,338 lexicon entries follow the target prose contract. Eighteen post-migration literary retrofits complete the shelf, including the cross-chapter arch repair, the manure correction in *News from Nowhere* chapter 5, and the grain-work additions for Gibran's *On Love*. All seven manual parts, the primer, and all nine pamphlets have completed their teaching-corpus passes. Continue the D102 text certification queue, then translate *News from Nowhere* chapter 7. A passage changes only when expanded vocabulary genuinely improves it; changing English lexicon prose alone is not a reason to reopen Phi text.
+The decision queue is closed. The register holds 109 implemented decisions and 167 compositional decisions. It also preserves 32 deferrals with return conditions, 44 source boundaries, and 4 deliberate refusals; no candidate is open or accepted but unfinished. All eight module paths and all 1,343 lexicon entries follow the target prose contract. Eighteen post-migration literary retrofits complete the shelf, including the cross-chapter arch repair, the manure correction in *News from Nowhere* chapter 5, and the grain-work additions for Gibran's *On Love*. All seven manual parts, the primer, and all nine pamphlets have completed their teaching-corpus passes. Continue the D102 text certification queue, then translate *News from Nowhere* chapter 7. A passage changes only when expanded vocabulary genuinely improves it; changing English lexicon prose alone is not a reason to reopen Phi text.

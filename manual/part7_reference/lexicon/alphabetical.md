@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1338 words.*
+*1343 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -180,6 +180,7 @@
 | `koema` | enter | /ko̞.ˈe̞.mä/ | verb |
 | `koewi` | input | /ko̞.ˈe̞.wi/ | noun |
 | `kohura` | noise | /ko̞.ˈhu.rä/ | noun |
+| `kokapi` | chicken | /ko̞.ˈkä.pi/ | noun |
 | `kolai` | pigment | /ko̞.ˈlä.i/ | noun |
 | `kolo` | equal | /ˈko̞.lo̞/ | adjective |
 | `kolu` | steady | /ˈko̞.lu/ | adjective |
@@ -501,6 +502,7 @@
 | `nepha` | medicine | /ˈn̪e̞.ɸä/ | noun |
 | `nephoru` | treat | /n̪e̞.ˈɸo̞.ru/ | verb |
 | `neri` | cool | /ˈn̪e̞.ri/ | adjective |
+| `nesile` | eyebrow | /n̪e̞.ˈsi.le̞/ | noun |
 | `newai` | fresh | /n̪e̞.ˈwä.i/ | adjective |
 | `newu` | new | /ˈn̪e̞.wu/ | adjective |
 | `ni` | HON.INTIM | /ˈn̪i/ | particle |
@@ -623,6 +625,7 @@
 | `pelua` | paper | /pe̞.ˈlu.ä/ | noun |
 | `pelui` | cold | /pe̞.ˈlu.i/ | adjective |
 | `pemaru` | hazard | /pe̞.ˈmä.ru/ | noun |
+| `pemuki` | pig | /pe̞.ˈmu.ki/ | noun |
 | `penuwa` | page | /pe̞.ˈn̪u.wä/ | noun |
 | `perawi` | expose | /pe̞.ˈrä.wi/ | verb |
 | `perola` | rose | /pe̞.ˈro̞.lä/ | noun |
@@ -1021,9 +1024,11 @@
 | `taleri` | virtuous | /t̪ä.ˈle̞.ri/ | adjective |
 | `talome` | restore | /t̪ä.ˈlo̞.me̞/ | verb |
 | `talua` | shoulder | /t̪ä.ˈlu.ä/ | noun |
+| `tamoha` | thigh | /t̪ä.ˈmo̞.hä/ | noun |
 | `tapu` | close | /ˈt̪ä.pu/ | verb |
 | `tapulo` | jar | /t̪ä.ˈpu.lo̞/ | noun |
 | `tapuri` | lid | /t̪ä.ˈpu.ri/ | noun |
+| `tariki` | fox | /t̪ä.ˈri.ki/ | noun |
 | `tasa` | other | /ˈt̪ä.sä/ | adjective |
 | `tawemi` | cover | /t̪ä.ˈwe̞.mi/ | verb |
 | `tawi` | count | /ˈt̪ä.wi/ | verb |

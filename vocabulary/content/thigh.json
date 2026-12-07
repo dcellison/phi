@@ -1,0 +1,30 @@
+{
+  "word": "tamoha",
+  "gloss": "thigh",
+  "ipa": "/t̪ä.ˈmo̞.hä/",
+  "syllables": [
+    "ta",
+    "mo",
+    "ha"
+  ],
+  "pos": "noun",
+  "search_terms": [
+    "upper leg"
+  ],
+  "description": "The 'tamoha' is the upper part of the 'tolae' (leg), from 'lushe' (hip) down to 'kunoa' (knee). A child sits on it, and the long walking muscles run through it.",
+  "articulatory_notes": "The tongue tip releases from the upper teeth for 't' into open central 'a'. The lips close for 'm' and round on stressed mid back 'o'. Breath alone makes 'h', and the jaw opens again for the final 'a'.",
+  "usage_notes": "A pain or an injury there takes 'mua' (LOC), as with any part of the body.",
+  "examples": [
+    {
+      "phi": "mia mua tamoha kipona phaelo.",
+      "translation": "I feel pain in my thigh."
+    },
+    {
+      "phi": "mipi nia phao tamoha meilo.",
+      "translation": "The baby sits on the parent's thigh."
+    }
+  ],
+  "semantic_domains": {
+    "physical": "the upper leg, between the hip and the knee"
+  }
+}

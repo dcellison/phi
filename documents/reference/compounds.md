@@ -32,6 +32,7 @@ This registry is machine-checked and machine-published: `python3 scripts/validat
 | Compound | Literal | Meaning | Why compositional |
 |---|---|---|---|
 | `whalo thumai` | big finger | thumb | The registered body-map reading singles out the thumb among the hand digits. Exact anatomy can add its position and movement. |
+| `mirae whila` | eye hair | eyelash; eyelashes | The lashes are the hair that belongs to the eye itself. The brow above has a word of its own, `nesile`. |
 | `mokura kesho` | belly-middle | navel | The body location serves as the ordinary definition. |
 | `paloi thumai` | foot-finger | toe | A toe is the foot's digit. The familiar body pattern makes the compound immediate once `thumai` is known. |
 | `mirae hisae` | eye-skin | eyelid | The movable skin that covers the eye needs no hidden anatomical label in ordinary speech. |
@@ -112,6 +113,7 @@ This registry is machine-checked and machine-published: `python3 scripts/validat
 | `limu nolika` | young animal | young animal | The same age word works across species until an exact life stage or husbandry class matters. |
 | `nolika haoni` | animal voice | animal call | The expression reports a vocal sound without pretending that every species or situation has one fixed call. |
 | `nolika sholei` | animal gathering | animal group; herd, flock, pack, or swarm in ordinary reference | The gathering stays generic while the animal noun identifies its members. Exact social structure or biological terminology remains available from its source. |
+| `whila nireku` | hair insect | louse; head lice | The louse is named by where it lives, and the broad insect word stays audible. |
 
 ## The household and the made world
 
@@ -119,6 +121,8 @@ This registry is machine-checked and machine-published: `python3 scripts/validat
 |---|---|---|---|
 | `koma nuwera` | head-bed | pillow | This is the transparent base-vocabulary paraphrase. Household `komalu` is the optional direct word for a pillow that supports the head or another body part. |
 | `kerou lureko` | stone-fruit | nut | Hardness gives the fruit its ordinary name while species and exact structure remain available to state. |
+| `kaelo kirae` | sweet crystal | sugar | Sugar is met as sweetness in crystal form. Honey keeps its own word, `hemilo`, and the plant a sugar comes from can be named in front. |
+| `nuora phireo` | food plant | vegetable | A vegetable is a plant grown to be eaten. Kitchens draw the line between vegetable, fruit, and grain in different places, and the phrase leaves that to the cook. |
 | `keli korua` | device-heart | mainspring, a mechanism's driving part | The heart image marks the part that drives a mechanism. An exact mechanism can name its part in the source record. |
 | `moriwhe kerou` | sea-stone | pearl | The sea is the conventional setting in the image, while stone describes the small hard form. An exact account can identify a freshwater or marine origin and the mollusc in which the pearl formed. |
 | `phemi womu` | guest-home | guest-house | The compound names a home arranged for a guest's temporary stay without assigning ownership. |

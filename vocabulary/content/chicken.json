@@ -1,0 +1,38 @@
+{
+  "word": "kokapi",
+  "gloss": "chicken",
+  "ipa": "/ko̞.ˈkä.pi/",
+  "syllables": [
+    "ko",
+    "ka",
+    "pi"
+  ],
+  "pos": "noun",
+  "search_terms": [
+    "hen",
+    "rooster",
+    "fowl",
+    "poultry"
+  ],
+  "description": "The yard belongs to the 'kokapi': it scratches there all day, goes up to roost at dusk, and leaves an egg in the straw. The word covers hen and rooster alike, and the flock as a whole. 'pelori' (bird) is the wide category it belongs to.",
+  "articulatory_notes": "The back of the tongue closes on the soft palate twice. The first 'k' releases into mid back 'o' with the lips rounded, and the second into stressed open central 'a'. The lips then close for 'p' and spread on high front 'i'.",
+  "sound_symbolism": "Said twice quickly, the first two syllables come close to the sound the bird makes.",
+  "usage_notes": "'kokapi powea' is a hen's egg and 'kokapi womu' a henhouse. Counts may take 'lipha' (LIFE.CLF).",
+  "examples": [
+    {
+      "phi": "lo kokapi mua thepalu nuola.",
+      "translation": "The chickens are eating in the garden."
+    },
+    {
+      "phi": "kokapi mua ha kelua ku wi powea to loa.",
+      "translation": "The hen gave two eggs this morning."
+    },
+    {
+      "phi": "no ku kokapi womu tapu.",
+      "translation": "Close the henhouse."
+    }
+  ],
+  "semantic_domains": {
+    "nature": "the familiar yard bird kept for its eggs"
+  }
+}

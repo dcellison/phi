@@ -1,0 +1,30 @@
+{
+  "word": "nesile",
+  "gloss": "eyebrow",
+  "ipa": "/n̪e̞.ˈsi.le̞/",
+  "syllables": [
+    "ne",
+    "si",
+    "le"
+  ],
+  "pos": "noun",
+  "search_terms": [
+    "brow"
+  ],
+  "description": "Above each eye, along the ridge of bone, runs a line of hair: the 'nesile'. It goes up in surprise and draws down in thought, so a face says a good deal with it. The lashes are 'mirae whila' (eye hair), and 'komeri' (forehead) is the skin above.",
+  "articulatory_notes": "The tongue tip rests on the upper teeth for 'n' and opens on mid front 'e'. Air runs along a groove in the tongue for 's' into stressed high front 'i'. The tip then lifts to the ridge for 'l', and the first vowel returns to end the word.",
+  "usage_notes": "Raising the eyebrows is 'nesile ka rihe'.",
+  "examples": [
+    {
+      "phi": "wheo nesile whilo nai.",
+      "translation": "The elder's eyebrows are white."
+    },
+    {
+      "phi": "lopia nesile to ka rihe.",
+      "translation": "The child raised their eyebrows."
+    }
+  ],
+  "semantic_domains": {
+    "physical": "the hair on the ridge above the eye"
+  }
+}

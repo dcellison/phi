@@ -1,0 +1,36 @@
+{
+  "word": "pemuki",
+  "gloss": "pig",
+  "ipa": "/pe̞.ˈmu.ki/",
+  "syllables": [
+    "pe",
+    "mu",
+    "ki"
+  ],
+  "pos": "noun",
+  "search_terms": [
+    "hog",
+    "swine",
+    "boar"
+  ],
+  "description": "A 'pemuki' turns kitchen scraps and windfall apples into more pig. It is the stout, bristled animal that roots in the ground with its snout, kept on farms, and its kin in the woods is 'waeshi pemuki' (wild pig). Like 'mukowa' (cow) and 'karume' (goat), it is one of the animals a village lives beside.",
+  "articulatory_notes": "The lips close and release for 'p' into mid front 'e'. They close again for 'm', with the voice in the nose, and round for stressed high back 'u'. The back of the tongue then stops the air at the soft palate for 'k' and opens on high front 'i'.",
+  "usage_notes": "A young one is 'limu pemuki'. Counts may take 'lipha' (LIFE.CLF).",
+  "examples": [
+    {
+      "phi": "pemuki mua muphia ruemi.",
+      "translation": "The pig is lying in the mud."
+    },
+    {
+      "phi": "lo mia wi pemuki phelu.",
+      "translation": "We have two pigs."
+    },
+    {
+      "phi": "pemuki ku lureko nuola.",
+      "translation": "The pig eats the fruit."
+    }
+  ],
+  "semantic_domains": {
+    "nature": "a familiar farm animal and its wild kin in the woods"
+  }
+}

@@ -4,7 +4,7 @@ Dye runs from a workshop into a stream, and a fish downstream carries it in its 
 
 Like every module, the specialized words are optional and use ordinary Phi grammar. A speaker who has not learned them can always ask for a core paraphrase. Learning them does not make anyone a scientist, a landholder, or an authority on what should be done.
 
-The chapter table below introduces 30 module roots. Current classifications and later source-led additions bring the optional learning list to 60 words; base weather, material, and resource are taught alongside it. The complete list is under [Ecological Systems and Material Life in the module lexicon](../lexicon/by_module.md#ecological-systems-and-material-life).
+The chapter table below introduces 30 module roots. Current classifications and later source-led additions bring the optional learning list to 59 words; base weather, material, and resource are taught alongside it. The complete list is under [Ecological Systems and Material Life in the module lexicon](../lexicon/by_module.md#ecological-systems-and-material-life).
 
 ## Core vocabulary used by the module
 
@@ -14,7 +14,7 @@ The module does not replace what Phi already says about land, water, weather, an
 |---|---|
 | Land and water | `muila` earth or soil, `phialu` water, `luphore` river, `phuliro` stream, `thelomi` lake, `moriwhe` sea, `thula` spring, `kosha` field |
 | Sky and immediate conditions | `pheralu` rain, `sileta` sun, `howeli` wind, `neparu` cloud, `kurisha` storm, `howenu` weather, `sukaro` hot, `sulae` warm, `neri` cool, `pelui` cold, `wirua` wet, `kurathi` dry |
-| Living beings and places | `lima` alive, `lioru` life, `limoe` creature, `nolika` animal, `phireo` plant, `shiro` tree, `shelira` forest, `koshira` grove, `thepalu` garden, `tokemi` fungus |
+| Living beings and places | `lima` alive, `lioru` life, `limoe` creature, `nolika` animal, `keshoa` reptile, `phireo` plant, `shiro` tree, `shelira` forest, `koshira` grove, `thepalu` garden, `tokemi` fungus |
 | Relations and transformations | `menui` dwell, `nuola` eat, `lumera` nourish, `panoru` support, `lorea` connect, `selu` flow, `kelu` become, `thuroa` grow, `lumeo` die, `nuri` cycle, `turema` return |
 | Care and renewal | `theama` care, `shorupo` protect, `thenoki` sustain, `talome` restore, `sunoe` regenerate, `thiranu` maintain, `shiroka` repair |
 | Evidence and decisions | `masue` measure, `somela` observe, `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `na` necessity, `sone` value, `soneho` tradeoff |
@@ -24,11 +24,10 @@ Systems lends its own vocabulary for the mechanics underneath: `terura` system, 
 
 ## Additional roots in this learning path
 
-Twelve roots widen the path beyond systems, processes, and observation.
+Eleven roots widen the path beyond systems, processes, and observation.
 
 | Phi | Working sense | Why it belongs here |
 |---|---|---|
-| `keshoa` | reptile; a scaled ectothermic animal class | The word makes a biological classification rather than naming one familiar animal. |
 | `moreke` | mammal; an endothermic animal class whose members nurse young with milk | Its definition identifies a class through bodily traits and includes humans without replacing `miona` person. |
 | `teluno` | amphibian; an animal class whose life commonly crosses water and land | The class is useful when a habitat or life cycle matters, while frog and salamander names may remain exact source terms. |
 | `shaemu` | organic; living-derived or growth-formed | It describes matter and form through their relation to life; `woeli` natural remains broader. |

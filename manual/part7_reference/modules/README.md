@@ -8,7 +8,7 @@ Every module word is an ordinary part of the lexicon. The [module lexicon](../le
 |---|---|---:|---:|---|
 | Philosophical Reasoning | [Philosophical Reasoning](philosophical_reasoning.md) | 27 | 30 | `sherewa` claim, `thesori` evidence, `remotha` reason, `kirema` criterion |
 | Systems and Shared Infrastructure | [Systems and Shared Infrastructure](systems_and_shared_infrastructure.md) | 33 | 50 | `phelure` store |
-| Ecological Systems and Material Life | [Ecological Systems and Material Life](ecological_systems_and_material_life.md) | 30 | 60 | `howenu` weather, `muralo` material, `panuri` resource |
+| Ecological Systems and Material Life | [Ecological Systems and Material Life](ecological_systems_and_material_life.md) | 30 | 59 | `howenu` weather, `muralo` material, `panuri` resource |
 | Commons and Collective Governance | [Commons and Collective Governance](commons_and_collective_governance.md) | 29 | 55 | `sirami` record, `kawhera` coerce, `whepelo` retaliate |
 | Work, Craft, and Repair | [Work, Craft, and Repair](work_craft_and_repair.md) | 28 | 77 | `winora` plan, `hasoru` pending |
 | Medical and Bodily Care | [Medical and Bodily Care](medical_and_bodily_care.md) | 30 | 54 | `lesawi` consent |

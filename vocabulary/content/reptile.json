@@ -10,12 +10,14 @@
   "pos": "noun",
   "search_terms": [
     "scaled vertebrate",
-    "ectotherm"
+    "ectotherm",
+    "lizard",
+    "turtle"
   ],
   "description": "A 'keshoa' is a reptile: an ectothermic member of the vertebrate class that includes snakes, lizards, turtles, and crocodilians. Scales and life on land are common, but the class also contains aquatic species and some whose young are born alive. 'moreke' names mammals, and 'teluno' amphibians.",
   "articulatory_notes": "Close the back of the tongue against the soft palate for unvoiced 'k' and release into true-mid front 'e'. Raise the tongue near the postalveolar region for unvoiced 'sh', send air through the narrow channel, and round into stressed mid-back 'o'. Let final central 'a' follow in hiatus as its own syllable.",
   "sound_symbolism": "The hush of stressed 'sho' stretches between the clean opening stop and the final open vowel. The unhurried release can recall an animal resting almost invisibly before it moves.",
-  "usage_notes": "'keshoa' counts normally and uses 'lo' for plural. After a numeral, 'lipha' may classify it as living. Its source record carries the exact species or taxonomic name.",
+  "usage_notes": "'keshoa' counts normally and uses 'lo' for plural. After a numeral, 'lipha' may classify it as living. Its source record carries the exact species or taxonomic name. Ordinary speech describes the familiar ones: 'thiku keshoa' (small reptile) for a lizard, and 'kethua rokai keshoa' (hard-back reptile) for a turtle or tortoise.",
   "examples": [
     {
       "phi": "ha keshoa nia kerou sulae nai.",
@@ -24,8 +26,5 @@
   ],
   "semantic_domains": {
     "nature": "a major vertebrate class that includes snakes, lizards, turtles, and crocodilians"
-  },
-  "modules": [
-    "ecological-systems-and-material-life"
-  ]
+  }
 }
