@@ -14,10 +14,10 @@ The module does not replace what Phi already says about thought and dialogue. It
 |---|---|
 | Thought and stance | `remo` think, `nohero` believe, `sano` know, `shelomu` understand, `hiru` intuit, `kanelu` err |
 | Truth and accuracy | `shewo` true, `theloa` truth, `telua` accurate, `phelira` mistaken |
-| Meaning and explanation | `reo` meaning, `relo` symbol, `shelo` signify, `lilea` clarify, `solae` explain, `thelima` describe |
+| Meaning and explanation | `reo` meaning, `relo` symbol, `shelema` signify, `lilea` clarify, `solae` explain, `thelima` describe |
 | Sources and modality | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `na` necessity, `ma` negation |
-| Dialogue and repair | `shareo` discuss, `nawo` agree, `naweri` refuse, `thekao` acknowledge, `shorela` rephrase, `shekoi` specify, `shelao` summarize |
-| Values and choice | `sone` value, `rolia` worth, `noetha` essential, `kanu` choose, `kelomi` accept, `numike` negotiate, `seru` commit, `thonai` responsible |
+| Dialogue and repair | `shareo` discuss, `nawo` agree, `rilano` refuse, `thekao` acknowledge, `shorela` rephrase, `shekoi` specify, `shelao` summarize |
+| Values and choice | `sone` value, `rolia` worth, `noetha` essential, `kanu` choose, `kelomi` accept, `numike` negotiate, `seruni` commit, `thonai` responsible |
 | Claims and judgment | `sherewa` claim, `thesori` evidence, `remotha` reason, `kirema` criterion |
 
 ## Claims, evidence, reasons, and criteria belong to base vocabulary
@@ -28,9 +28,9 @@ The module does not replace what Phi already says about thought and dialogue. It
 
 | Phi | Part of speech | Working sense | Essential contrast |
 |---|---|---|---|
-| `mothare` | noun | premise; a starting claim in an argument | A premise is a role inside an argument, and a role does not by itself guarantee truth. |
+| `mothime` | noun | premise; a starting claim in an argument | A premise is a role inside an argument, and a role does not by itself guarantee truth. |
 | `remuma` | noun | conclusion; the claim reached by reasoning | A conclusion is reached by an argument, distinct from `lumae`, the plain final point in a sequence. |
-| `themore` | noun | argument; premises organized to support a conclusion | An argument is a structure of support, not a quarrel and not a bare dialogue. |
+| `themone` | noun | argument; premises organized to support a conclusion | An argument is a structure of support, not a quarrel and not a bare dialogue. |
 | `whakeru` | verb | object; raise a specific problem for response | An objection raises a problem for someone to answer; it is not yet a refusal or a refutation. |
 | `kethira` | verb | infer; reach a conclusion from premises | Inferring is the act of reasoning itself, distinct from the inferential evidential particle `ke`. |
 | `hoshemi` | noun | hypothesis; a proposed explanation or relation under examination | A hypothesis is tested against evidence; a premise is a proposition serving a role inside an argument. |
@@ -60,7 +60,7 @@ Verbs used in this chapter receive their event or result nouns through Phi's ord
 
 ## Claims, premises, and conclusions
 
-`sherewa` is the act of putting a proposition forward, whether the speaker believes it fully, holds it provisionally, or states it only to have it examined. `mothare` and `remuma` name the two roles a `themore` gives its claims: premises offered as support, and the conclusion the argument reaches for.
+`sherewa` is the act of putting a proposition forward, whether the speaker believes it fully, holds it provisionally, or states it only to have it examined. `mothime` and `remuma` name the two roles a `themone` gives its claims: premises offered as support, and the conclusion the argument reaches for.
 
 ```
 mia tha ha ruela welao nai tho sherewa.
@@ -69,13 +69,13 @@ mia tha ha ruela welao nai tho sherewa.
 ```
 
 ```
-lo mothare ha remuma panoru.
+lo mothime ha remuma panoru.
 PL premise PROX conclusion support.
 (The premises support this conclusion.)
 ```
 
 ```
-ha themore kithela nai.
+ha themone kithela nai.
 PROX argument valid be.
 (This argument is valid.)
 ```
@@ -83,7 +83,7 @@ PROX argument valid be.
 An objection names a difficulty and leaves it standing for someone to answer, without pretending the difficulty has already won.
 
 ```
-mia tha ha mothare shewo ma nai tho whakeru.
+mia tha ha mothime shewo ma nai tho whakeru.
 1SG DECL.COMP PROX premise true NEG be DECL.COMP.CLOSE object.
 (I object that this premise is not true.)
 ```
@@ -99,7 +99,7 @@ PROX evidence PROX claim support.
 ```
 
 ```
-mia lue lo mothare ha remuma kethira.
+mia lue lo mothime ha remuma kethira.
 1SG ABL PL premise PROX conclusion infer.
 (I infer this conclusion from the premises.)
 ```
@@ -107,7 +107,7 @@ mia lue lo mothare ha remuma kethira.
 `natheri` claims something stronger than support: that the first proposition simply cannot be true, under the stated reading, while the second is false.
 
 ```
-ha mothare ha remuma natheri.
+ha mothime ha remuma natheri.
 PROX premise PROX conclusion entail.
 (This premise entails this conclusion.)
 ```
@@ -144,7 +144,7 @@ A `hoshemi` may propose what causes the correlation or how the emergent pattern 
 
 ## Validity, contradiction, and refutation
 
-A `kithela themore` is valid by its structure alone, even when one of its premises turns out false. Claims are `letharo` when they can be true together and `phiketu` when they cannot, under the same interpretation and the same conditions.
+A `kithela themone` is valid by its structure alone, even when one of its premises turns out false. Claims are `letharo` when they can be true together and `phiketu` when they cannot, under the same interpretation and the same conditions.
 
 ```
 ha sherewa ra sherewa phiketu.
@@ -257,7 +257,7 @@ shia ro taleri phoa.
 `wurashi` names pressure within desire. One may want a bowl of fruit, long for a distant home, or crave an experience that has become difficult to set aside. Philosophy needs the difference because advice about desire becomes muddled quickly when breakfast and compulsion are made to share one noun.
 
 ```
-mia ha nuora rinu. whekai mia shia ma wurashi.
+mia ha nuore rinu. whekai mia shia ma wurashi.
 1SG PROX food want. CONTR 1SG 3SG NEG crave.
 (I want this food. However, I do not crave it.)
 ```
@@ -269,7 +269,7 @@ The [Metta Sutta](../../../texts/metta_sutta.md) brings the three words into one
 `whamoi` lets a speaker stay genuinely unsettled without denying anything. `norethi` reports the strength of a stance while leaving truth, knowledge, and authority as their own separate questions.
 
 ```
-mia tha ha themore kithela nai tho whamoi.
+mia tha ha themone kithela nai tho whamoi.
 1SG DECL.COMP PROX argument valid be DECL.COMP.CLOSE doubt.
 (I doubt that this argument is valid.)
 ```
@@ -307,7 +307,7 @@ Some useful philosophical expressions remain clearer as combinations because the
 | `sherewa remotha` | reason for a claim | Keeps the justificatory relation explicit. |
 | `sone noa` | priority; value-position | Lets priorities be compared without treating any one ranking as universal. |
 | `remo noa` | standpoint or perspective; thought-position | Keeps a perspective tied to a situated act of thinking. |
-| `kithela themore` | valid argument | Uses the ordinary modifier-first relation. |
+| `kithela themone` | valid argument | Uses the ordinary modifier-first relation. |
 | `noetha kirema` | essential criterion | Names importance without silently claiming logical sufficiency. |
 | `phirae hoshemi` | alternative hypothesis | Uses ordinary difference while preserving the kind of proposal being compared. |
 | `tha ... tho nohero ma kanu` | suspend judgment; decline to choose the framed belief | States exactly what the speaker is withholding. |

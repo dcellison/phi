@@ -144,7 +144,7 @@ shia phea lo phirae miona sukaro to nai. shia phea lo phirae miona nuloe to ma n
 (Like the other people, they were hot. Like the other people, they were not content.)
 morris: "he, like others, stewed discontentedly,"
 
-whau shia nupira to phaelo shia sheloi ru welao nela kithela themore to themio. shai lo themore mua shia thumai lo lumae to ruemi shia mua noshi shareo lo shia to ki sahu.
+whau shia nupira to phaelo shia sheloi ru welao nela kithela themone to themio. shai lo themone mua shia thumai lo lumae to ruemi shia mua noshi shareo lo shia to ki sahu.
 SIMUL 3SG shame PST feel 3SG MANY INTS good COORD valid argument PST reflect. CONC PL argument LOC 3SG finger PL end PST lie down 3SG LOC near discuss PL 3SG PST PFV forget.
 (While they felt shame, they reflected on many very good and valid arguments. Although the arguments lay at their fingertips, they had forgotten them in the recent discussion.)
 morris: "while in self-reproachful mood he turned over the many excellent and conclusive arguments which, though they lay at his fingers' ends, he had forgotten in the just past discussion."
@@ -159,7 +159,7 @@ BECAUSE 3SG AROUND REFL disgust PST feel 3SG DUR short time nervous PST be.
 (Because they felt disgust with themself, they were nervous for a short time.)
 morris: "and after a brief discomfort, caused by disgust with himself"
 
-korua thero shia to ki pilu. ha wei shia we keno to nai.
+korua therona shia to ki pilu. ha wei shia we keno to nai.
 heart fire 3SG PST PFV take. PROX DAT 3SG ALSO custom PST be.
 (Anger had taken hold of them. For them this was also a custom.)
 morris: "for having lost his temper (which he was also well used to),"
@@ -194,7 +194,7 @@ morris: "five minutes' walk from his own house, which stood on the banks of the 
 
 Morris calls railway travel something civilisation has forced upon "us." Phi keeps that pronoun: society coerced `lo mia`, and the railway journey became habitual. The man then sits in a carriage of `whu phou muila wepu nurako`, the railway that runs below the earth. Morris's vapour-bath survives as `sulae heshowa sawa lokue`, a warm vapour-washing place. Hurried and discontented people crowd around him, and he shares both their heat and their discontent.
 
-The forgotten points are `themore`, arguments, judged `ru welao nela kithela`, very good and valid. `Nupira` is a feeling, so `whau ... phaelo` lets him feel self-reproach while he reflects. Morris leaves the arguments ready at the ends of the man's fingers; concessive `shai` then admits that he forgot them anyway in the `noshi shareo`, recent discussion. His familiar mood lasts only a short time. Disgust with himself causes a brief uneasiness, and `korua thero shia to ki pilu`, heart-fire had taken him. Negated `nuloe` says that he is not content, while `mua korua ... phaelo` places the sadness in his heart without making the person his feeling.
+The forgotten points are `themone`, arguments, judged `ru welao nela kithela`, very good and valid. `Nupira` is a feeling, so `whau ... phaelo` lets him feel self-reproach while he reflects. Morris leaves the arguments ready at the ends of the man's fingers; concessive `shai` then admits that he forgot them anyway in the `noshi shareo`, recent discussion. His familiar mood lasts only a short time. Disgust with himself causes a brief uneasiness, and `korua therona shia to ki pilu`, heart-fire had taken him. Negated `nuloe` says that he is not content, while `mua korua ... phaelo` places the sadness in his heart without making the person his feeling.
 
 The wish is the chapter's first direct quotation. First-person `mia` sits inside `sha ... sho`; `su` makes the longing audible and `wei miso` gives it its only listener. Both cries sound, with the second pointing back to the society through `shia`. The train stops as he forms the words. A short walking path leads from the station to his home beside the river, a little above a bridge supported by ropes. Morris supplies the five-minute measure, the engineering label, and the names Thames and London in the source witness.
 
@@ -296,7 +296,7 @@ shia to teku manolu.
 (They stayed a short while.)
 morris: "and lingered a little,"
 
-shia leo mulu moru lunei keru luphore to somela.
+shia leo mulu moru lunei kerui luphore to somela.
 3SG ABOVE low wall moon bright river PST observe.
 (Over a low wall they observed the river, bright with the moon.)
 morris: "looking over the low wall to note the moonlit river,"
@@ -306,7 +306,7 @@ river NEAR tall tide PST be.
 (The river was near high tide.)
 morris: "near upon high water,"
 
-luphore kau mola sorui to rato. shia to keru tiripe.
+luphore kau mola sorule to rato. shia to kerui tiripe.
 river ALL island circle PST turn. 3SG PST bright quiver.
 (The river circled up to the island. It quivered brightly.)
 morris: "go swirling and glittering up to Chiswick Eyot:"
@@ -336,7 +336,7 @@ shia muo womu miso to ka koema.
 (They let themself into their home.)
 morris: "and let himself in;"
 
-whau shia ponu to tapu shia lo ru seloi nela kithela themore nela wireo nila to sahu. ra lo thena noshi shareo to ki ru lilea.
+whau shia ponu to tapu shia lo ru seloi nela kithela themone nela wireo nila to sahu. ra lo thena noshi shareo to ki ru lilea.
 SIMUL 3SG door PST close 3SG PL INTS insightful COORD valid argument COORD future see PST forget. DIST PL thing near discuss PST PFV INTS clarify.
 (While they closed the door, they forgot the very insightful and valid arguments and the sight of the future. Those things had made the recent discussion very clear.)
 morris: "and even as he shut the door to, disappeared all remembrance of that brilliant logic and foresight which had so illuminated the recent discussion;"
@@ -362,11 +362,11 @@ shia whu shea nela therilu phelu philo to soliru. shia we whu hiso nai philo to 
 morris: "for days of peace and rest, and cleanness and smiling goodwill."
 ```
 
-**Notes:** arrival and lingering keep separate sentences. The arrival verb `kamo` takes `mua` because the event occurs at a place, while `kerime` names the river's shore. The man deliberately observes the `lunei keru luphore`, moon-bright river, over the low wall. It is near `raelu lunisa`, high tide, then turns `sorui`, in circles, towards the island and `keru tiripe`, quivers brightly. Phi gives Chiswick Eyot its island; Morris supplies the local name.
+**Notes:** arrival and lingering keep separate sentences. The arrival verb `kamo` takes `mua` because the event occurs at a place, while `kerime` names the river's shore. The man deliberately observes the `lunei kerui luphore`, moon-bright river, over the low wall. It is near `raelu lunisa`, high tide, then turns `sorule`, in circles, towards the island and `kerui tiripe`, quivers brightly. Phi gives Chiswick Eyot its island; Morris supplies the local name.
 
 The bridge below the man is not beautiful, and ropes support it. This preserves the visible structure without misnaming the whole bridge as a rope. Morris gives it two denials, and Phi does too: he neither notices it nor thinks of it. One exception interrupts the calm for `ta shemu`, a single moment. Reportative `ti` returns because Morris inserts "says our friend." What strikes the man is the `holume`, loss, of a `luma sima`, a line or thread of lamps, `wea luphore lumae`, downstream towards the river's end.
 
-The homecoming has three acts: he turns towards his door, lets himself in, and forgets as the door closes. The highly insightful, valid arguments and the foresight already named in the carriage vanish. `Lilea` says that these had greatly clarified the recent discussion; literal `keru`, brightness, does not borrow the source's cognitive use of light. Nothing remains except an unclear hope, which has now become pleasant, for days of peace, rest, cleanness, and kindness that smiles.
+The homecoming has three acts: he turns towards his door, lets himself in, and forgets as the door closes. The highly insightful, valid arguments and the foresight already named in the carriage vanish. `Lilea` says that these had greatly clarified the recent discussion; literal `kerui`, brightness, does not borrow the source's cognitive use of light. Nothing remains except an unclear hope, which has now become pleasant, for days of peace, rest, cleanness, and kindness that smiles.
 
 ### nulae nela remo — Sleep and the waking night
 

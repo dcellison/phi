@@ -212,7 +212,7 @@ mia towe nai.
 (I am well.)
 ```
 
-*towe* is the state, *sunai* (health) the condition beneath it, *wolu* (healthy) the description of whatever holds that condition, a person, a forest, a community.
+*towe* is the state, *sunai* (health) the condition beneath it, *wolumi* (healthy) the description of whatever holds that condition, a person, a forest, a community.
 
 ## Unwell, never bad
 

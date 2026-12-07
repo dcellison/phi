@@ -5,7 +5,7 @@ A man falls asleep in the London of 1890 and wakes in the same house, on the sam
 A young waterman named Dick rows him across the Thames. At the landing-stage, Dick waits, and the narrator knows exactly why he waits, or thinks he does: "as if for the inevitable after-piece that follows the doing of a service to a fellow-citizen." In the current Phi rendering, that expectation arrives with its epistemology attached:
 
 ```
-mia tha shia whu pheo pheloma kamo thena hasi tho to ho remo.
+mia tha shia whu pheo phelamo kamo thena hasi tho to ho remo.
 1SG DECL.COMP 3SG REL POST serve arrive thing wait DECL.COMP.CLOSE PST ASSUM think.
 (For I took it as given that he was waiting for the thing that follows a service.)
 ```
@@ -34,7 +34,7 @@ how many. 1SG REL 2SG speak thing POT NEG understand. Q 2SG tide speak. tide now
 ("How many? I don't quite understand what you are asking about. Do you mean the tide? If so, it is close on the turn now.")
 ```
 
-Morris wrote that confusion in 1890. Phi did not produce it unprompted; the source already turns on a payment question that no longer makes sense. The current rendering changes the context-laden "How much?" to bare `wia`, keeps the service distinct through `pheloma`, and lets Dick make the same guess. A joke crossing languages usually requires supervised travel. This one had already packed for the river.
+Morris wrote that confusion in 1890. Phi did not produce it unprompted; the source already turns on a payment question that no longer makes sense. The current rendering changes the context-laden "How much?" to bare `wia`, keeps the service distinct through `phelamo`, and lets Dick make the same guess. A joke crossing languages usually requires supervised travel. This one had already packed for the river.
 
 This book stays with the language behind that meeting. It is not a textbook; Phi's manual, primer, and texts already do that work. Instead, it asks why one person built a language that refuses the price tag and the clock, and what the sciences of language and mind permit such a language to claim. The answer is less than popular accounts sometimes promise, and the book will show its working. It also asks what someone can honestly gain by learning Phi now, and what might happen if some of its words travel beyond the person and repository where they began. Where the evidence is small, the book says small.
 

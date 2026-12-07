@@ -63,9 +63,9 @@ Quantifier row: `theula` (UNIV), `sheloi` (MANY), `shelami` (MOST), `soli` (SOME
 | Phi | Gloss |
 |---|---|
 | powea | egg |
-| piru | trader |
+| pirumo | trader |
 | silawo | village |
-| noru | bowl |
+| norola | bowl |
 | tomi | pot |
 | wiru | basket |
 | shalu | fish |

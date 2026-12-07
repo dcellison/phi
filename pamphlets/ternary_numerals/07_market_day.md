@@ -5,7 +5,7 @@ One scene, everything at once. The primer's market chapter gave this pamphlet it
 ### The walk in
 
 ```
-lopia nua phao kau silawo thalo. lopia lo powea kolua.
+lopia nua phao kau silawo thalo. lopia lo powea kolame.
 child COM parent ALL village walk. child PL egg carry.
 (The child walks with the parent to the village. The child carries the eggs.)
 
@@ -23,15 +23,15 @@ The count is exact because eggs in a basket are countable and the child is pract
 ### At the stalls
 
 ```
-wi himo piru mua silawo nai. nu ta piru lo noru wisola.
+wi himo pirumo mua silawo nai. nu ta pirumo lo norola wisola.
 two HUM.CLF trader LOC village be. ORD one trader PL bowl exchange.
 (Two traders are at the village. The first trader exchanges bowls.)
 
-wia themo noru. — ta shao wi themo noru.
+wia themo norola. — ta shao wi themo norola.
 how many THING.CLF bowl. — one three-group two THING.CLF bowl.
 (How many bowls? — Five bowls.)
 
-lopia wei piru ta shao lipha powea loa. piru wei lopia ta themo noru loa.
+lopia wei pirumo ta shao lipha powea loa. pirumo wei lopia ta themo norola loa.
 child DAT trader one three-group LIFE.CLF egg give. trader DAT child one THING.CLF bowl give.
 (The child gives the trader three eggs. The trader gives the child one bowl.)
 ```
@@ -63,7 +63,7 @@ shero shua. rei silero.
 night come. eighty-one-group star.
 (Night comes. A great many stars.)
 
-lopia sui philo ta shao wi lipha powea to wisola. lopia mua korua ta themo noru phelu.
+lopia sui philo ta shao wi lipha powea to wisola. lopia mua korua ta themo norola phelu.
 child DUR day one three-group two LIFE.CLF egg PST exchange. child LOC heart one THING.CLF bowl hold.
 (Across the day the child traded five eggs. In their heart they hold one bowl.)
 ```

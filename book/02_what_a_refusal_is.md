@@ -26,7 +26,7 @@ path two day walk be.
 
 The path is not eight of anything. It is two days of walking, and the measurement carries information the kilometer leaves out: someone walks it, the path is walkable, and the traveler's legs will verify the figure. A kilometer is wonderfully precise and entirely indifferent to blisters. The Phi speaker gives up the survey's precision and gets back a distance measured through an encounter with it.
 
-The third refusal completes the family, and readers of this book's opening pages have already seen it at work. The core lexicon holds no money or price. The same ruling covers wages as well as buying and selling. What changes hands is said with the hands' own verbs. `loa` means give and `howela` receive; `phowe` means share and `wisola` exchange. Beside them sit `loami` (gift) and `piru` (trader). The grammar leans mutual: the canon's own example is `lo mia wiso wisola.`, we exchange with each other. This is the refusal that met William Morris's boatman in the cold open. `wia` opened a quantity gap, but no payment word supplied its referent. Morris had already written Dick's guess; Phi keeps the missing expectation visible.
+The third refusal completes the family, and readers of this book's opening pages have already seen it at work. The core lexicon holds no money or price. The same ruling covers wages as well as buying and selling. What changes hands is said with the hands' own verbs. `loa` means give and `howela` receive; `phowe` means share and `wisola` exchange. Beside them sit `loami` (gift) and `pirumo` (trader). The grammar leans mutual: the canon's own example is `lo mia wiso wisola.`, we exchange with each other. This is the refusal that met William Morris's boatman in the cold open. `wia` opened a quantity gap, but no payment word supplied its referent. Morris had already written Dick's guess; Phi keeps the missing expectation visible.
 
 Exact counts remain available after the price tag leaves. An exchange uses them whenever a difference affects what someone gives or receives, and speakers can always agree on estimates. Exact economic records, like exact clock times, remain beside the Phi passage as source material whenever coordination or fairness depends on them. The family's claim is narrower and stranger than innumeracy: it concerns what the unmarked core makes ordinary. Giving is plain in Phi, while pricing takes effort. That asymmetry is the design.
 
@@ -49,13 +49,13 @@ The strongest test on the shelf is a familiar custom among language builders. Pe
 So the page does not translate. It turns the inscription's purposes into accusations and names the acts beneath the offices:
 
 ```
-ta thumai sorui theula whu phirae thumai sorui wenuha miona kawhera.
+ta thumai sorule theula whu phirae thumai sorule wenuha miona kawhera.
 one finger circle UNIV REL different finger circle wear person coerce.
 (One finger-ring coerces everyone who wears a different finger-ring.)
 ```
 
 ```
-ta thumai sorui mua nuelo lo shia tiwa.
+ta thumai sorule mua nuelo lo shia tiwa.
 one finger circle LOC dark PL 3SG tie.
 (One finger-ring ties them in the darkness.)
 ```

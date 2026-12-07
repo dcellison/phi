@@ -26,13 +26,13 @@ These existing resources remain available to every Phi speaker and keep their or
 
 | Area | Existing resources | Continuing role |
 |---|---|---|
-| Meaning and reference | `reo` meaning, `relo` symbol, `shelo` signify, `lilea` clarify, `solae` explain, `thelima` describe, `phelui` word | Support ordinary questions about meaning, expression, and explanation. |
+| Meaning and reference | `reo` meaning, `relo` symbol, `shelema` signify, `lilea` clarify, `solae` explain, `thelima` describe, `phelui` word | Support ordinary questions about meaning, expression, and explanation. |
 | Thought and revision | `remo` think, `nohero` believe, `sano` know, `shelomu` understand, `hiru` intuit, `kanelu` err, `helui` change | Preserve distinctions between mental acts and make revision sayable. |
 | Truth and accuracy | `shewo` true, `theloa` truth, `telua` accurate, `phelira` mistaken | Assess correspondence and error independently of argument structure. |
 | Source and modality | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `na` necessity, `ma` negation, `tha ... tho` proposition frame | State source, possibility, necessity, negation, and propositional content with ordinary grammar. |
 | Cause and purpose | `ka` cause, `lao` because, `porua` purpose, `thueli` intend, `thelao` consequence | Keep causal, purposive, motivational, and discourse relations distinct from justification and entailment. |
-| Dialogue and repair | `phisu` example marker, `whekai` contrast, `shorela` rephrase, `shekoi` specify, `shelao` summarize, `nawo` agree, `naweri` refuse, `thekao` acknowledge | Organize collaborative discussion and repair without importing special philosophical syntax. |
-| Values and agency | `sone` value, `rolia` worth, `noetha` essential, `ralu` free, `kanu` choose, `kelomi` accept, `numike` negotiate, `seru` commit, `thonai` responsible | Support practical deliberation around values, choices, commitments, and responsibility. |
+| Dialogue and repair | `phisu` example marker, `whekai` contrast, `shorela` rephrase, `shekoi` specify, `shelao` summarize, `nawo` agree, `rilano` refuse, `thekao` acknowledge | Organize collaborative discussion and repair without importing special philosophical syntax. |
+| Values and agency | `sone` value, `rolia` worth, `noetha` essential, `ralu` free, `kanu` choose, `kelomi` accept, `numike` negotiate, `seruni` commit, `thonai` responsible | Support practical deliberation around values, choices, commitments, and responsibility. |
 | Claims and judgment | `sherewa` claim, `thesori` evidence, `remotha` reason, `kirema` criterion | Give ordinary disagreement and decision-making a public claim, what supports it, why someone accepts it, and the standard being applied. |
 
 ## First Vocabulary Pass
@@ -41,7 +41,7 @@ The first pass admits eighteen optional roots for specialized reasoning and four
 
 | Family | Roots established for this profile | What the pass now distinguishes |
 |---|---|---|
-| Argument structure | `sherewa` claim, `mothare` premise, `remuma` conclusion, `themore` argument, `whakeru` object | Public claim versus belief; premise and conclusion as roles; argument versus quarrel; objection versus refusal or refutation. |
+| Argument structure | `sherewa` claim, `mothime` premise, `remuma` conclusion, `themone` argument, `whakeru` object | Public claim versus belief; premise and conclusion as roles; argument versus quarrel; objection versus refusal or refutation. |
 | Support and inference | `thesori` evidence, `remotha` reason, `kethira` infer, `natheri` entail | Evidence versus evidential source; justificatory reason versus cause or purpose; inference act versus `ke`; entailment versus ordinary support. |
 | Logical assessment | `kithela` valid, `phiketu` contradict, `letharo` consistent | Validity versus truth; contradiction versus difference; consistency versus sameness or truth. |
 | Cases and challenge | `phisuwa` example, `phiwheki` counterexample, `whekate` refute | Example noun versus discourse marker; counterexample versus surprising case; refutation versus disagreement or objection. |
@@ -57,7 +57,7 @@ The rain-and-river scenario needs a proposed account that can be examined before
 
 | Phi | Working sense | Essential contrast |
 |---|---|---|
-| `hoshemi` | hypothesis; a proposed explanation or relation under examination | A `mothare` is a proposition serving as a premise. A hypothesis is the account being tested and may later supply a premise. |
+| `hoshemi` | hypothesis; a proposed explanation or relation under examination | A `mothime` is a proposition serving as a premise. A hypothesis is the account being tested and may later supply a premise. |
 
 Ordinary `phirae hoshemi` supplies an alternative hypothesis. Formal null and alternative hypotheses, statistical tests, and named methods retain their exact source identities beside the Phi discussion.
 
@@ -113,7 +113,7 @@ The pass keeps several expressions compositional because their parts provide a u
 |---|---|---|
 | Priority | `sone noa`, value-position | Keeps ranking connected to the value and context being prioritized. |
 | Standpoint or perspective | `remo noa`, thought-position | Presents perspective as situated thinking rather than an invisible universal view. |
-| Sound argument | `kithela themore` plus explicitly true premises | Prevents validity from silently implying factual truth. |
+| Sound argument | `kithela themone` plus explicitly true premises | Prevents validity from silently implying factual truth. |
 | Necessary and sufficient conditions | Use the direction of `natheri` between membership and a `kirema` | Makes the two relations visible without adding labels that speakers may reverse. |
 | Alternative hypothesis | `phirae hoshemi` | Keeps the ordinary relation of difference visible while the noun states what kind of proposal differs. |
 | Suspension of judgment | `tha ... tho nohero ma kanu`, decline to choose the framed belief | States what the speaker withholds while leaving inquiry open. |
@@ -122,7 +122,7 @@ The pass keeps several expressions compositional because their parts provide a u
 ## Scenario Connections
 
 - [Water for the garden](../evaluation/philosophical_test_corpus.md#1-water-for-the-garden) can now name its `soneho` tradeoff and any `manawi` compromise without implying that the settlement is just.
-- [Rain and the river](../evaluation/philosophical_test_corpus.md#3-rain-and-the-river) can distinguish `thesori` evidence, a proposed `hoshemi` hypothesis, a `mothare` premise, the act `kethira` of inferring, and a revisable `remuma` conclusion.
+- [Rain and the river](../evaluation/philosophical_test_corpus.md#3-rain-and-the-river) can distinguish `thesori` evidence, a proposed `hoshemi` hypothesis, a `mothime` premise, the act `kethira` of inferring, and a revisable `remuma` conclusion.
 - [Definition under pressure](../evaluation/philosophical_test_corpus.md#5-definition-under-pressure) can separate a `remole` concept, the act `kirothe` of defining, a `kirema` criterion, a `phisuwa` example, and a `phiwheki` counterexample.
 - [The water device, the number, and the loop](../evaluation/philosophical_test_corpus.md#6-the-water-device-the-number-and-the-loop) and [The shared energy device](../evaluation/philosophical_test_corpus.md#7-the-shared-energy-device) can now discuss `kithela` validity, `natheri` entailment, and `whekate` refutation directly.
 - [Grain for hunger and seed](../evaluation/philosophical_test_corpus.md#11-grain-for-hunger-and-seed), the ecological cases, and the work-sharing case can use `remotha` reasons, `whamoi` doubt, `norethi` confidence, and `soneho` tradeoffs while preserving their domain-specific vocabulary needs.

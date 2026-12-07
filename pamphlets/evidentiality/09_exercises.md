@@ -42,7 +42,7 @@ Each item is grammatical. Decide whether its source marker matches the situation
 18. `pheralu to hi lepa.` is said by someone whose only evidence is wet ground after waking.
 19. `suliwa ti nai.` is said by the child whose only source is seeing the snake.
 20. `thia siora phaelo.` is said to a friend whose smile the speaker has noticed.
-21. `sileta ti keru loa.` is offered as an ordinary remark about the sun, with no particular report under discussion.
+21. `sileta ti kerui loa.` is offered as an ordinary remark about the sun, with no particular report under discussion.
 
 ## Part F: A short source ledger
 
@@ -90,6 +90,6 @@ In answer 13, the entire `tha ... tho` complement precedes the matrix Slot 1 clu
 18. The source does not match. Wet ground is a sign, so `pheralu to ke lepa. muila lue phialu nai.` fits the stated situation.
 19. If the child's sight is the only source, `ti` does not match. `mia suliwa hi nila.` makes direct perception explicit; `suliwa nai.` is also possible when source is not part of the message.
 20. The clause is grammatically possible and names no source. If the speaker intends to expose the inference from the smile, `thia siora ke nai.` does so. `wa thia siora nai.` lets the friend answer instead.
-21. Nothing grammatical is wrong with `ti` here, but it makes received provenance salient. In the stated ordinary context, `sileta keru loa.` better matches the message.
+21. Nothing grammatical is wrong with `ti` here, but it makes received provenance salient. In the stated ordinary context, `sileta kerui loa.` better matches the message.
 
 Part F has no single answer. The two clauses should differ only where the imagined source or the decision to state it requires a difference.

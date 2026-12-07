@@ -38,7 +38,7 @@ mia wi phoi torua phelu.
 (I am eighteen. Literally, I hold eighteen years.)
 ```
 
-**thia weno shua.** asks when someone comes; **lohau kua nai.** asks where the dog is; **thia kua kipona phaelo.** asks where someone feels pain. English "which cup" is **hina noru**, with **hina** asking what kind or selection before the noun. A gap-word and **wa** never share a clause because they ask different kinds of question.
+**thia weno shua.** asks when someone comes; **lohau kua nai.** asks where the dog is; **thia kua kipona phaelo.** asks where someone feels pain. English "which cup" is **hina norola**, with **hina** asking what kind or selection before the noun. A gap-word and **wa** never share a clause because they ask different kinds of question.
 
 Most gap-words can take the place of their answer. **misa** cannot, because a reason answer is a complete dependent frame rather than an ordinary phrase. It comes immediately after the explicit subject and before every other adjunct or argument:
 

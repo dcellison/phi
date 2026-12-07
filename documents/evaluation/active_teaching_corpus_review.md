@@ -128,7 +128,7 @@ All fifty-three files under `manual/part4_grammar/` are reviewed and revised. Th
 | `ch11_nouns/09_the_words_of_the_body.md` | Revised | The practical body map, state predicates, felt sensations, and ordinary bodily events now use current vocabulary and grammar. The chapter separates the base healing family from optional Medical detail and corrects `peloma` as harmful rather than misusing `kaworu`, injury. |
 | `ch11_nouns/10_the_words_of_the_heart.md` | Revised | Feelings as objects of `phaelo`, adjectives with `nai`, six neighbouring peace concepts, and transparent emotional compositions now keep their boundaries. The compositions expose Phi's analysis without claiming a universal anatomy of feeling. |
 | `ch11_nouns/11_the_words_of_the_arts.md` | Revised | The current instrument set, arts verbs, event nouns, and words for sound and pattern replace an older incomplete inventory. Optional sound symbolism stays whole-word and mnemonic rather than hidden morphology. |
-| `ch11_nouns/12_the_words_of_the_exchange.md` | Revised | Giving, exchange, work, worth, sufficiency, and the money-language refusal now have a plainer account. `piru` is explicitly introduced as an optional Work term, while exact economic records remain available outside the Phi passage. |
+| `ch11_nouns/12_the_words_of_the_exchange.md` | Revised | Giving, exchange, work, worth, sufficiency, and the money-language refusal now have a plainer account. `pirumo` is explicitly introduced as an optional Work term, while exact economic records remain available outside the Phi passage. |
 | `ch12_numbers/01_the_ternary_foundation.md` | Revised | Ternary grouping now rests on repeated grouping rather than claims that people can directly see three, nine, or twenty-seven. Limited subitizing is described accurately, and learners receive practical conversion routes without a promise of instant intuition. |
 | `ch12_numbers/02_building_numbers.md` | Revised | The complete finite inventory from zero through 242, exact and approximate forms, and place order now agree with the numeral reference. Values beyond the ceiling retain their exact source form. |
 | `ch12_numbers/03_approximation.md` | Revised | Bare magnitude words remain explicitly approximate, with contexts that make scale useful rather than pretending at exactness. Exact ternary forms and qualitative quantity remain distinct alternatives. |
@@ -161,7 +161,7 @@ All fifty-three files under `manual/part4_grammar/` are reviewed and revised. Th
 
 ### Lexical and canonical result
 
-The completed base vocabulary covers the grammar course without a new lexical decision. The only optional root used is Work-module `piru`, and its paragraph labels both the module and the ordinary base description it supplements. Unintroduced module words were removed from general examples. The pass also reconciles an inherited canon sentence with D043: `thorea` remains ceremony, `thelumo` ritual, and `holia` festival, while named tradition-specific rites retain their source identity.
+The completed base vocabulary covers the grammar course without a new lexical decision. The only optional root used is Work-module `pirumo`, and its paragraph labels both the module and the ordinary base description it supplements. Unintroduced module words were removed from general examples. The pass also reconciles an inherited canon sentence with D043: `thorea` remains ceremony, `thelumo` ritual, and `holia` festival, while named tradition-specific rites retain their source identity.
 
 ## Part V: Complex constructions
 
@@ -256,7 +256,7 @@ All twenty-seven Markdown files under `primer/` are reviewed. The pass keeps its
 | `03_big_and_small.md` | Revised | `peloru` and `pelori` become an audible final-vowel contrast rather than two garden ornaments, and the closing practice loses a prescribed slower tempo. |
 | `04_at_the_door.md` | Revised | `wa` is correctly introduced as a yes-or-no question marker, a malformed emphasis closer after `tua` is repaired, and `lo` is described as plural rather than counting. |
 | `05_whose_and_where.md` | Revised | The parent's table correction becomes valid Phi dialogue with period-only punctuation. The final lesson names the nested possessor and place-phrase order without claiming the reader failed to notice it. |
-| `06_around_the_village.md` | Revised | `lue` and `wei` are taught as relators before their objects. `sileta keru loa` remains a chosen giving image beside direct base `sileta horae nai`, and the Part I review loses its clock estimate. |
+| `06_around_the_village.md` | Revised | `lue` and `wei` are taught as relators before their objects. `sileta kerui loa` remains a chosen giving image beside direct base `sileta horae nai`, and the Part I review loses its clock estimate. |
 | `07_yesterday.md` | Revised | Direct `kurisha` and `pharelo` give the storm and cooking their current words. Past `to` moves a clause into the past rather than into memory, and its position is described only for the example at hand. |
 | `08_tomorrow.md` | Revised | Flowers now `sheloa` (bloom) rather than physically rise. The cat keeps the joke while the industrial night-shift metaphor leaves. |
 | `09_meanwhile.md` | Revised | Direct `howai` brings evening into the scene, and imperfective `si` keeps actions in progress without pretending to hold moving bodies still. |
@@ -265,7 +265,7 @@ All twenty-seven Markdown files under `primer/` are reviewed. The pass keeps its
 | `12_the_year_turns.md` | Revised | Spring flowers bloom with `sheloa`, the walking year gives each season attention without turning Phi into a language of prescribed slowness, and the three-line journal becomes a form rather than a daily quota or invented oldest practice. |
 | `13_what_is_not.md` | Revised | The parent begins cooking soup with direct `pharelo`; negation and noun-phrase absence retain their graded contrast. |
 | `14_the_rules_of_the_house.md` | Revised | `no` is a directive whose social force depends on context, and an explicit subject remains possible. The false `po ma` prohibitions are rebuilt as ability followed by negative directives, while `na ma` retains genuine prohibition. Missing allative `kau` receives its word-table row, and no particle is said to make a rule caring. |
-| `15_at_the_market.md` | Revised | Missing `powea`, `shia`, and `mu` rows restore the word-table contract. Egg classifiers now depend on the egg's use, and optional Work `piru` gives way to base `miona`, leaving the general primer module-free. |
+| `15_at_the_market.md` | Revised | Missing `powea`, `shia`, and `mu` rows restore the word-table contract. Egg classifiers now depend on the egg's use, and optional Work `pirumo` gives way to base `miona`, leaving the general primer module-free. |
 | `16_visitors.md` | Revised | `ne` marks proper designation rather than formality, while `pi` marks courtesy without proving respect. The visiting child's second call is presented as a playful name guess, not a higher register. |
 | `17_the_gift.md` | Revised | `loami` regains its actual three-syllable pronunciation. Direct `napa` replaces grain used as bread, `pharelo` names cooking, and `phowe` no longer implies transfer or every possible participant. |
 | `18_together.md` | Revised | Direct `napa` carries the bread choice forward, the dog-and-cat joke loses its combat metaphor, and the Part III summary distinguishes directives from gentleness while preparing source marking accurately. |
@@ -279,7 +279,7 @@ All twenty-seven Markdown files under `primer/` are reviewed. The pass keeps its
 
 ### Lexical and canonical result
 
-The completed base and function vocabulary covers the primer without a new root or lexical question. Direct `kurisha`, `pharelo`, `sheloa`, `howai`, `horae`, `milaro`, and `napa` replace or clarify older detours. Existing `kau`, `powea`, `shia`, and `mu` receive missing teaching support. Removing Work `piru` leaves zero module terms in the graded course. The lexicon remains at 1,275 entries, 261 optional roots, and 393 module memberships.
+The completed base and function vocabulary covers the primer without a new root or lexical question. Direct `kurisha`, `pharelo`, `sheloa`, `howai`, `horae`, `milaro`, and `napa` replace or clarify older detours. Existing `kau`, `powea`, `shia`, and `mu` receive missing teaching support. Removing Work `pirumo` leaves zero module terms in the graded course. The lexicon remains at 1,275 entries, 261 optional roots, and 393 module memberships.
 
 ## Pamphlets
 

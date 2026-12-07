@@ -19,7 +19,7 @@ For **ph** /ɸ/, bring the lips close without sealing them and send air through 
 
 Conversational [f] is accepted. Learning /ɸ/ still gives a speaker access to the shared reference pronunciation and to the contrast between continuous `ph` and the brief closure of `p`.
 
-- `phiro` /ˈɸi.ro̞/ (elegant)
+- `phirole` /ɸi.ˈro̞.le̞/ (elegant)
 - `nophi` /ˈn̪o̞.ɸi/ (story)
 
 ## th at the teeth

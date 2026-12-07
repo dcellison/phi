@@ -27,7 +27,7 @@
 ## III
 
 > **lo powea to se pilu.**
-> **nuora to se kolua.**
+> **nuore to se kolame.**
 > **wonepa hiso to se ka kelu.**
 > **mawha miona ha to nila.**
 

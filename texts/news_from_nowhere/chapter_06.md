@@ -14,12 +14,12 @@ SIMUL NAME kulo speak PL 1SG ABL forest PST sudden come. PL 1SG INTO short path 
 (As Guide spoke, we suddenly came out of the forest. We entered a short path. Beautifully built homes stood there. Guide gave me the name of the place. I could see that the people did not know the old exchange system. If I had not seen this, I might have called the lower parts of the homes exchange-houses.)
 morris: "As he spoke, we came suddenly out of the woodland into a short street of handsomely built houses, which my companion named to me at once as Piccadilly: the lower part of these I should have called shops, if it had not been that, as far as I could see, the people were ignorant of the arts of buying and selling."
 
-lila lo miona muo lo womu wepu lo thena neo lo thesa kire wira to se thinu. lo miona to whano nela to nila sola muo lo womu to wepu. thelao lo shia lue lo womu to shua. lo shia phou lo pelio lo tiwa thena to kolua. ha phea luera wisola keno to nai.
+lila lo miona muo lo womu wepu lo thena neo lo thesa kire wira to se thinu. lo miona to whano nela to nila sola muo lo womu to wepu. thelao lo shia lue lo womu to shua. lo shia phou lo pelio lo tiwa thena to kolame. ha phea luera wisola keno to nai.
 PURP PL person INTO PL home go PL thing FRONT PL careful shape window PST PASS put. PL person PST stand COORD PST see DISJ INTO PL home PST go. CONS PL 3SG ABL PL home PST come. PL 3SG BELOW PL arm PL tie thing PST carry. PROX AS past exchange custom PST be.
 (Things had been placed before the carefully shaped windows to draw people into the homes. People stood and looked, or went inside. Therefore, they came out carrying tied parcels under their arms. This was like an old exchange custom.)
 morris: "Wares were displayed in their finely designed fronts, as if to tempt people in, and people stood and looked at them, or went in and came out with parcels under their arms, just like the real thing."
 
-lila lo whu roe lo paloi wepu miona se shorupo phiro toreku toru leo thalo ruela mua theli ruela phanoi to wepu. shia phea lo whu mua tholua wuero lokue to se lorima thena to nai.
+lila lo whu roe lo paloi wepu miona se shorupo phirole toreku toru leo thalo ruela mua theli ruela phanoi to wepu. shia phea lo whu mua tholua wuero lokue to se lorima thena to nai.
 PURP PL REL INS PL foot go person PASS protect elegant arch roof ABOVE walk path LOC EACH path portion PST go. 3SG AS PL REL LOC ancient far place PST PASS build thing PST be.
 (To protect people travelling on foot, an elegant roof of arches ran above the walkway along each part of the path. It resembled structures built in distant ancient places.)
 morris: "On each side of the street ran an elegant arcade to protect foot-passengers, as in some of the old Italian cities."
@@ -54,12 +54,12 @@ past large place spirit DECL.COMP 3SG place middle be DECL.COMP.CLOSE PST expres
 (The spirit of the former great place expressed itself as the place's centre. I did not know whether it might be a centre of thought and learning.)
 morris: "Here was the ghost of London still asserting itself as a centre,--an intellectual centre, for aught I knew."
 
-mia phirae thena to ma haolu. whekai lao lo thena mua lo wisola womu ru mioru to nai mia sha pi no kalora ka sheru wepu sho to thilou.
+mia phirae thena to ma haolu. whekai lao lo thena mua lo wisola womu ru mioru to nai mia sha pi no kalora ka sheramu wepu sho to thilou.
 1SG different thing PST NEG speak. CONTR BECAUSE PL thing LOC PL exchange home INTS beautiful PST be 1SG QUOT.COMP POL IMP horse CAUS slow go QUOT.COMP.CLOSE PST inquire.
 (I said nothing else. However, because the things in the exchange-houses were exceedingly beautiful, I politely asked Guide to make the horse go slowly.)
 morris: "However, I said nothing, except that I asked him to drive very slowly, as the things in the booths looked exceedingly pretty."
 
-ne kulo sha lia. ha wei lo mioru thena ru welao wisola lokue nai. lo miona mua shia lo mo mioru thena ko ro wisola. noshi tholua karami womu wisola lokue nai. mua ra lo kosha nuora nua lo napuro milau nela lo keloa lureko milau neo lo miona ro se thinu sho to haolu.
+ne kulo sha lia. ha wei lo mioru thena ru welao wisola lokue nai. lo miona mua shia lo mo mioru thena ko ro wisola. noshi tholua karami womu wisola lokue nai. mua ra lo kosha nuore nua lo napuro milau nela lo keloa lureko milau neo lo miona ro se thinu sho to haolu.
 NAME kulo QUOT.COMP yes. PROX DAT PL beautiful thing INTS good exchange place be. PL person LOC 3SG PL CMPR beautiful thing FOC HAB exchange. near ancient authority home exchange place be. LOC DIST PL field food COM PL grain drink COORD PL rough fruit drink FRONT PL person HAB PASS put QUOT.COMP.CLOSE PST speak.
 (Guide said, "Yes. This is a very good exchange-place for beautiful things. People especially exchange the more beautiful things here. The exchange-place at the ancient authority-houses is nearby. There, field foods, grain drinks, and rougher fruit drinks are usually set before people.")
 morris: "\"Yes,\" said he, \"this is a very good market for pretty things, and is mostly kept for the handsomer goods, as the Houses-of-Parliament market, where they set out cabbages and turnips and such like things, along with beer and the rougher kind of wine, is so near.\""
@@ -75,7 +75,7 @@ morris: "Then he looked at me curiously, and said, \"Perhaps you would like to d
 ## wethalu nela luera wisola kiroa — Clothes and old exchange-signs
 
 ```
-mia mia keloa shilu wethalu to nila. mia lo whu lo mia to haromi miona keru wethalu to nila. lo shia luera wisola terura to ma phelu. mia tha lila lo shia monelu nai mia phea kuewa thena pheo teku shemu so se ka nila tho to ke remo. thelao mia tha mia phea lo phirae miona ka mo nila tho to rinu. mia tha mia phea whu lue moriwhe lopha riola to se leiro theluo so se ma nila tho to rinu.
+mia mia keloa shilu wethalu to nila. mia lo whu lo mia to haromi miona kerui wethalu to nila. lo shia luera wisola terura to ma phelu. mia tha lila lo shia monelu nai mia phea kuewa thena pheo teku shemu so se ka nila tho to ke remo. thelao mia tha mia phea lo phirae miona ka mo nila tho to rinu. mia tha mia phea whu lue moriwhe lopha riola to se leiro theluo so se ma nila tho to rinu.
 1SG 1SG rough blue garment PST see. 1SG PL REL PL 1SG PST meet person bright garment PST see. PL 3SG past exchange system PST NEG hold. 1SG DECL.COMP PURP PL 3SG amused be 1SG AS strange thing POST short moment FUT PASS CAUS see DECL.COMP.CLOSE PST INFER think. CONS 1SG DECL.COMP 1SG AS PL different person CAUS CMPR see DECL.COMP.CLOSE PST want. 1SG DECL.COMP 1SG AS REL ABL sea vessel labor PST PASS release steward FUT PASS NEG see DECL.COMP.CLOSE PST want.
 (I looked at my rough blue clothes and at the bright garments of the people we had met. They did not have the old exchange system. I inferred that they might soon display me as a strange thing for their amusement. Therefore, I wanted to make myself look more like other people. I did not want to be seen as a steward dismissed from work aboard a sea vessel.)
 morris: "I looked at what I could see of my rough blue duds, which I had plenty of opportunity of contrasting with the gay attire of the citizens we had come across; and I thought that if, as seemed likely, I should presently be shown about as a curiosity for the amusement of this most unbusinesslike people, I should like to look a little less like a discharged ship's purser."
@@ -125,7 +125,7 @@ thia nila. thia pha lo shia hina se po phoa pho remo.
 (You see. What do you think could be done about them?)
 morris: "You see--What do think could be done about them?\""
 
-ne kulo hola rinu to ma mishoa. shia shena nela thaemu to haolu.
+ne kulo hola rinu to ma mishoa. shia shena nela thamei to haolu.
 NAME kulo laugh want PST NEG express. 3SG calm COORD sincere PST speak.
 (Guide showed no wish to laugh. They spoke calmly and earnestly.)
 morris: "He didn't seem in the least inclined to laugh, but said quite gravely:"
@@ -145,12 +145,12 @@ mia thia na ma thumela. lu thia miso phea theula phirae miona ka kelu. thia lue 
 (I must not teach you. If you make yourself like every other person, you may take away people's joy in observing your clothes. That is not fitting.)
 morris: "And, you know, I mustn't preach to you, but surely it wouldn't be right for you to take away people's pleasure of studying your attire, by just going and making yourself like everybody else."
 
-ne kulo sha wa thia ha phaelo sho to thaemu thilou.
+ne kulo sha wa thia ha phaelo sho to thamei thilou.
 NAME kulo QUOT.COMP Q 2SG PROX feel QUOT.COMP.CLOSE PST sincere inquire.
 (Guide asked earnestly, "Do you feel that?")
 morris: "You feel that, don't you?\" said he, earnestly."
 
-mia tha ko mia thoa lo whu mioru sone miona phea kuewa kosha kire na whano tho to ma kelomi. whekai mia tha ne kulo ha remo kire leiro po ma phoa tho to nila. mia tha mia nua newu melu korua thero haolu theali po ma nai tho to remo.
+mia tha ko mia thoa lo whu mioru sone miona phea kuewa kosha kire na whano tho to ma kelomi. whekai mia tha ne kulo ha remo kire leiro po ma phoa tho to nila. mia tha mia nua newu melu korua therona haolu theali po ma nai tho to remo.
 1SG DECL.COMP FOC 1SG AMONG PL REL beautiful value person AS strange field shape NEC stand DECL.COMP.CLOSE PST NEG accept. CONTR 1SG DECL.COMP NAME kulo PROX think shape release POT NEG do DECL.COMP.CLOSE PST see. 1SG DECL.COMP 1SG COM new friend heart fire speak fitting POT NEG be DECL.COMP.CLOSE PST think.
 (I myself did not accept that I ought to look like a strange field figure while standing among people who valued beauty. However, I saw that Guide could not let go of this way of thinking. I thought it might not be fitting to speak angrily to my new friend.)
 morris: "I did _not_ feel it my duty to set myself up for a scarecrow amidst this beauty-loving people, but I saw I had got across some ineradicable prejudice, and that it wouldn't do to quarrel with my new friend."
@@ -196,7 +196,7 @@ NAME kulo PL horse tie PST pull. 3SG ABL wagon PST sudden low move. 1SG BEHIND 3
 (Guide pulled the horses' ties. They moved suddenly down from the wagon. I went behind them.)
 morris: "Therewith he drew rein and jumped down, and I followed."
 
-ta ru mioru miona sena phelu sileo wethalu to ru keru wenuha. whau shia phei lo mia to sheru thalo shia lo wira to nila.
+ta ru mioru miona senami phelu sileo wethalu to ru kerui wenuha. whau shia phei lo mia to sheramu thalo shia lo wira to nila.
 one INTS beautiful person pattern hold silk garment PST INTS bright wear. SIMUL 3SG AWAY PL 1SG PST slow walk 3SG PL window PST see.
 (A very beautiful person wore a bright patterned silk garment. As they walked slowly past us, they looked into the windows.)
 morris: "A very handsome woman, splendidly clad in figured silk, was slowly passing by, looking into the windows as she went."
@@ -211,12 +211,12 @@ SIMUL PL 1SG INTO home go 1SG DAT NAME kulo QUOT.COMP what beautiful creature QU
 (As we entered the home, I said to Guide, "What a beautiful creature.")
 morris: "\"What a beautiful creature!\" said I to Dick as we entered."
 
-ne kulo to liroa seniku. shia sha wa thia haolu serao kerou welisha kalora shelo sho to thilou.
+ne kulo to liroa seniku. shia sha wa thia haolu serao kerou welisha kalora shelema sho to thilou.
 NAME kulo PST playful smile. 3SG QUOT.COMP Q 2SG speak old stone color horse signify QUOT.COMP.CLOSE PST inquire.
 (Guide smiled playfully. They asked, "Does your speech signify the old stone-coloured horse?")
 morris: "\"What, old Greylocks?\" said he, with a sly grin."
 
-mia sha tua. tua. mia haolu solai welisha whila phelu miona shelo sho to haolu.
+mia sha tua. tua. mia haolu solai welisha whila phelu miona shelema sho to haolu.
 1SG QUOT.COMP no. no. 1SG speak gold color hair hold person signify QUOT.COMP.CLOSE PST speak.
 (I said, "No. No. My speech signifies the person with gold-coloured hair.")
 morris: "\"No, no,\" said I; \"Goldylocks,--the lady.\""
@@ -241,7 +241,7 @@ love PL reason HAB NEG go. PL person REFL want HAB stubborn choose. PL REL fitti
 (Love does not usually follow reasons. People stubbornly choose what they want for themselves. Those who study fitting conduct usually assume that this happens rarely. However, it happens often.)
 morris: "For you know love is not a very reasonable thing, and perversity and self-will are commoner than some of our moralists think.\""
 
-ne kulo to pa mo nulo haolu. shia sha ta peloma thena pai lo mia phoe ta lunoa to phoa. ra peloma thena mua lumae shao miona to ka lumeo. sileta mua lo mia sui soli thimu keru to te nai sho to haolu.
+ne kulo to pa mo nulo haolu. shia sha ta peloma thena pai lo mia phoe ta lunoa to phoa. ra peloma thena mua lumae shao miona to ka lumeo. sileta mua lo mia sui soli thimu kerui to te nai sho to haolu.
 NAME kulo PST INCH CMPR deep speak. 3SG QUOT.COMP one harmful thing NEAR PL 1SG ANT one month PST do. DIST harmful thing LOC end three-group person PST CAUS die. sun LOC PL 1SG DUR SOME time bright PST CESS be QUOT.COMP.CLOSE PST speak.
 (Guide began to speak more deeply. They said, "One month ago, a harmful thing happened near us. In the end, it caused three people to die. For a while, the sun was no longer bright for us.")
 morris: "He added, in a still more sombre tone: \"Yes, only a month ago there was a mishap down by us, that in the end cost the lives of two men and a woman, and, as it were, put out the sunlight for us for a while."
@@ -287,7 +287,7 @@ different child head PST rise. 3SG DUR long moment 1SG strange garment PST see. 
 (The other child raised their head and looked at my strange clothes for a long moment. After a short while, the child's face reddened, and they turned their head away from me. They seemed to know that they had not acted kindly.)
 morris: "The boy looked up, and fell to staring at my outlandish attire, but presently reddened and turned his head, as if he knew that he was not behaving prettily."
 
-lopia phea whu wisola womu pheloma pharea to wile. shia ru thunoa menoa kire to phelu. shia sha kona phewani. thia hina kire kurathi thumiro lirowa rinu sho to thilou.
+lopia phea whu wisola womu phelamo pharea to wile. shia ru thunoa menoa kire to phelu. shia sha kona phewani. thia hina kire kurathi thumiro lirowa rinu sho to thilou.
 child AS REL exchange home serve adult PST play. 3SG INTS dignified face shape PST hold. 3SG QUOT.COMP VOC neighbor. 2SG what shape dry smoke leaf want QUOT.COMP.CLOSE PST inquire.
 (The child played at being an adult who served an exchange-house and wore a very dignified expression. They asked, "Neighbour, what kind of dried smoke-leaf do you want?")
 morris: "\"Dear neighbour,\" said the girl, with the most solemn countenance of a child playing at keeping shop, \"what tobacco is it you would like?\""
@@ -317,7 +317,7 @@ thia lirupa kua nai.
 (Where is your bag?)
 morris: "Where is your bag?\""
 
-mia muo mia wethalu thiku lirupa manuwe to roke. mia pheo laeno shemu mue shia sena phelu sophae wetha whu thumiro lirowa phelu to pilu.
+mia muo mia wethalu thiku lirupa manuwe to roke. mia pheo laeno shemu mue shia senami phelu sophae wetha whu thumiro lirowa phelu to pilu.
 1SG INTO 1SG garment small bag hand PST move. 1SG POST long moment OUT.OF 3SG pattern hold cotton cloth REL smoke leaf hold PST take.
 (I moved my hand into the small bag in my garment. After a long while, I took out my patterned cotton cloth, which held smoke-leaf.)
 morris: "I fumbled about, and at last pulled out my piece of cotton print which does duty with me for a tobacco pouch."
@@ -332,7 +332,7 @@ child QUOT.COMP VOC neighbor. 1SG DAT 2SG thing THAN DIST cotton cloth CMPR good
 (The child said, "Neighbour, I can give you something better than that cotton cloth." They hurried through the exchange-house and returned. As they walked beside the other child, they whispered into the other child's ear. The other child nodded in acceptance, stood, and went out of the home.)
 morris: "\"Dear neighbour, I can give you something much better than that cotton rag.\" And she tripped up the shop and came back presently, and as she passed the boy whispered something in his ear, and he nodded and got up and went out."
 
-lopia thei thumai nela whalo thumai rulo kori lirupa to phelu. lirupa roe keru sima to se weshapi. shia sha mia wei thia ha to kanu. ha loami nai. mia wei thia shia so loa. shia mioru nai nela sheloi thena po phelu sho to haolu.
+lopia thei thumai nela whalo thumai rulo kori lirupa to phelu. lirupa roe kerui sima to se weshapi. shia sha mia wei thia ha to kanu. ha loami nai. mia wei thia shia so loa. shia mioru nai nela sheloi thena po phelu sho to haolu.
 child BETWEEN finger COORD large finger red leather bag PST hold. bag INS bright thread PST PASS decorate. 3SG QUOT.COMP 1SG DAT 2SG PROX PST choose. PROX gift be. 1SG DAT 2SG 3SG FUT give. 3SG beautiful be COORD MANY thing POT hold QUOT.COMP.CLOSE PST speak.
 (The child held a red leather bag between a finger and thumb. It was decorated with bright thread. The child said, "I chose this for you. It is a gift. I will give it to you. It is beautiful and can hold many things.")
 morris: "The girl held up in her finger and thumb a red morocco bag, gaily embroidered, and said, \"There, I have chosen one for you, and you are to have it: it is pretty, and will hold a lot.\""
@@ -342,17 +342,17 @@ child bag full CAUS become COORD BESIDE 1SG 3SG PST put. 3SG QUOT.COMP now smoke
 (The child filled the bag and put it beside me. They said, "Now, the smoke-device. Let me choose this for you too. Three beautiful devices have arrived.")
 morris: "Therewith she fell to cramming it with the tobacco, and laid it down by me and said, \"Now for the pipe: that also you must let me choose for you; there are three pretty ones just come in.\""
 
-lopia pheo teku shemu to turema. shia roe manuwe whu whalo noru phelu thumiro keli to phelu. keli lue kethua wolea to se thesa kire. solai nia shia to se thinu. lo thiku kirae nia solai to se thiwera.
+lopia pheo teku shemu to turema. shia roe manuwe whu whalo norola phelu thumiro keli to phelu. keli lue kethua wolea to se thesa kire. solai nia shia to se thinu. lo thiku kirae nia solai to se thiwera.
 child POST short moment PST return. 3SG INS hand REL large bowl hold smoke device PST hold. device ABL hard wood PST PASS careful shape. gold ON 3SG PST PASS put. PL small crystal ON gold PST PASS scatter.
 (After a short while, the child returned holding a smoke-device with a large bowl. The device had been carefully shaped from hard wood. Gold had been set upon it, with small crystals scattered over the gold.)
 morris: "She disappeared again, and came back with a big-bowled pipe in her hand, carved out of some hard wood very elaborately, and mounted in gold sprinkled with little gems."
 
-shia wei mia mo ko mioru nela mo ko keru wile thena to nai. shia phea wuero muila welao theko to nai. whekai shia mo welao to nila.
+shia wei mia mo ko mioru nela mo ko kerui wile thena to nai. shia phea wuero muila welao theko to nai. whekai shia mo welao to nila.
 3SG DAT 1SG CMPR FOC beautiful COORD CMPR FOC bright play thing PST be. 3SG AS far earth good craft PST be. CONTR 3SG CMPR good PST see.
 (To me, it was the most beautiful and brightest toy. It resembled good craft from a distant land, yet it looked even better.)
 morris: "It was, in short, as pretty and gay a toy as I had ever seen; something like the best kind of Japanese work, but better."
 
-whau mia shia to nila mia sha wao. ha wei mia wo phiro nai. ha wei theula muila ru karami miona li theali nai sho to haolu.
+whau mia shia to nila mia sha wao. ha wei mia wo phirole nai. ha wei theula muila ru karami miona li theali nai sho to haolu.
 SIMUL 1SG 3SG PST see 1SG QUOT.COMP wow. PROX DAT 1SG EXC elegant be. PROX DAT UNIV earth INTS authority person RESTR fitting be QUOT.COMP.CLOSE PST speak.
 (When I saw it, I said, "Wow. This is too elegant for me. It would suit only a person with great authority throughout the world.")
 morris: "\"Dear me!\" said I, when I set eyes on it, \"this is altogether too grand for me, or for anybody but the Emperor of the World."
@@ -407,7 +407,7 @@ child QUOT.COMP INTS welcome QUOT.COMP.CLOSE PST speak. 3SG adult person kind sp
 (The child said, "You are very welcome." They acted out an adult's kind way of speaking. Their manner showed great curiosity.)
 morris: "\"O, you are so very welcome,\" said the little lass, with an affectation of grown-up manners at their best which was very quaint."
 
-shia sha mia tha phea lo thia serao miona pheloma ru siora nai tho phaelo. shekoi lao tha lo thia lue wuero moriwhe to shua tho nuwi nai mia ha siora phaelo sho to haolu.
+shia sha mia tha phea lo thia serao miona phelamo ru siora nai tho phaelo. shekoi lao tha lo thia lue wuero moriwhe to shua tho nuwi nai mia ha siora phaelo sho to haolu.
 3SG QUOT.COMP 1SG DECL.COMP AS PL 2SG old person serve INTS joy be DECL.COMP.CLOSE feel. SPEC BECAUSE DECL.COMP PL 2SG ABL far sea PST come DECL.COMP.CLOSE clear be 1SG PROX joy feel QUOT.COMP.CLOSE PST speak.
 (They said, "Serving old people like you gives me great joy. I feel this joy especially because it is clear that you came from far across the sea.")
 morris: "\"It is such a pleasure to serve dear old gentlemen like you; especially when one can see at once that you have come from far over sea.\""
@@ -423,7 +423,7 @@ morris: "\"Yes, my dear,\" quoth I, \"I have been a great traveller.\""
 ## lureko milau — The fruit drink
 
 ```
-lila mia phena nai mia to peshu. whau mia ha phoa phirae lopia to turema. shia roe manuwe whalo palu to kolua. mia nia palu laeno lophani nela wi mioru phielo lopha to nila.
+lila mia phena nai mia to peshu. whau mia ha phoa phirae lopia to turema. shia roe manuwe whalo palu to kolame. mia nia palu laeno lophani nela wi mioru phielo lopha to nila.
 PURP 1SG kind be 1SG PST lie. SIMUL 1SG PROX do different child PST return. 3SG INS hand large plate PST carry. 1SG ON plate long bottle COORD two beautiful glass vessel PST see.
 (I lied to be kind. While I did so, the other child returned carrying a large tray. On it, I saw a long bottle and two beautiful glass vessels.)
 morris: "As I told this lie from pure politeness, in came the lad again, with a tray in his hands, on which I saw a long flask and two beautiful glasses."
@@ -433,7 +433,7 @@ CONC 3SG sibling shy be PROX child UNIV word PST speak. child QUOT.COMP VOC PL n
 (Although their sibling was shy, this child spoke all the words. The child said, "Neighbors, guests like you rarely come to this place. So please, before you go, drink one glass with us.")
 morris: "\"Neighbours,\" said the girl (who did all the talking, her brother being very shy, clearly) \"please to drink a glass to us before you go, since we do not have guests like this every day.\""
 
-lopia nia wonepa whalo palu to thinu. shia muo wi laeno noru kurathi whelina welisha lureko milau to thesa seluto.
+lopia nia wonepa whalo palu to thinu. shia muo wi laeno norola kurathi whelina welisha lureko milau to thesa seluto.
 child ON table large plate PST put. 3SG INTO two long bowl dry grass color fruit drink PST careful pour.
 (The child put the large tray on the table and carefully poured a dry-grass-coloured fruit drink into two long bowls.)
 morris: "Therewith the boy put the tray on the counter and solemnly poured out a straw-coloured wine into the long bowls."
@@ -448,7 +448,7 @@ mia sha kona lo thiku phewani. wa thia nua lo mia ta lopha ma milau sho to thilo
 (I asked, "Little neighbours, will you not drink the contents of a vessel with us?")
 morris: "\"Don't you drink a glass to us, dear little neighbours?\" said I."
 
-ta lopia sha mia lureko milau ma milau. mia tuko kaelo phialu mo kaeli. whekai mia thia sunai pula sho to haolu.
+ta lopia sha mia lureko milau ma milau. mia tukoni kaelo phialu mo kaeli. whekai mia thia sunai pula sho to haolu.
 one child QUOT.COMP 1SG fruit drink NEG drink. 1SG sour sweet water CMPR like. CONTR 1SG 2SG health wish QUOT.COMP.CLOSE PST speak.
 (One child said, "I do not drink fruit drink. I prefer sweet and sour water. However, I wish you health.")
 morris: "\"I don't drink wine,\" said the lass; \"I like lemonade better: but I wish your health!\""
@@ -510,7 +510,7 @@ morris: "\"All right,\" said Dick, \"tell me when you want to get down and I'll 
 ## luera mokanu nophi — The old disease story
 
 ```
-lo mia to pa wepu. mia sha wa lo lopia mua wisola lokue lo miona ro pheloma sho to thilou.
+lo mia to pa wepu. mia sha wa lo lopia mua wisola lokue lo miona ro phelamo sho to thilou.
 PL 1SG PST INCH go. 1SG QUOT.COMP Q PL child LOC exchange place PL person HAB serve QUOT.COMP.CLOSE PST inquire.
 (We began moving. I asked, "Do children usually serve people in exchange-places?")
 morris: "So we got under way again; and I asked if children generally waited on people in the markets."
@@ -535,12 +535,12 @@ LOC PL 1SG society beginning MANY person lazy disease hold PST REP be. DIST PL p
 (At the beginning of our society, many people were said to have a disease of laziness. They were said to have received it from their ancestors and to be direct descendants of people who coerced others. In painful past times, those coercers compelled labouring people to work for them. In books of past stories, the coercers had two different words.)
 morris: "It is said that in the early days of our epoch there were a good many people who were hereditarily afflicted with a disease called Idleness, because they were the direct descendants of those who in the bad times used to force other people to work for them--the people, you know, who are called slave-holders or employers of labour in the history books."
 
-lao ra lo miona phina riola li po phoa ra lo miona mua wisola womu theula thimu to ti pheloma.
+lao ra lo miona phina riola li po phoa ra lo miona mua wisola womu theula thimu to ti phelamo.
 BECAUSE DIST PL person FEW labor RESTR POT do DIST PL person LOC exchange home UNIV time PST REP serve.
 (It was reported that those people served exchange-houses all the time because they could do only a little work.)
 morris: "Well, these Idleness-stricken people used to serve booths _all_ their time, because they were fit for so little."
 
-mia tha mua ta luera thimu ra lo miona soli phea ha riola to se ko kawhera tho nohero. lu ra mokanu to se ma ru nephoru. ra lo miona ru mioru to ma nai. shekoi soli ra miona ru mioru to ma nai. lu ra mokanu to se ma ru nephoru. lo shia phomila to thowia nela lo phomila ru mioru to ma nai. lo phewani ha to ma pheru.
+mia tha mua ta luera thimu ra lo miona soli phea ha riola to se ko kawhera tho nohero. lu ra mokanu to se ma ru nephoru. ra lo miona ru mioru to ma nai. shekoi soli ra miona ru mioru to ma nai. lu ra mokanu to se ma ru nephoru. lo shia phomila to thowia nela lo phomila ru mioru to ma nai. lo phewani ha to ma pheruli.
 1SG DECL.COMP LOC one past time DIST PL person SOME AS PROX labor PST PASS FOC coerce DECL.COMP.CLOSE believe. COND DIST disease PST PASS NEG INTS treat. DIST PL person INTS beautiful PST NEG be. SPEC SOME DIST person INTS beautiful PST NEG be. COND DIST disease PST PASS NEG INTS treat. PL 3SG offspring PST born COORD PL offspring INTS beautiful PST NEG be. PL neighbor PROX PST NEG endure.
 (I believe that, at one time in the past, some of those people were indeed coerced into work like this. If the disease was not treated intensely, those people were not very beautiful. More specifically, some of them were not very beautiful. If the disease was not treated intensely, their children were born and were not very beautiful. The neighbours could not endure this.)
 morris: "Indeed, I believe that at one time they were actually _compelled_ to do some such work, because they, especially the women, got so ugly and produced such ugly children if their disease was not treated sharply, that the neighbours couldn't stand it."
@@ -570,7 +570,7 @@ old person QUOT.COMP yes neighbor. PROX UNIV true be. 1SG SOME REL DIST disease 
 (The elder said, "Yes, neighbour. All of that is true. I have seen some old people who had that disease.")
 morris: "\"Yes, all that is true, neighbour; and I have seen some of those poor women grown old."
 
-shia sha mia phao mua lo shia limu thimu lo shia ro sano. shia tha lo shia phea limu miona ru phirae to ti nai tho to shane. lo shia manuwe phea lo lemi wolea sima sholei to nai. lo shia pelio phea lo thiku lemi wolea to nai. lo shia norapi phea whu mua hieru kesho wiso lorea wi noru to nai. lo shia lemi phimei nela tiso nophae nela whilo meshoi to phelu. lo shia tha theula whu lo miona haolu sola phoa thena shia nuhe ka kelu tho ro peshu sho to haolu.
+shia sha mia phao mua lo shia limu thimu lo shia ro sano. shia tha lo shia phea limu miona ru phirae to ti nai tho to shane. lo shia manuwe phea lo lemi wolea sima sholei to nai. lo shia pelio phea lo thiku lemi wolea to nai. lo shia norapi phea whu mua hieru kesho wiso lorea wi norola to nai. lo shia lemi phimei nela tiso nophae nela whilo meshoi to phelu. lo shia tha theula whu lo miona haolu sola phoa thena shia nuhe ka kelu tho ro peshu sho to haolu.
 3SG QUOT.COMP 1SG parent LOC PL 3SG young time PL 3SG HAB know. 3SG DECL.COMP PL 3SG AS young person INTS different PST REP be DECL.COMP.CLOSE PST tell. PL 3SG hand AS PL thin wood thread gather PST be. PL 3SG arm AS PL small thin wood PST be. PL 3SG waist AS REL LOC narrow middle RECP connect two bowl PST be. PL 3SG thin lip COORD sharp nose COORD white cheek PST hold. PL 3SG DECL.COMP UNIV REL PL person speak DISJ do thing 3SG sadness CAUS become DECL.COMP.CLOSE HAB lie QUOT.COMP.CLOSE PST speak.
 (They said, "My parent knew them when they were young. My parent told me that they were reportedly very different as young people. Their hands resembled bundles of thin wooden strands. Their arms resembled small pieces of thin wood. Their waists resembled two bowls joined at a narrow middle. They had thin lips, sharp noses, and white cheeks. They habitually lied that anything people said or did made them sad.")
 morris: "But my father used to know some of them when they were young; and he said that they were as little like young women as might be: they had hands like bunches of skewers, and wretched little arms like sticks; and waists like hour-glasses, and thin lips and peaked noses and pale cheeks; and they were always pretending to be offended at anything you said or did to them."
@@ -600,7 +600,7 @@ BECAUSE old person DAT 1SG PST speak 1SG QUOT.COMP no QUOT.COMP.CLOSE PST speak.
 (Because the elder was speaking to me, I said, "No.")
 morris: "\"No,\" said I; for the old man was speaking to me."
 
-serao miona sha lo miona tha ha mokanu lue tholua mokanu to manolu tho to ho remo. lao sheloi whu mokanu phelu miona phei lo phirae miona to se sonari ha mokanu ru welathi to ke nai. lo whu lo shia pheloma miona phirae mokanu phelu miona to ti nai. lila lo shia se miratu lo shia kuewa wethalu to wenuha sho to haolu.
+serao miona sha lo miona tha ha mokanu lue tholua mokanu to manolu tho to ho remo. lao sheloi whu mokanu phelu miona phei lo phirae miona to se sonari ha mokanu ru welathi to ke nai. lo whu lo shia phelamo miona phirae mokanu phelu miona to ti nai. lila lo shia se miratu lo shia kuewa wethalu to wenuha sho to haolu.
 old person QUOT.COMP PL person DECL.COMP PROX disease ABL ancient disease PST stay DECL.COMP.CLOSE PST ASSUM think. BECAUSE MANY REL disease hold person AWAY PL different person PST PASS isolate PROX disease INTS contagious PST INFER be. PL REL PL 3SG serve person different disease hold person PST REP be. PURP PL 3SG PASS recognize PL 3SG strange garment PST wear QUOT.COMP.CLOSE PST speak.
 (The elder said, "People assumed that this disease was a remnant of an ancient disease. Because many people who had it were isolated from others, the disease seemed very contagious. It was reported that those who served them had a different disease. They wore strange garments so that they could be recognised.")
 morris: "\"Well,\" said he, \"it was thought at the time that it was the survival of the old mediaeval disease of leprosy: it seems it was very catching, for many of the people afflicted by it were much secluded, and were waited upon by a special class of diseased persons queerly dressed up, so that they might be known."

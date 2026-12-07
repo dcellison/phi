@@ -74,7 +74,7 @@ home BETWEEN two tree be.
 ```
 
 ```
-lo lopia roa thero rotiku.
+lo lopia roa therona rotiku.
 PL child AROUND fire dance.
 (The children dance around the fire.)
 ```
@@ -88,7 +88,7 @@ fish THROUGH water go.
 ```
 
 ```
-lohau phei thero thalo.
+lohau phei therona thalo.
 dog AWAY fire walk.
 (The dog walks away from the fire.)
 ```
@@ -125,10 +125,10 @@ PROX path straight be.
 (This path is straight.)
 ```
 
-Roundness spends no second root. *sorui kire* means circle shape, the ordinary nouns-describe rule doing its work:
+Roundness spends no second root. *sorule kire* means circle shape, the ordinary nouns-describe rule doing its work:
 
 ```
-noru sorui kire nai.
+norola sorule kire nai.
 bowl circle shape be.
 (The bowl has a round shape.)
 ```
@@ -136,7 +136,7 @@ bowl circle shape be.
 *ponalu* (size) names a thing's overall physical scale before anyone calls it large or small:
 
 ```
-ha wi themo molu ponalu kolo nai.
+ha wi themo molune ponalu kolo nai.
 PROX two THING.CLF container size equal be.
 (These two containers are equal in size.)
 ```
@@ -152,7 +152,7 @@ shia sheo pelio wetha masue.
 Weight has a neutral noun too. *pamolu* names what is compared before either container is judged *tumoa* (heavy) or *phelo* (light):
 
 ```
-shia ha molu pamolu masue.
+shia ha molune pamolu masue.
 3SG PROX container weight measure.
 (They measure this container's weight.)
 ```

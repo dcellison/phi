@@ -28,7 +28,7 @@ For a plain equality rather than the result of an operation, `kelai` takes the s
 
 Addition and subtraction require commensurable quantities. If nouns or classifiers are stated, both operands and the result name the same kind of quantity: *wi lipha powea nela ta shao lipha powea sholei. ta shao wi lipha powea kelai.* — Two eggs plus three eggs result in five eggs. A sentence cannot add people to bowls merely by placing numbers beside them.
 
-In multiplication, the first operand may carry the counted thing while the second is a bare factor; the product inherits the counted thing: *ta shao themo noru nela wi welura. wi shao themo noru kelai.* — Three bowls multiplied by two result in six bowls.
+In multiplication, the first operand may carry the counted thing while the second is a bare factor; the product inherits the counted thing: *ta shao themo norola nela wi welura. wi shao themo norola kelai.* — Three bowls multiplied by two result in six bowls.
 
 In division, the total carries the thing being portioned, while the second operand may name recipients or groups; the quotient inherits the total's kind. Remainders are stated separately: *ta phoi wi lipha powea nela ta shao himo miona phanoi. ta shao lipha powea kelai. wi lipha powea therilu.* — Eleven eggs portioned among three people result in three eggs each, with two eggs remaining. Phi does not currently define fractional numeral syntax; an exact fractional value remains in source material when the quotient and remainder do not express what the context needs.
 

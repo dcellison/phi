@@ -336,7 +336,7 @@ A: mia ma nawo.
 1SG NEG agree.
 (I do not agree.)
 
-B: mia thia naweri thekao. mia thia weloni ma palo.
+B: mia thia rilano thekao. mia thia weloni ma palo.
 1SG 2SG refuse acknowledge. 1SG 2SG body NEG touch.
 (I acknowledge your refusal. I do not touch your body.)
 
@@ -348,7 +348,7 @@ B: mia ha masue hi nila. mia ha masue reo ma sano.
 1SG PROX measure DIR see. 1SG PROX measure meaning NEG know.
 (I see this measurement directly. I do not know its meaning.)
 
-B: ha masue pukea po shelo. whekai mia ma sano.
+B: ha masue pukea po shelema. whekai mia ma sano.
 PROX measure danger POT signify. CONTR 1SG NEG know.
 (This measurement may signify danger. However, I do not know.)
 
@@ -372,7 +372,7 @@ A: mia ma nawo. mia ha nepha reo ma shelomu.
 1SG NEG agree. 1SG PROX medicine meaning NEG understand.
 (I do not agree. I do not understand the meaning of this medicine.)
 
-B: mia thia naweri thekao. mia ha nepha reo po lilea.
+B: mia thia rilano thekao. mia ha nepha reo po lilea.
 1SG 2SG refuse acknowledge. 1SG PROX medicine meaning POT clarify.
 (I acknowledge your refusal. I can clarify the meaning of this medicine.)
 
@@ -386,8 +386,8 @@ A: mia ha nepha reo lilea phelona. lo mia therilu.
 These are before-state findings from the original scenario. The Medical module now supplies terms for symptoms, findings, diagnosis, prognosis, treatment, dose, and consent, while the later Ecological pass adds `sumeri` temperature as the parameter named by the preserved record. The dialogue remains unchanged so its earlier limitation can still be examined.
 
 - **Exact clinical information is preserved safely but remains outside the Phi analysis.** In the before-state dialogue, `ha masue` can name the record only as a generic measurement. Current `sumeri` can now identify temperature, but the exact value, unit, method, and clinical interpretation still belong to the source and its surrounding account.
-- **A recorded number is not a diagnosis.** `ha masue pukea po shelo` can express a deliberately tentative connection between a reading and danger. It cannot distinguish observation, symptom, test, indication, risk, diagnosis, prognosis, or a justified recommendation. The inability to explain the measurement is the intended failure, not a medical claim about the value shown.
-- **The existing resources support a respectful minimum, but not full informed consent.** `pi wa` plus `po` can ask before touching or giving something; `ma nawo`, `naweri`, `thekao`, and an explicit `ma palo` can recognize and honor a refusal. Yet `po` also covers practical ability, `nawo` is ordinary agreement, and the language has no conventional way to state scope, duration, revocation, alternatives, benefits, burdens, or whether the explanation was sufficient for a decision.
+- **A recorded number is not a diagnosis.** `ha masue pukea po shelema` can express a deliberately tentative connection between a reading and danger. It cannot distinguish observation, symptom, test, indication, risk, diagnosis, prognosis, or a justified recommendation. The inability to explain the measurement is the intended failure, not a medical claim about the value shown.
+- **The existing resources support a respectful minimum, but not full informed consent.** `pi wa` plus `po` can ask before touching or giving something; `ma nawo`, `rilano`, `thekao`, and an explicit `ma palo` can recognize and honor a refusal. Yet `po` also covers practical ability, `nawo` is ordinary agreement, and the language has no conventional way to state scope, duration, revocation, alternatives, benefits, burdens, or whether the explanation was sufficient for a decision.
 - **Care and a recorded measurement can be separated, but the decision frame is thin.** `mia theama phelona. ha masue theama ma nai.` distinguishes a need for care from the presence of one measurement. It does not provide a conventional way to discuss options, a care role, accountability, access needs, or a shared care plan.
 - **A separately presented technical phrase would preserve a label without solving the problem.** For example, the source term `informed consent` would not state what the person understood or what action they accepted. The Medical module now adds carefully scoped semantic resources and usage guidance without adding grammar or mistaking source preservation for explanation.
 
@@ -404,15 +404,15 @@ A: ha ponu hieru nai. mia roe ha keli po ma koema.
 PROX door narrow be. 1SG INS PROX device POT NEG enter.
 (This door is narrow. I cannot enter using this device.)
 
-B: pi wa lo mia thia po kolua.
+B: pi wa lo mia thia po kolame.
 POL Q PL 1SG 2SG POT carry.
 (May we carry you?)
 
-A: mia naweri. mia roe ha keli koema phelona.
+A: mia rilano. mia roe ha keli koema phelona.
 1SG refuse. 1SG INS PROX device enter require.
 (I refuse. I need to enter using this device.)
 
-B: mia thia naweri thekao. lo mia losha shoeka kanu.
+B: mia thia rilano thekao. lo mia losha shoeka kanu.
 1SG 2SG refuse acknowledge. PL 1SG wide route choose.
 (I acknowledge your refusal. We choose a wide route.)
 
@@ -457,7 +457,7 @@ PL 1SG meeting FUT change.
 
 - **Phi can place a barrier in the environment rather than in a person's body.** `ha ponu hieru nai` and `mia roe ha keli po ma koema` state the incompatible doorway and device without calling A sick, broken, or less capable. This is a useful compositional strength.
 - **The generic device term protects against premature classification but loses relevant distinctions.** `keli` avoids assigning a diagnosis or identity, yet it cannot distinguish a mobility aid from another device. `rolu` is primarily a craft wheel, so `rolu keli` would not transparently repair the gap. The separately presented source term `wheelchair` preserves a category for comparison, but the label alone does not explain what the environment must permit.
-- **The consent pattern recurs independently of medicine.** `pi wa ... po` requests permission before carrying; `naweri` refuses; `thekao` acknowledges the refusal. As in the bodily-care scenario, `po` still also expresses practical possibility, and the scope or duration of consent remains contextual. This is stronger evidence for a recurring permission-and-consent distinction, but not yet a proposal for new grammar or vocabulary.
+- **The consent pattern recurs independently of medicine.** `pi wa ... po` requests permission before carrying; `rilano` refuses; `thekao` acknowledges the refusal. As in the bodily-care scenario, `po` still also expresses practical possibility, and the scope or duration of consent remains contextual. This is stronger evidence for a recurring permission-and-consent distinction, but not yet a proposal for new grammar or vocabulary.
 - **Access is plural and relational.** A wider safe route supports A, while written words support C. `ta naphe theula miona po ma panoru` can state that one intervention cannot serve everyone. Phi still lacks conventional core terms for barrier, accommodation, access requirement, communication format, or independent access.
 - **Participation is available even when the technical access category is not.** `pawela` states the practical outcome: taking part in the meeting. The separately presented source term `accessibility` preserves a source category for comparison, but it does not identify the route, format, consent, or decision that participation requires.
 - **This material crosses module boundaries.** Device use, refusal, support, writing, safety, and participation remain shared or cross-module resources. The established Accessibility and Participation module now adds `ruweli` access, `lokane` accessible, `kopharu` barrier, `hinawu` accommodate, and `phelotu` format without claiming the core words as its private vocabulary.
@@ -521,7 +521,7 @@ A: pi wa shia wei thia po haolu.
 POL Q 3SG DAT 2SG POT speak.
 (May they speak for you?)
 
-B: mia naweri. shia mia remo ma sano.
+B: mia rilano. shia mia remo ma sano.
 1SG refuse. 3SG 1SG think NEG know.
 (I refuse. They do not know what I think.)
 
@@ -533,7 +533,7 @@ B: pi no phoe lo thia mia lo phelui howela hasi.
 POL IMP ANT PL 2SG 1SG PL word receive wait.
 (Please wait until you receive my words.)
 
-A: lo mia thia naweri thekao. lo mia so hasi.
+A: lo mia thia rilano thekao. lo mia so hasi.
 PL 1SG 2SG refuse acknowledge. PL 1SG FUT wait.
 (We acknowledge your refusal. We will wait.)
 
@@ -567,7 +567,7 @@ CONS 1SG POT prepare. 1SG POT participate.
 - **Meeting time and procedure can be access conditions.** `phoe`, `hasi`, `theo`, `thekiro`, `remo`, and `phelona` compose a request for information before discussion and time to read and think. Phi still has no conventional distinction among advance notice, an agenda, processing time, a recess, a postponement, and an ordinary delay.
 - **`lona phelui` is useful but underspecified.** The meeting's words could be an agenda, proposal, transcript, notice, instructions, or record. The broad composition avoids importing an institutional form, but it cannot identify which document a participant needs or whether it is complete and authoritative.
 - **Clarification and rephrasing do not guarantee equivalence.** B can request clarification and A can answer with `shorela`, but A's response supplies a need, a second value, and a conclusion rather than merely restating one proposition. The existing repair resources expose the interaction; they do not prove that the reformulation preserved scope or reasons.
-- **Refusing proxy speech is expressible, but representation is not.** `pi wa shia wei thia po haolu` can be intended as asking whether another person may speak for B, and `naweri` plus `thekao` can stop that action. Yet `wei thia` can also be understood as speaking to or for the benefit of B. Phi has no conventional distinction among addressing someone, assisting them, representing their view, and receiving authority to decide for them.
+- **Refusing proxy speech is expressible, but representation is not.** `pi wa shia wei thia po haolu` can be intended as asking whether another person may speak for B, and `rilano` plus `thekao` can stop that action. Yet `wei thia` can also be understood as speaking to or for the benefit of B. Phi has no conventional distinction among addressing someone, assisting them, representing their view, and receiving authority to decide for them.
 - **Written contribution is compositional.** `thekiro`, `shorema`, and `pawela` let B write, contribute, and participate without requiring spoken contribution or agreement. Phi still lacks conventional terms for communication format, asynchronous contribution, decision support, or an access requirement.
 - **Waiting protects participation here but is ethically neutral.** `hasi` can suspend the meeting and decision, but the same verb does not say whether delay enables access, excludes someone, avoids accountability, or creates a new burden. Participants must state the surrounding reason and consequence.
 - **Participation remains distinct from agreement.** B understands the proposal, contributes to the meeting, and still says `ma nawo`. This strengthens an existing Phi practice without claiming that participation, endorsement, consent, and readiness to decide are lexicalized as separate technical categories.
@@ -656,7 +656,7 @@ C: mia tha ha kanu thua nai tho ma nohero.
 1SG DECL.COMP PROX choose fair be DECL.COMP.CLOSE NEG believe.
 (I do not believe that this choice is fair.)
 
-A: lu lo mia ha thimu ma kanu. lo kumoli miona nuora po ma phelu.
+A: lu lo mia ha thimu ma kanu. lo kumoli miona nuore po ma phelu.
 COND PL 1SG PROX time NEG choose. PL hungry person food POT NEG hold.
 (If we do not choose now, the hungry people cannot have food.)
 
@@ -692,7 +692,7 @@ A: laenu phialu keli to pukate. ha keli wei thepalu phialu ma loa.
 commons water device PST break. PROX device DAT garden water NEG give.
 (The commons' water device broke. This device does not give water to the garden.)
 
-B: mia ha keli siru to hi nila. siru pukea po shelo.
+B: mia ha keli siru to hi nila. siru pukea po shelema.
 1SG PROX device marker PST DIR see. marker danger POT signify.
 (I saw the marker on this device directly. The marker may signify danger.)
 
@@ -700,11 +700,11 @@ B: mia sila to ma shane. mia to kanelu.
 1SG community PST NEG tell. 1SG PST err.
 (I did not tell the community. I erred.)
 
-C: mia tha mia ha keli so thiranu tho to seru.
+C: mia tha mia ha keli so thiranu tho to seruni.
 1SG DECL.COMP 1SG PROX device FUT maintain DECL.COMP.CLOSE PST commit.
 (I committed that I would maintain this device.)
 
-C: whekai mia tha siru pukea po shelo tho to ma sano.
+C: whekai mia tha siru pukea po shelema tho to ma sano.
 CONTR 1SG DECL.COMP marker danger POT signify DECL.COMP.CLOSE PST NEG know.
 (However, I did not know that the marker might signify danger.)
 
@@ -732,7 +732,7 @@ A: lao laenu ha keli phelu lo mia we thonai nai.
 BECAUSE commons PROX device hold PL 1SG ALSO responsible be.
 (Because the commons holds this device, we are also responsible.)
 
-B: mia ma nawo. lo mia phirae seru phelu.
+B: mia ma nawo. lo mia phirae seruni phelu.
 1SG NEG agree. PL 1SG different commit hold.
 (I do not agree. We hold different commitments.)
 
@@ -748,11 +748,11 @@ A: thelao thia ha keli na shiroka.
 CONS 2SG PROX device NEC repair.
 (Therefore, you must repair this device.)
 
-B: mia naweri. mia shiroka norae ma sano.
+B: mia rilano. mia shiroka norae ma sano.
 1SG refuse. 1SG repair method NEG know.
 (I refuse. I do not know the repair method.)
 
-C: mia thia naweri thekao. lo mia shiroka riola na phowe.
+C: mia thia rilano thekao. lo mia shiroka riola na phowe.
 1SG 2SG refuse acknowledge. PL 1SG repair labor NEC share.
 (I acknowledge your refusal. We must share the repair labor.)
 
@@ -764,7 +764,7 @@ C: mia ha keli so thiranu.
 1SG PROX device FUT maintain.
 (I will maintain this device.)
 
-A: lo mia lo seru so thekiro.
+A: lo mia lo seruni so thekiro.
 PL 1SG PL commit FUT write.
 (We will write the commitments.)
 
@@ -789,7 +789,7 @@ PL 1SG INT.COMP UNIV person responsible be INT.COMP.CLOSE NEG know.
 
 - **Causation, warning, commitment, and shared holding are separable in clauses.** `ka ma` lets B deny causing the break without denying the failure to report. C can state a maintenance commitment and its nonperformance. The commons can hold the device. These facts do not establish one undifferentiated responsibility.
 - **`thonai` leaves its scope unresolved.** B and C can each say they are responsible, and A can propose collective responsibility, but the adjective does not state whether responsibility is causal, moral, role-based, contractual, collective, or responsibility to perform a remedy.
-- **A commitment is not an assigned office.** `seru` and `thiranu` record what C accepted, but Phi has no conventional terms for mandate, role, term, handoff, oversight, conflict of interest, or who was responsible when a commitment was impossible to fulfill.
+- **A commitment is not an assigned office.** `seruni` and `thiranu` record what C accepted, but Phi has no conventional terms for mandate, role, term, handoff, oversight, conflict of interest, or who was responsible when a commitment was impossible to fulfill.
 - **Information access changes accountability.** The separate source instruction is available to B and unavailable to C. `sano`, `shane`, and reference to `ha siru` preserve that difference, but the language has no established terms for notice, record delivery, disclosure duty, or whether the source instruction was authoritative and accessible.
 - **Necessity does not identify authority.** `thia ha keli na shiroka` imposes an obligation grammatically, but it does not say who is entitled to impose it or why repair follows from B's omission. B's refusal forces the group to negotiate a feasible response rather than treating `na` as governance.
 - **Repair is not the whole of accountability.** Sharing labor and writing commitments may restore the device and reduce recurrence, but they do not by themselves answer for lost water, evaluate the prior commitments, repair trust, or establish what consequence is fair.
@@ -952,7 +952,7 @@ A: ruela shurano ma nai.
 path safe NEG be.
 (The path is not safe.)
 
-A: lo mia mue koshira theula ha wolea na kolua.
+A: lo mia mue koshira theula ha wolea na kolame.
 PL 1SG OUT.OF grove UNIV PROX wood NEC carry.
 (We must carry all this wood out of the grove.)
 
@@ -1012,15 +1012,15 @@ A: whekai nia ruela wolea pukea nai.
 CONTR ON path wood danger be.
 (However, the wood on the path is a danger.)
 
-B: lo mia lila mue koshira theula ha wolea kolua ralu nai.
+B: lo mia lila mue koshira theula ha wolea kolame ralu nai.
 PL 1SG PURP OUT.OF grove UNIV PROX wood carry free be.
 (We need not carry all this wood out of the grove.)
 
-C: lo mia whu nia ruela nai li wolea na kolua.
+C: lo mia whu nia ruela nai li wolea na kolame.
 PL 1SG REL ON path be RESTR wood NEC carry.
 (We must carry only the wood that is on the path.)
 
-C: lo mia mue ruela whu nia ruela nai wolea so kolua.
+C: lo mia mue ruela whu nia ruela nai wolea so kolame.
 PL 1SG OUT.OF path REL ON path be wood FUT carry.
 (We will carry the wood that is on the path off the path.)
 
@@ -1080,11 +1080,11 @@ A: laenu keritha rolu to pukate.
 commons workshop wheel PST break.
 (The commons workshop's wheel broke.)
 
-A: whu phialu kolua keli ha rolu phelona.
+A: whu phialu kolame keli ha rolu phelona.
 REL water carry device PROX wheel require.
 (The device that carries water requires this wheel.)
 
-C: mia tha mia pheo ta philo ha rolu so shiroka tho to seru.
+C: mia tha mia pheo ta philo ha rolu so shiroka tho to seruni.
 1SG DECL.COMP 1SG POST one day PROX wheel FUT repair DECL.COMP.CLOSE PST commit.
 (I committed that I would repair this wheel in one day.)
 
@@ -1108,7 +1108,7 @@ A: thelao thia roe kiru wolea na kire.
 CONS 2SG INS chisel wood NEC shape.
 (Therefore, you must shape the wood with the chisel.)
 
-B: mia naweri. kiru tiso nai. roe kiru ha riola wei mia pukea nai.
+B: mia rilano. kiru tiso nai. roe kiru ha riola wei mia pukea nai.
 1SG refuse. chisel sharp be. INS chisel PROX labor DAT 1SG danger be.
 (I refuse. The chisel is sharp. This chisel work is dangerous for me.)
 
@@ -1120,23 +1120,23 @@ C: mia we kiru norae ma sano. mia manuwe kipona nai.
 1SG ALSO chisel method NEG know. 1SG hand pain be.
 (I also do not know the chisel method. My hand is painful.)
 
-C: mia tumoa toka kolua naweri. mia tumoa toka po ma kolua.
+C: mia tumoa toka kolame rilano. mia tumoa toka po ma kolame.
 1SG heavy hammer carry refuse. 1SG heavy hammer POT NEG carry.
 (I refuse to carry the heavy hammer. I cannot carry it.)
 
-A: mia lo thia wi naweri thekao.
+A: mia lo thia wi rilano thekao.
 1SG PL 2SG two refuse acknowledge.
 (I acknowledge both of your refusals.)
 
-A: thia misa to seru.
+A: thia misa to seruni.
 2SG why PST commit.
 (Why did you commit?)
 
-C: lao sila whu phialu kolua keli phelona mia to seru.
+C: lao sila whu phialu kolame keli phelona mia to seruni.
 BECAUSE community REL water carry device require 1SG PST commit.
 (Because the community needs the water-carrying device, I committed.)
 
-A: thia seru wei thia kiru norae ma loa. mia to kanelu.
+A: thia seruni wei thia kiru norae ma loa. mia to kanelu.
 2SG commit DAT 2SG chisel method NEG give. 1SG PST err.
 (Your commitment does not give you the chisel method. I erred.)
 
@@ -1152,11 +1152,11 @@ A: mia nawo. phoe thia kiru palo mia shiroka norae so solae.
 1SG agree. ANT 2SG chisel touch 1SG repair method FUT explain.
 (I agree. Before you touch the chisel, I will explain the repair method.)
 
-B: mia somela nela shonela kelomi. whekai mia nosa kiru palo naweri.
+B: mia somela nela shonela kelomi. whekai mia nosa kiru palo rilano.
 1SG observe COORD learn accept. CONTR 1SG now chisel touch refuse.
 (I accept observing and learning. However, I refuse to touch the chisel now.)
 
-A: mia thia naweri thekao.
+A: mia thia rilano thekao.
 1SG 2SG refuse acknowledge.
 (I acknowledge your refusal.)
 
@@ -1204,7 +1204,7 @@ B: mia ha kanu kelomi. whekai mia tha ha rolu shurano nai tho ma sano.
 - **Method knowledge, practiced craft, apprenticeship, and qualification remain distinct.** A states knowledge and past practice; B states an apprentice role and lack of method knowledge. None of those clauses establishes skill level, demonstrated competence, certification, authorization, or competence for this particular repair.
 - **Necessity does not assign labor or establish command.** A's `na` attempts to impose sharp-tool work on B without stating authority or securing agreement. B's refusal remains valid, and A's error acknowledgement repairs the interaction without creating a general assignment convention.
 - **Consent to learning is bounded and compositional.** B asks to observe, accepts observation and learning, and separately refuses touching the chisel now. The clauses distinguish practical possibility, a polite request, acceptance, and refusal, but Phi has no conventional term for training consent, supervised use, revocation, or scope of permission.
-- **A prior commitment does not create capacity.** C committed under community need but lacks the method, reports hand pain, refuses the heavy hammer, and cannot carry it. `seru`, `phelona`, `kipona`, `po ma`, and `naweri` preserve those facts without defining workload, fatigue, accommodation, urgency pressure, or whether the original commitment should be revised.
+- **A prior commitment does not create capacity.** C committed under community need but lacks the method, reports hand pain, refuses the heavy hammer, and cannot carry it. `seruni`, `phelona`, `kipona`, `po ma`, and `rilano` preserve those facts without defining workload, fatigue, accommodation, urgency pressure, or whether the original commitment should be revised.
 - **Self-selected work is possible without a role system.** Each person chooses a different contribution and the group writes the choices. This does not establish coordination authority, order, dependencies, supervision, substitution, accountability for omission, or a handoff between learning, shaping, measuring, and repair.
 - **The specification and warning remain separate source records.** The axle dimension and uppercase safety instruction preserve source form outside the Phi passage. The Phi references do not establish provenance, applicability, access, interpretation, tolerance, method, responsible role, or compliance.
 - **Measurement and observation are not inspection.** The group can measure and observe after repair, but neither action defines defect detection, test conditions, acceptance criteria, independent review, or safe return to use. Discussing the separately presented source term `inspection` exposes rather than solves the gap.

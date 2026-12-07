@@ -13,7 +13,7 @@ The source leans on shearing, not cutting in general. Ecological and Work `mophi
 ### The sheep sees
 
 ```
-whu mophi to ma phelu nela to ki se mophiku mophira tha ta shao kalora nai nela nu ta kalora tumoa rolutha to si natu nela nu wi kalora ta whalo tupeka to si kolua nela nu ta shao kalora miona to si reshi kolua tho to nila.
+whu mophi to ma phelu nela to ki se mophiku mophira tha ta shao kalora nai nela nu ta kalora tumoa rolutha to si natu nela nu wi kalora ta whalo tupeka to si kolame nela nu ta shao kalora miona to si reshi kolame tho to nila.
 REL wool PST NEG hold COORD PST PFV PASS shear sheep DECL.COMP one three-group horse be COORD ORD one horse heavy wagon PST IPFV pull COORD ORD two horse one large burden PST IPFV carry COORD ORD one three-group horse person PST IPFV fast carry DECL.COMP.CLOSE PST see.
 (A sheep that had no wool and had been shorn saw that there were three horses: the first was pulling a heavy wagon, the second was carrying one large burden, and the third was quickly carrying a person.)
 schleicher-en: "A sheep on which there was no wool (a shorn sheep) saw horses:"
@@ -69,7 +69,7 @@ schleicher-en: "Having heard this, the sheep turned aside (escaped) into the fie
 ```
 mophira nela lo kalora
 
-whu mophi to ma phelu nela to ki se mophiku mophira tha ta shao kalora nai nela nu ta kalora tumoa rolutha to si natu nela nu wi kalora ta whalo tupeka to si kolua nela nu ta shao kalora miona to si reshi kolua tho to nila.
+whu mophi to ma phelu nela to ki se mophiku mophira tha ta shao kalora nai nela nu ta kalora tumoa rolutha to si natu nela nu wi kalora ta whalo tupeka to si kolame nela nu ta shao kalora miona to si reshi kolame tho to nila.
 
 mophira wei lo kalora sha whau mia tha miona lo kalora si ka wepu tho nila mia korua se peki. mia ru nuhe phaelo sho to haolu.
 

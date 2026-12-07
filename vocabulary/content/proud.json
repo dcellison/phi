@@ -1,10 +1,11 @@
 {
-  "word": "thoru",
+  "word": "thoruna",
   "gloss": "proud",
-  "ipa": "/ˈθo̞.ru/",
+  "ipa": "/θo̞.ˈru.n̪ä/",
   "syllables": [
     "tho",
-    "ru"
+    "ru",
+    "na"
   ],
   "pos": "adjective",
   "search_terms": [
@@ -12,12 +13,12 @@
     "pride",
     "self-respect"
   ],
-  "description": "A child showing a chair they repaired may be 'thoru', and so may the person who taught them. The word covers pride as satisfaction or dignity connected to one's own or another's achievement, identity, work, or relationship. It can be quiet self-respect or shared pride as readily as public celebration. Pride can stand beside other people's worth; comparison and 'thiku nila' (seeing as small) are separate acts.",
-  "articulatory_notes": "Place the tongue tip lightly against the upper teeth and let unvoiced air pass for 'th', then draw the tongue back and round the lips for stressed true-mid 'o'. Make a tap or short trill at the alveolar ridge for 'r', raise the back of the tongue, and finish with rounded high-back 'u'.",
-  "sound_symbolism": "Breath passes the teeth into rounded 'o', then the brief tap lifts the word into a close rounded finish. The compact shape suits satisfaction held upright without needing a grand display.",
+  "description": "A child showing a chair they repaired may be 'thoruna', and so may the person who taught them. The word covers pride as satisfaction or dignity connected to one's own or another's achievement, identity, work, or relationship. It can be quiet self-respect or shared pride as readily as public celebration. Pride can stand beside other people's worth; comparison and 'thiku nila' (seeing as small) are separate acts.",
+  "articulatory_notes": "Place the tongue tip lightly against the upper teeth and let unvoiced air pass for 'th', then draw the tongue back and round the lips for true-mid 'o'. Make a tap or short trill at the alveolar ridge for 'r', raise the back of the tongue, and hold stressed rounded high-back 'u'. Return the tongue tip to the upper teeth for voiced dental 'n' and finish with open central 'a'.",
+  "sound_symbolism": "Breath passes the teeth into rounded 'o', the brief tap lifts the word to close rounded 'u', and the final syllable opens wide. That rise and release suits satisfaction held upright without needing a grand display.",
   "examples": [
     {
-      "phi": "mia thoru nai.",
+      "phi": "mia thoruna nai.",
       "translation": "I am proud."
     }
   ],

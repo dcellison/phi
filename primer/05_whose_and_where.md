@@ -35,7 +35,7 @@
 
 > **sulopa mua tomi nai.**
 > **tomi nia wonepa nai.**
-> **nuora nia wonepa nai.**
+> **nuore nia wonepa nai.**
 > **lopia sulopa nuola.**
 > **lohau nia wonepa nai.**
 > phao: **tua.**

@@ -35,15 +35,15 @@
 
 *Now a thing is acted on, and it stands* between *the doer and the doing:*
 
-> **phao nuora pilewa.**
-> **lopia nuora nuola.**
-> **lohau nuora nuola.**
+> **phao nuore pilewa.**
+> **lopia nuore nuola.**
+> **lohau nuore nuola.**
 > **misheko rihe.**
 > **misheko phialu milau.**
 
 | new word | say it | it means |
 |---|---|---|
-| nuora | nu · o · ra | food |
+| nuore | nu · o · re | food |
 | pilewa | pi · le · wa | make |
 | nuola | nu · o · la | eat |
 | phialu | phi · a · lu | water |

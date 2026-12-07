@@ -53,7 +53,7 @@ Compare the English word with the Phi word. Pay attention to the named contact:
 | alveolar / dental t | "two" | the opening of `tomi` |
 | aspirated / unaspirated p | "pin" | the `p` in `wepu` |
 | aspirated / unaspirated k | "kin" | the `k` in `kati` |
-| lip and teeth / two lips | "file" | the `ph` in `phiro` |
+| lip and teeth / two lips | "file" | the `ph` in `phirole` |
 
 The right column gives the careful reference. An accepted conversational variant may bring some of the left column back.
 
@@ -63,7 +63,7 @@ Practise each digraph in words:
 
 | Digraph | Physical focus | Words |
 |---------|----------------|-------|
-| ph /ɸ/ | air between the lips | `phiro`, `nophi` |
+| ph /ɸ/ | air between the lips | `phirole`, `nophi` |
 | th /θ/ | air at the teeth | `thomari`, `thesua` |
 | sh /ʃ/ | broad channel behind the tooth ridge | `shea`, `shiro`, `shelira` |
 | wh /ʍ/ | rounded lips without voice | `whemura`, `whelani`, `whunei` |

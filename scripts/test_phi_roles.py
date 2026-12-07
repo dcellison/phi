@@ -29,9 +29,9 @@ class RoleTests(unittest.TestCase):
 
     def test_three_kinds_of_witness_show_a_verb_takes_an_object(self):
         verbs = object_taking_verbs(
-            self.sentences("mia thia nila.", "shelu se theo.", "no noru kolua.")
+            self.sentences("mia thia nila.", "shelu se theo.", "no norola kolame.")
         )
-        self.assertEqual({"nila", "theo", "kolua"}, set(verbs))
+        self.assertEqual({"nila", "theo", "kolame"}, set(verbs))
 
     def test_manner_and_single_phrases_are_not_witnesses(self):
         verbs = object_taking_verbs(

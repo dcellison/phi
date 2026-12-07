@@ -63,8 +63,8 @@ Usage:
     python3 scripts/validate_examples.py --lexicon-only
     python3 scripts/validate_examples.py --docs-only
     python3 scripts/validate_examples.py --paths manual/part4_grammar
-    python3 scripts/validate_examples.py neighbors WORD # edit-distance-1
-                                                        # collision check
+    python3 scripts/validate_examples.py neighbors WORD # collision check:
+                                                        # one sound or letter
     python3 scripts/validate_examples.py name FORM      # productive onym
                                                         # charter check
 
@@ -573,11 +573,12 @@ def check_lexicon(entries):
         # ruling), so case is the disambiguator, not an accident
         by_gloss.setdefault(gloss, []).append((word, pos, rel))
 
-    # Minimal-pair ratchet: no two content words may sit at edit
-    # distance 1 unless the pair is grandfathered in the committed
-    # baseline (documents/validation/minimal_pairs_baseline.txt). The baseline
-    # may only shrink: new pairs are errors, resolved pairs become
-    # stale lines to prune.
+    # Minimal-pair ratchet: no two content words may sit one step
+    # apart unless the pair is grandfathered in the committed baseline
+    # (documents/validation/minimal_pairs_baseline.txt). A step is one
+    # sound, with each fricative digraph counted as the single sound it
+    # is, or one letter. The baseline may only shrink: new pairs are
+    # errors, resolved pairs become stale lines to prune.
     baseline = set()
     if MINIMAL_PAIRS_FILE.exists():
         for line in MINIMAL_PAIRS_FILE.read_text().splitlines():
@@ -591,15 +592,16 @@ def check_lexicon(entries):
     live_pairs = set()
     for i, a in enumerate(content_words):
         for b in content_words[i + 1:]:
-            if abs(len(a) - len(b)) > 1:
+            if abs(len(a) - len(b)) > 2:
                 continue
-            if edit_distance_leq1(a, b):
+            if one_step_apart(a, b):
                 live_pairs.add((a, b))
     for pair in sorted(live_pairs - baseline):
         errors.append(
             f"minimal pair: content words '{pair[0]}' and '{pair[1]}' are "
-            f"at edit distance 1 and not in the grandfathered baseline; "
-            f"rename one (see documents/validation/minimal_pairs_baseline.txt)"
+            f"one sound or one letter apart and not in the grandfathered "
+            f"baseline; rename one (see "
+            f"documents/validation/minimal_pairs_baseline.txt)"
         )
     for pair in sorted(baseline - live_pairs):
         warnings.append(
@@ -1916,8 +1918,33 @@ def edit_distance_leq1(a, b):
     return True
 
 
+def sound_units(word):
+    """Split a word into its sounds, a fricative digraph counting as one."""
+    units = []
+    i = 0
+    while i < len(word):
+        step = 2 if word[i : i + 2] in DIGRAPHS else 1
+        units.append(word[i : i + step])
+        i += step
+    return units
+
+
+def sound_distance_leq1(a, b):
+    """True when two words differ by at most one sound.
+
+    The letter count alone reads `th` against `m` as two changes, though
+    a listener hears one. Counting in sounds closes that gap.
+    """
+    return edit_distance_leq1(sound_units(a), sound_units(b))
+
+
+def one_step_apart(a, b):
+    """The collision test: one sound apart, or one letter apart."""
+    return sound_distance_leq1(a, b) or edit_distance_leq1(a, b)
+
+
 def neighbors_report(entries, candidate):
-    """Print every lexicon word within edit distance 1 of `candidate`."""
+    """Print every lexicon word one sound or one letter from `candidate`."""
     phon = check_word_phonology(candidate)
     if phon:
         print(f"'{candidate}' is not phonotactically legal: {'; '.join(phon)}")
@@ -1925,10 +1952,10 @@ def neighbors_report(entries, candidate):
     hits = []
     for rel, data in entries:
         w = data.get("word", "")
-        if edit_distance_leq1(candidate, w):
+        if one_step_apart(candidate, w):
             hits.append((w, data.get("gloss", ""), data.get("pos", ""), rel))
     if not hits:
-        print(f"'{candidate}' is legal and has no edit-distance-1 neighbors. Clear to coin.")
+        print(f"'{candidate}' is legal and has no neighbor one sound or one letter away. Clear to coin.")
         return 0
     print(f"'{candidate}' has {len(hits)} close neighbor(s):")
     for w, gloss, pos, rel in hits:

@@ -1,10 +1,11 @@
 {
-  "word": "thelu",
+  "word": "thelane",
   "gloss": "dialogue",
-  "ipa": "/ˈθe̞.lu/",
+  "ipa": "/θe̞.ˈlä.n̪e̞/",
   "syllables": [
     "the",
-    "lu"
+    "la",
+    "ne"
   ],
   "pos": "verb",
   "valency": "intransitive",
@@ -12,12 +13,12 @@
     "deliberate exchange",
     "structured conversation"
   ],
-  "description": "People may 'thelu' in a careful public exchange or in a private attempt to understand a disagreement. Participants enter deliberately and attend to one another's views. 'thorelu' (converse) is ordinary conversation; dialogue leaves consensus open.",
-  "articulatory_notes": "Rest the tongue tip lightly against the upper teeth for unvoiced 'th', pass air along it, and release into stressed true-mid front 'e'. Touch the tongue tip to the alveolar ridge for lateral 'l' and finish with high-back rounded 'u'.",
-  "usage_notes": "A companion can appear with 'nua', and a plural subject can supply all participants. In noun position, 'thelu' is the dialogue itself.",
+  "description": "People may 'thelane' in a careful public exchange or in a private attempt to understand a disagreement. Participants enter deliberately and attend to one another's views. 'thorelu' (converse) is ordinary conversation; dialogue leaves consensus open.",
+  "articulatory_notes": "Rest the tongue tip lightly against the upper teeth for unvoiced 'th', pass air along it, and release into true-mid front 'e'. Touch the tongue tip to the alveolar ridge for lateral 'l' and open into stressed central 'a'. Return the tongue tip to the upper teeth for voiced dental 'n' and finish on the front 'e' that began the word.",
+  "usage_notes": "A companion can appear with 'nua', and a plural subject can supply all participants. In noun position, 'thelane' is the dialogue itself.",
   "examples": [
     {
-      "phi": "mia nua melu thelu.",
+      "phi": "mia nua melu thelane.",
       "translation": "I dialogue with a friend."
     }
   ],

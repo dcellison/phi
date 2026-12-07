@@ -12,10 +12,10 @@ The module begins with the words already in the room: a new access term does not
 
 | Area | Core Phi resources |
 |---|---|
-| Agency | `kanu` choose, `lesawi` consent, `naweri` refuse, `nawo` agree, `kelomi` accept, `thekao` acknowledge, `ralu` free, `phelona` require, `kawhera` coerce, `whepelo` retaliate |
+| Agency | `kanu` choose, `lesawi` consent, `rilano` refuse, `nawo` agree, `kelomi` accept, `thekao` acknowledge, `ralu` free, `phelona` require, `kawhera` coerce, `whepelo` retaliate |
 | Participation | `pawela` participate, `shorema` contribute, `pharune` include, `nuawe` together, `panoru` support, `naphe` help |
 | Communication | `sheori` communicate, `haolu` speak, `hea` hear, `thekiro` write, `theo` read, `shelomu` understand, `lilea` clarify, `shorela` rephrase, `shoraku` interpret, `shelao` summarize |
-| Time | `thimu` time, `phoe` before, `pheo` after, `hasi` wait, `therilu` rest, `thilonu` prepare, `sheru` slow, `winora` plan, `hasoru` pending |
+| Time | `thimu` time, `phoe` before, `pheo` after, `hasi` wait, `therilu` rest, `thilonu` prepare, `sheramu` slow, `winora` plan, `hasoru` pending |
 | Movement and place | `ponu` door, `ruela` path, `shoeka` route, `lokue` place, `koema` enter, `wepu` go, `losha` wide, `hieru` narrow |
 | Safety and evidence | `shurano` safe, `pukea` danger, `masue` measure, `siru` marker, `sirami` record, `sherewa` claim, `thesori` evidence, `remotha` reason, `kirema` criterion, `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption |
 | Material conditions | `howenu` weather, `muralo` material, `panuri` resource |
@@ -63,7 +63,7 @@ The word leaves the choice of identity with the person. It can sit beside a more
 | `sanowu` | adjective | predictable from information available beforehand | Reliability concerns repeated function; predictability concerns what can be known ahead. |
 | `pushali` | verb | overload a person or system beyond current capacity | `ritako` names expected work; overload names the point where input becomes too much to carry through. |
 | `misharo` | verb | consult someone before acting | Consultation gives an answer practical weight without assigning final authority. |
-| `pharomu` | verb | exclude from a group, place, resource, activity, or process | It is the outward-moving counterpart of `pharune` include. |
+| `sulema` | verb | exclude from a group, place, resource, activity, or process | It is the outward-moving counterpart of `pharune` include. |
 | `wheparu` | verb | discriminate through an actual, assigned, or perceived category | Exclusion names one effect; discrimination identifies the category-shaped disadvantage. |
 | `sirelu` | verb | disclose information beyond its previous boundary | `shane` tells an account; disclosure changes who may know it. |
 | `shaweri` | verb | advocate for a person, cause, change, or stated position | `shalori` represents under a claimed mandate; advocacy needs no such authority. |
@@ -223,7 +223,7 @@ Equivalence therefore carries its comparison with it. Meaning, function, effect,
 `thimelo` is the pace inside an event. Slower is not always better, but treating one speed as natural can turn reading, interpretation, movement, or thought into a race nobody agreed to enter.
 
 ```
-ha thimelo sheru nai.
+ha thimelo sheramu nai.
 PROX pace slow be.
 (This pace is slow.)
 ```
@@ -276,10 +276,10 @@ PL 1SG 2SG consult.
 (We consult you.)
 ```
 
-`pharomu` names exclusion whether it comes from a locked door, a missing format, a rule, or a decision taken before a contribution arrives. `wheparu` adds the category-shaped relation of discrimination.
+`sulema` names exclusion whether it comes from a locked door, a missing format, a rule, or a decision taken before a contribution arrives. `wheparu` adds the category-shaped relation of discrimination.
 
 ```
-shia mia pharomu.
+shia mia sulema.
 3SG 1SG exclude.
 (They exclude me.)
 ```

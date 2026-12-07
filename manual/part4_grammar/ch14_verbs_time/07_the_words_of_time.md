@@ -99,7 +99,7 @@ The first sentence talks about time. The second stands in it. Phi keeps the two 
 
 ## The turning words
 
-Five nouns keep repetition and change apart. *nuri* (cycle) returns to a comparable starting condition. *telui* (rhythm) is perceived recurrence in breath, footfall, song, or another changing medium. *kaero* (phase) is one segment of a cycle or process. *mosha* (period) is a bounded span that need not recur. *nuwoe* (stage) is a position in a development whose direction matters.
+Five nouns keep repetition and change apart. *nuri* (cycle) returns to a comparable starting condition. *telui* (rhythm) is perceived recurrence in breath, footfall, song, or another changing medium. *kaena* (phase) is one segment of a cycle or process. *mosha* (period) is a bounded span that need not recur. *nuwoe* (stage) is a position in a development whose direction matters.
 
 ```
 lo meluna nuri nai.

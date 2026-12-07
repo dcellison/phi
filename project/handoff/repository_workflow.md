@@ -231,7 +231,7 @@ The index is disposable. Rebuild it after vocabulary changes. `find` exits 1 whe
 
 ## Phonetic-neighbour audit
 
-`scripts/audit_phonetic_neighbors.py` measures phoneme-unit and feature-weighted similarity. It supplements the hard edit-distance rule and cannot make a rename decision.
+`scripts/audit_phonetic_neighbors.py` measures phoneme-unit and feature-weighted similarity. It supplements the hard one-step rule and cannot make a rename decision.
 
 ```bash
 python3 scripts/audit_phonetic_neighbors.py --candidate CANDIDATE

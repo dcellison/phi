@@ -14,7 +14,7 @@
   "usage_notes": "A following noun may be counted directly with 'wi'; an optional classifier sits between the numeral and noun, as in 'wi himo miona' (two people). With a scale word it supplies the coefficient two, so 'wi shao' is exactly six. The form 'nu wi' is second. Although 'wi' is Phi's largest digit, compound numerals continue through 242.",
   "examples": [
     {
-      "phi": "wi himo piru mua silawo nai.",
+      "phi": "wi himo pirumo mua silawo nai.",
       "translation": "Two traders are at the village."
     }
   ],

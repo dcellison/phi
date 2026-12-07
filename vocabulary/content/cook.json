@@ -18,7 +18,7 @@
   "usage_notes": "The food or dish is the direct object. Heat source, vessel, method, and intended result take their ordinary phrases; the Household module adds narrower cooking verbs where the method matters often enough.",
   "examples": [
     {
-      "phi": "mia nuora pharelo.",
+      "phi": "mia nuore pharelo.",
       "translation": "I cook food."
     }
   ],

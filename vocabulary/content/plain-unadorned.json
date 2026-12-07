@@ -1,29 +1,29 @@
 {
-  "word": "mueli",
+  "word": "muene",
   "gloss": "plain (unadorned)",
-  "ipa": "/mu.ˈe̞.li/",
+  "ipa": "/mu.ˈe̞.n̪e̞/",
   "syllables": [
     "mu",
     "e",
-    "li"
+    "ne"
   ],
   "pos": "adjective",
   "search_terms": [
     "unadorned",
     "undecorated"
   ],
-  "description": "A bowl with no painted band or carved edge is 'mueli'. The adjective says that ornament is absent; it makes no judgement about whether the object is crude or beautiful. 'siloma' (simple) concerns the arrangement of parts, so a plain mechanism may still be complex.",
-  "articulatory_notes": "Close the lips for voiced nasal 'm' and carry the voice through the nose into rounded high-back 'u'. Preserve the hiatus as the lips unround and the tongue moves forward for stressed true-mid front 'e'. Touch the tongue tip to the alveolar ridge for 'l' and finish with high-front unrounded 'i'.",
-  "sound_symbolism": "The word moves through three clear vowel shapes with only nasal 'm' and lateral 'l' interrupting them. Its spare, evenly paced contour can serve as a mnemonic for an unadorned surface.",
-  "usage_notes": "'mueli' marks the absence of decoration. The noun 'wemo' names a broad, flat stretch of land and does not share this adjective's aesthetic sense.",
+  "description": "A bowl with no painted band or carved edge is 'muene'. The adjective says that ornament is absent; it makes no judgement about whether the object is crude or beautiful. 'siloma' (simple) concerns the arrangement of parts, so a plain mechanism may still be complex.",
+  "articulatory_notes": "Close the lips for voiced nasal 'm' and carry the voice through the nose into rounded high-back 'u'. Preserve the hiatus as the lips unround and the tongue moves forward for stressed true-mid front 'e'. Touch the tongue tip to the upper teeth for dental 'n' and return to the same front 'e'.",
+  "sound_symbolism": "The word uses two nasals and two vowel shapes, and it ends on the vowel it has just stressed. Its spare, evenly paced contour can serve as a mnemonic for an unadorned surface.",
+  "usage_notes": "'muene' marks the absence of decoration. The noun 'wemo' names a broad, flat stretch of land and does not share this adjective's aesthetic sense.",
   "examples": [
     {
-      "phi": "noru mueli nai.",
+      "phi": "norola muene nai.",
       "translation": "The bowl is plain."
     }
   ],
   "pillars": {
-    "art-nouveau-aesthetics": "An undecorated surface gives a neighbouring curve or carved joint room to be seen. 'mueli' names that plain surface without turning restraint into a universal rule."
+    "art-nouveau-aesthetics": "An undecorated surface gives a neighbouring curve or carved joint room to be seen. 'muene' names that plain surface without turning restraint into a universal rule."
   },
   "semantic_domains": {
     "aesthetic": "a form or surface with little or no applied ornament"

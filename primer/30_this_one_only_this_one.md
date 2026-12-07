@@ -33,7 +33,7 @@
 
 ## IV
 
-> **misheko li nuora rinu.**
+> **misheko li nuore rinu.**
 > **lohau theula thena rinu.**
 
 | new word | say it | it means |

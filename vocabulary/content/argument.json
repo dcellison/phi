@@ -1,11 +1,11 @@
 {
-  "word": "themore",
+  "word": "themone",
   "gloss": "argument",
-  "ipa": "/θe̞.ˈmo̞.re̞/",
+  "ipa": "/θe̞.ˈmo̞.n̪e̞/",
   "syllables": [
     "the",
     "mo",
-    "re"
+    "ne"
   ],
   "pos": "noun",
   "search_terms": [
@@ -13,13 +13,13 @@
     "premises and conclusion",
     "case for a claim"
   ],
-  "description": "Premises form a 'themore' when they are organised to support a conclusion in speech, writing, or private thought. The word concerns a structure of reasoning; a quarrel is another matter altogether. An argument may be valid without persuading anyone, and persuasive while resting on a false premise.",
-  "articulatory_notes": "Set the tongue tip at the upper teeth for unvoiced 'th' and release into middle-height front 'e'. Close the lips for voiced nasal 'm' and round into stressed middle-height 'o'. Finish with a brief alveolar tap or short trill before middle-height front 'e'.",
-  "sound_symbolism": "Dental breath leads into a gathered nasal centre, then the final tap releases the word towards another listener. The contour suits reasoning offered for examination, but the syllables do not encode premises or conclusion as hidden parts.",
-  "usage_notes": "The noun is countable. Premises and conclusion may be stated possessively or in surrounding clauses. 'shareo' (discuss), 'thelu' (dialogue), and ordinary disagreement name interactions; an argument is the support relation that participants may examine within them.",
+  "description": "Premises form a 'themone' when they are organised to support a conclusion in speech, writing, or private thought. The word concerns a structure of reasoning; a quarrel is another matter altogether. An argument may be valid without persuading anyone, and persuasive while resting on a false premise.",
+  "articulatory_notes": "Set the tongue tip at the upper teeth for unvoiced 'th' and release into middle-height front 'e'. Close the lips for voiced nasal 'm' and round into stressed middle-height 'o'. Return the tongue tip to the upper teeth for dental 'n' and finish on middle-height front 'e'.",
+  "sound_symbolism": "Dental breath leads into a gathered nasal centre, and a second nasal at the teeth carries the word out on the vowel it began with. The contour suits reasoning offered for examination, but the syllables do not encode premises or conclusion as hidden parts.",
+  "usage_notes": "The noun is countable. Premises and conclusion may be stated possessively or in surrounding clauses. 'shareo' (discuss), 'thelane' (dialogue), and ordinary disagreement name interactions; an argument is the support relation that participants may examine within them.",
   "examples": [
     {
-      "phi": "ha themore kithela nai.",
+      "phi": "ha themone kithela nai.",
       "translation": "This argument is valid."
     }
   ],

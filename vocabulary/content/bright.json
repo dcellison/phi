@@ -1,10 +1,11 @@
 {
-  "word": "keru",
+  "word": "kerui",
   "gloss": "bright",
-  "ipa": "/ˈke̞.ru/",
+  "ipa": "/ke̞.ˈru.i/",
   "syllables": [
     "ke",
-    "ru"
+    "ru",
+    "i"
   ],
   "pos": "adjective",
   "search_terms": [
@@ -12,13 +13,13 @@
     "vivid",
     "shine"
   ],
-  "description": "Strong light from a source, surface, or scene is 'keru'. The adjective can also intensify a visible hue, as in 'keru rulo' (bright red). 'Pholuo' (luminous) and 'horae' (radiant) add particular ways of shining; 'keru' reports the resulting brightness.",
-  "articulatory_notes": "The back of the tongue closes against the soft palate for 'k' and releases into true-mid front 'e'. A tap or short trill begins the second syllable before rounded high-back 'u'. Stress falls on 'ke'.",
-  "sound_symbolism": "The clean release of 'k' and quick tap in the second syllable give 'keru' a crisp contour. That brief catch can recall a bright surface drawing the eye.",
-  "usage_notes": "The registered expression 'keru loa' (give brightness) means to shine. Before a color adjective, 'keru' marks a bright shade rather than adding another hue.",
+  "description": "Strong light from a source, surface, or scene is 'kerui'. The adjective can also intensify a visible hue, as in 'kerui rulo' (bright red). 'Pholuo' (luminous) and 'horae' (radiant) add particular ways of shining; 'kerui' reports the resulting brightness.",
+  "articulatory_notes": "The back of the tongue closes against the soft palate for 'k' and releases into true-mid front 'e'. A tap or short trill begins the second syllable before stressed rounded high-back 'u'. Keep final high-front 'i' in its own syllable across the 'u.i' hiatus, unrounding the lips without inserting a glide.",
+  "sound_symbolism": "The clean release of 'k' and the quick tap give 'kerui' a crisp start, and the final hiatus lifts rounded 'u' into a high, thin 'i'. That lift can recall a bright surface drawing the eye.",
+  "usage_notes": "The registered expression 'kerui loa' (give brightness) means to shine. Before a color adjective, 'kerui' marks a bright shade rather than adding another hue.",
   "examples": [
     {
-      "phi": "sileta keru nai.",
+      "phi": "sileta kerui nai.",
       "translation": "The sun is bright."
     }
   ],

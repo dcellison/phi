@@ -5,7 +5,7 @@
 ## I
 
 > **ne sulae shua. ne siora we shua.**
-> **sulae loami kolua.**
+> **sulae loami kolame.**
 > **sulae wei phao loami loa.**
 > **phao loami howela. phao nemo nai.**
 
@@ -27,7 +27,7 @@
 
 ## III
 
-> **phao nuora pharelo. lo mia nuora phowe.**
+> **phao nuore pharelo. lo mia nuore phowe.**
 > **lopia wei siora sulopa loa.**
 > **wheo wei sulae napa loa.**
 > **theula miona nuola. we lohau nuola.**

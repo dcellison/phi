@@ -42,7 +42,7 @@ class VocabularySchemaTests(unittest.TestCase):
         }
         examples = {
             "sileta": {
-                "phi": "sileta keru nai.",
+                "phi": "sileta kerui nai.",
                 "translation": "The sun is bright.",
             },
             "to": {"phi": "mia to nai.", "translation": "I was."},
@@ -69,7 +69,7 @@ class VocabularySchemaTests(unittest.TestCase):
         glosses = {
             word: entry["gloss"] for word, entry in self.by_word.items()
         }
-        text = "```\nmueli womu nai.\nplain (unadorned) home be.\n```"
+        text = "```\nmuene womu nai.\nplain (unadorned) home be.\n```"
         errors = validate_examples.check_gloss_lines(
             "example.md", text, words, glosses
         )
@@ -81,7 +81,7 @@ class VocabularySchemaTests(unittest.TestCase):
         glosses = {
             word: entry["gloss"] for word, entry in self.by_word.items()
         }
-        text = "```\nmueli womu nai.\n(The house is plain.)\n```"
+        text = "```\nmuene womu nai.\n(The house is plain.)\n```"
         self.assertEqual(
             validate_examples.check_gloss_lines(
                 "example.md", text, words, glosses
@@ -384,8 +384,51 @@ class VocabularySchemaTests(unittest.TestCase):
 
     def test_structured_example_phi_shape_is_restricted(self):
         entry = self.target_entry()
-        entry["examples"][0]["phi"] = "Sileta keru nai!"
+        entry["examples"][0]["phi"] = "Sileta kerui nai!"
         self.assert_invalid(entry, "does not match")
+
+    def test_collision_rule_counts_sounds_as_well_as_letters(self):
+        # A fricative digraph is one sound, so these are one step apart
+        # although two letters differ.
+        self.assertFalse(validate_examples.edit_distance_leq1("thorume", "morume"))
+        self.assertTrue(validate_examples.sound_distance_leq1("thorume", "morume"))
+        self.assertTrue(validate_examples.one_step_apart("thorume", "morume"))
+        self.assertTrue(validate_examples.one_step_apart("pherime", "kerime"))
+        self.assertTrue(validate_examples.one_step_apart("loa", "lopha"))
+        # The letter count still holds where it already applied.
+        self.assertTrue(validate_examples.one_step_apart("thalo", "talo"))
+        self.assertTrue(validate_examples.one_step_apart("nila", "nira"))
+        # Two sounds apart is not a collision.
+        self.assertFalse(validate_examples.one_step_apart("thorume", "morune"))
+        self.assertEqual(
+            validate_examples.sound_units("whelani"),
+            ["wh", "e", "l", "a", "n", "i"],
+        )
+
+    def test_no_live_pair_is_missing_from_the_baseline(self):
+        content = sorted(
+            entry["word"] for rel, entry in self.entries
+            if len(rel.parts) > 1 and rel.parts[1] == "content"
+        )
+        baseline = set()
+        for line in validate_examples.MINIMAL_PAIRS_FILE.read_text().splitlines():
+            line = line.strip()
+            if line and not line.startswith("#"):
+                baseline.add(tuple(line.split()))
+        live = {
+            (a, b)
+            for i, a in enumerate(content)
+            for b in content[i + 1:]
+            if abs(len(a) - len(b)) <= 2 and validate_examples.one_step_apart(a, b)
+        }
+        self.assertEqual(live, baseline)
+        liquid_pairs = [
+            (a, b) for a, b in live
+            if len(a) == len(b)
+            and sum(x != y for x, y in zip(a, b)) == 1
+            and any({x, y} == {"l", "r"} for x, y in zip(a, b) if x != y)
+        ]
+        self.assertEqual(liquid_pairs, [])
 
     def test_search_terms_are_nonempty_and_unique(self):
         entry = self.target_entry()
@@ -424,7 +467,7 @@ class VocabularySchemaTests(unittest.TestCase):
         ranks = validate_examples.slot1_rank_map(self.entries)
         self.assertEqual(
             validate_examples.structured_example_errors(
-                "test", 0, "sileta keru nai.", lexicon_words,
+                "test", 0, "sileta kerui nai.", lexicon_words,
                 content_words, prepositions, ranks, pos_by_word
             ),
             [],
@@ -507,10 +550,10 @@ class VocabularySchemaTests(unittest.TestCase):
         )
         self.assertTrue(any("unknown Phi word 'notaword'" in error for error in errors))
         errors = validate_examples.structured_example_errors(
-            "test", 0, "perola whinu keru.", lexicon_words,
+            "test", 0, "perola whinu kerui.", lexicon_words,
             content_words, prepositions, ranks, pos_by_word
         )
-        self.assertTrue(any("sentence ends in 'keru'" in error for error in errors))
+        self.assertTrue(any("sentence ends in 'kerui'" in error for error in errors))
         errors = validate_examples.structured_example_errors(
             "test", 0, "sha mia thia lothea sho.", lexicon_words,
             content_words, prepositions, ranks, pos_by_word
@@ -562,7 +605,7 @@ class VocabularySchemaTests(unittest.TestCase):
         )
         self.assertTrue(any("discourse marker 'whekai'" in error for error in errors))
         self.assertTrue(validate_examples.structured_examples_use_word(
-            "sileta", [{"phi": "sileta keru nai."}]
+            "sileta", [{"phi": "sileta kerui nai."}]
         ))
         self.assertFalse(validate_examples.structured_examples_use_word(
             "sileta", [{"phi": "mia to nai."}]

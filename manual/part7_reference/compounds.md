@@ -16,7 +16,7 @@ A registered compound can be used when its recorded analysis fits. Free composit
 
 | Compound | Literal | Meaning | Why compositional |
 |---|---|---|---|
-| `korua thero` | heart-fire | anger | The image places anger in inward heat without assigning moral character to the person who feels it. |
+| `korua therona` | heart-fire | anger | The image places anger in inward heat without assigning moral character to the person who feels it. |
 | `lothea korua` | love-heart | the loving heart; a friendly mind | The pair names the disposition the Metta Sutta cultivates. When the sutta declares its reach, `mawha norui`, no boundary, composes freely before it. |
 | `thiku nila` | see (as) small | to despise, contempt | Contempt appears as a manner of seeing rather than a property of the person seen. |
 | `remo kire` | thought-shape | a fixed view, an opinion held rigidly | The image treats a rigid view as a shape formed and held in thought. |
@@ -31,7 +31,7 @@ A registered compound can be used when its recorded analysis fits. Free composit
 |---|---|---|---|
 | `sileta thorui` | sun's beginning | east | The Sun's apparent daily beginning is the conventional eastward anchor. North and south remain atomic because their relation to the Sun changes by hemisphere. |
 | `sileta lumae` | sun's end | west | The Sun's apparent daily end marks westward direction and forms the counterpart to `sileta thorui`. |
-| `keru loa` | give brightness | to shine | Shining is pictured as giving brightness, with the shining source as the giver. |
+| `kerui loa` | give brightness | to shine | Shining is pictured as giving brightness, with the shining source as the giver. |
 
 ## Body
 
@@ -68,7 +68,7 @@ A registered compound can be used when its recorded analysis fits. Free composit
 | Compound | Literal | Meaning | Why compositional |
 |---|---|---|---|
 | `kerou welisha` | stone color | gray | Stone is a familiar neutral-grey anchor. A modifier or source sample can narrow the shade. |
-| `thero welisha` | fire color | orange | Fire is the ordinary orange anchor, though a particular flame may have another colour. |
+| `therona welisha` | fire color | orange | Fire is the ordinary orange anchor, though a particular flame may have another colour. |
 | `horathe welisha` | dawn color | pink | Dawn is the ordinary pale-red or pink anchor. The visible source remains part of the expression. |
 | `norawhi welisha` | dusk color | violet, purple | Dusk is the ordinary violet or purple anchor and the temporal counterpart to dawn-colour. |
 
@@ -128,7 +128,7 @@ A registered compound can be used when its recorded analysis fits. Free composit
 | `koma nuwera` | head-bed | pillow | This is the transparent base-vocabulary paraphrase. Household `komalu` is the optional direct word for a pillow that supports the head or another body part. |
 | `kerou lureko` | stone-fruit | nut | Hardness gives the fruit its ordinary name while species and exact structure remain available to state. |
 | `kaelo kirae` | sweet crystal | sugar | Sugar is met as sweetness in crystal form. Honey keeps its own word, `hemilo`, and the plant a sugar comes from can be named in front. |
-| `nuora phireo` | food plant | vegetable | A vegetable is a plant grown to be eaten. Kitchens draw the line between vegetable, fruit, and grain in different places, and the phrase leaves that to the cook. |
+| `nuore phireo` | food plant | vegetable | A vegetable is a plant grown to be eaten. Kitchens draw the line between vegetable, fruit, and grain in different places, and the phrase leaves that to the cook. |
 | `keli korua` | device-heart | mainspring, a mechanism's driving part | The heart image marks the part that drives a mechanism. An exact mechanism can name its part in the source record. |
 | `moriwhe kerou` | sea-stone | pearl | The sea is the conventional setting in the image, while stone describes the small hard form. An exact account can identify a freshwater or marine origin and the mollusc in which the pearl formed. |
 | `phemi womu` | guest-home | guest-house | The compound names a home arranged for a guest's temporary stay without assigning ownership. |
@@ -138,7 +138,7 @@ A registered compound can be used when its recorded analysis fits. Free composit
 | `wisola lokue` | exchange-place | market | Repeated exchange gives the place its ordinary name. A speaker can add what passes between whom and under what terms; the place itself does not smuggle a price into the event. |
 | `mueri kerou` | clay stone | brick | A brick is shaped clay hardened until it can take a stone's place in a wall. The compound already carries the material contrast at the centre of Babel. |
 | `shumeko muralo` | sticky material | glue; adhesive | Stickiness names the property that matters in ordinary joining. Chemistry, curing behaviour, and safe use belong to the particular adhesive. |
-| `thero muralo` | fire material | fuel | The material is fuel because it feeds a fire. The expression says what it does without praising the fuel or hiding its origin. |
+| `therona muralo` | fire material | fuel | The material is fuel because it feeds a fire. The expression says what it does without praising the fuel or hiding its origin. |
 | `theru pelua` | thick paper | card; cardboard | Thick paper covers ordinary card and cardboard where the sheet form matters. Corrugation, lamination, and exact grade can be added when they change the object. |
 | `welotu keluo` | mixed metal | alloy | An alloy is metal made from a deliberate material mixture. Its material description states the constituents and their proportions. |
 | `muwi toru` | interior roof | ceiling | The roof names the upper cover; the interior tells us which face a person sees from inside. A suspended or decorated ceiling can add its material and construction. |
@@ -153,7 +153,7 @@ A registered compound can be used when its recorded analysis fits. Free composit
 | `newu shane` | new telling | news | News is whatever someone tells that the listener has not heard yet. Because `shane` is a verb of telling, there is always a teller to ask how they know. |
 | `howeli rolu` | wind wheel | windmill; wind turbine | The wind turns the wheel, and the phrase stops there. Grinding grain or making electricity is what the wheel is then put to. |
 | `roke keli` | moving device | motor; engine | The motor is the device that makes the rest move. What feeds it can stand in front. |
-| `thewaki molu` | electricity container | battery | A battery holds electricity for later, as a jar holds grain. It may be one cell in a lamp or a bank of them under a roof. |
+| `thewaki molune` | electricity container | battery | A battery holds electricity for later, as a jar holds grain. It may be one cell in a lamp or a bank of them under a roof. |
 | `kimopa keli` | photographing device | camera | The camera is named for the one thing it is for. |
 | `roke kimopa` | moving photograph | film; video | A film is photographs shown fast enough to move, whether they sit on a reel or a screen. |
 | `morume muila` | rotted earth | compost | Kitchen scraps and fallen leaves rot down into something dark that goes back on the garden. The phrase follows that material from the heap to the bed. |

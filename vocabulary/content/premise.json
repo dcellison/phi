@@ -1,11 +1,11 @@
 {
-  "word": "mothare",
+  "word": "mothime",
   "gloss": "premise",
-  "ipa": "/mo̞.ˈθä.re̞/",
+  "ipa": "/mo̞.ˈθi.me̞/",
   "syllables": [
     "mo",
-    "tha",
-    "re"
+    "thi",
+    "me"
   ],
   "pos": "noun",
   "search_terms": [
@@ -13,13 +13,13 @@
     "argument premise",
     "assumed proposition"
   ],
-  "description": "Inside an argument, a claim used as a starting point is a 'mothare'. The noun gives the claim its present role, not its truth: a premise may be true, false, or hypothetical. The same proposition can finish one argument and report for duty as a premise in the next.",
-  "articulatory_notes": "Close the lips for voiced nasal 'm' and release into middle-height rounded 'o'. Place the tongue tip at the upper teeth for stressed unvoiced 'th', then open onto central 'a'. Finish with a brief alveolar tap or short trill before middle-height front 'e'.",
-  "sound_symbolism": "Closed lips gather the opening, stressed dental breath opens it for examination, and the final tap sends the word onward. The contour feels placed and then released, much like a claim from which reasoning proceeds. The resemblance is a mnemonic, not an argument.",
+  "description": "Inside an argument, a claim used as a starting point is a 'mothime'. The noun gives the claim its present role, not its truth: a premise may be true, false, or hypothetical. The same proposition can finish one argument and report for duty as a premise in the next.",
+  "articulatory_notes": "Close the lips for voiced nasal 'm' and release into middle-height rounded 'o'. Place the tongue tip at the upper teeth for stressed unvoiced 'th', then raise the tongue into high-front 'i'. Close the lips again for 'm' and finish on middle-height front 'e'.",
+  "sound_symbolism": "Closed lips gather the opening, stressed dental breath opens it for examination, and the lips close once more before the last vowel lets the word go. The contour feels placed and then released, much like a claim from which reasoning proceeds. The resemblance is a mnemonic, not an argument.",
   "usage_notes": "The noun is countable, and plural premises take 'lo'. 'thesori' (evidence) is material offered in support, while 'thorui' is a beginning of any kind. Evidential 'ho' marks assumption as a claimed source; a premise is the proposition occupying a role within an argument.",
   "examples": [
     {
-      "phi": "lo mothare ha remuma panoru.",
+      "phi": "lo mothime ha remuma panoru.",
       "translation": "The premises support this conclusion."
     }
   ],

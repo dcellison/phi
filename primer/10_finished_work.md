@@ -19,7 +19,7 @@
 
 > **phao moru si shiroka.**
 > **melu shua. melu moru si shiroka.**
-> **lopia lo kerou kolua.**
+> **lopia lo kerou kolame.**
 > **lohau lo miona si nila.**
 > **phao moru ki shiroka.**
 
@@ -36,7 +36,7 @@
 > **pheralu lepa.**
 > **pheralu te lepa.**
 > **howeli te shua.**
-> **sileta keru loa.**
+> **sileta kerui loa.**
 
 | new word | say it | it means |
 |---|---|---|

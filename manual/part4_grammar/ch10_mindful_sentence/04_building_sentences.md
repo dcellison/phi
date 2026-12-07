@@ -36,14 +36,14 @@ The causer takes subject position, followed by the causee and the original objec
 
 Descriptors do the work of manner, so Phi needs no adverb class. A descriptor placed immediately before a verb describes how the action proceeds:
 
-**mia wiru to reshi kolua.** — I carried the basket quickly.
+**mia wiru to reshi kolame.** — I carried the basket quickly.
 
 Slot 1 particles remain before the descriptor, so noun and verb phrases share a visible shape:
 
 | Phrase | Function words | Descriptor | Head |
 |---|---|---|---|
 | noun | **ha** | **mioru** | **thepalu** |
-| verb | **to** | **reshi** | **kolua** |
+| verb | **to** | **reshi** | **kolame** |
 
 The same position can describe how the object is perceived rather than how the action proceeds: **thia ma mioru nila** means "see you as unbeautiful." The surrounding meaning decides whether the descriptor is manner or a depictive quality.
 

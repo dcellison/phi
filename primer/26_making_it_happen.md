@@ -5,7 +5,7 @@
 ## I
 
 > **sileta phialu sulae ka kelu.**
-> **thero sulopa sukaro ka kelu.**
+> **therona sulopa sukaro ka kelu.**
 > **howeli ponu ka phae.**
 > **pheralu ruela hiso ka kelu.**
 

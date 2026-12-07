@@ -132,5 +132,5 @@ The rest of the shelf:
 
 | Phi title | Method | Text |
 |---|---|---|
-| `naweri` | Refusal | the Ring Verse, answered: the other Ring-wearers named and coercion exposed without granting it a neutral ruler |
+| `rilano` | Refusal | the Ring Verse, answered: the other Ring-wearers named and coercion exposed without granting it a neutral ruler |
 | `nophi lue mawha lokue` | Book in progress | the opening chapters of *News from Nowhere*, reviewed against Morris chapter by chapter |

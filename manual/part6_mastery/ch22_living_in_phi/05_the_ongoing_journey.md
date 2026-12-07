@@ -4,7 +4,7 @@ A learner reaches the last teaching page with a suspiciously intact supply of th
 
 ## What mastery is here
 
-Phi verbs do not conjugate, but errors remain possible: a particle in the wrong slot, a missing closer, or the wrong word. Fluency means that more of those forms arrive without deliberate assembly. It may also make the language's distinctions easier to notice: whether a repeated claim was witnessed or reported, whether an exact count helps, whether anger is better named as `korua thero` than turned into an identity.
+Phi verbs do not conjugate, but errors remain possible: a particle in the wrong slot, a missing closer, or the wrong word. Fluency means that more of those forms arrive without deliberate assembly. It may also make the language's distinctions easier to notice: whether a repeated claim was witnessed or reported, whether an exact count helps, whether anger is better named as `korua therona` than turned into an identity.
 
 Automatic grammar frees attention for the utterance. Mindfulness still belongs to the speaker: truth, timing, and care remain choices even after the particles come easily.
 

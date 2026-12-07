@@ -12,12 +12,12 @@
     "carry to",
     "carry here"
   ],
-  "description": "The missing hammer arrives at the repair day in a neighbour's hand. 'thola' brings a person or thing towards a reference destination, usually with the bearer travelling too. 'kolua' (carry) follows support during transport, while 'sepho' (send) can cause the journey without the sender going.",
+  "description": "The missing hammer arrives at the repair day in a neighbour's hand. 'thola' brings a person or thing towards a reference destination, usually with the bearer travelling too. 'kolame' (carry) follows support during transport, while 'sepho' (send) can cause the journey without the sender going.",
   "articulatory_notes": "Place the tongue tip lightly against or just beyond the upper front teeth and pass unvoiced air through the gap for 'th', then round the lips for stressed middle-height back 'o'. Touch the tongue tip to the alveolar ridge for voiced 'l', let air pass along its sides, and finish with open central 'a'.",
   "usage_notes": "The person or thing brought is the direct object. A source can take ablative 'lue', and a reached destination takes allative 'kau'; a destination understood from the conversation may remain unstated. The event-noun rule supplies bringing. The verb does not itself say that the brought item was handed over or received.",
   "examples": [
     {
-      "phi": "mia kau silawo nuora thola.",
+      "phi": "mia kau silawo nuore thola.",
       "translation": "I bring food to the village."
     }
   ],

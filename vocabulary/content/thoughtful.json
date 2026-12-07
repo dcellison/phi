@@ -1,11 +1,11 @@
 {
-  "word": "phenui",
+  "word": "phenima",
   "gloss": "thoughtful",
-  "ipa": "/ɸe̞.ˈn̪u.i/",
+  "ipa": "/ɸe̞.ˈn̪i.mä/",
   "syllables": [
     "phe",
-    "nu",
-    "i"
+    "ni",
+    "ma"
   ],
   "pos": "adjective",
   "search_terms": [
@@ -13,17 +13,17 @@
     "reflective",
     "deliberate"
   ],
-  "description": "A thoughtful gift shows that someone considered its recipient. 'phenui' carries that quality into remarks, choices, arrangements, and people: careful thought includes another person's needs, circumstances, or likely experience. 'thesa' (careful) attends to detail and risk, 'thesua' (mindful) to the present act, and 'phue' (wise) to sound judgement more broadly.",
-  "articulatory_notes": "Bring the lips close without sealing them and pass unvoiced air through the gap for 'ph', then use true-mid front unrounded 'e'. Touch the tongue tip to the upper teeth for voiced dental 'n' and continue into stressed rounded high-back 'u'. Keep the final unrounded high-front 'i' separate across the 'u.i' hiatus.",
-  "sound_symbolism": "The opening bilabial breath gives way to the nasal hold of stressed 'nu'. From there, the mouth releases into a separate bright 'i'. The contour can suggest consideration gathered inward and carried back towards another person.",
-  "usage_notes": "Consideration must be visible in the act or arrangement. 'phenui' need not praise the outcome as wise or fitting, and a quiet manner alone does not earn it.",
+  "description": "A thoughtful gift shows that someone considered its recipient. 'phenima' carries that quality into remarks, choices, arrangements, and people: careful thought includes another person's needs, circumstances, or likely experience. 'thesa' (careful) attends to detail and risk, 'thesua' (mindful) to the present act, and 'phue' (wise) to sound judgement more broadly.",
+  "articulatory_notes": "Bring the lips close without sealing them and pass unvoiced air through the gap for 'ph', then use true-mid front unrounded 'e'. Touch the tongue tip to the upper teeth for voiced dental 'n' and continue into stressed high-front unrounded 'i'. Close the lips for voiced nasal 'm' and finish with open central 'a'.",
+  "sound_symbolism": "The opening bilabial breath gives way to the nasal hold of stressed 'ni'. A second nasal follows at the lips before the mouth opens on 'a'. The contour can suggest consideration gathered inward and carried back towards another person.",
+  "usage_notes": "Consideration must be visible in the act or arrangement. 'phenima' need not praise the outcome as wise or fitting, and a quiet manner alone does not earn it.",
   "examples": [
     {
-      "phi": "ha loami phenui nai.",
+      "phi": "ha loami phenima nai.",
       "translation": "This gift is thoughtful."
     },
     {
-      "phi": "shia phenui haolu.",
+      "phi": "shia phenima haolu.",
       "translation": "They speak considerately."
     }
   ],

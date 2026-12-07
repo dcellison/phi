@@ -1,22 +1,23 @@
 {
-  "word": "sheru",
+  "word": "sheramu",
   "gloss": "slow",
-  "ipa": "/ˈʃe̞.ru/",
+  "ipa": "/ʃe̞.ˈrä.mu/",
   "syllables": [
     "she",
-    "ru"
+    "ra",
+    "mu"
   ],
   "pos": "adjective",
   "search_terms": [
     "low speed",
     "slowly"
   ],
-  "description": "A person taking time over a path can be 'sheru'. The adjective also suits a process that advances by small steps. The word gives a low rate of movement or change. Mindful attention can accompany any speed.",
-  "articulatory_notes": "Raise the tongue blade toward the postalveolar region for voiceless 'sh' and move into true-mid front 'e'. A tap or short trill begins the second syllable before rounded high-back 'u'. Stress falls on 'she'.",
-  "usage_notes": "The pattern 'sheru wepu' means go slowly. Choice or conditions may set the pace. 'reshi' (fast) gives a high rate, while 'kolu' (steady) tells whether the pace remains even.",
+  "description": "A person taking time over a path can be 'sheramu'. The adjective also suits a process that advances by small steps. The word gives a low rate of movement or change. Mindful attention can accompany any speed.",
+  "articulatory_notes": "Raise the tongue blade toward the postalveolar region for voiceless 'sh' and move into true-mid front 'e'. A tap or short trill begins the second syllable before stressed open central 'a'. The lips close for voiced nasal 'm' and stay rounded for final high-back 'u'.",
+  "usage_notes": "The pattern 'sheramu wepu' means go slowly. Choice or conditions may set the pace. 'reshi' (fast) gives a high rate, while 'koluno' (steady) tells whether the pace remains even.",
   "examples": [
     {
-      "phi": "miona sheru wepu.",
+      "phi": "miona sheramu wepu.",
       "translation": "The person goes slowly."
     }
   ],

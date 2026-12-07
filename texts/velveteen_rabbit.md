@@ -69,7 +69,7 @@ ALSO PL different thing LOC garment PST be.
 (There were other things in the garment too.)
 williams: "There were other things in the stocking,"
 
-lo kerou lureko nela lo thero welisha lureko to nai.
+lo kerou lureko nela lo therona welisha lureko to nai.
 PL stone fruit COORD PL fire color fruit PST be.
 (There were nuts and orange-colored fruits.)
 williams: "nuts and oranges"
@@ -125,7 +125,7 @@ williams: "the Velveteen Rabbit was forgotten."
 ## lopia tholu — The nursery
 
 ```
-shia sui laeno thimu mua wilemo molu sola nia lopia tholu tomae to liona.
+shia sui laeno thimu mua wilemo molune sola nia lopia tholu tomae to liona.
 3SG DUR long time LOC toy container DISJ ON child space floor PST live.
 (For a long time, Tupiwa lived in a toy container or on the floor of a child's space.)
 williams: "For a long time he lived in the toy cupboard or on the nursery floor,"
@@ -150,7 +150,7 @@ CONS SOME REL CMPR thing exchange require toy 3SG PST small see.
 (So some toys that required more in exchange looked down on it.)
 williams: "some of the more expensive toys quite snubbed him."
 
-lo keli wilemo ru thoru to nai.
+lo keli wilemo ru thoruna to nai.
 PL device toy INTS proud PST be.
 (The mechanical toys were very proud.)
 williams: "The mechanical toys were very superior,"
@@ -225,7 +225,7 @@ CONS 3SG CMPR large think PST NEC hold.
 (It therefore should have had broader ideas.)
 williams: "and should have had broader views,"
 
-whekai shia thoru to kelu. shia phea punoa kowanu punoki wemari to ro phoa.
+whekai shia thoruna to kelu. shia phea punoa kowanu punoki wemari to ro phoa.
 CONTR 3SG proud PST become. 3SG AS society governance institution member PST HAB do.
 (But it grew proud. It would act as though it belonged to an institution of social governance.)
 williams: "put on airs and pretended he was connected with Government."
@@ -281,7 +281,7 @@ shia tha sheloi keli wilemo shua tho to ki nila.
 (It had seen many mechanical toys come.)
 williams: "for he had seen a long succession of mechanical toys arrive"
 
-lo shia to thoru haolu. lo shia to thoru thalo.
+lo shia to thoruna haolu. lo shia to thoruna thalo.
 PL 3SG PST proud speak. PL 3SG PST proud walk.
 (They spoke proudly. They walked proudly.)
 williams: "to boast and swagger,"
@@ -507,7 +507,7 @@ shia soli shemu whuo remotha phea whalo howeli to wepu.
 (Sometimes, for no reason, Woru went like a great wind.)
 williams: "and sometimes, for no reason whatever, she went swooping about like a great wind"
 
-shia muo lo molu lo wilemo to reshi pesa.
+shia muo lo molune lo wilemo to reshi pesa.
 3SG INTO PL container PL toy PST fast push.
 (Woru quickly pushed the toys into containers.)
 williams: "and hustled them away in cupboards."
@@ -517,17 +517,17 @@ shia sha mia tholu hiso ka kelu sho ro haolu.
 ("I'm cleaning the room," Woru would say.)
 williams: "She called this \"tidying up,\""
 
-theula wilemo ha to ma kaeli nela korua thero to phaelo.
+theula wilemo ha to ma kaeli nela korua therona to phaelo.
 UNIV toy PROX PST NEG like COORD heart fire PST feel.
 (All the toys disliked this and felt angry.)
 williams: "and the playthings all hated it,"
 
-lo ko keluo wilemo mo whalo korua thero to phaelo.
+lo ko keluo wilemo mo whalo korua therona to phaelo.
 PL FOC metal toy CMPR large heart fire PST feel.
 (The metal toys in particular felt even greater anger.)
 williams: "especially the tin ones."
 
-ne tupiwa li ha thiku korua thero to phaelo.
+ne tupiwa li ha thiku korua therona to phaelo.
 NAME tupiwa RESTR PROX small heart fire PST feel.
 (Tupiwa felt only a little of this anger.)
 williams: "The Rabbit didn't mind it so much,"
@@ -562,7 +562,7 @@ CONS 3SG RESTR AROUND 3SG PST see.
 (So Woru merely looked around.)
 williams: "so she simply looked about her,"
 
-shia tha wilemo molu ponu ki se phae tho to nila.
+shia tha wilemo molune ponu ki se phae tho to nila.
 3SG DECL.COMP toy container door PFV PASS open DECL.COMP.CLOSE PST see.
 (Woru saw that the toy box door had been opened.)
 williams: "and seeing that the toy cupboard door stood open,"
@@ -577,7 +577,7 @@ shia sha no thia ha serao ne tupiwa pilu. shia nua thia po nulae. ha henoi nai s
 (Woru said, "Take this old Tupiwa. Tupiwa can sleep with you. This is enough.")
 williams: "\"Here,\" she said, \"take your old Bunny! He'll do to sleep with you!\""
 
-shia roe ta shonui mue molu ne tupiwa to kema natu.
+shia roe ta shonui mue molune ne tupiwa to kema natu.
 3SG INS one ear OUT.OF container NAME tupiwa PST strong pull.
 (Woru pulled Tupiwa hard from the container by one ear.)
 williams: "And she dragged the Rabbit out by one ear,"
@@ -588,7 +588,7 @@ shia muo ne lopia pelio ne tupiwa to thinu.
 williams: "and put him into the Boy's arms."
 ```
 
-**Notes:** Nana remains in Williams's line. Phi first describes her as the person who holds the nursery's `karami`, authority, then introduces `ne woru`, Woru, a story onym drawn from the practical role of keeper. The authority relation carries "ruled" without granting a general ruler title or deciding that her authority was legitimate. Her rush through the room is already a ready-made simile, `phea whalo howeli`, like a great wind, and `whuo remotha` keeps "for no reason whatever." She calls the commotion cleaning: `mia tholu hiso ka kelu`, I make the room clean. The toys dislike it and feel `korua thero`, heart-fire, with the metal toys feeling the stronger anger. The Rabbit survives each toss for Williams's own reason: wherever he is thrown, he lands soft. Searching for the china dog is `sheraki`, and `tupeka` makes that search too much of a burden for a hurried keeper. Nana's "He'll do" gets its small judgement of sufficiency after the practical claim that the rabbit can sleep with the child. One ear and `kema natu`, a strong pull, do the rest.
+**Notes:** Nana remains in Williams's line. Phi first describes her as the person who holds the nursery's `karami`, authority, then introduces `ne woru`, Woru, a story onym drawn from the practical role of keeper. The authority relation carries "ruled" without granting a general ruler title or deciding that her authority was legitimate. Her rush through the room is already a ready-made simile, `phea whalo howeli`, like a great wind, and `whuo remotha` keeps "for no reason whatever." She calls the commotion cleaning: `mia tholu hiso ka kelu`, I make the room clean. The toys dislike it and feel `korua therona`, heart-fire, with the metal toys feeling the stronger anger. The Rabbit survives each toss for Williams's own reason: wherever he is thrown, he lands soft. Searching for the china dog is `sheraki`, and `tupeka` makes that search too much of a burden for a hurried keeper. Nana's "He'll do" gets its small judgement of sufficiency after the practical claim that the rabbit can sleep with the child. One ear and `kema natu`, a strong pull, do the rest.
 
 ## lopia nuwera — In the child's bed
 
@@ -794,7 +794,7 @@ NAME lopia LOC flower earth DAT 3SG PL cave PST PFV make.
 (Lopia had made caves for it in the flower bed.)
 williams: "the Boy had made for him in the flower bed,"
 
-ne woru roe thiku korua thero nela mulu haoni to haolu.
+ne woru roe thiku korua therona nela mulu haoni to haolu.
 NAME woru INS small heart fire COORD low voice PST speak.
 (Woru spoke in a low voice, with a little anger.)
 williams: "and Nana grumbled"
@@ -875,7 +875,7 @@ FOC NAME lopia PROX PST PFV speak.
 (Lopia was the one who had said it.)
 williams: "The Boy himself had said it."
 
-shia ha shero ru siora to nai. thelao nulae wei shia to sheru shua.
+shia ha shero ru siora to nai. thelao nulae wei shia to sheramu shua.
 3SG PROX night INTS joy PST be. CONS sleep DAT 3SG PST slow come.
 (Lopia was full of joy that night. Consequently, sleep came slowly to Lopia.)
 williams: "That night he was almost too happy to sleep,"
@@ -895,7 +895,7 @@ shia mirae palowe kerou to nai.
 (Its eyes were shoe stones.)
 williams: "And into his boot-button eyes,"
 
-lo shia phoe laeno thimu to te keru loa.
+lo shia phoe laeno thimu to te kerui loa.
 PL 3SG ANT long time PST CESS bright give.
 (Before long, they stopped shining.)
 williams: "that had long ago lost their polish,"
@@ -951,7 +951,7 @@ shia nua shia wuloe wetha ne tupiwa to ro thola.
 (Lopia always brought soft-cloth Tupiwa along.)
 williams: "He took the Velveteen Rabbit with him,"
 
-lila ne lopia peloru muraki sola kawhera wile phoa ne lopia thoa lo shiro to ro nurima. phoe shia to nurima ne lopia theula thimu thoa phero wei ne tupiwa ta thiku nuwera to pilewa.
+lila ne lopia peloru muraki sola kawhera wile phoa ne lopia thoa lo shiro to ro nurima. phoe shia to nurima ne lopia theula thimu thoa pheroni wei ne tupiwa ta thiku nuwera to pilewa.
 PURP NAME lopia flower harvest DISJ coerce play do NAME lopia AMONG PL tree PST HAB wander. ANT 3SG PST wander NAME lopia UNIV time AMONG fern DAT NAME tupiwa one small bed PST make.
 (To pick flowers or to play at coercion, Lopia used to wander among the trees. Before wandering, Lopia always made a small bed for Tupiwa among the ferns.)
 williams: "and before he wandered off to pick flowers, or play at brigands among the trees, he always made the Rabbit a little nest somewhere among the bracken,"
@@ -981,7 +981,7 @@ shia lo whu mua whelina thei shia wuloe paloi to rashelo nela to turema tinemu t
 (For a long time, it watched ants run back and forth through the grass between its soft feet.)
 williams: "watching the ants that ran to and fro between his velvet paws in the grass,"
 
-shia tha wi kuewa limoe pai shia mue raelu phero to maeli shua tho to nila.
+shia tha wi kuewa limoe pai shia mue raelu pheroni to maeli shua tho to nila.
 3SG DECL.COMP two strange creature NEAR 3SG OUT.OF tall fern PST quiet come DECL.COMP.CLOSE PST see.
 (It saw two strange creatures come quietly out of the tall ferns nearby.)
 williams: "he saw two strange beings creep out of the tall bracken near him."
@@ -1132,12 +1132,12 @@ soft cloth NAME tupiwa NONE back leg PST hold.
 (Soft-cloth Tupiwa had no hind legs.)
 williams: "for the Velveteen Rabbit had no hind legs at all!"
 
-shia rokai phea tisu molu lue ta thena to se pilewa.
+shia rokai phea tisu molune lue ta thena to se pilewa.
 3SG back AS needle container ABL one thing PST PASS make.
 (Its back was made in one piece, like a pincushion.)
 williams: "The back of him was made all in one piece, like a pincushion."
 
-shia thoa phero to moesha meilo.
+shia thoa pheroni to moesha meilo.
 3SG AMONG fern PST still sit.
 (It sat still among the ferns.)
 williams: "He sat still in the bracken,"
@@ -1262,7 +1262,7 @@ NAME lopia TOWARD PL 3SG NEAR PL 3SG AWAY PL 3SG PST run.
 (Lopia ran right past them.)
 williams: "and the Boy ran past near them,"
 
-wi kuewa tupiwa roe kema paloi kohura nela whilo tulira keru loa lue nila to wepu.
+wi kuewa tupiwa roe kema paloi kohura nela whilo tulira kerui loa lue nila to wepu.
 two strange rabbit INS strong foot noise COORD white tail bright give ABL see PST go.
 (With a strong noise of feet and white tails shining, two strange rabbits went out of sight.)
 williams: "and with a stamp of feet and a flash of white tails the two strange rabbits disappeared."
@@ -1287,7 +1287,7 @@ RESTR PL ant PST run COORD PST return.
 (Only the ants ran to and fro.)
 williams: "only the little ants ran to and fro,"
 
-phero mua whu wi kuewa limoe thue to wepu lokue to moli roke.
+pheroni mua whu wi kuewa limoe thue to wepu lokue to moli roke.
 fern LOC REL two strange creature THROUGH PST go place PST gentle move.
 (A fern moved gently in the place through which two strange creatures had gone.)
 williams: "and the bracken swayed gently where the two strangers had passed."
@@ -1302,7 +1302,7 @@ ouch. 3SG INT.COMP PL 3SG why AS PROX PST run INT.COMP.CLOSE COORD INT.COMP PL 3
 (Ouch. Tupiwa wondered why the two rabbits had run like that and why they could not keep talking with Tupiwa.)
 williams: "\"Oh, dear!\" he thought. \"Why did they run away like that? Why couldn't they stop and talk to me?\""
 
-shia sui laeno thimu to ru moesha ruemi. shia phero to laeno somela.
+shia sui laeno thimu to ru moesha ruemi. shia pheroni to laeno somela.
 3SG DUR long time PST INTS still lie down. 3SG fern PST long observe.
 (Tupiwa lay very still for a long time. Tupiwa watched the fern for a long while.)
 williams: "For a long time he lay very still, watching the bracken,"
@@ -1327,13 +1327,13 @@ PL small white night butterfly PST fly. PL 3SG wing PST quiver.
 (Small white moths flew by, their wings quivering.)
 williams: "and the little white moths fluttered out,"
 
-ne lopia to shua. shia kau womu ne tupiwa to kolua.
+ne lopia to shua. shia kau womu ne tupiwa to kolame.
 NAME lopia PST come. 3SG ALL home NAME tupiwa PST carry.
 (Lopia came and carried Tupiwa home.)
 williams: "and the Boy came and carried him home."
 ```
 
-**Notes:** `tiripe` describes the quick involuntary motion of twitching noses and fluttering wings. The moth is `shero phiwapi`, a night butterfly, with flight and wing-quivering kept in separate clauses. The wild rabbits are `theru nela wuloe`, plump and soft, the same pair that described the cloth rabbit at the beginning. For them, however, the shape can change. `wiloru` states dizziness directly, and `tiphori` supplies the body-wide tickly feeling. The feeling is `kuewa`, strange, rather than amusing; `wheli muila thena` gives the longing its anything in the world. The stranger wrinkles the skin of his nose with `pakiro lupaki` and draws his ears back before he jumps away. His complaint concerns a scent that is not `theali`, fitting; `telua` (accurate) belongs to representations. The pincushion is `tisu molu`, a needle-holder, while `ke` marks conclusions drawn from the invisible seams. The taunts include the laugh and "A rabbit without any hind legs!" Phi reports their astonishment without teaching contempt as a virtue. Their cries reach speech through `roe kapura`, by means of a shout. `kema paloi kohura`, forceful foot-noise, carries the stamp without adding a general impact verb. Once they leave, only the ants run and the fern moves gently where they passed. The cloth rabbit is left `ru sonu`, very much alone, with the two questions Williams gives him.
+**Notes:** `tiripe` describes the quick involuntary motion of twitching noses and fluttering wings. The moth is `shero phiwapi`, a night butterfly, with flight and wing-quivering kept in separate clauses. The wild rabbits are `theru nela wuloe`, plump and soft, the same pair that described the cloth rabbit at the beginning. For them, however, the shape can change. `wiloru` states dizziness directly, and `tiphori` supplies the body-wide tickly feeling. The feeling is `kuewa`, strange, rather than amusing; `wheli muila thena` gives the longing its anything in the world. The stranger wrinkles the skin of his nose with `pakiro lupaki` and draws his ears back before he jumps away. His complaint concerns a scent that is not `theali`, fitting; `telua` (accurate) belongs to representations. The pincushion is `tisu molune`, a needle-holder, while `ke` marks conclusions drawn from the invisible seams. The taunts include the laugh and "A rabbit without any hind legs!" Phi reports their astonishment without teaching contempt as a virtue. Their cries reach speech through `roe kapura`, by means of a shout. `kema paloi kohura`, forceful foot-noise, carries the stamp without adding a general impact verb. Once they leave, only the ants run and the fern moves gently where they passed. The cloth rabbit is left `ru sonu`, very much alone, with the two questions Williams gives him.
 
 ## serao nela rohemi — Growing old and worn
 
@@ -1454,7 +1454,7 @@ shia mawha thimu to roke.
 (It never moved.)
 williams: "and he never stirred,"
 
-shia sukima to phelu. shia tha lu lo shia ne tupiwa hekawi. soli miona kau phirae lokue ne tupiwa po kolua tho to remo.
+shia sukima to phelu. shia tha lu lo shia ne tupiwa hekawi. soli miona kau phirae lokue ne tupiwa po kolame tho to remo.
 3SG fear PST hold. 3SG DECL.COMP COND PL 3SG NAME tupiwa find. SOME person ALL different place NAME tupiwa POT carry DECL.COMP.CLOSE PST think.
 (Tupiwa was afraid. It thought that if the visitors found Tupiwa, some people might carry it somewhere else.)
 williams: "for he was afraid that if they found him some one might take him away,"
@@ -1545,7 +1545,7 @@ williams: "And one day, they let him get up and dress."
 ## moriwhe remo — The seaside plan
 
 ```
-keru sileta kelua to nai.
+kerui sileta kelua to nai.
 bright sun morning PST be.
 (It was a bright, sunny morning.)
 williams: "It was a bright, sunny morning,"
@@ -1555,7 +1555,7 @@ PL window PST PFV PASS INTS open.
 (The windows had been opened wide.)
 williams: "and the windows stood wide open."
 
-lo miona kau womu lerua raelu lokue ne lopia to kolua.
+lo miona kau womu lerua raelu lokue ne lopia to kolame.
 PL person ALL home exterior tall place NAME lopia PST carry.
 (People carried Lopia out to a high place outside the house.)
 williams: "They had carried the Boy out on to the balcony,"
@@ -1676,27 +1676,27 @@ small NAME tupiwa COM PL old shape book COORD MANY waste INTO one bag PST PASS p
 (Little Tupiwa was pushed into a bag with the old picture books and a heap of rubbish.)
 williams: "And so the little Rabbit was put into a sack with the old picture-books and a lot of rubbish,"
 
-shia kau thepalu lumae noe pelori womu to se kolua.
+shia kau thepalu lumae noe pelori womu to se kolame.
 3SG ALL garden end BEHIND bird home PST PASS carry.
 (It was carried to the end of the garden behind a nest.)
 williams: "and carried out to the end of the garden behind the fowl-house."
 
-ha wei whalo thero welao lokue to nai.
+ha wei whalo therona welao lokue to nai.
 PROX DAT large fire good place PST be.
 (It was a good place for a large fire.)
 williams: "That was a fine place to make a bonfire,"
 
-whekai thepalu woru wo mehalu to nai. thelao shia thero to po ma pilewa.
+whekai thepalu woru wo mehalu to nai. thelao shia therona to po ma pilewa.
 CONTR garden keeper EXC busy PST be. CONS 3SG fire PST POT NEG make.
 (But the garden keeper was too busy to make the fire.)
 williams: "only the gardener was too busy just then to attend to it."
 
-shia lo tumeki nuora na muholi. shia lo liro thinoe na muraki.
+shia lo tumeki nuore na muholi. shia lo liro thinoe na muraki.
 3SG PL root food NEC dig. 3SG PL green seed NEC harvest.
 (The garden keeper had to dig up root vegetables and harvest green seeds.)
 williams: "He had the potatoes to dig and the green peas to gather,"
 
-whekai shia tha shia wireo kelua thorui so shua nela shia theula ha so thape tho to seru.
+whekai shia tha shia wireo kelua thorui so shua nela shia theula ha so thape tho to seruni.
 CONTR 3SG DECL.COMP 3SG future morning beginning FUT come COORD 3SG UNIV PROX FUT burn DECL.COMP.CLOSE PST commit.
 (The garden keeper, however, committed to coming early the next morning and burning all of this.)
 williams: "but next morning he promised to come quite early and burn the whole lot."
@@ -1831,7 +1831,7 @@ shia mua shelira lo maeli howai to nila.
 (It saw quiet evenings in the forest.)
 williams: "the quiet evenings in the wood"
 
-shia mua ha lo howai thoa phero to ruemi. lo tinemu nia shia paloi to rashelo.
+shia mua ha lo howai thoa pheroni to ruemi. lo tinemu nia shia paloi to rashelo.
 3SG LOC PROX PL evening AMONG fern PST lie down. PL ant ON 3SG foot PST run.
 (On these evenings, Tupiwa lay among the ferns. Ants ran over its foot.)
 williams: "when he lay in the bracken and the little ants ran over his paws;"
@@ -1897,7 +1897,7 @@ shia lo lemi liro lirowa to phelu.
 (It had slender green leaves.)
 williams: "It had slender green leaves"
 
-lo shia phea keru liro kerou to nai.
+lo shia phea kerui liro kerou to nai.
 PL 3SG AS bright green stone PST be.
 (They were like bright green stones.)
 williams: "the colour of emeralds,"
@@ -1987,7 +1987,7 @@ QUOT.COMP 1SG UNIV REL PL child PFV love toy care QUOT.COMP.CLOSE PST speak.
 ("I care for all the toys that children have loved," she said.)
 williams: "\"I take care of all the playthings that the children have loved."
 
-sha lu lo shia serao kelu nela rohemi nela lo lopia lo shia mawha thimu phelona. mia shua. mia nua mia lo shia kolua. mia lo shia shewo ka kelu sho to haolu.
+sha lu lo shia serao kelu nela rohemi nela lo lopia lo shia mawha thimu phelona. mia shua. mia nua mia lo shia kolame. mia lo shia shewo ka kelu sho to haolu.
 QUOT.COMP COND PL 3SG old become COORD wear down COORD PL child PL 3SG NONE time require. 1SG come. 1SG COM 1SG PL 3SG carry. 1SG PL 3SG true CAUS become QUOT.COMP.CLOSE PST speak.
 ("When they grow old and worn, and children no longer need them, I come. I carry them away with me. I make them real," she said.)
 williams: "When they are old and worn out and the children don't need them any more, then I come and take them away with me and turn them into Real.\""
@@ -2008,7 +2008,7 @@ QUOT.COMP now 2SG DAT UNIV person true FUT be QUOT.COMP.CLOSE PST speak.
 williams: "Now you shall be Real to every one.\""
 ```
 
-**Notes:** the Fairy steps out of the blossom where Williams puts her. Phi introduces `ne whekelu`, Whekelu, a story onym drawn from `whekelu` (magic), while `theama` makes her care for the toys a direct act rather than a title. Her garment is made from `moriwhe kerou`, stones of the sea, which is enough to suggest pearls without borrowing their name. Dewdrops and flowers complete the description. Her face is like the most beautiful flower that needs no change. The phrase carries the source's perfection as an explicit judgement in this scene rather than adding a general perfection root. Her explanation keeps two kinds of Real apart. Tupiwa was Real to Lopia because he was loved; next he will be Real to everyone. Emerald is `keru liro kerou`, bright green stone, so the gem takes its name from colour rather than adding an eighth basic hue. The golden-cup blossom grows `mua whu ... lokue`, in the place where the tear fell.
+**Notes:** the Fairy steps out of the blossom where Williams puts her. Phi introduces `ne whekelu`, Whekelu, a story onym drawn from `whekelu` (magic), while `theama` makes her care for the toys a direct act rather than a title. Her garment is made from `moriwhe kerou`, stones of the sea, which is enough to suggest pearls without borrowing their name. Dewdrops and flowers complete the description. Her face is like the most beautiful flower that needs no change. The phrase carries the source's perfection as an explicit judgement in this scene rather than adding a general perfection root. Her explanation keeps two kinds of Real apart. Tupiwa was Real to Lopia because he was loved; next he will be Real to everyone. Emerald is `kerui liro kerou`, bright green stone, so the gem takes its name from colour rather than adding an eighth basic hue. The golden-cup blossom grows `mua whu ... lokue`, in the place where the tear fell.
 
 ## shelira — Into the wood
 
@@ -2018,7 +2018,7 @@ shia mua shia pelio thiku ne tupiwa to noshi phelu. shia nua shia muo shelira to
 (She held little Tupiwa close in her arms and flew with it into the forest.)
 williams: "And she held the little Rabbit close in her arms and flew with him into the wood."
 
-lao lunei to ki rihe shero keru to nai.
+lao lunei to ki rihe shero kerui to nai.
 BECAUSE moon PST PFV rise night bright PST be.
 (The moon had risen, so the night was bright.)
 williams: "It was light now, for the moon had risen."
@@ -2028,7 +2028,7 @@ UNIV forest beautiful PST be.
 (The whole forest was beautiful.)
 williams: "All the forest was beautiful,"
 
-lo phero lirowa phea theriko shioli to keru loa.
+lo pheroni lirowa phea theriko shioli to kerui loa.
 PL fern leaf AS frost silver PST bright give.
 (The fern leaves shone like silver frost.)
 williams: "and the fronds of the bracken shone like frosted silver."
@@ -2043,7 +2043,7 @@ CONTR POST PL 3SG NAME whekelu PST see PL 3SG PST CESS dance.
 (But when they saw Whekelu, they stopped dancing.)
 williams: "but when they saw the Fairy they all stopped dancing"
 
-lo shia mua sorui to whano. lo shia shia to laeno nila.
+lo shia mua sorule to whano. lo shia shia to laeno nila.
 PL 3SG LOC circle PST stand. PL 3SG 3SG PST long see.
 (They formed a circle and stared at Tupiwa.)
 williams: "and stood round in a ring to stare at her."
@@ -2118,7 +2118,7 @@ shia hureki nela rohemi wuloe wetha to te phelu.
 (Its dirty, worn soft cloth was gone.)
 williams: "Instead of dingy velveteen"
 
-shia wuloe nela keru mureli nolika whila to phelu.
+shia wuloe nela kerui mureli nolika whila to phelu.
 3SG soft COORD bright brown animal hair PST hold.
 (It had soft, glossy brown fur.)
 williams: "he had brown fur, soft and shiny,"
@@ -2174,7 +2174,7 @@ shia pheo laeno shemu shewo tupiwa to nai. shia nua lo phirae tupiwa mua womu to
 williams: "He was a Real Rabbit at last, at home with the other rabbits."
 ```
 
-**Notes:** moonlight makes the wood shine `phea theriko shioli`, like frost-silver. The glade is `shelira pelowa`, a forest meadow, where the wild rabbits dance with their own shadows and freeze into `sorui`, a ring. The counterfactual `lu he` lets shyness hold the rabbit still until he feels `sikoru`, an itch, on his nose. The framed question in `phoe shia pha miso hina phoa pho to remo` keeps the whole instant: before he thought what he was doing. He makes a hind toe rise and scratches with it; the body discovers itself by moving. Direct evidence `hi` stays beside the held hind legs, where it belongs. The last kiss is `lumae phimela`, the end-kiss. The dingy, worn velveteen ceases, and the new body has brown fur, self-moving ears, and whiskers that touch the grass. Sideways jumping now joins the whirl Williams gave him, while `sheraki` says that he looks for the Fairy without pretending that he finds her. `miso rokai tolae phoa siora` is his joy in using the hind legs. The scene ends simply: `shewo tupiwa`, a Real rabbit at home.
+**Notes:** moonlight makes the wood shine `phea theriko shioli`, like frost-silver. The glade is `shelira pelowa`, a forest meadow, where the wild rabbits dance with their own shadows and freeze into `sorule`, a ring. The counterfactual `lu he` lets shyness hold the rabbit still until he feels `sikoru`, an itch, on his nose. The framed question in `phoe shia pha miso hina phoa pho to remo` keeps the whole instant: before he thought what he was doing. He makes a hind toe rise and scratches with it; the body discovers itself by moving. Direct evidence `hi` stays beside the held hind legs, where it belongs. The last kiss is `lumae phimela`, the end-kiss. The dingy, worn velveteen ceases, and the new body has brown fur, self-moving ears, and whiskers that touch the grass. Sideways jumping now joins the whirl Williams gave him, while `sheraki` says that he looks for the Fairy without pretending that he finds her. `miso rokai tolae phoa siora` is his joy in using the hind legs. The scene ends simply: `shewo tupiwa`, a Real rabbit at home.
 
 ## lumae — The return
 
@@ -2184,7 +2184,7 @@ autumn PST go. winter ALSO PST go.
 (Autumn passed, and winter passed too.)
 williams: "Autumn passed and Winter,"
 
-lo philo mua wirae sulae nela keru to kelu.
+lo philo mua wirae sulae nela kerui to kelu.
 PL day LOC spring warm COORD bright PST become.
 (The spring days grew warm and bright.)
 williams: "and in the Spring, when the days grew warm and sunny,"
@@ -2194,7 +2194,7 @@ NAME lopia DAT play ALL BEHIND home forest PST go.
 (Lopia went to play in the forest behind the house.)
 williams: "the Boy went out to play in the wood behind the house."
 
-whau ne lopia to si wile wi tupiwa mue phero to maeli shua.
+whau ne lopia to si wile wi tupiwa mue pheroni to maeli shua.
 SIMUL NAME lopia PST IPFV play two rabbit OUT.OF fern PST quiet come.
 (While Lopia was playing, two rabbits came quietly out of the fern.)
 williams: "And while he was playing, two rabbits crept out from the bracken"
@@ -2224,7 +2224,7 @@ PL spot now ALSO THROUGH hair PST PASS see.
 (Even now, the spots showed through its fur.)
 williams: "and the spots still showed through."
 
-ta sano thena roa shia thiku wuloe nophae nela shia sorui nuko mirae to nai.
+ta sano thena roa shia thiku wuloe nophae nela shia sorule nuko mirae to nai.
 one know thing AROUND 3SG small soft nose COORD 3SG circle black eye PST be.
 (Something familiar was around the other rabbit's little soft nose and round black eyes.)
 williams: "And about his little soft nose and his round black eyes there was something familiar,"
@@ -2245,7 +2245,7 @@ PURP NAME tupiwa REL LOC ORD one moment NAME tupiwa true become PST PFV help NAM
 williams: "come back to look at the child who had first helped him to be Real."
 ```
 
-**Notes:** the coda returns to `lo kuewa piloe`, the strange spots still visible through the wild fur. `sorui nuko mirae` gives the round black eyes their place among the signs Lopia almost knows. His thought is direct, and the startled `nea` gives him his "Why." The narrator's reply states an identity the child never learns: this rabbit and Tupiwa are the same. Autumn, winter, and spring pass before Tupiwa comes back. Williams grants the child only a share in the change, and Phi keeps that gentler cause: `ne tupiwa shewo kelu to naphe`, Lopia helped Tupiwa become Real.
+**Notes:** the coda returns to `lo kuewa piloe`, the strange spots still visible through the wild fur. `sorule nuko mirae` gives the round black eyes their place among the signs Lopia almost knows. His thought is direct, and the startled `nea` gives him his "Why." The narrator's reply states an identity the child never learns: this rabbit and Tupiwa are the same. Autumn, winter, and spring pass before Tupiwa comes back. Williams grants the child only a share in the change, and Phi keeps that gentler cause: `ne tupiwa shewo kelu to naphe`, Lopia helped Tupiwa become Real.
 
 ---
 
@@ -2253,41 +2253,41 @@ williams: "come back to look at the child who had first helped him to be Real."
 
 
 ```
-ne tupiwa mua ta shemu wuloe wetha tupiwa to nai. shia mua thorui ru mioru to nai. shia theru nela wuloe to nai. tupiwa theru nela wuloe na nai. shia nolika whila lo mureli piloe nela lo whilo piloe to phelu. shia menoa whila shewo sima to nai. shia lo shonui roe horathe welisha wetha to se tawemi. shila holia kelua to nai. shia mua ne lopia paloi wethalu thorui to se peki. ta shila liro loremi thei shia wi paloi to nai. shia ru mioru to nai. we lo phirae thena mua wethalu to nai. lo kerou lureko nela lo thero welisha lureko to nai. ta nurako keli wilemo to nai. lo mureli kaelo kerou lureko nela ta keli misuki to nai. whekai ne tupiwa mo ko welao to nai. ne lopia sui laeno mosha shia to lothea. lo thaluni kau nuola to shua. lemi pelua whalo kohura to nai. lo loami to se phae. lo miona theula newu loami to rashowe nila. wuloe wetha ne tupiwa to se sahu.
+ne tupiwa mua ta shemu wuloe wetha tupiwa to nai. shia mua thorui ru mioru to nai. shia theru nela wuloe to nai. tupiwa theru nela wuloe na nai. shia nolika whila lo mureli piloe nela lo whilo piloe to phelu. shia menoa whila shewo sima to nai. shia lo shonui roe horathe welisha wetha to se tawemi. shila holia kelua to nai. shia mua ne lopia paloi wethalu thorui to se peki. ta shila liro loremi thei shia wi paloi to nai. shia ru mioru to nai. we lo phirae thena mua wethalu to nai. lo kerou lureko nela lo therona welisha lureko to nai. ta nurako keli wilemo to nai. lo mureli kaelo kerou lureko nela ta keli misuki to nai. whekai ne tupiwa mo ko welao to nai. ne lopia sui laeno mosha shia to lothea. lo thaluni kau nuola to shua. lemi pelua whalo kohura to nai. lo loami to se phae. lo miona theula newu loami to rashowe nila. wuloe wetha ne tupiwa to se sahu.
 
-shia sui laeno thimu mua wilemo molu sola nia lopia tholu tomae to liona. mawha miona sheloi shemu shia to remo. shia woeli nilua to nai. shia li wuloe wetha to nai. thelao soli whu mo thena wisola phelona wilemo shia to thiku nila. lo keli wilemo ru thoru to nai. lo shia theula phirae wilemo to thiku nila. lo shia sheloi newu remo to phelu. lo shia phea lo shewo wilemo to ro phoa. wilemo luphonu sui wi meluna to ki liona. pai theula shia kolai to ki lepa. shia lue lo shia ha keno to howela. shia theula thimu roe theko haluma shia suro nela phora to therua thelima. lao shia tha lo shewo tupiwa to liona tho to ma sano ne tupiwa tha shia wheli thena reteru nai tho to po ma sherewa. shia tha theula tupiwa phea ne tupiwa roe wolea muhena se pilewa tho to remo. shia tha wolea muhena nosa serao thena nai tho to shelomu. miona mawha thimu thoa lo newu remo miona wolea muhena na ma haolu. we ne timothi whu lo kiparu phelu wolea whalo waeshi misheko to nai. lo sowelu miona shia to pilewa. lo shia sholei wemari to nai. lo shia roe puro to phoa. thelao shia mo whalo remo to na phelu. whekai shia thoru to kelu. shia phea punoa kowanu punoki wemari to ro phoa. ne tupiwa tha lo phirae wilemo ne tupiwa li thiku sone tho to phaelo. shia thoa lo shia li ta wilemo to nai. li ne kalora wei shia phena to nai.
+shia sui laeno thimu mua wilemo molune sola nia lopia tholu tomae to liona. mawha miona sheloi shemu shia to remo. shia woeli nilua to nai. shia li wuloe wetha to nai. thelao soli whu mo thena wisola phelona wilemo shia to thiku nila. lo keli wilemo ru thoruna to nai. lo shia theula phirae wilemo to thiku nila. lo shia sheloi newu remo to phelu. lo shia phea lo shewo wilemo to ro phoa. wilemo luphonu sui wi meluna to ki liona. pai theula shia kolai to ki lepa. shia lue lo shia ha keno to howela. shia theula thimu roe theko haluma shia suro nela phora to therua thelima. lao shia tha lo shewo tupiwa to liona tho to ma sano ne tupiwa tha shia wheli thena reteru nai tho to po ma sherewa. shia tha theula tupiwa phea ne tupiwa roe wolea muhena se pilewa tho to remo. shia tha wolea muhena nosa serao thena nai tho to shelomu. miona mawha thimu thoa lo newu remo miona wolea muhena na ma haolu. we ne timothi whu lo kiparu phelu wolea whalo waeshi misheko to nai. lo sowelu miona shia to pilewa. lo shia sholei wemari to nai. lo shia roe puro to phoa. thelao shia mo whalo remo to na phelu. whekai shia thoruna to kelu. shia phea punoa kowanu punoki wemari to ro phoa. ne tupiwa tha lo phirae wilemo ne tupiwa li thiku sone tho to phaelo. shia thoa lo shia li ta wilemo to nai. li ne kalora wei shia phena to nai.
 
-ne kalora sheo theula phirae wilemo mua lopia tholu mo laeno to ki liona. shia ru serao to nai. shia mureli nolika whila mua soli lokue to ki wepu. lo pina phou whila to se nila. pai theula shia tulira whila wei nolue kerou tiwa to ki se natu. shia phue to nai. shia tha sheloi keli wilemo shua tho to ki nila. lo shia to thoru haolu. lo shia to thoru thalo. lo shia lo keli korua pheo soli thimu to pukate. lo shia to lumeo. thelao shia tha lo shia li wilemo nai tho to sano. lo shia mawha thimu phirae thena so kelu. lopia tholu whekelu ru kuewa nela ru waora nai. li lo whu serao nela phue nela seroli nai wilemo phea ne kalora lopia tholu whekelu shelomu.
+ne kalora sheo theula phirae wilemo mua lopia tholu mo laeno to ki liona. shia ru serao to nai. shia mureli nolika whila mua soli lokue to ki wepu. lo pina phou whila to se nila. pai theula shia tulira whila wei nolue kerou tiwa to ki se natu. shia phue to nai. shia tha sheloi keli wilemo shua tho to ki nila. lo shia to thoruna haolu. lo shia to thoruna thalo. lo shia lo keli korua pheo soli thimu to pukate. lo shia to lumeo. thelao shia tha lo shia li wilemo nai tho to sano. lo shia mawha thimu phirae thena so kelu. lopia tholu whekelu ru kuewa nela ru waora nai. li lo whu serao nela phue nela seroli nai wilemo phea ne kalora lopia tholu whekelu shelomu.
 
 phoe lila ne woru tholu hiso ka kelu ne woru to shua ne tupiwa ta philo sio ne kalora pai moeli to ruemi. ne tupiwa sha hina shewo nai sho to thilou. ne tupiwa sha wa lo whu kohura pilewa thena mua thia nai. wa ta keli manuwe mue thia weloni whano sho to thilou. ne kalora sha shewo lue pilewa ma shua sho to haolu. sha ha whu wei thia nai thena nai sho to haolu. sha lu lopia sui ru laeno thimu thia lothea nela lopia thia lothea li wile porua ma phelu nela lopia thia ru lothea. thia shewo kelu sho to haolu. ne tupiwa sha wa shia kipona thola sho to thilou. ne kalora sha soli shemu sho to haolu. shia theula thimu wero to nai. sha lu thia shewo nai. thia kipona kelomi sho to haolu. shia sha wa thia mua ta shemu shewo kelu phea keli rato sola thia roe lo thiku helui shewo kelu sho to thilou. ne kalora sha ha mua ta shemu ma nai sho to haolu. sha thia shewo kelu. ha laeno thimu phelona sho to haolu. sha thelao lo welua miona sola lo whu tiso shuna phelu miona sola lo whu se na thesa phelu miona phina shemu shewo kelu sho to haolu. sha phoe thia shewo kelu sheloi shemu pai theula thia whila lue lothea ki wepu sho to haolu. sha thia mirae lepa. thia lo kiparu ralu kelu. thia ru rohemi sho to haolu. sha whekai thia ha lo thena ma sone sho to haolu. sha lu thia shewo kelu. li whu ma shelomu miona thia ma mioru nila sho to haolu. ne tupiwa sha thia shewo ho nai sho to haolu. lao shia tha ne kalora korua phaeli po nai tho to remo shia tha shia ha to ki ma haolu tho to pula. whekai ne kalora li to seniku.
 
 shia sha ne lopia phao lomea mia shewo ka kelu sho to haolu. sha ha phoe sheloi torua to nai sho to haolu. sha lu thia ta shemu shewo kelu. thia mawha thimu shewo te po nai sho to haolu. sha ha theula thimu manolu sho to haolu. ne tupiwa to laeno whunei. shia tha pheo laeno thimu ha shewo whekelu wei shia so nai tho to remo. shia tha shia shewo kelu tho to wilao. shia tha shia shewo phaelo sano tho to wilao. shia tha shia rohemi nela shia lo mirae lepa nela shia menoa whila lepa tho to remo. ha remo nuhe to thola. shia tha shia whuo lo whu wei shia thuleni ma thola thena shewo po kelu tho to pula.
 
-ta miona to nai. shia ne woru to nai. shia lopia tholu karami to phelu. shia soli shemu lo whu ruemi wilemo to ma theonu. shia soli shemu whuo remotha phea whalo howeli to wepu. shia muo lo molu lo wilemo to reshi pesa. shia sha mia tholu hiso ka kelu sho ro haolu. theula wilemo ha to ma kaeli nela korua thero to phaelo. lo ko keluo wilemo mo whalo korua thero to phaelo. ne tupiwa li ha thiku korua thero to phaelo. lu shia kau wheli lokue to se wapho. shia wuloe to lepa. ne lopia ta howai kau nuwera to wepu. shia whu nua shia ro nulae mueta lohau to po ma hekawi. ne woru sheli to nai. mueta lohau sheraki mua nulae shemu wo tupeka to nai. thelao shia li roa shia to nila. shia tha wilemo molu ponu ki se phae tho to nila. shia phea howeli to shua. shia sha no thia ha serao ne tupiwa pilu. shia nua thia po nulae. ha henoi nai sho to haolu. shia roe ta shonui mue molu ne tupiwa to kema natu. shia muo ne lopia pelio ne tupiwa to thinu.
+ta miona to nai. shia ne woru to nai. shia lopia tholu karami to phelu. shia soli shemu lo whu ruemi wilemo to ma theonu. shia soli shemu whuo remotha phea whalo howeli to wepu. shia muo lo molune lo wilemo to reshi pesa. shia sha mia tholu hiso ka kelu sho ro haolu. theula wilemo ha to ma kaeli nela korua therona to phaelo. lo ko keluo wilemo mo whalo korua therona to phaelo. ne tupiwa li ha thiku korua therona to phaelo. lu shia kau wheli lokue to se wapho. shia wuloe to lepa. ne lopia ta howai kau nuwera to wepu. shia whu nua shia ro nulae mueta lohau to po ma hekawi. ne woru sheli to nai. mueta lohau sheraki mua nulae shemu wo tupeka to nai. thelao shia li roa shia to nila. shia tha wilemo molune ponu ki se phae tho to nila. shia phea howeli to shua. shia sha no thia ha serao ne tupiwa pilu. shia nua thia po nulae. ha henoi nai sho to haolu. shia roe ta shonui mue molune ne tupiwa to kema natu. shia muo ne lopia pelio ne tupiwa to thinu.
 
 wuloe wetha ne tupiwa mua ha shero mua ne lopia nuwera to nulae. pheo ha shero wepu shia sui sheloi shero mua ne lopia nuwera to ro nulae. ha mua thorui wei shia phina thuleni to thola. ne lopia shia to ru kema lomare. ne lopia soli shemu nia shia to rato. ne lopia soli shemu phou komalu shia to nulo pesa. ne tupiwa to po ma ru whunei. shia we mua lopia tholu lo laeno lunei shemu to wilao. theula womu mua ha lo shemu maeli to nai. shia we nua ne kalora thorelu to wilao. whekai shia pheo teku shemu ha to pa kaeli. ne lopia wei shia to ro haolu. ne lopia phou wethamo wei shia lo welao nowhu to pilewa. ne lopia sha ha lo phea whu lo shewo tupiwa mua liona nowhu nai sho to haolu. lo shia roe whishela lo ru welao wile to nuawe wile. ne woru kau shia nuola to ki wepu. shero luma nia moeli phelasi to si thape. lu ne lopia to pa nulae. ne tupiwa phou shia thiku sulae kathoru to ro numea. ne tupiwa to ro whemura. ne lopia manuwe sui theula shero shia to noshi phelu. thimu to wepu. thiku ne tupiwa ru loshi to nai. thelao shia mawha thimu tha shia mioru whila to si ru rohemi tho to nila. shia tulira pina to si phae. ne lopia ne tupiwa nophae to phimela. theula horathe welisha lue ne tupiwa nophae to ki se rohi.
 
-wirae to shua. lo laeno philo wei lo shia mua thepalu to nai. lu ne lopia kau wheli lokue to wepu. ne tupiwa we to wepu. shia mua manuwe rolutha to wepu. lo shia nia whelina to nuawe nuola. ne lopia phou lo mirulo loremi wei shia lo mioru thiku whekelu womu to lorima. lo mirulo loremi noe peloru shuna to whano. ne lopia ta shemu kau hasumi nurome to se ka pakiro wepu. ne tupiwa tei pheo norawhi laeno shemu nia whelina to manolu. ne woru roe philu to na shua. shia ne tupiwa to sheraki. lu ne tupiwa ra to ma nai. ne lopia to po ma nulae. shia lue suilo ru wirua to nai. muphia nia theula shia weloni to nai. ne tupiwa muo lo nowhu to ki tupi. ne lopia mua peloru muila wei shia lo nowhu to ki pilewa. ne woru roe thiku korua thero nela mulu haoni to haolu. ne woru roe ne woru theko wethalu shuna ne tupiwa to hewe.
+wirae to shua. lo laeno philo wei lo shia mua thepalu to nai. lu ne lopia kau wheli lokue to wepu. ne tupiwa we to wepu. shia mua manuwe rolutha to wepu. lo shia nia whelina to nuawe nuola. ne lopia phou lo mirulo loremi wei shia lo mioru thiku whekelu womu to lorima. lo mirulo loremi noe peloru shuna to whano. ne lopia ta shemu kau hasumi nurome to se ka pakiro wepu. ne tupiwa tei pheo norawhi laeno shemu nia whelina to manolu. ne woru roe philu to na shua. shia ne tupiwa to sheraki. lu ne tupiwa ra to ma nai. ne lopia to po ma nulae. shia lue suilo ru wirua to nai. muphia nia theula shia weloni to nai. ne tupiwa muo lo nowhu to ki tupi. ne lopia mua peloru muila wei shia lo nowhu to ki pilewa. ne woru roe thiku korua therona nela mulu haoni to haolu. ne woru roe ne woru theko wethalu shuna ne tupiwa to hewe.
 
-shia sha thia thia serao ne tupiwa na phelu sho to haolu. sha wao. theula ha wipha phoa wei ta wilemo nai sho to haolu. ne lopia mua nuwera to meilo. ne lopia wea ne tupiwa roe ne lopia lo manuwe to soweri. shia sha no wei mia mia ne tupiwa loa sho to haolu. sha thia ha na ma haolu sho to haolu. sha shia wilemo ma nai. shia shewo nai sho to haolu. thiku ne tupiwa ha to hea. shia ru loshi to kelu. shia pheo laeno shemu tha ne kalora haolu shewo nai tho to sano. lopia tholu whekelu wei shia to ki nai. shia wilemo to te nai. shia shewo to nai. ko ne lopia ha to ki haolu. shia ha shero ru siora to nai. thelao nulae wei shia to sheru shua. ru whalo lothea mua shia thiku wolea muhena korua to roke. shia korua pai pukate to nai. shia mirae palowe kerou to nai. lo shia phoe laeno thimu to te keru loa. nulo sano nela mioru nila muo ha lo mirae to shua. thelao we ne woru wireo kelua ha to nila. shia ne tupiwa to pilu. shia sha wao. ha serao ne tupiwa whu sano menoa phelu sho to haolu.
+shia sha thia thia serao ne tupiwa na phelu sho to haolu. sha wao. theula ha wipha phoa wei ta wilemo nai sho to haolu. ne lopia mua nuwera to meilo. ne lopia wea ne tupiwa roe ne lopia lo manuwe to soweri. shia sha no wei mia mia ne tupiwa loa sho to haolu. sha thia ha na ma haolu sho to haolu. sha shia wilemo ma nai. shia shewo nai sho to haolu. thiku ne tupiwa ha to hea. shia ru loshi to kelu. shia pheo laeno shemu tha ne kalora haolu shewo nai tho to sano. lopia tholu whekelu wei shia to ki nai. shia wilemo to te nai. shia shewo to nai. ko ne lopia ha to ki haolu. shia ha shero ru siora to nai. thelao nulae wei shia to sheramu shua. ru whalo lothea mua shia thiku wolea muhena korua to roke. shia korua pai pukate to nai. shia mirae palowe kerou to nai. lo shia phoe laeno thimu to te kerui loa. nulo sano nela mioru nila muo ha lo mirae to shua. thelao we ne woru wireo kelua ha to nila. shia ne tupiwa to pilu. shia sha wao. ha serao ne tupiwa whu sano menoa phelu sho to haolu.
 
-ha keloi ru waora to nai. ta shelira pai whu lo shia mua liona womu to nai. ne lopia mua keloi thorui lo laeno howai kau shelira wepu to ro kaeli. pheo shia hasumi nurome to nuola shia to ro wile. shia nua shia wuloe wetha ne tupiwa to ro thola. lila ne lopia peloru muraki sola kawhera wile phoa ne lopia thoa lo shiro to ro nurima. phoe shia to nurima ne lopia theula thimu thoa phero wei ne tupiwa ta thiku nuwera to pilewa. ne tupiwa mua ha nuwera sulae nela nuloe to nai. shia korua phena to nai. shia tha ne tupiwa nuloe nai tho to kaeli. ne tupiwa ta howai sonu to ruemi. shia lo whu mua whelina thei shia wuloe paloi to rashelo nela to turema tinemu to laeno nila. shia tha wi kuewa limoe pai shia mue raelu phero to maeli shua tho to nila.
+ha keloi ru waora to nai. ta shelira pai whu lo shia mua liona womu to nai. ne lopia mua keloi thorui lo laeno howai kau shelira wepu to ro kaeli. pheo shia hasumi nurome to nuola shia to ro wile. shia nua shia wuloe wetha ne tupiwa to ro thola. lila ne lopia peloru muraki sola kawhera wile phoa ne lopia thoa lo shiro to ro nurima. phoe shia to nurima ne lopia theula thimu thoa pheroni wei ne tupiwa ta thiku nuwera to pilewa. ne tupiwa mua ha nuwera sulae nela nuloe to nai. shia korua phena to nai. shia tha ne tupiwa nuloe nai tho to kaeli. ne tupiwa ta howai sonu to ruemi. shia lo whu mua whelina thei shia wuloe paloi to rashelo nela to turema tinemu to laeno nila. shia tha wi kuewa limoe pai shia mue raelu pheroni to maeli shua tho to nila.
 
-lo shia phea ne tupiwa tupiwa to nai. whekai lo shia sheloi nolika whila to phelu. lo shia ru newu to nai. lo shia to se ke ru welao pilewa. lo shia pina mawha thimu to se nila. lu lo shia to roke. lo shia kire to kuewa helui. mua ta shemu lo shia laeno nela lemi to nai. mua wireo shemu lo shia theru nela wuloe to nai. whekai ne tupiwa theula thimu mua ta kire to manolu. lo shia paloi nia muila to wuloe thalo. lo shia kau ne tupiwa to maeli shua. lo shia nophae to si tiripe. lila ne tupiwa pha keli mue kua whano pho nila ne tupiwa to ru somela. shia tha lo whu tupi miona sheloi shemu whu lo shia ka rato thena phelu tho to sano. whekai shia ha to po ma nila. lo shia ru phirae newu tupiwa to ke nai. lo shia ne tupiwa to laeno nila. thiku ne tupiwa lo shia we to laeno nila. lo shia nophae sui theula ha shemu to tiripe. ta whu thoa lo shia nai tupiwa sha thia misa ma whano nela nua lo mia ma wile sho to thilou. ne tupiwa sha mia ma rinu sho to haolu. lao shia mawha keli to phelu shia tha shia ha solae tho to ma rinu. nolika whila tupiwa sha wao. ha kethua ma nai sho to haolu. shia kau shuna ta whalo tupi to tupi. shia nia shia rokai tolae to whano. shia sha mia tha thia ha po tupi tho ma nohero sho to haolu. thiku ne tupiwa sha mia ha po tupi. mia sheo theula thena mo raelu po tupi sho to haolu. shia haolu tha lu ne lopia shia to wapho. shia sheo theula thena mo raelu po tupi tho to reo. whekai shia tha shia ha haolu tho to ma rinu. nolika whila tupiwa sha wa thia nia thia rokai tolae po tupi sho to thilou. ha thilou sukima to thola. wuloe wetha ne tupiwa mawha rokai tolae to phelu. shia rokai phea tisu molu lue ta thena to se pilewa. shia thoa phero to moesha meilo. shia tha lo phirae tupiwa so ma nila tho to soliru. shia nu wi shemu sha mia ma rinu sho to haolu. whekai waeshi tupiwa ru nulo nila. ha shia shia nolue laeno to ka kelu. shia to nila. shia sha shia mawha rokai tolae phelu sho roe kapura to haolu. sha wao. tupiwa whuo rokai tolae nai sho to haolu. shia to pa hola. thiku ne tupiwa sha mia phelu. mia rokai tolae phelu. mia nia lo shia meilo sho roe kapura to haolu. waeshi tupiwa sha no lo shia laeno ka kelu. no phea ha mia lo shia ka nila sho to haolu. shia roa shia to pa rato. shia to pa rotiku. thiku ne tupiwa ru wiloru to phaelo. shia sha mia rotiku ma kaeli. mia moesha meilo mo rinu sho to haolu. whekai shia sui theula ha shemu tha shia rotiku tho to wilao. ta kuewa newu tiphori thue shia to rashelo. shia tha lila shia phea ha lo tupiwa po tupi shia wheli muila thena so loa tho to phaelo. kuewa tupiwa to te rotiku. shia ru noshi to shua. shia laeno menoa whila wuloe wetha ne tupiwa shonui to moli palo. shia shia nophae hisae to pakiro lupaki. shia noe shia shonui to ka wepu. shia phei ne tupiwa to tupi. shia sha shia whinu theali ma nai. shia tupiwa ma nai. shia shewo ma nai sho roe kapura to haolu. thiku ne tupiwa sha mia shewo nai. mia shewo nai. ne lopia ha to haolu sho to haolu. shia pai nuhewa thorui to nai. mua ha shemu paloi shonuwa to nai. ne lopia wea lo shia pai lo shia phei lo shia to rashelo. wi kuewa tupiwa roe kema paloi kohura nela whilo tulira keru loa lue nila to wepu. thiku ne tupiwa sha no turema. no nua mia wile sho roe kapura to haolu. sha pi no turema. mia tha mia shewo nai tho sano sho to haolu. whekai mawha lonae to nai. li lo tinemu to rashelo nela to turema. phero mua whu wi kuewa limoe thue to wepu lokue to moli roke. wuloe wetha ne tupiwa ru sonu to nai. sai. shia pha lo shia misa phea ha to rashelo pho nela pha lo shia misa nua ne tupiwa thorelu to po ma manolu pho to remo. shia sui laeno thimu to ru moesha ruemi. shia phero to laeno somela. shia tha lo shia so turema tho to soliru. whekai lo shia mawha thimu to turema. sileta pheo soli shemu mo mulu to lepa. lo thiku whilo shero phiwapi to wapi. lo shia wapile to tiripe. ne lopia to shua. shia kau womu ne tupiwa to kolua.
+lo shia phea ne tupiwa tupiwa to nai. whekai lo shia sheloi nolika whila to phelu. lo shia ru newu to nai. lo shia to se ke ru welao pilewa. lo shia pina mawha thimu to se nila. lu lo shia to roke. lo shia kire to kuewa helui. mua ta shemu lo shia laeno nela lemi to nai. mua wireo shemu lo shia theru nela wuloe to nai. whekai ne tupiwa theula thimu mua ta kire to manolu. lo shia paloi nia muila to wuloe thalo. lo shia kau ne tupiwa to maeli shua. lo shia nophae to si tiripe. lila ne tupiwa pha keli mue kua whano pho nila ne tupiwa to ru somela. shia tha lo whu tupi miona sheloi shemu whu lo shia ka rato thena phelu tho to sano. whekai shia ha to po ma nila. lo shia ru phirae newu tupiwa to ke nai. lo shia ne tupiwa to laeno nila. thiku ne tupiwa lo shia we to laeno nila. lo shia nophae sui theula ha shemu to tiripe. ta whu thoa lo shia nai tupiwa sha thia misa ma whano nela nua lo mia ma wile sho to thilou. ne tupiwa sha mia ma rinu sho to haolu. lao shia mawha keli to phelu shia tha shia ha solae tho to ma rinu. nolika whila tupiwa sha wao. ha kethua ma nai sho to haolu. shia kau shuna ta whalo tupi to tupi. shia nia shia rokai tolae to whano. shia sha mia tha thia ha po tupi tho ma nohero sho to haolu. thiku ne tupiwa sha mia ha po tupi. mia sheo theula thena mo raelu po tupi sho to haolu. shia haolu tha lu ne lopia shia to wapho. shia sheo theula thena mo raelu po tupi tho to reo. whekai shia tha shia ha haolu tho to ma rinu. nolika whila tupiwa sha wa thia nia thia rokai tolae po tupi sho to thilou. ha thilou sukima to thola. wuloe wetha ne tupiwa mawha rokai tolae to phelu. shia rokai phea tisu molune lue ta thena to se pilewa. shia thoa pheroni to moesha meilo. shia tha lo phirae tupiwa so ma nila tho to soliru. shia nu wi shemu sha mia ma rinu sho to haolu. whekai waeshi tupiwa ru nulo nila. ha shia shia nolue laeno to ka kelu. shia to nila. shia sha shia mawha rokai tolae phelu sho roe kapura to haolu. sha wao. tupiwa whuo rokai tolae nai sho to haolu. shia to pa hola. thiku ne tupiwa sha mia phelu. mia rokai tolae phelu. mia nia lo shia meilo sho roe kapura to haolu. waeshi tupiwa sha no lo shia laeno ka kelu. no phea ha mia lo shia ka nila sho to haolu. shia roa shia to pa rato. shia to pa rotiku. thiku ne tupiwa ru wiloru to phaelo. shia sha mia rotiku ma kaeli. mia moesha meilo mo rinu sho to haolu. whekai shia sui theula ha shemu tha shia rotiku tho to wilao. ta kuewa newu tiphori thue shia to rashelo. shia tha lila shia phea ha lo tupiwa po tupi shia wheli muila thena so loa tho to phaelo. kuewa tupiwa to te rotiku. shia ru noshi to shua. shia laeno menoa whila wuloe wetha ne tupiwa shonui to moli palo. shia shia nophae hisae to pakiro lupaki. shia noe shia shonui to ka wepu. shia phei ne tupiwa to tupi. shia sha shia whinu theali ma nai. shia tupiwa ma nai. shia shewo ma nai sho roe kapura to haolu. thiku ne tupiwa sha mia shewo nai. mia shewo nai. ne lopia ha to haolu sho to haolu. shia pai nuhewa thorui to nai. mua ha shemu paloi shonuwa to nai. ne lopia wea lo shia pai lo shia phei lo shia to rashelo. wi kuewa tupiwa roe kema paloi kohura nela whilo tulira kerui loa lue nila to wepu. thiku ne tupiwa sha no turema. no nua mia wile sho roe kapura to haolu. sha pi no turema. mia tha mia shewo nai tho sano sho to haolu. whekai mawha lonae to nai. li lo tinemu to rashelo nela to turema. pheroni mua whu wi kuewa limoe thue to wepu lokue to moli roke. wuloe wetha ne tupiwa ru sonu to nai. sai. shia pha lo shia misa phea ha to rashelo pho nela pha lo shia misa nua ne tupiwa thorelu to po ma manolu pho to remo. shia sui laeno thimu to ru moesha ruemi. shia pheroni to laeno somela. shia tha lo shia so turema tho to soliru. whekai lo shia mawha thimu to turema. sileta pheo soli shemu mo mulu to lepa. lo thiku whilo shero phiwapi to wapi. lo shia wapile to tiripe. ne lopia to shua. shia kau womu ne tupiwa to kolame.
 
 lo phaeno to wepu. thiku ne tupiwa ru serao to kelu. shia to ru rohemi. whekai ne lopia shia senao kema to lothea. shia shia to ru kema lothea. thelao theula ne tupiwa menoa whila lue lothea to wepu. horathe welisha wetha mua shia lo shonui kerou welisha to kelu. shia lo mureli piloe welisha to si huwa kelu. we shia kire to pa wepu. shia nosa phea tupiwa to se po ma ru nila. shia li wei ne lopia tupiwa to nai. ne tupiwa wei shia theula thimu mioru to nai. thiku ne tupiwa li ha to sone. lao lopia tholu whekelu shia shewo to ki ka kelu ne tupiwa pha phirae miona shia thela to nila pho to ma sone. lu thia shewo nai. thia rohemi ma sone.
 
-ne lopia mua ta philo mokela to kelu. shia menoa ru rulo to kelu. shia sui nulae to haolu. shia thiku weloni ru sukaro to nai. lu ne lopia ne tupiwa noshi to phelu. ne lopia weloni ne tupiwa to thape. lo kuewa miona mua lopia tholu to shua. lo shia to wepu. ta luma sui theula shero to thape. thiku wuloe wetha ne tupiwa sui theula ha thimu to ruemi. shia phou wethamo lue nila to se kupe. shia mawha thimu to roke. shia sukima to phelu. shia tha lu lo shia ne tupiwa hekawi. soli miona kau phirae lokue ne tupiwa po kolua tho to remo. shia tha ne lopia ne tupiwa phelona tho to sano. ha laeno nela shorui thimu to nai. ne lopia wo mokela to nai. thelao shia to po ma wile. thiku ne tupiwa sui theula philo moshaki to nai. shia mawha thena to po phoa. whekai shia to hurao numea. shia whu ne lopia mua towe so kelu shemu to soliru. lo shia mua ha shemu thoa lo peloru nela lo phiwapi mua thepalu so wepu. lo shia phea luera mua mirulo loremi lokue lo ru welao wile so wile. shia sheloi loshi thena to winora. whau ne lopia to si la nulae ne tupiwa kau komalu to maeli shua. shia muo ne lopia shonui ha lo thena to whishela. rulo suloru pheo soli shemu thiku to pa kelu. ne lopia towe to pa kelu. shia mua nuwera to po meilo. shia lo kire shelu to po nila. thiku ne tupiwa sio shia to numea. lila ne lopia whano mua ta philo ne lopia ralu to se ka kelu. shia miso wethalu to wenuha.
+ne lopia mua ta philo mokela to kelu. shia menoa ru rulo to kelu. shia sui nulae to haolu. shia thiku weloni ru sukaro to nai. lu ne lopia ne tupiwa noshi to phelu. ne lopia weloni ne tupiwa to thape. lo kuewa miona mua lopia tholu to shua. lo shia to wepu. ta luma sui theula shero to thape. thiku wuloe wetha ne tupiwa sui theula ha thimu to ruemi. shia phou wethamo lue nila to se kupe. shia mawha thimu to roke. shia sukima to phelu. shia tha lu lo shia ne tupiwa hekawi. soli miona kau phirae lokue ne tupiwa po kolame tho to remo. shia tha ne lopia ne tupiwa phelona tho to sano. ha laeno nela shorui thimu to nai. ne lopia wo mokela to nai. thelao shia to po ma wile. thiku ne tupiwa sui theula philo moshaki to nai. shia mawha thena to po phoa. whekai shia to hurao numea. shia whu ne lopia mua towe so kelu shemu to soliru. lo shia mua ha shemu thoa lo peloru nela lo phiwapi mua thepalu so wepu. lo shia phea luera mua mirulo loremi lokue lo ru welao wile so wile. shia sheloi loshi thena to winora. whau ne lopia to si la nulae ne tupiwa kau komalu to maeli shua. shia muo ne lopia shonui ha lo thena to whishela. rulo suloru pheo soli shemu thiku to pa kelu. ne lopia towe to pa kelu. shia mua nuwera to po meilo. shia lo kire shelu to po nila. thiku ne tupiwa sio shia to numea. lila ne lopia whano mua ta philo ne lopia ralu to se ka kelu. shia miso wethalu to wenuha.
 
-keru sileta kelua to nai. lo wira to ki se ru phae. lo miona kau womu lerua raelu lokue ne lopia to kolua. shia roe sulae wethalu to se lomare. thiku ne tupiwa thoa lo wethamo lupaki to ruemi. shia to si remo. ne lopia wireo philo kau moriwhe kerime so wepu. theula thena to ki se thilonu. li whu theala miona to haolu nosa se na phoa. lo miona theula ha to shareo. thiku ne tupiwa phou wethamo to ruemi. li shia koma mue wetha to whano. shia to sheluo. tholu lue rulo suloru hisophi hiso se ka na kelu. theula whu ne lopia mua nuwera nua to wile shelu nela wilemo se na thape. thiku ne tupiwa tha hoi. lo mia wireo philo kau moriwhe kerime so wepu tho to remo. ne lopia sheloi shemu moriwhe kerime to haolu. ne tupiwa tha ne tupiwa lo whu shua whalo morilu nila tho to wilao. shia we lo ru thiku moriwhe limoe nela lo kirua womu nila to wilao. ne woru mua ha shemu shia to nila. shia sha ne lopia serao ne tupiwa thela nai sho to thilou. whu theala miona sha ha hina nai sho to thilou. sha ha sheloi rulo suloru hisophi phelu sho to haolu. sha no ha nosa thape sho to haolu. sha hina. tawimo haolu. no wei shia ta newu tupiwa loa sho to haolu. sha shia ha mawha thimu na ma phelu sho to haolu.
+kerui sileta kelua to nai. lo wira to ki se ru phae. lo miona kau womu lerua raelu lokue ne lopia to kolame. shia roe sulae wethalu to se lomare. thiku ne tupiwa thoa lo wethamo lupaki to ruemi. shia to si remo. ne lopia wireo philo kau moriwhe kerime so wepu. theula thena to ki se thilonu. li whu theala miona to haolu nosa se na phoa. lo miona theula ha to shareo. thiku ne tupiwa phou wethamo to ruemi. li shia koma mue wetha to whano. shia to sheluo. tholu lue rulo suloru hisophi hiso se ka na kelu. theula whu ne lopia mua nuwera nua to wile shelu nela wilemo se na thape. thiku ne tupiwa tha hoi. lo mia wireo philo kau moriwhe kerime so wepu tho to remo. ne lopia sheloi shemu moriwhe kerime to haolu. ne tupiwa tha ne tupiwa lo whu shua whalo morilu nila tho to wilao. shia we lo ru thiku moriwhe limoe nela lo kirua womu nila to wilao. ne woru mua ha shemu shia to nila. shia sha ne lopia serao ne tupiwa thela nai sho to thilou. whu theala miona sha ha hina nai sho to thilou. sha ha sheloi rulo suloru hisophi phelu sho to haolu. sha no ha nosa thape sho to haolu. sha hina. tawimo haolu. no wei shia ta newu tupiwa loa sho to haolu. sha shia ha mawha thimu na ma phelu sho to haolu.
 
-thiku ne tupiwa nua lo serao kire shelu nela sheloi whemori muo ta lirupa to se pesa. shia kau thepalu lumae noe pelori womu to se kolua. ha wei whalo thero welao lokue to nai. whekai thepalu woru wo mehalu to nai. thelao shia thero to po ma pilewa. shia lo tumeki nuora na muholi. shia lo liro thinoe na muraki. whekai shia tha shia wireo kelua thorui so shua nela shia theula ha so thape tho to seru. ne lopia ha shero mua phirae nulae tholupi to nulae. ta newu tupiwa nua shia to nulae. ha ru mioru tupiwa to nai. shia theula whilo wuloe liru to nai. shia mirae shewo phielo to nai. whekai ne lopia wo rashowe to nai. thelao shia ha to po ma ru theonu. lao shia wireo philo kau moriwhe kerime so wepu ha ru waora to nai. shia mawha phirae thena to po remo. ne lopia to nulae. shia moriwhe kerime to whemura. thiku ne tupiwa mua shuna noe pelori womu thoa lo serao kire shelu to ruemi. shia ru sonu nuhe to phaelo. lirupa to se ma tiwa. thelao shia to thiku roke. shia koma thue phae to wepu. shia mue lirupa to nila. shia to la tiripe. ne tupiwa mua shewo nuwera to ro nulae. shia nolika whila nosa lue lomare to ki rohemi. shia nolika whila ru lemi to ki kelu. thelao shia nolika whila ne tupiwa to te shorupo. shia pai shia mirulo loremi sholei to po nila. lo shia to raelu thuroa. lo shia phea sulae nulo shelira noshi to whano. ne tupiwa mua lo shia shomelu nua ne lopia mua lo luera kelua to ki wile. shia mua thepalu lo laeno sileta shemu to remo. lo shia ru loshi to nai. ta whalo nuhe kau shia to shua. shia tha theula ha shemu neo shia wepu tho to ho nila. theli shemu sheo phirae shemu mo mioru to nai. shia mua peloru muila lo whekelu womu to nila. shia mua shelira lo maeli howai to nila. shia mua ha lo howai thoa phero to ruemi. lo tinemu nia shia paloi to rashelo. shia whu ne tupiwa sui tha ne tupiwa shewo nai tho to pa sano waora philo to nila. shia ru phue nela moli ne kalora to remo. shia theula ne kalora haolu to remo. lu theula thena lumae phea ha nai. lothea nela mioru lepa nela shewo kelu wei hina welao nai. ta mirae phialu to nai. ha shewo mirae phialu to nai. shia nia ne tupiwa thiku rohemi wuloe nophae to mulu wepu nela kau muila to lepa.
+thiku ne tupiwa nua lo serao kire shelu nela sheloi whemori muo ta lirupa to se pesa. shia kau thepalu lumae noe pelori womu to se kolame. ha wei whalo therona welao lokue to nai. whekai thepalu woru wo mehalu to nai. thelao shia therona to po ma pilewa. shia lo tumeki nuore na muholi. shia lo liro thinoe na muraki. whekai shia tha shia wireo kelua thorui so shua nela shia theula ha so thape tho to seruni. ne lopia ha shero mua phirae nulae tholupi to nulae. ta newu tupiwa nua shia to nulae. ha ru mioru tupiwa to nai. shia theula whilo wuloe liru to nai. shia mirae shewo phielo to nai. whekai ne lopia wo rashowe to nai. thelao shia ha to po ma ru theonu. lao shia wireo philo kau moriwhe kerime so wepu ha ru waora to nai. shia mawha phirae thena to po remo. ne lopia to nulae. shia moriwhe kerime to whemura. thiku ne tupiwa mua shuna noe pelori womu thoa lo serao kire shelu to ruemi. shia ru sonu nuhe to phaelo. lirupa to se ma tiwa. thelao shia to thiku roke. shia koma thue phae to wepu. shia mue lirupa to nila. shia to la tiripe. ne tupiwa mua shewo nuwera to ro nulae. shia nolika whila nosa lue lomare to ki rohemi. shia nolika whila ru lemi to ki kelu. thelao shia nolika whila ne tupiwa to te shorupo. shia pai shia mirulo loremi sholei to po nila. lo shia to raelu thuroa. lo shia phea sulae nulo shelira noshi to whano. ne tupiwa mua lo shia shomelu nua ne lopia mua lo luera kelua to ki wile. shia mua thepalu lo laeno sileta shemu to remo. lo shia ru loshi to nai. ta whalo nuhe kau shia to shua. shia tha theula ha shemu neo shia wepu tho to ho nila. theli shemu sheo phirae shemu mo mioru to nai. shia mua peloru muila lo whekelu womu to nila. shia mua shelira lo maeli howai to nila. shia mua ha lo howai thoa pheroni to ruemi. lo tinemu nia shia paloi to rashelo. shia whu ne tupiwa sui tha ne tupiwa shewo nai tho to pa sano waora philo to nila. shia ru phue nela moli ne kalora to remo. shia theula ne kalora haolu to remo. lu theula thena lumae phea ha nai. lothea nela mioru lepa nela shewo kelu wei hina welao nai. ta mirae phialu to nai. ha shewo mirae phialu to nai. shia nia ne tupiwa thiku rohemi wuloe nophae to mulu wepu nela kau muila to lepa.
 
-ta kuewa thena to nai. ta peloru mua whu ta mirae phialu mua to ki lepa lokue lue muila to thuroa. ha kuewa peloru to nai. shia phea mawha whu mua thepalu thuroa peloru to nai. shia lo lemi liro lirowa to phelu. lo shia phea keru liro kerou to nai. ta phirali phea solai soeli mua lirowa kesho to nai. shia ru mioru to nai. thelao thiku ne tupiwa nuhewa to sahu. shia li to ruemi. shia ha to laeno nila. phirali pheo soli shemu to phae. ne whekelu lue shia to shua. ne whekelu mua theula muila mo ko mioru whekelu miona to nai. shia wethalu moriwhe kerou nela suilo to nai. lo peloru roa shia nolue nela mua shia whila to nai. shia menoa phea whu mawha helui phelona mo ko mioru peloru to nai. shia kau thiku ne tupiwa to shua. shia muo shia pelio thiku ne tupiwa to pilu. shia lue nuhewa wirua wuloe wetha nophae to phimela. shia sha kona thiku ne tupiwa. wa thia pha mia sua nai pho ma sano sho to haolu. ne tupiwa wea shia to nila. shia tha ne tupiwa mua luera ne whekelu menoa to ki nila tho to ho remo. whekai shia pha ne tupiwa mua kua ne whekelu menoa to nila pho to po ma halemu. shia sha mia lopia tholu whekelu miona nai. mia ne whekelu nai sho to haolu. sha mia theula whu lo lopia ki lothea wilemo theama sho to haolu. sha lu lo shia serao kelu nela rohemi nela lo lopia lo shia mawha thimu phelona. mia shua. mia nua mia lo shia kolua. mia lo shia shewo ka kelu sho to haolu. thiku ne tupiwa sha wa mia mua luera shewo to ma nai sho to thilou. ne whekelu sha lao shia thia to lothea thia wei ne lopia shewo to nai sho to haolu. sha nosa thia wei theula miona shewo so nai sho to haolu.
+ta kuewa thena to nai. ta peloru mua whu ta mirae phialu mua to ki lepa lokue lue muila to thuroa. ha kuewa peloru to nai. shia phea mawha whu mua thepalu thuroa peloru to nai. shia lo lemi liro lirowa to phelu. lo shia phea kerui liro kerou to nai. ta phirali phea solai soeli mua lirowa kesho to nai. shia ru mioru to nai. thelao thiku ne tupiwa nuhewa to sahu. shia li to ruemi. shia ha to laeno nila. phirali pheo soli shemu to phae. ne whekelu lue shia to shua. ne whekelu mua theula muila mo ko mioru whekelu miona to nai. shia wethalu moriwhe kerou nela suilo to nai. lo peloru roa shia nolue nela mua shia whila to nai. shia menoa phea whu mawha helui phelona mo ko mioru peloru to nai. shia kau thiku ne tupiwa to shua. shia muo shia pelio thiku ne tupiwa to pilu. shia lue nuhewa wirua wuloe wetha nophae to phimela. shia sha kona thiku ne tupiwa. wa thia pha mia sua nai pho ma sano sho to haolu. ne tupiwa wea shia to nila. shia tha ne tupiwa mua luera ne whekelu menoa to ki nila tho to ho remo. whekai shia pha ne tupiwa mua kua ne whekelu menoa to nila pho to po ma halemu. shia sha mia lopia tholu whekelu miona nai. mia ne whekelu nai sho to haolu. sha mia theula whu lo lopia ki lothea wilemo theama sho to haolu. sha lu lo shia serao kelu nela rohemi nela lo lopia lo shia mawha thimu phelona. mia shua. mia nua mia lo shia kolame. mia lo shia shewo ka kelu sho to haolu. thiku ne tupiwa sha wa mia mua luera shewo to ma nai sho to thilou. ne whekelu sha lao shia thia to lothea thia wei ne lopia shewo to nai sho to haolu. sha nosa thia wei theula miona shewo so nai sho to haolu.
 
-shia mua shia pelio thiku ne tupiwa to noshi phelu. shia nua shia muo shelira to wapi. lao lunei to ki rihe shero keru to nai. theula shelira mioru to nai. lo phero lirowa phea theriko shioli to keru loa. lo waeshi tupiwa mua shelira pelowa thoa lo shiro pakewu nua lo waeshi tupiwa shomelu nia wuloe whelina to rotiku. whekai pheo lo shia ne whekelu to nila lo shia to te rotiku. lo shia mua sorui to whano. lo shia shia to laeno nila. ne whekelu sha mia wei lo thia ta newu wile melu ki thola sho to haolu. sha lo thia wei shia ru phena na nai sho to haolu. sha lila shia theula whu shia mua tupiwa muila na sano thena sano lo thia shia na thumela sho to haolu. sha shia nua lo thia theula thimu so liona sho to haolu. shia nu wi shemu thiku ne tupiwa to phimela. shia nia whelina ne tupiwa to thinu. shia sha kona thiku ne tupiwa. no rashelo. no wile sho to haolu. whekai thiku ne tupiwa ta shemu to ru moesha meilo. shia to ma roke. pheo shia tha theula waeshi tupiwa roa ne tupiwa rotiku tho to nila shia shia rokai tolae to pakiro halemu. shia tha lo shia tha ne tupiwa lue ta thena to se pilewa tho nila tho to ma rinu. shia tha ne whekelu roe lumae phimela ne tupiwa to ki ka ru helui tho to ma sano. shia wo nilua to nai. lu he shia mua nophae sikoru to ki ma phaelo. shia sui laeno thimu to po meilo. phoe shia pha shia hina si phoa pho to remo shia shia rokai paloi thumai to ka rihe. shia roe ha thumai shia nophae to rohi. shia tha shia rokai tolae phelu tho to hekawi. shia hureki nela rohemi wuloe wetha to te phelu. shia wuloe nela keru mureli nolika whila to phelu. shia lo shonui woeli to tiripe. shia menoa whila ru laeno to nai. lo shia whelina to palo. shia ta tupi to tupi. shia shia rokai tolae phoa siora ru whalo to nai. thelao shia roe shia rokai tolae nia whelina to tupi. shia kau shuna to tupi nela phea lo phirae tupiwa roa lo shia to rato. shia ru rashowe to kelu. shia pheo laeno shemu to te tupi. shia ne whekelu to sheraki. whekai shia to ki wepu. shia pheo laeno shemu shewo tupiwa to nai. shia nua lo phirae tupiwa mua womu to nai.
+shia mua shia pelio thiku ne tupiwa to noshi phelu. shia nua shia muo shelira to wapi. lao lunei to ki rihe shero kerui to nai. theula shelira mioru to nai. lo pheroni lirowa phea theriko shioli to kerui loa. lo waeshi tupiwa mua shelira pelowa thoa lo shiro pakewu nua lo waeshi tupiwa shomelu nia wuloe whelina to rotiku. whekai pheo lo shia ne whekelu to nila lo shia to te rotiku. lo shia mua sorule to whano. lo shia shia to laeno nila. ne whekelu sha mia wei lo thia ta newu wile melu ki thola sho to haolu. sha lo thia wei shia ru phena na nai sho to haolu. sha lila shia theula whu shia mua tupiwa muila na sano thena sano lo thia shia na thumela sho to haolu. sha shia nua lo thia theula thimu so liona sho to haolu. shia nu wi shemu thiku ne tupiwa to phimela. shia nia whelina ne tupiwa to thinu. shia sha kona thiku ne tupiwa. no rashelo. no wile sho to haolu. whekai thiku ne tupiwa ta shemu to ru moesha meilo. shia to ma roke. pheo shia tha theula waeshi tupiwa roa ne tupiwa rotiku tho to nila shia shia rokai tolae to pakiro halemu. shia tha lo shia tha ne tupiwa lue ta thena to se pilewa tho nila tho to ma rinu. shia tha ne whekelu roe lumae phimela ne tupiwa to ki ka ru helui tho to ma sano. shia wo nilua to nai. lu he shia mua nophae sikoru to ki ma phaelo. shia sui laeno thimu to po meilo. phoe shia pha shia hina si phoa pho to remo shia shia rokai paloi thumai to ka rihe. shia roe ha thumai shia nophae to rohi. shia tha shia rokai tolae phelu tho to hekawi. shia hureki nela rohemi wuloe wetha to te phelu. shia wuloe nela kerui mureli nolika whila to phelu. shia lo shonui woeli to tiripe. shia menoa whila ru laeno to nai. lo shia whelina to palo. shia ta tupi to tupi. shia shia rokai tolae phoa siora ru whalo to nai. thelao shia roe shia rokai tolae nia whelina to tupi. shia kau shuna to tupi nela phea lo phirae tupiwa roa lo shia to rato. shia ru rashowe to kelu. shia pheo laeno shemu to te tupi. shia ne whekelu to sheraki. whekai shia to ki wepu. shia pheo laeno shemu shewo tupiwa to nai. shia nua lo phirae tupiwa mua womu to nai.
 
-muero to wepu. shila we to wepu. lo philo mua wirae sulae nela keru to kelu. ne lopia wei wile kau noe womu shelira to wepu. whau ne lopia to si wile wi tupiwa mue phero to maeli shua. lo shia shia to maeli nila. ta whu thoa lo shia nai tupiwa theula mureli to nai. whekai phirae shia phou whila lo kuewa piloe to phelu. shia mua nulo luera lo piloe to ho howela. lo piloe nosa we thue whila to se nila. ta sano thena roa shia thiku wuloe nophae nela shia sorui nuko mirae to nai. ne lopia miso to remo. nea. shia phea whu mua mia rulo suloru shemu lue mia wepu mia serao ne tupiwa nai. whekai ne lopia tha ha nela ne tupiwa senao to nai tho mawha thimu to sano. lila ne tupiwa whu mua nu ta shemu ne tupiwa shewo kelu to ki naphe ne lopia nila ne tupiwa to turema.
+muero to wepu. shila we to wepu. lo philo mua wirae sulae nela kerui to kelu. ne lopia wei wile kau noe womu shelira to wepu. whau ne lopia to si wile wi tupiwa mue pheroni to maeli shua. lo shia shia to maeli nila. ta whu thoa lo shia nai tupiwa theula mureli to nai. whekai phirae shia phou whila lo kuewa piloe to phelu. shia mua nulo luera lo piloe to ho howela. lo piloe nosa we thue whila to se nila. ta sano thena roa shia thiku wuloe nophae nela shia sorule nuko mirae to nai. ne lopia miso to remo. nea. shia phea whu mua mia rulo suloru shemu lue mia wepu mia serao ne tupiwa nai. whekai ne lopia tha ha nela ne tupiwa senao to nai tho mawha thimu to sano. lila ne tupiwa whu mua nu ta shemu ne tupiwa shewo kelu to ki naphe ne lopia nila ne tupiwa to turema.
 ```
 
 ---
@@ -2307,7 +2307,7 @@ muero to wepu. shila we to wepu. lo philo mua wirae sulae nela keru to kelu. ne 
 | disabled soldiers | disabled people who belong to a group acting through force | Disability and organised force remain explicit. The exact military role stays in Williams's line rather than becoming an ordinary Phi title. |
 | connected with Government | membership in an institution of society's governance | The political relation survives without deciding the institution's legitimacy or reproducing the capitalised identity. |
 | very insignificant and commonplace | feeling that the other toys value him only a little; one toy among the rest | Phi keeps the social judgement and the lack of distinction. Williams's two compact adjectives remain sharper. |
-| hated it | dislike together with `korua thero`, heart-fire | Phi composes the aversion and anger instead of adding a reusable root for hatred. |
+| hated it | dislike together with `korua therona`, heart-fire | Phi composes the aversion and anger instead of adding a reusable root for hatred. |
 | brigands | `kawhera wile`, coercion-play | The game keeps coercion visible. The historical outlaw role remains source-bound. |
 | Real | `shewo`, true, as defined by the Skin Horse and the story | The English capitalisation and nursery-magic category live in Williams's telling rather than in the ordinary dictionary sense alone. |
 | Scarlet Fever; germs | `rulo suloru`, red fever, and its `hisophi`, contaminant | The exact diagnosis and the doctor's period wording remain in the source. |

@@ -1,11 +1,11 @@
 {
-  "word": "themui",
+  "word": "themuna",
   "gloss": "faith",
-  "ipa": "/θe̞.ˈmu.i/",
+  "ipa": "/θe̞.ˈmu.n̪ä/",
   "syllables": [
     "the",
     "mu",
-    "i"
+    "na"
   ],
   "pos": "verb",
   "valency": "transitive",
@@ -13,17 +13,17 @@
     "keep faith",
     "sustained confidence"
   ],
-  "description": "A gardener plants before the weather is known; a learner continues a practice whose result has not yet appeared. 'themui' is sustained confidence in a person, practice, or unfolding process under uncertainty. 'theomi' (trust) is reliance for a purpose, while 'nohero' (believe) takes a proposition as true.",
-  "articulatory_notes": "Rest the tongue tip lightly against the upper teeth for unvoiced 'th' and pass air into middle-height front unrounded 'e'. Close the lips for voiced 'm', carry the voice through the nose, and raise the back of the tongue for stressed high-back rounded 'u'. Keep final high-front unrounded 'i' in a separate syllable across the 'u.i' hiatus by moving the tongue forward and unrounding without a glide.",
-  "usage_notes": "The person, practice, or process in which faith is placed precedes 'themui'. A nearby clause can name the uncertain outcome or the experience on which the confidence rests. Event-noun 'themui' is faith or the sustaining of that confidence.",
+  "description": "A gardener plants before the weather is known; a learner continues a practice whose result has not yet appeared. 'themuna' is sustained confidence in a person, practice, or unfolding process under uncertainty. 'theomi' (trust) is reliance for a purpose, while 'nohero' (believe) takes a proposition as true.",
+  "articulatory_notes": "Rest the tongue tip lightly against the upper teeth for unvoiced 'th' and pass air into middle-height front unrounded 'e'. Close the lips for voiced 'm', carry the voice through the nose, and raise the back of the tongue for stressed high-back rounded 'u'. Bring the tongue tip to the upper teeth for voiced dental 'n' and finish with open central 'a'.",
+  "usage_notes": "The person, practice, or process in which faith is placed precedes 'themuna'. A nearby clause can name the uncertain outcome or the experience on which the confidence rests. Event-noun 'themuna' is faith or the sustaining of that confidence.",
   "examples": [
     {
-      "phi": "mia thia themui.",
+      "phi": "mia thia themuna.",
       "translation": "I place faith in you."
     }
   ],
   "pillars": {
-    "secular-buddhist-philosophy": "Practice often continues before its effects can be known. 'themui' names the confidence that sustains practice, while observation and evidentials keep later claims about its effects honest.",
+    "secular-buddhist-philosophy": "Practice often continues before its effects can be known. 'themuna' names the confidence that sustains practice, while observation and evidentials keep later claims about its effects honest.",
     "peace-linguistics-practices": "A nonviolent process may need continued confidence before relational repair is visible. Evidence can support that confidence, and consent still decides participation."
   },
   "semantic_domains": {

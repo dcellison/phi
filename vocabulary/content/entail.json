@@ -19,7 +19,7 @@
   "usage_notes": "The entailing claim is the subject and the entailed claim is the object; the event-noun rule supplies entailment. The direction matters when stating necessary or sufficient conditions. 'ka' names cause, 'thelao' marks a discourse consequence, and 'panoru' names support that need not be conclusive.",
   "examples": [
     {
-      "phi": "ha mothare ha remuma natheri.",
+      "phi": "ha mothime ha remuma natheri.",
       "translation": "This premise entails this conclusion."
     }
   ],

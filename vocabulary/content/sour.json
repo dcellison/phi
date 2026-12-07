@@ -1,22 +1,23 @@
 {
-  "word": "tuko",
+  "word": "tukoni",
   "gloss": "sour",
-  "ipa": "/ˈt̪u.ko̞/",
+  "ipa": "/t̪u.ˈko̞.n̪i/",
   "syllables": [
     "tu",
-    "ko"
+    "ko",
+    "ni"
   ],
   "pos": "adjective",
   "search_terms": [
     "acidic",
     "tart"
   ],
-  "description": "Citrus, vinegar, and many fermented foods are 'tuko'. The adjective names acidic taste, distinct from 'puko' (bitter), and a food can carry both qualities. Sourness alone does not establish spoilage; 'mukesi' (spoil) names that deterioration.",
-  "articulatory_notes": "Place the tongue tip against the back of the upper teeth for voiceless dental 't' and release into high-back rounded 'u'. Close the back of the tongue against the soft palate for 'k', then release into rounded true-mid back 'o'. Stress falls on 'tu'.",
-  "usage_notes": "The adjective applies to taste rather than to a person's mood or manner. Its quality noun supplies sourness. Because 'tuko' and 'puko' differ only at the opening consonant, careful speech keeps the dental contact of 't' distinct from the lip closure of 'p'.",
+  "description": "Citrus, vinegar, and many fermented foods are 'tukoni'. The adjective names acidic taste, distinct from 'puko' (bitter), and a food can carry both qualities. Sourness alone does not establish spoilage; 'mukesi' (spoil) names that deterioration.",
+  "articulatory_notes": "Place the tongue tip against the back of the upper teeth for voiceless dental 't' and release into high-back rounded 'u'. Close the back of the tongue against the soft palate for 'k', then release into stressed rounded true-mid back 'o'. Return the tongue tip to the upper teeth for voiced dental 'n' and finish with high-front 'i'.",
+  "usage_notes": "The adjective applies to taste rather than to a person's mood or manner. Its quality noun supplies sourness.",
   "examples": [
     {
-      "phi": "lureko tuko nai.",
+      "phi": "lureko tukoni nai.",
       "translation": "The fruit is sour."
     }
   ],
