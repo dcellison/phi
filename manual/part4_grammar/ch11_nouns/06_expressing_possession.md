@@ -49,7 +49,7 @@ mia wi themo wiru phelu.
 (I have two baskets.)
 ```
 
-A bare clause-initial pronoun remains the subject. **mia lohau nai.** can only mean "I am a dog." In **mia lohau welao nai.**, noun-phrase structure makes **mia lohau** the possessed subject, so the clause means "My dog is good." "I am a good dog" keeps the descriptor with the predicate noun: **mia welao lohau nai.**
+A bare clause-initial pronoun remains the subject. **mia lohau nai.** can only mean "I am a dog." In **mia lohau welao nai.**, noun-phrase structure makes **mia lohau** the possessed subject, so the clause means "My dog is good." "I am a good dog" keeps the descriptor with the predicate noun: **mia welao lohau nai.** A descriptor can settle this because it never follows its noun inside a phrase. A second noun can, so **mia phao weru nai.** leaves the listener to choose, and **ku** chooses for them: **mia phao ku weru nai.** is "My parent is a poet."
 
 **phelu** names present grasp, control, or possession. A wider institutional ownership claim needs its own account. General Phi can describe who holds, uses, tends, made, or received a thing; an exact property status belongs to the source record that establishes it.
 

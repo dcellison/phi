@@ -30,7 +30,7 @@ The reader is absent. That may reflect missing knowledge or a deliberate choice 
 
 **phao lopia shelu ka theo.** — The parent causes the child to read the book.
 
-The causer takes subject position, followed by the causee and the original object. The sentence asserts causation alone. The route may have been an invitation, persuasion, a requirement, or coercion; another clause must say which.
+The causer takes subject position, followed by the causee and the original object. The sentence asserts causation alone. The route may have been an invitation, persuasion, a requirement, or coercion; another clause must say which. Where the causer and the one made to act could run together, chapter 15 gives the caused event a clause of its own.
 
 ## Manner before the verb
 
@@ -87,6 +87,6 @@ Most verbs take a subject and an object, and let the object go unsaid when it is
 
 A smaller group works either way round. **wolea to thape** is "the wood burned," and **mia wolea to thape** is "I burned the wood": the thing affected is the subject when it stands alone and the object when someone acts on it. With these verbs a lone phrase is the affected thing on either reading, so nothing needs marking.
 
-**nai** and **kelu** stand apart. What comes before them is a complement, what the subject is or becomes, and never an object.
+**nai** and **kelu** stand apart. What comes before them is a complement, what the subject is or becomes, and never an object. Its edge can be just as hard to hear. **mia phao weru nai** is "my parent is a poet" to one listener and "I am the parent's poet" to the next, because **phao weru** is a perfectly good phrase. So **ku** opens a complement as it opens an object: **mia phao ku weru nai** says the first, and **mia ku phao weru nai** the second.
 
 Word order supplies the ordinary roles, particles mark a departure, and the final verb completes the relation. When those cues are still not enough, a second sentence is better than pretending the first one could never be misunderstood.

@@ -601,6 +601,18 @@ class SentenceParserTest(unittest.TestCase):
             "shia ku welao thumela.",
             "mia wei melu ku shelu to loa.",
             "mia ku tha shia shua tho sano.",
+            # ku opens the complement of nai or kelu (canon, extended 2026-12-07).
+            "mia phao ku telo nai.",
+            "mia ku phao telo nai.",
+            "shia mirae ku palowe kerou to nai.",
+            "mia melu ku weru to kelu.",
+            "mia noru ku hiso ka kelu.",
+            "ku telo nai.",
+            "mia phao ku weru nai.",
+            # The causative seam: a clause of its own, or ku on the one made to act.
+            "phao tha lopia melu ku shelu theo tho pilewa.",
+            "phao lopia tha melu ku sulai kelu tho to pilewa.",
+            "wheo ku melu lopia ka nulae.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
@@ -611,7 +623,9 @@ class SentenceParserTest(unittest.TestCase):
             ("mia ku shelu ku noru phelu.", "PHS118"),
             ("mia ku to nila.", "PHS118"),
             ("mia to ku shelu theo.", "PHS118"),
-            ("mia ku lohau nai.", "PHS119"),
+            ("mia ku mua womu nai.", "PHS118"),
+            ("mia ku to nai.", "PHS118"),
+            ("mia phao ku telo ku weru nai.", "PHS118"),
             ("ku shelu se theo.", "PHS119"),
         ):
             with self.subTest(text=text):
