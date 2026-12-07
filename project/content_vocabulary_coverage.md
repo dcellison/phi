@@ -2032,10 +2032,10 @@ The sixth set takes the food and animal words on the November 2026 assessment's 
 | Vegetable | registered `nuora phireo`, under `CV-ORD-65` | **COMPOSITIONAL** | Food plant read as vegetables at 85 percent. |
 | Louse | registered `whila nireku`, under `CV-ORD-66` | **COMPOSITIONAL** | Hair insect read as lice at 62 and 65 percent before the object was marked, and at 85 with `ku`. |
 | Eyelash | registered `mirae whila`, under `CV-ORD-67` | **COMPOSITIONAL** | Noticed beside eyebrow. Eye hair read as eyelashes at 75 percent before registration and at 88 and 92 after. |
-| Turtle, lizard | `kethua rokai keshoa` and `thiku keshoa`, under `CV-ORD-68` | **COMPOSITIONAL** | By the species test neither earns a root. Both rest on module `keshoa` (reptile). |
+| Turtle, lizard | `kethua rokai keshoa` and `thiku keshoa`, under `CV-ORD-68` | **COMPOSITIONAL** | By the species test neither earns a root. Both rest on `keshoa` (reptile), which the maintainer returned from the ecological module to base vocabulary for this reason. |
 | Spice | `heru`, under `CV-ORD-69` | **COMPOSITIONAL** | The entry already takes in any plant part used for flavour. A search term was missing. |
 
-The batch adds five base roots, four registered compounds, and search terms or a line of usage on nine existing entries. It changes no text; the affected lines are listed in `project/deferred_questions.md`.
+The batch adds five base roots and four registered compounds, returns one module word to base vocabulary, and adds search terms or a line of usage on nine existing entries. It changes no text; the affected lines are listed in `project/deferred_questions.md`.
 
 ## Resolved review decisions
 

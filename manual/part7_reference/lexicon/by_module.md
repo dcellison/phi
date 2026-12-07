@@ -124,7 +124,7 @@
 
 ## Ecological Systems and Material Life
 
-*60 words in this learning path.*
+*59 words in this learning path.*
 
 | Word | Gloss | Part of speech |
 |---|---|---|
@@ -134,7 +134,6 @@
 | `hosari` | correlation | noun |
 | `hoshemi` | hypothesis | noun |
 | `keruma` | illumination | noun |
-| `keshoa` | reptile | noun |
 | `koewi` | input | noun |
 | `kuramo` | drought | noun |
 | `likori` | species | noun |

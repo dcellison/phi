@@ -1,6 +1,6 @@
 # Ecological Systems and Material Life
 
-**Status:** **Established vocabulary module** with 30 module roots coined here, 60 current memberships, and base-vocabulary `howenu` weather, `muralo` material, and `panuri` resource; ordinary Phi grammar.
+**Status:** **Established vocabulary module** with 30 module roots coined here, 59 current memberships, and base-vocabulary `howenu` weather, `muralo` material, and `panuri` resource; ordinary Phi grammar.
 
 ## Charter
 
@@ -42,7 +42,7 @@ These existing resources remain available to every Phi speaker and keep their or
 
 ## Earlier roots classified here
 
-Seven older roots now sit in this learning path. `keshoa` reptile, `moreke` mammal, and `teluno` amphibian name biological classes; `shaemu` organic describes living-derived or growth-formed matter. `nunoa` forager and `telo` farmer join ecology to the Work module, while `theluo` steward joins it to Commons. Their canonical meanings remain unchanged.
+Six older roots now sit in this learning path. `moreke` mammal and `teluno` amphibian name biological classes; `keshoa` reptile sat beside them until 2026-12-07, when D142 returned it to base vocabulary so that a turtle or a lizard can be described without a module word; `shaemu` organic describes living-derived or growth-formed matter. `nunoa` forager and `telo` farmer join ecology to the Work module, while `theluo` steward joins it to Commons. Their canonical meanings remain unchanged.
 
 ## Optional Cross-Module Dependencies
 

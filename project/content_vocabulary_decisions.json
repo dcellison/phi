@@ -7268,8 +7268,8 @@
       "id": "CV-ORD-68",
       "concept": "turtle and lizard",
       "status": "compositional",
-      "placement": "module `keshoa` with a description",
-      "summary": "By the species test neither earns a root: no text turns on one and neither belongs to the daily round. Readers took `kethua rokai keshoa` (hard-back reptile) as a turtle at 85 percent and `thiku keshoa` (small reptile) as a lizard at 75 and 78. Both descriptions rest on `keshoa` (reptile), which is a word of the ecological module.",
+      "placement": "base `keshoa` with a description",
+      "summary": "By the species test neither earns a root: no text turns on one and neither belongs to the daily round. Readers took `kethua rokai keshoa` (hard-back reptile) as a turtle at 85 percent and `thiku keshoa` (small reptile) as a lizard at 75 and 78. Both descriptions rest on `keshoa` (reptile), which was a word of the ecological module; by the maintainer's instruction of 2026-12-07 it returns to base vocabulary, so that a speaker with only base words can say them. `moreke` (mammal) and `teluno` (amphibian) stay in the module.",
       "expressions": [
         "kethua rokai keshoa",
         "thiku keshoa"
