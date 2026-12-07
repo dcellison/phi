@@ -1,6 +1,6 @@
 # Ecological Systems and Material Life
 
-**Status:** **Established vocabulary module** with 29 module roots coined here, 58 current memberships, and base-vocabulary `howenu` weather, `muralo` material, `panuri` resource, and `morume` decompose; ordinary Phi grammar.
+**Status:** **Established vocabulary module** with 29 module roots coined here, 57 current memberships, and base-vocabulary `howenu` weather, `muralo` material, `panuri` resource, and `morume` decompose; ordinary Phi grammar.
 
 ## Charter
 

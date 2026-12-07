@@ -4,7 +4,7 @@ The pump that fills the cistern draws power from the same line as the mill, and 
 
 Like every module, the specialized words are optional and use ordinary Phi grammar. A speaker who has not learned them can always ask for a core paraphrase. Learning them makes no one an engineer and grants no authority over the systems they describe.
 
-The chapter table below introduces 33 module roots. Shared classifications bring the optional learning list to 50 words; base `phelure` store is taught alongside it. The complete list is under [Systems and Shared Infrastructure in the module lexicon](../lexicon/by_module.md#systems-and-shared-infrastructure).
+The chapter table below introduces 32 module roots. Shared classifications bring the optional learning list to 49 words; base `phelure` store and `thewaki` electricity are taught alongside it. The complete list is under [Systems and Shared Infrastructure in the module lexicon](../lexicon/by_module.md#systems-and-shared-infrastructure).
 
 ## Core vocabulary used by the module
 
@@ -18,7 +18,7 @@ The module does not replace what Phi already says about devices, movement, and r
 | Upkeep and renewal | `thiranu` maintain, `shiroka` repair, `talome` restore, `thenoki` sustain, `sunoe` regenerate, `shorupo` protect |
 | Limits and evidence | `phelona` require, `henoi` enough, `sharoi` exceed, `thenoi` fall short, `masue` measure, `siru` marker, `kirema` criterion, `hi` direct evidence, `ke` inference |
 | Shared life | `sila` community, `phowe` share, `panoru` support, `thonai` responsible |
-| Storage | `phelure` store |
+| Storage and supply | `phelure` store, `thewaki` electricity |
 
 ## Other roots in this learning path
 
@@ -81,7 +81,6 @@ Several words reach Systems from another learning path or from older base-vocabu
 
 | Phi | Part of speech | Working sense | Essential contrast |
 |---|---|---|---|
-| `thewaki` | noun | electricity; physical phenomena associated with electric charge | Electricity is broader than current and distinct from energy or an available supply. |
 | `rishonu` | noun | electric charge; property involved in electrical interaction | Charge may be present when no current continues to flow. |
 | `sephaki` | noun | electric current; charge in motion | Current is not the electrical energy it may transfer. |
 | `poweshi` | noun | voltage; potential difference between two points | Voltage names the parameter; its exact reading and any claim about system performance require further evidence. |
@@ -183,7 +182,7 @@ PROX component TOWARD DIST component water transfer.
 
 ## Electricity, voltage, and power
 
-`thewaki` names electricity broadly. `rishonu` is electric charge, and `sephaki` is charge in motion. The distinction matters whenever a component holds separated charge while no current continues to flow, or a current transfers energy without being that energy.
+Core `thewaki` names electricity broadly. `rishonu` is electric charge, and `sephaki` is charge in motion. The distinction matters whenever a component holds separated charge while no current continues to flow, or a current transfers energy without being that energy.
 
 ```
 ha monaki rishonu phelu.

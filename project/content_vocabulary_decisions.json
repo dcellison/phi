@@ -3626,8 +3626,8 @@
       "id": "CV-ENERGY-01",
       "concept": "electricity, electric charge and current, and related electrical phenomena",
       "status": "implemented",
-      "placement": "Systems, Household, Ecological, and Work learning paths according to meaning",
-      "summary": "`thewaki` names electricity broadly, `rishonu` electric charge, and `sephaki` charge in motion. `thewaki kenua` identifies electrical energy, while supply adds a source, state, and available capacity.",
+      "placement": "base `thewaki`; Systems and Work learning paths for `rishonu` and `sephaki`",
+      "summary": "`thewaki` names electricity broadly, `rishonu` electric charge, and `sephaki` charge in motion. `thewaki kenua` identifies electrical energy, while supply adds a source, state, and available capacity. `thewaki` became base vocabulary on 2026-12-07 under D144.",
       "implementation": {
         "words": [
           "thewaki",
@@ -6400,13 +6400,13 @@
     {
       "id": "CV-ORD-13",
       "concept": "the ordinary words on the November 2026 assessment's list that the maintainer set aside",
-      "status": "deferred",
-      "placement": "base vocabulary, each to be decided as covered, composed, coined, or refused",
-      "summary": "The seven sets under assessment recommendation 22 have examined every other word on the list. Set aside by the maintainer and not to be examined until the maintainer raises them: destroy and ugly (2026-11-25), and steal, win, law, god, and pray (2026-12-07).",
-      "revisit_when": "The maintainer raises one of the seven set-aside words.",
+      "status": "declined",
+      "placement": "no entry; the record of seven words set aside",
+      "summary": "The seven sets under assessment recommendation 22 examined every other word on the November 2026 assessment's list. The maintainer set these seven aside: destroy and ugly on 2026-11-25, and steal, win, law, god, and pray on 2026-12-07. On 2026-12-07 the maintainer closed this record as the record of those seven.",
       "batches": [
         "ordinary-words-first-set"
-      ]
+      ],
+      "decision": "These seven words are not examined, by the maintainer's instruction. Nothing is coined, composed, or refused for them here, and the record carries no return condition. A word among them is examined only if the maintainer raises it, under a decision of its own."
     },
     {
       "id": "CV-ORD-14",
@@ -7460,11 +7460,11 @@
       "id": "CV-ORD-79",
       "concept": "battery",
       "status": "compositional",
-      "placement": "registered compound `kenua phelure keli`",
-      "summary": "Readers took `kenua phelure keli` (energy-storing device) as a battery at 90 and 85 percent. The shorter `kenua molu` (energy container) read at 82 with a fuel tank beside it, and `thewaki molu` (electricity container) at 88 but leans on module word `thewaki`.",
+      "placement": "registered compound `thewaki molu`, with `thewaki` moved to base",
+      "summary": "Readers took `thewaki molu` (electricity container) as a battery at 88 and 88 percent, `kenua phelure keli` (energy-storing device) at 90 and 85, and `kenua molu` (energy container) at 82 with a fuel tank beside it. The shortest of the three leaned on `thewaki` (electricity), a root of four modules, so the set first registered the long phrase. On 2026-12-07 the maintainer moved `thewaki` to base vocabulary, and `thewaki molu` replaced it. Two confirmation readers then read it as a battery in four passages at 90 to 95 percent.",
       "expressions": [
-        "kenua phelure keli",
-        "ha kenua phelure keli whemoa nai"
+        "thewaki molu",
+        "ha thewaki molu whemoa nai"
       ],
       "batches": [
         "ordinary-words-seventh-set"
