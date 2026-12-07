@@ -80,7 +80,7 @@ This unmarked sentence states the feeling without naming a source. The grammar d
 
 ### Error 6: marking source when it is not part of the message
 
-An evidential can be accurate and still distract from the sentence's work. `sileta ti keru loa.` makes a received source salient while saying that the sun gives light. That may suit a lesson about a particular report. In ordinary conversation, `sileta keru loa.` is enough because provenance is not the point.
+An evidential can be accurate and still distract from the sentence's work. `sileta ti kerui loa.` makes a received source salient while saying that the sun gives light. That may suit a lesson about a particular report. In ordinary conversation, `sileta kerui loa.` is enough because provenance is not the point.
 
 Unmarked assertions are not weak or incomplete. They simply leave source unstated. Marking every sentence can make the few source distinctions that matter harder to hear.
 

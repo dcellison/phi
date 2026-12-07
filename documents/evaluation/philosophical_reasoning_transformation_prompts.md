@@ -46,7 +46,7 @@ A: mia tha pheralu luphore peloma ka kelu tho ke nohero.
 
 B: mia ma sano. phisu serao keli peloma po nai.
 
-A: mia phelui naweri. shorela mia pha hina luphore peloma to ka kelu pho ma sano.
+A: mia phelui rilano. shorela mia pha hina luphore peloma to ka kelu pho ma sano.
 
 B: mia shelomu. lo mia therilu.
 ```
@@ -84,7 +84,7 @@ B: lo mia phea thinoe ta napuro phanoi so phelu.
 
 C: mia tha ha kanu thua nai tho ma nohero.
 
-A: lu lo mia ha thimu ma kanu. lo kumoli miona nuora po ma phelu.
+A: lu lo mia ha thimu ma kanu. lo kumoli miona nuore po ma phelu.
 
 C: mia ha thimu ha kanu kelomi. whekai mia ma nawo.
 
@@ -130,7 +130,7 @@ B: lo mia wei thia ta napuro phanoi so loa.
 
 C: mia tha ha kanu thua nai tho ma nohero.
 
-A: lu lo mia ha thimu ma kanu. lo kumoli miona nuora po ma phelu.
+A: lu lo mia ha thimu ma kanu. lo kumoli miona nuore po ma phelu.
 
 C: mia ha thimu ha kanu kelomi. whekai mia ma nawo.
 
@@ -172,7 +172,7 @@ A: mia shelomu. whekai mia ma nawo.
 
 B: phisu sila shea ma phaelo.
 
-A: shorela ha relo wei theula miona shea po ma shelo.
+A: shorela ha relo wei theula miona shea po ma shelema.
 
 B: mia nawo.
 ```

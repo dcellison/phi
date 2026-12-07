@@ -18,7 +18,7 @@
   "usage_notes": "'menuro' can appear as a count noun or a mass noun and is often paired with the organism or group whose habitat is meant. Life stage, season, conditions, and scale can alter the claim. A place, home, and ecosystem each answer a different question.",
   "examples": [
     {
-      "phi": "ha koshira ha teluno menuro nai.",
+      "phi": "ha koshira ha telame menuro nai.",
       "translation": "This grove is a habitat for this amphibian."
     }
   ],

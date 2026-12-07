@@ -5,7 +5,7 @@
 ## I
 
 > **ne siora kau womu shua.**
-> **siora milaro kolua.**
+> **siora milaro kolame.**
 > **siora shane.**
 > **siora tha ne sulae so shua tho shane.**
 
@@ -33,7 +33,7 @@
 ## III
 
 > **phao sulopa pharelo.**
-> **lopia lo noru kolua.**
+> **lopia lo norola kolame.**
 > **wheo tha philo welao nai tho phaelo.**
 
 | new word | say it | it means |

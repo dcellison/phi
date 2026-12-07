@@ -44,7 +44,7 @@ SIMUL PL 1SG THROUGH PROX beautiful bridge PST go PL 1SG DECL.COMP water tide fu
 (As we crossed the beautiful bridge, we saw for ourselves that the water was still full from the tide.)
 morris: "and as we went over its pretty bridge we saw its waters, yet swollen by the tide,"
 
-sheloi keru phirae ponalu luphonu phialu leko to tawemi.
+sheloi kerui phirae ponalu luphonu phialu leko to tawemi.
 MANY bright different size boat water surface PST cover.
 (Many bright boats of different sizes covered the water's surface.)
 morris: "covered with gay boats of different sizes."
@@ -109,12 +109,12 @@ NONE garment 1SG time shape PST hold.
 (None of the clothes had the form of my own time.)
 morris: "in whose dress there was nothing \"modern.\""
 
-shelami miona keru wethalu to wenuha.
+shelami miona kerui wethalu to wenuha.
 MOST person bright garment PST wear.
 (Most people wore bright clothes.)
 morris: "Almost everybody was gaily dressed,"
 
-whekai soli miona mo ko keru wethalu to wenuha.
+whekai soli miona mo ko kerui wethalu to wenuha.
 CONTR SOME person CMPR FOC bright garment PST wear.
 (But some wore the brightest clothes of all.)
 morris: "but especially the women,"
@@ -129,7 +129,7 @@ mia wei ne kulo tha ra lo miona ru mioru nai tho haolu to rinu. whekai mia ha ph
 (I wanted to tell Guide that those people were very beautiful, but it was hard to keep those words hidden.)
 morris: "that I could scarcely refrain my tongue from calling my companion's attention to the fact."
 
-mia soli phenui menoa to nila.
+mia soli phenima menoa to nila.
 1SG SOME thoughtful face PST see.
 (I saw some thoughtful faces.)
 morris: "Some faces I saw that were thoughtful,"
@@ -170,7 +170,7 @@ PL build PST PASS INTS beautiful build COORD PST PASS careful decorate.
 (The buildings had been built with great beauty and decorated with care.)
 morris: "but very handsomely built and ornamented,"
 
-lo lorima sheo roa lo mueli womu ru phirae to nai.
+lo lorima sheo roa lo muene womu ru phirae to nai.
 PL build THAN AROUND PL plain home INTS different PST be.
 (The buildings were very different from the plain houses around them.)
 morris: "and in that way forming a great contrast to the unpretentiousness of the houses round about;"
@@ -225,7 +225,7 @@ BELOW roof stone arch walk path PST stand.
 (Beneath that roof stood a walkway of stone arches.)
 morris: "that clearly made an arcade or cloisters to it:"
 
-we ha lorima to se ru phiro weshapi.
+we ha lorima to se ru phirole weshapi.
 ALSO PROX build PST PASS INTS elegant decorate.
 (This building too was decorated very elegantly.)
 morris: "it also was most delicately ornamented."
@@ -276,7 +276,7 @@ PL 1SG AMONG MANY wagon PST CESS go.
 (We stopped among many wagons.)
 morris: "We had pulled up amongst a crowd of carts,"
 
-mua lo rolutha mioru wolu lo miona to meilo. thoa lo shia lo lopia to meilo. lo shia ru keru wethalu to wenuha.
+mua lo rolutha mioru wolumi lo miona to meilo. thoa lo shia lo lopia to meilo. lo shia ru kerui wethalu to wenuha.
 LOC PL wagon beautiful healthy PL person PST sit. AMONG PL 3SG PL child PST sit. PL 3SG INTS bright garment PST wear.
 (Beautiful, healthy people sat in the wagons, with children among them. Those people wore very bright clothes.)
 morris: "wherein sat handsome healthy-looking people, men, women, and children very gaily dressed,"
@@ -286,7 +286,7 @@ PL wagon exchange wagon PST be. PROX clear PST be.
 (The wagons were exchange-wagons. This was clear.)
 morris: "and which were clearly market carts,"
 
-lo rolutha roe lorua kosha nuora pheno to nai. lo nuora nirelo kire to phelu. mia lo nuora nuola to rinu.
+lo rolutha roe lorua kosha nuore pheno to nai. lo nuore nirelo kire to phelu. mia lo nuore nuola to rinu.
 PL wagon INS abundant field food full PST be. PL food pleasant shape PST hold. 1SG PL food eat PST want.
 (The wagons were full of abundant food from the fields. The food looked pleasant, and I wanted to eat it.)
 morris: "as they were full of very tempting-looking country produce."
@@ -317,7 +317,7 @@ NAME kulo QUOT.COMP RESTR PROX PL 1SG exchange place be QUOT.COMP.CLOSE PST spea
 (Guide said, "This is only our exchange-place.")
 morris: "\"O,\" said he, \"it is just our Hammersmith market;"
 
-lao lo mia ru thoru nai mia tha thia shia ru kaeli tho ru siora nai.
+lao lo mia ru thoruna nai mia tha thia shia ru kaeli tho ru siora nai.
 BECAUSE PL 1SG INTS proud be 1SG DECL.COMP 2SG 3SG INTS like DECL.COMP.CLOSE INTS joy be.
 (Because we are very proud of it, I am very glad that you like it so much.)
 morris: "and I am glad you like it so much, for we are really proud of it."
@@ -362,7 +362,7 @@ shia sha lao mia ha lokue lorima to naphe mia we siora nai. mia lo whalo ponu to
 (They said, "Because I helped build this place, I am glad too. I made the great doors.")
 morris: "\"I am glad of that, too, because I had a hand in it; I made the great doors,"
 
-lo ponu roe welotu keluo to se kealo. nia lo ponu lo lemi keru keluo sima to se thesa thinu.
+lo ponu roe welotu keluo to se kealo. nia lo ponu lo lemi kerui keluo sima to se thesa thinu.
 PL door INS mix metal PST PASS create. ON PL door PL thin bright metal thread PST PASS careful put.
 (The doors were made from mixed metal. Thin threads of bright metal were carefully placed on them.)
 morris: "which are of damascened bronze."
@@ -432,13 +432,13 @@ CONS 1SG one short moment PST stay. CONTR 1SG PST go.
 (So I paused for a moment, but then I went on.)
 morris: "so I stopped a minute, but presently went on:"
 
-mia sha mia tha mia mua wisola lokue lo whu phea lo kosha miona kire phelu miona po nila tho to remo. whekai mia lo shia ma nila. thelao mia ha thilou. shekoi mia whu thena wisola piru ma nila sho to haolu.
+mia sha mia tha mia mua wisola lokue lo whu phea lo kosha miona kire phelu miona po nila tho to remo. whekai mia lo shia ma nila. thelao mia ha thilou. shekoi mia whu thena wisola pirumo ma nila sho to haolu.
 1SG QUOT.COMP 1SG DECL.COMP 1SG LOC exchange place PL REL AS PL field person shape hold person POT see DECL.COMP.CLOSE PST think. CONTR 1SG PL 3SG NEG see. CONS 1SG PROX inquire. SPEC 1SG REL thing exchange trader NEG see QUOT.COMP.CLOSE PST speak.
 (I said, "I thought I might see people who looked like field-dwellers at an exchange-place. But I see none of them, so I ask. Specifically, I see no traders exchanging things.")
 morris: "\"I ask because I do not see any of the country-looking people I should have expected to see at a market--I mean selling things there.\""
 ```
 
-**Notes:** `wisola lokue` lets Guide call the market ordinary while Guest is still gawping at the roof. His whole answer runs under one `sha ... sho`, opened where he starts and closed where he stops. The sentences between it run on, the way a speech does when nobody interrupts to ask who is talking. The winter Mote-House is the community's meeting hall. In summer the meeting moves to fields beside the river, with Barn Elms carried by chapter 2's `ra welamu lokue`. Theatre becomes `shela wile lokue`, art-play-place, narrow enough to avoid sweeping every gallery and workshop onto the stage. The doors use registered `welotu keluo`, mixed metal, for bronze; bright metal threads set into their surface carry the visible damascening. Guide's blush is small and bodily. Morris's "girls" and "woman" stay in the citations. Phi follows Guest's eye through the person's height, dark hair, white skin, pale-green garment, and kinder smile for Guide. His final question looks for `wisola piru`, traders exchanging things.
+**Notes:** `wisola lokue` lets Guide call the market ordinary while Guest is still gawping at the roof. His whole answer runs under one `sha ... sho`, opened where he starts and closed where he stops. The sentences between it run on, the way a speech does when nobody interrupts to ask who is talking. The winter Mote-House is the community's meeting hall. In summer the meeting moves to fields beside the river, with Barn Elms carried by chapter 2's `ra welamu lokue`. Theatre becomes `shela wile lokue`, art-play-place, narrow enough to avoid sweeping every gallery and workshop onto the stage. The doors use registered `welotu keluo`, mixed metal, for bronze; bright metal threads set into their surface carry the visible damascening. Guide's blush is small and bodily. Morris's "girls" and "woman" stay in the citations. Phi follows Guest's eye through the person's height, dark hair, white skin, pale-green garment, and kinder smile for Guide. His final question looks for `wisola pirumo`, traders exchanging things.
 
 ## lewonu phewani — The valley neighbours
 
@@ -498,7 +498,7 @@ PROX like thing be. ADD PL ABL DIST place person COORD PL ABL PROX place person 
 (It is a matter of liking. Besides, people from there and people from here often form families together. Those families are usually good.)
 morris: "Well, it's a matter of taste.--Anyhow, the cross between us and them generally turns out well,\""
 
-ne kulo ha to phenui haolu.
+ne kulo ha to phenima haolu.
 NAME kulo PROX PST thoughtful speak.
 (Guide said this thoughtfully.)
 morris: "added he, thoughtfully."
@@ -609,7 +609,7 @@ VOC stone color horse. IMP go.
 (Go, stone-coloured horse!)
 morris: "Come on, Greylocks!\""
 
-ne kulo lo kalora nira to ka tiripe.
+ne kulo lo kalora nirame to ka tiripe.
 NAME kulo PL horse cord PST CAUS quiver.
 (Guide shook the reins.)
 morris: "Therewith he shook the reins,"
@@ -634,7 +634,7 @@ morris: "and we jogged along merrily eastward."
 | The fourteenth century and the Gothic, Saracenic, and Byzantine traditions | The historical categories are Morris's. Phi gives an ancient time and three old styles whose best qualities seem to meet without direct copying. |
 | Plaster, lead, bronze, damascening, buttresses, arcade, cloisters, and baptistry | Morris supplies the precise labels. Phi gives wood and another material, heavy-metal covering, mixed metal, bright inlaid threads, supporting walls, a roofed path on `toreku` arches, and a distant city's ceremonial building. |
 | Men, women, girls, and great-grandfather | These categories remain in the source lines. Phi describes the people, their clothes and appearance, and the three-generation kinship relation. |
-| Market, market carts, produce, selling, and sellers | `wisola lokue` is an exchange-place, `wisola rolutha` an exchange-wagon, and `wisola piru` an exchange trader. Field food and the visible act of exchange carry the rest without assuming money or price. |
+| Market, market carts, produce, selling, and sellers | `wisola lokue` is an exchange-place, `wisola rolutha` an exchange-wagon, and `wisola pirumo` an exchange trader. Field food and the visible act of exchange carry the rest without assuming money or price. |
 | Early peas | Phi gives fresh green seeds; Morris supplies the species and its early season. |
 | The "poor" and "poorly" pun | Phi states insufficient resources and sickness separately. Morris's English carries the shared sound that makes the misunderstanding possible. |
 | Greylocks | Phi addresses the stone-coloured horse. The personal name belongs to Morris. |

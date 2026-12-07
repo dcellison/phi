@@ -18,7 +18,7 @@
   "usage_notes": "Ceramic can name the material or a bounded object, with optional 'themo' for the latter. Composition and firing identify the body; glaze and intended contact supply the next practical distinctions.",
   "examples": [
     {
-      "phi": "ha noru mueta nai.",
+      "phi": "ha norola mueta nai.",
       "translation": "This bowl is ceramic."
     }
   ],

@@ -14,7 +14,7 @@ The module does not replace what Phi already says about devices, movement, and r
 |---|---|
 | Things and processes | `keli` device, `tenoa` tool, `teru` process, `norae` method, `norelu` form, `ruka` complex, `whoa` whole |
 | Boundaries and relations | `norui` boundary, `shuna` edge, `pharune` include, `lorea` connect, `phaliso` network, `ruela` path, `shoeka` route |
-| Movement and recurrence | `selu` flow, `roke` move, `kolua` carry, `sepho` send, `nuri` cycle, `turema` return |
+| Movement and recurrence | `selu` flow, `roke` move, `kolame` carry, `sepho` send, `nuri` cycle, `turema` return |
 | Upkeep and renewal | `thiranu` maintain, `shiroka` repair, `talome` restore, `thenoki` sustain, `sunoe` regenerate, `shorupo` protect |
 | Limits and evidence | `phelona` require, `henoi` enough, `sharoi` exceed, `thenoi` fall short, `masue` measure, `siru` marker, `kirema` criterion, `hi` direct evidence, `ke` inference |
 | Shared life | `sila` community, `phowe` share, `panoru` support, `thonai` responsible |
@@ -219,7 +219,7 @@ PROX system power transfer.
 A `kirowi` is a detectable variation read as information, and its source, medium, and meaning are each worth naming, since a signal can point at a `mirela` state without commanding anything or guaranteeing that the reading is correct.
 
 ```
-ha kirowi terura mirela shelo.
+ha kirowi terura mirela shelema.
 PROX signal system state signify.
 (This signal indicates the system's state.)
 ```

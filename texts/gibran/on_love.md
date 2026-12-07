@@ -23,7 +23,7 @@ ne musatapha ne musatapha koma to ka rihe. shia lo miona to somela. lo miona mae
 (Musatapha raised their head and observed the people. The people fell quiet. Then Musatapha spoke in a loud voice.)
 gibran: "And he raised his head and looked upon the people, and there fell a stillness upon them. And with a great voice he said:"
 
-lu lothea thia whola. no shai shia lo ruela kethua nela ratenu nai lothea ruela thalo.
+lu lothea thia wholeo. no shai shia lo ruela kethua nela ratenu nai lothea ruela thalo.
 [COND [love 2SG invite]]. [IMP [[CONC [[3SG PL path] [[hard COORD steep] be]]] [[love path] walk]]].
 (If love invites you, although its paths are hard and steep, walk the path of love.)
 gibran: "When love beckons to you, follow him, Though his ways are hard and steep."
@@ -64,7 +64,7 @@ shia lue thia raeli kau lo thia tumeki so wepu. lo thia tumeki muila kema phelu.
 (Love will go from your height to your roots. Your roots grip the earth, and love will make them quiver.)
 gibran: "So shall he descend to your roots and shake them in their clinging to the earth."
 
-shia kau miso phea lo [whu roe nira se tiwa] napuro sholei thia so sholei.
+shia kau miso phea lo [whu roe nirame se tiwa] napuro sholei thia so sholei.
 3SG [ALL REFL] [AS [PL [[[REL [INS cord] PASS tie] grain] gather.N]]] 2SG FUT gather.
 (Love will gather you to itself like sheaves of grain tied with cord.)
 gibran: "Like sheaves of corn he gathers you unto himself."
@@ -95,7 +95,7 @@ shia tei thia luwi thia pumeli.
 (Love kneads you until you are flexible.)
 gibran: "He kneads you until you are pliant;"
 
-lila thia wei thoepa phiora thoepa holia nurome thoepa napa kelu shia muo shia thoepa thero thia sepho.
+lila thia wei thoepa phiora thoepa holia nurome thoepa napa kelu shia muo shia thoepa therona thia sepho.
 [PURP 2SG [DAT [sacred spirit]] [[[sacred festival] meal] [sacred bread]] become] 3SG [INTO [3SG [sacred fire]]] 2SG send.
 (Love sends you into its sacred fire so that you become sacred bread for a sacred spirit's festival meal.)
 gibran: "And then he assigns you to his sacred fire, that you may become sacred bread for God’s sacred feast."
@@ -203,7 +203,7 @@ su thia mua howai roe nemo kau womu turema.
 (May you return home in the evening with gratitude.)
 gibran: "To return home at eventide with gratitude;"
 
-su whau thia nulae mua thia korua wei [whu thia meropi] miona thorai nai. su whau thia nulae nia thia lo phimei ta woraka melira nai.
+su whau thia nulae mua thia korua wei [whu thia meropi] miona thoreni nai. su whau thia nulae nia thia lo phimei ta woraka melira nai.
 [OPT [SIMUL 2SG sleep] [LOC [2SG heart]] [DAT [[REL 2SG cherish] person]] bless.N be]. [OPT [SIMUL 2SG sleep] [ON [2SG [PL lip]]] [one [appreciate.N song]] be].
 (While you sleep, may there be a blessing in your heart for the person you cherish. While you sleep, may one song of appreciation be on your lips.)
 gibran: "And then to sleep with a prayer for the beloved in your heart and a song of praise upon your lips."
@@ -214,17 +214,17 @@ gibran: "And then to sleep with a prayer for the beloved in your heart and a son
 ## Complete translation
 
 ```
-pheo ne musatapha to haolu ne malitara sha no wei lo mia nia lothea haolu sho to haolu. ne musatapha ne musatapha koma to ka rihe. shia lo miona to somela. lo miona maeli to kelu. shia roe theisa haoni to haolu. lu lothea thia whola. no shai shia lo ruela kethua nela ratenu nai lothea ruela thalo. lu lothea lo wapile thia lomare. no shai [whu thoa lothea lo wapile se kupe] tiso laeno keluo thena wei thia kaworu po loa lothea kelomi.
+pheo ne musatapha to haolu ne malitara sha no wei lo mia nia lothea haolu sho to haolu. ne musatapha ne musatapha koma to ka rihe. shia lo miona to somela. lo miona maeli to kelu. shia roe theisa haoni to haolu. lu lothea thia wholeo. no shai shia lo ruela kethua nela ratenu nai lothea ruela thalo. lu lothea lo wapile thia lomare. no shai [whu thoa lothea lo wapile se kupe] tiso laeno keluo thena wei thia kaworu po loa lothea kelomi.
 
-lu shia wei thia haolu. no shia theomi. whekai shia haoni lo thia whemura ka po pukate. senao keiro nitho howeli thepalu ka kema pukeri. lothea roe [whu nia koma se wenuha] keluro thena thia so keluro. shia wi themo wolea so tiwa. senao keiro shia nia ha wolea tei thia lumeo thia so tiwa. lothea thia so ka thuroa. senao keiro shia thia lo loremi so kati. shia kau thia raeli so kalei. shia lo [whu mua sileta phelo tiripe] mo ko phaeli loremi so moli palo. shia lue thia raeli kau lo thia tumeki so wepu. lo thia tumeki muila kema phelu. shia lo thia tumeki so ka tiripe. shia kau miso phea lo [whu roe nira se tiwa] napuro sholei thia so sholei.
+lu shia wei thia haolu. no shia theomi. whekai shia haoni lo thia whemura ka po pukate. senao keiro nitho howeli thepalu ka kema pukeri. lothea roe [whu nia koma se wenuha] keluro thena thia so keluro. shia wi themo wolea so tiwa. senao keiro shia nia ha wolea tei thia lumeo thia so tiwa. lothea thia so ka thuroa. senao keiro shia thia lo loremi so kati. shia kau thia raeli so kalei. shia lo [whu mua sileta phelo tiripe] mo ko phaeli loremi so moli palo. shia lue thia raeli kau lo thia tumeki so wepu. lo thia tumeki muila kema phelu. shia lo thia tumeki so ka tiripe. shia kau miso phea lo [whu roe nirame se tiwa] napuro sholei thia so sholei.
 
-lila thia salenu kelu shia thia thapori. lila shia lue thia lo napewa leiro shia thia shireku. shia muo whilo thia kuremi. shia tei thia luwi thia pumeli. lila thia wei thoepa phiora thoepa holia nurome thoepa napa kelu shia muo shia thoepa thero thia sepho. lila thia lo [whu thia korua phelu] kupela sano lothea wei thia ha theula thena so phoa. thue ha sano thia ta lioru korua thiku phanoi so kelu.
+lila thia salenu kelu shia thia thapori. lila shia lue thia lo napewa leiro shia thia shireku. shia muo whilo thia kuremi. shia tei thia luwi thia pumeli. lila thia wei thoepa phiora thoepa holia nurome thoepa napa kelu shia muo shia thoepa therona thia sepho. lila thia lo [whu thia korua phelu] kupela sano lothea wei thia ha theula thena so phoa. thue ha sano thia ta lioru korua thiku phanoi so kelu.
 
 lu thia mua sukima li lothea shea nela li lothea nirelo sheraki. thelao tha thia roe wetha salenu weloni tawemi nela mue lothea thapori tomae pholeni tho wei thia mo welao nai. lokue mawha meluna phelu. thia muo ha lokue so koema. thia so hola. whekai thia li soli hola so mishoa. thia so nuhewa. whekai thia li soli mirae phialu so leiro. lothea li miso loa. lothea li lue miso pilu. lothea mawha thena phelu nela tha shia se phelu tho ma rinu. lothea wei lothea henoi nai.
 
 lu thia lothea. no sha thoepa phiora mua mia korua nai sho ma haolu. no whekai sha mia mua thoepa phiora korua nai sho haolu. no tha thia thue lothea ruela lothea po kulo tho ma remo. lu lothea tha thia lothea kulo parelu tho hekawi. lothea thue thia ruela thia kulo. lothea li tha miso korei tho rinu. lu whau thia lo rinu na phelu thia lothea. su thia ha lo rinu phelu. su thia lue patoku muo larewu kelu. su thia phea thiku luphore nai. ha luphore selu. shia wei shero ha luphore melira meliho.
 
-su thia wo phaeli kipona sano. su thia lothea shelomu nela lue ha shelomu kaworu howela. su thia roe kanu nela siora lorika leiro. su thia mua horathe roe wapile korua nowae. su lao we ta lothea philo thia sha mea sho haolu. su thia mua thaeso therilu. su thia mua lothea ru siora phirena. su thia mua howai roe nemo kau womu turema. su whau thia nulae mua thia korua wei [whu thia meropi] miona thorai nai. su whau thia nulae nia thia lo phimei ta woraka melira nai.
+su thia wo phaeli kipona sano. su thia lothea shelomu nela lue ha shelomu kaworu howela. su thia roe kanu nela siora lorika leiro. su thia mua horathe roe wapile korua nowae. su lao we ta lothea philo thia sha mea sho haolu. su thia mua thaeso therilu. su thia mua lothea ru siora phirena. su thia mua howai roe nemo kau womu turema. su whau thia nulae mua thia korua wei [whu thia meropi] miona thoreni nai. su whau thia nulae nia thia lo phimei ta woraka melira nai.
 ```
 
 ## Translation limits

@@ -31,7 +31,7 @@
 ## III
 
 > **sulopa mua tomi ma nai.**
-> **mawha nuora nia wonepa nai.**
+> **mawha nuore nia wonepa nai.**
 > **lopia phao nila.**
 > **phao sulopa pa pharelo.**
 

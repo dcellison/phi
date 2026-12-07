@@ -57,7 +57,7 @@ The [grammar index](grammar/) leads to the authoritative machinery references an
 
 | Resource | Purpose |
 |---|---|
-| [Minimal-pair baseline](validation/minimal_pairs_baseline.txt) | Grandfathered edit-distance-one pairs used by the validator's collision ratchet. |
+| [Minimal-pair baseline](validation/minimal_pairs_baseline.txt) | Grandfathered content-word pairs one sound or one letter apart, used by the validator's collision ratchet. |
 | [Phonetic-neighbour baseline](validation/phonetic_neighbors_baseline.txt) | Reproducible ranked output from the phonetic-neighbour audit. |
 | [Four-syllable migration ledger](validation/four_syllable_migration.tsv) | Verified record of the completed lexical replacements. |
 | [Retired forms](validation/retired_forms.txt) | Shorter forms barred from lexical reassignment without restricting productive names. |

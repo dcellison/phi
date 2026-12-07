@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rank Phi lexical neighbors by phoneme-feature similarity.
 
-This complements the validator's character edit-distance ratchet.  It is an
+This complements the validator's one-step ratchet.  It is an
 audit and prompt generator, never an automatic rename decision.
 """
 

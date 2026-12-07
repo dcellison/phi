@@ -66,7 +66,7 @@ Always optional; placed after the complete number expression; the counting pamph
 | `kerou` | ke · ro · u | stone |
 | `lirowa` | li · ro · wa | leaf |
 | `pukea` | pu · ke · a | danger |
-| `nuora` | nu · o · ra | food |
+| `nuore` | nu · o · re | food |
 | `napa` | na · pa | bread |
 | `sulopa` | su · lo · pa | soup |
 | `thepalu` | the · pa · lu | garden |

@@ -55,7 +55,7 @@ lopia sui kelua thue repha so wepu. lu repha ki pukate. lopia mua pukea po nai.
 child DUR morning THROUGH bridge FUT go. COND bridge PFV break. child LOC danger POT be.
 (A child will go by way of the bridge in the morning. If the bridge has broken, the child may be in danger.)
 
-lu repha whoa nai nela mia repha nilaki. mia sui shero thalo. mia ta thalo tupeka kolua.
+lu repha whoa nai nela mia repha nilaki. mia sui shero thalo. mia ta thalo tupeka kolame.
 COND bridge whole be COORD 1SG bridge inspect. 1SG DUR night walk. 1SG one walk burden carry.
 (If the bridge is whole and I inspect it, I walk during the night. I bear the burden of one walk.)
 
@@ -127,7 +127,7 @@ mia ha kirema phelu. whekai ta thilou manolu. sua repha nilaki.
 1SG PROX criterion hold. CONTR one inquire stay. who bridge inspect.
 (I hold this criterion. However, one question remains. Who inspects the bridge?)
 
-mia ha shemu repha nilaki. whekai mia theula nilaki tupeka po ma kolua. mia ha thilou ma lilea. mia sui ha norawhi repha hi nila.
+mia ha shemu repha nilaki. whekai mia theula nilaki tupeka po ma kolame. mia ha thilou ma lilea. mia sui ha norawhi repha hi nila.
 1SG PROX moment bridge inspect. CONTR 1SG UNIV inspect burden POT NEG carry. 1SG PROX inquire NEG clarify. 1SG DUR PROX dusk bridge DIR see.
 (I inspect the bridge on this occasion. However, I cannot carry the burden of every inspection. I do not resolve this question. At dusk, I see the bridge directly.)
 ```

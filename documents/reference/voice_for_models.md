@@ -197,7 +197,7 @@ A dictionary entry's opening (rilowa, assign). Before:
 
 After:
 
-> To designate someone as the expected performer of a task. The verb reports the designation and stops there: whether the assigner had standing, and whether the person accepts, are the next sentences, not this one. Refusal, 'naweri' (refuse), remains a full answer.
+> To designate someone as the expected performer of a task. The verb reports the designation and stops there: whether the assigner had standing, and whether the person accepts, are the next sentences, not this one. Refusal, 'rilano' (refuse), remains a full answer.
 
 The eight-item denial tail became one boundary stated as what the word does, plus the one neighbor that completes the picture.
 

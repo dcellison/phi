@@ -1,11 +1,11 @@
 {
-  "word": "naweri",
+  "word": "rilano",
   "gloss": "refuse",
-  "ipa": "/n̪ä.ˈwe̞.ri/",
+  "ipa": "/ri.ˈlä.n̪o̞/",
   "syllables": [
-    "na",
-    "we",
-    "ri"
+    "ri",
+    "la",
+    "no"
   ],
   "pos": "verb",
   "valency": "transitive",
@@ -13,13 +13,13 @@
     "decline",
     "reject"
   ],
-  "description": "At the workbench, a learner agrees to watch but refuses the chisel. 'naweri' gives an explicit no to something presented for acceptance, belief, participation, or action. It can decline an offer or reject a claim without attacking the person who presented it and without supplying a reason.",
-  "articulatory_notes": "Place the tongue tip against the backs of the upper front teeth for voiced dental 'n' and let air pass through the nose into open central unrounded 'a'. Round the lips and raise the back of the tongue for voiced 'w', then unround into stressed middle-height front 'e'. Make a tap or short trill with the tongue tip for 'r' and finish with high-front unrounded 'i'.",
-  "sound_symbolism": "The opening is shared with 'nawo' (agree), so the two words sound like neighbouring answers rather than unrelated moral camps. 'naweri' continues through an extra turn of the tongue before its bright final vowel. The refusal has its own unmistakable shape.",
+  "description": "At the workbench, a learner agrees to watch but refuses the chisel. 'rilano' gives an explicit no to something presented for acceptance, belief, participation, or action. It can decline an offer or reject a claim without attacking the person who presented it and without supplying a reason.",
+  "articulatory_notes": "Begin with a tap or short trill of the tongue tip at the alveolar ridge for 'r' and release into high-front unrounded 'i'. Touch the ridge again for voiced 'l', let air pass along the sides of the tongue, and open into stressed central unrounded 'a'. Place the tongue tip against the backs of the upper front teeth for voiced dental 'n' and finish with middle-height back rounded 'o'.",
+  "sound_symbolism": "Three voiced consonants made with the tongue tip follow one another, each releasing into a different vowel. The word shares no syllable with 'nawo' (agree) or 'naweso' (consensus), so a refusal is hard to mishear as either.",
   "usage_notes": "Whatever is refused is the direct object, though it may be omitted when already clear. An offer, request, claim, or course can each receive this answer. The event-noun rule supplies refusal. 'ma nawo' says that positions do not coincide, while 'whakeru' (object) identifies a problem in a claim, premise, or inference. A speaker who refuses their own earlier words strongly disavows them; a neutral correction can instead name the error and replace the claim.",
   "examples": [
     {
-      "phi": "mia ha loami naweri.",
+      "phi": "mia ha loami rilano.",
       "translation": "I refuse this gift."
     }
   ],

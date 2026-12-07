@@ -23,7 +23,7 @@ OPT 3SG REFL conscience careful attend. OPT 3SG gentle speak. OPT 3SG gentle be.
 (May they attend carefully to their own conscience. May they speak gently. May they be gentle.)
 fausboll: "and conscientious and of soft speech, gentle,"
 
-su shia thoru ma nai.
+su shia thoruna ma nai.
 OPT 3SG proud NEG be.
 (May they not be proud.)
 fausboll: "not proud,"
@@ -158,13 +158,13 @@ OPT NONE person LOC UNIV place different person small see.
 (May no person anywhere regard another person with contempt.)
 fausboll: "let him not despise (another) in any place,"
 
-su mawha miona lue korua thero sola lue laeno thimu korua thero wei phirae miona peloma pula.
+su mawha miona lue korua therona sola lue laeno thimu korua therona wei phirae miona peloma pula.
 OPT NONE person ABL heart fire DISJ ABL long time heart fire DAT different person harmful wish.
 (May no person wish harm on another person, whether from anger or from long-held anger.)
 fausboll: "let him not out of anger or resentment wish harm to another."
 ```
 
-**Notes:** `peshu` covers deliberate spoken and enacted deception, but it is intransitive. The causative therefore states the source relation fully: deception makes another mistaken. Contempt remains registered as `thiku nila`: one person sees another as small. `theula lokue` gives Fausböll's "any place" rather than `theula noa`, every position. The paired source feelings are no longer collapsed into one token. `korua thero` is heart-fire; `laeno thimu korua thero` is heart-fire carried through a long time, the lingering quality that separates resentment from a passing flare.
+**Notes:** `peshu` covers deliberate spoken and enacted deception, but it is intransitive. The causative therefore states the source relation fully: deception makes another mistaken. Contempt remains registered as `thiku nila`: one person sees another as small. `theula lokue` gives Fausböll's "any place" rather than `theula noa`, every position. The paired source feelings are no longer collapsed into one token. `korua therona` is heart-fire; `laeno thimu korua therona` is heart-fire carried through a long time, the lingering quality that separates resentment from a passing flare.
 
 ### Verse 7: The unbounded friendly mind
 
@@ -205,7 +205,7 @@ OPT PROX heart blocked NEG be.
 (May this heart not be blocked.)
 fausboll: "unobstructed,"
 
-su ha korua whuo laeno thimu korua thero nai. su ha korua whuo nua lo phirae miona peloma lorea nai.
+su ha korua whuo laeno thimu korua therona nai. su ha korua whuo nua lo phirae miona peloma lorea nai.
 OPT PROX heart WITHOUT long time heart fire be. OPT PROX heart WITHOUT COM PL different person harmful connect be.
 (May this heart be free of long-held anger. May this heart be free of harmful connections with other people.)
 fausboll: "without hatred, without enmity."
@@ -237,7 +237,7 @@ fausboll: "this (way of) living they say is the best in this world."
 (A person who does not hold fixed views is virtuous.)
 fausboll: "10. He who, not having embraced (philosophical) views, is virtuous,"
 
-shia sholu sorai phelu.
+shia sholu sorame phelu.
 3SG complete insight hold.
 (They have complete insight.)
 fausboll: "endowed with (perfect) vision,"
@@ -248,7 +248,7 @@ POST 3SG [PL sense pleasant crave] calm CAUS be 3SG NONE time INTO born parent b
 fausboll: "after subduing greediness for sensual pleasures, will never again go to a mother’s womb."
 ```
 
-**Notes:** `remo kire`, thought-shapes, is the registered composition for fixed views; `ma phelu` says that the person does not hold them. `taleri` gives virtue its own quality rather than replacing a disposition with one well-judged act. `sholu sorai` is complete insight; it accounts for perfection and the depth of vision. `lo morae nirelo` names sensory pleasures, and the event noun of `wurashi` names craving for them. Causative `shena ka nai` calms that craving, a Phi rendering of subduing that does not borrow domination as a metaphor for the mind. `mawha thimu` says never, `turema` says return, and future `so` marks the prediction. `thowia phao mokura`, a birth parent's belly, keeps the womb concrete without pre-empting Phi's separate, scenario-led work on reproductive anatomy.
+**Notes:** `remo kire`, thought-shapes, is the registered composition for fixed views; `ma phelu` says that the person does not hold them. `taleri` gives virtue its own quality rather than replacing a disposition with one well-judged act. `sholu sorame` is complete insight; it accounts for perfection and the depth of vision. `lo morae nirelo` names sensory pleasures, and the event noun of `wurashi` names craving for them. Causative `shena ka nai` calms that craving, a Phi rendering of subduing that does not borrow domination as a metaphor for the mind. `mawha thimu` says never, `turema` says return, and future `so` marks the prediction. `thowia phao mokura`, a birth parent's belly, keeps the womb concrete without pre-empting Phi's separate, scenario-led work on reproductive anatomy.
 
 ---
 
@@ -260,7 +260,7 @@ lothea thole
 [whu [welao thena sheraki] thesani phelu nela noalu ki kelu] miona ha thena na phoa.
 su shia po phoa. su shia serathi nai.
 su shia miso sharino thesa theonu.
-su shia moli haolu. su shia moli nai. su shia thoru ma nai.
+su shia moli haolu. su shia moli nai. su shia thoruna ma nai.
 
 su shia nuloe nai. su shia roe phina riola se panoru.
 su shia phina naseru phelu. su shia whuo tupeka nai.
@@ -286,7 +286,7 @@ su theula miona nela theula limoe siora korua phelu.
 
 su mawha miona roe peshu phirae miona phelira ka nai.
 su mawha miona mua theula lokue phirae miona thiku nila.
-su mawha miona lue korua thero sola lue laeno thimu korua thero wei phirae miona peloma pula.
+su mawha miona lue korua therona sola lue laeno thimu korua therona wei phirae miona peloma pula.
 
 thowia phao miso lioru mua pukea nai. shia sui ha pukea miso ta lopia shorupo.
 su theula miona phea ha shorupo wea theula miona nela wea theula limoe [mawha norui lothea korua] sorila.
@@ -295,13 +295,13 @@ su shia wea theula lokue lothea sorila.
 su shia [mawha norui lothea korua] sorila.
 su shia leo muila nela phou muila nela thue muila ha korua sorila.
 su ha korua noraku ma nai.
-su ha korua whuo laeno thimu korua thero nai. su ha korua whuo nua lo phirae miona peloma lorea nai.
+su ha korua whuo laeno thimu korua therona nai. su ha korua whuo nua lo phirae miona peloma lorea nai.
 
 su shia sui [whano sola thalo sola meilo sola ruemi] sui theula waeli thimu wei ha korua miso menai.
 ha liona ruela mua ha muila mo ko welao ti nai.
 
 [whu lo remo kire ma phelu] miona taleri nai.
-shia sholu sorai phelu.
+shia sholu sorame phelu.
 pheo shia [lo morae nirelo wurashi] shena ka nai shia mawha thimu muo thowia phao mokura so turema.
 ```
 
@@ -325,7 +325,7 @@ The gap log records each place where Phi composes or narrows Fausböll's wording
 | great; large | `whalo`; `whalo` | Phi uses the same ordinary size word for both and does not add intensity merely to preserve two English labels. |
 | seeking birth | `wea thowia shua` | The not-yet-born come toward birth without being assigned an intention. |
 | deceive another | `roe peshu phirae miona phelira ka nai` | Deliberate deception causes the other person to be mistaken. |
-| anger; resentment; hatred; enmity | `korua thero`; `laeno thimu korua thero`; `nua lo phirae miona peloma lorea` | Anger is heart-fire, resentment and hatred add duration, and enmity becomes a harmful connection with other people. |
+| anger; resentment; hatred; enmity | `korua therona`; `laeno thimu korua therona`; `nua lo phirae miona peloma lorea` | Anger is heart-fire, resentment and hatred add duration, and enmity becomes a harmful connection with other people. |
 | mother | `thowia phao` | Birth parent states the relevant relation without adding a gender class. |
 | only child | `miso ta lopia` | Exact one carries the quantity; Phi does not place restrictive `li` on a number. |
 | world | `theula lokue` | Every place renders the world's extent distributively. |
@@ -334,7 +334,7 @@ The gap log records each place where Phi composes or narrows Fausböll's wording
 | as long as awake | `sui theula waeli thimu` | The universal quantity makes the whole span of conscious time explicit. |
 | philosophical views | `remo kire` | The registered thought-shapes are fixed views. |
 | virtuous | `taleri` | A Philosophical Reasoning adjective and its quality noun carry the source's ethical disposition. |
-| perfect vision | `sholu sorai` | Complete insight accounts for vision and its perfection. |
+| perfect vision | `sholu sorame` | Complete insight accounts for vision and its perfection. |
 | greed for sensual pleasures | `lo morae nirelo wurashi shena ka nai` | Sensory pleasure stays distinct from craving; causative calm renders subduing without a domination metaphor. |
 | a mother's womb; never again | `thowia phao mokura`; `mawha thimu ... so turema` | A birth parent's belly is the nearest available anatomy; the prediction of no return remains explicit. |
 | optional vocabulary | `thesani`; `naseru`; `sharino`; `serathi`; `taleri`; `wurashi` | The translation uses the full lexicon. Skill and obligation come from their existing paths; conscience, integrity, virtue, and craving use the modules in which their distinctions belong. |

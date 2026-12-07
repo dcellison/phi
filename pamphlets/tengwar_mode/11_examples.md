@@ -81,7 +81,7 @@ mia ko lothea sano.
 ```
 
 ```
-wi himo piru mua silawo nai.
+wi himo pirumo mua silawo nai.
 two HUM.CLF trader LOC village be.
 (Two traders are at the village.)
 ```

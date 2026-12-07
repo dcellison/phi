@@ -11,13 +11,13 @@ python3 -m pip install --requirement project/requirements.txt
 Checks the entire language for internal consistency, and runs in CI on every pull request:
 
 - **Lexicon integrity**: complete Draft 2020-12 schema validation, phonotactic legality of every word, `syllables` arrays matching canonical hiatus syllabification, canonical IPA and serialization, gloss-derived filenames, structured Phi examples, prose-contract coverage, duplicate words, and duplicate glosses (warning).
-- **Minimal-pair ratchet**: two content words at edit distance 1 are an error unless grandfathered in `documents/validation/minimal_pairs_baseline.txt`, which may only shrink.
+- **Minimal-pair ratchet**: two content words one sound or one letter apart are an error unless grandfathered in `documents/validation/minimal_pairs_baseline.txt`, which may only shrink.
 - **Documentation examples**: every Phi word quoted in `documents/`, `project/`, `manual/`, `pamphlets/`, `primer/`, `texts/`, `CLAUDE.md`, `kia.md`, and `README.md` must exist in the vocabulary, except a valid productive name-form selected by `ne`. The validator checks fenced code blocks and *italicized/bold* spans. It also rejects a noun phrase that combines `lo` with a numeral or quantifier while preserving deliberately marked counterexamples.
 - **Source citations**: every labeled literary citation must occur verbatim in its stored source, and each source clause belongs to one aligned unit.
 - **Productive names**: after `ne`, a name-form absent from the current lexicon must be lowercase, content-shaped, and two, three, or four syllables. Any legal four-syllable candidate is accepted without consulting lexical history. A name may match a current lexicon entry only when that entry is a content word; every current function and other non-content form remains unavailable.
 - **Three-syllable ceiling**: every lexical form must have at most three syllables, with no exception. The finite migration ledger records completed replacements rather than authorizing old forms.
 - **Compound registry**: every member word of a compound in `documents/reference/compounds.md` must exist in the lexicon, no registry row repeats, and the generated Part VII compound reference must match what the registry would generate.
-- **Collision check for new coinages**: `neighbors WORD` lists every existing word within edit distance 1 of a candidate.
+- **Collision check for new coinages**: `neighbors WORD` lists every existing word one sound or one letter from a candidate. A fricative digraph counts as one sound.
 
 ```bash
 python3 scripts/validate_examples.py                 # full check

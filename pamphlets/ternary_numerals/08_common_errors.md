@@ -57,10 +57,10 @@ Grammatical, and for some eggs even right: the lexicon licenses `themo` for an e
 
 **Wrong:**
 ```
-*wi himo phemi nela ta shao themo noru sholei.
+*wi himo phemi nela ta shao themo norola sholei.
 ```
 
-You cannot add two guests to three bowls: addition requires commensurable quantities. Count the guests, count the bowls, and relate them with an ordinary sentence (`theli phemi ta noru howela.` — each guest receives a bowl). This same-kind rule applies to addition and subtraction; multiplication uses a counted quantity plus a bare factor, and division may relate a total to differently classified recipients or groups.
+You cannot add two guests to three bowls: addition requires commensurable quantities. Count the guests, count the bowls, and relate them with an ordinary sentence (`theli phemi ta norola howela.` — each guest receives a bowl). This same-kind rule applies to addition and subtraction; multiplication uses a counted quantity plus a bare factor, and division may relate a total to differently classified recipients or groups.
 
 ### Error 6: no operand boundary
 

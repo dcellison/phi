@@ -22,7 +22,7 @@ Alveolar [n] and [t] are accepted in conversation. The dental position is a comm
 
 ## Reading ph as English f
 
-English spelling teaches many readers that `ph` means [f]. Careful Phi **ph** /ɸ/ uses only the lips, with air passing through a narrow gap. Practise the contrast between the lip-and-teeth contact of English "file" and the two-lip opening in `phiro`.
+English spelling teaches many readers that `ph` means [f]. Careful Phi **ph** /ɸ/ uses only the lips, with air passing through a narrow gap. Practise the contrast between the lip-and-teeth contact of English "file" and the two-lip opening in `phirole`.
 
 Conversational [f] is accepted. Learning /ɸ/ gives access to the reference form without making [f] a lesser accent.
 

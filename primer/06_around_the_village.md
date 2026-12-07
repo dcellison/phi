@@ -22,13 +22,13 @@
 > **melu shua.**
 > melu: **kia lopia. kia lohau.**
 > lopia: **kia melu.**
-> **lopia lue phitura phialu kolua.**
+> **lopia lue phitura phialu kolame.**
 
 | new word | say it | it means |
 |---|---|---|
 | phitura | phi · tu · ra | well |
 | shua | shu · a | come |
-| kolua | ko · lu · a | carry |
+| kolame | ko · la · me | carry |
 
 *A friend at the village well (where friends are usually found), and the child carries water from it. Read that last sentence once with its relations in view: who, from where, what, and only then the doing. By now your ear waits for the verb without being told to.*
 
@@ -54,14 +54,14 @@
 > **lopia mua womu nai.**
 > **lopia wei phao peloru loa.**
 > **phao peloru howela.**
-> **sileta keru loa.**
+> **sileta kerui loa.**
 
 | new word | say it | it means |
 |---|---|---|
-| keru | ke · ru | bright |
+| kerui | ke · ru · i | bright |
 | horae | ho · ra · e | radiant |
 
-*Home again, and the flower is given onward: received at the well, delivered to the parent, worth more at each handing. The last line chooses a characteristic Phi image:* sileta keru loa, *the sun gives brightness. The plain* sileta horae nai *calls the sun radiant; this sentence reuses the giving verb that moved the flower.*
+*Home again, and the flower is given onward: received at the well, delivered to the parent, worth more at each handing. The last line chooses a characteristic Phi image:* sileta kerui loa, *the sun gives brightness. The plain* sileta horae nai *calls the sun radiant; this sentence reuses the giving verb that moved the flower.*
 
 > **lopia nulae. lohau nulae. phao nulae. wheo nulae.**
 > **misheko rihe.**

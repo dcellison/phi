@@ -14,8 +14,8 @@ The module does not replace what Phi already says about bodies and their care. I
 |---|---|
 | Body and experience | `weloni` body, `mashuri` flesh, `phaelo` feel, `morae` sense, `kipona` pain, `sikoru` itch, `numaro` numbness, `tiphori` tingling, `wiloru` dizziness, `mokela` sick, `mokura` belly, `lorika` blood, `siwe` sweat, `suhari` saliva |
 | Ordinary bodily acts | `whunei` breathe, `kehota` cough, `mupelo` vomit, `lisaku` lick, `pumari` suck, `nishoku` sneeze, `ketumi` hiccup, `rumeka` belch, `murase` swell, `kesiri` shrink, `nulae` sleep, `therilu` rest |
-| Health and care | `sunai` health, `wolu` healthy, `theama` care, `theala` heal, `nepha` medicine, `naphe` help, `panoru` support, `thuleni` comfort, `shorupo` protect, `shurano` safe, `pukea` danger |
-| Autonomy and interaction | `lesawi` consent, `palo` touch, `loa` give, `kanu` choose, `nawo` agree, `naweri` refuse, `kelomi` accept, `thekao` acknowledge, `nawea` respect, `kawhera` coerce, `whepelo` retaliate, `hasi` wait, `pi` politeness, `wa` question |
+| Health and care | `sunai` health, `wolumi` healthy, `theama` care, `theala` heal, `nepha` medicine, `naphe` help, `panoru` support, `thuleni` comfort, `shorupo` protect, `shurano` safe, `pukea` danger |
+| Autonomy and interaction | `lesawi` consent, `palo` touch, `loa` give, `kanu` choose, `nawo` agree, `rilano` refuse, `kelomi` accept, `thekao` acknowledge, `nawea` respect, `kawhera` coerce, `whepelo` retaliate, `hasi` wait, `pi` politeness, `wa` question |
 | Explanation and understanding | `reo` meaning, `thelima` describe, `solae` explain, `lilea` clarify, `shelomu` understand, `sano` know, `nohero` believe, `nila` see, `hea` hear |
 | Evidence and modality | `masue` measure, `siru` marker, `sirami` record, `sherewa` claim, `thesori` evidence, `remotha` reason, `kirema` criterion, `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `na` necessity, `ma` negation, and separately preserved source material |
 | Planning and status | `winora` plan, `hasoru` pending |
@@ -43,7 +43,7 @@ Most daily conversation can stop at `muneki`, the Household word for a latrine. 
 Philosophical Reasoning and Medical and Bodily Care share `wurashi`, crave. A person may use it for food, a substance, an activity, or another repeated satisfaction that feels hard to set aside. The report names pressure in desire; it neither supplies a diagnosis nor turns the person into a moral category.
 
 ```
-mia ha nuora wurashi.
+mia ha nuore wurashi.
 1SG PROX food crave.
 (I crave this food.)
 ```
@@ -235,7 +235,7 @@ mia ha mikasu reo ma shelomu.
 (I do not understand the meaning of this dose.)
 ```
 
-A care conversation can keep its parts visible. The record and its meaning come first; the proposed action, expected effect, and uncertainty follow. Alternatives and questions lead to the person's `lesawi` or `naweri`. Separate clauses let each part make its own claim.
+A care conversation can keep its parts visible. The record and its meaning come first; the proposed action, expected effect, and uncertainty follow. Alternatives and questions lead to the person's `lesawi` or `rilano`. Separate clauses let each part make its own claim.
 
 ## Effects, allergy, and contraindication
 

@@ -2,7 +2,7 @@
 
 ## What speech does between people
 
-A person says `mia naweri`, "I refuse." The sentence may protect a boundary, end pressure, or provoke someone who expected obedience. Its ethics cannot be read from softness alone.
+A person says `mia rilano`, "I refuse." The sentence may protect a boundary, end pressure, or provoke someone who expected obedience. Its ethics cannot be read from softness alone.
 
 Right Speech asks how accuracy and care serve the utterance's purpose. Peace linguistics adds a relational question: what does that utterance make easier or harder between the people involved?
 

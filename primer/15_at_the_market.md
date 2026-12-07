@@ -5,7 +5,7 @@
 ## I
 
 > **lo mia kau silawo wepu.**
-> **lopia lo powea kolua.**
+> **lopia lo powea kolame.**
 > **ta lipha powea. wi lipha powea. ta shao lipha powea.**
 
 | new word | say it | it means |
@@ -22,13 +22,13 @@
 
 > **miona mua silawo nai.**
 > **wi himo miona mua silawo nai.**
-> **ta themo tomi. wi themo noru.**
+> **ta themo tomi. wi themo norola.**
 
 | new word | say it | it means |
 |---|---|---|
 | himo | hi · mo | (classifier: people) |
 | themo | the · mo | (classifier: objects) |
-| noru | no · ru | bowl |
+| norola | no · ro · la | bowl |
 
 *Two people are ready to exchange at the market, counted with* himo, *the people-classifier. Their table holds made things counted with* themo. *A food egg could also take* themo *when its detached material use is the point. Four classifiers are available: people, living things, detached or crafted objects, and, in the next scene, things you cannot hold.*
 

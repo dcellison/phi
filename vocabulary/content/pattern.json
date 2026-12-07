@@ -1,26 +1,27 @@
 {
-  "word": "sena",
+  "word": "senami",
   "gloss": "pattern",
-  "ipa": "/ˈse̞.n̪ä/",
+  "ipa": "/se̞.ˈn̪ä.mi/",
   "syllables": [
     "se",
-    "na"
+    "na",
+    "mi"
   ],
   "pos": "noun",
   "search_terms": [
     "recurring structure",
     "repeated design"
   ],
-  "description": "When an arrangement recurs clearly enough to be followed or expected, it has a 'sena' (pattern). The repetitions may vary without losing that relation. 'telui' (rhythm) unfolds through time, while 'senalu' (style) gathers characteristic choices across works.",
-  "articulatory_notes": "Send unvoiced air through a narrow channel at the alveolar ridge for stressed 's' and open into middle-height front 'e'. Move the tongue tip to the backs of the upper teeth for voiced dental 'n', keep nasal airflow, and finish with open central 'a'.",
+  "description": "When an arrangement recurs clearly enough to be followed or expected, it has a 'senami' (pattern). The repetitions may vary without losing that relation. 'telui' (rhythm) unfolds through time, while 'senalu' (style) gathers characteristic choices across works.",
+  "articulatory_notes": "Send unvoiced air through a narrow channel at the alveolar ridge for 's' and open into middle-height front 'e'. Move the tongue tip to the backs of the upper teeth for voiced dental 'n', keep nasal airflow, and open into stressed central 'a'. Close the lips for voiced nasal 'm' and finish with high-front 'i'.",
   "examples": [
     {
-      "phi": "mia ha sena nila.",
+      "phi": "mia ha senami nila.",
       "translation": "I see this pattern."
     }
   ],
   "pillars": {
-    "art-nouveau-aesthetics": "Art Nouveau patterns often repeat leaves, stems, or curves without making every return identical. 'sena' includes that balance of recurrence and variation."
+    "art-nouveau-aesthetics": "Art Nouveau patterns often repeat leaves, stems, or curves without making every return identical. 'senami' includes that balance of recurrence and variation."
   },
   "semantic_domains": {
     "aesthetic": "recurring arrangement perceived in ornament, sound, movement, or another form",

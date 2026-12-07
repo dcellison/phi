@@ -29,7 +29,7 @@ Eleven roots widen the path beyond systems, processes, and observation.
 | Phi | Working sense | Why it belongs here |
 |---|---|---|
 | `moreke` | mammal; an endothermic animal class whose members nurse young with milk | Its definition identifies a class through bodily traits and includes humans without replacing `miona` person. |
-| `teluno` | amphibian; an animal class whose life commonly crosses water and land | The class is useful when a habitat or life cycle matters, while frog and salamander names may remain exact source terms. |
+| `telame` | amphibian; an animal class whose life commonly crosses water and land | The class is useful when a habitat or life cycle matters, while frog and salamander names may remain exact source terms. |
 | `shaemu` | organic; living-derived or growth-formed | It describes matter and form through their relation to life; `woeli` natural remains broader. |
 | `nunoa` | forager; a gatherer of food from uncultivated land | Foraging joins ecological knowledge to practical work. Work, Craft, and Repair teaches the labor side of the same role. |
 | `telo` | farmer; a cultivator of land and food crops | Land, seasons, and living growth shape the role; its sustained labor places it in the Work module as well. |
@@ -94,7 +94,7 @@ The verbs in this table receive their event or result nouns through Phi's ordina
 
 Hot weather, damp air, and a bright clearing are ordinary experiences, and Phi already describes them. Monitoring asks a different question. It needs to identify the condition that may vary before any speaker decides that the present temperature is hot, the humidity uncomfortable, or the illumination sufficient.
 
-`sumeri` names temperature as that neutral thermal condition. `wimura` selects water vapour in air, while `wirua` remains available for wet matter or air that feels damp. `keruma` follows light received at a place or surface; `keru` brightness, `pholuo` luminosity, and `horae` radiance describe neighbouring visible qualities.
+`sumeri` names temperature as that neutral thermal condition. `wimura` selects water vapour in air, while `wirua` remains available for wet matter or air that feels damp. `keruma` follows light received at a place or surface; `kerui` brightness, `pholuo` luminosity, and `horae` radiance describe neighbouring visible qualities.
 
 ```
 lo mia ha sumeri nela ha wimura nela ha keruma somethi.
@@ -121,7 +121,7 @@ One forest can hold several useful ecosystem boundaries at once, drawn for diffe
 `menuro` joins a place to the conditions a particular organism needs there, and the same grove can be habitat in one season and not the next. Watching an animal at a place says nothing yet about whether the place supplies its food, its shelter, or its way to raise young.
 
 ```
-ha koshira ha teluno menuro nai.
+ha koshira ha telame menuro nai.
 PROX grove PROX amphibian habitat be.
 (This grove is a habitat for this amphibian.)
 ```
@@ -175,7 +175,7 @@ PROX runoff ABL field TOWARD river flow.
 ```
 
 ```
-wiralu munari kolua.
+wiralu munari kolame.
 runoff sediment carry.
 (The runoff carries sediment.)
 ```
@@ -343,7 +343,7 @@ PROX state COORD PROX baseline same NEG be.
 `herani` names a pattern already seen across ordered observations, without supplying its cause or promising it continues. `reteru` is a representation built for a purpose, and it stays a representation, never the ecosystem or future it stands in for.
 
 ```
-ha herani nomiki thuroa shelo.
+ha herani nomiki thuroa shelema.
 PROX trend concentration grow signify.
 (This trend indicates increasing concentration.)
 ```

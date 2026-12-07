@@ -9,8 +9,8 @@ An adjective stands before its noun:
 | Phi | Literal gloss | English |
 |---|---|---|
 | **serao shiro** | old tree | an old tree |
-| **welao nuora** | good food | good food |
-| **mioru lei** | beautiful harmony | beautiful harmony |
+| **welao nuore** | good food | good food |
+| **mioru leini** | beautiful harmony | beautiful harmony |
 
 Several descriptors may stack: **serao mioru shelu** is an old, beautiful book. Phi sets no universal hierarchy among adjective meanings. Order changes which description has wider scope or receives earlier attention, so a speaker should keep the sequence that makes the intended grouping easiest to recover.
 

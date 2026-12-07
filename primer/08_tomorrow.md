@@ -10,7 +10,7 @@
 > **lo mia muila so muholi.**
 > **lo mia wei muila thinoe so loa.**
 > **pheralu so lepa.**
-> **sileta keru so loa.**
+> **sileta kerui so loa.**
 > **lo peloru so sheloa.**
 
 | new word | say it | it means |
@@ -31,7 +31,7 @@
 > melu: **kia. wa lo mia muila so muholi.**
 > phao: **lia. whelani.**
 > **phao muila muholi. melu muila muholi.**
-> **lopia thinoe kolua.**
+> **lopia thinoe kolame.**
 > **lopia wei muila thinoe loa.**
 
 *Notice the friend's question still carries* so *: at the door, the digging is still ahead, and four sentences later it is simply happening, unmarked, now. Tomorrow keeps turning into today; the particles keep up.*

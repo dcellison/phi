@@ -102,7 +102,7 @@ gibran: "but seek not to make them like you. For life goes not backward nor tarr
 ### Bow, arrow, and archer
 
 ```
-thia lo luwi tenoa nai. ha lo tenoa nira phelu. thia lo phomila phea lo [whu wapi] lima tekari tiso thena lue ha lo tenoa se sepho.
+thia lo luwi tenoa nai. ha lo tenoa nirame phelu. thia lo phomila phea lo [whu wapi] lima tekari tiso thena lue ha lo tenoa se sepho.
 [2SG] [PL [flexible tool]] be. [PROX PL tool] cord hold. [[2SG] [PL offspring]] [AS [PL [[REL fly] alive straight sharp thing]]] [ABL [PROX PL tool]] PASS send.
 (You are flexible tools. These tools hold cord. Your offspring are sent from these tools as living, straight, sharp things that fly.)
 gibran: "You are the bows from which your children as living arrows are sent forth."
@@ -122,7 +122,7 @@ su lila thia siora nai thia mua ha miona manuwe luwi kelu.
 (May you become flexible in this person's hand so that you are joyful.)
 gibran: "Let your bending in the Archer’s hand be for gladness;"
 
-ha miona [whu wapi] lima tekari tiso thena lothea. ha mureo luwi tenoa nira phelu. ha miona we ha tenoa lothea. wi lothea senao nai.
+ha miona [whu wapi] lima tekari tiso thena lothea. ha mureo luwi tenoa nirame phelu. ha miona we ha tenoa lothea. wi lothea senao nai.
 [PROX person] [[REL fly] alive straight sharp thing] love. [PROX stable flexible tool] cord hold. [PROX person] [ALSO [PROX tool]] love. [two love] same be.
 (This person loves a living, straight, sharp thing that flies. This stable, flexible tool holds cord. This person also loves this tool. The two loves are the same.)
 gibran: "For even as he loves the arrow that flies, so He loves also the bow that is stable."
@@ -141,7 +141,7 @@ thia wei lo shia thia lothea po loa. whekai lo shia lo remo phelu. ha lo remo th
 
 lila thia phea lo shia nai thia po meloa. whekai lioru wea luera ma wepu nela shia nua luera philo ma manolu. no thelao tha thia lo shia phea thia ka kelu tho ma mesatu.
 
-thia lo luwi tenoa nai. ha lo tenoa nira phelu. thia lo phomila phea lo [whu wapi] lima tekari tiso thena lue ha lo tenoa se sepho. ta ruela mawha lumae phelu. ta siru mua ha ruela nai. ha lo thena wea ha siru wapi. ta himo miona roe ha lo tenoa ha lo thena sepho. ha miona ha siru nila. lila ha lo thena reshi nela wuero wapi ha miona puro thia luwi ka kelu. su lila thia siora nai thia mua ha miona manuwe luwi kelu. ha miona [whu wapi] lima tekari tiso thena lothea. ha mureo luwi tenoa nira phelu. ha miona we ha tenoa lothea. wi lothea senao nai.
+thia lo luwi tenoa nai. ha lo tenoa nirame phelu. thia lo phomila phea lo [whu wapi] lima tekari tiso thena lue ha lo tenoa se sepho. ta ruela mawha lumae phelu. ta siru mua ha ruela nai. ha lo thena wea ha siru wapi. ta himo miona roe ha lo tenoa ha lo thena sepho. ha miona ha siru nila. lila ha lo thena reshi nela wuero wapi ha miona puro thia luwi ka kelu. su lila thia siora nai thia mua ha miona manuwe luwi kelu. ha miona [whu wapi] lima tekari tiso thena lothea. ha mureo luwi tenoa nirame phelu. ha miona we ha tenoa lothea. wi lothea senao nai.
 ```
 
 ## Translation limits

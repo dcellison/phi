@@ -80,7 +80,7 @@ THROUGH one arch 1SG SOME garden PST see. garden BEHIND home PST be.
 (Through one of the stone arches, I saw part of a garden behind the house.)
 morris: "one of which showed a glimpse of a garden beyond,"
 
-leo lo toreku laeno moru phanoi ru keru kolai to phelu.
+leo lo toreku laeno moru phanoi ru kerui kolai to phelu.
 ABOVE PL arch long wall portion INTS bright pigment PST hold.
 (Above the stone arches, a long stretch of wall held bright pigment.)
 morris: "and above them a long space of wall gaily painted"
@@ -161,7 +161,7 @@ PL garment BETWEEN ancient society garment shape COORD old society simple garmen
 (Their clothing stood between the style of an ancient society and a simpler style from an old society. Clearly, however, it followed neither.)
 morris: "In short, their dress was somewhat between that of the ancient classical costume and the simpler forms of the fourteenth century garments, though it was clearly not an imitation of either:"
 
-lo wetha phelo nela keru to nai. lo wetha wei meluna towe to nai.
+lo wetha phelo nela kerui to nai. lo wetha wei meluna towe to nai.
 PL cloth light COORD bright PST be. PL cloth DAT season well PST be.
 (The fabrics were light and bright, and well suited to the season.)
 morris: "the materials were light and gay to suit the season."
@@ -171,7 +171,7 @@ PL person see INTS pleasant thing PST be. PL person face shape INTS kind COORD j
 (They were a genuine pleasure to look at, with such kind and happy expressions.)
 morris: "As to the women themselves, it was pleasant indeed to see them, they were so kind and happy-looking in expression of face,"
 
-lo miona weloni kema nela koru to nai. lo miona weloni mioru kire to nai. lo miona ru wolu nela kema to ke nai.
+lo miona weloni kema nela koru to nai. lo miona weloni mioru kire to nai. lo miona ru wolumi nela kema to ke nai.
 PL person body strong COORD harmonious PST be. PL person body beautiful shape PST be. PL person INTS healthy COORD strong PST INFER be.
 (Their bodies were strong, harmonious, and beautifully shaped. They seemed thoroughly healthy and strong.)
 morris: "so shapely and well-knit of body, and thoroughly healthy-looking and strong."
@@ -197,7 +197,7 @@ CONTR BECAUSE 1SG INS past night garment PST IPFV PASS embrace 1SG DECL.COMP PL 
 morris: "though I could not help noticing that they looked askance at my garments; for I had on my clothes of last night, and at the best was never a dressy person."
 ```
 
-**Notes:** Morris's narrator sorts the hall by sex: these are "the first of the sex I had seen," clothed "like women," and compared with "the male men." Phi has no gendered person-word for that classification. The narrator's old-world category therefore appears as `miona remole`, and the comparisons remain his. The armchair joke survives because `meipa` is a seat: nobody has stuffed these people as a seat is stuffed, though the narrator's society has made a habit of something like it. Their clothes stand between an ancient form and the simpler dress of a later old world; the numbered century is in Morris. `wolu` describes the health the narrator thinks he sees. The handshake retains its full simile of a friend returned from a long journey, while inquiring eyes provide the visible substance of "askance."
+**Notes:** Morris's narrator sorts the hall by sex: these are "the first of the sex I had seen," clothed "like women," and compared with "the male men." Phi has no gendered person-word for that classification. The narrator's old-world category therefore appears as `miona remole`, and the comparisons remain his. The armchair joke survives because `meipa` is a seat: nobody has stuffed these people as a seat is stuffed, though the narrator's society has made a habit of something like it. Their clothes stand between an ancient form and the simpler dress of a later old world; the numbered century is in Morris. `wolumi` describes the health the narrator thinks he sees. The handshake retains its full simile of a friend returned from a long journey, while inquiring eyes provide the visible substance of "askance."
 
 ## kelua nurome — The breakfast
 
@@ -232,7 +232,7 @@ PL rose size COORD PL rose quality ABL REL LOC PROX place HAB flourish rose INTS
 (Their size and quality differed greatly from the roses that once flourished here, though they resembled roses from an old farmer's garden.)
 morris: "very different in size and quality to what Hammersmith had been wont to grow, but very like the produce of an old country garden."
 
-shia lue ra muo nuora lokue to reshi wepu. shia nua whu se thesa kealo phielo lopha we to turema.
+shia lue ra muo nuore lokue to reshi wepu. shia nua whu se thesa kealo phielo lopha we to turema.
 3SG ABL DIST INTO food place PST fast go. 3SG COM REL PASS careful create glass vessel ALSO PST return.
 (They went quickly from there into the food place. They also came back, with a carefully made glass vessel.)
 morris: "She hurried back thence into the buttery, and came back once more with a delicately made glass,"
@@ -277,7 +277,7 @@ NAME selomi 3SG head PST kind touch. PL 1SG morning meal PST INCH eat.
 (Weaver patted their head kindly, and we began to eat breakfast.)
 morris: "Robert patted her on the head in a friendly manner; and we fell to on our breakfast,"
 
-nurome siloma to nai. whekai nuora to se ru thesa pharelo. lo miona roe ru thesa nia wonepa nuora to ki ka whano.
+nurome siloma to nai. whekai nuore to se ru thesa pharelo. lo miona roe ru thesa nia wonepa nuore to ki ka whano.
 meal simple PST be. CONTR food PST PASS INTS careful cook. PL person INS INTS careful ON table food PST PFV CAUS stand.
 (The meal was simple, but the food had been cooked with great care, and people had set it out just as carefully.)
 morris: "which was simple enough, but most delicately cooked, and set on the table with much daintiness."
@@ -298,12 +298,12 @@ different shape PL thin grain bread surface AS small flute PST be. 1SG LOC far s
 morris: "to the thin pipe-stems of wheaten crust, such as I have eaten in Turin."
 ```
 
-**Notes:** with `nurome`, breakfast is a meal; `nuora` is the food on the table, and `tholupi` are the rooms the hurried host passes through. The roses differ in `ponalu`, size, and `kirero`, quality, exactly where Morris makes both comparisons. `perola` is the rose that later supplies the colour of a person's lips, while `napa` is the daily bread. Morris's farmhouse loaf has all four descriptions. The pipe-stems are thin breads shaped like little flutes (`phea thiku phui`), with Turin exact in the source and a far southern town in Phi. Strawberries stay at species-list distance as red berries on a great leaf. Blackbirds compose exactly (`lo nuko pelori`) because the joke needs them racing the housekeeper to the fruit. Her thought of the berries falls out of her head (`lue mia koma to lepa`) when the stranger climbs into the boat. The buttery is the food-place, and the delicate glass is a carefully made vessel in the middle of the table.
+**Notes:** with `nurome`, breakfast is a meal; `nuore` is the food on the table, and `tholupi` are the rooms the hurried host passes through. The roses differ in `ponalu`, size, and `kirero`, quality, exactly where Morris makes both comparisons. `perola` is the rose that later supplies the colour of a person's lips, while `napa` is the daily bread. Morris's farmhouse loaf has all four descriptions. The pipe-stems are thin breads shaped like little flutes (`phea thiku phui`), with Turin exact in the source and a far southern town in Phi. Strawberries stay at species-list distance as red berries on a great leaf. Blackbirds compose exactly (`lo nuko pelori`) because the joke needs them racing the housekeeper to the fruit. Her thought of the berries falls out of her head (`lue mia koma to lepa`) when the stranger climbs into the boat. The buttery is the food-place, and the delicate glass is a carefully made vessel in the middle of the table.
 
 ## lo thekiro — The writing on the wall
 
 ```
-sui mia nu ta nuora muo phulae sepho mia nia wolea moru whu se kati nela solai phelu lo thekiro to nila.
+sui mia nu ta nuore muo phulae sepho mia nia wolea moru whu se kati nela solai phelu lo thekiro to nila.
 DUR 1SG ORD one food INTO mouth send 1SG ON wood wall REL PASS cut COORD gold hold PL write PST see.
 (As I put the first mouthful into my mouth, I saw some writing carved and gilded on the wooden wall.)
 morris: "As I was putting the first mouthfuls into my mouth my eye caught a carved and gilded inscription on the panelling,"
@@ -379,7 +379,7 @@ mia tha mia lue ha lokue shua tho haolu to pa thueli.
 (I was just about to say that I came from this very place.)
 morris: "As for me, I was just going to blurt out \"Hammersmith,\""
 
-whekai mia tha ha lo haolu muo lo phirae porua remo tiwa lo mia so kolua tho to remo.
+whekai mia tha ha lo haolu muo lo phirae porua remo tiwa lo mia so kolame tho to remo.
 CONTR 1SG DECL.COMP PROX PL speak INTO PL different purpose think tie PL 1SG FUT carry DECL.COMP.CLOSE PST think.
 (But I thought these words would carry us into a tangle of thoughts at cross purposes.)
 morris: "when I bethought me what an entanglement of cross purposes that would lead us into;"
@@ -440,7 +440,7 @@ mia pha mia kua nai pho nela pha mia weno nai pho to ma remo. mia muo mera to le
 (I gave no thought to where or when I was. I fell into the net and began to speak.)
 morris: "and I fell into the trap without any thought of where and when I was; so I began on it,"
 
-lila shia sheluo mua ra thimu ra ru mioru miona wea mia to shua. shia nia tomae lo kaelo whinu heru thiku loremi to si thiwera.
+lila shia sheluo mua ra thimu ra ru mioru miona wea mia to shua. shia nia tomae lo kaelo whinu heruna thiku loremi to si thiwera.
 PURP 3SG listen LOC DIST time DIST INTS beautiful person TOWARD 1SG PST come. 3SG ON floor PL sweet smell herb small branch PST IPFV scatter.
 (Meanwhile, the very beautiful person came towards me to listen. They were scattering small branches of sweet-smelling herbs on the floor.)
 morris: "while one of the girls, the handsome one, who had been scattering little twigs of lavender and other sweet-smelling herbs about the floor, came near to listen,"
@@ -450,17 +450,17 @@ shia noe mia to whano. shia manuwe nia mia talua to nai.
 (They stood behind me with a hand on my shoulder.)
 morris: "and stood behind me with her hand on my shoulder,"
 
-mua ra manuwe shia soli heru to phelu. mia roe phirae nomei ha heru to ro shemui.
+mua ra manuwe shia soli heruna to phelu. mia roe phirae nomei ha heruna to ro shemui.
 LOC DIST hand 3SG SOME herb PST hold. 1SG INS different name PROX herb PST HAB utter.
 (They held an herb in that hand, one I used to call by another name.)
 morris: "in which she held some of the plant that I used to call balm:"
 
-ha heru kema kaelo whinu wei mia mia lopia thimu lo thorui philo to ka halemu.
+ha heruna kema kaelo whinu wei mia mia lopia thimu lo thorui philo to ka halemu.
 PROX herb strong sweet smell DAT 1SG 1SG child time PL beginning day PST CAUS remember.
 (The herb's strong, sweet scent reminded me of the first days of my childhood.)
 morris: "its strong sweet smell brought back to my mind my very early days"
 
-mia ra nuora thepalu we to halemu. mia whu noe kaelo heru phanoi leo moru ruloi lo whalo shilu lureko we to halemu. theula lopia ha lo halemu tiwa so reshi nila.
+mia ra nuore thepalu we to halemu. mia whu noe kaelo heruna phanoi leo moru ruloi lo whalo shilu lureko we to halemu. theula lopia ha lo halemu tiwa so reshi nila.
 1SG DIST food garden ALSO PST remember. 1SG REL BEHIND sweet herb portion ABOVE wall flourish PL large blue fruit ALSO PST remember. UNIV child PROX PL remember tie FUT fast see.
 (I also remembered the food garden and the large blue fruits that flourished on the wall beyond the sweet-herb patch. Every child will quickly see the link between these memories.)
 morris: "in the kitchen-garden at Woodford, and the large blue plums which grew on the wall beyond the sweet-herb patch,--a connection of memories which all boys will see at once."
@@ -616,7 +616,7 @@ mia ha phelui to ki kawepa.
 (I had caught that word.)
 morris: "(I had caught up that word),"
 
-lu mia po lonae. mia lonae ma naweri. no wei mia whu lo thia rinu sheloi thilou sepho. ha wei mia loshi thena nai.
+lu mia po lonae. mia lonae ma rilano. no wei mia whu lo thia rinu sheloi thilou sepho. ha wei mia loshi thena nai.
 COND 1SG POT respond. 1SG respond NEG refuse. IMP DAT 1SG REL PL 2SG want MANY inquire send. PROX DAT 1SG joyful thing be.
 (When I can answer, I do not refuse to answer. Send me as many questions as you wish. I enjoy it.)
 morris: "\"I don't in the least mind answering questions, when I can do so: ask me as many as you please; it's fun for me."
@@ -736,7 +736,7 @@ CONTR PROX INTS see fair PST be. zero anxious thread ON 3SG face PST be.
 (But the stare was justified: there was not a thread of anxiety on their face.)
 morris: "but I might well stare, for there was not a careful line on her face;"
 
-shia hisae phea tholau helu to nai. lo shia meshoi pheno nela sorui kire to nai. lo shia phimei phea whu shia to ki kolua lo perola rulo to nai.
+shia hisae phea tholau helu to nai. lo shia meshoi pheno nela sorule kire to nai. lo shia phimei phea whu shia to ki kolame lo perola rulo to nai.
 3SG skin AS bone smooth PST be. PL 3SG cheek full COORD circle shape PST be. PL 3SG lip AS REL 3SG PST PFV carry PL rose red PST be.
 (Their skin was smooth as bone, their cheeks full and round, and their lips rose-red like the roses they had carried in.)
 morris: "her skin was as smooth as ivory, her cheeks full and round, her lips as red as the roses she had brought in;"
@@ -771,7 +771,7 @@ VOC PL friend. old COORD young. 1SG now 1SG labor NEC take.
 ("Friends, old and young, I must take up my work now.")
 morris: "\"Well, lads, old and young, I must get to my work now."
 
-pheo teku thimu lo mia mua ha la mehalu so nai. mia tha mia kau lumae ha riola reshi kolua tho rinu.
+pheo teku thimu lo mia mua ha la mehalu so nai. mia tha mia kau lumae ha riola reshi kolame tho rinu.
 POST short time PL 1SG LOC PROX ATTEN busy FUT be. 1SG DECL.COMP 1SG ALL end PROX labor fast carry DECL.COMP.CLOSE want.
 (We will soon be rather busy here, and I want to finish my work quickly.)
 morris: "We shall be rather busy here presently; and I want to clear it off soon,"
@@ -791,7 +791,7 @@ shia roe manuwe wei lo mia kiroa to loa. shia thue lona lokue to phelo thalo.
 (They waved to us and walked lightly through the hall.)
 morris: "She waved a hand to us, and stepped lightly down the hall,"
 
-sui shia wepu shia lue lo mia wonepa sileta keru phanoi to pilu. ta serao lophae roa ha kire pilu to ki thekiro.
+sui shia wepu shia lue lo mia wonepa sileta kerui phanoi to pilu. ta serao lophae roa ha kire pilu to ki thekiro.
 DUR 3SG go 3SG ABL PL 1SG table sun bright portion PST take. one old storyteller AROUND PROX shape take PST PFV write.
 (As they left, they took some of the sunlight from our table with them. An old storyteller had written about such a taking.)
 morris: "taking (as Scott says) at least part of the sun from our table as she went."
@@ -922,7 +922,7 @@ Q 1SG content NEG be. COND 2SG 1SG count think CAUS NEG know COORD 2SG 1SG INTO 
 (Am I not content? If you neither make me learn mathematics nor make me enter your new knowledge of beauty, I am content.)
 morris: "Am I not quite contented so long as you don't make me learn mathematics, or go into your new science of aesthetics,"
 
-lu mia roe mia solai nela teshilo nela thero whesu keli nela welao thiku toka thiku mioru po kealo. mia nuloe nai.
+lu mia roe mia solai nela teshilo nela therona whesu keli nela welao thiku toka thiku mioru po kealo. mia nuloe nai.
 COND 1SG INS 1SG gold COORD steel COORD fire blow device COORD good small hammer small beautiful POT create. 1SG content be.
 (If I can create a little beauty with my gold, steel, fire-blowing device, and good little hammer, I am content.)
 morris: "and let me do a little practical aesthetics with my gold and steel, and the blowpipe and the nice little hammer?"
@@ -948,22 +948,22 @@ morris: "\"Here, Boffin,\" he cried out, after a pause; \"here we are, if you mu
 ## solai wethalu miona — The person in gold
 
 ```
-mia leo talua to rato. mua whu thue lona lokue ruemi sileta keru soli thena to keru tiripe. mia ha to nila.
+mia leo talua to rato. mua whu thue lona lokue ruemi sileta kerui soli thena to kerui tiripe. mia ha to nila.
 1SG ABOVE shoulder PST turn. LOC REL THROUGH meeting place lie down sun bright SOME thing PST bright quiver. 1SG PROX PST see.
 (I turned to look over my shoulder and saw something flashing and quivering brightly in the sunlight that lay across the hall.)
 morris: "I looked over my shoulder, and saw something flash and gleam in the sunlight that lay across the hall;"
 
-thelao mia miso to rato. mia roe ralu whu nia kerou tomae sheru thalo horae miona to nila.
+thelao mia miso to rato. mia roe ralu whu nia kerou tomae sheramu thalo horae miona to nila.
 CONS 1SG REFL PST turn. 1SG INS free REL ON stone floor slow walk radiant person PST see.
 (So I turned around and, at my leisure, watched a radiant person walk slowly across the stone floor.)
 morris: "so I turned round, and at my ease saw a splendid figure slowly sauntering over the pavement;"
 
-shia leo wethalu roe solai sima to se ru lorua nela phiro selomi.
+shia leo wethalu roe solai sima to se ru lorua nela phirole selomi.
 3SG ABOVE garment INS gold thread PST PASS INTS abundant COORD elegant weave.
 (Their outer garment had been woven very abundantly and elegantly with gold thread.)
 morris: "a man whose surcoat was embroidered most copiously as well as elegantly,"
 
-thelao sileta lue shia to keru tiripe. shia phea whu roe solai wethalu se lomare miona to nai.
+thelao sileta lue shia to kerui tiripe. shia phea whu roe solai wethalu se lomare miona to nai.
 CONS sun ABL 3SG PST bright quiver. 3SG AS REL INS gold garment PASS embrace person PST be.
 (So sunlight quivered brightly from them. They looked like a person wrapped in gold clothing.)
 morris: "so that the sun flashed back from him as if he had been clad in golden armour."
@@ -973,7 +973,7 @@ shia raelu to nai. shia whila nuelo to nai. shia ru mioru to nai.
 (They were tall, dark-haired, and very beautiful.)
 morris: "The man himself was tall, dark-haired, and exceedingly handsome,"
 
-shia menoa kire phea lo phirae miona menoa kire phena to nai. whekai shia roe la thoru kire to roke.
+shia menoa kire phea lo phirae miona menoa kire phena to nai. whekai shia roe la thoruna kire to roke.
 3SG face shape AS PL different person face shape kind PST be. CONTR 3SG INS ATTEN proud shape PST move.
 (Their face was as kind as the other people's faces. Still, they moved in a rather proud way.)
 morris: "and though his face was no less kindly in expression than that of the others, he moved with that somewhat haughty mien"
@@ -993,7 +993,7 @@ shia lo laeno tolae to welura. shia pelio leo meipa to ka ruemi.
 (They stretched out their long legs and rested an arm across the seat.)
 morris: "stretching out his long legs and hanging his arm over the chair"
 
-raelu nela kema lo miona roe ha sheru luwae kire whuo miso nila po roke.
+raelu nela kema lo miona roe ha sheramu luwae kire whuo miso nila po roke.
 tall COORD strong PL person INS PROX slow graceful shape WITHOUT REFL see POT move.
 (Tall, strong people can move with this slow grace without watching themselves.)
 morris: "in the slowly graceful way which tall and well-built people may use without affectation."
@@ -1018,7 +1018,7 @@ thia lue whu lo mia sola lo mia keno ma sano wuero muila to kamo.
 (You have come from a distant land unfamiliar with us and our customs.)
 morris: "who have come from some distant country that does not know of us, or our ways of life."
 
-mia phina thilou phelu. thelao mia tha thia wei mia lonae ma naweri tho ho remo. thia nila.
+mia phina thilou phelu. thelao mia tha thia wei mia lonae ma rilano tho ho remo. thia nila.
 1SG FEW inquire hold. CONS 1SG DECL.COMP 2SG DAT 1SG respond NEG refuse DECL.COMP.CLOSE ASSUM think. 2SG see.
 (I have a few questions. I assume you will not refuse me an answer, you see.)
 morris: "So I daresay you would not mind answering me a few questions; for you see--\""
@@ -1038,7 +1038,7 @@ CONTR 3SG AROUND REFL PL new custom COORD PL new person think tie IPFV feel. CON
 (But they still feel their thoughts tangled by the new customs and people around them. If they must bear the burden of answering every kind of question, how could joy and rest come to be?)
 morris: "and how can that be if he has to trouble himself with answering all sorts of questions while he is still confused with the new customs and people about him?"
 
-tua. tua. mia kau whu shia miso po thilou lokue shia so kolua. mua ra lokue lo miona wei shia so lonae.
+tua. tua. mia kau whu shia miso po thilou lokue shia so kolame. mua ra lokue lo miona wei shia so lonae.
 no. no. 1SG ALL REL 3SG REFL POT inquire place 3SG FUT carry. LOC DIST place PL person DAT 3SG FUT respond.
 (No, no. I will take them somewhere they can ask questions themselves, and people there will answer them.)
 morris: "No, no: I am going to take him where he can ask questions himself, and have them answered;"
@@ -1053,7 +1053,7 @@ DAT PROX 2SG zero speak POT hold. 1SG PROX know.
 (I know you can say nothing to that.)
 morris: "and I am sure you can't have anything to say against that."
 
-no thelao mue womu wepu. no wei mia rolutha pilu. lao mia miso kau ra lokue ha phemi so kolua.
+no thelao mue womu wepu. no wei mia rolutha pilu. lao mia miso kau ra lokue ha phemi so kolame.
 IMP CONS OUT.OF home go. IMP DAT 1SG wagon take. BECAUSE 1SG REFL ALL DIST place PROX guest FUT carry.
 (Go out, then, and get me a wagon, because I will take this guest there myself.)
 morris: "So instead of bothering, you had much better go out to James Allen's and get a carriage for me, as I shall drive him up myself;"
@@ -1083,7 +1083,7 @@ CONTR 3SG PST rise. 3SG QUOT.COMP yes. VOC old oar person. REL 2SG like. QUOT.CO
 (Nevertheless, they got up and said, "Yes, old rower, whatever you like. I have little work today.")
 morris: "However, he got up and said, \"All right, old oar-wearer, whatever you like; this is not one of my busy days;"
 
-shia roe la thoru wei mia koma mulu kiroa to loa. shai mia nua ha sheloi sano phemi loshi shareo wiresu mia tha shia thia rolia thaluni na reshi nila tho thekao.
+shia roe la thoruna wei mia koma mulu kiroa to loa. shai mia nua ha sheloi sano phemi loshi shareo wiresu mia tha shia thia rolia thaluni na reshi nila tho thekao.
 3SG INS ATTEN proud DAT 1SG head low sign PST give. CONC 1SG COM PROX MANY know guest joyful discuss postpone 1SG DECL.COMP 3SG 2SG worth kin NEC fast see DECL.COMP.CLOSE acknowledge.
 (With a little pride they gave me a low nod of the head. "Although I am putting off a joyful talk with this guest who knows much, I acknowledge that they must quickly see your worthy kin.")
 morris: "and though\" (with a condescending bow to me) \"my pleasure of a talk with this learned guest is put off, I admit that he ought to see your worthy kinsman as soon as possible."
@@ -1099,7 +1099,7 @@ shia mua ra shemu to rato. shia mue lona lokue miso to ka roke.
 morris: "And therewith he turned and swung himself out of the hall."
 ```
 
-**Notes:** the golden dustman enters as light before he enters as a person: something quivering brightly (`tiripe`) in sunlight that lies (`ruemi`) across the hall. Morris gives him the scene's one martial image, golden armour. Phi reports what the narrator can see, a person wrapped in gold garments; the exact comparison is in Morris's line. Copious and elegant both describe the embroidery, so they stand together as `ru lorua nela phiro`. "Both men and women" becomes everyone only where the claim itself is universal. The suspected senator is `wheo kowela miona`, an elder-council person. This reports the narrator's inference about office without importing the title. Annie and Jim are exact in Morris's lines, as are Dick, Boffin, and the Dickens allusion. Each carries a Phi onym drawn from the relation Morris gives them: `ne luwae`, `ne woru`, `ne kulo`, `ne solai`. The dustman keeps a second name of his own, `ne keruko`, under the joke his friends have made of the first. The grey horse is `kerou welisha kalora`, stone-coloured horse. "Without affectation" is `whuo miso nila`, without watching oneself. The phrase names the act and lets the pose fend for itself.
+**Notes:** the golden dustman enters as light before he enters as a person: something quivering brightly (`tiripe`) in sunlight that lies (`ruemi`) across the hall. Morris gives him the scene's one martial image, golden armour. Phi reports what the narrator can see, a person wrapped in gold garments; the exact comparison is in Morris's line. Copious and elegant both describe the embroidery, so they stand together as `ru lorua nela phirole`. "Both men and women" becomes everyone only where the claim itself is universal. The suspected senator is `wheo kowela miona`, an elder-council person. This reports the narrator's inference about office without importing the title. Annie and Jim are exact in Morris's lines, as are Dick, Boffin, and the Dickens allusion. Each carries a Phi onym drawn from the relation Morris gives them: `ne luwae`, `ne woru`, `ne kulo`, `ne solai`. The dustman keeps a second name of his own, `ne keruko`, under the joke his friends have made of the first. The grey horse is `kerou welisha kalora`, stone-coloured horse. "Without affectation" is `whuo miso nila`, without watching oneself. The phrase names the act and lets the pose fend for itself.
 
 ## solai muhena miona — The golden dustman
 
@@ -1119,7 +1119,7 @@ NAME kulo PST laugh. 3SG QUOT.COMP yes. yes. DAT PL 1SG ALSO PROX do. QUOT.COMP.
 (Guide laughed and said, "Yes, yes. It does that for us too. I see you understand the name.")
 morris: "Dick laughed.  \"Yes, yes,\" said he, \"as it does us.  I see you take the allusion."
 
-lo mia roe monelu shia phea ne solai ro shemui. ha shia shewo nomei ma nai. shia shewo nomei ne keruko nai. lao shia muhena riola miona nai lo mia ha ro phoa. lao shia roe ru keru wethalu miso ro lomare lo mia ha ro phoa. lao shia phea lue ru serao punoa solai lomare miona nia miso sheloi solai ro pilu lo mia ha ro phoa.
+lo mia roe monelu shia phea ne solai ro shemui. ha shia shewo nomei ma nai. shia shewo nomei ne keruko nai. lao shia muhena riola miona nai lo mia ha ro phoa. lao shia roe ru kerui wethalu miso ro lomare lo mia ha ro phoa. lao shia phea lue ru serao punoa solai lomare miona nia miso sheloi solai ro pilu lo mia ha ro phoa.
 PL 1SG INS amused 3SG AS NAME solai HAB utter. PROX 3SG true name NEG be. 3SG true name NAME keruko be. BECAUSE 3SG dust labor person be PL 1SG PROX HAB do. BECAUSE 3SG INS INTS bright garment REFL HAB embrace PL 1SG PROX HAB do. BECAUSE 3SG AS ABL INTS old society gold embrace person ON REFL MANY gold HAB take PL 1SG PROX HAB do.
 (We call them Gold for amusement. It is not their true name. Their true name is Sturdy. We do this because they are a dust worker, because they habitually wrap themselves in very bright clothes, and because they habitually put on as much gold as a gold-clad person from a very old society.)
 morris: "Of course his real name is not Boffin, but Henry Johnson; we only call him Boffin as a joke, partly because he is a dustman, and partly because he will dress so showily, and get as much gold on him as a baron of the Middle Ages."
@@ -1144,7 +1144,7 @@ CONTR one falls-short LOC 3SG be. 3SG old society love PL story HAB write.
 (But they have one shortcoming: they make a habit of writing stories in love with the old society.)
 morris: "but he has a weakness: he will spend his time in writing reactionary novels,"
 
-shia tha miso ra serao thimu welisha shewo ka nila tho ru thoru nai. shia ha phea sha thimu welisha sho shemui.
+shia tha miso ra serao thimu welisha shewo ka nila tho ru thoruna nai. shia ha phea sha thimu welisha sho shemui.
 3SG DECL.COMP REFL DIST old time color true CAUS see DECL.COMP.CLOSE INTS proud be. 3SG PROX AS QUOT.COMP time color QUOT.COMP.CLOSE utter.
 (They are very proud of making that old time's colour look true. "Time-colour" is what they call it.)
 morris: "and is very proud of getting the local colour right, as he calls it;"
@@ -1210,7 +1210,7 @@ wagon light COORD usable PST be. CONTR zero REL sick CAUS feel rough LOC wagon P
 (The wagon was light and usable, with none of the roughness that makes a person feel sick.)
 morris: "It was light and handy, but had none of that sickening vulgarity"
 
-mua mia punoa theula rolutha ha keloa to ro phelu. whu lo miona sha phiro sho shemui rolutha ko ha keloa to ro phelu.
+mua mia punoa theula rolutha ha keloa to ro phelu. whu lo miona sha phirole sho shemui rolutha ko ha keloa to ro phelu.
 LOC 1SG society UNIV wagon PROX rough PST HAB hold. REL PL person QUOT.COMP elegant QUOT.COMP.CLOSE utter wagon FOC PROX rough PST HAB hold.
 (Every wagon in my society habitually had this roughness, especially those that people called "elegant.")
 morris: "which I had known as inseparable from the carriages of our time, especially the \"elegant\" ones,"
@@ -1241,7 +1241,7 @@ NAME kulo PL horse tie PST move. PL 1SG PST go.
 morris: "Dick shook the reins, and we were off."
 ```
 
-**Notes:** the carriage that will carry the next several chapters enters as `rolutha`, wagon. Its two long wooden shafts are explicit, with the strong grey horse standing between them. `kelasu` is the vehicle's handiness, while `phelo` separates out its low weight. The "elegant" carriages of the narrator's century stay inside quotation marks: `sha phiro sho`, the word elegant uttered. Their sickening vulgarity is roughness that causes sickness (`mokela ka phaelo keloa`). The Wessex waggon is a farmer's wagon in Phi, while Morris's line gives Wessex. The reins are the horse's ties (`lo kalora tiwa`), and the troubadour bows as a musician (`sulai`). Morris gives the chapter no lingering farewell. The ties move, and they go.
+**Notes:** the carriage that will carry the next several chapters enters as `rolutha`, wagon. Its two long wooden shafts are explicit, with the strong grey horse standing between them. `kelasu` is the vehicle's handiness, while `phelo` separates out its low weight. The "elegant" carriages of the narrator's century stay inside quotation marks: `sha phirole sho`, the word elegant uttered. Their sickening vulgarity is roughness that causes sickness (`mokela ka phaelo keloa`). The Wessex waggon is a farmer's wagon in Phi, while Morris's line gives Wessex. The reins are the horse's ties (`lo kalora tiwa`), and the troubadour bows as a musician (`sulai`). Morris gives the chapter no lingering farewell. The ties move, and they go.
 
 ---
 

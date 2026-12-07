@@ -7,7 +7,7 @@ Between a number and its noun, Phi offers a classifier: one small word naming a 
 `[number] [classifier] [noun]`: quantity, then nature, then entity. Layered announcement, modifier-first all the way down:
 
 ```
-wi himo piru mua silawo nai.
+wi himo pirumo mua silawo nai.
 two HUM.CLF trader LOC village be.
 (Two traders are at the village.)
 
@@ -15,7 +15,7 @@ ta shao lipha powea.
 one three-group LIFE.CLF egg.
 (Three eggs.)
 
-ta themo tomi. wi themo noru.
+ta themo tomi. wi themo norola.
 one THING.CLF pot. two THING.CLF bowl.
 (One pot. Two bowls.)
 

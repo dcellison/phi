@@ -35,7 +35,7 @@ T: mia ha wepu ma lesawi. mia mua womu manolu rinu.
 1SG PROX go NEG consent. 1SG LOC home stay want.
 (I do not consent to this going. I want to stay home.)
 
-S: mia thia naweri thekao. whekai mia tha thia mua ha womu shurano ma nai tho nohero.
+S: mia thia rilano thekao. whekai mia tha thia mua ha womu shurano ma nai tho nohero.
 1SG 2SG refuse acknowledge. CONTR 1SG DECL.COMP 2SG LOC PROX home safe NEG be DECL.COMP.CLOSE believe.
 (I acknowledge your refusal. However, I believe that you are not safe in this home.)
 
@@ -47,7 +47,7 @@ S: mia thia theama. lila thia shurano nai mia thia sharemi.
 1SG 2SG care. PURP 2SG safe be 1SG 2SG persuade.
 (I care for you. I try to persuade you so that you are safe.)
 
-T: sharemi naweri shoeka phae. kawhera lo phirae shoeka tapu. wa thia wei mia lo phirae shoeka phae.
+T: sharemi rilano shoeka phae. kawhera lo phirae shoeka tapu. wa thia wei mia lo phirae shoeka phae.
 persuade refuse route open. coerce PL different route close. Q 2SG DAT 1SG PL different route open.
 (Persuasion opens a route for refusal. Coercion closes different routes. Do you leave different routes open for me?)
 
@@ -131,19 +131,19 @@ S: pi no thia ha lesawi norui solae.
 POL IMP 2SG PROX consent boundary explain.
 (Please explain the boundary of your consent.)
 
-T: lu mia waeli ma nai. mia tha thia kau neri sila tholupi mia po kolua tho lesawi.
+T: lu mia waeli ma nai. mia tha thia kau neri sila tholupi mia po kolame tho lesawi.
 COND 1SG conscious NEG be. 1SG DECL.COMP 2SG ALL cool community room 1SG POT carry DECL.COMP.CLOSE consent.
 (If I am not conscious, I consent that you may carry me to the cool community room.)
 
-S: mia ha lesawi lilea. lu thia waeli ma nai. mia kau neri sila tholupi thia po kolua. lu thia waeli nai nela thia po lonae. mia pha thia ha kolua lesawi pho thilou. wa ha norui telua nai.
+S: mia ha lesawi lilea. lu thia waeli ma nai. mia kau neri sila tholupi thia po kolame. lu thia waeli nai nela thia po lonae. mia pha thia ha kolame lesawi pho thilou. wa ha norui telua nai.
 1SG PROX consent clarify. COND 2SG conscious NEG be. 1SG ALL cool community room 2SG POT carry. COND 2SG conscious be COORD 2SG POT respond. 1SG INT.COMP 2SG PROX carry consent INT.COMP.CLOSE inquire. Q PROX boundary accurate be.
 (I clarify this consent. If you are not conscious, I may carry you to the cool community room. If you are conscious and can respond, I ask whether you consent to this carrying. Is this boundary accurate?)
 
-T: ha norui telua nai. mia ha kolua te po lesawi. thia tha mia ha kolua te lesawi tho na thekao.
+T: ha norui telua nai. mia ha kolame te po lesawi. thia tha mia ha kolame te lesawi tho na thekao.
 PROX boundary accurate be. 1SG PROX carry CESS POT consent. 2SG DECL.COMP 1SG PROX carry CESS consent DECL.COMP.CLOSE NEC acknowledge.
 (This boundary is accurate. I can withdraw my consent to this carrying. You must acknowledge that withdrawal.)
 
-S: mia nawo. mia ha winora seru. pi wa mia mua ha womu nua thia po manolu.
+S: mia nawo. mia ha winora seruni. pi wa mia mua ha womu nua thia po manolu.
 1SG agree. 1SG PROX plan commit. POL Q 1SG LOC PROX home COM 2SG POT stay.
 (I agree. I commit to this plan. May I stay with you in this home?)
 
@@ -155,7 +155,7 @@ S: lo mia remuma ma phelu. whekai lo mia ha norui phelu.
 PL 1SG conclusion NEG hold. CONTR PL 1SG PROX boundary hold.
 (We do not have a conclusion. However, we have this boundary.)
 
-T: henoi. pi no phialu noshi thola. themore tholupi neri ka ma kelu.
+T: henoi. pi no phialu noshi thola. themone tholupi neri ka ma kelu.
 ENOUGH. POL IMP water near bring. argument room cool CAUS NEG become.
 (Enough. Please bring the water nearer. An argument does not make a room cool.)
 
@@ -181,7 +181,7 @@ NAME sanuwe water near bring COORD laugh.
 
 | Question | Phi treatment | Result |
 |---|---|---|
-| Does interpersonal control need a root? | The dialogue separates `karami` authority, `kawhera` coercion, `lesawi` consent, and `naweri` refusal. Technical `ketora` control never enters the scene. | The dialogue needs no new root. The English umbrella word hides distinctions Phi can state directly. |
+| Does interpersonal control need a root? | The dialogue separates `karami` authority, `kawhera` coercion, `lesawi` consent, and `rilano` refusal. Technical `ketora` control never enters the scene. | The dialogue needs no new root. The English umbrella word hides distinctions Phi can state directly. |
 | How should present decision-making ability be described? | Three ordinary observations carry the point: telari is `waeli`, understands the reasons with `shelomu`, and can `lonae`. Technical `henora` stays with systems. | The composition keeps the observed abilities visible. |
 | Can advance consent be expressed? | A `lu` condition precedes a complete act framed by `tha ... tho` as the object of `lesawi`. Cessative `te` ends that consent without turning withdrawal into refusal. | The grammar handles both. The sequence is long, but every boundary stays visible. |
 | Do persuasion and coercion remain distinct in use? | `sharemi` leaves the route of refusal open; `kawhera` closes practical alternatives. | The pair carries the argument in ordinary use. |

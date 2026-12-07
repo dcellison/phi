@@ -20,7 +20,7 @@
   "usage_notes": "The conclusion is the object. Premises may appear in an ablative phrase before it, and the event-noun rule supplies an inference. 'panoru' (support) says that material strengthens a claim; 'natheri' (entail) states a necessary relation; neither by itself says that a person performed the inference.",
   "examples": [
     {
-      "phi": "mia lue lo mothare ha remuma kethira.",
+      "phi": "mia lue lo mothime ha remuma kethira.",
       "translation": "I infer this conclusion from the premises."
     }
   ],

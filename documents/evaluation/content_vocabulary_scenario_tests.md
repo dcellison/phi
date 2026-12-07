@@ -212,7 +212,7 @@ PROX material state change.
 A container may be safe for water and oil even when the next substance has no familiar name. Phi can list the known contents:
 
 ```
-ha molu phialu nela loesi po phelure.
+ha molune phialu nela loesi po phelure.
 PROX container water COORD oil POT store.
 (This container can store water and oil.)
 ```
@@ -248,7 +248,7 @@ The account gives the material's arrival and one dangerous property, yet it cann
 | `kerithe` (ice), `phialu` (water), `loesi` (oil), and `haowu` (air) | Familiar substances in familiar conditions | A category must apply across substances and follow one substance when its phase changes. Air is one gaseous mixture, not the class itself. |
 | `muralo` (material) | Physical matter considered in use or transformation | It identifies what is being classified without giving the classification. |
 | `mirela` (state) | Selected conditions in a systems or ecological account | A state still needs a value, and this optional module word does not provide a base paraphrase for that value. |
-| `kaero` (phase) | A period or stage within a process or cycle | Its English gloss has a technical homonym. The Phi word concerns progression through a process, not a physical category of matter. |
+| `kaena` (phase) | A period or stage within a process or cycle | Its English gloss has a technical homonym. The Phi word concerns progression through a process, not a physical category of matter. |
 | `selu` (flow), `welura` (spread), and `norelu` (form) | Observable movement or the production of form | Liquids and gases share some behaviour, while grains can flow and a solid can be reshaped. None of these verbs classifies the material. |
 | `kethua` (hard), `wuloe` (soft), `tinako` (rigid), and `luwi` (flexible) | Responses to pressure, bending, or rearrangement | These qualities distinguish materials within a phase rather than defining the phase. |
 | `kelu` (become) and `therapi` (boil) | A general change or one familiar liquid event | They can narrate a transition without naming its starting and resulting categories. |
@@ -278,7 +278,7 @@ Their definitions belong at the scale of ordinary handling rather than pocket th
 
 This distinction reaches daily life before it reaches technical study. Medicine may come as a tablet or a liquid dose; a container label and a fuel warning depend on the same categories. Ecological and Systems material can teach conditions, transitions, and further phases, but speakers should not need an optional module to state the ordinary distinction.
 
-No separate base root for material phase is needed. Within the analytical modules, `muralo mirela` (material state) can introduce the selected condition, while one of the three category nouns supplies its value. `kaero` remains the stage of a process rather than acquiring another English sense.
+No separate base root for material phase is needed. Within the analytical modules, `muralo mirela` (material state) can introduce the selected condition, while one of the three category nouns supplies its value. `kaena` remains the stage of a process rather than acquiring another English sense.
 
 All three forms pass the phonology and character collision checks, and the phonetic audit finds no existing entry within its review threshold. Their contours keep the set apart in the mouth: `patoku` closes three times, `larewu` keeps its voice through each consonant, and `heshowa` begins in breath before opening at the end.
 
@@ -497,20 +497,20 @@ Area and volume are already kinds of size. Phi can name the relevant thing befor
 
 ### A straight path and a round bowl
 
-`thenui` (direct) says that a route reaches its object without a detour. It does not say whether the road bends, and `kolu` (steady) says even less about a static edge. A cord, board, posture, or path often needs the ordinary geometric quality itself.
+`thenui` (direct) says that a route reaches its object without a detour. It does not say whether the road bends, and `koluno` (steady) says even less about a static edge. A cord, board, posture, or path often needs the ordinary geometric quality itself.
 
 Phi uses `tekari` (straight):
 
 ```
-ha nira tekari nai.
+ha nirame tekari nai.
 PROX cord straight be.
 (This cord is straight.)
 ```
 
-Roundness already has a short and tested account. The noun-describes rule turns `sorui` (circle) into a descriptor, and active text has already used `sorui kire` (circle shape) naturally.
+Roundness already has a short and tested account. The noun-describes rule turns `sorule` (circle) into a descriptor, and active text has already used `sorule kire` (circle shape) naturally.
 
 ```
-noru sorui kire nai.
+norola sorule kire nai.
 bowl circle shape be.
 (The bowl has a round shape.)
 ```
@@ -532,6 +532,6 @@ A second adjective would hide a composition speakers already understand. More ex
 | Volume | Compositional as overall size or `tholu ponalu` | Ordinary occupied extent is already expressible, while capacity remains a separate technical ceiling. |
 | Mass | Deferred | Connected scientific use must establish the distinction from ordinary weight and exact source notation. |
 | Straight | Base adjective `tekari` | Directness and steadiness cannot describe an uncurved form. |
-| Round | Compositional as `sorui kire` | Circle already supplies the shape through an established grammatical rule and active use. |
+| Round | Compositional as `sorule kire` | Circle already supplies the shape through an established grammatical rule and active use. |
 
 `wosanu`, `pamolu`, and `tekari` are legal three-syllable forms with unique syllables. The retired-form, character-neighbour, and phonetic-neighbour checks are clear. Their forms also avoid English homonyms. The articulations stay well apart: `wosanu` moves from a rounded glide through `s` to a final dental nasal, `pamolu` begins with two successive lip closures, and `tekari` uses dental and velar stops before its final tap.

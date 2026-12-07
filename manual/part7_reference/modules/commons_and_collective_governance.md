@@ -14,10 +14,10 @@ The module does not replace what Phi already says about community and shared lif
 |---|---|
 | Community and shared life | `sila` community, `punoa` society, `wema` belong, `miona` person, `lo` plural, `nuawe` together, `wesoma` mutual |
 | Deliberation and dialogue | `lona` meeting, `shareo` discuss, `thilou` inquire, `lilea` clarify, `lonae` respond, `numike` negotiate, `whakeru` object |
-| Participation and stance | `pawela` participate, `shorema` contribute, `lesawi` consent, `kanu` choose, `nawo` agree, `naweri` refuse, `kelomi` accept, `thekao` acknowledge, `ralu` free, `nawea` respect |
+| Participation and stance | `pawela` participate, `shorema` contribute, `lesawi` consent, `kanu` choose, `nawo` agree, `rilano` refuse, `kelomi` accept, `thekao` acknowledge, `ralu` free, `nawea` respect |
 | Resources and distribution | `phelu` hold, `phowe` share, `phanoi` portion, `loa` give, `howela` receive, `phelona` require, `henoi` enough, `panuri` resource, `theula` all, `theli` each |
 | Values and reasoning | `thua` fair, `theloma` justice, `kolo` equal, `sone` value, `peloma` harmful, `serathi` principled, `sherewa` claim, `thesori` evidence, `remotha` reason, `kirema` criterion, `soneho` tradeoff, `manawi` compromise |
-| Commitment and response | `seru` commit, `thonai` responsible, `kanelu` err, `shiroka` repair, `talome` restore, `warosha` reconcile, `tholira` forgive, `ka` cause, `na` necessity, `po` possibility |
+| Commitment and response | `seruni` commit, `thonai` responsible, `kanelu` err, `shiroka` repair, `talome` restore, `warosha` reconcile, `tholira` forgive, `ka` cause, `na` necessity, `po` possibility |
 | Information and change | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `shane` tell, `thekiro` write, `sirami` record, `siru` marker, `sano` know, `helui` change, and separately preserved source material |
 | Power and safety | `kawhera` coerce, `whepelo` retaliate |
 

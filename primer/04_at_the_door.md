@@ -42,10 +42,10 @@
 ## IV
 
 > lopia: **kia melu.**
-> melu: **kia lopia. wa thia nuora nuola.**
-> lopia: **lia. wa thia nuora nuola.**
+> melu: **kia lopia. wa thia nuore nuola.**
+> lopia: **lia. wa thia nuore nuola.**
 > melu: **lia.**
-> phao: **nuora ha nai. whelani.**
+> phao: **nuore ha nai. whelani.**
 
 *The child is asked, answers, and asks straight back: the same five words, returned. The parent settles it the way parents do: the food is here; welcome. (That little **ha**, *here*, you will meet properly in the next chapter.) When the visit ends:*
 

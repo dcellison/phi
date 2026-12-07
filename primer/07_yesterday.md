@@ -27,22 +27,22 @@
 
 > **phao sulopa to pharelo.**
 > **lopia sulopa to nuola.**
-> **thero keru to loa.**
+> **therona kerui to loa.**
 > **misheko phialu to milau.**
 
 | new word | say it | it means |
 |---|---|---|
-| thero | the · ro | fire |
+| therona | the · ro · na | fire |
 | pharelo | pha · re · lo | cook |
 
-*Soup was cooked and eaten while the storm worked. The third line deserves a close look: the fire gave light (*keru to loa*). In this sentence,* to *touches the verb even when another word arrives first, so time is the modifier closest to the doing.*
+*Soup was cooked and eaten while the storm worked. The third line deserves a close look: the fire gave light (*kerui to loa*). In this sentence,* to *touches the verb even when another word arrives first, so time is the modifier closest to the doing.*
 
 ## III
 
 *And today:*
 
 > **sileta rihe.**
-> **sileta keru loa.**
+> **sileta kerui loa.**
 > **waero welao nai.**
 > **lopia mua thepalu thalo.**
 > **lohau mua thepalu thalo.**

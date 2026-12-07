@@ -27,7 +27,7 @@ moloi kau phelasi pelio roke. moloi tenoa ma hekawi.
 apprentice ALL shelf arm move. apprentice tool NEG find.
 (The apprentice moves an arm toward the shelf. The apprentice does not find the tool.)
 
-phao nia ponu manolu. phao sheru haolu.
+phao nia ponu manolu. phao sheramu haolu.
 parent ON door stay. parent slow speak.
 (The parent stays against the door. The parent speaks slowly.)
 
@@ -67,7 +67,7 @@ The passage holds together and none of it is ungrammatical, which is the first u
 - **Reaching is a moved arm.** `kau phelasi pelio roke` describes the arm's motion accurately and loses the purpose that makes it reaching, which is the attempt to touch or take something not yet within grasp.
 - **Following is adequate as it stands.** `noe phao to wepu` says the apprentice went behind the parent, which is what following looks like from outside. It leaves the dependence of one path on the other unstated, so a dedicated root would add little.
 - **Abruptness has no expression.** The lantern going out is the passage's one sudden event and it is written as an ordinary change of state, `nuelo to kelu`, indistinguishable from the light fading over an hour. `te` marks that a state ceased and leaves its speed open. This is the gap that most affects narrative, because a story turns on its surprises and interruptions, and Phi currently narrates them at the same pace as everything else.
-- **Manner and nesting behaved.** `maeli thalo` and `sheru haolu` sat where P24 says they sit. One `tha` clause reported a claim without difficulty. Neither is a limitation, and an earlier impression that both were weak points is not supported here.
+- **Manner and nesting behaved.** `maeli thalo` and `sheramu haolu` sat where P24 says they sit. One `tha` clause reported a claim without difficulty. Neither is a limitation, and an earlier impression that both were weak points is not supported here.
 
 ## 2. The same room, after the coinage
 
@@ -94,7 +94,7 @@ moloi kau phelasi soweri. moloi tenoa ma hekawi.
 apprentice ALL shelf reach. apprentice tool NEG find.
 (The apprentice reaches toward the shelf. The apprentice does not find the tool.)
 
-phao nia ponu nathelo. phao sheru haolu.
+phao nia ponu nathelo. phao sheramu haolu.
 parent ON door lean. parent slow speak.
 (The parent leans on the door. The parent speaks slowly.)
 
@@ -205,7 +205,7 @@ Repair turns out to be the best-supported thing in this corpus. `hao` asks for a
 Procedure is the register Phi has published least of. It wants ordered steps, imperatives, conditions, and above all amounts, which is where the refusal of units meets ordinary cooking.
 
 ```
-no nu ta phialu muo molu seluto.
+no nu ta phialu muo molune seluto.
 IMP ORD one water INTO container pour.
 (First, pour water into the pot.)
 
@@ -213,7 +213,7 @@ no nu wi phina hasumi thinu.
 IMP ORD two FEW tea put.
 (Second, put in a little tea.)
 
-lu phialu therapi. no molu phae.
+lu phialu therapi. no molune phae.
 COND water boil. IMP container open.
 (If the water boils, uncover the pot.)
 
@@ -293,6 +293,6 @@ Nothing in this passage strained. The prepositions carried every relation asked 
 
 - **Small adjustments go on the verb.** Left is a side, not a scale, so the attenuator attaches to the motion rather than to `lawe`: `wea lawe la roke` moves a little toward the left. Directions are mostly small adjustments, which makes this the register that leans on `la` hardest.
 - **A corner has no name.** Rooms, gardens, and pages all have them, and `shuna` (edge) is the nearest word while naming something else. The passage routed around it.
-- **A row or line of things has no name either.** Tools laid out along a bench, trees along a path, and people waiting all want it, and neither `sorui` (circle) nor `ruela` (path) reaches it.
+- **A row or line of things has no name either.** Tools laid out along a bench, trees along a path, and people waiting all want it, and neither `sorule` (circle) nor `ruela` (path) reaches it.
 - **Facing is well served.** `menoa` fixes a vantage and the deictic pair `ha` and `ra` moved with the speaker without ambiguity, which is what made the second half of the passage possible.
 - **Twenty-seven prepositions are enough.** No spatial relation in this passage wanted one that did not exist, which is worth recording as a negative result, since it is the inventory most likely to look thin from outside.

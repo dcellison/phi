@@ -27,7 +27,7 @@ Four lexicon entries stated the order backwards. `thunaro` put the learner after
 
 Three places called Phi head-final even though its prepositions make its typological direction mixed. They now say predicate-final or modifier-first, whichever the passage needs. The two explanations of oblique relative gaps now separate the in-clause gap from the head noun outside the clause.
 
-Three dictionary examples used `keru` (bright) as if it meant give. They now end in `loa` (give): a rose gives scent, hemp gives fibre, and an elm gives shade. This was a word-class error rather than an alternative order, but it had hidden inside complete-sentence data and belonged in the same structural repair.
+Three dictionary examples used `kerui` (bright) as if it meant give. They now end in `loa` (give): a rose gives scent, hemp gives fibre, and an elm gives shade. This was a word-class error rather than an alternative order, but it had hidden inside complete-sentence data and belonged in the same structural repair.
 
 The active text shelf contained causal fragments modelled too closely on English "for" and "since." The affected *Solarpunk Manifesto* and *News from Nowhere* passages now put each reason before its result in the same Phi sentence. One standalone `shai` fragment became a sentence-level contrast with `whekai`. Source citations and meanings remain intact.
 

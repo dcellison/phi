@@ -1,4 +1,4 @@
-# naweri — The Ring Verse, Refused
+# rilano — The Ring Verse, Refused
 
 *Among people who build languages, translating Tolkien's Ring Verse is a familiar custom. Phi answers the inscription with a refusal, but refusal cannot mean bleaching the menace away. Tolkien's words remain beside the Phi passage; the surrounding stanza's lords, throne, and other Rings are discussed without reproducing the rest. The four Phi lines turn the inscription's claims into accusations and decline to make ruler or lord ordinary roles. The verse is J. R. R. Tolkien's, from* The Lord of the Rings.
 
@@ -10,11 +10,11 @@
 
 Take it word by word, honestly.
 
-**Ring** is sayable. `sorui` is a circle, and `thumai sorui`, finger-circle, gives the object its ordinary composition. The refusal does not begin with the metal.
+**Ring** is sayable. `sorule` is a circle, and `thumai sorule`, finger-circle, gives the object its ordinary composition. The refusal does not begin with the metal.
 
 **One** is `ta`. **Find** is `hekawi`; **bring** is `thola`; the adjective `nuelo`, dark, is also the regular quality noun **darkness**. Phi can say each without judging the scene in advance. Nearly the whole couplet is ordinary vocabulary, which leaves the refusal exactly where it belongs.
 
-**All** and **them** need more care. The surrounding stanza has counted the other Rings before the inscription speaks of ruling them. The refusal follows that dominion through those Rings to the people wearing them: `theula whu phirae thumai sorui wenuha miona`, everyone who wears a different finger-ring. The plural pronoun `lo shia` then keeps hold of the same people. This turn follows the people whose choices the Ring closes; it does not claim that Tolkien's pronoun means every person.
+**All** and **them** need more care. The surrounding stanza has counted the other Rings before the inscription speaks of ruling them. The refusal follows that dominion through those Rings to the people wearing them: `theula whu phirae thumai sorule wenuha miona`, everyone who wears a different finger-ring. The plural pronoun `lo shia` then keeps hold of the same people. This turn follows the people whose choices the Ring closes; it does not claim that Tolkien's pronoun means every person.
 
 **To rule** has no Phi root for one being's dominion over others. Phi has words for social rules, but none offers the Ring a respectable disguise. `nasholu`, rule, is a stated requirement, permission, or prohibition. `nashaku`, enforce, reports action taken in relation to such a rule. `karami`, authority, is claimed or recognised power within a social scope, and its legitimacy must be judged separately. The words `kulo`, guide, and `theluo`, steward, would falsify the line by replacing power with care. The verb `kawhera`, coerce, states how dominion closes practical choice. The refusal uses it as an accusation, not a title.
 
@@ -27,19 +27,19 @@ Take it word by word, honestly.
 The source gives four infinitive purposes. The refusal changes them into four present-tense accusations. It does not translate the offices of domination; it identifies the acts beneath them:
 
 ```
-ta thumai sorui theula whu phirae thumai sorui wenuha miona kawhera.
+ta thumai sorule theula whu phirae thumai sorule wenuha miona kawhera.
 one finger circle UNIV REL different finger circle wear person coerce.
 (One finger-ring coerces everyone who wears a different finger-ring.)
 
-ta thumai sorui lo shia hekawi.
+ta thumai sorule lo shia hekawi.
 one finger circle PL 3SG find.
 (One finger-ring finds them.)
 
-ta thumai sorui theula whu phirae thumai sorui wenuha miona thola.
+ta thumai sorule theula whu phirae thumai sorule wenuha miona thola.
 one finger circle UNIV REL different finger circle wear person bring.
 (One finger-ring brings everyone who wears a different finger-ring.)
 
-ta thumai sorui mua nuelo lo shia tiwa.
+ta thumai sorule mua nuelo lo shia tiwa.
 one finger circle LOC dark PL 3SG tie.
 (One finger-ring ties them in the darkness.)
 ```
@@ -54,4 +54,4 @@ The refusal is therefore narrower than silence. The Ring is present, its acts ar
 
 ---
 
-*Gap log: Ring → `thumai sorui`, finger-circle; all and them → the people wearing the other Rings, named as `theula whu phirae thumai sorui wenuha miona` and retained as `lo shia`; infinitive purposes → present accusations; rule → no dominion verb, with `nasholu` (rule), `nashaku` (enforce), and `karami` (authority) kept to their narrower work and the coercive action stated as `kawhera`; find → `hekawi`; bring → `thola`; bind → `tiwa`, a physical tie extended metaphorically rather than the mutual `nolami`; lord and throne → discussed from the surrounding stanza without becoming Phi roles. New words coined: none.*
+*Gap log: Ring → `thumai sorule`, finger-circle; all and them → the people wearing the other Rings, named as `theula whu phirae thumai sorule wenuha miona` and retained as `lo shia`; infinitive purposes → present accusations; rule → no dominion verb, with `nasholu` (rule), `nashaku` (enforce), and `karami` (authority) kept to their narrower work and the coercive action stated as `kawhera`; find → `hekawi`; bring → `thola`; bind → `tiwa`, a physical tie extended metaphorically rather than the mutual `nolami`; lord and throne → discussed from the surrounding stanza without becoming Phi roles. New words coined: none.*

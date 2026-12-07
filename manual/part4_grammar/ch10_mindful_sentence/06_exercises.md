@@ -140,6 +140,6 @@ Exercise 7:
 3. **lu mia shelu theo. mia so shelomu.** — If I read the book, I will understand.
 4. **lo melu sheloi shelu to si theo.** — The friends were reading many books.
 5. **wa phao si naphe.** — Is the parent helping?
-6. **mia ha wiru to reshi kolua.** — I carried this basket quickly.
+6. **mia ha wiru to reshi kolame.** — I carried this basket quickly.
 
 The longest answers read from left to right by scope: frame, participants, verb particles, manner, verb. If the final verb feels delayed, that feeling is useful information. Repetition can make the order familiar; in time the delay stops feeling like a wait and starts sounding like the language.

@@ -28,7 +28,7 @@ The site already ships `lexicon.json` to the client for the explorer, so the who
 
 Phonotactics first: onsets drawn from the ten consonants and four digraphs, vowels from the five, an onset on the first syllable, every syllable open, no sequence of three vowels, no repeated syllable that carries an onset, and a total of two or three syllables. One syllable is reserved for particles and base numerals, and four is above the lexical ceiling.
 
-Then the collision check, which is the one that matters most. A candidate at edit distance 1 from an existing content word is rejected outright. A candidate at distance 1 from a function word is allowed only when position disambiguates, and the form requires `usage_notes` before it will accept one. This mirrors the ratchet in `documents/validation/minimal_pairs_baseline.txt`, which holds 760 grandfathered pairs and may only shrink, so a proposal that would add a new pair cannot be accepted at all.
+Then the collision check, which is the one that matters most. A candidate one sound or one letter from an existing content word is rejected outright. A candidate that close to a function word is allowed only when position disambiguates, and the form requires `usage_notes` before it will accept one. This mirrors the ratchet in `documents/validation/minimal_pairs_baseline.txt`, which holds 760 grandfathered pairs and may only shrink, so a proposal that would add a new pair cannot be accepted at all.
 
 Two smaller checks: the candidate must not already exist in the lexicon, and it must not appear in `documents/validation/retired_forms.txt`, whose eight short forms are barred from lexical reassignment.
 
