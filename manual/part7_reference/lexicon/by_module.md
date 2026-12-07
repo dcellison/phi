@@ -124,7 +124,7 @@
 
 ## Ecological Systems and Material Life
 
-*59 words in this learning path.*
+*58 words in this learning path.*
 
 | Word | Gloss | Part of speech |
 |---|---|---|
@@ -150,7 +150,6 @@
 | `monaki` | component | noun |
 | `mophiku` | shear | verb |
 | `moreke` | mammal | noun |
-| `morume` | decompose | verb |
 | `mothami` | baseline | noun |
 | `munari` | sediment | noun |
 | `napewa` | husk | noun |

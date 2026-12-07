@@ -1,6 +1,6 @@
 # Ecological Systems and Material Life
 
-**Status:** **Established vocabulary module** with 30 module roots coined here, 59 current memberships, and base-vocabulary `howenu` weather, `muralo` material, and `panuri` resource; ordinary Phi grammar.
+**Status:** **Established vocabulary module** with 29 module roots coined here, 58 current memberships, and base-vocabulary `howenu` weather, `muralo` material, `panuri` resource, and `morume` decompose; ordinary Phi grammar.
 
 ## Charter
 
@@ -64,7 +64,7 @@ The first pass admits 27 optional roots for recurring ecological distinctions an
 | Material life and afterlives | `muralo` material, `panuri` resource, `whemori` waste, `morume` decompose, `lurepa` nutrient, `tukelu` recycle | Material versus thing or substance grade; resource and waste as relational statuses; decomposition versus breakage, death, or composting; nutrient versus food or fertilizer; recycling versus return, reuse, or a closed cycle. |
 | Observation and interpretation | `phisuri` sample, `mothami` baseline, `herani` trend, `reteru` model, `somethi` monitor | Sample versus example or evidence; baseline versus original or ideal state; trend versus cause or forecast; model versus represented reality; monitoring versus one observation, inspection, proof, or surveillance. |
 
-All 30 roots established in this pass follow the complete vocabulary schema, include explicit semantic contrasts and grammatical examples, pass the lexical validator, and have no character edit-distance-one or flagged existing phonetic neighbors in the pre-coinage audit. Twenty-seven carry `ecological-systems-and-material-life`; `howenu`, `muralo`, and `panuri` carry no module field and remain in base vocabulary.
+All 30 roots established in this pass follow the complete vocabulary schema, include explicit semantic contrasts and grammatical examples, pass the lexical validator, and have no character edit-distance-one or flagged existing phonetic neighbors in the pre-coinage audit. Twenty-six carry `ecological-systems-and-material-life`; `howenu`, `muralo`, and `panuri` carry no module field and remain in base vocabulary. `morume` decompose joined them on 2026-12-07 under D143, so that compost, `morume muila`, can be said without a module word.
 
 ## Current prose and completeness pass
 
@@ -102,7 +102,7 @@ The pass keeps several expressions compositional because their parts expose scop
 | Emission | `leiro thirulo`, released output, with source, agent, amount, and destination | Reuses Systems directionality and keeps every output from becoming an environmental emission by default. |
 | Pollutant | `pesenu muralo`, polluting material, or the relevant polluting organism or energy form | Keeps the agent tied to demonstrated pollution rather than making contaminant status sufficient. |
 | Organic matter | `shaemu muralo` | Reuses the existing organic quality while exact scientific fractions and methods remain in source material outside the Phi passage. |
-| Compost | `thepalu morume muralo`, garden decomposing material, with management and maturity stated | Distinguishes a practical material and process without treating all decomposition as composting. |
+| Compost | Registered base `morume muila`, rotted earth, with management and maturity stated | Distinguishes a practical material and process without treating all decomposition as composting. |
 | Reuse | Return an object or material to a stated use or make it a `turema koewi`, returned input | Keeps direct reuse distinct from `tukelu` recycling, which requires processing and transformation. |
 | Food web | `nuola phaliso`, eating network, with organisms and directions stated | Makes feeding relations visible without assuming energy transfer, complete coverage, stability, or harmony. |
 | Ecological carrying capacity | `litero henora` or `menuro henora`, with the population, function, time, and conditions stated | Reuses technical capacity while preventing a number from becoming an inherent limit independent of conditions and values. |

@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1343 words.*
+*1347 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -131,6 +131,7 @@
 | `keno` | custom | /ˈke̞.n̪o̞/ | noun |
 | `kenoa` | hemp | /ke̞.ˈn̪o̞.ä/ | noun |
 | `kenua` | energy | /ke̞.ˈn̪u.ä/ | noun |
+| `kepuno` | shop | /ke̞.ˈpu.n̪o̞/ | noun |
 | `kerime` | shore | /ke̞.ˈri.me̞/ | noun |
 | `keritha` | workshop | /ke̞.ˈri.θä/ | noun |
 | `kerithe` | ice | /ke̞.ˈri.θe̞/ | noun |
@@ -151,6 +152,7 @@
 | `ki` | PFV | /ˈki/ | particle |
 | `kia` | hello | /ˈki.ä/ | interjection |
 | `kima` | scribe | /ˈki.mä/ | noun |
+| `kimopa` | photograph | /ki.ˈmo̞.pä/ | verb |
 | `kiparu` | joint | /ki.ˈpä.ru/ | noun |
 | `kiphira` | fault | /ki.ˈɸi.rä/ | noun |
 | `kipona` | pain | /ki.ˈpo̞.n̪ä/ | noun |
@@ -963,6 +965,7 @@
 | `siloma` | simple | /si.ˈlo̞.mä/ | adjective |
 | `sima` | thread | /ˈsi.mä/ | noun |
 | `simoe` | rich | /si.ˈmo̞.e̞/ | adjective |
+| `sinaro` | internet | /si.ˈn̪ä.ro̞/ | noun |
 | `sio` | BESIDE | /ˈsi.o̞/ | preposition |
 | `siora` | joy | /si.ˈo̞.rä/ | adjective |
 | `sirami` | record | /si.ˈrä.mi/ | verb |
@@ -1181,6 +1184,7 @@
 | `thuroi` | resilient | /θu.ˈro̞.i/ | adjective |
 | `thusemi` | point | /θu.ˈse̞.mi/ | verb |
 | `ti` | REP | /ˈt̪i/ | particle |
+| `tiliku` | bicycle | /t̪i.ˈli.ku/ | noun |
 | `tinako` | rigid | /t̪i.ˈn̪ä.ko̞/ | adjective |
 | `tinemu` | ant | /t̪i.ˈn̪e̞.mu/ | noun |
 | `tinoa` | dye | /t̪i.ˈn̪o̞.ä/ | noun |
