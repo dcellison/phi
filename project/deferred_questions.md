@@ -196,6 +196,16 @@ A future schema revision may add an optional `lexical_relations` array. Each ite
 
 This would be a curated lexical graph, not a substitute for vector search. Embeddings could later infer looser similarities from definitions and examples; curated links would preserve distinctions that the lexicon states outright. Revisit the field when the lexicon explorer needs related-word navigation or the project chooses to maintain an explicit lexical graph. The current schema and completed prose migration do not depend on that decision.
 
+### The certification queue, the novel, and the next original work
+
+Status: Parked. Carried over from the near-term plan of 2026-08-06 when D151 archived it on 2026-12-09.
+
+Eight translations are pending in `project/translation_process_status.json`: Gibran's *On Work*, the *Tao Te Ching* selections, the *Heart Sutra*, and chapters 2 through 6 of *News from Nowhere*. Chapter 1 was certified on 2026-11-24 (D129). The same day the maintainer turned the work from the shelf to the language: "I'm not sure why we are concentrating so much on the books and pamphlets, etc. I specifically wanted to fix the language itself." No chapter after the sixth has been begun.
+
+The archived plan also proposed one more sustained original Phi work, a release checkpoint, and reading modes for the texts shelf (Phi only, Phi with gloss, full apparatus). None was started.
+
+What brings this back: the maintainer's word that the language-level work is settled enough to return to the texts, or a command naming one of these items.
+
 ### Tengwar renderer verification
 
 Status: Parked until the maintainer reopens Tengwar glyph tuning.
