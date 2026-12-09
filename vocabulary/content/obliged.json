@@ -1,0 +1,34 @@
+{
+  "word": "naseme",
+  "gloss": "obliged",
+  "ipa": "/n̪ä.ˈse̞.me̞/",
+  "syllables": [
+    "na",
+    "se",
+    "me"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "bound",
+    "must",
+    "duty"
+  ],
+  "description": "A promise to bring water leaves the one who made it 'naseme': held to the bringing until it is done or the promise is released. A role or a rule can hold a person the same way. The word stands where 'ralu' (free) would stand if nothing held them. 'na' (NEC) cannot tell obligation from need or from plain necessity; 'naseme' says that something binds, and what binds can be asked.",
+  "articulatory_notes": "Set the tongue tip against the upper teeth for voiced dental 'n' and open into central 'a'. A narrow groove along the tongue carries unvoiced 's' into stressed true-mid front 'e'. The lips close for 'm' while the voice passes through the nose, then part on the same 'e', unstressed this time.",
+  "sound_symbolism": "'naseme' opens on the syllable of the particle 'na' and shares its first two syllables with 'naseru' (obligation). The kinship is easy to hear, and a learner who knows one of the three has a handle on the others.",
+  "usage_notes": "The action stands under 'lila' and the adjective predicates with 'nai', the frame 'ralu' (free) uses for need not: 'mia lila whepu naseme nai' (I am obliged to go). A 'lue' phrase gives what binds. As a noun it is an everyday obligation; 'naseru' (obligation) is the module noun for one set out with its source, bearer, and duration.",
+  "examples": [
+    {
+      "phi": "mia lila whepu naseme nai.",
+      "translation": "I am obliged to go."
+    },
+    {
+      "phi": "mia lue ha seruni lila naphe naseme nai.",
+      "translation": "This commitment obliges me to help."
+    }
+  ],
+  "semantic_domains": {
+    "community": "a person held to an act by a promise, role, or rule",
+    "ethics": "what one owes, apart from what one wants or needs"
+  }
+}

@@ -32,7 +32,8 @@ The single validation tool for the Phi project. Checks:
        gloss, verbatim (names after ne/honorifics gloss as themselves;
        translation lines and marked-wrong teaching examples are exempt)
      - purpose frames opened by `lila` precede the main clause they modify;
-       the separate `S lila V ralu nai` freedom construction remains valid
+       the modal adjective frame `S lila V ralu nai` (also `naseme`,
+       `tiale`) remains valid
      - plural `lo` never shares one noun phrase with a numeral or quantifier
      - Slot 0 framing precedes dependent and discourse material at each
        sentence or coordinate boundary, with outermost `pi` first
@@ -1057,6 +1058,34 @@ def preposition_misplacements(raw_line, prepositions, slot1_rank):
     return bad
 
 
+# The three modal adjectives take their action under `lila` (canon, *The
+# modal adjectives take their action under `lila`*).
+MODAL_ADJECTIVES = frozenset({"ralu", "naseme", "tiale"})
+_SLOT1_WORDS = None
+
+
+def slot1_words():
+    """The Slot 1 particles, read once from the lexicon entries."""
+    global _SLOT1_WORDS
+    if _SLOT1_WORDS is None:
+        entries, _errors = load_lexicon()
+        _SLOT1_WORDS = frozenset(slot1_rank_map(entries))
+    return _SLOT1_WORDS
+
+
+def modal_adjective_frame(tokens, index, local_end):
+    """True when the `lila` at `index` belongs to a modal adjective frame:
+    `S lila V ADJ nai`, where ADJ is `ralu`, `naseme`, or `tiale`, `nai`
+    closes the local clause, and only Slot 1 particles stand between the
+    adjective and `nai`."""
+    if local_end < 2 or tokens[local_end - 1] != "nai":
+        return False
+    position = local_end - 2
+    while position > index and tokens[position] in slot1_words():
+        position -= 1
+    return position > index + 1 and tokens[position] in MODAL_ADJECTIVES
+
+
 def purpose_frame_misplacements(tokens):
     """Return detectable `lila` frames that begin after their main clause.
 
@@ -1064,9 +1093,9 @@ def purpose_frame_misplacements(tokens):
     sentence-level framing words. Matrix material before a complementizer
     belongs to the outer clause, so an open `tha`, `phe`, or `sha` frame
     establishes a fresh local boundary. Coordinating conjunctions do the same
-    for the next coordinate. The freedom construction is distinct: when
-    `ralu nai` closes the local clause, `lila V` already precedes the predicate
-    it modifies.
+    for the next coordinate. The modal adjective frame is distinct: when
+    `ralu`, `naseme`, or `tiale` with `nai` closes the local clause, `lila V`
+    already precedes the predicate it modifies.
 
     This is intentionally the machine-detectable part of the rule. Human
     review still resolves clause boundaries in unusually nested prose.
@@ -1109,12 +1138,7 @@ def purpose_frame_misplacements(tokens):
                 local_end = position
                 break
 
-        freedom = any(
-            tokens[position:position + 2] == ["ralu", "nai"]
-            and position + 2 == local_end
-            for position in range(index + 1, max(index + 1, local_end - 1))
-        )
-        if freedom:
+        if modal_adjective_frame(tokens, index, local_end):
             continue
 
         start = local_boundaries[-1]

@@ -1,0 +1,38 @@
+{
+  "word": "saluhe",
+  "gloss": "permit",
+  "ipa": "/sä.ˈlu.he̞/",
+  "syllables": [
+    "sa",
+    "lu",
+    "he"
+  ],
+  "pos": "verb",
+  "valency": "transitive",
+  "search_terms": [
+    "allow",
+    "let",
+    "give leave"
+  ],
+  "description": "Leave to walk to the river alone is something a child asks a parent for, and the parent who gives it 'saluhe' the walk. The verb reports leave given by someone who has, or claims, a say over what another does. 'lesawhi' (consent) is a person's own yes to what affects them, and a permission from elsewhere never supplies it. 'kanuwha' (authorize) is the institutional grant with its recorded bounds, while 'po' (POT) says only that the way is open.",
+  "articulatory_notes": "Air hisses through a groove along the tongue for 's' and opens into central 'a'. The tip touches the alveolar ridge for 'l', voice flowing past its sides, and the lips round for stressed high-back 'u'. The glottis opens for unvoiced 'h', and the lips unround into true-mid front 'e'.",
+  "sound_symbolism": "Stressed 'lu' echoes 'ralu' (free), and the word ends on an open breath, which suits a way left open.",
+  "usage_notes": "'saluhe' takes the frame of 'hinoma' (forbid): the giver is the subject, 'seu' introduces the person given leave, and the act is the object or stands in 'tha ... tho'. Permission is the event noun.",
+  "examples": [
+    {
+      "phi": "wheo ha holia saluhe.",
+      "translation": "The elder permits this festival."
+    },
+    {
+      "phi": "phao seu lopia ha thalo to saluhe.",
+      "translation": "The parent permitted the child this walk."
+    }
+  ],
+  "pillars": {
+    "peace-linguistics-practices": "A permission stated with its giver shows whose leave was thought to be needed. That is the first thing to examine when the need itself is disputed."
+  },
+  "semantic_domains": {
+    "communication": "telling someone they may do a thing",
+    "community": "leave one party gives for another's conduct"
+  }
+}

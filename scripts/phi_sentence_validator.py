@@ -48,6 +48,9 @@ DISCOURSE_MARKERS = frozenset(
 COORDINATORS = frozenset({"nela", "thona", "sola"})
 ADVERBIAL_RELATORS = frozenset({"lao", "pheo", "phoe", "shai", "lila", "whau"})
 CLAUSE_ONLY_RELATORS = frozenset({"lila", "whau"})
+# The modal adjectives take their action under `lila` before `nai` (canon,
+# *The modal adjectives take their action under `lila`*).
+MODAL_ADJECTIVES = frozenset({"ralu", "naseme", "tiale"})
 TEMPORAL_NP_RELATORS = frozenset({"pheo", "phoe"})
 NOMINAL_RELATORS = frozenset({"lao", "shai"})
 # A preposition that may also stand over a clause. The clause comes first,
@@ -936,7 +939,7 @@ class PhiParser:
                 word == "lila"
                 and self._word(predicate_index) == "nai"
                 and any(
-                    self._word(other) == "ralu"
+                    self._word(other) in MODAL_ADJECTIVES
                     for other in range(index + 1, predicate_index)
                     if other not in nested
                 )

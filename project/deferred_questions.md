@@ -178,6 +178,26 @@ D130 and D131 settle how Phi says again, still, already, not yet, no longer, eve
 
 Three of these texts are certified. A changed unit there needs fresh source-blind derivation under D102, and the sweep is the place for it. What brings this back: the maintainer's word that the language-level items of the November 2026 assessment are settled.
 
+### Lines and pages awaiting the evidential, scope, and modal-words sweep
+
+Status: Parked by the maintainer's instruction of 2026-11-24 that the language is settled first and the texts and teaching pages are swept once afterwards.
+
+D157, D158, and D159 changed canon and the particle reference and left the texts and the teaching pages as they were, since none teaches the opposite.
+
+- D157, whose source an evidential names. `texts/a_second_way_for_water.md` line 162 has `so hi nila`, a claim of witness on a future event. Manual chapter 16 says nothing about evidentials in questions; chapter 19, section 3, teaches the evidential before the main verb of a speech sentence and not the one inside the frame; part 6 of the evidentiality pamphlet does not say whose source a question names and translates `re suliwha ti nai` as "Is there a report that a snake is present?".
+- D158, Slot 1 scope. `texts/news_from_nowhere/chapter_03.md` line 629 uses `ro ma shane` for a habit of not telling, and `chapter_02.md` line 1241 uses `to pa ma theomi` for had begun to doubt; under the ruling the first is `mawha thimu` or `phina shemu` with the plain verb and the second is `te`. No teaching page has the scope table. The *Three slots* pamphlet counts thirty-eight particles where canon counts thirty-nine.
+- D159, the everyday modal words. The manual (chapter 19, section 4; chapter 15, sections 3 to 5), the *Adverbial clauses* and *Three slots* pamphlets, and the particle finder describe the `lila` frame as belonging to `ralu nai` alone and teach `po` and `na` without `tiale`, `naseme`, `saluhe`, or `hinoma`. The texts say can, may, must, and must not with the particles throughout; a line changes only where the new word is plainly the better one.
+
+*News from Nowhere* chapter 1 and several of the other texts are certified, so a changed unit there needs fresh source-blind derivation under D102. What brings this back: the maintainer's word that the language-level items of the November 2026 assessment are settled.
+
+### Bracketed lines the example validator does not read
+
+Status: Open, found on 2026-12-09 while D156 changed eight glosses.
+
+`validate_examples.py` drops every bracketed segment of a Phi line before its word checks (`strip_brackets`), and its gloss-line lint does not read a bracketed gloss line at all. About 120 fenced Phi lines carry brackets, most of them in seven texts, so the words and glosses inside those brackets are checked only by the sentence parser and by hand. Twelve stale gloss labels in that layer were found by a positional comparison outside the validator. Five gloss lines in `texts/gibran/on_love.md` also mark a noun reading with `.N` (`choose.N`, `glad.N`), which canon's *Gloss lines* ruling does not provide for.
+
+What brings this back: a ruling on whether `.N` stays, after which the lint can be taught to read brackets on both lines.
+
 ### Pairs one sound apart that the letter count had not seen
 
 Status: Parked. Raised by D146 on 2026-12-07.

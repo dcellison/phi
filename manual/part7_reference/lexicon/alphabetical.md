@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1346 words.*
+*1350 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -57,6 +57,7 @@
 | `hina` | what | /ˈhi.n̪ä/ | interrogative |
 | `hinawhu` | accommodate | /hi.ˈn̪ä.ʍu/ | verb |
 | `hinolu` | adapt | /hi.ˈn̪o̞.lu/ | verb |
+| `hinoma` | forbid | /hi.ˈn̪o̞.mä/ | verb |
 | `hirawho` | distance | /hi.ˈrä.ʍo̞/ | noun |
 | `hirune` | intuit | /hi.ˈru.n̪e̞/ | verb |
 | `hisae` | skin | /hi.ˈsä.e̞/ | noun |
@@ -484,6 +485,7 @@
 | `naremu` | guilt | /n̪ä.ˈre̞.mu/ | noun |
 | `narine` | blind | /n̪ä.ˈri.n̪e̞/ | adjective |
 | `naropu` | feedforward | /n̪ä.ˈro̞.pu/ | noun |
+| `naseme` | obliged | /n̪ä.ˈse̞.me̞/ | adjective |
 | `naseru` | obligation | /n̪ä.ˈse̞.ru/ | noun |
 | `nashaku` | enforce | /n̪ä.ˈʃä.ku/ | verb |
 | `nasholu` | rule | /n̪ä.ˈʃo̞.lu/ | noun |
@@ -848,6 +850,7 @@
 | `sahu` | forget | /ˈsä.hu/ | verb |
 | `sai` | ouch | /ˈsä.i/ | interjection |
 | `salenu` | unclothed | /sä.ˈle̞.n̪u/ | adjective |
+| `saluhe` | permit | /sä.ˈlu.he̞/ | verb |
 | `samethu` | equivalent | /sä.ˈme̞.θu/ | adjective |
 | `sano` | know | /ˈsä.n̪o̞/ | verb |
 | `sanowhu` | predictable | /sä.ˈn̪o̞.ʍu/ | adjective |
@@ -1191,6 +1194,7 @@
 | `thuroi` | resilient | /θu.ˈro̞.i/ | adjective |
 | `thusemi` | point | /θu.ˈse̞.mi/ | verb |
 | `ti` | REP | /ˈt̪i/ | particle |
+| `tiale` | able | /t̪i.ˈä.le̞/ | adjective |
 | `tiliku` | bicycle | /t̪i.ˈli.ku/ | noun |
 | `tinako` | rigid | /t̪i.ˈn̪ä.ko̞/ | adjective |
 | `tinemu` | ant | /t̪i.ˈn̪e̞.mu/ | noun |
