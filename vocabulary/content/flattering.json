@@ -1,0 +1,36 @@
+{
+  "word": "seroha",
+  "gloss": "flattering",
+  "ipa": "/se̞.ˈro̞.hä/",
+  "syllables": [
+    "se",
+    "ro",
+    "ha"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "flattery",
+    "honeyed",
+    "sweet-talking"
+  ],
+  "description": "Praise sweeter than the facts, offered to please someone or to win them over, is 'seroha'. It is said of the speech, and the speaker's reasons are a further question. Speech that is simply agreeable to hear is 'nirelo' (pleasant), and 'kaelo' (sweet) belongs to taste and scent.",
+  "articulatory_notes": "Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into true-mid front unrounded 'e'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into stressed true-mid back rounded 'o'. Unvoiced breath passes through the open glottis for 'h', and the syllable opens into open central unrounded 'a'.",
+  "usage_notes": "The adjective stands before a word of speech: 'seroha haolu' is flattering speech and 'seroha phelui' flattering words. In noun position it is flattery.",
+  "examples": [
+    {
+      "phi": "shia seroha phelui to haolu.",
+      "translation": "They spoke flattering words."
+    },
+    {
+      "phi": "mia seroha haolu ma theomi.",
+      "translation": "I do not trust flattering speech."
+    }
+  ],
+  "pillars": {
+    "peace-linguistics-practices": "A word for flattery lets a listener say that praise is being used to move them, and ask what is wanted."
+  },
+  "semantic_domains": {
+    "communication": "speech sweetened to please or to win someone over",
+    "ethics": "praise used to move a person, apart from whether it is true"
+  }
+}

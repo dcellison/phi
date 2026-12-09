@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1347 words.*
+*1355 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -75,6 +75,7 @@
 | `horae` | radiant | /ho̞.ˈrä.e̞/ | adjective |
 | `horathe` | dawn | /ho̞.ˈrä.θe̞/ | noun |
 | `horuma` | thunder | /ho̞.ˈru.mä/ | noun |
+| `hosala` | encompassing | /ho̞.ˈsä.lä/ | adjective |
 | `hosari` | correlation | /ho̞.ˈsä.ri/ | noun |
 | `hoshemi` | hypothesis | /ho̞.ˈʃe̞.mi/ | noun |
 | `howhai` | evening | /ho̞.ˈʍä.i/ | noun |
@@ -874,6 +875,7 @@
 | `sephori` | supply | /se̞.ˈɸo̞.ri/ | verb |
 | `serao` | old | /se̞.ˈrä.o̞/ | adjective |
 | `serathi` | principled | /se̞.ˈrä.θi/ | adjective |
+| `seroha` | flattering | /se̞.ˈro̞.hä/ | adjective |
 | `seroli` | mature | /se̞.ˈro̞.li/ | adjective |
 | `seruni` | commit | /se̞.ˈru.n̪i/ | verb |
 | `sethoni` | hand-off | /se̞.ˈθo̞.n̪i/ | verb |
@@ -1035,6 +1037,7 @@
 | `talome` | restore | /t̪ä.ˈlo̞.me̞/ | verb |
 | `talua` | shoulder | /t̪ä.ˈlu.ä/ | noun |
 | `tamoha` | thigh | /t̪ä.ˈmo̞.hä/ | noun |
+| `tamosu` | burdensome | /t̪ä.ˈmo̞.su/ | adjective |
 | `tanure` | danger | /t̪ä.ˈn̪u.re̞/ | noun |
 | `tapu` | close | /ˈt̪ä.pu/ | verb |
 | `tapulo` | jar | /t̪ä.ˈpu.lo̞/ | noun |
@@ -1152,6 +1155,7 @@
 | `thola` | bring | /ˈθo̞.lä/ | verb |
 | `tholau` | bone | /θo̞.ˈlä.u/ | noun |
 | `thole` | practice | /ˈθo̞.le̞/ | verb |
+| `tholime` | profound | /θo̞.ˈli.me̞/ | adjective |
 | `tholira` | forgive | /θo̞.ˈli.rä/ | verb |
 | `tholu` | space | /ˈθo̞.lu/ | noun |
 | `tholua` | ancient | /θo̞.ˈlu.ä/ | adjective |
@@ -1191,6 +1195,7 @@
 | `thusemi` | point | /θu.ˈse̞.mi/ | verb |
 | `ti` | REP | /ˈt̪i/ | particle |
 | `tiale` | able | /t̪i.ˈä.le̞/ | adjective |
+| `tilari` | keen | /t̪i.ˈlä.ri/ | adjective |
 | `tiliku` | bicycle | /t̪i.ˈli.ku/ | noun |
 | `tinako` | rigid | /t̪i.ˈn̪ä.ko̞/ | adjective |
 | `tinemu` | ant | /t̪i.ˈn̪e̞.mu/ | noun |
@@ -1199,6 +1204,7 @@
 | `tipika` | fingernail | /t̪i.ˈpi.kä/ | noun |
 | `tiripe` | quiver | /t̪i.ˈri.pe̞/ | verb |
 | `tiroe` | instant | /t̪i.ˈro̞.e̞/ | noun |
+| `tiroha` | daytime | /t̪i.ˈro̞.hä/ | noun |
 | `tisharu` | puncture | /t̪i.ˈʃä.ru/ | verb |
 | `tiso` | sharp | /ˈt̪i.so̞/ | adjective |
 | `tisu` | needle | /ˈt̪i.su/ | noun |
@@ -1227,8 +1233,10 @@
 | `tuleno` | frog | /t̪u.ˈle̞.n̪o̞/ | noun |
 | `tulira` | tail | /t̪u.ˈli.rä/ | noun |
 | `tumana` | bend | /t̪u.ˈmä.n̪ä/ | verb |
+| `tumaru` | difficult | /t̪u.ˈmä.ru/ | adjective |
 | `tumeki` | root | /t̪u.ˈme̞.ki/ | noun |
 | `tumoa` | heavy | /t̪u.ˈmo̞.ä/ | adjective |
+| `tunule` | stopper | /t̪u.ˈn̪u.le̞/ | noun |
 | `tupeka` | burden | /t̪u.ˈpe̞.kä/ | noun |
 | `tupi` | jump | /ˈt̪u.pi/ | verb |
 | `tupiwha` | rabbit | /t̪u.ˈpi.ʍä/ | noun |

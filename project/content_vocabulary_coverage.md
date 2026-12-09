@@ -61,6 +61,7 @@ In the next table, **DONE** means implemented, documented, and verified at the l
 | Ordinary words, seventh set | **DONE** | Base `tiliku` (bicycle), `kepuno` (shop), `kimopa` (photograph), and `sinaro` (internet) fill four gaps among the words of solarpunk and modern life; farm, street, news, hospital, battery, wind turbine, motor, compost, camera, and film become registered compounds, with `morume` (decompose) and then `thewhaki` (electricity) moved to base vocabulary. Every word on the assessment's list has now been examined except the seven set aside, whose record `CV-ORD-13` is closed. |
 | Everyday modal words | **DONE** | Base `tiale` (able), `naseme` (obliged), `saluhe` (permit), and `hinoma` (forbid) stand beside the broad modals `po` and `na`. The two adjectives take their action under `lila` in the frame `ralu` already uses, which canon extends to the three. The two verbs supersede the first set's finding that no verb is coined for one person licensing another's conduct. |
 | One root or two | **DONE** | Of the eight pairs the November 2026 assessment listed, three second roots are retired: health is `wholumi` (healthy) in noun position, strength is `kema` (strong) in noun position, and intuitive is the event noun of `hirune` (intuit) before another noun. Five pairs stand, each with its reason in the entries. |
+| Metaphor splits | **DONE** | Eight words that carried an English metaphor beside their plain sense each give the second sense to a new base word: `tumaru` (difficult), `tamosu` (burdensome), `tilari` (keen), `seroha` (flattering), `hosala` (encompassing), `tholime` (profound), `tiroha` (daytime), and `tunule` (stopper). |
 | Core speech and conversation | **DONE** | Fourteen inherited base verbs now use the target prose contract. Their speech distinctions remain covered, while a direct verb for meeting another person has its own open decision. |
 | Knowledge, understanding, belief, and memory | **DONE** | Six inherited base verbs now use the target prose contract. Knowledge, comprehension, belief, memory, forgetting, and recognition remain distinct; losing or misplacing a held thing no longer hides among them. |
 | Attention, observation, reflection, and imagination | **DONE** | Eight inherited base verbs now use the target prose contract. Directed attention, observation, reflection, contemplation, meditation, intuition, imagination, and dreaming remain distinct, and base `mewhali` now names sustained interest. |
@@ -2091,6 +2092,23 @@ Section 5.5 of the November 2026 assessment listed eight places where the lexico
 
 The batch removes three base roots and coins none. Nine entries that cited a retired word now cite the one that carries its sense, and `wholumi`, `kema`, and `hirune` gain the old glosses as search terms. Four Phi sentences in four texts used `puro` or `sunai`; each was revised, and its gloss and English were derived again from the Phi alone under D102.
 
+## Metaphor splits
+
+Section 5.5 of the November 2026 assessment listed eight entries that keep an English word's metaphorical extension: hard for difficult, heavy for burdensome, sharp for keen, sweet for flattering, wide for an encompassing attitude, deep for profound, day for both daylight and the whole cycle, and seal for both a mark and a closure. Asked on 2026-12-09 whether any should be split, the maintainer chose all eight, and then chose a form for each from three candidates screened by sound.
+
+| Conceptual test | Present resources or decision | Status | Finding |
+|---|---|---|---|
+| Difficult | new base `tumaru` and `CV-ORD-88` | **IMPLEMENTED** | `kethua` keeps hard, of material. Easy already had `seme`. |
+| Burdensome | new base `tamosu` and `CV-ORD-89` | **IMPLEMENTED** | `tumoa` keeps heavy; `tupeka` stays the burden carried. |
+| Keen | new base `tilari` and `CV-ORD-90` | **IMPLEMENTED** | `tiso` keeps the sharp edge or point. |
+| Flattering | new base `seroha` and `CV-ORD-91` | **IMPLEMENTED** | `kaelo` keeps sweet taste and scent; plain pleasing speech is `nirelo haolu`. |
+| Encompassing | new base `hosala` and `CV-ORD-92` | **IMPLEMENTED** | `losha` keeps wide, across a thing. |
+| Profound | new base `tholime` and `CV-ORD-93` | **IMPLEMENTED** | `nulo` keeps deep, inward or downward. The registered composition for wisdom is `tholime sano`. |
+| Daytime | new base `tiroha` and `CV-ORD-94` | **IMPLEMENTED** | `philo` keeps the whole counted day. |
+| Stopper | new base `tunule` and `CV-ORD-95` | **IMPLEMENTED** | `kathu` keeps the authenticating seal. |
+
+The batch adds eight base roots and narrows eight entries. It changes one registered compound and corrects three other entries that described a moved sense. It changes no text: the older words are still words, and the lines that use them in the sense that moved are listed in `project/deferred_questions.md`.
+
 ## Resolved review decisions
 
 Corpus pressure and the sharper semantic map support four base roots. None carries a module field because each distinction belongs in ordinary material, household, ecological, and reflective speech.
@@ -2182,4 +2200,4 @@ The gate applies only to content vocabulary. Phi's closed grammar remains closed
 
 ## Resume point
 
-The decision queue is closed. The register holds 116 implemented decisions and 178 compositional decisions. It also preserves 31 deferrals with return conditions, 44 source boundaries, 4 deliberate refusals, and the closed record of the seven ordinary words the maintainer set aside; no candidate is open or accepted but unfinished. All eight module paths and all 1,347 lexicon entries follow the target prose contract. D146 renamed forty-three roots to separate close pairs without changing any decision; this ledger and the register give the new forms. D148 did the same for three more. Eighteen post-migration literary retrofits complete the shelf, including the cross-chapter arch repair, the manure correction in *News from Nowhere* chapter 5, and the grain-work additions for Gibran's *On Love*. All seven manual parts, the primer, and all nine pamphlets have completed their teaching-corpus passes. Continue the D102 text certification queue, then translate *News from Nowhere* chapter 7. A passage changes only when expanded vocabulary genuinely improves it; changing English lexicon prose alone is not a reason to reopen Phi text.
+The decision queue is closed. The register holds 124 implemented decisions and 178 compositional decisions. It also preserves 31 deferrals with return conditions, 44 source boundaries, 4 deliberate refusals, and the closed record of the seven ordinary words the maintainer set aside; no candidate is open or accepted but unfinished. All eight module paths and all 1,355 lexicon entries follow the target prose contract. D146 renamed forty-three roots to separate close pairs without changing any decision; this ledger and the register give the new forms. D148 did the same for three more. Eighteen post-migration literary retrofits complete the shelf, including the cross-chapter arch repair, the manure correction in *News from Nowhere* chapter 5, and the grain-work additions for Gibran's *On Love*. All seven manual parts, the primer, and all nine pamphlets have completed their teaching-corpus passes. Continue the D102 text certification queue, then translate *News from Nowhere* chapter 7. A passage changes only when expanded vocabulary genuinely improves it; changing English lexicon prose alone is not a reason to reopen Phi text.

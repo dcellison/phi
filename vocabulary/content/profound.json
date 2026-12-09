@@ -1,0 +1,32 @@
+{
+  "word": "tholime",
+  "gloss": "profound",
+  "ipa": "/θo̞.ˈli.me̞/",
+  "syllables": [
+    "tho",
+    "li",
+    "me"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "deep",
+    "wise",
+    "penetrating"
+  ],
+  "description": "Someone can know every rule of a craft and still not know why the rules hold. Understanding that reaches the grounds of a matter is 'tholime'. 'tholime sano' (profound knowing) is the registered composition for wisdom. Distance inward or downward is 'nulo' (deep), and one revealing remark is 'seloi' (insightful).",
+  "articulatory_notes": "Unvoiced air passes between the tongue tip and the upper teeth for 'th', and the syllable opens into true-mid back rounded 'o'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed high front unrounded 'i'. The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into true-mid front unrounded 'e'.",
+  "examples": [
+    {
+      "phi": "wheo tholime sano phelu.",
+      "translation": "The elder has profound knowing."
+    },
+    {
+      "phi": "ha remo tholime nai.",
+      "translation": "This thought is profound."
+    }
+  ],
+  "semantic_domains": {
+    "cognition": "understanding that reaches the grounds of a matter",
+    "wisdom": "the depth that separates knowing why from knowing that"
+  }
+}

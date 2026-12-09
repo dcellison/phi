@@ -1,0 +1,31 @@
+{
+  "word": "tunule",
+  "gloss": "stopper",
+  "ipa": "/t̪u.ˈn̪u.le̞/",
+  "syllables": [
+    "tu",
+    "nu",
+    "le"
+  ],
+  "pos": "noun",
+  "search_terms": [
+    "cork",
+    "plug",
+    "bung"
+  ],
+  "description": "A cork in a bottle and a wooden bung in a cask are each a 'tunule': a piece that fits an opening and closes it tight. 'tapuri' (lid) covers a vessel from above without sealing it, and 'kathu' (seal) is a mark that authenticates.",
+  "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into high back rounded 'u'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into stressed high back rounded 'u'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into true-mid front unrounded 'e'.",
+  "examples": [
+    {
+      "phi": "tapulo tunule phelu.",
+      "translation": "The jar has a stopper."
+    },
+    {
+      "phi": "mia roe tunule lophani tapu.",
+      "translation": "I close the bottle with a stopper."
+    }
+  ],
+  "semantic_domains": {
+    "physical": "a piece that fits an opening and closes it tight"
+  }
+}
