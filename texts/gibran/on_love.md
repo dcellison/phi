@@ -65,7 +65,7 @@ shia lue thia raeli kau lo thia tumeki so whepu. lo thia tumeki muila kema phelu
 gibran: "So shall he descend to your roots and shake them in their clinging to the earth."
 
 shia kau miso phea lo [whu roe nirame se tiwha] napuro sholei thia so sholei.
-3SG [ALL REFL] [AS [PL [[[REL [INS cord] PASS tie] grain] gather.N]]] 2SG FUT gather.
+3SG [ALL REFL] [AS [PL [[[REL [INS cord] PASS tie] grain] gather]]] 2SG FUT gather.
 (Love will gather you to itself like sheaves of grain tied with cord.)
 gibran: "Like sheaves of corn he gathers you unto himself."
 ```
@@ -91,7 +91,7 @@ shia muo whilume thia kuremi.
 gibran: "He grinds you to whiteness."
 
 shia tei thia luwhi thia pumeli.
-3SG [UNTIL [2SG flexible.N]] 2SG knead.
+3SG [UNTIL [2SG flexible]] 2SG knead.
 (Love kneads you until you are flexible.)
 gibran: "He kneads you until you are pliant;"
 
@@ -184,7 +184,7 @@ su thia lothea shelomu nela lue ha shelomu kawhoru howhela.
 gibran: "To be wounded by your own understanding of love;"
 
 su thia roe kanu nela siora lorika leiro.
-[OPT 2SG [INS [choose.N COORD glad.N]] blood release].
+[OPT 2SG [INS [choose COORD glad]] blood release].
 (May you release blood by choice and with joy.)
 gibran: "And to bleed willingly and joyfully."
 
@@ -194,7 +194,7 @@ su thia mua horathe roe whapile korua nowhane. su lao me ta lothea philo thia sh
 gibran: "To wake at dawn with a winged heart and give thanks for another day of loving;"
 
 su thia mua thaeso therilu. su thia mua lothea ru siora phirena.
-[OPT 2SG [LOC midday] rest]. [OPT 2SG [LOC [love [INTS glad.N]]] meditate].
+[OPT 2SG [LOC midday] rest]. [OPT 2SG [LOC [love [INTS glad]]] meditate].
 (May you rest at midday. May you meditate in love's deep joy.)
 gibran: "To rest at the noon hour and meditate love’s ecstacy;"
 
@@ -204,7 +204,7 @@ su thia mua howhai roe nemo kau whomu turema.
 gibran: "To return home at eventide with gratitude;"
 
 su whau thia nulae mua thia korua seu [whu thia meropi] miona thoreni nai. su whau thia nulae nia thia lo phimei ta whoraka melira nai.
-[OPT [SIMUL 2SG sleep] [LOC [2SG heart]] [DAT [[REL 2SG cherish] person]] bless.N be]. [OPT [SIMUL 2SG sleep] [ON [2SG [PL lip]]] [one [appreciate.N song]] be].
+[OPT [SIMUL 2SG sleep] [LOC [2SG heart]] [DAT [[REL 2SG cherish] person]] bless be]. [OPT [SIMUL 2SG sleep] [ON [2SG [PL lip]]] [one [appreciate song]] be].
 (While you sleep, may there be a blessing in your heart for the person you cherish. While you sleep, may one song of appreciation be on your lips.)
 gibran: "And then to sleep with a prayer for the beloved in your heart and a song of praise upon your lips."
 ```

@@ -525,6 +525,26 @@ class VocabularySchemaTests(unittest.TestCase):
         ])
         self.assertTrue(any("not a content word" in error for error in errors))
 
+    def test_structural_brackets_are_opened_and_placeholders_kept(self):
+        words = set(self.by_word)
+        opened = validate_examples.open_phi_brackets(
+            "lu [whu punoa karami phelu] lo miona keiro to ma themuna.", words
+        )
+        self.assertNotIn("[", opened)
+        self.assertIn("karami", validate_examples.phi_tokens(opened))
+        nested = validate_examples.open_phi_brackets(
+            "[whu ku miso [whu roe kema phoa] lo miona kema theomi] miona", words
+        )
+        self.assertNotIn("[", nested)
+        pattern = "[operand 1] nela [operand 2] sholei."
+        self.assertEqual(
+            validate_examples.open_phi_brackets(pattern, words), pattern
+        )
+        schematic = "mia sha [...sha...sho...] sho to hea"
+        self.assertEqual(
+            validate_examples.open_phi_brackets(schematic, words), schematic
+        )
+
     def test_search_terms_are_nonempty_and_unique(self):
         entry = self.target_entry()
         entry["search_terms"] = ["day star", "day star"]

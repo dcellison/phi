@@ -121,7 +121,7 @@ COND IRR [REL 2SG cherish] person PROX cloth FUT wear. 2SG INS [REL ABL 2SG hear
 gibran: "It is to weave the cloth with threads drawn from your heart, even as if your beloved were to wear that cloth."
 
 lu he [whu thia meropi] miona mua ha whomu so menui. thia roe noeli lothea ha whomu lorima.
-COND IRR [REL 2SG cherish] person LOC PROX home FUT dwell. 2SG INS warm (emotional) love PROX home build.
+COND IRR [REL 2SG cherish] person LOC PROX home FUT dwell. 2SG INS warm love PROX home build.
 (If the person you cherish were to dwell in this home, you build it with warm love.)
 gibran: "It is to build a house with affection, even as if your beloved were to dwell in that house."
 

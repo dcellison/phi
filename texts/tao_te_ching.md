@@ -213,7 +213,7 @@ person thing taste. 3SG taste different NEG see.
 legge: "to taste without discerning any flavour;"
 
 miona [whu thiku nai] thena whalo nila. shia phea sheloi thena phina thena nila.
-person [REL small be] thing large see. 3SG AS many thing few thing see.
+person [REL small be] thing large see. 3SG AS MANY thing FEW thing see.
 (One sees what is small as great and a few things as many.)
 legge: "to consider what is small as great, and a few as many;"
 
@@ -256,7 +256,7 @@ Phi has `kethua`, hard, for a task or condition that demands substantial effort,
 
 ```
 [whu muko seruni] miona phina seruni ro korei.
-[REL careless commit] person few commit HAB fulfill.
+[REL careless commit] person FEW commit HAB fulfill.
 (A person who commits carelessly usually fulfils few commitments.)
 legge: "3. He who lightly promises is sure to keep but little faith;"
 
