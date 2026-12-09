@@ -10,18 +10,18 @@ This page is the registry for those builds. The left column is what you want to 
 |---|---|---|
 | again | `ture`, directly before the verb | `shia to ture hola.` (They laughed again.) |
 | another, one more | `ture`, before the noun | `mia ture soeli rinu.` (I want another cup.) |
-| a second time, a third time | an ordinal with `shemu` | `shia nu wi shemu to shua.` (They came a second time.) |
+| a second time, a third time | an ordinal with `shemu` | `shia nu ri shemu to shua.` (They came a second time.) |
 | back again | the verb `turema` | `melu to turema.` (The friend came back.) |
 
-`ture` stands with the manner words, after any particles and against the verb. `we` is a different tool. It adds someone or something else, and it has its own table below.
+`ture` stands with the manner words, after any particles and against the verb. `me` is a different tool. It adds someone or something else, and it has its own table below.
 
 ## Saying which one
 
 | You want to say | Reach for | Example |
 |---|---|---|
-| the other, the others | `tasa`, before the noun | `ta tupiwa to tupi. lo tasa tupiwa to manolu.` (One rabbit jumped. The other rabbits stayed.) |
-| something else, someone else | `tasa` with `thena` or `miona` | `wa thia tasa thena rinu.` (Do you want anything else?) |
-| the other one, with no noun | the pronoun `hia` | `wheo wei lopia to haolu. hia to hola.` (The elder spoke to the child. The child laughed.) |
+| the other, the others | `tasa`, before the noun | `ta tupiwha to tupi. lo tasa tupiwha to manolu.` (One rabbit jumped. The other rabbits stayed.) |
+| something else, someone else | `tasa` with `thena` or `miona` | `re thia tasa thena rinu.` (Do you want anything else?) |
+| the other one, with no noun | the pronoun `hia` | `wheo seu lopia to haolu. hia to hola.` (The elder spoke to the child. The child laughed.) |
 | a different one | `phirae` | `mia phirae ruela rinu.` (I want a different path.) |
 
 English "another" is three words in Phi. One more of the same is `ture`, one unlike this is `phirae`, and the one left over is `tasa`.
@@ -33,7 +33,7 @@ English "another" is three words in Phi. One more of the same is `ture`, one unl
 | still | `tei nosa`, with `si` on an activity | `lopia tei nosa si nulae.` (The child is still sleeping.) |
 | not yet | `tei nosa` and a negated verb | `melu tei nosa ma kamo.` (The friend has not arrived yet.) |
 | already | `phoe nosa`, with `ki` | `mia phoe nosa ki nuola.` (I have already eaten.) |
-| no longer | `to te` | `lopia mua ha womu to te menui.` (The child no longer lives in this home.) |
+| no longer | `to te` | `lopia mua ha whomu to te menui.` (The child no longer lives in this home.) |
 
 Three of the four measure against `nosa`, now: until now, until now and not, before now. The fourth looks back at a stop, which is why it carries `to`. Bare `te` catches the stopping while it happens, so `pheralu te lepa` is rain easing off, and `pheralu to te lepa` is rain that no longer falls. When the story is in the past, `ra shemu` (that moment) takes over from `nosa`: `lopia tei ra shemu to si nulae.` (The child was still sleeping.)
 
@@ -41,13 +41,13 @@ Three of the four measure against `nosa`, now: until now, until now and not, bef
 
 | You want to say | Reach for | Example |
 |---|---|---|
-| at once, immediately | `pheo mu thimu` | `lo mia pheo mu thimu to wepu.` (We left at once.) |
+| at once, immediately | `pheo mu thimu` | `lo mia pheo mu thimu to whepu.` (We left at once.) |
 | soon | `pheo teku shemu`, with `so` | `melu pheo teku shemu so kamo.` (The friend will arrive soon.) |
-| as soon as | a `pheo` clause, then `pheo mu thimu` | `pheo melu to kamo lo mia pheo mu thimu to wepu.` (As soon as the friend arrived, we left.) |
+| as soon as | a `pheo` clause, then `pheo mu thimu` | `pheo melu to kamo lo mia pheo mu thimu to whepu.` (As soon as the friend arrived, we left.) |
 | early | `phoe theali thimu` | `pheralu phoe theali thimu to shua.` (The rain came early.) |
 | late | `pheo theali thimu` | `melu pheo theali thimu to kamo.` (The friend arrived late.) |
 | since then | `lue` with a time, then `tei nosa` | `mia lue ra philo tei nosa shia ma nila.` (I have not seen them since that day.) |
-| since something happened | a `pheo` clause, then `tei nosa` | `pheo melu to wepu mia tei nosa ma nulae.` (I have not slept since the friend left.) |
+| since something happened | a `pheo` clause, then `tei nosa` | `pheo melu to whepu mia tei nosa ma nulae.` (I have not slept since the friend left.) |
 
 `pheo mu thimu` is after zero time, a count that comes to nothing. It says how short the wait was. How fast the going was is `reshi`, and the two can disagree.
 
@@ -57,11 +57,11 @@ Early and late measure against `theali thimu`, the fitting time: when the rain w
 
 | You want to say | Reach for | Example |
 |---|---|---|
-| also, too | `we` | `we lohau wile.` (The dog plays too.) |
-| even | `we ko` | `we ko lopia ha shelu po theo.` (Even a child can read this book.) |
-| not even | `we ko` and a negated verb | `we ko phao ha shelu ma shelomu.` (Not even the parent understands this book.) |
-| everyone except, all but | `li` on the exception, verb negated | `li phao kau kowela to ma shua.` (Only the parent did not come to the council.) |
-| no one except, none but | `li` on the exception | `li phao kau kowela to shua.` (Only the parent came to the council.) |
+| also, too | `me` | `me lohau whilie.` (The dog plays too.) |
+| even | `me ko` | `me ko lopia ha shelu po theo.` (Even a child can read this book.) |
+| not even | `me ko` and a negated verb | `me ko phao ha shelu ma shelomu.` (Not even the parent understands this book.) |
+| everyone except, all but | `li` on the exception, verb negated | `li phao kau kowhela to ma shua.` (Only the parent did not come to the council.) |
+| no one except, none but | `li` on the exception | `li phao kau kowhela to shua.` (Only the parent came to the council.) |
 | instead | the refused thing negated, then `thona` | `mia hasumi ma milau thona phialu milau.` (I do not drink tea but water.) |
 
 Except has no word of its own because `li` already draws the fence. Only the parent did not come, so everyone else did; only the parent came, so no one else did. Across two sentences, instead takes `whekai` where one sentence takes `thona`.
@@ -72,8 +72,8 @@ Except has no word of its own because `li` already draws the fence. Only the par
 |---|---|---|
 | when, one thing and then the next | `pheo` | `pheo melu to kamo lo mia to nuola.` (When the friend arrived, we ate.) |
 | when, two things at once | `whau` | `whau melu to kamo lo mia to si nuola.` (When the friend arrived, we were eating.) |
-| whenever | `lu`, with `ro` on the consequence | `lu pheralu lepa. lo mia mua womu ro manolu.` (Whenever it rains, we stay at home.) |
-| until something happens | `tei` over a clause, standing first | `tei pheralu to te lepa lo mia mua womu to manolu.` (Until the rain stopped falling, we stayed at home.) |
+| whenever | `lu`, with `ro` on the consequence | `lu pheralu lepa. lo mia mua whomu ro manolu.` (Whenever it rains, we stay at home.) |
+| until something happens | `tei` over a clause, standing first | `tei pheralu to te lepa lo mia mua whomu to manolu.` (Until the rain stopped falling, we stayed at home.) |
 | unless | `lu` and a negated condition | `lu pheralu ma lepa. lo mia so thalo.` (Unless it rains, we will walk.) |
 | only if | `lu` with both sentences negated | `lu thia ma naphe. mia ha so po ma phoa.` (If you do not help, I will not be able to do this.) |
 | even if | `shai`, with `po` in its clause | `shai pheralu po lepa lo mia so thalo.` (Even if it rains, we will walk.) |
@@ -88,4 +88,4 @@ English when is two words wearing one coat, and Phi asks which you mean. If the 
 
 The rulings behind every line are in [`canon.md`](../../canon.md).
 
-The fixed phrases among them (`tei nosa`, `phoe nosa`, `pheo mu thimu`, `pheo teku shemu`, `we ko`) also stand in the [compound registry](compounds.md). Manual chapter 14 teaches the time words, chapter 17 teaches `we` and its neighbors, and chapter 19 teaches the clause relators and `tei`. For a single particle, [the particle finder](particle_finder.md) runs the same way this page does.
+The fixed phrases among them (`tei nosa`, `phoe nosa`, `pheo mu thimu`, `pheo teku shemu`, `me ko`) also stand in the [compound registry](compounds.md). Manual chapter 14 teaches the time words, chapter 17 teaches `me` and its neighbors, and chapter 19 teaches the clause relators and `tei`. For a single particle, [the particle finder](particle_finder.md) runs the same way this page does.

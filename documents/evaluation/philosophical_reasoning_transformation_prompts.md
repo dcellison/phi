@@ -28,7 +28,7 @@ B: mia luphore hi nila. luphore hiso ma nai.
 
 A: mia tha pheralu luphore peloma ka kelu tho ke nohero.
 
-B: mia shelomu. whekai mia ma nawo.
+B: mia shelomu. whekai mia ma nawho.
 
 B: thia tha pheralu to lepa tho hi sano. thia tha luphore hiso ma nai tho hi sano. whekai thia tha pheralu luphore peloma ka kelu tho hi ma sano.
 
@@ -58,27 +58,27 @@ A: laenu henoi napuro ma phelu.
 
 A: sila kumoli nai.
 
-B: wireo thepalu napuro thinoe phelona.
+B: whireo thepalu napuro thinoe phelona.
 
 C: mia napuro muraki riola to ma shorema. whekai mia phanoi phelona.
 
 A: lo kumoli miona henoi napuro phelona.
 
-B: lu lo mia theula napuro loa. lo mia wireo thepalu po ma muraki.
+B: lu lo mia theula napuro loa. lo mia whireo thepalu po ma muraki.
 
-A: lao sila kumoli nai lo mia wei lo kumoli miona napuro na loa.
+A: lao sila kumoli nai lo mia seu lo kumoli miona napuro na loa.
 
-B: lao wireo thepalu napuro thinoe phelona lo mia napuro na phelu.
+B: lao whireo thepalu napuro thinoe phelona lo mia napuro na phelu.
 
-C: wa ha thua nai.
+C: re ha thua nai.
 
-A: ta miona laenu kanu po ma phoa. lo mia mua kowela ha kanu shareo.
+A: ta miona laenu kanu po ma phoa. lo mia mua kowhela ha kanu shareo.
 
 C: pi no ha kanu reo lilea.
 
-B: lo mia wi napuro phanoi so phoa.
+B: lo mia ri napuro phanoi so phoa.
 
-B: lo mia wei lo kumoli miona ta napuro phanoi so loa.
+B: lo mia seu lo kumoli miona ta napuro phanoi so loa.
 
 B: lo mia phea thinoe ta napuro phanoi so phelu.
 
@@ -86,7 +86,7 @@ C: mia tha ha kanu thua nai tho ma nohero.
 
 A: lu lo mia ha thimu ma kanu. lo kumoli miona nuore po ma phelu.
 
-C: mia ha thimu ha kanu kelomi. whekai mia ma nawo.
+C: mia ha thimu ha kanu kelomi. whekai mia ma nawho.
 
 A: lo mia pheo ta philo ha kanu so shareo.
 ```
@@ -98,7 +98,7 @@ A: laenu henoi napuro ma phelu.
 
 A: sila kumoli nai.
 
-B: wireo thepalu napuro thinoe phelona.
+B: whireo thepalu napuro thinoe phelona.
 
 C: mia napuro muraki riola to shorema.
 
@@ -106,33 +106,33 @@ C: mia phanoi phelona.
 
 A: lo kumoli miona henoi napuro phelona.
 
-B: lu lo mia theula napuro loa. lo mia wireo thepalu po ma muraki.
+B: lu lo mia theula napuro loa. lo mia whireo thepalu po ma muraki.
 
 C: lao mia riola to shorema mia mo whalo phanoi phelona.
 
-A: lao sila kumoli nai lo mia wei lo kumoli miona napuro na loa.
+A: lao sila kumoli nai lo mia seu lo kumoli miona napuro na loa.
 
-B: lao wireo thepalu napuro thinoe phelona lo mia napuro na phelu.
+B: lao whireo thepalu napuro thinoe phelona lo mia napuro na phelu.
 
-C: wa ha thua nai.
+C: re ha thua nai.
 
-A: ta miona laenu kanu po ma phoa. lo mia mua kowela ha kanu shareo.
+A: ta miona laenu kanu po ma phoa. lo mia mua kowhela ha kanu shareo.
 
 C: pi no ha kanu reo lilea.
 
 B: lo mia ta shao napuro phanoi so phoa.
 
-B: lo mia wei lo kumoli miona ta napuro phanoi so loa.
+B: lo mia seu lo kumoli miona ta napuro phanoi so loa.
 
 B: lo mia phea thinoe ta napuro phanoi so phelu.
 
-B: lo mia wei thia ta napuro phanoi so loa.
+B: lo mia seu thia ta napuro phanoi so loa.
 
 C: mia tha ha kanu thua nai tho ma nohero.
 
 A: lu lo mia ha thimu ma kanu. lo kumoli miona nuore po ma phelu.
 
-C: mia ha thimu ha kanu kelomi. whekai mia ma nawo.
+C: mia ha thimu ha kanu kelomi. whekai mia ma nawho.
 
 A: lo mia pheo ta philo ha kanu so shareo.
 ```
@@ -148,13 +148,13 @@ A: pi no reo lilea.
 
 B: shea miona lorea.
 
-A: mia shelomu. whekai mia ma nawo.
+A: mia shelomu. whekai mia ma nawho.
 
 B: phisu soli miona shea ma phaelo.
 
 A: shorela shea theula miona ma lorea.
 
-B: mia nawo.
+B: mia nawho.
 ```
 
 ## 3B. Definition under pressure: conclusion variation
@@ -168,13 +168,13 @@ A: pi no reo lilea.
 
 B: shea miona lorea.
 
-A: mia shelomu. whekai mia ma nawo.
+A: mia shelomu. whekai mia ma nawho.
 
 B: phisu sila shea ma phaelo.
 
-A: shorela ha relo wei theula miona shea po ma shelema.
+A: shorela ha relo seu theula miona shea po ma shelema.
 
-B: mia nawo.
+B: mia nawho.
 ```
 
 ## Optional use record

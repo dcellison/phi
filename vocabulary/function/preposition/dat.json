@@ -1,10 +1,10 @@
 {
-  "word": "wei",
+  "word": "seu",
   "gloss": "DAT",
-  "ipa": "/ˈwe̞.i/",
+  "ipa": "/ˈse̞.u/",
   "syllables": [
-    "we",
-    "i"
+    "se",
+    "u"
   ],
   "pos": "preposition",
   "search_terms": [
@@ -13,12 +13,12 @@
     "recipient",
     "beneficiary"
   ],
-  "description": "A gift needs someone to receive it, and 'wei' identifies that person. The dative also marks a beneficiary, or the being to whom something comes or happens. A destination reached by motion instead takes 'kau' (ALL).",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then unround into middle-height front 'e'. Keep the next vowel in its own syllable while the tongue rises into high-front unrounded 'i'. Stress 'we'.",
-  "usage_notes": "The recipient or beneficiary is the object of 'wei' and precedes any direct object of the verb. With 'nuhemi' (grieve), the same relation names the person grieved for.",
+  "description": "A gift needs someone to receive it, and 'seu' identifies that person. The dative also marks a beneficiary, or the being to whom something comes or happens. A destination reached by motion instead takes 'kau' (ALL).",
+  "articulatory_notes": "Raise the tongue blade close to the alveolar ridge and send unvoiced air along its groove for 's', then open into middle-height front 'e'. Keep the next vowel in its own syllable while the lips round and the back of the tongue rises into high-back 'u'. Stress 'se'.",
+  "usage_notes": "The recipient or beneficiary is the object of 'seu' and precedes any direct object of the verb. With 'nuhemi' (grieve), the same relation names the person grieved for.",
   "examples": [
     {
-      "phi": "mia wei thia loami loa.",
+      "phi": "mia seu thia loami loa.",
       "translation": "I give you a gift."
     }
   ]

@@ -23,7 +23,6 @@ Phi's phonetic system is built on three core principles:
 *   **h** /h/ - **h**at
 *   **r** /r/ or /ɾ/ - Can be a trilled 'r' like in Spanish *pe**rr**o* or a single tap like in Spanish *pe**r**o*.
 *   **l** /l/ - **l**et
-*   **w** /w/ - **w**et
 
 ### 2.2. Fricative Digraphs (F)
 
@@ -32,7 +31,7 @@ These two-letter combinations represent a single, distinct sound.
 *   **ph** /ɸ/ - A voiceless bilabial fricative. It is the sound of blowing out a candle, made only with the lips. The teeth do not touch the lip: English /f/ is a different sound and is not Phi's `ph`.
 *   **th** /θ/ - A voiceless dental fricative, as in the English word "**th**in".
 *   **sh** /ʃ/ - A voiceless postalveolar fricative, as in the English word "**sh**ip".
-*   **wh** /ʍ/ - A voiceless 'w' sound, preserved in some English dialects in the word "**wh**ich" (as opposed to "witch").
+*   **wh** /ʍ/ - A voiceless breath through rounded lips with the back of the tongue raised, preserved in some English dialects in the word "**wh**ich" (as opposed to "witch"). Phi has no plain `w`: the letter is written only in this digraph.
 
 ## 3. Vowel Pronunciation
 

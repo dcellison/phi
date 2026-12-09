@@ -4,27 +4,27 @@ The last words-of section follows what changes hands. Base Phi has verbs for giv
 
 ## The hands' verbs
 
-Giving, receiving, sharing, taking, exchanging: *loa*, *howela*, *phowe*, *pilu*, *wisola*. The gift is *loami*, and the giving sentence uses the dative you know:
+Giving, receiving, sharing, taking, exchanging: *loa*, *howhela*, *phowhe*, *pilu*, *whisola*. The gift is *loami*, and the giving sentence uses the dative you know:
 
 ```
-mia wei thia loami loa.
+mia seu thia loami loa.
 1SG DAT 2SG gift give.
 (I give you a gift.)
 ```
 
-*wisola* (exchange) is built to lean mutual; its natural companion is the reciprocal pronoun:
+*whisola* (exchange) is built to lean mutual; its natural companion is the reciprocal pronoun:
 
 ```
-lo mia wiso wisola.
+lo mia riso whisola.
 PL 1SG RECP exchange.
 (We exchange with each other.)
 ```
 
-The optional Work, Craft, and Repair module adds *pirumo* (trader) when exchange is a person's continuing work. A base-vocabulary description remains available: *whu lo thena ro wisola miona*, a person who habitually exchanges goods.
+The optional Work, Craft, and Repair module adds *pirumo* (trader) when exchange is a person's continuing work. A base-vocabulary description remains available: *whu lo thena ro whisola miona*, a person who habitually exchanges goods.
 
 ## The counting owed
 
-An exchange often requires exact counts because the difference affects what each participant gives and receives. The market-day text conducts a morning of trade on that principle, bowls for eggs, asked with *wia* and answered with exact ternary numerals. Other exchanges may use an estimate or qualitative description by agreement. The scene names neither price nor payment; an exact economic record remains available outside the Phi passage when needed.
+An exchange often requires exact counts because the difference affects what each participant gives and receives. The market-day text conducts a morning of trade on that principle, bowls for eggs, asked with *ria* and answered with exact ternary numerals. Other exchanges may use an estimate or qualitative description by agreement. The scene names neither price nor payment; an exact economic record remains available outside the Phi passage when needed.
 
 ## The refusal, third of three
 
@@ -32,10 +32,10 @@ Phi has deliberately left money, price, buying, selling, debt, and wage without 
 
 ## Work and worth
 
-Work is *riola* (labor), and its kin are all plural at heart: *molawi* (cooperate), *wenola* (collaborate), *shorema* (contribute), *muraki* (harvest):
+Work is *riola* (labor), and its kin are all plural at heart: *molawhi* (cooperate), *whenola* (collaborate), *shorema* (contribute), *muraki* (harvest):
 
 ```
-lo miona molawi.
+lo miona molawhi.
 PL person cooperate.
 (People cooperate.)
 ```
@@ -52,4 +52,4 @@ mia thia rolia nila.
 
 ## The gift in use
 
-The Prophet's teaching on giving lives on the texts shelf with Gibran's reward translated as *thaweno*, while the Tao selection answers harm with kindness. Those are literary choices, not meanings forced by the grammar. **wisola** often takes the reciprocal, **sone** requires someone who does the valuing, and the dative gift sentence identifies its recipient. The words leave the terms of an exchange open enough for speakers to state them, refuse them, or change them together.
+The Prophet's teaching on giving lives on the texts shelf with Gibran's reward translated as *thawheno*, while the Tao selection answers harm with kindness. Those are literary choices, not meanings forced by the grammar. **whisola** often takes the reciprocal, **sone** requires someone who does the valuing, and the dative gift sentence identifies its recipient. The words leave the terms of an exchange open enough for speakers to state them, refuse them, or change them together.

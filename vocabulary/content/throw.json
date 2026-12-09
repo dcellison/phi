@@ -1,9 +1,9 @@
 {
-  "word": "wapho",
+  "word": "whapho",
   "gloss": "throw",
-  "ipa": "/ˈwä.ɸo̞/",
+  "ipa": "/ˈʍä.ɸo̞/",
   "syllables": [
-    "wa",
+    "wha",
     "pho"
   ],
   "pos": "verb",
@@ -13,18 +13,18 @@
     "hurl",
     "cast"
   ],
-  "description": "A child swings an arm and releases a stone across the pond's edge. 'wapho' propels something into unsupported motion by releasing it after an applied force. 'sepho' (send) arranges or causes a journey without describing a launch, while 'wapi' (fly) follows the airborne movement itself.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then open into stressed central 'a'. Bring the lips close without sealing them for unvoiced 'ph', pass air through the gap, and finish with middle-height back rounded 'o'.",
-  "sound_symbolism": "Rounded 'w' opens into broad 'a'. The lips then narrow for unvoiced 'ph' and release into rounded 'o'. That second syllable puts an audible puff at the point of release.",
-  "usage_notes": "Whatever is launched stands before the verb. 'wei' (DAT) names a recipient, while path relators name the target or direction. Manner can soften the action to a toss or strengthen it to a hurl. Its event noun is a throw.",
+  "description": "A child swings an arm and releases a stone across the pond's edge. 'whapho' propels something into unsupported motion by releasing it after an applied force. 'sepho' (send) arranges or causes a journey without describing a launch, while 'whapi' (fly) follows the airborne movement itself.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then open into stressed central 'a'. Bring the lips close without sealing them for unvoiced 'ph', pass air through the gap, and finish with middle-height back rounded 'o'.",
+  "sound_symbolism": "Rounded 'wh' opens into broad 'a'. The lips then narrow for unvoiced 'ph' and release into rounded 'o'. That second syllable puts an audible puff at the point of release.",
+  "usage_notes": "Whatever is launched stands before the verb. 'seu' (DAT) names a recipient, while path relators name the target or direction. Manner can soften the action to a toss or strengthen it to a hurl. Its event noun is a throw.",
   "examples": [
     {
-      "phi": "lopia muo melothe kerou wapho.",
+      "phi": "lopia muo melothe kerou whapho.",
       "translation": "The child throws a stone into the pond."
     }
   ],
   "pillars": {
-    "pre-industrial-wisdom": "Broadcast sowing casts seed across prepared ground by hand. 'wapho' states the release and flight without turning the technique into a separate verb."
+    "pre-industrial-wisdom": "Broadcast sowing casts seed across prepared ground by hand. 'whapho' states the release and flight without turning the technique into a separate verb."
   },
   "semantic_domains": {
     "activity": "launching a person or thing through applied force and release",

@@ -27,7 +27,7 @@ mia thia nila.
 (I see you.)
 sample: "I can see you."
 
-shia to wepu.
+shia to whepu.
 3SG PST go.
 (They went.)
 sample: "She left."
@@ -36,7 +36,7 @@ sample: "She left."
 **Notes:** Source wording and commentary stay outside both phase views.
 
 ```
-mia thia nila. shia to wepu.
+mia thia nila. shia to whepu.
 ```
 '''
 
@@ -59,7 +59,7 @@ LEXICON = {
         entry("thia", "2SG", "pronoun"),
         entry("shia", "3SG", "pronoun"),
         entry("nila", "see", "verb"),
-        entry("wepu", "go", "verb"),
+        entry("whepu", "go", "verb"),
         entry("to", "PST", "particle", slot=1, slot1_rank="tense"),
         entry("po", "POT", "particle", slot=1, slot1_rank="modality"),
         entry("ma", "NEG", "particle", slot=1, slot1_rank="negation"),

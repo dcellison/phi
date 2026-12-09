@@ -13,12 +13,12 @@
     "recent clinical course",
     "rapid onset"
   ],
-  "description": "A condition is 'katheo' when its clinical course began recently, developed rapidly, or is expected to be short under the criteria being used. An acute injury may be mild or severe: 'pelaku' (severity) assesses degree of effect, while 'pukea' (danger) concerns possible harm. For persistence or return across the clinical source's duration, Phi uses 'nurawi' (chronic).",
+  "description": "A condition is 'katheo' when its clinical course began recently, developed rapidly, or is expected to be short under the criteria being used. An acute injury may be mild or severe: 'pelaku' (severity) assesses degree of effect, while 'pukea' (danger) concerns possible harm. For persistence or return across the clinical source's duration, Phi uses 'nurawhi' (chronic).",
   "articulatory_notes": "Close the back of the tongue against the soft palate for unvoiced 'k' and release it into open central 'a'. Rest the tongue tip lightly against the upper teeth for unvoiced 'th', pass air along it, and move into stressed true-mid front unrounded 'e'. Keep final true-mid rounded back 'o' in its own syllable across the 'e.o' hiatus by drawing the tongue back and rounding the lips.",
   "usage_notes": "Before a condition noun, 'katheo' describes its course; before 'nai' (be), it is the predicate. Noun use gives acute status. A chronic condition can have an acute episode, so context identifies which course the adjective describes and the time scale being used.",
   "examples": [
     {
-      "phi": "ha kaworu katheo nai.",
+      "phi": "ha kawhoru katheo nai.",
       "translation": "This injury is acute."
     }
   ],

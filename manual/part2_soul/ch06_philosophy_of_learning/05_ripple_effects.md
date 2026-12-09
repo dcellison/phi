@@ -8,7 +8,7 @@ Skills often stay close to the setting in which they were practised unless a lea
 
 A learner who wants transfer can make the connection explicit. After a Phi exercise, they can restate the source distinction in English: "I saw," "I infer," "I was told," or "I am assuming." They can notice whether the extra precision helps in a real exchange and whether it disappears under pressure.
 
-The same experiment applies to directives and repair. Using `pi no` may prompt someone to notice that courtesy and consent are different. Practising `mia shelomu. whekai mia ma nawo`, "I understand. However, I do not agree," may make that distinction easier to remember in another language. The practice supplies the rehearsal.
+The same experiment applies to directives and repair. Using `pi no` may prompt someone to notice that courtesy and consent are different. Practising `mia shelomu. whekai mia ma nawho`, "I understand. However, I do not agree," may make that distinction easier to remember in another language. The practice supplies the rehearsal.
 
 Some learning may remain inside Phi. A person can gain a language, enjoy its literature, and speak it attentively without becoming more patient at work or wiser with family. That is still a complete result.
 

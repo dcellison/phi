@@ -1,4 +1,4 @@
-# 28 · ru la pe wo
+# 28 · ru la pe mi
 
 *Part VI is about degree: not what a thing is, but how much of it there is. Four small words share one position, immediately before the quality they measure, and only one of them may stand there at a time. The soup will demonstrate all four:*
 
@@ -7,14 +7,14 @@
 > **sulopa ru sulae nai.**
 > **sulopa la sulae nai.**
 > **sulopa pe sulae nai.**
-> **sulopa wo sulae nai.**
+> **sulopa mi sulae nai.**
 
 | new word | say it | it means |
 |---|---|---|
 | ru | ru | (before a quality: very) |
 | la | la | (before a quality: slightly) |
 | pe | pe | (before a quality: enough) |
-| wo | wo | (before a quality: too much) |
+| mi | mi | (before a quality: too much) |
 
 *Very warm. Slightly warm. Warm enough. Too warm. One noun, one adjective, four different suppers.*
 
@@ -23,7 +23,7 @@
 > **misheko ru maeli nai.**
 > **lohau la maeli nai.**
 > **pheralu ru laeno nai.**
-> **ruela wo laeno nai.**
+> **ruela mi laeno nai.**
 
 *The cat is very quiet; the dog is slightly quiet, which is the most that can honestly be said for him. The rain lasts a long time. The path is too long, and whoever said so has been walking on it.*
 
@@ -31,7 +31,7 @@
 
 > **phialu pe neri nai.**
 > **therona pe kema nai.**
-> **tomi wo tumoa nai.**
+> **tomi mi tumoa nai.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -39,7 +39,7 @@
 | kema | ke · ma | strong |
 | tumoa | tu · mo · a | heavy |
 
-*Notice what* **pe** *and* **wo** *are measuring against. Not a number: a purpose. The water is cool enough for what it is wanted for, the fire strong enough for the cooking, and the pot too heavy for whoever tried to lift it. Change the purpose and the same water is not cool enough at all.*
+*Notice what* **pe** *and* **mi** *are measuring against. Not a number: a purpose. The water is cool enough for what it is wanted for, the fire strong enough for the cooking, and the pot too heavy for whoever tried to lift it. Change the purpose and the same water is not cool enough at all.*
 
 ## IV
 

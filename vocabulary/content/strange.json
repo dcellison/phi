@@ -1,11 +1,11 @@
 {
-  "word": "kuewa",
+  "word": "kuewha",
   "gloss": "strange",
-  "ipa": "/ku.ˈe̞.wä/",
+  "ipa": "/ku.ˈe̞.ʍä/",
   "syllables": [
     "ku",
     "e",
-    "wa"
+    "wha"
   ],
   "pos": "adjective",
   "search_terms": [
@@ -13,18 +13,18 @@
     "odd",
     "stranger"
   ],
-  "description": "Something is 'kuewa' when it falls outside a person's or community's familiar experience. A night sound, custom, or visitor can be strange without being new in time or wrong. 'newu' (new) locates something relative to a beginning or arrival; 'kuewa' locates it relative to experience.",
-  "articulatory_notes": "Close the back of the tongue against the soft palate for unvoiced 'k' and release into high rounded back 'u'. Move the tongue forward into a separate stressed true-mid unrounded 'e', keeping the 'u.e' hiatus clear. Round the lips and raise the back of the tongue for voiced 'w', then open into central unrounded 'a'.",
-  "sound_symbolism": "'kuewa' shares its first two syllables with 'kuelo' (curious), so unfamiliarity and the wish to learn sit close in the ear. The final glide opens into 'a' rather than closing the encounter.",
-  "usage_notes": "'kuewa miona' can mean an unfamiliar person or stranger. The perspective belongs to the observer or community, not to a permanent kind of person. Noun use is strangeness.",
+  "description": "Something is 'kuewha' when it falls outside a person's or community's familiar experience. A night sound, custom, or visitor can be strange without being new in time or wrong. 'newhu' (new) locates something relative to a beginning or arrival; 'kuewha' locates it relative to experience.",
+  "articulatory_notes": "Close the back of the tongue against the soft palate for unvoiced 'k' and release into high rounded back 'u'. Move the tongue forward into a separate stressed true-mid unrounded 'e', keeping the 'u.e' hiatus clear. Round the lips and raise the back of the tongue for unvoiced 'wh', then open into central unrounded 'a'.",
+  "sound_symbolism": "'kuewha' shares its first two syllables with 'kuelo' (curious), so unfamiliarity and the wish to learn sit close in the ear. The final breath opens into 'a' rather than closing the encounter.",
+  "usage_notes": "'kuewha miona' can mean an unfamiliar person or stranger. The perspective belongs to the observer or community, not to a permanent kind of person. Noun use is strangeness.",
   "examples": [
     {
-      "phi": "ha shonuwa kuewa nai.",
+      "phi": "ha shonuwha kuewha nai.",
       "translation": "This sound is strange."
     }
   ],
   "pillars": {
-    "peace-linguistics-practices": "Calling a custom or person unfamiliar need not turn that distance into fault. 'kuewa' keeps the observer's limited experience inside the claim."
+    "peace-linguistics-practices": "Calling a custom or person unfamiliar need not turn that distance into fault. 'kuewha' keeps the observer's limited experience inside the claim."
   },
   "semantic_domains": {
     "cognition": "something outside a stated person's or community's present familiarity",

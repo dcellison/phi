@@ -17,7 +17,7 @@
   "usage_notes": "'mirulo loremi' can name a cane that bears berries when that structure matters. A detached berry counted as food may take optional object classifier 'themo'.",
   "examples": [
     {
-      "phi": "nunoa lo mirulo hekawi.",
+      "phi": "nunoa lo mirulo hekawhi.",
       "translation": "The forager finds the berries."
     }
   ],

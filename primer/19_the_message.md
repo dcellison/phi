@@ -4,7 +4,7 @@
 
 ## I
 
-> **ne siora kau womu shua.**
+> **ne siora kau whomu shua.**
 > **siora milaro kolame.**
 > **siora shane.**
 > **siora tha ne sulae so shua tho shane.**
@@ -21,8 +21,8 @@
 ## II
 
 > **lopia tha ne sulae so shua tho sano.**
-> **phao tha ne sulae so shua tho we sano.**
-> **lopia tha lo mia sulopa so pilewa tho haolu.**
+> **phao tha ne sulae so shua tho me sano.**
+> **lopia tha lo mia sulopa so pilewha tho haolu.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -34,7 +34,7 @@
 
 > **phao sulopa pharelo.**
 > **lopia lo norola kolame.**
-> **wheo tha philo welao nai tho phaelo.**
+> **wheo tha philo whelao nai tho phaelo.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -45,9 +45,9 @@
 ## IV
 
 > **ne sulae shua.**
-> sulae: **kia. wa siora tha mia so shua tho to shane.**
+> sulae: **kia. re siora tha mia so shua tho to shane.**
 > phao: **lia. siora to shane. lo mia tha thia so shua tho to sano.**
-> sulae: **welao nai.**
+> sulae: **whelao nai.**
 
 *Did siora tell you I would come? They did. We knew you would come: the embedded clause keeps its own future even inside a past telling, because what siora said pointed forward when they said it. Time inside the brackets belongs to the bracketed thought.*
 

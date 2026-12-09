@@ -1,20 +1,20 @@
 {
-  "word": "wi",
+  "word": "ri",
   "gloss": "two",
-  "ipa": "/ˈwi/",
+  "ipa": "/ˈri/",
   "syllables": [
-    "wi"
+    "ri"
   ],
   "pos": "numeral",
   "search_terms": [
     "pair"
   ],
-  "description": "The word 'wi' gives the exact quantity two and is the largest digit in Phi's ternary composition. It counts a pair of referents or two named scale groups, as in 'wi shao' (two three-groups, exactly six). Pairing makes two available for images of reciprocity or dialogue when the surrounding passage earns that reading.",
-  "articulatory_notes": "The lips round as the back of the tongue approaches the soft palate for voiced 'w'. They unround while the tongue moves high and forward into 'i'. As a one-syllable word, 'wi' takes full stress.",
-  "usage_notes": "A following noun may be counted directly with 'wi'; an optional classifier sits between the numeral and noun, as in 'wi himo miona' (two people). With a scale word it supplies the coefficient two, so 'wi shao' is exactly six. The form 'nu wi' is second. Although 'wi' is Phi's largest digit, compound numerals continue through 242.",
+  "description": "The word 'ri' gives the exact quantity two and is the largest digit in Phi's ternary composition. It counts a pair of referents or two named scale groups, as in 'ri shao' (two three-groups, exactly six). Pairing makes two available for images of reciprocity or dialogue when the surrounding passage earns that reading.",
+  "articulatory_notes": "Tap the tongue tip once at the alveolar ridge, or trill it briefly, for 'r'. The tongue then rises high and forward into 'i' with the lips unrounded. As a one-syllable word, 'ri' takes full stress.",
+  "usage_notes": "A following noun may be counted directly with 'ri'; an optional classifier sits between the numeral and noun, as in 'ri himo miona' (two people). With a scale word it supplies the coefficient two, so 'ri shao' is exactly six. The form 'nu ri' is second. Although 'ri' is Phi's largest digit, compound numerals continue through 242.",
   "examples": [
     {
-      "phi": "wi himo pirumo mua silawo nai.",
+      "phi": "ri himo pirumo mua silawho nai.",
       "translation": "Two traders are at the village."
     }
   ],

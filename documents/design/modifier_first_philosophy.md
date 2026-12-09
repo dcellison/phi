@@ -21,7 +21,7 @@ In Phi, every element that modifies, specifies, or relates another element comes
 
 This creates a recurring left-to-right pattern in which many grammatical relationships are announced before their heads. It does not eliminate lexical ambiguity, pragmatic inference, or the memory cost of waiting for a final verb.
 
-One sentence carries the whole pattern: `melu wei lopia peloru loa.` (The friend gives the child a flower.) `wei` announces a recipient before the child is named, the flower stands before the act of giving, and the verb arrives last, once everyone the sentence concerns is present in it.
+One sentence carries the whole pattern: `melu seu lopia peloru loa.` (The friend gives the child a flower.) `seu` announces a recipient before the child is named, the flower stands before the act of giving, and the verb arrives last, once everyone the sentence concerns is present in it.
 
 ## Not head-final, but modifier-first
 
@@ -39,7 +39,7 @@ Typologically this is a mixed-directionality system. Within Phi, the mixture is 
 
 The modifier-first approach serves peace linguistics by requiring speakers to **announce their grammatical intentions** before delivering content. This creates transparency in communication:
 
-- When you say `wei` (to), listeners know a recipient follows
+- When you say `seu` (to), listeners know a recipient follows
 - When you say `lo` (plural), listeners expect multiple entities
 - When you say `mo` (comparative), listeners prepare for comparison
 
@@ -51,7 +51,7 @@ The requirement to announce many grammatical relationships before their heads cr
 
 - Before saying "house," you must decide if you mean "in house," "to house," or "from house"
 - Before saying "friends," you must consciously mark plurality with `lo`
-- Before making a statement, you might mark it as a question with `wa`
+- Before making a statement, you might mark it as a question with `re`
 
 This can be used as an analogy to Buddhist-inspired mindful speech: becoming aware of an intention while expressing it. A learner may treat grammar as meditation practice, but the structure does not force awareness or establish a Buddhist interpretation as universal.
 

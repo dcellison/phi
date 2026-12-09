@@ -8,7 +8,7 @@ These distinctions make a semantic neighbourhood. The words do not need to sound
 
 ## Sound kinship where it is deliberate
 
-Some related meanings do share form. `nuhemi` (grieve) contains `nuhe` (sadness) and continues for another syllable, while `nuwera` (bed) recalls `nulae` (sleep) through its opening. Their lexicon entries record those links directly.
+Some related meanings do share form. `nuhemi` (grieve) contains `nuhe` (sadness) and continues for another syllable, while `nuwhera` (bed) recalls `nulae` (sleep) through its opening. Their lexicon entries record those links directly.
 
 This does not make Phi a system of reusable sound roots. A learner cannot take an unfamiliar word apart and recover its definition from the syllables. Accidental resemblance remains accidental, and even a deliberate mnemonic cannot replace the entry that tells a speaker how the word is used.
 

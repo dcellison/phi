@@ -6,13 +6,13 @@ Every module word is an ordinary part of the lexicon. The [module lexicon](../le
 
 | Module | Chapter | Module roots introduced | Current memberships | Base vocabulary taught here |
 |---|---|---:|---:|---|
-| Philosophical Reasoning | [Philosophical Reasoning](philosophical_reasoning.md) | 27 | 30 | `sherewa` claim, `thesori` evidence, `remotha` reason, `kirema` criterion |
-| Systems and Shared Infrastructure | [Systems and Shared Infrastructure](systems_and_shared_infrastructure.md) | 32 | 49 | `phelure` store, `thewaki` electricity |
-| Ecological Systems and Material Life | [Ecological Systems and Material Life](ecological_systems_and_material_life.md) | 29 | 57 | `howenu` weather, `muralo` material, `panuri` resource, `morume` decompose |
+| Philosophical Reasoning | [Philosophical Reasoning](philosophical_reasoning.md) | 27 | 30 | `sherewha` claim, `thesori` evidence, `remotha` reason, `kirema` criterion |
+| Systems and Shared Infrastructure | [Systems and Shared Infrastructure](systems_and_shared_infrastructure.md) | 32 | 49 | `phelure` store, `thewhaki` electricity |
+| Ecological Systems and Material Life | [Ecological Systems and Material Life](ecological_systems_and_material_life.md) | 29 | 57 | `howhenu` weather, `muralo` material, `panuri` resource, `morume` decompose |
 | Commons and Collective Governance | [Commons and Collective Governance](commons_and_collective_governance.md) | 29 | 55 | `sirami` record, `kawhera` coerce, `whepelo` retaliate |
-| Work, Craft, and Repair | [Work, Craft, and Repair](work_craft_and_repair.md) | 28 | 76 | `winora` plan, `hasoru` pending |
-| Medical and Bodily Care | [Medical and Bodily Care](medical_and_bodily_care.md) | 30 | 54 | `lesawi` consent |
-| Accessibility and Participation | [Accessibility and Participation](accessibility_and_participation.md) | 29 | 45 | `sowelu` disabled, `shoraku` interpret |
-| Household and Daily Life | [Household and Daily Life](household_and_daily_life.md) | 30 | 46 | `mirewu` private |
+| Work, Craft, and Repair | [Work, Craft, and Repair](work_craft_and_repair.md) | 28 | 76 | `whinora` plan, `hasoru` pending |
+| Medical and Bodily Care | [Medical and Bodily Care](medical_and_bodily_care.md) | 30 | 54 | `lesawhi` consent |
+| Accessibility and Participation | [Accessibility and Participation](accessibility_and_participation.md) | 29 | 45 | `sowhelu` disabled, `shoraku` interpret |
+| Household and Daily Life | [Household and Daily Life](household_and_daily_life.md) | 30 | 46 | `mirewhu` private |
 
 All eight active profiles now have speaker-facing chapters.

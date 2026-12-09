@@ -1,12 +1,12 @@
 # Part 1: One system, three scopes
 
-Put `wa` at the front and the whole utterance becomes a yes/no question. Put `to` before the verb and only the event moves into the past. Phi sorts particles by that difference in reach: how much of the utterance does this small word affect? A Slot 0 particle fills the whole room, a Slot 1 particle shapes one deed, and a Slot 2 particle rests a finger on one thing.
+Put `re` at the front and the whole utterance becomes a yes/no question. Put `to` before the verb and only the event moves into the past. Phi sorts particles by that difference in reach: how much of the utterance does this small word affect? A Slot 0 particle fills the whole room, a Slot 1 particle shapes one deed, and a Slot 2 particle rests a finger on one thing.
 
 | Slot | Scope | Position | Inventory |
 |---|---|---|---|
-| 0 | the utterance | at the beginning | `wa` `no` `lu` `he` `su` `pi` |
+| 0 | the utterance | at the beginning | `re` `no` `lu` `he` `su` `pi` |
 | 1 | the verb phrase | before the verb, in ranked order | tense, aspect, voice, evidentiality, modality, negation |
-| 2 | one constituent | directly before the word or phrase it modifies | `lo` `nu` `ko` `we` `li` `ru` `mo` `ha` `ra` `ne` `sa` `ni` `le` |
+| 2 | one constituent | directly before the word or phrase it modifies | `lo` `nu` `ko` `me` `li` `ru` `mo` `ha` `ra` `ne` `sa` `ni` `le` |
 
 A useful working template is:
 
@@ -34,15 +34,15 @@ Each Slot 1 rank permits at most one particle in a clause. A clause may have one
 ### All three scopes at work
 
 ```
-pi wa mia ha lo melu so po nila.
+pi re mia ha lo melu so po nila.
 POL Q 1SG PROX PL friend FUT POT see.
 (Might I please be able to see these friends?)
 ```
 
-`pi wa` frames the whole utterance. `ha lo` belongs to the object `melu`. `so po` belongs to the verb `nila`. Each group finds its place by scope, not by the order in which the speaker happened to think of it.
+`pi re` frames the whole utterance. `ha lo` belongs to the object `melu`. `so po` belongs to the verb `nila`. Each group finds its place by scope, not by the order in which the speaker happened to think of it.
 
 ### Practice: sort by scope
 
-Assign each particle to Slot 0, 1, or 2, then state what its scope is: `ma`, `wa`, `lo`, `so`, `ne`, `pi`, `ki`, `ru`, `lu`, `se`, `nu`, `ho`, `we`, `na`, `ha`.
+Assign each particle to Slot 0, 1, or 2, then state what its scope is: `ma`, `re`, `lo`, `so`, `ne`, `pi`, `ki`, `ru`, `lu`, `se`, `nu`, `ho`, `me`, `na`, `ha`.
 
 Answers: 1, 0, 2, 1, 2, 0, 1, 2, 0, 1, 2, 1, 2, 1, 2. When a particle is unfamiliar, return to scope: utterance, verb phrase, or constituent.

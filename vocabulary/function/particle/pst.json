@@ -16,7 +16,7 @@
   "usage_notes": "Tense is the first Slot 1 rank, so 'to' precedes any aspect, voice, evidential, modal, or negative particle in the same clause. An embedded clause carries its own 'to' when its event is past relative to the matrix event.",
   "examples": [
     {
-      "phi": "shia to wepu.",
+      "phi": "shia to whepu.",
       "translation": "They left."
     }
   ]

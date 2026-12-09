@@ -18,7 +18,7 @@
   "usage_notes": "'lothoni' can modify a role. Predicatively, it follows the bearer and precedes 'nai' (be). The surrounding account identifies the review relation and the matter to be answered for. Accountability is its noun reading. When exact legal liability matters, its source term keeps that force.",
   "examples": [
     {
-      "phi": "ha woru lothoni nai.",
+      "phi": "ha whoru lothoni nai.",
       "translation": "This keeper is accountable."
     }
   ],

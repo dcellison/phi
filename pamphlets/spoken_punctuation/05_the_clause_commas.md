@@ -13,7 +13,7 @@ English uses commas at several kinds of clause boundary. Phi has no single claus
 ### Conditions take a period
 
 ```
-lu thia naphe. mia towe phaelo.
+lu thia naphe. mia towhe phaelo.
 COND 2SG help. 1SG well feel.
 (If you help, I feel well.)
 ```
@@ -39,7 +39,7 @@ In the first sentence, `pheo` opens the earlier event and `theo` completes it be
 ### Complement frames have closers
 
 ```
-mia tha shia to wepu tho sano.
+mia tha shia to whepu tho sano.
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE know.
 (I know that they left.)
 ```
@@ -49,7 +49,7 @@ mia tha shia to wepu tho sano.
 ### Conjunctions stand between equals
 
 ```
-sileta sulae nai nela howeli phaelu nai.
+sileta sulae nai nela howheli phaelu nai.
 sun warm be COORD wind peaceful be.
 (The sun is warm, and the wind is peaceful.)
 ```
@@ -76,9 +76,9 @@ For each line, locate the dependent frame, complement closer, conjunction, or se
 
 ```
 1. lao pheralu to nai lo peloru thuroa.
-2. mia phe shia to wepu pho phaelo.
+2. mia phe shia to whepu pho phaelo.
 3. mia theo nela thia sheluo.
-4. lu pheralu lepa. lo mia mua womu meilo.
+4. lu pheralu lepa. lo mia mua whomu meilo.
 ```
 
 Answers: 1. `lao` opens the reason, and the dependent predicate `nai` completes it before the main clause begins. 2. `phe` opens the embedded question and `pho` closes it before `phaelo`. 3. `nela` joins two complete clauses after `theo`. 4. `lu` opens the condition, and its period separates it from the consequence.

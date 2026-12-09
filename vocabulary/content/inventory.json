@@ -1,24 +1,24 @@
 {
-  "word": "sitawi",
+  "word": "sitawhi",
   "gloss": "inventory",
-  "ipa": "/si.ˈt̪ä.wi/",
+  "ipa": "/si.ˈt̪ä.ʍi/",
   "syllables": [
     "si",
     "ta",
-    "wi"
+    "whi"
   ],
   "pos": "noun",
   "search_terms": [
     "item record",
     "stock record"
   ],
-  "description": "A 'sitawi' is a record of items held within a stated scope at a stated time. It may include their places, amounts, or conditions. The inventory represents 'muphera' (stock) without becoming it; the shelf keeps changing even when the record does not.",
-  "articulatory_notes": "Bring the tongue close to the alveolar ridge for unvoiced 's' and release into high-front 'i'. Place the tongue tip against the backs of the upper teeth for unvoiced dental 't', then open into stressed central 'a'. Round the lips and raise the back of the tongue for voiced 'w' before final high-front 'i'.",
-  "sound_symbolism": "Fine hissing 'si' meets the broad dental beat of stressed 'ta'. Final 'wi' rounds the lips and draws the sound back towards a bright close. The wide centre folds neatly inward, like many held things gathered into one record.",
-  "usage_notes": "Inventories are countable. Scope and time belong close to any claim made from one, while method and recorder may matter when the record is disputed. 'sirami' is the wider record category, and 'tawi' is the act of counting.",
+  "description": "A 'sitawhi' is a record of items held within a stated scope at a stated time. It may include their places, amounts, or conditions. The inventory represents 'muphera' (stock) without becoming it; the shelf keeps changing even when the record does not.",
+  "articulatory_notes": "Bring the tongue close to the alveolar ridge for unvoiced 's' and release into high-front 'i'. Place the tongue tip against the backs of the upper teeth for unvoiced dental 't', then open into stressed central 'a'. Round the lips and raise the back of the tongue for unvoiced 'wh' before final high-front 'i'.",
+  "sound_symbolism": "Fine hissing 'si' meets the broad dental beat of stressed 'ta'. Final 'whi' rounds the lips and draws the sound back towards a bright close. The wide centre folds neatly inward, like many held things gathered into one record.",
+  "usage_notes": "Inventories are countable. Scope and time belong close to any claim made from one, while method and recorder may matter when the record is disputed. 'sirami' is the wider record category, and 'tari' is the act of counting.",
   "examples": [
     {
-      "phi": "mia sitawi tukiro.",
+      "phi": "mia sitawhi tukiro.",
       "translation": "I review the inventory."
     }
   ],

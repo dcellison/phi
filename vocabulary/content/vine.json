@@ -1,21 +1,21 @@
 {
-  "word": "lowi",
+  "word": "lowhi",
   "gloss": "vine",
-  "ipa": "/ˈlo̞.wi/",
+  "ipa": "/ˈlo̞.ʍi/",
   "syllables": [
     "lo",
-    "wi"
+    "whi"
   ],
   "pos": "noun",
   "search_terms": [
     "climbing plant",
     "trailing plant"
   ],
-  "description": "A plant whose long stems trail along a surface or climb with support is 'lowi'. Vines may be woody or soft, and they cling in several different ways. 'pakewu' (stem) names the structure itself, while 'phireo' (plant) is the wider category.",
-  "articulatory_notes": "Lateral 'l' releases from the alveolar ridge into stressed rounded 'o'. The lips keep their rounding for voiced 'w', then the tongue moves forward as they unround into high-front 'i'.",
+  "description": "A plant whose long stems trail along a surface or climb with support is 'lowhi'. Vines may be woody or soft, and they cling in several different ways. 'pakewhu' (stem) names the structure itself, while 'phiene' (plant) is the wider category.",
+  "articulatory_notes": "Lateral 'l' releases from the alveolar ridge into stressed rounded 'o'. The lips keep their rounding for unvoiced 'wh', then the tongue moves forward as they unround into high-front 'i'.",
   "examples": [
     {
-      "phi": "lowi nia shiro thuroa.",
+      "phi": "lowhi nia shiro thuroa.",
       "translation": "A vine grows on the tree."
     }
   ],

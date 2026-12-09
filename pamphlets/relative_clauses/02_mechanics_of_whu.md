@@ -76,7 +76,7 @@ But `whu` has no closer. Why not?
 The answer lies in position. Embedded statements with `tha` are followed by the main verb:
 
 ```
-mia tha shia to wepu tho sano
+mia tha shia to whepu tho sano
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE know
 (I know that they went.)
 ```
@@ -192,7 +192,7 @@ Analysis:
 More examples:
 
 ```
-whu shia wei ___ to haolu miona ha nai
+whu shia seu ___ to haolu miona ha nai
 REL 3SG DAT [gap] PST speak person PROX be
 (The person whom they spoke to is here.)
 ```

@@ -1,6 +1,6 @@
 # The Phi sentence validator
 
-`shia ho mua womu nai.` contains familiar words, follows Phi phonotactics, and ends in a verb. It is still ungrammatical: the complement `mua womu` has slipped behind Slot 1. The sentence parser reports `PHS102` at its first word. The repaired `shia mua womu ho nai.` puts the complement back before `ho nai`.
+`shia ho mua whomu nai.` contains familiar words, follows Phi phonotactics, and ends in a verb. It is still ungrammatical: the complement `mua whomu` has slipped behind Slot 1. The sentence parser reports `PHS102` at its first word. The repaired `shia mua whomu ho nai.` puts the complement back before `ho nai`.
 
 ## Two validators
 
@@ -46,13 +46,13 @@ The default command parses every structured sentence under `vocabulary/` and eve
 |---|---|
 | Surface | Lowercase Phi words, single spaces, periods only, and a final period |
 | Lexicon and names | Every token is current vocabulary or a legal name atom in the position licensed by `ne` or an honorific |
-| Sentence frame | Slot 0 opens the sentence; only `pi wa` and `pi no` combine; a discourse marker follows the frame and precedes the clause; a coordinator stands between equal constituents |
-| Questions | `wa` asks about the whole proposition and stays out of a content question; each content-question clause has one gap-word; `misa` follows an explicit subject and precedes the remaining clause material |
+| Sentence frame | Slot 0 opens the sentence; only `pi re` and `pi no` combine; a discourse marker follows the frame and precedes the clause; a coordinator stands between equal constituents |
+| Questions | `re` asks about the whole proposition and stays out of a content question; each content-question clause has one gap-word; `misa` follows an explicit subject and precedes the remaining clause material |
 | Predicate | A complete assertion ends in a lexical verb; interjections, vocatives, and recognized nominal fragments have their own trees |
 | Slot 1 | Tense, aspect, voice, evidentiality, modality, and negation keep their fixed order and one-per-rank limit, with `se ka` as the single paired voice |
 | Object particle | `ku` stands once in a clause, at the outer edge of the object phrase, or of the complement of `nai` or `kelu`, and before the Slot 1 stack; an adjunct after it, or a preposition before it, is an error (`PHS118`); it has no place in a passive clause (`PHS119`) |
-| Slot 2 | Wider scope comes first, a noun phrase uses one quantity strategy, `lo` cannot double, `mo ko` keeps its fixed order, `lo ha` or `lo ra` is licensed only as a bare plural pronoun, and a deictic standing alone is a whole phrase, so `ku`, `we`, `li`, or a second deictic after it opens the next one (`ha ku lopia nila`, `ha ra nila`); `we` and `li` on a verb stand before the Slot 1 stack, never between it and the verb (`PHS106`) |
-| Complements | `tha ... tho`, `phe ... pho`, and `sha ... sho` balance and nest; every embedded question takes `phe ... pho`; `wa` stays out of that frame; quotations close on one of the four canonical speech or hearing verbs |
+| Slot 2 | Wider scope comes first, a noun phrase uses one quantity strategy, `lo` cannot double, `mo ko` keeps its fixed order, `lo ha` or `lo ra` is licensed only as a bare plural pronoun, and a deictic standing alone is a whole phrase, so `ku`, `me`, `li`, or a second deictic after it opens the next one (`ha ku lopia nila`, `ha ra nila`); `me` and `li` on a verb stand before the Slot 1 stack, never between it and the verb (`PHS106`) |
+| Complements | `tha ... tho`, `phe ... pho`, and `sha ... sho` balance and nest; every embedded question takes `phe ... pho`; `re` stays out of that frame; quotations close on one of the four canonical speech or hearing verbs |
 | Dependent material | Relative, adverbial, purpose, and conditional material precedes what it modifies; a `lu` condition is a complete sentence before its consequence; `pheo` and `phoe` stand over a clause or a time phrase and over no other noun or bare `ha` or `ra` (`PHS062`); the preposition `tei` may open a clause before the main clause, and after a subject it takes a noun phrase only |
 | Being and becoming | The predicative complement precedes the Slot 1 stack and `nai` or `kelu`; manner remains immediately before the final verb |
 | Relations and number | Prepositions receive an object before the predicate stack, exact numerals descend through each scale once, and classifiers appear only where the numeral system licenses them |
@@ -78,7 +78,7 @@ It also reports both. An advisory marks a sentence that parses and has a second 
 | `PHL005` | A `lu` condition and its consequence both carry `to`, and neither carries `ro` | `lu` states an open condition or a habit. One past occasion, the English "when", takes `pheo` for sequence or `whau` for overlap. The sentence stands when the speaker really does not know whether the condition held |
 | `PHL006` | `ku` or passive `se` stands with a verb entered as intransitive, and no `ka` | An intransitive verb takes an object only through `ka`. Either the clause needs `ka` or the entry's valency is wrong |
 
-The checks stay quiet where the surface settles the reading. For `PHL001` that means a name atom, or an adjective marked as a noun phrase by a preposition, `lo`, a numeral, a quantifier, a classifier, or coordination with a noun. For `PHL002` it means a gapped relative clause, a compound subject, and a bare time phrase such as `nosa` or `wireo philo`, which is an adjunct like the phrase after it. The cost of the last exemption is that a time noun used as a real object before an adjunct passes unseen. `PHL004` stays quiet when no subject follows the opening phrase (`mua womu therilu.`, `no wei mia shua.`), and it does not see a fronted place phrase whose subject is an ordinary noun. Unframed speech and an untensed dependent clause leave no mark the parser can find; both need a reader.
+The checks stay quiet where the surface settles the reading. For `PHL001` that means a name atom, or an adjective marked as a noun phrase by a preposition, `lo`, a numeral, a quantifier, a classifier, or coordination with a noun. For `PHL002` it means a gapped relative clause, a compound subject, and a bare time phrase such as `nosa` or `whireo philo`, which is an adjunct like the phrase after it. The cost of the last exemption is that a time noun used as a real object before an adjunct passes unseen. `PHL004` stays quiet when no subject follows the opening phrase (`mua whomu therilu.`, `no seu mia shua.`), and it does not see a fronted place phrase whose subject is an ordinary noun. Unframed speech and an untensed dependent clause leave no mark the parser can find; both need a reader.
 
 ```bash
 python3 scripts/validate_sentences.py --sentence "shia pakiro to whano."
@@ -99,7 +99,7 @@ The parser answers whether a sentence has a canonical parse. `scripts/phi_readin
 
 A reading is one way of dividing a clause into phrases. For each core clause the counter takes the words before the Slot 1 stack, or before the verb when there is no stack, and enumerates every division that canon's order allows: subject, adjuncts, object or complement, then manner. It adds every place a dependent clause could end, using the parser to decide which ends are grammatical and its own phrase rules to discard the ones that leave an undividable clause. Readings multiply across the clauses of a sentence. Each sentence inside a quotation is counted as a sentence of its own.
 
-`phao lopia shelu theo.` has three: the parent reads the child's book, the parent's child reads the book, and the single phrase in which nobody is named as reader. `mia shia wiru ma nila.` has one, because a pronoun begins its phrase. `phao lopia ku shelu theo.` has one, because `ku` fixes where the object begins; a clause with `ku` also has no open role, and it counts as a witness that its verb takes an object.
+`phao lopia shelu theo.` has three: the parent reads the child's book, the parent's child reads the book, and the single phrase in which nobody is named as reader. `mia shia whiru ma nila.` has one, because a pronoun begins its phrase. `phao lopia ku shelu theo.` has one, because `ku` fixes where the object begins; a clause with `ku` also has no open role, and it counts as a witness that its verb takes an object.
 
 Two counts are reported. The conservative count lets a noun, pronoun, or name end a phrase anywhere and lets an adjective or verb stand as a phrase only by itself and only where nothing else can end the phrase. The full count also lets an adjective (quality noun) or a verb (event noun) head a phrase with modifiers of its own, so `mia nohero to helui.` gains "my belief changed" beside "I changed the belief".
 
@@ -116,7 +116,7 @@ python3 scripts/audit_phrase_readings.py --paths texts/velveteen_rabbit.md
 python3 scripts/audit_phrase_readings.py --openers ha ra lo
 ```
 
-The last form is a what-if. Canon lets a possessor stand before a phrase that opens with `ha` or `lo` (`lo mia lo manuwe`). `--openers` counts the readings that would remain if the listed Slot 2 words always began a new phrase.
+The last form is a what-if. Canon lets a possessor stand before a phrase that opens with `ha` or `lo` (`lo mia lo manuwhe`). `--openers` counts the readings that would remain if the listed Slot 2 words always began a new phrase.
 
 ## Open roles and third persons
 

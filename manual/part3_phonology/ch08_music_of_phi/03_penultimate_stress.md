@@ -18,7 +18,7 @@ IPA places /ˈ/ immediately before the stressed syllable: `shea` is /ˈʃe̞.ä/
 
 Count the vowels to find the syllables, then step back one from the end. A one-syllable particle or base numeral has only one possible stress location.
 
-- Two syllables: `shea` becomes **she**-a, `shiro` becomes **shi**-ro, and `womu` becomes **wo**-mu.
+- Two syllables: `shea` becomes **she**-a, `shiro` becomes **shi**-ro, and `whomu` becomes **who**-mu.
 - Three syllables: `lothea` becomes lo-**the**-a, `lumani` becomes lu-**ma**-ni, and `thomari` becomes tho-**ma**-ri.
 - Four syllables: only a productive name may be this long, and its third syllable carries the stress.
 

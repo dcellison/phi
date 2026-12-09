@@ -25,9 +25,9 @@ The chapters add sentence shapes in a fixed order, usually with a small set of w
 | 1 | X Y *nai* (saying what is) | The household |
 | 2 | Subject-object-verb | The day begins |
 | 3 | Plural *lo*; adjective before noun | Big and small |
-| 4 | Questions with *wa*; yes and no; greetings | At the door |
+| 4 | Questions with *re*; yes and no; greetings | At the door |
 | 5 | Possessor before possessed; place with *mua* and *nia* | Whose and where |
-| 6 | *lue* (from) and *wei* (to, for) | Around the village |
+| 6 | *lue* (from) and *seu* (to, for) | Around the village |
 
 **Part II: Time**
 
@@ -46,10 +46,10 @@ The chapters add sentence shapes in a fixed order, usually with a small set of w
 |---|---|---|
 | 13 | Negation *ma* | What is not |
 | 14 | Can *po*; must *na* | The rules of the house |
-| 15 | Counting: *ta*, *wi*, *shao*, the classifiers, and ordinal *nu* | At the market |
+| 15 | Counting: *ta*, *ri*, *shao*, the classifiers, and ordinal *nu* | At the market |
 | 16 | Names with *ne* and the honorifics *sa*, *ni*, *le*; calling with *kona*; politeness *pi* | Visitors |
-| 17 | The gift noun *loami*; sharing *phowe* | The gift |
-| 18 | And, or, also: *nela*, *sola*, *we* | Together |
+| 17 | The gift noun *loami*; sharing *phowhe* | The gift |
+| 18 | And, or, also: *nela*, *sola*, *me* | Together |
 
 **Part IV: Saying and thinking**
 
@@ -74,7 +74,7 @@ The chapters add sentence shapes in a fixed order, usually with a small set of w
 
 | Ch. | New | Story |
 |---|---|---|
-| 28 | Degree: *ru*, *la*, *pe*, *wo* | How warm is the soup |
+| 28 | Degree: *ru*, *la*, *pe*, *mi* | How warm is the soup |
 | 29 | Comparison *mo* and *mo ko*; *sheo* (than) | More and most |
 | 30 | Focus *ko*; only *li* | This one, only this one |
 

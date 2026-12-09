@@ -1,28 +1,28 @@
 {
-  "word": "nuawe",
+  "word": "nuawhe",
   "gloss": "together",
-  "ipa": "/n̪u.ˈä.we̞/",
+  "ipa": "/n̪u.ˈä.ʍe̞/",
   "syllables": [
     "nu",
     "a",
-    "we"
+    "whe"
   ],
   "pos": "adjective",
   "search_terms": [
     "jointly",
     "in company"
   ],
-  "description": "'nuawe' makes an action or state shared by more than one participant. Before a verb it gives manner, as in 'nuawe riola' (work together); with 'nai' it can place people, objects, or ideas together in one place or relation. 'nua' (with) links one participant to another, while 'nuawe' makes joint participation part of the event. 'wesoma' (mutual) adds reciprocity among participants; people may do something together without agreeing or holding equal power.",
-  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for dental 'n', carry the voice through the nose, and raise the back of the tongue for high-back rounded 'u'. Keep the following stressed open central 'a' in its own syllable by lowering the tongue and releasing the lip rounding across the hiatus. Round the lips and raise the back of the tongue for voiced 'w', then unround and move the tongue forward into true-mid front 'e'.",
-  "usage_notes": "The adjective most often appears before a verb as a manner word: 'nuawe riola' means work together. It can also predicate with 'nai' when togetherness itself is the claim.",
+  "description": "'nuawhe' makes an action or state shared by more than one participant. Before a verb it gives manner, as in 'nuawhe riola' (work together); with 'nai' it can place people, objects, or ideas together in one place or relation. 'nua' (with) links one participant to another, while 'nuawhe' makes joint participation part of the event. 'whesoma' (mutual) adds reciprocity among participants; people may do something together without agreeing or holding equal power.",
+  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for dental 'n', carry the voice through the nose, and raise the back of the tongue for high-back rounded 'u'. Keep the following stressed open central 'a' in its own syllable by lowering the tongue and releasing the lip rounding across the hiatus. Round the lips and raise the back of the tongue for unvoiced 'wh', then unround and move the tongue forward into true-mid front 'e'.",
+  "usage_notes": "The adjective most often appears before a verb as a manner word: 'nuawhe riola' means work together. It can also predicate with 'nai' when togetherness itself is the claim.",
   "examples": [
     {
-      "phi": "lo mia nuawe riola.",
+      "phi": "lo mia nuawhe riola.",
       "translation": "We work together."
     }
   ],
   "pillars": {
-    "peace-linguistics-practices": "'nuawe' lets joint action be named without merging the participants or assuming consensus among them."
+    "peace-linguistics-practices": "'nuawhe' lets joint action be named without merging the participants or assuming consensus among them."
   },
   "semantic_domains": {
     "activity": "an action carried out jointly by more than one participant",

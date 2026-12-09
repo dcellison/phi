@@ -1,9 +1,9 @@
 {
-  "word": "womu",
+  "word": "whomu",
   "gloss": "home",
-  "ipa": "/ˈwo̞.mu/",
+  "ipa": "/ˈʍo̞.mu/",
   "syllables": [
-    "wo",
+    "who",
     "mu"
   ],
   "pos": "noun",
@@ -11,17 +11,17 @@
     "dwelling",
     "belonging place"
   ],
-  "description": "A place lived as home: a dwelling joined to belonging, rest, and return. Unlike 'lokue' (place), 'womu' may name both the physical shelter and the felt relation that makes it home. It applies to solitary and shared dwellings; family is not required.",
-  "articulatory_notes": "Rounded lips and a raised back of the tongue shape 'w' as it glides into stressed 'o'. The lips then close for nasal 'm' and reopen onto high-back 'u'. The word has two compact syllables without hiatus.",
-  "sound_symbolism": "The two rounded vowels and the brief closure at the lips give 'womu' a tucked-in contour. That physical enclosure can make the word's sense of shelter and rest easier to remember.",
+  "description": "A place lived as home: a dwelling joined to belonging, rest, and return. Unlike 'lokue' (place), 'whomu' may name both the physical shelter and the felt relation that makes it home. It applies to solitary and shared dwellings; family is not required.",
+  "articulatory_notes": "Rounded lips and a raised back of the tongue shape unvoiced 'wh' as it opens into stressed 'o'. The lips then close for nasal 'm' and reopen onto high-back 'u'. The word has two compact syllables without hiatus.",
+  "sound_symbolism": "The two rounded vowels and the brief closure at the lips give 'whomu' a tucked-in contour. That physical enclosure can make the word's sense of shelter and rest easier to remember.",
   "examples": [
     {
-      "phi": "mia womu phelu.",
+      "phi": "mia whomu phelu.",
       "translation": "I have a home."
     }
   ],
   "pillars": {
-    "solarpunk-values": "A dwelling described only by efficiency can miss whether anyone can belong there. The word 'womu' keeps shelter and lived return together."
+    "solarpunk-values": "A dwelling described only by efficiency can miss whether anyone can belong there. The word 'whomu' keeps shelter and lived return together."
   },
   "semantic_domains": {
     "community": "the felt relation that turns a dwelling into a place of rest and return",

@@ -3,7 +3,7 @@
 `sha` and `sho` are a complementizer pair for exact grammatical Phi wording. The opener begins the quoted material; the closer returns the listener to the surrounding clause.
 
 ```
-ne thinoe sha no wei muila thinoe loa. no wei muila phialu loa. muila theula howela sho to haolu.
+ne thinoe sha no seu muila thinoe loa. no seu muila phialu loa. muila theula howhela sho to haolu.
 NAME thinoe QUOT.COMP IMP DAT earth seed give. IMP DAT earth water give. earth UNIV receive QUOT.COMP.CLOSE PST speak.
 (thinoe said, "Give seeds to the earth. Give water to the earth. The earth receives all.")
 ```
@@ -17,7 +17,7 @@ The frame must show where the quoted words end before the matrix predicate begin
 The predicate after the closer names the speech event or its reception. `haolu` speaks, `shemui` utters, `thilou` inquires, and `hea` hears. The appropriate choice depends on what the matrix subject did:
 
 ```
-mia sha wa thia towe nai sho to hea.
+mia sha re thia towhe nai sho to hea.
 1SG QUOT.COMP Q 2SG well be QUOT.COMP.CLOSE PST hear.
 (I heard, "Are you well?")
 ```
@@ -25,7 +25,7 @@ mia sha wa thia towe nai sho to hea.
 A long speech needs no second pair. One `sha` opens it, each sentence inside closes with a period as usual, and `sho` arrives when the speaker's final word has been said:
 
 ```
-ne sulae sha mia so wepu. mia so turema sho to haolu.
+ne sulae sha mia so whepu. mia so turema sho to haolu.
 NAME sulae QUOT.COMP 1SG FUT go. 1SG FUT return QUOT.COMP.CLOSE PST speak.
 (sulae said, "I will go. I will return.")
 ```
@@ -52,7 +52,7 @@ The report may adjust pronouns or condense the wording because it makes no verba
 
 ### The other jobs of the marks
 
-English quotation marks moonlight. Around a title, they signal a name: Phi already has the spoken word for that job, and `ne` announces a work's designation exactly as it announces a person's. Around a single word, they hold the word at arm's length, the scare quotes of doubt or borrowed vocabulary. Phi holds a word at arm's length by saying whose it is: quote it exactly, `sha welao sho`, with the speaker named in the matrix clause, or mark the whole claim as carried by report with `ti`. Either way the distance is audible and attributed. Irony that refuses to name its source has no silent mark to hide behind, which is not an accident of the design.
+English quotation marks moonlight. Around a title, they signal a name: Phi already has the spoken word for that job, and `ne` announces a work's designation exactly as it announces a person's. Around a single word, they hold the word at arm's length, the scare quotes of doubt or borrowed vocabulary. Phi holds a word at arm's length by saying whose it is: quote it exactly, `sha whelao sho`, with the speaker named in the matrix clause, or mark the whole claim as carried by report with `ti`. Either way the distance is audible and attributed. Irony that refuses to name its source has no silent mark to hide behind, which is not an accident of the design.
 
 ### Practice: find the frame
 

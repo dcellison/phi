@@ -9,10 +9,11 @@ collision, and retirement history do not apply.
 import re
 
 
-CONSONANTS = set("hklmnprstw")
+CONSONANTS = set("hklmnprst")
 DIGRAPHS = ("ph", "th", "sh", "wh")
 VOWELS = set("aeiou")
-PHI_LETTERS = CONSONANTS | VOWELS
+# `w` occurs only inside the digraph `wh`.
+PHI_LETTERS = CONSONANTS | VOWELS | {"w"}
 
 NAME_MARKER = "ne"
 HONORIFICS = {"sa", "ni", "le"}

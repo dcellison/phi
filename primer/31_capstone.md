@@ -20,6 +20,6 @@ The manual is where every "machinery" pointer in this book leads. It holds the g
 
 ---
 
-*kona melu. thia lo mia nophi sano. lo mia po nuawe thuroa.*
+*kona melu. thia lo mia nophi sano. lo mia po nuawhe thuroa.*
 
 *Friend: you know our story. We can grow together.*

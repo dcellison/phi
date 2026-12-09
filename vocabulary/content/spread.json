@@ -1,9 +1,9 @@
 {
-  "word": "welura",
+  "word": "whelura",
   "gloss": "spread",
-  "ipa": "/we̞.ˈlu.rä/",
+  "ipa": "/ʍe̞.ˈlu.rä/",
   "syllables": [
-    "we",
+    "whe",
     "lu",
     "ra"
   ],
@@ -14,17 +14,17 @@
     "distribute",
     "multiply"
   ],
-  "description": "Extend over a wider area, distribute something across a surface, or become present in more places. Cloth, resin, organisms, and stories can spread; the clause shows whether the subject extends itself or spreads an object. In arithmetic, 'welura' is multiplication and belongs to Phi's two-clause calculation pattern.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then open into middle-height front 'e'. Set the tongue tip at the alveolar ridge for stressed 'l' and release into rounded high-back 'u'. Tap the ridge once for 'r' before final open central 'a'.",
-  "sound_symbolism": "The rounded glide moves through the lateral and opens past a quick tap into final 'a'. With no firm closure after the first syllable, the widening contour suits extension across a surface or group.",
-  "usage_notes": "Ordinary use may be transitive or intransitive. 'thiwera' (scatter) keeps separate items or diverging paths in view, while 'welura' can extend one material, pattern, or occurrence. In arithmetic, mandatory 'nela' separates the counted quantity from its factor: '[counted quantity] nela [factor] welura. [product] kelai.' The product inherits the counted kind.",
+  "description": "Extend over a wider area, distribute something across a surface, or become present in more places. Cloth, resin, organisms, and stories can spread; the clause shows whether the subject extends itself or spreads an object. In arithmetic, 'whelura' is multiplication and belongs to Phi's two-clause calculation pattern.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then open into middle-height front 'e'. Set the tongue tip at the alveolar ridge for stressed 'l' and release into rounded high-back 'u'. Tap the ridge once for 'r' before final open central 'a'.",
+  "sound_symbolism": "The rounded breath moves through the lateral and opens past a quick tap into final 'a'. With no firm closure after the first syllable, the widening contour suits extension across a surface or group.",
+  "usage_notes": "Ordinary use may be transitive or intransitive. 'thiwhera' (scatter) keeps separate items or diverging paths in view, while 'whelura' can extend one material, pattern, or occurrence. In arithmetic, mandatory 'nela' separates the counted quantity from its factor: '[counted quantity] nela [factor] whelura. [product] kelai.' The product inherits the counted kind.",
   "examples": [
     {
-      "phi": "mia nia wonepa wetha welura.",
+      "phi": "mia nia whonepa whetha whelura.",
       "translation": "I spread the cloth on the table."
     },
     {
-      "phi": "ta shao nela wi welura. wi shao kelai.",
+      "phi": "ta shao nela ri whelura. ri shao kelai.",
       "translation": "Three multiplied by two results in six."
     }
   ],

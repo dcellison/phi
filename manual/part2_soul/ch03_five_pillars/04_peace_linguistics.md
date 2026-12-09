@@ -30,6 +30,6 @@ Phi also has `pukate` (break). When cause, responsibility, or danger matters, no
 
 `theloma` (justice) covers fair standing, accountability, redress, and repair after harm or an unfair arrangement. Restorative practices fit Phi's peace commitments strongly, but `theloma` alone declares no procedure just. A justice claim becomes clearer when it says who was affected and what response is proposed.
 
-`tholira` (forgive) releases resentment without erasing the account of harm. `warosha` (reconcile) works on the relationship itself. A person may forgive without returning, reconcile without forgetting, or decline either while still seeking justice. The separate words keep peace from being made out of a blurred boundary.
+`tholira` (forgive) releases resentment without erasing the account of harm. `wharosha` (reconcile) works on the relationship itself. A person may forgive without returning, reconcile without forgetting, or decline either while still seeking justice. The separate words keep peace from being made out of a blurred boundary.
 
 Peaceful speech is not merely soft speech. A refusal may need to be plain, testimony exact, and repair demanding. This pillar's engineering shows when those hard sentences stay within reach and contempt has to be fetched from farther away.

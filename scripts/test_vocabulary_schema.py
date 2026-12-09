@@ -2,6 +2,7 @@
 """Regression tests for the executable Phi vocabulary schema."""
 
 import copy
+import re
 import unittest
 
 from jsonschema import Draft202012Validator
@@ -69,7 +70,7 @@ class VocabularySchemaTests(unittest.TestCase):
         glosses = {
             word: entry["gloss"] for word, entry in self.by_word.items()
         }
-        text = "```\nmuene womu nai.\nplain (unadorned) home be.\n```"
+        text = "```\nmuene whomu nai.\nplain (unadorned) home be.\n```"
         errors = validate_examples.check_gloss_lines(
             "example.md", text, words, glosses
         )
@@ -81,7 +82,7 @@ class VocabularySchemaTests(unittest.TestCase):
         glosses = {
             word: entry["gloss"] for word, entry in self.by_word.items()
         }
-        text = "```\nmuene womu nai.\n(The house is plain.)\n```"
+        text = "```\nmuene whomu nai.\n(The house is plain.)\n```"
         self.assertEqual(
             validate_examples.check_gloss_lines(
                 "example.md", text, words, glosses
@@ -211,8 +212,8 @@ class VocabularySchemaTests(unittest.TestCase):
         invalid = (
             "lo sheloi lopia",
             "sheloi lo lopia",
-            "lo wi melu",
-            "wi lo melu",
+            "lo ri melu",
+            "ri lo melu",
             "lo ta shao shiro",
             "ta shao lo shiro",
             "ta ra lo haluma",
@@ -232,7 +233,7 @@ class VocabularySchemaTests(unittest.TestCase):
             "lo shiro",
             "ha lo thena",
             "sheloi lopia",
-            "wi melu",
+            "ri melu",
             "ta shao shiro",
             "ra theula haluma",
             "ta haluma thoa ra lo haluma",
@@ -249,18 +250,18 @@ class VocabularySchemaTests(unittest.TestCase):
 
         self.assertEqual(
             validate_examples.asserted_quantity_tier_stacks(
-                "*lo wi melu", pos_by_word
+                "*lo ri melu", pos_by_word
             ),
             [],
         )
         self.assertTrue(
             validate_examples.asserted_quantity_tier_stacks(
-                "lo wi melu.", pos_by_word
+                "lo ri melu.", pos_by_word
             )
         )
         self.assertEqual(
             validate_examples.asserted_quantity_tier_stacks(
-                "lo shiro nai. wi melu shua.", pos_by_word
+                "lo shiro nai. ri melu shua.", pos_by_word
             ),
             [],
         )
@@ -332,13 +333,13 @@ class VocabularySchemaTests(unittest.TestCase):
         )
         self.assertEqual(
             validate_examples.purpose_frame_misplacements(
-                "thia lila wepu ralu nai".split()
+                "thia lila whepu ralu nai".split()
             ),
             [],
         )
         self.assertEqual(
             validate_examples.purpose_frame_misplacements(
-                "thia lila wepu ralu nai nela mia nulae".split()
+                "thia lila whepu ralu nai nela mia nulae".split()
             ),
             [],
         )
@@ -436,6 +437,14 @@ class VocabularySchemaTests(unittest.TestCase):
             and [{x, y} for x, y in zip(units(a), units(b)) if x != y] == [{"ph", "th"}]
         ]
         self.assertEqual(breath_pairs, [])
+        lip_pairs = [
+            (a, b) for a, b in live
+            if len(units(a)) == len(units(b))
+            and [{x, y} for x, y in zip(units(a), units(b)) if x != y]
+            in ([{"ph", "wh"}], [{"h", "wh"}])
+        ]
+        self.assertEqual(lip_pairs, [])
+        self.assertFalse([w for w in content if re.search(r"w(?!h)", w)])
 
     def test_search_terms_are_nonempty_and_unique(self):
         entry = self.target_entry()
@@ -496,21 +505,21 @@ class VocabularySchemaTests(unittest.TestCase):
         self.assertEqual(
             validate_examples.structured_example_errors(
                 "test", 0,
-                "mia sha mia thia lothea. thia towe nai sho to shemui.",
+                "mia sha mia thia lothea. thia towhe nai sho to shemui.",
                 lexicon_words, content_words, prepositions, ranks, pos_by_word
             ),
             [],
         )
         self.assertEqual(
             validate_examples.structured_example_errors(
-                "test", 0, "lu thia naphe. mia towe phaelo.",
+                "test", 0, "lu thia naphe. mia towhe phaelo.",
                 lexicon_words, content_words, prepositions, ranks, pos_by_word
             ),
             [],
         )
         self.assertEqual(
             validate_examples.structured_example_errors(
-                "test", 0, "lu whekai thia naphe. mia towe phaelo.",
+                "test", 0, "lu whekai thia naphe. mia towhe phaelo.",
                 lexicon_words, content_words, prepositions, ranks, pos_by_word
             ),
             [],
@@ -518,21 +527,21 @@ class VocabularySchemaTests(unittest.TestCase):
         self.assertEqual(
             validate_examples.structured_example_errors(
                 "test", 0,
-                "mia sha lu thia naphe. mia towe phaelo sho to haolu.",
+                "mia sha lu thia naphe. mia towhe phaelo sho to haolu.",
                 lexicon_words, content_words, prepositions, ranks, pos_by_word
             ),
             [],
         )
         self.assertEqual(
             validate_examples.structured_example_errors(
-                "test", 0, "pi su thia towe nai.",
+                "test", 0, "pi su thia towhe nai.",
                 lexicon_words, content_words, prepositions, ranks, pos_by_word
             ),
             [],
         )
         self.assertEqual(
             validate_examples.structured_example_errors(
-                "test", 0, "wa thia theo sola wa thia sheluo.",
+                "test", 0, "re thia theo sola re thia sheluo.",
                 lexicon_words, content_words, prepositions, ranks, pos_by_word
             ),
             [],
@@ -546,7 +555,7 @@ class VocabularySchemaTests(unittest.TestCase):
         )
         self.assertEqual(
             validate_examples.structured_example_errors(
-                "test", 0, "no thelao thia wepu.",
+                "test", 0, "no thelao thia whepu.",
                 lexicon_words, content_words, prepositions, ranks, pos_by_word
             ),
             [],
@@ -567,27 +576,27 @@ class VocabularySchemaTests(unittest.TestCase):
         )
         self.assertTrue(any("no following matrix predicate" in error for error in errors))
         errors = validate_examples.structured_example_errors(
-            "test", 0, "mia tha shia wepu sano.", lexicon_words,
+            "test", 0, "mia tha shia whepu sano.", lexicon_words,
             content_words, prepositions, ranks, pos_by_word
         )
         self.assertTrue(any("has no matching 'tho'" in error for error in errors))
         errors = validate_examples.structured_example_errors(
-            "test", 0, "mia shia wepu tho sano.", lexicon_words,
+            "test", 0, "mia shia whepu tho sano.", lexicon_words,
             content_words, prepositions, ranks, pos_by_word
         )
         self.assertTrue(any("has no matching opener" in error for error in errors))
         errors = validate_examples.structured_example_errors(
-            "test", 0, "lu thia naphe mia towe phaelo.", lexicon_words,
+            "test", 0, "lu thia naphe mia towhe phaelo.", lexicon_words,
             content_words, prepositions, ranks, pos_by_word
         )
         self.assertTrue(any("no complete following consequence" in error for error in errors))
         errors = validate_examples.structured_example_errors(
-            "test", 0, "mia towe phaelo. lu thia naphe.", lexicon_words,
+            "test", 0, "mia towhe phaelo. lu thia naphe.", lexicon_words,
             content_words, prepositions, ranks, pos_by_word
         )
         self.assertTrue(any("no complete following consequence" in error for error in errors))
         errors = validate_examples.structured_example_errors(
-            "test", 0, "whekai lu thia naphe. mia towe phaelo.",
+            "test", 0, "whekai lu thia naphe. mia towhe phaelo.",
             lexicon_words, content_words, prepositions, ranks, pos_by_word
         )
         self.assertTrue(any("material before it" in error for error in errors))
@@ -597,10 +606,10 @@ class VocabularySchemaTests(unittest.TestCase):
         )
         self.assertTrue(any("Slot 0 'pi'" in error for error in errors))
         errors = validate_examples.structured_example_errors(
-            "test", 0, "whekai wa thia towe nai.", lexicon_words,
+            "test", 0, "whekai re thia towhe nai.", lexicon_words,
             content_words, prepositions, ranks, pos_by_word
         )
-        self.assertTrue(any("Slot 0 'wa'" in error for error in errors))
+        self.assertTrue(any("Slot 0 're'" in error for error in errors))
         errors = validate_examples.structured_example_errors(
             "test", 0, "mia whekai thia nila.", lexicon_words,
             content_words, prepositions, ranks, pos_by_word

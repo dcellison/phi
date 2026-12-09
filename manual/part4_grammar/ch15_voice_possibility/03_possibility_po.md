@@ -6,9 +6,9 @@
 
 **mia po theo.** — I can read.
 
-**thia po wepu.** — You may go.
+**thia po whepu.** — You may go.
 
-**lo mia po nuawe thuroa.** — We might grow together.
+**lo mia po nuawhe thuroa.** — We might grow together.
 
 The second clause can express permission only in a context where someone is granting or recognizing it. **po** supplies neither the person's standing to permit the action nor consent from the person affected.
 

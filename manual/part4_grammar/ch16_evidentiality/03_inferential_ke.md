@@ -2,7 +2,7 @@
 
 **ke** presents a claim as a conclusion drawn from evidence specific to the case.
 
-**shia to ke wepu.** — It appears from the evidence that they left.
+**shia to ke whepu.** — It appears from the evidence that they left.
 
 **pheralu to ke lepa.** — I infer from the wet ground that rain fell.
 
@@ -16,9 +16,9 @@ An empty room may support the conclusion that someone left. Wet ground may suppo
 
 Direct and inferential claims differ here:
 
-**shia to hi wepu.** — I witnessed them leave.
+**shia to hi whepu.** — I witnessed them leave.
 
-**shia to ke wepu.** — I infer that they left.
+**shia to ke whepu.** — I infer that they left.
 
 One is not automatically more reliable. Direct perception can be brief or obstructed; a well-supported inference can draw on several records. The particles identify the route. Evidence quality and reasoning remain open for examination.
 
@@ -26,7 +26,7 @@ One is not automatically more reliable. Direct perception can be brief or obstru
 
 **ke** is an evidential; necessity belongs to modal **na**, after the evidential rank, while probability remains unstated:
 
-**womu ki se ke na lorima.** — From the evidence, I infer that the house must have been built.
+**whomu ki se ke na lorima.** — From the evidence, I infer that the house must have been built.
 
 Here **ke** names inference and **na** presents the conclusion as necessary. A listener may still challenge either step.
 

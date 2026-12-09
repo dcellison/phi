@@ -1,19 +1,19 @@
 {
-  "word": "phiwapi",
+  "word": "phiwhapi",
   "gloss": "butterfly",
-  "ipa": "/ɸi.ˈwä.pi/",
+  "ipa": "/ɸi.ˈʍä.pi/",
   "syllables": [
     "phi",
-    "wa",
+    "wha",
     "pi"
   ],
   "pos": "noun",
-  "description": "The adult scaled-wing insect called a butterfly is 'phiwapi'. Its adult form follows egg, larval, and pupal stages. Butterflies and moths overlap in several traits, so biological sources can draw the precise boundary; registered 'shero phiwapi' (night butterfly) is the ordinary Phi expression for moth.",
-  "articulatory_notes": "Unvoiced air passes between nearly closed lips for 'ph' and opens into high-front 'i'. Rounded 'w' leads into stressed open 'a'; the lips meet briefly once more for 'p' before final high-front 'i'.",
-  "sound_symbolism": "The final two syllables reproduce 'wapi' (fly). That audible match brings the butterfly's familiar adult motion readily to mind.",
+  "description": "The adult scaled-wing insect called a butterfly is 'phiwhapi'. Its adult form follows egg, larval, and pupal stages. Butterflies and moths overlap in several traits, so biological sources can draw the precise boundary; registered 'shero phiwhapi' (night butterfly) is the ordinary Phi expression for moth.",
+  "articulatory_notes": "Unvoiced air passes between nearly closed lips for 'ph' and opens into high-front 'i'. Rounded 'wh' leads into stressed open 'a'; the lips meet briefly once more for 'p' before final high-front 'i'.",
+  "sound_symbolism": "The final two syllables reproduce 'whapi' (fly). That audible match brings the butterfly's familiar adult motion readily to mind.",
   "examples": [
     {
-      "phi": "phiwapi thoa lo peloru wapi.",
+      "phi": "phiwhapi thoa lo peloru whapi.",
       "translation": "The butterfly flies among the flowers."
     }
   ],

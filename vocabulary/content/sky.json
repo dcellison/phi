@@ -1,9 +1,9 @@
 {
-  "word": "waero",
+  "word": "whaero",
   "gloss": "sky",
-  "ipa": "/wä.ˈe̞.ro̞/",
+  "ipa": "/ʍä.ˈe̞.ro̞/",
   "syllables": [
-    "wa",
+    "wha",
     "e",
     "ro"
   ],
@@ -12,11 +12,11 @@
     "visible heavens",
     "overhead expanse"
   ],
-  "description": "From a place on the ground, 'waero' is the visible expanse above and outward where daylight, weather, moon, and stars appear. It is the encountered sky rather than a scientific synonym for the atmosphere or outer space. The apparent horizon can be called 'waero norui', the sky boundary.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for the 'w' glide, then open into central 'a'. Preserve the hiatus while bringing the tongue forward into stressed middle-height 'e'. Tap or briefly trill the tongue at the alveolar ridge and finish with middle-height rounded 'o'.",
+  "description": "From a place on the ground, 'whaero' is the visible expanse above and outward where daylight, weather, moon, and stars appear. It is the encountered sky rather than a scientific synonym for the atmosphere or outer space. The apparent horizon can be called 'whaero norui', the sky boundary.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then open into central 'a'. Preserve the hiatus while bringing the tongue forward into stressed middle-height 'e'. Tap or briefly trill the tongue at the alveolar ridge and finish with middle-height rounded 'o'.",
   "examples": [
     {
-      "phi": "waero lo neparu phelu.",
+      "phi": "whaero lo neparu phelu.",
       "translation": "The sky holds clouds."
     }
   ],

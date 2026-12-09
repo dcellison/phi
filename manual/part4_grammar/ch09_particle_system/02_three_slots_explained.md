@@ -6,13 +6,13 @@ The three slots are a map of scope. They answer a practical question: how much o
 
 Slot 0 stands at the beginning of an utterance. Its particles tell the listener how to receive the clause that follows:
 
-- **wa** marks a yes/no question.
+- **re** marks a yes/no question.
 - **no** marks a directive, which context may make a request or command.
 - **lu** marks a realis condition; **lu he** marks an irrealis one.
 - **su** marks a wish, hope, or prayer.
 - **pi** marks politeness.
 
-An ordinary declarative assertion has no Slot 0 particle. When politeness combines with another frame, it comes first in the documented forms **pi wa** and **pi no**.
+An ordinary declarative assertion has no Slot 0 particle. When politeness combines with another frame, it comes first in the documented forms **pi re** and **pi no**.
 
 ## Slot 1: the verb phrase
 
@@ -36,22 +36,22 @@ Each rank admits at most one choice in a clause, apart from **se ka**. Two sourc
 Slot 2 particles stand directly before the word or phrase they modify. They may occur around a noun, a predicate, or another constituent:
 
 - **lo** marks unquantified plurality, and **nu** marks ordinal position.
-- **ko** marks focus; **we** adds a constituent; **li** restricts one.
+- **ko** marks focus; **me** adds a constituent; **li** restricts one.
 - **mo** forms a comparative, while **mo ko** forms a superlative; **ru** intensifies.
 - **ha** and **ra** mark proximal and distal reference.
 - **ne** introduces a name atom; **sa**, **ni**, and **le** mark named relationships.
 
-Slot 2 particles nest by scope. Wider relations come earlier: **we** or **li**, then **ha** or **ra**, then **lo** or a numeral, then **ko**, then **ru** or **mo**, then the content word. The proper-name and ordinal pairs keep their own local orders: **ne** precedes an honorific, and **nu** precedes its numeral.
+Slot 2 particles nest by scope. Wider relations come earlier: **me** or **li**, then **ha** or **ra**, then **lo** or a numeral, then **ko**, then **ru** or **mo**, then the content word. The proper-name and ordinal pairs keep their own local orders: **ne** precedes an honorific, and **nu** precedes its numeral.
 
 ## All three in one sentence
 
-**pi wa thia lo melu so nila.** — Will you please see the friends?
+**pi re thia lo melu so nila.** — Will you please see the friends?
 
 The structure is:
 
 | Part | Form | Work |
 |---|---|---|
-| Slot 0 | **pi wa** | polite yes/no question |
+| Slot 0 | **pi re** | polite yes/no question |
 | Subject | **thia** | you |
 | Slot 2 and object | **lo melu** | unquantified plural friends |
 | Slot 1 | **so** | future |

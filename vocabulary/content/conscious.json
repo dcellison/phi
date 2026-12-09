@@ -1,11 +1,11 @@
 {
-  "word": "waeli",
+  "word": "whaene",
   "gloss": "conscious",
-  "ipa": "/wä.ˈe̞.li/",
+  "ipa": "/ʍä.ˈe̞.n̪e̞/",
   "syllables": [
-    "wa",
+    "wha",
     "e",
-    "li"
+    "ne"
   ],
   "pos": "adjective",
   "search_terms": [
@@ -13,13 +13,13 @@
     "sentient",
     "experiencing"
   ],
-  "description": "'waeli' names the presence of subjective experience, especially in contrast with sleep or unconsciousness. That state is broader than noticing one fact: 'selua' gives directed awareness, while 'thesua' gives deliberate mindful attention. Calling another being conscious remains an assessment from available signs; their experience is not directly ours to inspect.",
-  "articulatory_notes": "Begin with rounded lips and a raised back tongue for 'w', then open into unrounded 'a'. Keep the following true-mid front unrounded 'e' in its own stressed syllable across the 'a.e' hiatus. Touch the tongue tip to the alveolar ridge for 'l' and finish with unrounded high-front 'i'.",
-  "sound_symbolism": "Rounded 'w' opens into broad 'a', and the full 'a.e' hiatus gives the middle of the word unusual space. The final 'li' lifts lightly. The contour can recall waking as experience gathers and becomes present.",
-  "usage_notes": "The quality-noun rule supplies consciousness. Here 'waeli' stays with experience or wakefulness; careful, ethical, and mindful conduct require their own words.",
+  "description": "'whaene' names the presence of subjective experience, especially in contrast with sleep or unconsciousness. That state is broader than noticing one fact: 'selua' gives directed awareness, while 'thesua' gives deliberate mindful attention. Calling another being conscious remains an assessment from available signs; their experience is not directly ours to inspect.",
+  "articulatory_notes": "Begin with rounded lips and a raised back tongue for unvoiced 'wh', then open into unrounded 'a'. Keep the following true-mid front unrounded 'e' in its own stressed syllable across the 'a.e' hiatus. Place the tongue tip against the backs of the upper teeth for dental 'n' and finish on a second 'e'.",
+  "sound_symbolism": "Rounded 'wh' opens into broad 'a', and the full 'a.e' hiatus gives the middle of the word unusual space. The final 'ne' settles lightly. The contour can recall waking as experience gathers and becomes present.",
+  "usage_notes": "The quality-noun rule supplies consciousness. Here 'whaene' stays with experience or wakefulness; careful, ethical, and mindful conduct require their own words.",
   "examples": [
     {
-      "phi": "shia waeli nai.",
+      "phi": "shia whaene nai.",
       "translation": "They are conscious."
     }
   ],

@@ -1,18 +1,18 @@
-# 6 · silawo
+# 6 · silawho
 
-*The last chapter of Part I leaves the house. Two relation words carry it:* **lue**, *from, and* **wei**, *to or for. Like* mua*, each precedes the place or person it points to. With them come the verbs of going and coming, and two verbs this language cares about deeply: giving and receiving.*
+*The last chapter of Part I leaves the house. Two relation words carry it:* **lue**, *from, and* **seu**, *to or for. Like* mua*, each precedes the place or person it points to. With them come the verbs of going and coming, and two verbs this language cares about deeply: giving and receiving.*
 
 ## I
 
-> **lopia lue womu wepu.**
-> **lohau wepu.**
-> **misheko mua womu nai.**
+> **lopia lue whomu whepu.**
+> **lohau whepu.**
+> **misheko mua whomu nai.**
 > **misheko nulae.**
 
 | new word | say it | it means |
 |---|---|---|
 | lue | lu · e | from |
-| wepu | we · pu | go |
+| whepu | whe · pu | go |
 
 *The child sets out from home; the dog goes too. The cat has reviewed the plan and declined.*
 
@@ -34,26 +34,26 @@
 
 ## III
 
-> **melu wei lopia peloru loa.**
-> **lopia peloru howela.**
+> **melu seu lopia peloru loa.**
+> **lopia peloru howhela.**
 > lopia: **mea melu.**
 > melu: **pao lopia.**
 
 | new word | say it | it means |
 |---|---|---|
-| wei | we · i | to, for |
+| seu | se · u | to, for |
 | loa | lo · a | give |
-| howela | ho · we · la | receive |
+| howhela | ho · whe · la | receive |
 | mea | me · a | thanks |
 
-*The friend gives the child a flower:* wei lopia, *to the child, announced before the flower ever changes hands. The child receives it; thanks are said; the friend takes their leave. Small ceremony, complete grammar.*
+*The friend gives the child a flower:* seu lopia, *to the child, announced before the flower ever changes hands. The child receives it; thanks are said; the friend takes their leave. Small ceremony, complete grammar.*
 
 ## IV
 
 > **lopia shua.**
-> **lopia mua womu nai.**
-> **lopia wei phao peloru loa.**
-> **phao peloru howela.**
+> **lopia mua whomu nai.**
+> **lopia seu phao peloru loa.**
+> **phao peloru howhela.**
 > **sileta kerui loa.**
 
 | new word | say it | it means |
@@ -72,4 +72,4 @@
 
 *Part I is complete. Reading the six chapters together lets their recurring shapes answer one another. You can say what things are and do, make them plural, and describe them. You can ask and answer, greet and part, or hand a flower from one person to another with every relation in its place. Take the chapters together when attention allows; no clock is needed. Part II adds time.*
 
-*The machinery, when you want it: the prepositions live in the manual's Part IV; giving-sentences with* wei *appear in chapter 21's social patterns.*
+*The machinery, when you want it: the prepositions live in the manual's Part IV; giving-sentences with* seu *appear in chapter 21's social patterns.*

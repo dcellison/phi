@@ -39,8 +39,8 @@ COMPLEMENT_PAIRS = {"tha": "tho", "phe": "pho", "sha": "sho"}
 COMPLEMENT_CLOSERS = {closer: opener for opener, closer in COMPLEMENT_PAIRS.items()}
 QUOTE_MATRIX_VERBS = frozenset({"haolu", "shemui", "thilou", "hea", "manushi"})
 
-SLOT0_SINGLE = frozenset({"wa", "no", "su"})
-SLOT0_WORDS = frozenset({"pi", "wa", "no", "su", "lu", "he"})
+SLOT0_SINGLE = frozenset({"re", "no", "su"})
+SLOT0_WORDS = frozenset({"pi", "re", "no", "su", "lu", "he"})
 DISCOURSE_MARKERS = frozenset(
     {"phisu", "shekoi", "shelao", "sheno", "shorela", "thelao", "whekai"}
 )
@@ -54,14 +54,14 @@ NOMINAL_RELATORS = frozenset({"lao", "shai"})
 # as a relator's does, and ends at its own verb.
 CLAUSAL_PREPOSITIONS = frozenset({"tei"})
 
-SLOT2_OUTER = frozenset({"we", "li"})
+SLOT2_OUTER = frozenset({"me", "li"})
 SLOT2_DEIXIS = frozenset({"ha", "ra"})
 SLOT2_QUANTITY = frozenset({"lo"})
 SLOT2_FOCUS = frozenset({"ko"})
-SLOT2_DEGREE = frozenset({"ru", "la", "pe", "wo", "mo"})
+SLOT2_DEGREE = frozenset({"ru", "la", "pe", "mi", "mo"})
 SLOT2_NAME = frozenset({"ne", "sa", "ni", "le"})
 # The optional object particle opens the direct object phrase and stands at
-# its outermost edge, before we or li and before any possessor.
+# its outermost edge, before me or li and before any possessor.
 SLOT2_OBJECT = frozenset({"ku"})
 SLOT2_WORDS = (
     SLOT2_OBJECT
@@ -83,8 +83,8 @@ SLOT2_RANK = {
     **{word: 4 for word in SLOT2_DEGREE},
 }
 
-NUMERAL_DIGITS = frozenset({"mu", "ta", "wi"})
-NUMERAL_COEFFICIENTS = frozenset({"ta", "wi"})
+NUMERAL_DIGITS = frozenset({"mu", "ta", "ri"})
+NUMERAL_COEFFICIENTS = frozenset({"ta", "ri"})
 NUMERAL_SCALES = {"rei": 4, "lau": 3, "phoi": 2, "shao": 1}
 
 PREDICATIVE_VERBS = frozenset({"nai", "kelu"})
@@ -571,7 +571,7 @@ class PhiParser:
             index,
             end,
             allow_gap=allow_gap,
-            direct_question=any(node.value == "wa" for node in frame_nodes),
+            direct_question=any(node.value == "re" for node in frame_nodes),
         )
         if core is None:
             return None
@@ -589,7 +589,7 @@ class PhiParser:
         if self._word(index) == "pi":
             nodes.append(SyntaxNode("politeness", index, index + 1, value="pi"))
             index += 1
-            if index < end and self._word(index) in {"wa", "no"}:
+            if index < end and self._word(index) in {"re", "no"}:
                 nodes.append(
                     SyntaxNode("sentence-frame", index, index + 1, value=self._word(index))
                 )
@@ -597,7 +597,7 @@ class PhiParser:
             elif index < end and self._word(index) in {"su", "lu", "he"}:
                 self._error(
                     "PHS051",
-                    "the licensed polite combinations are pi wa and pi no, "
+                    "the licensed polite combinations are pi re and pi no, "
                     f"not 'pi {self._word(index)}'",
                     index,
                 )
@@ -840,7 +840,7 @@ class PhiParser:
         if direct_question and interrogatives:
             self._error(
                 "PHS055",
-                "wa asks a yes-or-no question and cannot share its clause "
+                "re asks a yes-or-no question and cannot share its clause "
                 "with a content-question gap-word",
                 interrogatives[0],
             )
@@ -1036,16 +1036,16 @@ class PhiParser:
             )
             if kind == "phe":
                 inner_words = self._direct_frame_words(opener, closer)
-                if "wa" in inner_words:
+                if "re" in inner_words:
                     self._error(
                         "PHS082",
-                        "phe ... pho embeds a question; wa is reserved for direct "
+                        "phe ... pho embeds a question; re is reserved for direct "
                         "yes-or-no questions",
                         opener,
                     )
             if kind == "tha":
                 inner_words = self._direct_frame_words(opener, closer)
-                if "wa" in inner_words:
+                if "re" in inner_words:
                     self._error(
                         "PHS083",
                         "tha ... tho embeds a statement, not a direct question",
@@ -1325,7 +1325,7 @@ class PhiParser:
             if (
                 word in self.lexicon.prepositions
                 or word in TEMPORAL_NP_RELATORS
-                or word in {"misa", "weno", "kua", "thela"}
+                or word in {"misa", "wheno", "kua", "thela"}
             ):
                 self._error(
                     "PHS118",
@@ -1457,7 +1457,7 @@ class PhiParser:
             if current[0] < previous[0]:
                 self._error(
                     "PHS111",
-                    "Slot 2 nesting is ku > we/li > ha/ra > quantity > ko > degree > target",
+                    "Slot 2 nesting is ku > me/li > ha/ra > quantity > ko > degree > target",
                     current[2],
                 )
 
@@ -1499,7 +1499,7 @@ class PhiParser:
     def _validate_quantity_strategies(self, indices: Sequence[int]) -> None:
         for position, index in enumerate(indices):
             word = self._word(index)
-            if word not in {"lo", *self.lexicon.quantifiers, *NUMERAL_DIGITS, "wia"}:
+            if word not in {"lo", *self.lexicon.quantifiers, *NUMERAL_DIGITS, "ria"}:
                 continue
             phrase = [word]
             offset = position + 1
@@ -1530,13 +1530,13 @@ class PhiParser:
             strategies += int("lo" in phrase)
             strategies += int(any(item in self.lexicon.quantifiers for item in phrase))
             strategies += int(any(item in NUMERAL_DIGITS for item in phrase))
-            strategies += int("wia" in phrase)
+            strategies += int("ria" in phrase)
             doubled_lo = phrase.count("lo") > 1
             if doubled_lo or strategies > 1:
                 message = (
                     "lo cannot be doubled within one noun phrase"
                     if doubled_lo
-                    else "lo, a numeral, a quantifier, and wia are alternative "
+                    else "lo, a numeral, a quantifier, and ria are alternative "
                     "quantity strategies"
                 )
                 self._error(

@@ -169,7 +169,7 @@
       "shape": "h1,3,3,3,3;t-;f3,3,3,3,3;q-;u-;o3;r0;s1",
       "variant": "lesson"
     },
-    "pamphlets/coordination/04_adding_alongside_we.md": {
+    "pamphlets/coordination/04_adding_alongside_me.md": {
       "shape": "h1,3,3,3;t-;f3,3,3,3;q-;u-;o3;r0;s1",
       "variant": "lesson"
     },
@@ -349,7 +349,7 @@
       "shape": "h1,3,3,3,3;t-;f3,3,3,3,3,3,3,3;q-;u-;o4;r0;s1",
       "variant": "lesson"
     },
-    "pamphlets/pronouns_topic_drop/05_between_each_other_wiso.md": {
+    "pamphlets/pronouns_topic_drop/05_between_each_other_riso.md": {
       "shape": "h1,3,3,3,3;t-;f3,3,3,3,3,3,3,3;q-;u-;o4;r0;s1",
       "variant": "lesson"
     },
@@ -470,7 +470,7 @@
       "shape": "h1,3,3,3;t2x8;f7,4;q-;u-;o-;r0;s-",
       "variant": "lesson"
     },
-    "pamphlets/spoken_punctuation/02_the_question_mark_wa.md": {
+    "pamphlets/spoken_punctuation/02_the_question_mark_re.md": {
       "shape": "h1,3,3,3,3;t3x7;f7,7,7,3,3;q-;u-;o3;r0;s4",
       "variant": "lesson"
     },
@@ -526,7 +526,7 @@
     },
     "pamphlets/tengwar_mode/02_the_consonant_tengwar.md": {
       "section_level": 0,
-      "shape": "h1;t3x14;f-;q-;u-;o-;r0;s-",
+      "shape": "h1;t3x13;f-;q-;u-;o-;r0;s-",
       "variant": "tables"
     },
     "pamphlets/tengwar_mode/03_the_vowel_marks_above_and_below.md": {
@@ -563,7 +563,7 @@
       "variant": "exercises"
     },
     "pamphlets/tengwar_mode/10_appendix.md": {
-      "shape": "h1,3,3,3,3,3,3,3,3;t2x15,2x2,2x24;f-;q-;u5;o-;r0;s-",
+      "shape": "h1,3,3,3,3,3,3,3,3;t2x14,2x2,2x24;f-;q-;u5;o-;r0;s-",
       "variant": "appendix"
     },
     "pamphlets/tengwar_mode/11_examples.md": {

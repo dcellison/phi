@@ -12,17 +12,17 @@ The module does not replace what Phi already says about thought and dialogue. It
 
 | Area | Core Phi resources |
 |---|---|
-| Thought and stance | `remo` think, `nohero` believe, `sano` know, `shelomu` understand, `hiru` intuit, `kanelu` err |
-| Truth and accuracy | `shewo` true, `theloa` truth, `telua` accurate, `phelira` mistaken |
+| Thought and stance | `remo` think, `nohero` believe, `sano` know, `shelomu` understand, `hirune` intuit, `kanelu` err |
+| Truth and accuracy | `shewho` true, `theloa` truth, `telua` accurate, `phelira` mistaken |
 | Meaning and explanation | `reo` meaning, `relo` symbol, `shelema` signify, `lilea` clarify, `solae` explain, `thelima` describe |
 | Sources and modality | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `na` necessity, `ma` negation |
-| Dialogue and repair | `shareo` discuss, `nawo` agree, `rilano` refuse, `thekao` acknowledge, `shorela` rephrase, `shekoi` specify, `shelao` summarize |
+| Dialogue and repair | `shareo` discuss, `nawho` agree, `rilano` refuse, `thekao` acknowledge, `shorela` rephrase, `shekoi` specify, `shelao` summarize |
 | Values and choice | `sone` value, `rolia` worth, `noetha` essential, `kanu` choose, `kelomi` accept, `numike` negotiate, `seruni` commit, `thonai` responsible |
-| Claims and judgment | `sherewa` claim, `thesori` evidence, `remotha` reason, `kirema` criterion |
+| Claims and judgment | `sherewha` claim, `thesori` evidence, `remotha` reason, `kirema` criterion |
 
 ## Claims, evidence, reasons, and criteria belong to base vocabulary
 
-`sherewa`, `thesori`, `remotha`, and `kirema` belong to no module. A household disagreement may need a claim and a reason; a care decision may turn on evidence and a criterion. Neither setting requires specialist philosophy, though the module gives each word sharper company.
+`sherewha`, `thesori`, `remotha`, and `kirema` belong to no module. A household disagreement may need a claim and a reason; a care decision may turn on evidence and a criterion. Neither setting requires specialist philosophy, though the module gives each word sharper company.
 
 ## Module roots introduced in this chapter
 
@@ -38,32 +38,32 @@ The module does not replace what Phi already says about thought and dialogue. It
 | `kithela` | adjective | valid; having premises that entail the conclusion | Validity is a structural fact about the argument's form; the premises can still be false. |
 | `phiketu` | verb | contradict; be unable to be true together under the same conditions | Contradiction is impossibility together, stronger than disagreement or plain difference. |
 | `letharo` | adjective | consistent; able to be true together | Consistency says two claims can be true together; it never says that either one is actually true. |
-| `phisuwa` | noun | example; a particular illustrating case | The noun names the case itself, where `phisu` is the discourse marker that introduces one aloud. |
+| `phisuwha` | noun | example; a particular illustrating case | The noun names the case itself, where `phisu` is the discourse marker that introduces one aloud. |
 | `phiwheki` | noun | counterexample; a case showing a general claim false as stated | A counterexample falls inside a general claim's scope and lacks the property assigned to every case; a merely surprising case does not. |
 | `whekate` | verb | refute; show that a claim or inference fails | Refuting takes real work: an objection or a disagreement alone does not amount to a refutation. |
 | `kirothe` | verb | define; state meaning or conditions of application | Defining draws a boundary of application, narrower than describing or simply clarifying. |
 | `remole` | noun | concept; an organized idea | A concept stands apart from the word that names it, the symbol that points to it, and any one example used to illustrate it. |
 | `remori` | noun | reason; the faculty used to weigh reasons and reconsider conclusions | `remo` is the activity, `remotha` one offered justification, and `kethira` an act of inference; `remori` is the faculty that may carry them. |
 | `sherelo` | noun | right; a normative claim that can bind conduct or institutions | A right can remain live while denied; `shereni` entitlement begins with recognition and scope. |
-| `sharino` | noun | conscience; moral self-appraisal | Conscience weighs one's own conduct, while `waeli` consciousness names subjective awareness more broadly. |
+| `sharino` | noun | conscience; moral self-appraisal | Conscience weighs one's own conduct, while `whaene` consciousness names subjective awareness more broadly. |
 | `serathi` | adjective | principled; faithful to stated ethical commitments in conduct | Integrity concerns what happens when a commitment is tested; honesty is the narrower question of knowing deception. |
 | `taleri` | adjective | virtuous; ethically good in character, act, or continuing conduct | Virtue is judged under a practice or body of reasons; it is not a hidden moral substance inside a person. |
-| `wurashi` | verb | crave; feel persistent pressure towards satisfaction | Craving is harder to set aside than an ordinary want; intense or lasting longing can still remain neutral. |
+| `whurashi` | verb | crave; feel persistent pressure towards satisfaction | Craving is harder to set aside than an ordinary want; intense or lasting longing can still remain neutral. |
 | `whamoi` | verb | doubt; remain unsettled about a proposition | Doubting stays unsettled; it is neither a denial nor a refutation. |
 | `norethi` | adjective | confident; hold a strong but revisable stance | Confidence is a strong stance held with room to revise, and it is not the same as knowledge, truth, or authority. |
 | `soneho` | noun | tradeoff; a valued gain joined to a valued loss | A tradeoff joins a real gain to a real loss; simply having several options on the table is not yet one. |
-| `manawi` | verb | compromise; agree through mutual concession | Compromising reaches agreement through concession from more than one side; the word alone says nothing about whether the result is fair. |
+| `manawhi` | verb | compromise; agree through mutual concession | Compromising reaches agreement through concession from more than one side; the word alone says nothing about whether the result is fair. |
 | `parelu` | verb | deserve; be judged fitting for an outcome under stated grounds | Deservingness is a judgement about an outcome, while `rolia` worth belongs to the person without being earned. |
-| `thaweno` | noun | reward; a benefit connected to an act, result, or condition | A reward answers something; `loami` gift requires no matching act. |
+| `thawheno` | noun | reward; a benefit connected to an act, result, or condition | A reward answers something; `loami` gift requires no matching act. |
 
-Verbs used in this chapter receive their event or result nouns through Phi's ordinary event-noun rule: `sherewa` can name a claim, `kethira` an inference, `whakeru` an objection, `whekate` a refutation, `kirothe` a definition, `whamoi` doubt, `wurashi` craving, `manawi` a compromise, and `parelu` deservingness or desert. The adjectives `kithela`, `letharo`, `serathi`, `taleri`, and `norethi` likewise name validity, consistency, integrity, virtue, and confidence through the quality-noun rule; their entries stay verb-only or adjective-only, as the lexicon requires.
+Verbs used in this chapter receive their event or result nouns through Phi's ordinary event-noun rule: `sherewha` can name a claim, `kethira` an inference, `whakeru` an objection, `whekate` a refutation, `kirothe` a definition, `whamoi` doubt, `whurashi` craving, `manawhi` a compromise, and `parelu` deservingness or desert. The adjectives `kithela`, `letharo`, `serathi`, `taleri`, and `norethi` likewise name validity, consistency, integrity, virtue, and confidence through the quality-noun rule; their entries stay verb-only or adjective-only, as the lexicon requires.
 
 ## Claims, premises, and conclusions
 
-`sherewa` is the act of putting a proposition forward, whether the speaker believes it fully, holds it provisionally, or states it only to have it examined. `mothime` and `remuma` name the two roles a `themone` gives its claims: premises offered as support, and the conclusion the argument reaches for.
+`sherewha` is the act of putting a proposition forward, whether the speaker believes it fully, holds it provisionally, or states it only to have it examined. `mothime` and `remuma` name the two roles a `themone` gives its claims: premises offered as support, and the conclusion the argument reaches for.
 
 ```
-mia tha ha ruela welao nai tho sherewa.
+mia tha ha ruela whelao nai tho sherewha.
 1SG DECL.COMP PROX path good be DECL.COMP.CLOSE claim.
 (I claim that this path is good.)
 ```
@@ -83,7 +83,7 @@ PROX argument valid be.
 An objection names a difficulty and leaves it standing for someone to answer, without pretending the difficulty has already won.
 
 ```
-mia tha ha mothime shewo ma nai tho whakeru.
+mia tha ha mothime shewho ma nai tho whakeru.
 1SG DECL.COMP PROX premise true NEG be DECL.COMP.CLOSE object.
 (I object that this premise is not true.)
 ```
@@ -93,7 +93,7 @@ mia tha ha mothime shewo ma nai tho whakeru.
 `thesori` names material offered for assessment, and offering it is only the first step: the particles `hi`, `ke`, `ti`, and `ho` still mark how the speaker claims to know a verb's content, but none of them certifies that the evidence itself is any good. `remotha` names the justifying ground behind a claim, and `kethira` names the reasoning step that carries premises to a conclusion.
 
 ```
-ha thesori ha sherewa panoru.
+ha thesori ha sherewha panoru.
 PROX evidence PROX claim support.
 (This evidence supports this claim.)
 ```
@@ -135,7 +135,7 @@ PROX emergence PL component connect depend.
 ```
 
 ```
-ha wuneri nela ra wuneri hosari phelu.
+ha whuneri nela ra whuneri hosari phelu.
 PROX variable COORD DIST variable correlation hold.
 (This variable and that variable have a correlation.)
 ```
@@ -147,13 +147,13 @@ A `hoshemi` may propose what causes the correlation or how the emergent pattern 
 A `kithela themone` is valid by its structure alone, even when one of its premises turns out false. Claims are `letharo` when they can be true together and `phiketu` when they cannot, under the same interpretation and the same conditions.
 
 ```
-ha sherewa ra sherewa phiketu.
+ha sherewha ra sherewha phiketu.
 PROX claim DIST claim contradict.
 (This claim contradicts that claim.)
 ```
 
 ```
-lo sherewa letharo nai.
+lo sherewha letharo nai.
 PL claim consistent be.
 (The claims are consistent.)
 ```
@@ -161,14 +161,14 @@ PL claim consistent be.
 Suppose a claim says that every seed in one jar is red. A pale seed from that jar is a `phiwheki`; a pale seed from somewhere else tells us nothing about the claim. The first seed lets us `whekate` the claim as stated.
 
 ```
-ha phiwheki ra sherewa whekate.
+ha phiwheki ra sherewha whekate.
 PROX counterexample DIST claim refute.
 (This counterexample refutes that claim.)
 ```
 
 ## Concepts, definitions, and criteria
 
-`remole` keeps an organized idea separate from the `phelui` that names it, the `relo` that symbolizes it, the `reo` it carries, and any single `phisuwa` used to illustrate it. `kirothe` proposes a boundary of application; `kirema` names the standard applied at that boundary.
+`remole` keeps an organized idea separate from the `phelui` that names it, the `relo` that symbolizes it, the `reo` it carries, and any single `phisuwha` used to illustrate it. `kirothe` proposes a boundary of application; `kirema` names the standard applied at that boundary.
 
 ```
 mia shea kirothe.
@@ -177,7 +177,7 @@ mia shea kirothe.
 ```
 
 ```
-ha phisuwa kirothe lilea.
+ha phisuwha kirothe lilea.
 PROX example define clarify.
 (This example clarifies the definition.)
 ```
@@ -203,7 +203,7 @@ UNIV person PL equal right hold.
 `remori` names the faculty by which a person weighs reasons and follows connections among claims. A judgement can be reconsidered when the path proves poor; reason has taken a wrong turning before. `remo` is the activity of thinking, `remotha` is one reason offered in justification, and `kethira` is one act of inference.
 
 ```
-remori nela sharino wei lo shia se loa.
+remori nela sharino seu lo shia se loa.
 reason COORD conscience DAT PL 3SG PASS give.
 (Reason and conscience are given to them.)
 ```
@@ -220,7 +220,7 @@ The translation of [Article 1](../../../texts/human_rights_article_one.md) tests
 
 ## Deservingness and reward
 
-An orchard gives fruit without asking whether the receiver earned it. A workshop may promise a reward for completed work, and a council may argue that someone deserves redress. `parelu` names the judgement that links a person to an outcome under offered grounds. `thaweno` names the benefit that follows an act, result, or condition. The relations can part company: a person may deserve an outcome no one offered as a reward, while a reward may rest on reasons a speaker rejects.
+An orchard gives fruit without asking whether the receiver earned it. A workshop may promise a reward for completed work, and a council may argue that someone deserves redress. `parelu` names the judgement that links a person to an outcome under offered grounds. `thawheno` names the benefit that follows an act, result, or condition. The relations can part company: a person may deserve an outcome no one offered as a reward, while a reward may rest on reasons a speaker rejects.
 
 ```
 shia ha loami parelu.
@@ -229,7 +229,7 @@ shia ha loami parelu.
 ```
 
 ```
-ha siora shia thaweno nai.
+ha siora shia thawheno nai.
 PROX joy 3SG reward be.
 (This joy is their reward.)
 ```
@@ -254,15 +254,15 @@ shia ro taleri phoa.
 (They habitually act virtuously.)
 ```
 
-`wurashi` names pressure within desire. One may want a bowl of fruit, long for a distant home, or crave an experience that has become difficult to set aside. Philosophy needs the difference because advice about desire becomes muddled quickly when breakfast and compulsion are made to share one noun.
+`whurashi` names pressure within desire. One may want a bowl of fruit, long for a distant home, or crave an experience that has become difficult to set aside. Philosophy needs the difference because advice about desire becomes muddled quickly when breakfast and compulsion are made to share one noun.
 
 ```
-mia ha nuore rinu. whekai mia shia ma wurashi.
+mia ha nuore rinu. whekai mia shia ma whurashi.
 1SG PROX food want. CONTR 1SG 3SG NEG crave.
 (I want this food. However, I do not crave it.)
 ```
 
-The [Metta Sutta](../../../texts/metta_sutta.md) brings the three words into one translation. Upright conduct uses `serathi`, virtue uses `taleri`, and greediness for sensory pleasure uses the event noun of `wurashi`. Conscientiousness stays compositional as careful attention to one's own `sharino`, so both the faculty and the act remain audible.
+The [Metta Sutta](../../../texts/metta_sutta.md) brings the three words into one translation. Upright conduct uses `serathi`, virtue uses `taleri`, and greediness for sensory pleasure uses the event noun of `whurashi`. Conscientiousness stays compositional as careful attention to one's own `sharino`, so both the faculty and the act remain audible.
 
 ## Doubt and confidence
 
@@ -284,7 +284,7 @@ A principled suspension of judgment stays compositional: `tha ... tho nohero ma 
 
 ## Tradeoffs and compromise
 
-`soneho` holds a valued gain and a valued loss inside one concept, and it earns its keep only when followed by enough explanation to show which outcomes matter and who carries each burden. `manawi` names agreement reached through concession, and the word blesses none of it as fair or freely chosen.
+`soneho` holds a valued gain and a valued loss inside one concept, and it earns its keep only when followed by enough explanation to show which outcomes matter and who carries each burden. `manawhi` names agreement reached through concession, and the word blesses none of it as fair or freely chosen.
 
 ```
 ha kanu soneho phelu.
@@ -293,7 +293,7 @@ PROX choose tradeoff hold.
 ```
 
 ```
-mia nua thia to manawi.
+mia nua thia to manawhi.
 1SG COM 2SG PST compromise.
 (I compromised with you.)
 ```
@@ -304,7 +304,7 @@ Some useful philosophical expressions remain clearer as combinations because the
 
 | Phi expression | Practical meaning | Why it remains compositional |
 |---|---|---|
-| `sherewa remotha` | reason for a claim | Keeps the justificatory relation explicit. |
+| `sherewha remotha` | reason for a claim | Keeps the justificatory relation explicit. |
 | `sone noa` | priority; value-position | Lets priorities be compared without treating any one ranking as universal. |
 | `remo noa` | standpoint or perspective; thought-position | Keeps a perspective tied to a situated act of thinking. |
 | `kithela themone` | valid argument | Uses the ordinary modifier-first relation. |

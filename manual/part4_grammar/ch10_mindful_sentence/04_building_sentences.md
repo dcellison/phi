@@ -36,7 +36,7 @@ The causer takes subject position, followed by the causee and the original objec
 
 Descriptors do the work of manner, so Phi needs no adverb class. A descriptor placed immediately before a verb describes how the action proceeds:
 
-**mia wiru to reshi kolame.** — I carried the basket quickly.
+**mia whiru to reshi kolame.** — I carried the basket quickly.
 
 Slot 1 particles remain before the descriptor, so noun and verb phrases share a visible shape:
 
@@ -57,9 +57,9 @@ When the edge matters, the particle **ku** opens the object:
 
 **phao lopia ku shelu theo.** — The parent's child reads the book.
 
-Everything from **ku** to the verb's own particles is the object, and everything before it is not. That one rule does more than split a row of nouns. It separates an object from the manner word it could be mistaken for: **shia welao thumela** is "they teach well" or "they teach goodness," and **shia ku welao thumela** is only the second. It gives a role to a phrase standing alone: **ku lopia to nila** is "it saw the child," where plain **lopia to nila** is the child seeing. And inside a relative clause, **whu ku mia nila miona** is the person who sees me, not the person I see.
+Everything from **ku** to the verb's own particles is the object, and everything before it is not. That one rule does more than split a row of nouns. It separates an object from the manner word it could be mistaken for: **shia whelao thumela** is "they teach well" or "they teach goodness," and **shia ku whelao thumela** is only the second. It gives a role to a phrase standing alone: **ku lopia to nila** is "it saw the child," where plain **lopia to nila** is the child seeing. And inside a relative clause, **whu ku mia nila miona** is the person who sees me, not the person I see.
 
-Wherever a subject is said, **ku** is a choice. A speaker reaches for it as a source particle is chosen, on judging that this edge is part of what needs saying. Three other tools do neighboring work and cost no particle. A possessor can move into a clause of its own: **whu phao phelu shelu**, the book the parent holds. A bare time phrase after a subject can take **mua** or **sui**, so that **ne lopia mua ta howai** cannot be heard as Lopia's evening. A main clause that follows a dependent one can begin with a pronoun or a name, which nothing before it can own.
+Wherever a subject is said, **ku** is a choice. A speaker reaches for it as a source particle is chosen, on judging that this edge is part of what needs saying. Three other tools do neighboring work and cost no particle. A possessor can move into a clause of its own: **whu phao phelu shelu**, the book the parent holds. A bare time phrase after a subject can take **mua** or **sui**, so that **ne lopia mua ta howhai** cannot be heard as Lopia's evening. A main clause that follows a dependent one can begin with a pronoun or a name, which nothing before it can own.
 
 ## One phrase alone
 
@@ -85,8 +85,8 @@ Some verbs have a subject and nothing else. **lureko to lepa** is "the fruit fel
 
 Most verbs take a subject and an object, and let the object go unsaid when it is understood: **mia shelu theo** (I read a book), **mia theo** (I read). These are transitive.
 
-A smaller group works either way round. **wolea to thape** is "the wood burned," and **mia wolea to thape** is "I burned the wood": the thing affected is the subject when it stands alone and the object when someone acts on it. With these verbs a lone phrase is the affected thing on either reading, so nothing needs marking.
+A smaller group works either way round. **wholea to thape** is "the wood burned," and **mia wholea to thape** is "I burned the wood": the thing affected is the subject when it stands alone and the object when someone acts on it. With these verbs a lone phrase is the affected thing on either reading, so nothing needs marking.
 
-**nai** and **kelu** stand apart. What comes before them is a complement, what the subject is or becomes, and never an object. Its edge can be just as hard to hear. **mia phao weru nai** is "my parent is a poet" to one listener and "I am the parent's poet" to the next, because **phao weru** is a perfectly good phrase. So **ku** opens a complement as it opens an object: **mia phao ku weru nai** says the first, and **mia ku phao weru nai** the second.
+**nai** and **kelu** stand apart. What comes before them is a complement, what the subject is or becomes, and never an object. Its edge can be just as hard to hear. **mia phao wheru nai** is "my parent is a poet" to one listener and "I am the parent's poet" to the next, because **phao wheru** is a perfectly good phrase. So **ku** opens a complement as it opens an object: **mia phao ku wheru nai** says the first, and **mia ku phao wheru nai** the second.
 
 Word order supplies the ordinary roles, particles mark a departure, and the final verb completes the relation. When those cues are still not enough, a second sentence is better than pretending the first one could never be misunderstood.

@@ -19,13 +19,13 @@ The problem emerges at the boundary. After the embedded clause's verb, we immedi
 Consider this attempted sentence without boundary marking:
 
 ```
-*mia shia to wepu shelomu
+*mia shia to whepu shelomu
 1SG 3SG PST go understand
 ```
 
 This could mean:
-- I understand their leaving (if "shia to wepu" is a noun phrase meaning "their departure")
-- I understand that they left (if "shia to wepu" is an embedded clause)
+- I understand their leaving (if "shia to whepu" is a noun phrase meaning "their departure")
+- I understand that they left (if "shia to whepu" is an embedded clause)
 - Something else entirely
 
 The structure is ambiguous because nothing marks where the embedded content ends.
@@ -35,14 +35,14 @@ The structure is ambiguous because nothing marks where the embedded content ends
 By adding a complementizer pair, Phi resolves the ambiguity completely:
 
 ```
-mia tha shia to wepu tho shelomu
+mia tha shia to whepu tho shelomu
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE understand
 (I understand that they left.)
 ```
 
 Now the structure is unambiguous:
 - `tha` announces: "an embedded statement is beginning"
-- `shia to wepu` is the content of that statement
+- `shia to whepu` is the content of that statement
 - `tho` replies: "the embedded statement has ended"
 - `shelomu` is clearly the main verb
 
@@ -135,7 +135,7 @@ Each `(` has exactly one `)`. They nest correctly. You can parse unambiguously.
 Phi's complementizers work identically:
 
 ```
-mia tha thia tha shia wepu tho phaelo tho shelomu
+mia tha thia tha shia whepu tho phaelo tho shelomu
     └─────────────────────────────┘
          └──────────────┘
 ```

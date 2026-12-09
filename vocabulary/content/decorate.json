@@ -1,9 +1,9 @@
 {
-  "word": "weshapi",
+  "word": "wheshapi",
   "gloss": "decorate",
-  "ipa": "/we̞.ˈʃä.pi/",
+  "ipa": "/ʍe̞.ˈʃä.pi/",
   "syllables": [
-    "we",
+    "whe",
     "sha",
     "pi"
   ],
@@ -13,12 +13,12 @@
     "ornament",
     "adorn"
   ],
-  "description": "Someone may 'weshapi' a doorway with carved leaves, or a table with flowers set there for an evening. The verb means to add visible ornament to a thing. 'noporu' (design) plans a form, while decorating changes its appearance.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then move forward and unround into middle-height 'e'. Raise the tongue blade towards the postalveolar region for unvoiced 'sh' and open into stressed central 'a'. Close the lips for unvoiced 'p' and release into high-front unrounded 'i'.",
+  "description": "Someone may 'wheshapi' a doorway with carved leaves, or a table with flowers set there for an evening. The verb means to add visible ornament to a thing. 'noporu' (design) plans a form, while decorating changes its appearance.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then move forward and unround into middle-height 'e'. Raise the tongue blade towards the postalveolar region for unvoiced 'sh' and open into stressed central 'a'. Close the lips for unvoiced 'p' and release into high-front unrounded 'i'.",
   "usage_notes": "The thing being decorated is the object. The event noun supplies decoration as an act; a particular ornament can be described by its material, shape, or image.",
   "examples": [
     {
-      "phi": "mia ha womu weshapi.",
+      "phi": "mia ha whomu wheshapi.",
       "translation": "I decorate this home."
     }
   ],

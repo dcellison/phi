@@ -33,15 +33,15 @@ Every flagged entry then received a manual semantic reading. Git history supplie
 | Class | Current examples | Assessment |
 |---|---|---|
 | Direct violence, war, and enmity | No current glosses for conflict, attack, fight, battle, war, weapon, kill, murder, enemy, defence, combat, hunt, slaughter, violence, aggression, conquest, victory, warrior, capture, or captivity | Correctly absent. The refusal now covers generic conflict and direct roots centred on violent acts, weapons, enemies, and war. |
-| Harm, condition, and consequence | `pukea` danger, `peloma` harmful, `pukeri` damage, `kaworu` injury, `kipona` pain, `lumeo` die | Keep. These words let a speaker warn, seek care, describe an event, and discuss responsibility without creating a verb for killing or attack. |
+| Harm, condition, and consequence | `pukea` danger, `peloma` harmful, `pukeri` damage, `kawhoru` injury, `kipona` pain, `lumeo` die | Keep. These words let a speaker warn, seek care, describe an event, and discuss responsibility without creating a verb for killing or attack. |
 | Harmful conduct and power | `kawhera` coerce, `whepelo` retaliate, `lerasu` cruel, `pilora` exploit, `sulema` exclude, `wheparu` discriminate | Keep. Their definitions expose actors, effects, power relations, and evidence. They make testimony and accountability possible instead of supplying attractive or euphemistic language for the conduct. |
 | Institutional claims | `karami` authority, `nasholu` rule, `nashaku` enforce, `norulo` jurisdiction, `phenori` ownership | Keep in their modules. Each word separates a claimed power from legitimacy, consent, justice, or care. They permit examination of institutions without granting those institutions moral standing. |
 | Technical control | `ketora` control | Keep. Its definition is confined to technical processes and explicitly excludes control over people. |
-| Ordinary tools and material acts | `kati` cut, `katiru` knife, `tisharu` puncture, `wapho` throw, `pesa` push, `natu` pull, `pukate` break, `thape` burn, `toka` hammer, `kirato` lock | Keep. Their ordinary centres are cooking, craft, movement, fire, repair, and household boundaries. A harmful use of a tool does not turn its ordinary tool name into weapon vocabulary. |
-| Negative judgement and difficult feeling | `peshu` lie, `tawimo` foolish, `nupira` shame | Keep with their present boundaries. `peshu` requires known falsehood and intent to mislead. `tawimo` belongs first to an act or choice and rejects use as a contemptuous class label. `nupira` names the person's felt experience rather than endorsing humiliation. |
-| Peace-promoting practice | `lesawi` consent, `rilano` refuse, `molawi` cooperate, `shorupo` protect, `shiroka` repair, `helolu` redress, `warosha` reconcile, `ruesha` compassionate | Keep and continue teaching prominently. Peace linguistics needs more than the absence of weapons. Phi already has a substantial constructive vocabulary for agency, care, and response after harm. |
+| Ordinary tools and material acts | `kati` cut, `katiru` knife, `tisharu` puncture, `whapho` throw, `pesa` push, `natu` pull, `pukate` break, `thape` burn, `toka` hammer, `kirato` lock | Keep. Their ordinary centres are cooking, craft, movement, fire, repair, and household boundaries. A harmful use of a tool does not turn its ordinary tool name into weapon vocabulary. |
+| Negative judgement and difficult feeling | `peshu` lie, `tawhimo` foolish, `nupira` shame | Keep with their present boundaries. `peshu` requires known falsehood and intent to mislead. `tawhimo` belongs first to an act or choice and rejects use as a contemptuous class label. `nupira` names the person's felt experience rather than endorsing humiliation. |
+| Peace-promoting practice | `lesawhi` consent, `rilano` refuse, `molawhi` cooperate, `shorupo` protect, `shiroka` repair, `helolu` redress, `wharosha` reconcile, `ruesha` compassionate | Keep and continue teaching prominently. Peace linguistics needs more than the absence of weapons. Phi already has a substantial constructive vocabulary for agency, care, and response after harm. |
 
-The distinction between harm-reporting words and violence-normalising words is not cosmetic. Without `kawhera`, polite coercion becomes harder to expose. Without `whepelo`, an institution can present reprisal as an unrelated inconvenience. Without `kaworu`, a person loses a direct way to report bodily injury. These words earn their place because they make power and effect more visible.
+The distinction between harm-reporting words and violence-normalising words is not cosmetic. Without `kawhera`, polite coercion becomes harder to expose. Without `whepelo`, an institution can present reprisal as an unrelated inconvenience. Without `kawhoru`, a person loses a direct way to report bodily injury. These words earn their place because they make power and effect more visible.
 
 The governance terms pass for the same reason. Before the follow-up migration, `nashaku` contained a peace-linguistics note calling it a "neutral enforcement word." The revised entry now identifies enforcement as action under claimed authority, requires the actor and method to remain visible, and uses `kawhera` when power or threat narrows practical choice.
 
@@ -52,7 +52,7 @@ The governance terms pass for the same reason. Before the follow-up migration, `
 | `patore` hit, `lerasu` cruel, `tisharu` puncture | Added together in commit `6ef76685` on 17 July 2026 and merged through PR #404 | `patore` is retired after the separate ruling below. The other two name ethical conduct and an ordinary physical process. |
 | `kawhera` coerce and `whepelo` retaliate | Added to Commons in commit `d479c6c1` on 10 July, promoted to base vocabulary in `194b2bcd` on 12 July, and migrated to the target prose contract in `b44aebae` on 16 July | Keep. Their move to base made consent and institutional reprisal easier to discuss across domains; it did not broaden either word into a generic violence verb. |
 | Commons power terms | `karami`, `nasholu`, `nashaku`, `norulo`, and `phenori` entered with the Commons module in `d479c6c1` | Keep in the module. Their definitions treat authority and ownership as claims that can be contested. |
-| `tiwa` tie and `kawepa` catch | Added in the owner-approved core verb batch `c413061f` on 4 July | Kept and tightened. `tiwa` now requires consent or coercion to be stated when a person is restrained; `kawepa` focuses on physical interception and support rather than social capture. |
+| `tiwha` tie and `kawhepa` catch | Added in the owner-approved core verb batch `c413061f` on 4 July | Kept and tightened. `tiwha` now requires consent or coercion to be stated when a person is restrained; `kawhepa` focuses on physical interception and support rather than social capture. |
 
 ## Resolved lexical ruling
 
@@ -70,17 +70,17 @@ stone floor strong touch.
 (The stone touches the floor forcefully.)
 ```
 
-If the contact drives something away, `pesa` (push) states that movement. If it worsens an object's condition, `pukeri` (damage) states the result; bodily injury is `kaworu`. When the stone fell before contact, `lepa` names that movement. Each choice tells the listener more than a general impact verb did.
+If the contact drives something away, `pesa` (push) states that movement. If it worsens an object's condition, `pukeri` (damage) states the result; bodily injury is `kawhoru`. When the stone fell before contact, `lepa` names that movement. Each choice tells the listener more than a general impact verb did.
 
 Applause also composes without that root:
 
 ```
-miona wi manuwe roe telui wiso palo.
+miona ri manuwhe roe telui riso palo.
 person two hand INS rhythm RECP touch.
 (A person's two hands touch each other in rhythm.)
 ```
 
-The surrounding clause can then use `woraka` (appreciate), `pharuki` (celebrate), or `nomela` (encourage). This leaves room for a gathering that offers the same response through another gesture.
+The surrounding clause can then use `whoraka` (appreciate), `pharuki` (celebrate), or `nomela` (encourage). This leaves room for a gathering that offers the same response through another gesture.
 
 ### 3. Decision
 
@@ -92,11 +92,11 @@ The canonical entry is removed and `patore` is added to the short retired-form l
 
 ## Resolved prose rulings
 
-### `tiwa` (tie) and `kawepa` (catch)
+### `tiwha` (tie) and `kawhepa` (catch)
 
-These older verbs have legitimate daily uses, but their former prose reached close to captivity. `tiwa` listed a person among the things that may be tied. `kawepa` said that catching brought a moving person or thing under immediate control. Neither root means capture or imprisonment, and `tiwa` has been used deliberately in the Ring Verse refusal to make imposed physical fastening uncomfortable rather than relational.
+These older verbs have legitimate daily uses, but their former prose reached close to captivity. `tiwha` listed a person among the things that may be tied. `kawhepa` said that catching brought a moving person or thing under immediate control. Neither root means capture or imprisonment, and `tiwha` has been used deliberately in the Ring Verse refusal to make imposed physical fastening uncomfortable rather than relational.
 
-Both words remain. Cordwork stays at the centre of `tiwa`, with consent or coercion part of the account when a person is physically restrained. `kawepa` describes meeting a moving body or object to stop or support its motion; custody and confinement require separate claims.
+Both words remain. Cordwork stays at the centre of `tiwha`, with consent or coercion part of the account when a person is physically restrained. `kawhepa` describes meeting a moving body or object to stop or support its motion; custody and confinement require separate claims.
 
 ### `thema` (guardian)
 
@@ -126,7 +126,7 @@ This audit records the candidate as declined. Modules are not a side door for vi
 
 The machine-checked register now closes `CV-HIT-02` with the compositional result and records the former root as declined under `CV-HIT-01`. The ritual-and-play batch is closed as well: its applause expression no longer depends on a general impact verb.
 
-The neighbouring `CV-AIM-01` was reworded during the audit to ask only about physical alignment in craft or measurement, without its earlier general target noun, and the register has since settled it compositionally: `wea` (toward) names the selected reference and `rato` (turn) changes the object's facing. Direction, orientation, intention, and purpose continue to carry the abstract work.
+The neighbouring `CV-AIM-01` was reworded during the audit to ask only about physical alignment in craft or measurement, without its earlier general target noun, and the register has since settled it compositionally: `tiu` (toward) names the selected reference and `rato` (turn) changes the object's facing. Direction, orientation, intention, and purpose continue to carry the abstract work.
 
 ## Admission test for future vocabulary
 
@@ -138,7 +138,7 @@ The neighbouring `CV-AIM-01` was reworded during the audit to ask only about phy
 
 ## Follow-up completed
 
-1. `tiwa`, `kawepa`, `thema`, and `nashaku` now state their physical or institutional scope directly. Their entries also make agency, consent, and coercion visible.
+1. `tiwha`, `kawhepa`, `thema`, and `nashaku` now state their physical or institutional scope directly. Their entries also make agency, consent, and coercion visible.
 2. The thirteen combat-metaphor entries now describe logical relations and physical properties without importing victory or martial scenery. Their accounts of weather, care, and truth are direct as well.
 3. The seven hierarchy entries now define learning, craft association, record-keeping, and stewardship without master or servant framing.
 

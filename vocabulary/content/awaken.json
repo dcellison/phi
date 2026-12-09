@@ -1,11 +1,11 @@
 {
-  "word": "nowae",
+  "word": "nowhane",
   "gloss": "awaken",
-  "ipa": "/n̪o̞.ˈwä.e̞/",
+  "ipa": "/n̪o̞.ˈʍä.n̪e̞/",
   "syllables": [
     "no",
-    "wa",
-    "e"
+    "wha",
+    "ne"
   ],
   "pos": "verb",
   "valency": "intransitive",
@@ -13,18 +13,18 @@
     "wake",
     "wake up"
   ],
-  "description": "When sleep ends and waking awareness returns, a person or animal 'nowae'. The verb covers the transition itself, whether it happens naturally or because the kettle has expressed a firm opinion. It does not by itself mean insight or getting out of bed.",
-  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for dental 'n', keep the airflow through the nose, and round the lips for middle-height back 'o'. Move through voiced 'w' into stressed central 'a'. Give final middle-height front 'e' its own syllable rather than gliding from 'a'.",
-  "sound_symbolism": "'nowae' shares its opening nasal and separate final 'e' with 'nulae' (sleep), giving the pair an audible kinship. Between them, rounded 'o' opens through 'w' into stressed 'a', so the mouth widens as the word moves towards waking.",
-  "usage_notes": "Causative 'ka nowae' means to wake someone. A source text may use ordinary waking as a metaphor for insight, but the metaphor does not create a second lexical sense for 'nowae'.",
+  "description": "When sleep ends and waking awareness returns, a person or animal 'nowhane'. The verb covers the transition itself, whether it happens naturally or because the kettle has expressed a firm opinion. It does not by itself mean insight or getting out of bed.",
+  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for dental 'n', keep the airflow through the nose, and round the lips for middle-height back 'o'. Keep them rounded for unvoiced 'wh' and open into stressed central 'a'. Return the tongue tip to the teeth for a second 'n' and finish on middle-height front 'e'.",
+  "sound_symbolism": "'nowhane' shares its opening nasal and final 'e' with 'nulae' (sleep), giving the pair an audible kinship. Between them, rounded 'o' passes through breath into stressed 'a', so the mouth widens as the word moves towards waking.",
+  "usage_notes": "Causative 'ka nowhane' means to wake someone. A source text may use ordinary waking as a metaphor for insight, but the metaphor does not create a second lexical sense for 'nowhane'.",
   "examples": [
     {
-      "phi": "mia nowae.",
+      "phi": "mia nowhane.",
       "translation": "I awaken."
     }
   ],
   "pillars": {
-    "secular-buddhist-philosophy": "The Heart Sutra rendering uses ordinary waking as a source-guided metaphor for awakening to emptiness. The metaphor depends on context; 'nowae' itself remains the everyday transition out of sleep."
+    "secular-buddhist-philosophy": "The Heart Sutra rendering uses ordinary waking as a source-guided metaphor for awakening to emptiness. The metaphor depends on context; 'nowhane' itself remains the everyday transition out of sleep."
   },
   "semantic_domains": {
     "cognition": "return of waking awareness after sleep",

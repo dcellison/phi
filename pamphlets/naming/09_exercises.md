@@ -6,10 +6,10 @@ Answers follow at the end. Where an exercise asks for judgment, the key gives th
 
 Translate each sentence; where a cast-word appears, say whether it is vocabulary or a person, and what decided it.
 
-1. `keruko lopha mua womu nai.`
-2. `ne moli wei mia loami to loa.`
+1. `keruko lopha mua whomu nai.`
+2. `ne moli seu mia loami to loa.`
 3. `mia moli haolu.`
-4. `ne keruko kau silawo to thalo.`
+4. `ne keruko kau silawho to thalo.`
 5. `thinoe mua muila nulae.`
 
 ## Part B: Build the address
@@ -40,17 +40,17 @@ Each item is damaged. Fix it, or declare it sound.
 17. `kona sa ne sulae.`
 18. The gloss line `NAME seed smile.` under `ne thinoe seniku.`
 19. Narration: *Sulae arrives with Siora.*
-20. In a letter to a stranger: `siora kau silawo so shua.`
+20. In a letter to a stranger: `siora kau silawho so shua.`
 
 ## Part E: Read the register
 
 For each corpus line, say why `ne` is present or absent.
 
 21. `ne sulae ha ma nai.`
-22. `wa siora sulopa sola milura nuola.`
+22. `re siora sulopa sola milura nuola.`
 23. `ne siora pao.`
 24. `mia phe ne sulae kua nai pho ma sano.`
-25. `ne thinoe sha no wei muila thinoe loa. … sho to haolu.`: account for both the announced `thinoe` and the bare one.
+25. `ne thinoe sha no seu muila thinoe loa. … sho to haolu.`: account for both the announced `thinoe` and the bare one.
 
 ## Part F: Build a Phi-form name
 
@@ -60,8 +60,8 @@ Then classify these candidates for direct use after `ne`:
 
 26. `samira`
 27. `sa`
-28. `saweriko`
-29. `sawerikona`
+28. `sawheriko`
+29. `sawherikona`
 30. `mamama`
 31. `amina`
 
@@ -99,7 +99,7 @@ Then classify these candidates for direct use after `ne`:
 17. `kona ne sa sulae.` Announce the name's coming, then the relationship, then the name.
 18. `NAME thinoe smile.` Carried, not translated.
 19. *sulae arrives with siora.* The names are Phi's; English is only hosting.
-20. `ne siora kau silawo so shua.` Outside the family circle, the announcement is what makes the sentence portable; bare `siora` hands a stranger *joy* and a puzzle.
+20. `ne siora kau silawho so shua.` Outside the family circle, the announcement is what makes the sentence portable; bare `siora` hands a stranger *joy* and a puzzle.
 
 **Part E.**
 
@@ -113,7 +113,7 @@ Then classify these candidates for direct use after `ne`:
 
 26. Valid: `sa.mi.ra`, three distinct open syllables.
 27. Invalid as a productive onym: one syllable, and `sa` is a reserved honorific.
-28. Valid: `sa.we.ri.ko`, four distinct open syllables. The lexical ceiling does not apply to a productive name.
-29. Invalid as a productive onym: `sa.we.ri.ko.na` has five syllables.
+28. Valid: `sa.me.ri.ko`, four distinct open syllables. The lexical ceiling does not apply to a productive name.
+29. Invalid as a productive onym: `sa.me.ri.ko.na` has five syllables.
 30. Invalid as a productive onym: it duplicates `ma`.
 31. Invalid as a Phi-form onym because it begins with a vowel. The source form may remain outside Phi, or its bearer may accept an adaptation such as `ne hamina`.

@@ -1,28 +1,28 @@
 {
-  "word": "towe",
+  "word": "towhe",
   "gloss": "well",
-  "ipa": "/ˈt̪o̞.we̞/",
+  "ipa": "/ˈt̪o̞.ʍe̞/",
   "syllables": [
     "to",
-    "we"
+    "whe"
   ],
   "pos": "adjective",
   "search_terms": [
     "in good condition",
     "wellness"
   ],
-  "description": "Someone who answers 'towe' reports an overall good state in the frame that matters. The same adjective can describe a community's welfare or compare how people and groups fare without reducing the judgement to one symptom. Underlying health is 'sunai', and 'wolumi' (healthy) describes a person or system in that condition. A person may have an ongoing condition and still answer 'towe' when they are well today.",
-  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for unvoiced dental 't' and release into stressed true-mid back rounded 'o'. Round the lips and raise the back of the tongue for voiced 'w', then move forward and unround into true-mid front 'e'.",
-  "sound_symbolism": "The dental stop gives 'towe' a firm beginning, then rounded 'o' opens forward through 'we'. The compact move from contact into open voice feels settled without going flat.",
-  "usage_notes": "'towe' usually predicates with 'nai'. The quality-noun rule also permits 'towe' with 'phaelo' (feel), as in 'mia towe phaelo' (I feel well).",
+  "description": "Someone who answers 'towhe' reports an overall good state in the frame that matters. The same adjective can describe a community's welfare or compare how people and groups fare without reducing the judgement to one symptom. Underlying health is 'sunai', and 'wholumi' (healthy) describes a person or system in that condition. A person may have an ongoing condition and still answer 'towhe' when they are well today.",
+  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for unvoiced dental 't' and release into stressed true-mid back rounded 'o'. Round the lips and raise the back of the tongue for unvoiced 'wh', then move forward and unround into true-mid front 'e'.",
+  "sound_symbolism": "The dental stop gives 'towhe' a firm beginning, then rounded 'o' opens forward through 'whe'. The compact move from contact into open voice feels settled without going flat.",
+  "usage_notes": "'towhe' usually predicates with 'nai'. The quality-noun rule also permits 'towhe' with 'phaelo' (feel), as in 'mia towhe phaelo' (I feel well).",
   "examples": [
     {
-      "phi": "mia towe nai.",
+      "phi": "mia towhe nai.",
       "translation": "I am well."
     }
   ],
   "pillars": {
-    "secular-buddhist-philosophy": "'su theula towe nai' wishes that all be well. 'towe' states the condition being wished for without claiming to know one form of wellness for every person."
+    "secular-buddhist-philosophy": "'su theula towhe nai' wishes that all be well. 'towhe' states the condition being wished for without claiming to know one form of wellness for every person."
   },
   "semantic_domains": {
     "community": "the overall welfare of a person or group",

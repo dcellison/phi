@@ -1,23 +1,23 @@
 {
-  "word": "nuwera",
+  "word": "nuwhera",
   "gloss": "bed",
-  "ipa": "/n̪u.ˈwe̞.rä/",
+  "ipa": "/n̪u.ˈʍe̞.rä/",
   "syllables": [
     "nu",
-    "we",
+    "whe",
     "ra"
   ],
   "pos": "noun",
   "search_terms": [
     "sleeping place"
   ],
-  "description": "Sleeping or lying down happens on 'nuwera', a prepared surface or piece of furniture. Beds may be raised, built into a dwelling, or laid directly on another surface. 'meipa' (seat) supports sitting; a bed supports extended rest.",
-  "articulatory_notes": "Rest the tongue tip at the upper teeth for voiced dental nasal 'n', then round the lips for high-back 'u'. Carry voiced 'w' into stressed mid-front 'e', tap 'r' at the alveolar ridge, and release into open 'a'.",
+  "description": "Sleeping or lying down happens on 'nuwhera', a prepared surface or piece of furniture. Beds may be raised, built into a dwelling, or laid directly on another surface. 'meipa' (seat) supports sitting; a bed supports extended rest.",
+  "articulatory_notes": "Rest the tongue tip at the upper teeth for voiced dental nasal 'n', then round the lips for high-back 'u'. Carry unvoiced 'wh' into stressed mid-front 'e', tap 'r' at the alveolar ridge, and release into open 'a'.",
   "sound_symbolism": "The opening 'nu' is also heard in 'nulae' (sleep). That audible kinship offers a Phi-specific mnemonic for the place where sleep commonly happens.",
-  "usage_notes": "A possessor comes directly before the bed: 'lopia nuwera' is the child's bed. The word refers to the sleeping surface, not the room around it.",
+  "usage_notes": "A possessor comes directly before the bed: 'lopia nuwhera' is the child's bed. The word refers to the sleeping surface, not the room around it.",
   "examples": [
     {
-      "phi": "misheko mua nuwera nulae.",
+      "phi": "misheko mua nuwhera nulae.",
       "translation": "The cat sleeps in a bed."
     }
   ],

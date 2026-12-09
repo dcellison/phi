@@ -46,4 +46,4 @@ Notice the first example lightening itself: the second clause drops its establis
 2. The sun is warm, but the wind is cold.
 3. Say the same two facts about the tree with no contrast claimed at all.
 
-Answers: 1 `mia shelomu thona thia ma shelomu.` 2 `sileta sulae nai thona howeli pelui nai.` 3 `shiro mioru nela thiku nai.`, or two plain sentences; the facts are identical, and only the speaker's framing has stepped aside. That the choice exists is the lesson: contrast is something you add, and Phi makes the adding visible.
+Answers: 1 `mia shelomu thona thia ma shelomu.` 2 `sileta sulae nai thona howheli pelui nai.` 3 `shiro mioru nela thiku nai.`, or two plain sentences; the facts are identical, and only the speaker's framing has stepped aside. That the choice exists is the lesson: contrast is something you add, and Phi makes the adding visible.

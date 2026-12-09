@@ -65,12 +65,12 @@ shia neo miso nila.
 ```
 
 ```
-shia miso womu to nila.
+shia miso whomu to nila.
 3SG REFL home PST see.
 (They saw their own home.)
 ```
 
-The second one answers a question the pronouns alone cannot. `shia womu to nila` leaves the owner to context, which is usually enough. When another person's home is also in the story, `miso` says the home is the seer's own.
+The second one answers a question the pronouns alone cannot. `shia whomu to nila` leaves the owner to context, which is usually enough. When another person's home is also in the story, `miso` says the home is the seer's own.
 
 ### Practice: turn it home
 

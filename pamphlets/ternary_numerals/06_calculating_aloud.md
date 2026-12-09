@@ -1,6 +1,6 @@
 # Part 6: Calculating aloud
 
-Phi narrates integer arithmetic in sentences with five verbs: `sholei` (gather), `leiro` (release), `welura` (spread), `phanoi` (portion), and `kelai` (result or equality). They are household verbs: nothing in Phi is added or subtracted; quantities are gathered, released, spread, and portioned, the way eggs and bowls actually move through a kitchen. Every operation has two clauses: the operation, then its result.
+Phi narrates integer arithmetic in sentences with five verbs: `sholei` (gather), `leiro` (release), `whelura` (spread), `phanoi` (portion), and `kelai` (result or equality). They are household verbs: nothing in Phi is added or subtracted; quantities are gathered, released, spread, and portioned, the way eggs and bowls actually move through a kitchen. Every operation has two clauses: the operation, then its result.
 
 ### The operand boundary
 
@@ -8,20 +8,20 @@ The coordinating conjunction `nela` is mandatory between the two operands:
 
 `[operand 1] nela [operand 2] [operation]. [result] kelai.`
 
-This is a grammatical boundary, not an optional pause. Without it, adjacent operands can have the same form as one compound numeral: `ta shao wi` is five, so only `ta shao nela wi` unambiguously presents three and two as separate operands. `nela` never occurs inside a numeral. Part 1's hear-it-whole drill pays its rent here: precisely because `ta shao wi` arrives as one shape, the boundary between shapes must be spoken.
+This is a grammatical boundary, not an optional pause. Without it, adjacent operands can have the same form as one compound numeral: `ta shao ri` is five, so only `ta shao nela ri` unambiguously presents three and two as separate operands. `nela` never occurs inside a numeral. Part 1's hear-it-whole drill pays its rent here: precisely because `ta shao ri` arrives as one shape, the boundary between shapes must be spoken.
 
 ### The four operations, spoken
 
 ```text
-wi nela ta shao sholei. ta shao wi kelai.
+ri nela ta shao sholei. ta shao ri kelai.
 two COORD one three-group gather. one three-group two equals.
 (Two plus three results in five. — 2 + 3 = 5)
 
-ta phoi nela ta shao leiro. wi shao kelai.
+ta phoi nela ta shao leiro. ri shao kelai.
 one nine-group COORD one three-group release. two three-group equals.
 (Nine minus three results in six. — 9 − 3 = 6)
 
-ta shao nela wi welura. wi shao kelai.
+ta shao nela ri whelura. ri shao kelai.
 one three-group COORD two spread. two three-group equals.
 (Three multiplied by two results in six. — 3 × 2 = 6)
 
@@ -30,14 +30,14 @@ one nine-group COORD one three-group portion. one three-group equals.
 (Nine divided by three results in three. — 9 ÷ 3 = 3)
 ```
 
-A plain equality uses the same boundary: `ta shao ta nela ta shao ta kelai.` means "Four equals four." A result question replaces the result with `hina`: `ta shao nela wi sholei. hina kelai.` means "Three plus two; what results?"
+A plain equality uses the same boundary: `ta shao ta nela ta shao ta kelai.` means "Four equals four." A result question replaces the result with `hina`: `ta shao nela ri sholei. hina kelai.` means "Three plus two; what results?"
 
 ### Addition and subtraction: commensurable quantities
 
 Addition and subtraction operate on the same kind of quantity. Classifiers remain optional, but when nouns or classifiers appear, both operands and the result must keep a compatible referent:
 
 ```text
-wi lipha powea nela ta shao lipha powea sholei. ta shao wi lipha powea kelai.
+ri lipha powhea nela ta shao lipha powhea sholei. ta shao ri lipha powhea kelai.
 two LIFE.CLF egg COORD one three-group LIFE.CLF egg gather. one three-group two LIFE.CLF egg equals.
 (Two eggs plus three eggs results in five eggs.)
 ```
@@ -49,7 +49,7 @@ Long? Yes, deliberately: counting eggs into the bowl aloud is exactly this long 
 In multiplication, the first operand may name what is counted and the second is a bare factor. The product inherits the first operand's referent:
 
 ```text
-ta shao themo norola nela wi welura. wi shao themo norola kelai.
+ta shao themo norola nela ri whelura. ri shao themo norola kelai.
 one three-group THING.CLF bowl COORD two spread. two three-group THING.CLF bowl equals.
 (Three bowls multiplied by two results in six bowls.)
 ```
@@ -61,12 +61,12 @@ Requiring the same classifier on both operands would be wrong here: the factor t
 Division is the household's daily arithmetic: portioning among. The first operand names the total being portioned and the second may name recipients or groups. The quotient inherits the total's kind, not the second operand's:
 
 ```text
-ta phoi wi lipha powea nela ta shao himo miona phanoi. ta shao lipha powea kelai. wi lipha powea therilu.
+ta phoi ri lipha powhea nela ta shao himo miona phanoi. ta shao lipha powhea kelai. ri lipha powhea therilu.
 one nine-group two LIFE.CLF egg COORD one three-group HUM.CLF person portion. one three-group LIFE.CLF egg equals. two LIFE.CLF egg rest.
 (Eleven eggs divided among three people results in three eggs for each, with two eggs remaining.)
 ```
 
-The remainder is a separate fact with a future: in this kitchen, `wi lipha powea therilu.` is tomorrow's breakfast. Whether the distribution is also sufficient, fair, or agreed to are separate sentences; equal portions state none of them.
+The remainder is a separate fact with a future: in this kitchen, `ri lipha powhea therilu.` is tomorrow's breakfast. Whether the distribution is also sufficient, fair, or agreed to are separate sentences; equal portions state none of them.
 
 ### Comparing magnitudes
 
@@ -77,7 +77,7 @@ ta phoi nela ta shao sharoi.
 one nine-group COORD one three-group exceed.
 (Nine exceeds three.)
 
-wa ta shao nela wi shao sharoi.
+re ta shao nela ri shao sharoi.
 Q one three-group COORD two three-group exceed.
 (Does three exceed six?)
 ```

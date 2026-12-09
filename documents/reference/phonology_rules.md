@@ -7,12 +7,12 @@ These word-form rules govern every Phi lexical token and productive name-form. C
 ## 1. Core Phonetic Inventories
 
 ### 1.1. `C` (Single Consonants)
-A closed set of **10** single characters.
+A closed set of **9** single characters.
 
-- `h, k, l, m, n, p, r, s, t, w`
+- `h, k, l, m, n, p, r, s, t`
 
 ### 1.2. `F` (Fricative Digraphs)
-A closed set of **4** two-character units that are phonologically distinct from `C`. These function as single consonantal onsets.
+A closed set of **4** two-character units that are phonologically distinct from `C`. These function as single consonantal onsets. The letter `w` occurs only in the digraph `wh`.
 
 - `ph, th, sh, wh`
 
@@ -89,9 +89,9 @@ A lexicon word cannot contain the same syllable twice. Source material outside P
 
 The function-word shape charter is a canon ruling; this list summarizes its four tiers.
 
-- **Single Syllable Forms:** Two families share the shortest shape and never overlap. Plain `CV` is reserved for particles and base numerals (mu, ta, wi); particles never take a fricative digraph, so that a single plain syllable is always a slot word. `FV`, a fricative digraph plus its vowel, is the bracketing shape: the seven complementizers (tha, tho, phe, pho, sha, sho, whu) and nothing else.
-- **Hiatus Disyllables (`(C)V.V`):** The relator shape: prepositions (mua, thue, wei), the core pronouns (mia, thia, shia, hia), the clause relators (lao, pheo, phoe, shai, whau), and the scale units (shao, phoi, lau, rei).
-- **Plain Disyllables (`CV.CV`):** The frame shape: the vocative kona, the four classifiers, the frame conjunctions, and the `-so` pronoun pair (miso, wiso).
+- **Single Syllable Forms:** Two families share the shortest shape and never overlap. Plain `CV` is reserved for particles and base numerals (mu, ta, ri); particles never take a fricative digraph, so that a single plain syllable is always a slot word. `FV`, a fricative digraph plus its vowel, is the bracketing shape: the seven complementizers (tha, tho, phe, pho, sha, sho, whu) and nothing else.
+- **Hiatus Disyllables (`(C)V.V`):** The relator shape: prepositions (mua, thue, seu), the core pronouns (mia, thia, shia, hia), the clause relators (lao, pheo, phoe, shai, whau), and the scale units (shao, phoi, lau, rei).
+- **Plain Disyllables (`CV.CV`):** The frame shape: the vocative kona, the four classifiers, the frame conjunctions, and the `-so` pronoun pair (miso, riso).
 - **Multi-Syllable Forms:** Used for content words (nouns, verbs, descriptors); quantifiers, discourse markers, and interrogatives are content-shaped.
 
 ## 5. IPA Notation Standards
@@ -100,7 +100,7 @@ The function-word shape charter is a canon ruling; this list summarizes its four
 
 **Consonants:**
 - `h` = /h/, `k` = /k/, `l` = /l/, `m` = /m/, `n` = /n̪/ (dental)
-- `p` = /p/, `r` = /r/, `s` = /s/, `t` = /t̪/ (dental), `w` = /w/
+- `p` = /p/, `r` = /r/, `s` = /s/, `t` = /t̪/ (dental)
 
 **Fricative Digraphs:**
 - `ph` = /ɸ/, `th` = /θ/, `sh` = /ʃ/, `wh` = /ʍ/

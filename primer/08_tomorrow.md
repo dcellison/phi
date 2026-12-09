@@ -8,7 +8,7 @@
 
 > **melu so shua.**
 > **lo mia muila so muholi.**
-> **lo mia wei muila thinoe so loa.**
+> **lo mia seu muila thinoe so loa.**
 > **pheralu so lepa.**
 > **sileta kerui so loa.**
 > **lo peloru so sheloa.**
@@ -21,18 +21,18 @@
 | thinoe | thi · no · e | seed |
 | sheloa | she · lo · a | bloom |
 
-*A friend will come; we will dig the earth; we will give seeds to the earth. That is how Phi plants: giving,* wei muila, *to the earth as to a friend. Rain will fall, the sun will give light, and the flowers will bloom. Six sentences, and a whole garden stands in the future.*
+*A friend will come; we will dig the earth; we will give seeds to the earth. That is how Phi plants: giving,* seu muila, *to the earth as to a friend. Rain will fall, the sun will give light, and the flowers will bloom. Six sentences, and a whole garden stands in the future.*
 
 ## II
 
 *Morning. The future starts arriving:*
 
 > **sileta rihe. melu shua.**
-> melu: **kia. wa lo mia muila so muholi.**
+> melu: **kia. re lo mia muila so muholi.**
 > phao: **lia. whelani.**
 > **phao muila muholi. melu muila muholi.**
 > **lopia thinoe kolame.**
-> **lopia wei muila thinoe loa.**
+> **lopia seu muila thinoe loa.**
 
 *Notice the friend's question still carries* so *: at the door, the digging is still ahead, and four sentences later it is simply happening, unmarked, now. Tomorrow keeps turning into today; the particles keep up.*
 
@@ -47,7 +47,7 @@
 
 ## IV
 
-> lopia: **wa lo peloru so sheloa.**
+> lopia: **re lo peloru so sheloa.**
 > wheo: **lia. lo peloru so sheloa.**
 > **shero shua.**
 > **lo mia nulae.**

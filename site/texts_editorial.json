@@ -31,7 +31,7 @@
     },
     "texts/solarpunk_manifesto.md": {
       "form": "translation",
-      "phi_title": "sileta kenua wireo moenu lo sherewa",
+      "phi_title": "sileta kenua whireo moenu lo sherewha",
       "motif": "sun_sprout",
       "sections": [
         {
@@ -68,7 +68,7 @@
     },
     "texts/care_and_coercion.md": {
       "form": "original",
-      "phi_title": "theama weno kawhera kelu",
+      "phi_title": "theama wheno kawhera kelu",
       "motif": "window_water",
       "sections": [
         {
@@ -105,7 +105,7 @@
           "turns": 18
         },
         "S": {
-          "name": "sanuwe",
+          "name": "sanuwhe",
           "turns": 16
         }
       },
@@ -118,7 +118,7 @@
     },
     "texts/north_wind_and_sun.md": {
       "form": "translation",
-      "phi_title": "nitho howeli nela sileta",
+      "phi_title": "nitho howheli nela sileta",
       "motif": "wind_sun",
       "sections": [
         {
@@ -466,7 +466,7 @@
     },
     "texts/velveteen_rabbit.md": {
       "form": "translation",
-      "phi_title": "wuloe wetha tupiwa",
+      "phi_title": "whuloe whetha tupiwha",
       "motif": "rabbit_heart",
       "sections": [
         {
@@ -482,7 +482,7 @@
           "kind": "translation"
         },
         {
-          "title": "shewo — What is Real",
+          "title": "shewho — What is Real",
           "kind": "translation"
         },
         {
@@ -490,19 +490,19 @@
           "kind": "translation"
         },
         {
-          "title": "tholu woru — The keeper of the nursery",
+          "title": "tholu whoru — The keeper of the nursery",
           "kind": "translation"
         },
         {
-          "title": "lopia nuwera — In the child's bed",
+          "title": "lopia nuwhera — In the child's bed",
           "kind": "translation"
         },
         {
-          "title": "wirae — Spring",
+          "title": "whireme — Spring",
           "kind": "translation"
         },
         {
-          "title": "shewo haolu — The declaration",
+          "title": "shewho haolu — The declaration",
           "kind": "translation"
         },
         {
@@ -510,7 +510,7 @@
           "kind": "translation"
         },
         {
-          "title": "waeshi tupiwa — The wild rabbits",
+          "title": "whaeshi tupiwha — The wild rabbits",
           "kind": "translation"
         },
         {
@@ -603,7 +603,7 @@
     },
     "texts/the_report_at_dusk.md": {
       "form": "essay",
-      "phi_title": "shane weno phoa kirema heno",
+      "phi_title": "shane wheno phoa kirema heno",
       "motif": "window_water",
       "sections": [
         {
@@ -683,7 +683,7 @@
     },
     "texts/a_second_way_for_water.md": {
       "form": "story",
-      "phi_title": "phialu nu wi shoeka",
+      "phi_title": "phialu nu ri shoeka",
       "motif": "water_sprout",
       "sections": [
         {

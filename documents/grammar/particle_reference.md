@@ -21,12 +21,12 @@ POL 1SG FUT PFV POT understand.
 
 These particles appear at the **very beginning** of a sentence and announce the communicative intent of the entire utterance. They frame how the listener should receive what follows.
 
-### `wa` - Question Marker (Q)
+### `re` - Question Marker (Q)
 **Function**: Announces that the sentence is a yes/no question
 **Position**: Sentence-initial only
 **Example**:
 ```
-wa thia lumani lothea.
+re thia lumani lothea.
 Q 2SG family love.
 (Do you love your family?)
 ```
@@ -46,18 +46,18 @@ IMP family help.
 **Position**: Sentence-initial only
 **Example**:
 ```
-lu thia naphe. mia towe phaelo.
+lu thia naphe. mia towhe phaelo.
 COND 2SG help. 1SG well feel.
 (If you help, I will feel well.)
 ```
-**Note**: with `ro` on the consequence the pair states a habit, English whenever (`lu pheralu lepa. lo mia mua womu ro manolu.`), and a negated condition is unless. One past occasion is not a condition; English when takes `pheo` or `whau` there (canon: *"When" is sorted, not coined*).
+**Note**: with `ro` on the consequence the pair states a habit, English whenever (`lu pheralu lepa. lo mia mua whomu ro manolu.`), and a negated condition is unless. One past occasion is not a condition; English when takes `pheo` or `whau` there (canon: *"When" is sorted, not coined*).
 
 ### `lu he` - Irrealis Conditional (COND.IRR)
 **Function**: Announces an unreal, hypothetical, or counterfactual conditional ("if only", "if it were that")
 **Position**: Sentence-initial only (two particles)
 **Example**:
 ```
-lu he mia to naphe. shia to ma wepu.
+lu he mia to naphe. shia to ma whepu.
 COND IRR 1SG PST help. 3SG PST NEG go.
 (If I had helped [but I didn't], they would not have left.)
 ```
@@ -67,7 +67,7 @@ COND IRR 1SG PST help. 3SG PST NEG go.
 **Position**: Sentence-initial only
 **Example**:
 ```
-su sila towe nai.
+su sila towhe nai.
 OPT community well be.
 (May the community be well / I hope the community is well.)
 ```
@@ -81,7 +81,7 @@ pi no lumani naphe.
 POL IMP family help.
 (Please help the family.)
 
-pi wa thia po naphe.
+pi re thia po naphe.
 POL Q 2SG POT help.
 (Could you please help?)
 ```
@@ -155,7 +155,7 @@ mia te shelomu.
 1SG CESS understand.
 (I stop understanding / I cease to understand.)
 ```
-**Note**: unmarked `te` is the stopping itself. A state that has ended, English no longer, has its stop in the past and takes `to te`: `lopia mua ha womu to te menui.` (canon: *The small words compose*).
+**Note**: unmarked `te` is the stopping itself. A state that has ended, English no longer, has its stop in the past and takes `to te`: `lopia mua ha whomu to te menui.` (canon: *The small words compose*).
 
 #### `ro` - Habitual Aspect (HAB)
 **Function**: Announces that the action recurs regularly or characteristically
@@ -188,7 +188,7 @@ Causative: mia lopia ka nulae.    (I make the child sleep.)
 Base:      thia nophi shelomu.      (You understand the story.)
 Causative: mia thia nophi ka shelomu. (I make you understand the story.)
 ```
-**Edges**: with three bare phrases before the verb, `ku` opens only the last. Where the causer and the one made to act are hard to tell apart, the caused event is said as a clause under `pilewa`: `phao tha lopia melu ku shelu theo tho pilewa.` (The parent has the child's friend read the book.) With a verb that takes no object, the one made to act takes `ku`: `wheo ku melu lopia ka nulae.` (The elder puts the friend's child to sleep.)
+**Edges**: with three bare phrases before the verb, `ku` opens only the last. Where the causer and the one made to act are hard to tell apart, the caused event is said as a clause under `pilewha`: `phao tha lopia melu ku shelu theo tho pilewha.` (The parent has the child's friend read the book.) With a verb that takes no object, the one made to act takes `ku`: `wheo ku melu lopia ka nulae.` (The elder puts the friend's child to sleep.)
 **Combinations**: the voice pair is fixed `se ka` (`lopia se ka nulae.` — The child is made to sleep.); with modals, voice precedes modality (`ka na` must make, `ka po` can make); `ka ma` denies the causation itself.
 
 ### Evidentiality Particles
@@ -209,7 +209,7 @@ mia hi nila.
 **Function**: Announces that the speaker inferred the information from evidence
 **Example**:
 ```
-shia to ke wepu.
+shia to ke whepu.
 3SG PST INFER go.
 (They left [I infer from evidence].)
 ```
@@ -274,7 +274,7 @@ mia so ki po ma shelomu.
 - `po ma V` — cannot (the possibility is denied)
 - `na ma V` — must not (the necessity is to refrain)
 - `ka ma V` — the causation is denied (I did not make them V); making someone refrain takes its own verb or two clauses.
-- "Need not" (absence of obligation) is never expressed by reordering. Use the freedom periphrasis: `S lila V ralu nai` — "S is free as to V-ing": `thia lila wepu ralu nai` (you need not go).
+- "Need not" (absence of obligation) is never expressed by reordering. Use the freedom periphrasis: `S lila V ralu nai` — "S is free as to V-ing": `thia lila whepu ralu nai` (you need not go).
 - "May not" (the negative is possible; also "not necessarily") is never expressed by reordering, and `ma po` is not licensed. Use the possibility frame: the negated clause inside `tha ... tho`, with `po` on the outer `nai`: `tha shia so ma shua tho po nai` (they may not come). English "may not" as refused permission is `po ma`.
 
 ### Stacking Example
@@ -291,13 +291,13 @@ Order: Tense (`to`) > Aspect (`si`) > Voice (`se`) > Evidentiality (`hi`/`ke`/`t
 
 ## Slot 2: Word-Level Particles
 
-These particles appear **immediately before** the specific word they modify (noun, verb, or adjective). When several modify the same word, wider relations stand earlier — `ku` > `we`/`li` > `ha`/`ra` > `lo`/numerals > `ko` > `ru`/`la`/`pe`/`wo`/`mo` > word — modifier-first inside the phrase (canon, *Slot 2 nests*).
+These particles appear **immediately before** the specific word they modify (noun, verb, or adjective). When several modify the same word, wider relations stand earlier — `ku` > `me`/`li` > `ha`/`ra` > `lo`/numerals > `ko` > `ru`/`la`/`pe`/`mi`/`mo` > word — modifier-first inside the phrase (canon, *Slot 2 nests*).
 
 ### Object
 
 #### `ku` - Object Opener (OBJ)
 **Function**: Announces that the direct object begins here, or the complement before `nai` and `kelu`
-**Usage**: Optional wherever a subject is said, and needed when an object stands alone (canon: *The lone phrase is the subject*). `ku` stands at the outer edge of the object phrase, before `we` or `li` and before any possessor. Everything from `ku` to the Slot 1 stack, or to the verb when there is no stack, is the object; the subject, every adjunct, and in a causative the one made to act stand before it. Before `nai` or `kelu` the phrase it opens is the complement: `mia phao ku weru nai` (my parent is a poet). One per clause.
+**Usage**: Optional wherever a subject is said, and needed when an object stands alone (canon: *The lone phrase is the subject*). `ku` stands at the outer edge of the object phrase, before `me` or `li` and before any possessor. Everything from `ku` to the Slot 1 stack, or to the verb when there is no stack, is the object; the subject, every adjunct, and in a causative the one made to act stand before it. Before `nai` or `kelu` the phrase it opens is the complement: `mia phao ku wheru nai` (my parent is a poet). One per clause.
 **Example**:
 ```
 phao lopia ku shelu theo.
@@ -336,7 +336,7 @@ mia lo melu phaelo.
 
 **Without `lo` (number implies plurality)**:
 ```
-wi melu          (two friends - 'wi' already implies plural)
+ri melu          (two friends - 'ri' already implies plural)
 ta shao lipha shiro (three trees - number implies plural)
 sheloi melu      (many friends - quantifier implies plural)
 ```
@@ -354,7 +354,7 @@ nu ta lopia.
 ORD one child.
 (first child)
 
-nu wi philo.
+nu ri philo.
 ORD two day.
 (second day)
 ```
@@ -372,11 +372,11 @@ mia ko lothea shelomu.
 
 ### Addition and restriction
 
-#### `we` - Additive (ALSO)
+#### `me` - Additive (ALSO)
 **Function**: Announces that the marked element is added to what came before ("also", "too")
 **Example**:
 ```
-we mia shua.
+me mia shua.
 ALSO 1SG come.
 (I come too.)
 ```
@@ -391,20 +391,20 @@ RESTR 3SG understand.
 ```
 **Note**: `li` fences identity — who, which, when — never quantity; counts are stated exactly or with `henoi` (canon: *li is a fence, not a sigh*).
 
-**On a verb**: when `we` or `li` applies to the verb, it stands before the whole verb phrase, outside the Slot 1 block, and never between the block and the verb:
+**On a verb**: when `me` or `li` applies to the verb, it stands before the whole verb phrase, outside the Slot 1 block, and never between the block and the verb:
 ```
-shia we to pa nulae.
+shia me to pa nulae.
 3SG ALSO PST INCH sleep.
 (They also fell asleep.)
 ```
 
-**Even and except**: `we` followed directly by `ko` says even, and with a negated verb not even:
+**Even and except**: `me` followed directly by `ko` says even, and with a negated verb not even:
 ```
-we ko lopia ha shelu po theo.
+me ko lopia ha shelu po theo.
 ALSO FOC child PROX book POT read.
 (Even a child can read this book.)
 ```
-`li` on the exception, with the verb negated, says all but: `li phao kau kowela to ma shua.` is only the parent did not come to the council. Again is the adjective `ture`, not `we` (canon: *Again is `ture`* and *The small words compose*).
+`li` on the exception, with the verb negated, says all but: `li phao kau kowhela to ma shua.` is only the parent did not come to the council. Again is the adjective `ture`, not `me` (canon: *Again is `ture`* and *The small words compose*).
 
 ### Degree
 
@@ -414,11 +414,11 @@ Four particles occupy the degree position, each standing directly in front of th
 **Function**: Announces intensification of the following word ("very", "truly")
 **Example**:
 ```
-ru welao.
+ru whelao.
 INTS good.
 (very good)
 ```
-**Note**: `nuhe` (sadness), `sukima` (fear), `wiloru` (dizziness), and `tupeka` (burden) have no adjective anywhere in the lexicon, so a degree particle on the noun is the only route those states have to one:
+**Note**: `nuhe` (sadness), `sukima` (fear), `whiloru` (dizziness), and `tupeka` (burden) have no adjective anywhere in the lexicon, so a degree particle on the noun is the only route those states have to one:
 ```
 mia ru nuhe phaelo.
 1SG INTS sadness feel.
@@ -444,15 +444,15 @@ water SUFF hot be.
 ```
 **Note**: `henoi` (ENOUGH) does the same work for a quantity; `pe` judges a degree. Negation gives the other half: `pe sukaro ma nai` is not hot enough.
 
-#### `wo` - Excess (EXC)
+#### `mi` - Excess (EXC)
 **Function**: Announces that the degree passes what the situation can take ("too")
 **Example**:
 ```
-sulopa wo sukaro nai.
+sulopa mi sukaro nai.
 soup EXC hot be.
 (The soup is too hot.)
 ```
-**Note**: `ru` says only that a degree is high. `wo` says it has gone past what the purpose allows, which `ru` had been carrying by implication.
+**Note**: `ru` says only that a degree is high. `mi` says it has gone past what the purpose allows, which `ru` had been carrying by implication.
 
 ### Comparison
 
@@ -466,7 +466,7 @@ garden THAN forest CMPR beautiful be.
 ```
 **Note**: With a countable noun `mo` compares amount instead of degree:
 ```
-mia wei thia mo thena loa.
+mia seu thia mo thena loa.
 1SG DAT 2SG CMPR thing give.
 (I give you more.)
 ```
@@ -506,7 +506,7 @@ Both also stand alone, with no noun after them: `ha` (this), `ra` (that), and wi
 
 #### `ne` - Proper Name (NAME)
 **Function**: Announces that the following atom is a proper designation, not ordinary vocabulary
-**Position**: Before the name atom (and before any honorific). A describer stands before `ne`, as before any noun: `thiku ne tupiwa` (little tupiwa)
+**Position**: Before the name atom (and before any honorific). A describer stands before `ne`, as before any noun: `thiku ne tupiwha` (little tupiwha)
 **Example**:
 ```
 ne keruko shua.
@@ -559,11 +559,11 @@ While not technically particles, these function words mark the one piece of info
 
 - **`sua`** (who) - announces inquiry about a person
 - **`hina`** (what) - announces inquiry about a thing or action
-- **`weno`** (when) - announces inquiry about time
+- **`wheno`** (when) - announces inquiry about time
 - **`kua`** (where) - announces inquiry about place
 - **`misa`** (why) - announces inquiry about reason
 - **`thela`** (how) - announces inquiry about manner
-- **`wia`** (how many) - announces inquiry about quantity
+- **`ria`** (how many) - announces inquiry about quantity
 
 Each content-question clause contains one interrogative. A second unknown belongs in a coordinated question clause or a new sentence.
 
@@ -579,7 +579,7 @@ mia hina shelomu.
 1SG what understand.
 (What do I understand?)
 
-thia weno wepu.
+thia wheno whepu.
 2SG when go.
 (When do you leave?)
 ```
@@ -623,7 +623,7 @@ mia shea nela sila lothea.
 1SG peace COORD community love.
 (I love peace and community.)
 
-wa thia theo sola sheluo.
+re thia theo sola sheluo.
 Q 2SG read DISJ listen.
 (Do you read or listen?)
 ```
@@ -641,11 +641,11 @@ mia miso nila.
 (I see myself.)
 ```
 
-### `wiso` - Reciprocal Pronoun (RECP)
+### `riso` - Reciprocal Pronoun (RECP)
 **Function**: Announces mutual action between plural subjects
 **Example**:
 ```
-lo mia wiso lothea.
+lo mia riso lothea.
 PL 1SG RECP love.
 (We love each other.)
 ```
@@ -656,9 +656,9 @@ PL 1SG RECP love.
 
 | Slot | Function | Examples |
 |------|----------|----------|
-| **0** | Sentence frame | `wa`, `no`, `lu`, `lu he`, `su`, `pi` |
+| **0** | Sentence frame | `re`, `no`, `lu`, `lu he`, `su`, `pi` |
 | **1** | Verb phrase (Tense > Aspect > Voice > Evid > Modal > Neg) | `to`, `so`, `ki`, `si`, `pa`, `te`, `ro`, `se`, `hi`, `ke`, `ti`, `ho`, `po`, `na`, `ka`, `ma` |
-| **2** | Word-level | `ku`, `lo`, `nu`, `ko`, `mo`, `ha`, `ra`, `ne`, `sa`, `ni`, `le`, `ru`, `la`, `pe`, `wo`, `we`, `li` |
+| **2** | Word-level | `ku`, `lo`, `nu`, `ko`, `mo`, `ha`, `ra`, `ne`, `sa`, `ni`, `le`, `ru`, `la`, `pe`, `mi`, `me`, `li` |
 
 **Note**: Complementizers (`whu`, `sha`/`sho`, `tha`/`tho`, `phe`/`pho`) and vocative (`kona`) are not particles—see `complementizer_reference.md`.
 

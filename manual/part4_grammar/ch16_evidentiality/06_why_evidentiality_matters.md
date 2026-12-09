@@ -16,13 +16,13 @@ Each marker gives a listener a more exact place to respond. A false **hi** remai
 ## A disagreement with evidence
 
 ```
-shia to hi wepu.
+shia to hi whepu.
 3SG PST DIR go.
 (They left. I witnessed it.)
 ```
 
 ```
-shia to ke ma wepu.
+shia to ke ma whepu.
 3SG PST INFER NEG go.
 (I infer that they did not leave.)
 ```
@@ -34,7 +34,7 @@ thia hina thesori phelu.
 ```
 
 ```
-mia shia wiru to hi nila.
+mia shia whiru to hi nila.
 1SG 3SG basket PST DIR see.
 (I saw their basket.)
 ```

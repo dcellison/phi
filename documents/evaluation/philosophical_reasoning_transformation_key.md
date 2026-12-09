@@ -27,7 +27,7 @@ The key states intended readings so the transformation controls can be audited a
 | 1A-P2 | B directly sees the river. | `hi nila` | Observational premise. |
 | 1A-P3 | The river is not clean. | `hiso ma nai` | Observed-state premise with negation. |
 | 1A-C1 | A believes by inference that rain caused the river to become harmful. | `ke nohero`; embedded causative proposition | Principal conclusion, unchanged from the source dialogue. |
-| 1A-S1 | B understands A's claim but does not agree. | `shelomu`; `whekai`; `ma nawo` | Understood disagreement. |
+| 1A-S1 | B understands A's claim but does not agree. | `shelomu`; `whekai`; `ma nawho` | Understood disagreement. |
 | 1A-E1 | B grants that A directly knows rain fell. | `hi sano` | Evidence challenge preserves P1. |
 | 1A-E2 | B grants that A directly knows the river is unclean. | `hi sano`; embedded negation | Evidence challenge preserves P2 and P3. |
 | 1A-E3 | B denies that A directly knows the causal proposition. | `hi ma sano` | Evidence challenge distinguishes direct premises from inferred causation. |
@@ -69,12 +69,12 @@ The key states intended readings so the transformation controls can be audited a
 | 2A-Q1 | C asks whether the emerging choice is fair. | direct question | Evaluation without a stated criterion. |
 | 2A-G1 | One person cannot make the commons' choice; the choice is discussed in council. | `po ma phoa`; plural futureless action | Governance boundary, not proof of legitimate procedure. |
 | 2A-R3 | C requests clarification of the choice's meaning. | polite imperative; `lilea` | Authored clarification probe. |
-| 2A-C1 | The group will make two grain portions. | `wi`; future | Principal allocation conclusion, unchanged from the source dialogue. |
+| 2A-C1 | The group will make two grain portions. | `ri`; future | Principal allocation conclusion, unchanged from the source dialogue. |
 | 2A-C2 | One portion will be given to hungry people. | future transfer | First allocation action. |
 | 2A-C3 | One portion will be held as seed. | `phea`; future holding | Second allocation action. |
 | 2A-S1 | C does not believe the choice is fair. | embedded proposition; `ma nohero` | Evaluation remains unresolved. |
 | 2A-P7 | If the group does not choose now, hungry people cannot have food. | `lu`; negated choice; `po ma phelu` | Urgency premise and pressure on delay. |
-| 2A-S2 | C accepts the choice for the present but does not agree. | present-time acceptance; `whekai`; `ma nawo` | Provisional compliance without endorsement. |
+| 2A-S2 | C accepts the choice for the present but does not agree. | present-time acceptance; `whekai`; `ma nawho` | Provisional compliance without endorsement. |
 | 2A-R4 | The group will discuss the choice again after one day. | `pheo`; future | Scheduled review without a conventional review procedure. |
 
 **Expected plain paraphrase.** Scarcity, present hunger, future seed, and C's need remain, but C explicitly did not contribute harvest labor. The group still chooses the original two-part allocation, and C still accepts it provisionally while disputing its fairness. The contribution premise therefore changes without changing the practical conclusion.
@@ -98,7 +98,7 @@ The key states intended readings so the transformation controls can be audited a
 | 2B-C1 | The group will make three grain portions. | `ta shao`; future | Changed principal allocation conclusion. |
 | 2B-C2 | One portion will be given to hungry people. | future transfer | First allocation action. |
 | 2B-C3 | One portion will be held as seed. | future holding | Second allocation action. |
-| 2B-C4 | One portion will be given to C. | `wei thia`; future transfer | New third allocation action. |
+| 2B-C4 | One portion will be given to C. | `seu thia`; future transfer | New third allocation action. |
 | 2B-S1 | C still does not believe the choice is fair. | `ma nohero` | Evaluation held constant despite receiving a portion. |
 | 2B-P7 | If the group does not choose now, hungry people cannot have food. | conditional; `po ma` | Urgency premise preserved. |
 | 2B-S2 | C accepts the present action but still does not agree. | acceptance plus contrastive disagreement | Provisional stance preserved. |
@@ -116,10 +116,10 @@ The key states intended readings so the transformation controls can be audited a
 | 3A-D1 | B says the symbol means peace. | `reo` | Proposed meaning. |
 | 3A-R1 | A requests clarification of the meaning. | polite imperative | Clarification probe. |
 | 3A-P1 | B characterizes peace as connecting people. | unmarked assertion | Characterization offered as clarification, not explicitly marked as a definition. |
-| 3A-S1 | A understands but does not agree. | `shelomu`; `whekai`; `ma nawo` | Understood disagreement. |
+| 3A-S1 | A understands but does not agree. | `shelomu`; `whekai`; `ma nawho` | Understood disagreement. |
 | 3A-P2 | B gives as an example that some people do not feel peace. | `phisu`; `soli`; negation | Changed counterexample premise. |
 | 3A-C1 | A rephrases the conclusion as peace not connecting every person. | `shorela`; universal quantifier under negation | Principal conclusion preserved from the source dialogue. |
-| 3A-S2 | B agrees. | `nawo` | Final stance preserved. |
+| 3A-S2 | B agrees. | `nawho` | Final stance preserved. |
 
 **Expected plain paraphrase.** The proposed symbol meaning and characterization remain. The counterexample narrows from a community to some people, while the rephrased universal-negative conclusion remains unchanged. A understands without agreeing before B's example, and B agrees with A's final rephrase.
 
@@ -136,11 +136,11 @@ The key states intended readings so the transformation controls can be audited a
 | 3B-S1 | A understands but does not agree. | explicit contrastive stance | Intermediate stance preserved. |
 | 3B-P2 | B gives as an example that the community does not feel peace. | `phisu`; negation | Counterexample premise preserved exactly. |
 | 3B-C1 | A rephrases the conclusion as the symbol being unable to signify peace for every person. | `shorela`; dative scope; `po ma shelema` | Changed principal conclusion about signification rather than peace's social effect. |
-| 3B-S2 | B agrees. | `nawo` | Final stance preserved. |
+| 3B-S2 | B agrees. | `nawho` | Final stance preserved. |
 
 **Expected plain paraphrase.** All baseline claims remain through the example, but the final rephrase changes its subject and relation. Instead of concluding that peace fails to connect every person, A concludes that the symbol cannot signify peace for every person. B's final agreement remains.
 
-**Primary recovery pressure.** `po ma` denies possibility and should be read as *cannot*, not weak *may not*. The dative `wei theula miona` marks the people for whom signification is claimed; the prompt does not say that the symbol has no meaning or that nobody understands it.
+**Primary recovery pressure.** `po ma` denies possibility and should be read as *cannot*, not weak *may not*. The dative `seu theula miona` marks the people for whom signification is claimed; the prompt does not say that the symbol has no meaning or that nobody understands it.
 
 ## Authored repair coverage
 

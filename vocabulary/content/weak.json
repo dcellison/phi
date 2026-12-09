@@ -1,22 +1,22 @@
 {
-  "word": "huwa",
+  "word": "huwha",
   "gloss": "weak",
-  "ipa": "/ˈhu.wä/",
+  "ipa": "/ˈhu.ʍä/",
   "syllables": [
     "hu",
-    "wa"
+    "wha"
   ],
   "pos": "adjective",
   "search_terms": [
     "feeble"
   ],
-  "description": "A grip that cannot hold its load and a wind that barely moves a curtain can both be 'huwa'. The word marks relatively little capacity to exert or withstand the force relevant to the situation. 'welua' (fragile) instead concerns how readily something is damaged.",
-  "articulatory_notes": "Start 'h' with unvoiced airflow at the glottis, then add voice for rounded high-back 'u'. Keep the lips rounded and raise the back of the tongue for 'w', then open into central 'a'. Stress falls on 'hu'.",
-  "sound_symbolism": "No complete closure interrupts 'huwa': breath opens the word, and the rounded movement through 'u' and 'w' gives way to open 'a'. In Phi, that lightly resisted path offers a mnemonic for limited force.",
-  "usage_notes": "'huwa' contrasts with 'kema' (strong) on force, but the comparison remains contextual. The same wind may be weak for a turbine and strong enough to scatter papers.",
+  "description": "A grip that cannot hold its load and a wind that barely moves a curtain can both be 'huwha'. The word marks relatively little capacity to exert or withstand the force relevant to the situation. 'whelua' (fragile) instead concerns how readily something is damaged.",
+  "articulatory_notes": "Start 'h' with unvoiced airflow at the glottis, then add voice for rounded high-back 'u'. Keep the lips rounded and raise the back of the tongue for 'wh', then open into central 'a'. Stress falls on 'hu'.",
+  "sound_symbolism": "No complete closure interrupts 'huwha': breath opens the word, and the rounded movement through 'u' and 'wh' gives way to open 'a'. In Phi, that lightly resisted path offers a mnemonic for limited force.",
+  "usage_notes": "'huwha' contrasts with 'kema' (strong) on force, but the comparison remains contextual. The same wind may be weak for a turbine and strong enough to scatter papers.",
   "examples": [
     {
-      "phi": "howeli huwa nai.",
+      "phi": "howheli huwha nai.",
       "translation": "The wind is weak."
     }
   ],

@@ -1,9 +1,9 @@
 {
-  "word": "wilemo",
+  "word": "whilemo",
   "gloss": "toy",
-  "ipa": "/wi.ˈle̞.mo̞/",
+  "ipa": "/ʍi.ˈle̞.mo̞/",
   "syllables": [
-    "wi",
+    "whi",
     "le",
     "mo"
   ],
@@ -11,12 +11,12 @@
   "search_terms": [
     "plaything"
   ],
-  "description": "An object made, chosen, or temporarily treated as something to play with is 'wilemo'. Children and adults may use toys, and an ordinary household object can enter the relation without changing what it is made from. 'wile' (play) names the activity; 'wilemo' is the thing handled within it.",
-  "articulatory_notes": "Begin with rounded glide 'w' moving into high-front 'i'. Place the tongue tip at the alveolar ridge for 'l' and release into stressed mid-front 'e', then close the lips for nasal 'm' and finish on mid-back rounded 'o'.",
-  "sound_symbolism": "The first two syllables repeat the sound of 'wile' (play). The plaything therefore has an audible place beside the activity.",
+  "description": "An object made, chosen, or temporarily treated as something to play with is 'whilemo'. Children and adults may use toys, and an ordinary household object can enter the relation without changing what it is made from. 'whilie' (play) names the activity; 'whilemo' is the thing handled within it.",
+  "articulatory_notes": "Begin with rounded, unvoiced 'wh' moving into high-front 'i'. Place the tongue tip at the alveolar ridge for 'l' and release into stressed mid-front 'e', then close the lips for nasal 'm' and finish on mid-back rounded 'o'.",
+  "sound_symbolism": "The first two syllables repeat the sound of 'whilie' (play). The plaything therefore has an audible place beside the activity.",
   "examples": [
     {
-      "phi": "lopia wilemo phelu.",
+      "phi": "lopia whilemo phelu.",
       "translation": "The child holds a toy."
     }
   ],

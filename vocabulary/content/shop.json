@@ -12,20 +12,20 @@
     "store",
     "free store"
   ],
-  "description": "Bread is on the shelf in the morning and gone by noon, taken by whoever came for it. A 'kepuno' is a standing place where goods are kept ready for people to come and get, with someone there to help them find what they need. The word is silent on what, if anything, is given in return. A market is 'wisola lokue', where people meet to trade with one another.",
+  "description": "Bread is on the shelf in the morning and gone by noon, taken by whoever came for it. A 'kepuno' is a standing place where goods are kept ready for people to come and get, with someone there to help them find what they need. The word is silent on what, if anything, is given in return. A market is 'whisola lokue', where people meet to trade with one another.",
   "articulatory_notes": "The back of the tongue closes on the soft palate for 'k' and releases into mid front 'e'. The lips stop the air for 'p' and are already rounded when they part on stressed high back 'u'. The tongue tip meets the upper teeth for dental 'n', voiced through the nose, and the word ends on mid back 'o'.",
-  "usage_notes": "What the place keeps goes before it: 'napa kepuno' is a bread shop and 'wethalu kepuno' a clothes shop. Whoever looks after it is the 'kepuno woru'. A visitor's part is 'howela' (receive) or 'pilu' (take).",
+  "usage_notes": "What the place keeps goes before it: 'napa kepuno' is a bread shop and 'whethalu kepuno' a clothes shop. Whoever looks after it is the 'kepuno whoru'. A visitor's part is 'howhela' (receive) or 'pilu' (take).",
   "examples": [
     {
-      "phi": "mia mua kepuno ku napa nela hemilo to howela.",
+      "phi": "mia mua kepuno ku napa nela hemilo to howhela.",
       "translation": "I got bread and honey at the shop."
     },
     {
-      "phi": "ha silawo wi kepuno phelu.",
+      "phi": "ha silawho ri kepuno phelu.",
       "translation": "This village has two shops."
     },
     {
-      "phi": "kepuno woru wei lopia ku lureko loa.",
+      "phi": "kepuno whoru seu lopia ku lureko loa.",
       "translation": "The shopkeeper gives the child a piece of fruit."
     }
   ],

@@ -9,7 +9,7 @@ Notation: the square brackets `[` and `]` are editorial guides, not Phi. They ma
 **P01 · Predication.** `[subject] [predicate] nai.` — the quiet "is," arriving last. The predicate is an adjective, a noun, or a place phrase. Taught in ch. 1.
 
 ```
-womu thiku nai.
+whomu thiku nai.
 home small be.
 (The home is small.)
 ```
@@ -25,7 +25,7 @@ child walk.
 **P03 · The transitive sentence.** `[subject] [object] [verb].` — the acted-on stands between doer and doing; order alone tells who acts. Taught in ch. 2.
 
 ```
-phao nuore pilewa.
+phao nuore pilewha.
 parent food make.
 (The parent makes food.)
 ```
@@ -51,7 +51,7 @@ small bird sing.
 **P06 · Possession.** `[owner] [owned]` — the owner stands before the owned; position is the whole grammar, for pronouns and nouns alike. Taught in ch. 5.
 
 ```
-lopia nuwera welao nai.
+lopia nuwhera whelao nai.
 child bed good be.
 (The child's bed is good.)
 ```
@@ -59,7 +59,7 @@ child bed good be.
 **P07 · All and none.** `theula [noun]` gathers every one of a kind; `mawha [noun]` empties it. Taught in ch. 12 and 13.
 
 ```
-mawha nuore nia wonepa nai.
+mawha nuore nia whonepa nai.
 NONE food ON table be.
 (There is no food on the table.)
 ```
@@ -67,7 +67,7 @@ NONE food ON table be.
 **P08 · Counting.** `[numeral] ([classifier]) [noun]` — how many, optionally followed by the selected category, then the thing. Classifiers are always optional: himo (people), lipha (living things), themo (detached or crafted objects), nophe (ideas, times, events). Taught in ch. 15.
 
 ```
-wi himo pirumo mua silawo nai.
+ri himo pirumo mua silawho nai.
 two HUM.CLF trader LOC village be.
 (Two traders are in the village.)
 ```
@@ -75,17 +75,17 @@ two HUM.CLF trader LOC village be.
 **P40 · Order.** `nu [numeral] ([classifier]) [noun]` — the same count turned into a position. `nu` stands before the numeral, and the phrase names which one rather than how many. Taught in ch. 15.
 
 ```
-nu wi philo. lo mia kau silawo wepu.
+nu ri philo. lo mia kau silawho whepu.
 ORD two day. PL 1SG ALL village go.
 (The second day. We go to the village.)
 ```
 
 ## III. Questions, answers, address
 
-**P09 · The plain question.** `wa [sentence]` — the statement with `wa` set before it; nothing moves. Taught in ch. 4.
+**P09 · The plain question.** `re [sentence]` — the statement with `re` set before it; nothing moves. Taught in ch. 4.
 
 ```
-wa lopia nulae.
+re lopia nulae.
 Q child sleep.
 (Is the child asleep?)
 ```
@@ -118,18 +118,18 @@ VOC NAME HON.RESPECT sulae. welcome.
 (Respected sulae. Welcome.)
 ```
 
-**P14 · Politeness first.** `pi` at the very front, before even `wa` — respect announced before anything else. Taught in ch. 14 and 16.
+**P14 · Politeness first.** `pi` at the very front, before even `re` — respect announced before anything else. Taught in ch. 14 and 16.
 
 ```
-pi wa mia mua luphore po wishe.
+pi re mia mua luphore po whishe.
 POL Q 1SG LOC river POT swim.
 (Please — may I swim in the river?)
 ```
 
-**P15 · Also.** `we [constituent]` — "also," standing before the thing it adds. Taught in ch. 16 and 17.
+**P15 · Also.** `me [constituent]` — "also," standing before the thing it adds. Taught in ch. 16 and 17.
 
 ```
-we lohau nuola.
+me lohau nuola.
 ALSO dog eat.
 (The dog eats too.)
 ```
@@ -139,7 +139,7 @@ ALSO dog eat.
 **P16 · Place.** `mua [place]` — in or at, with `nia [surface]` for on; the relation announced, then the place, then the sentence goes on. Taught in ch. 5.
 
 ```
-misheko mua nuwera nulae.
+misheko mua nuwhera nulae.
 cat LOC bed sleep.
 (The cat sleeps in a bed.)
 ```
@@ -155,15 +155,15 @@ cat DIST be.
 **P18 · Source.** `lue [place]` — from. Taught in ch. 6.
 
 ```
-lopia lue womu wepu.
+lopia lue whomu whepu.
 child ABL home go.
 (The child goes from home.)
 ```
 
-**P19 · Recipient.** `wei [receiver]` before the gift and the giving — the giving-sentence, Phi's favorite. Taught in ch. 6.
+**P19 · Recipient.** `seu [receiver]` before the gift and the giving — the giving-sentence, Phi's favorite. Taught in ch. 6.
 
 ```
-melu wei lopia peloru loa.
+melu seu lopia peloru loa.
 friend DAT child flower give.
 (The friend gives the child a flower.)
 ```
@@ -171,7 +171,7 @@ friend DAT child flower give.
 **P20 · Goal.** `kau [place]` — toward; the destination announced before a step is taken. Taught in ch. 14.
 
 ```
-lo mia kau luphore wepu.
+lo mia kau luphore whepu.
 PL 1SG ALL river go.
 (We go to the river.)
 ```
@@ -210,10 +210,10 @@ elder quiet breathe.
 (The elder breathes quietly.)
 ```
 
-**P25 · The journal date-line.** A time phrase set down alone, then plain sentences: `ha philo.` today, `luera philo.` yesterday, `wireo philo.` tomorrow, `theula philo.` every day, `nosa.` now. Taught in ch. 12.
+**P25 · The journal date-line.** A time phrase set down alone, then plain sentences: `ha philo.` today, `luera philo.` yesterday, `whireo philo.` tomorrow, `theula philo.` every day, `nosa.` now. Taught in ch. 12.
 
 ```
-ha philo. womu maeli nai.
+ha philo. whomu maeli nai.
 PROX day. home quiet be.
 (Today. The house is quiet.)
 ```
@@ -239,7 +239,7 @@ IMP door close.
 **P28 · May and must.** `po [verb]` may, can · `na [verb]` must — and stacked with negation: `po ma` cannot, `na ma` must not. Taught in ch. 14.
 
 ```
-lopia mua luphore na ma sonu wishe.
+lopia mua luphore na ma sonu whishe.
 child LOC river NEC NEG alone swim.
 (The child must not swim in the river alone.)
 ```
@@ -249,15 +249,15 @@ child LOC river NEC NEG alone swim.
 **P29 · And, or.** `[X] nela [Y]` joins without ranking; `[X] sola [Y]` offers a choice. Taught in ch. 18.
 
 ```
-wa siora sulopa sola milura nuola.
+re siora sulopa sola milura nuola.
 Q siora soup DISJ milk eat.
 (Will siora have soup or milk?)
 ```
 
-**P30 · Together.** `nuawe [verb]` — togetherness as manner, before the verb like `maeli`. Taught in ch. 18.
+**P30 · Together.** `nuawhe [verb]` — togetherness as manner, before the verb like `maeli`. Taught in ch. 18.
 
 ```
-lo mia nuawe riola.
+lo mia nuawhe riola.
 PL 1SG together labor.
 (We work together.)
 ```
@@ -283,7 +283,7 @@ child INT.COMP rain FUT fall INT.COMP.CLOSE NEG know.
 **P33 · The quotation.** `sha [exact words] sho` — the words themselves, pronouns, tenses, and commands intact; the frame closes with a verb of speaking or hearing. Taught in ch. 21.
 
 ```
-mia sha muila theula howela sho ro haolu.
+mia sha muila theula howhela sho ro haolu.
 1SG QUOT.COMP earth UNIV receive QUOT.COMP.CLOSE HAB speak.
 (I still say her words: the earth receives all.)
 ```
@@ -291,7 +291,7 @@ mia sha muila theula howela sho ro haolu.
 **P34 · The describing clause.** `whu [clause] [noun]` — a little sentence missing its doer, and the noun steps in at the end to be it; no closer needed. Taught in ch. 22.
 
 ```
-whu sulopa ro pilewa miona.
+whu sulopa ro pilewha miona.
 REL soup HAB make person.
 (The person who habitually makes soup.)
 ```
@@ -301,7 +301,7 @@ REL soup HAB make person.
 **P35 · If.** `lu [condition]. [consequence].` — the condition first, its own small sentence; the consequence follows. Taught in ch. 23.
 
 ```
-lu pheralu lepa. lo mia mua womu therilu.
+lu pheralu lepa. lo mia mua whomu therilu.
 COND rain fall. PL 1SG LOC home rest.
 (If rain falls, we rest at home.)
 ```
@@ -309,7 +309,7 @@ COND rain fall. PL 1SG LOC home rest.
 **P36 · The unreal if.** `lu he [condition]. [consequence].` — wishes and never-weres; one extra syllable buys the imagination. Taught in ch. 23.
 
 ```
-lu he mia pelori nai. mia wapi.
+lu he mia pelori nai. mia whapi.
 COND IRR 1SG bird be. 1SG fly.
 (If I were a bird, I would fly.)
 ```
@@ -319,7 +319,7 @@ COND IRR 1SG bird be. 1SG fly.
 **P37 · The claimed source.** `hi` witnessed · `ke` inferred · `ti` told · `ho` assumed — the evidentials stand in the Slot 1 block and make a claimed source explicit; the unmarked sentence claims no source at all. Taught in ch. 24.
 
 ```
-mia suliwa hi nila.
+mia suliwha hi nila.
 1SG snake DIR see.
 (I see the snake myself.)
 ```
@@ -344,7 +344,7 @@ parent child CAUS sleep.
 
 ## XII. The wish
 
-**P38 · The optative.** `su [sentence]` — the mood of wishes and blessings. Nothing is claimed and something is hoped; the sentence underneath is ordinary. Slot 0, like `wa` and `no` and `lu`. Taught in ch. 27, and the Metta Sutta runs on it.
+**P38 · The optative.** `su [sentence]` — the mood of wishes and blessings. Nothing is claimed and something is hoped; the sentence underneath is ordinary. Slot 0, like `re` and `no` and `lu`. Taught in ch. 27, and the Metta Sutta runs on it.
 
 ```
 su sila shea nai.
@@ -354,7 +354,7 @@ OPT community peace be.
 
 ## XIII. Degree and comparison
 
-**P39 · Degree.** `[ru | la | pe | wo] [quality, action, or gradable noun]` — one degree particle immediately before the word it measures: `ru` raises, `la` lowers, `pe` meets what is asked, `wo` passes it. `nuhe` (sadness) has no adjective, so the noun takes the particle directly. They never stack. Taught in ch. 28.
+**P39 · Degree.** `[ru | la | pe | mi] [quality, action, or gradable noun]` — one degree particle immediately before the word it measures: `ru` raises, `la` lowers, `pe` meets what is asked, `mi` passes it. `nuhe` (sadness) has no adjective, so the noun takes the particle directly. They never stack. Taught in ch. 28.
 
 ```
 sulopa pe sulae nai.
@@ -373,7 +373,7 @@ dog THAN cat CMPR large be.
 **P45 · The superlative.** `[thing] mo ko [quality] nai.` — the comparison with no rivals left. The pair is fixed and always in that order. Taught in ch. 29.
 
 ```
-ha napa mo ko welao nai.
+ha napa mo ko whelao nai.
 PROX bread CMPR FOC good be.
 (This bread is the best.)
 ```
@@ -398,4 +398,4 @@ cat RESTR food want.
 
 ## Coverage notes
 
-The primer also teaches, without needing patterns of their own: the pronouns `mia`, `thia`, and the many-I `lo mia` (we); nested announcements (`mua mia nuwera` — whose-grammar inside where-grammar, ch. 5); embedded `sola` choices inside `phe … pho` (ch. 20); and the stacking of everything above, since every pattern composes with every other by the one law — announce, then deliver. Source fidelity is likewise not a grammatical pattern. It is a judgement tested against each source, and no inventory can make it automatic.
+The primer also teaches, without needing patterns of their own: the pronouns `mia`, `thia`, and the many-I `lo mia` (we); nested announcements (`mua mia nuwhera` — whose-grammar inside where-grammar, ch. 5); embedded `sola` choices inside `phe … pho` (ch. 20); and the stacking of everything above, since every pattern composes with every other by the one law — announce, then deliver. Source fidelity is likewise not a grammatical pattern. It is a judgement tested against each source, and no inventory can make it automatic.

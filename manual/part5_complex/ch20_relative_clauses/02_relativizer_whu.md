@@ -4,7 +4,7 @@
 
 ## Saying `whu`
 
-One syllable, fully stressed. Round the lips and raise the back of the tongue as though for **w**, then send voiceless breath through the narrowing for **wh**. Hold that rounding and let the voice come on for **u**: /ˈʍu/. The movement is a pronunciation path, not a second grammar hidden inside the word.
+One syllable, fully stressed. Round the lips and raise the back of the tongue, then send voiceless breath through the narrowing for **wh**. Hold that rounding and let the voice come on for **u**: /ˈʍu/. The movement is a pronunciation path, not a second grammar hidden inside the word.
 
 ## Headed structure
 

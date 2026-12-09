@@ -19,7 +19,7 @@
   "usage_notes": "The evidential rank comes after voice and before modality. Future 'so' can combine with 'ho', but one clause cannot carry a second evidential source. With 'so' it says what the speaker expects: 'shia so ho shua' (they will come, I expect).",
   "examples": [
     {
-      "phi": "shia mua womu ho nai.",
+      "phi": "shia mua whomu ho nai.",
       "translation": "They are probably home."
     }
   ],

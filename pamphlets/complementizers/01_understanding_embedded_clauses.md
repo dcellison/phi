@@ -63,7 +63,7 @@ The opener announces what kind of content follows. The closer marks exactly wher
 **Phi structure:** I [DECL.COMP they left DECL.COMP.CLOSE] understand.
 
 ```
-mia tha shia to wepu tho shelomu
+mia tha shia to whepu tho shelomu
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE understand
 (I understand that they left.)
 ```
@@ -79,16 +79,16 @@ The answer lies in Phi's word order. Phi is strictly SOV (Subject-Object-Verb), 
 **Without closer (ungrammatical):**
 
 ```
-*mia tha shia to wepu shelomu
+*mia tha shia to whepu shelomu
 1SG DECL.COMP 3SG PST go understand
 ```
 
-Is this "I understand that they left"? Or is it attempting to say something about "they leaving-understanding"? Where does `wepu` end and `shelomu` begin? Two verbs in sequence, no boundary marked.
+Is this "I understand that they left"? Or is it attempting to say something about "they leaving-understanding"? Where does `whepu` end and `shelomu` begin? Two verbs in sequence, no boundary marked.
 
 **With closer (unambiguous):**
 
 ```
-mia tha shia to wepu tho shelomu
+mia tha shia to whepu tho shelomu
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE understand
 (I understand that they left.)
 ```
@@ -98,12 +98,12 @@ Now the boundary is explicit. The `tho` says so: the embedded clause has ended. 
 This is especially important when clauses nest:
 
 ```
-mia tha thia tha shia to wepu tho phaelo tho shelomu
+mia tha thia tha shia to whepu tho phaelo tho shelomu
 1SG DECL.COMP 2SG DECL.COMP 3SG PST go DECL.COMP.CLOSE feel DECL.COMP.CLOSE understand
 (I understand that you feel that they left.)
 ```
 
-Three verbs in sequence: `wepu`, `phaelo`, `shelomu`. Without the closers, parsing would be impossible. With them, each `tho` resolves exactly one `tha`, like matched parentheses in mathematics.
+Three verbs in sequence: `whepu`, `phaelo`, `shelomu`. Without the closers, parsing would be impossible. With them, each `tho` resolves exactly one `tha`, like matched parentheses in mathematics.
 
 ## The opener-closer pattern
 

@@ -31,7 +31,6 @@ Phi words always begin with a consonant, so an initial vowel carrier is never ne
 | `wh` | hwesta | `U+E00B` | `shift-k` |
 | `s` | silmë nuquerna | `U+E025` | `shift-s` |
 | `h` | hyarmen | `U+E028` | `h` |
-| `w` | vala | `U+E015` | `w` |
 | `l` | lambë | `U+E022` | `l` |
 
 The choice between rómen and órë follows position, not pronunciation. An `r` at the beginning of a word is rómen; any later `r` is órë. A speaker may tap or trill either one without changing the spelling.

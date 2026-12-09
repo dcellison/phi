@@ -15,8 +15,8 @@ Present the source record `temperature: 38.7 C` outside a Phi passage. Then writ
 Run `python3 scripts/validate_examples.py name FORM` for each of these candidates:
 
 - `samira`
-- `saweriko`
-- `sawerikona`
+- `sawheriko`
+- `sawherikona`
 - `sorae`
 - `hasha`
 - `tha`

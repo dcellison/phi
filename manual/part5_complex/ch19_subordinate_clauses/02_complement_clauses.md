@@ -7,7 +7,7 @@ A complement clause is a clause used as the object of another predicate. In "I k
 **tha** opens an embedded statement and **tho** closes it before the main predicate. The pair reports propositional content rather than exact wording.
 
 ```
-mia tha shia to wepu tho sano.
+mia tha shia to whepu tho sano.
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE know.
 (I know that they left.)
 ```
@@ -31,7 +31,7 @@ The embedded clause keeps ordinary word order and its own tense. After **tho**, 
 A declarative frame may contain another declarative frame. Each **tha** requires one **tho**, and the innermost pair closes first:
 
 ```
-mia tha thia tha shia to wepu tho to haolu tho sano.
+mia tha thia tha shia to whepu tho to haolu tho sano.
 1SG DECL.COMP 2SG DECL.COMP 3SG PST go DECL.COMP.CLOSE PST speak DECL.COMP.CLOSE know.
 (I know that you said that they left.)
 ```
@@ -43,7 +43,7 @@ The first **tho** completes "that they left." The past **haolu** then completes 
 **phe** turns a question into the object of a larger clause. **pho** closes the question before the main predicate. A question with no gap-word asks whether its proposition holds:
 
 ```
-mia phe shia to wepu pho phaelo.
+mia phe shia to whepu pho phaelo.
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE feel.
 (I wonder whether they left.)
 ```
@@ -60,14 +60,14 @@ shia phe mia to nila pho to thilou.
 (They asked whether I had seen.)
 ```
 
-An embedded question never takes **wa**. **wa** announces a direct yes-or-no question addressed to someone; **phe ... pho** announces a question held inside another clause.
+An embedded question never takes **re**. **re** announces a direct yes-or-no question addressed to someone; **phe ... pho** announces a question held inside another clause.
 
 ## Embedded content questions
 
 A content question keeps the gap-word that identifies what is unknown. The interrogative stands where its answer would stand, inside the same **phe ... pho** boundary used by every embedded question. The gap-word and the frame are not doing the same work: one names the missing role, while the other tells the listener exactly where the inner question begins and ends.
 
 ```
-mia phe sua to wepu pho sano.
+mia phe sua to whepu pho sano.
 1SG INT.COMP who PST go INT.COMP.CLOSE know.
 (I know who left.)
 ```

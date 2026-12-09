@@ -81,7 +81,7 @@ The four evidentials name the source claimed for the clause:
 
 **mia hi nila.** — I see this directly.
 
-**shia to ke wepu.** — They left, as I infer from evidence.
+**shia to ke whepu.** — They left, as I infer from evidence.
 
 **lo miona to ti naphe.** — People helped, according to a report I received.
 
@@ -109,7 +109,7 @@ Neither particle says who created the possibility or necessity. Capacity, permis
 
 With a modal, the fixed order carries settled meanings: **po ma** is "cannot," and **na ma** is "must not." Absence of obligation uses the freedom construction instead of moving particles:
 
-**thia lila wepu ralu nai.** — You need not go. Literally, you are free with regard to going.
+**thia lila whepu ralu nai.** — You need not go. Literally, you are free with regard to going.
 
 The possibility of a negative leaves the particles in place too. It takes two clauses, one for each particle:
 

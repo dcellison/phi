@@ -7,16 +7,16 @@ The same few forms recur across ordinary social situations. Their grammar stays 
 Phi already has a greeting: `kia`, *hello*. A vocative can identify who receives it, and an honorific can state the relationship when that matters:
 
 - A passing greeting: `kia.`
-- An established dear friend: `kona ni moli. kia. wa thia towe nai.`
-- A respected mentor: `kona ne sa sulae. kia. pi wa thia towe nai.`
-- A gathering: `kona sila. kia. su theula towe nai.` (Community, hello. May all be well.)
+- An established dear friend: `kona ni moli. kia. re thia towhe nai.`
+- A respected mentor: `kona ne sa sulae. kia. pi re thia towhe nai.`
+- A gathering: `kona sila. kia. su theula towhe nai.` (Community, hello. May all be well.)
 
 ## Asking for something
 
 A polite question and a polite directive make different grammatical moves:
 
 ```
-pi wa thia mia po naphe.
+pi re thia mia po naphe.
 POL Q 2SG 1SG POT help.
 (Could you please help me?)
 
@@ -36,7 +36,7 @@ mia shelomu.
 1SG understand.
 (I understand.)
 
-whekai mia ma nawo.
+whekai mia ma nawho.
 CONTR 1SG NEG agree.
 (However, I do not agree.)
 ```
@@ -52,7 +52,7 @@ kona ni moli. thia nuhemi. mia ha nai.
 VOC HON.INTIM moli. 2SG grieve. 1SG PROX be.
 (Dear moli. You grieve. I am here.)
 
-su shea wei thia shua.
+su shea seu thia shua.
 OPT peace DAT 2SG come.
 (May peace come to you.)
 ```

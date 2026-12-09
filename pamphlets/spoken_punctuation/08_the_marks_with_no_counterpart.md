@@ -4,7 +4,7 @@ Parts 2 through 6 found a Phi word doing the work of an English mark. Five marks
 
 ### The colon
 
-An English colon is a promise: what follows will deliver what was just set up. Phi spent its whole grammar on that promise. `wa` promises a question before the proposition arrives, `ne` a name, `lu` a condition, `sha` exact words, `tha` a proposition. A language built to announce before delivering has no leftover work for a colon to do; the mark's one idea is the sentence's standing order.
+An English colon is a promise: what follows will deliver what was just set up. Phi spent its whole grammar on that promise. `re` promises a question before the proposition arrives, `ne` a name, `lu` a condition, `sha` exact words, `tha` a proposition. A language built to announce before delivering has no leftover work for a colon to do; the mark's one idea is the sentence's standing order.
 
 ### The semicolon
 

@@ -26,7 +26,7 @@ The lexicon records one pronunciation for every word, but speech need not sound 
 
 ## Punctuation speaks
 
-Phi writes one visible mark of its own: the period. A yes-or-no question begins with **wa**, and **ne** tells the listener that a proper designation follows. Quotation and direct address have spoken markers too. A listener can recover much of a careful sentence's punctuation from dictation.
+Phi writes one visible mark of its own: the period. A yes-or-no question begins with **re**, and **ne** tells the listener that a proper designation follows. Quotation and direct address have spoken markers too. A listener can recover much of a careful sentence's punctuation from dictation.
 
 ## How do you know?
 
@@ -39,7 +39,7 @@ The other two mark inference and assumption. An unmarked sentence is a plain ass
 
 ## Some choices are deliberate
 
-Ask Phi for a single word meaning *bad* and it makes you choose: harmful, broken, or unwell. It expresses "you need not go" as the presence of freedom: **thia lila wepu ralu nai** — you are free as to going. These are ordinary phrases, not decorations laid over the language afterward.
+Ask Phi for a single word meaning *bad* and it makes you choose: harmful, broken, or unwell. It expresses "you need not go" as the presence of freedom: **thia lila whepu ralu nai** — you are free as to going. These are ordinary phrases, not decorations laid over the language afterward.
 
 Solarpunk keeps the future in view. Buddhist mindfulness and Right Speech contribute present attention, truthfulness, and compassion; peace linguistics keeps the relationship in view. Art Nouveau and pre-industrial wisdom bring organic relation, daylight, and handwork. Phi states these preferences openly. It has never claimed to be neutral or meant for everyone.
 

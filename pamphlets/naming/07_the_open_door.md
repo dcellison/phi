@@ -5,7 +5,7 @@ One scene, everything at once. A stranger knocks at the primer's household on an
 ### The knock
 
 ```
-miona kau womu shua. lo mia miona ma sano.
+miona kau whomu shua. lo mia miona ma sano.
 person ALL home come. PL 1SG person NEG know.
 (A person comes to the house. We do not know them.)
 ```
@@ -17,7 +17,7 @@ kona melu. whelani. thia nomei hina nai.
 VOC friend. welcome. 2SG name what be.
 (Friend — welcome. What is your name?)
 
-mia nomei ne keruko nai. mia kau silawo thalo.
+mia nomei ne keruko nai. mia kau silawho thalo.
 1SG name NAME keruko be. 1SG ALL village walk.
 (My name is keruko. I am walking to the village.)
 ```
@@ -25,7 +25,7 @@ mia nomei ne keruko nai. mia kau silawo thalo.
 A stranger at this door is already `melu`: the role-call asks for no credentials. Then the formula hands a name across the threshold, announced, and the household answers in kind; the visiting child gives hers back in miniature, and one more member is declared by presence alone:
 
 ```
-ne siora we ha nai.
+ne siora me ha nai.
 NAME siora ALSO PROX be.
 (siora is here too.)
 ```
@@ -33,12 +33,12 @@ NAME siora ALSO PROX be.
 ### At the table
 
 ```
-lopia wei ne keruko sulopa loa. lopia wei siora milura loa.
+lopia seu ne keruko sulopa loa. lopia seu siora milura loa.
 child DAT NAME keruko soup give. child DAT siora milk give.
 (The child gives keruko soup. The child gives siora milk.)
 ```
 
-One table, one giver, two receivers: one announced, one at rest. keruko remains newly introduced; siora is already active in the household discourse. Neither form is wrong, and `wei ne siora` would also be right. The primer lets this household turn established reference into a style of welcome, but grammar does not measure the width of acquaintance.
+One table, one giver, two receivers: one announced, one at rest. keruko remains newly introduced; siora is already active in the household discourse. Neither form is wrong, and `seu ne siora` would also be right. The primer lets this household turn established reference into a style of welcome, but grammar does not measure the width of acquaintance.
 
 ```
 mea. mia nemo nai.
@@ -57,7 +57,7 @@ ne thinoe mia wheo to nai.
 NAME thinoe 1SG elder PST be.
 (thinoe was my elder.)
 
-ne thinoe sha no wei muila thinoe loa. no wei muila phialu loa. muila theula howela sho to haolu.
+ne thinoe sha no seu muila thinoe loa. no seu muila phialu loa. muila theula howhela sho to haolu.
 NAME thinoe QUOT.COMP IMP DAT earth seed give. IMP DAT earth water give. earth UNIV receive QUOT.COMP.CLOSE PST speak.
 (thinoe said: "Give seeds to the earth. Give water to the earth. The earth receives all.")
 ```
@@ -71,7 +71,7 @@ ne keruko pao.
 NAME keruko goodbye.
 (keruko takes his leave.)
 
-kona ne keruko. su shea wei thia shua.
+kona ne keruko. su shea seu thia shua.
 VOC NAME keruko. OPT peace DAT 2SG come.
 (keruko — may peace come to you.)
 ```

@@ -7,7 +7,7 @@ The storeroom is being taken in hand, and every phrase in it makes a claim. Phi 
 | `melu` | friend or friends; number unstated |
 | `lo melu` | more than one; no count |
 | `ta melu` | exactly one |
-| `wi melu` | exactly two |
+| `ri melu` | exactly two |
 | `ta shao melu` | exactly three |
 | `shao melu` | approximately a three-group |
 | `soli melu` | some; an indefinite nonzero number |
@@ -30,9 +30,9 @@ Where numerals count, quantifiers judge. The set is ten strong:
 | `wheli` | ANY | free choice within the set |
 | `mawha` | NONE | no member or amount |
 | `henoi` | ENOUGH | sufficient for the purpose |
-| `wia` | how many | the question |
+| `ria` | how many | the question |
 
-Each stands directly before its noun: `shelami wiru`, most baskets; `theli lopia`, each child, taken one at a time. `henoi` is the quietly remarkable one: it measures against a purpose instead of a scale, so `henoi sulopa` for one bowl and `henoi sulopa` for a full table are different amounts and the same true claim. And `wia` turns any of these phrases into the question that a numeral will answer.
+Each stands directly before its noun: `shelami whiru`, most baskets; `theli lopia`, each child, taken one at a time. `henoi` is the quietly remarkable one: it measures against a purpose instead of a scale, so `henoi sulopa` for one bowl and `henoi sulopa` for a full table are different amounts and the same true claim. And `ria` turns any of these phrases into the question that a numeral will answer.
 
 ### Zero and none
 
@@ -47,4 +47,4 @@ Choose the phrase each situation supports.
 3. Soup for the table tonight, and there is sufficient.
 4. Ask how many stories the elder holds.
 
-Answers: 1 `ta shao wiru.` The tally happened; say the exact count. 2 `shao kerou.` The glance supports the scale, and the phrase claims no more. 3 `henoi sulopa.` Sufficiency, measured against the meal it serves. 4 `wia nophi.` The question stands where its answer will, and any row of the ladder may answer it honestly.
+Answers: 1 `ta shao whiru.` The tally happened; say the exact count. 2 `shao kerou.` The glance supports the scale, and the phrase claims no more. 3 `henoi sulopa.` Sufficiency, measured against the meal it serves. 4 `ria nophi.` The question stands where its answer will, and any row of the ladder may answer it honestly.

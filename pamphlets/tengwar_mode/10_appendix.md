@@ -17,7 +17,6 @@
 | wh | hwesta |
 | s | silmë nuquerna |
 | h | hyarmen |
-| w | vala |
 | l | lambë |
 
 ### Vowel tehtar
@@ -43,7 +42,7 @@ Every Phi `s` carries a tehta, because every Phi syllable is open. The mode writ
 | word separator | a raised dot, optional; plain spacing suffices |
 | period | the tengwar double pusta |
 
-No other punctuation exists in any mode of writing Phi. What English marks silently, Phi speaks: `wa` (question), `sha`/`sho` (quotation), `kona` (comma of address), `ne` (the capital a name would carry).
+No other punctuation exists in any mode of writing Phi. What English marks silently, Phi speaks: `re` (question), `sha`/`sho` (quotation), `kona` (comma of address), `ne` (the capital a name would carry).
 
 ### Vocabulary of this pamphlet
 
@@ -58,7 +57,7 @@ No other punctuation exists in any mode of writing Phi. What English marks silen
 | `lothea` | love |
 | `phari` | pen |
 | `pelua` | paper |
-| `manuwe` | hand |
+| `manuwhe` | hand |
 | `phelui` | word |
 | `roela` | scroll |
 | `ruela` | path |
@@ -69,8 +68,8 @@ No other punctuation exists in any mode of writing Phi. What English marks silen
 | `keruko` | sturdy |
 | `hurao` | patient |
 | `maeli` | quiet |
-| `towe` | well |
-| `woru` | keeper |
+| `towhe` | well |
+| `whoru` | keeper |
 | `leini` | harmony |
 | `moli` | gentle |
 

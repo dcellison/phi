@@ -1,9 +1,9 @@
 {
-  "word": "welamu",
+  "word": "whelamu",
   "gloss": "elm",
-  "ipa": "/we̞.ˈlä.mu/",
+  "ipa": "/ʍe̞.ˈlä.mu/",
   "syllables": [
-    "we",
+    "whe",
     "la",
     "mu"
   ],
@@ -12,12 +12,12 @@
     "elm tree",
     "Ulmus"
   ],
-  "description": "An elm is 'welamu', a deciduous tree in the genus conventionally called *Ulmus*. A botanical or local name can identify the species or hybrid. 'shiro' (tree) is the wider word.",
-  "articulatory_notes": "Rounded 'w' glides into front 'e'. The tongue settles at the alveolar ridge for stressed lateral 'la', after which the lips meet for nasal 'm' and open onto high-back rounded 'u'.",
-  "usage_notes": "Counts may use optional 'lipha'. Tree parts follow the usual pattern: 'welamu loremi' is an elm branch and 'welamu koremu' its bark.",
+  "description": "An elm is 'whelamu', a deciduous tree in the genus conventionally called *Ulmus*. A botanical or local name can identify the species or hybrid. 'shiro' (tree) is the wider word.",
+  "articulatory_notes": "Rounded, unvoiced 'wh' opens into front 'e'. The tongue settles at the alveolar ridge for stressed lateral 'la', after which the lips meet for nasal 'm' and open onto high-back rounded 'u'.",
+  "usage_notes": "Counts may use optional 'lipha'. Tree parts follow the usual pattern: 'whelamu loremi' is an elm branch and 'whelamu koremu' its bark.",
   "examples": [
     {
-      "phi": "welamu shomelu loa.",
+      "phi": "whelamu shomelu loa.",
       "translation": "The elm gives shade."
     }
   ],

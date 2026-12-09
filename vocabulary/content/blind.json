@@ -17,7 +17,7 @@
   "usage_notes": "'narine miona' is a blind person, and 'mia narine nai' is I am blind. The quality noun is blindness. English also says blind for failing to notice or to understand; Phi says those with 'ma nila' and 'ma shelomu'.",
   "examples": [
     {
-      "phi": "mia narine nai. mia roe manuwe theo.",
+      "phi": "mia narine nai. mia roe manuwhe theo.",
       "translation": "I am blind. I read with my hands."
     },
     {
@@ -25,7 +25,7 @@
       "translation": "The blind elder knows this path."
     },
     {
-      "phi": "shia lue thowia narine nai.",
+      "phi": "shia lue thowhia narine nai.",
       "translation": "They have been blind from birth."
     }
   ],

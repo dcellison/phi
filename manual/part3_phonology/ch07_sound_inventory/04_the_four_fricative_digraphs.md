@@ -11,7 +11,7 @@ The digraphs give Phi much of its audible breath, but they do not reveal a word'
 | ph | /ɸ/ | voiceless bilabial fricative | air between the lips, without the teeth |
 | th | /θ/ | voiceless dental fricative | English "think" |
 | sh | /ʃ/ | voiceless postalveolar fricative | English "ship" |
-| wh | /ʍ/ | voiceless labial-velar sound | an unvoiced `w` |
+| wh | /ʍ/ | voiceless labial-velar sound | breath through rounded lips |
 
 ## ph at the lips
 
@@ -43,9 +43,9 @@ For **sh** /ʃ/, raise the front of the tongue behind the tooth ridge and leave 
 
 ## wh with rounded lips
 
-For **wh** /ʍ/, take the lip and tongue position for `w` but leave the vocal folds quiet. Some English accents preserve this difference in "which" and "witch". Speakers who do not have it can begin with a softly whispered `w`.
+For **wh** /ʍ/, round the lips and raise the back of the tongue as for English "w", but leave the vocal folds quiet. Some English accents keep the sound in "which". Speakers who do not have it can begin with a softly whispered "w".
 
-The voice waits for the vowel. A `wh` that begins voiced has become `w`, and Phi keeps the two apart.
+The voice waits for the vowel. Phi has no voiced `w` at all, so the letter never stands without its `h`.
 
 - `whemura` /ʍe̞.ˈmu.rä/ (dream)
 - `whelani` /ʍe̞.ˈlä.n̪i/ (welcome)

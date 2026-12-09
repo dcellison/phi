@@ -21,20 +21,20 @@ Dick is not making a philosophical point. He genuinely needs to know what quanti
 More than a century after Morris, a small constructed language called Phi began rendering his novel. Phi has no word for money or price. The same refusal covers paying and wages, as well as buying and selling. The gap is not an oversight waiting for someone to mint a word, despite the tempting metaphor. It is a refusal recorded in the language's design rulings beside its refusals of the counted hour and the measured mile. When the work reached the landing-stage, the narrator's bare question became:
 
 ```
-thelao mia muo wethalu manuwe to sepho. mia sha wia. sho to haolu.
+thelao mia muo whethalu manuwhe to sepho. mia sha ria. sho to haolu.
 CONS 1SG INTO garment hand PST send. 1SG QUOT.COMP how many. QUOT.COMP.CLOSE PST speak.
 (So I put my hand into my garment, and said, "How many?")
 ```
 
-`wia.` opens a gap for quantity. It can ask how many trees or how much water, and its answer need not be an exact numeral. Here it stands alone. Morris's narrator expects the custom of payment to tell Dick what quantity he means, but Phi has no money or price word waiting offstage to help. The grammar supplies the question; it cannot supply the missing custom. The boatman's reply begins with that absent referent and reaches the tide:
+`ria.` opens a gap for quantity. It can ask how many trees or how much water, and its answer need not be an exact numeral. Here it stands alone. Morris's narrator expects the custom of payment to tell Dick what quantity he means, but Phi has no money or price word waiting offstage to help. The grammar supplies the question; it cannot supply the missing custom. The boatman's reply begins with that absent referent and reaches the tide:
 
 ```
-wia. mia whu thia haolu thena po ma shelomu. wa thia lunisa haolu. lunisa nosa pai rato nai.
+ria. mia whu thia haolu thena po ma shelomu. re thia lunisa haolu. lunisa nosa pai rato nai.
 how many. 1SG REL 2SG speak thing POT NEG understand. Q 2SG tide speak. tide now NEAR turn be.
 ("How many? I don't quite understand what you are asking about. Do you mean the tide? If so, it is close on the turn now.")
 ```
 
-Morris wrote that confusion in 1890. Phi did not produce it unprompted; the source already turns on a payment question that no longer makes sense. The current rendering changes the context-laden "How much?" to bare `wia`, keeps the service distinct through `phelamo`, and lets Dick make the same guess. A joke crossing languages usually requires supervised travel. This one had already packed for the river.
+Morris wrote that confusion in 1890. Phi did not produce it unprompted; the source already turns on a payment question that no longer makes sense. The current rendering changes the context-laden "How much?" to bare `ria`, keeps the service distinct through `phelamo`, and lets Dick make the same guess. A joke crossing languages usually requires supervised travel. This one had already packed for the river.
 
 This book stays with the language behind that meeting. It is not a textbook; Phi's manual, primer, and texts already do that work. Instead, it asks why one person built a language that refuses the price tag and the clock, and what the sciences of language and mind permit such a language to claim. The answer is less than popular accounts sometimes promise, and the book will show its working. It also asks what someone can honestly gain by learning Phi now, and what might happen if some of its words travel beyond the person and repository where they began. Where the evidence is small, the book says small.
 
@@ -46,4 +46,4 @@ Morris, William. 1891. News from Nowhere; or, An Epoch of Rest. London: Reeves a
 
 ### Phi sources
 
-The Phi material in this chapter comes from `texts/news_from_nowhere/chapter_02.md` and its source witness, `texts/news_from_nowhere/source.txt`. The `wia` entry is in `vocabulary/function/interrogative/how-many.json`, while the exchange ruling is in `canon.md`.
+The Phi material in this chapter comes from `texts/news_from_nowhere/chapter_02.md` and its source witness, `texts/news_from_nowhere/source.txt`. The `ria` entry is in `vocabulary/function/interrogative/how-many.json`, while the exchange ruling is in `canon.md`.

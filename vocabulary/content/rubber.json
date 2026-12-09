@@ -1,10 +1,10 @@
 {
-  "word": "luwaro",
+  "word": "luwharo",
   "gloss": "rubber",
-  "ipa": "/lu.ˈwä.ro̞/",
+  "ipa": "/lu.ˈʍä.ro̞/",
   "syllables": [
     "lu",
-    "wa",
+    "wha",
     "ro"
   ],
   "pos": "noun",
@@ -12,13 +12,13 @@
     "elastic rubber",
     "elastomer"
   ],
-  "description": "An elastic material that can deform under force and recover much of its earlier shape is 'luwaro'. Rubber may come from plant latex or synthetic production, and its behaviour changes with formulation and age. 'luwi' (flexible) describes ease of bending; rubber adds elastic recovery.",
-  "articulatory_notes": "Lateral 'l' releases into rounded high-back 'u'. The lips narrow for voiced 'w' and open onto stressed 'a'; a tap or brief trill finishes in rounded 'o'.",
-  "sound_symbolism": "Both 'luwaro' and 'luwi' (flexible) begin with lateral 'lu' and a rounded glide. The shared mouth movement offers an audible link, while the longer rubber word returns through a final tap and rounded vowel.",
-  "usage_notes": "A shoe or other object can take 'luwaro' directly as its material. The product identity supplies the elastomer and additives; hardness, ageing, and safety belong to that particular object and use.",
+  "description": "An elastic material that can deform under force and recover much of its earlier shape is 'luwharo'. Rubber may come from plant latex or synthetic production, and its behaviour changes with formulation and age. 'luwhi' (flexible) describes ease of bending; rubber adds elastic recovery.",
+  "articulatory_notes": "Lateral 'l' releases into rounded high-back 'u'. The lips narrow for unvoiced 'wh' and open onto stressed 'a'; a tap or brief trill finishes in rounded 'o'.",
+  "sound_symbolism": "Both 'luwharo' and 'luwhi' (flexible) begin with lateral 'lu' and a rounded breath. The shared mouth movement offers an audible link, while the longer rubber word returns through a final tap and rounded vowel.",
+  "usage_notes": "A shoe or other object can take 'luwharo' directly as its material. The product identity supplies the elastomer and additives; hardness, ageing, and safety belong to that particular object and use.",
   "examples": [
     {
-      "phi": "ha palowe luwaro nai.",
+      "phi": "ha palowhe luwharo nai.",
       "translation": "This shoe is rubber."
     }
   ],

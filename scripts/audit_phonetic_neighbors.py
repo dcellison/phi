@@ -29,7 +29,6 @@ CONSONANT_FEATURES = {
     "p": ("bilabial", "stop", 0),
     "ph": ("bilabial", "fricative", 0),
     "m": ("bilabial", "nasal", 1),
-    "w": ("labial-velar", "approximant", 1),
     "wh": ("labial-velar", "fricative", 0),
     "t": ("dental", "stop", 0),
     "th": ("dental", "fricative", 0),

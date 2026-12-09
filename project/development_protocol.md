@@ -25,7 +25,7 @@ This "announce then deliver" principle creates transparent communication where a
 ## Core Constraints Checklist
 
 ### Phonological Requirements
-- [ ] **Uses only permitted sounds**: C={h,k,l,m,n,p,r,s,t,w}, F={ph,th,sh,wh}, V={a,e,i,o,u}
+- [ ] **Uses only permitted sounds**: C={h,k,l,m,n,p,r,s,t}, F={ph,th,sh,wh}, V={a,e,i,o,u}; the letter `w` occurs only inside `wh`
 - [ ] **The fricative digraphs (F) are**: ph=/ɸ/, th=/θ/, sh=/ʃ/, wh=/ʍ/
 - [ ] **Follows (C)CV structure**: Single consonants OR fricative digraphs only
 - [ ] **Maintains vowel hiatus**: Each vowel = separate syllable (no diphthongs)
@@ -39,10 +39,10 @@ This "announce then deliver" principle creates transparent communication where a
 
 ### Structural Hierarchy
 The full function-word shape charter is a canon ruling (see `/canon.md`); the checklist summarizes it.
-- [ ] **Plain single syllable (CV)**: Reserved for particles and base numerals (mu, ta, wi); particles never take fricative digraphs
-- [ ] **Fricative single syllable (FV)**: The bracketing shape, reserved for the seven complementizers; one digraph per frame, with -o closing and -a opening, except the question opener `phe` (tha tho, phe pho, sha sho), and the unpaired relativizer whu. Keep `wu` empty: a merged /ʍ/ must land on nothing
-- [ ] **Hiatus disyllable ((C)V.V)**: The relator shape — prepositions (mua, thue, wei), core pronouns (mia, thia, shia, hia), clause-relators (lao, pheo, phoe, shai, whau), and scale units (shao, phoi, lau, rei)
-- [ ] **Plain disyllable (CV.CV)**: The frame shape — frame conjunctions, classifiers, the vocative, and the -so pronoun pair (miso, wiso)
+- [ ] **Plain single syllable (CV)**: Reserved for particles and base numerals (mu, ta, ri); particles never take fricative digraphs
+- [ ] **Fricative single syllable (FV)**: The bracketing shape, reserved for the seven complementizers; one digraph per frame, with -o closing and -a opening, except the question opener `phe` (tha tho, phe pho, sha sho), and the unpaired relativizer whu
+- [ ] **Hiatus disyllable ((C)V.V)**: The relator shape — prepositions (mua, thue, seu), core pronouns (mia, thia, shia, hia), clause-relators (lao, pheo, phoe, shai, whau), and scale units (shao, phoi, lau, rei)
+- [ ] **Plain disyllable (CV.CV)**: The frame shape — frame conjunctions, classifiers, the vocative, and the -so pronoun pair (miso, riso)
 - [ ] **Multi-syllable**: Required for content words; quantifiers, discourse markers (fricative-initial — the breath before reframing), and interrogatives are content-shaped (2-3 syllables)
 
 ### Sound and articulation review
@@ -72,7 +72,7 @@ A new word records a pillar only when its connection is direct and specific. A w
 - [ ] **Keep the core value-explicit**: Record what a choice favors, what it makes difficult, and whose needs it may fail to serve
 - [ ] **Analyze violence and domination without normalizing them**: Prefer Phi descriptions when they expose a mechanism; preserve source testimony separately when faithful wording is required
 - [ ] **Keep the peace-linguistic refusal explicit**: Do not coin generic conflict or direct roots centred on violence, fighting, attack, defence, hunting, killing, weapons, enemies, or war; retain words that support care, consent, warning, testimony, accountability, protection, redress, and repair
-- [ ] **Prefer holistic concepts**: Combine rather than separate (e.g., womu = house+belonging, the dwelling-heart)
+- [ ] **Prefer holistic concepts**: Combine rather than separate (e.g., whomu = house+belonging, the dwelling-heart)
 - [ ] **Use compositional strategies**: Build complex ideas from simple roots
 - [ ] **Enable exact translation**: Concepts should carry difficult source claims without collapsing them into convenient near-synonyms
 - [ ] **Review refusals case by case**: A refusal must not obstruct care, self-identification, consent, safety, testimony, or philosophical critique
@@ -99,13 +99,12 @@ The protocol is a quality checklist, not a burden-of-proof process. Phi is a per
 - Keep Phi liquid and airy (canon, *Phi's sound is liquid and airy*): do not put a stop inside a word to make it distinct. When an interior needs a soft consonant, reach for `n` or `m` before another `l` or `r`; `h` is a breath and may stand inside a word too. At the front of a word, `t` and `h` have the most room, and `e` is the least used final vowel: lean toward them where the word's sound allows. Prefer an ending other than the fullest ones (`-elu`, `-elo`, `-oru`, `-ira`, `-eli`)
 - Ensure phonological rules are met
 - **Run the collision check**: `python3 scripts/validate_examples.py neighbors <candidate>`
-  - REJECT any content-word candidate one sound or one letter from an existing content word. A fricative digraph counts as the one sound it is, so `th` against `m` is a single step. Existing function words are exempt from this content-word rule: particles, prepositions, and the rest are identified by slot and position as well as by shape, and the closed particle inventory contains inherited minimal pairs by necessity in a fifty-form space
+  - REJECT any content-word candidate one sound or one letter from an existing content word. A fricative digraph counts as the one sound it is, so `th` against `m` is a single step. Existing function words are exempt from this content-word rule: particles, prepositions, and the rest are identified by slot and position as well as by shape, and the closed particle inventory contains inherited minimal pairs by necessity in a forty-five-form space
   - The designed opener/closer paradigms are the sole same-class exception in the current inventory: each grammatical clause pair shares its onset and contrasts its vowel (`tha tho`, `sha sho`, `phe pho`)
   - A content-word candidate may stand one step from a function word where position disambiguates; add a useful warning to `usage_notes` when running speech could still invite confusion
-  - **Never let `wh` against `w` be the only difference** between a candidate and any existing word, in any position and whatever the word classes. Most English speakers merge the two sounds, so the pair would be one word for them; the validator rejects it outright and no baseline grandfathers it. The other three digraphs may stand beside their plain consonants, judged by ear
-  - That `wh` line is the only one of its kind and sets no precedent for the other three digraphs. Phi specifies how a word should sound and expects care in the saying, rather than reshaping its vocabulary to survive every accent's substitutions. A hard contrast is the speaker's to master; `wh` against `w` was barred because the majority pronunciation no longer holds it at all, so nothing is left to master. Canon's ruling *One pronunciation* is the working policy: the lexicon IPA is how a word is said, and no substitute realization is accepted
+  - Plain `w` is not a sound of Phi (canon, *Plain `w` is not a sound of Phi*): a candidate carries the letter only inside `wh`. The other three digraphs may stand beside their plain consonants, judged by ear. Phi specifies how a word should sound and expects care in the saying, rather than reshaping its vocabulary to survive every accent's substitutions; canon's ruling *One pronunciation* is the working policy
   - For natural opposites (left/right, give/take), prefer maximal phonetic dissimilarity, never a minimal pair
-  - Prefer three syllables unless the concept truly belongs to the daily round: the two-syllable space is the most collision-congested (about five thousand legal forms, heavily grandfathered), while three syllables offer more than 360,000 legal forms and remain the absolute lexical maximum
+  - Prefer three syllables unless the concept truly belongs to the daily round: the two-syllable space is the most collision-congested (about forty-four hundred legal forms, heavily grandfathered), while three syllables offer more than 290,000 legal forms and remain the absolute lexical maximum
 
 ### Step 3: Hiatus Check
 - Map all syllable breaks (use dots: CV.V.CV)

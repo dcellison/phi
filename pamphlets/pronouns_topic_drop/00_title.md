@@ -10,7 +10,7 @@ By the end of this pamphlet, you will be able to:
 
 - Use `mia`, `thia`, and `shia` in every role, one form throughout
 - Build we, you all, and they with the plural particle, and keep two plurals apart in one clause
-- Send an action back to its actor with `miso` and between actors with `wiso`
+- Send an action back to its actor with `miso` and between actors with `riso`
 - Point near and far with `ha` and `ra`, before a noun and standing alone
 - Drop an established subject cleanly, and restore it the moment two referents compete
 - Hear where a possessor reading needs structure, and where a bare pronoun is the subject
@@ -25,7 +25,7 @@ This pamphlet assumes the sentence patterns in manual chapter 10. Chapter 13 is 
 2. Case from position
 3. Building we
 4. Back to yourself: `miso`
-5. Between each other: `wiso`
+5. Between each other: `riso`
 6. Pointing: `ha` and `ra`
 7. The dropped subject
 8. Common errors

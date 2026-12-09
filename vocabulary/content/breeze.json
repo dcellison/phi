@@ -1,22 +1,22 @@
 {
-  "word": "sihewa",
+  "word": "sihewha",
   "gloss": "breeze",
-  "ipa": "/si.ˈhe̞.wä/",
+  "ipa": "/si.ˈhe̞.ʍä/",
   "syllables": [
     "si",
     "he",
-    "wa"
+    "wha"
   ],
   "pos": "noun",
   "search_terms": [
     "light wind"
   ],
-  "description": "'sihewa' selects light wind, felt as a modest movement of air against skin, leaves, cloth, or water. It may cool a warm place, though a cold breeze can make the same place less comfortable. 'howeli' (wind) covers the full range of ordinary moving air.",
-  "articulatory_notes": "Narrow the airstream along the centre of the tongue for unvoiced 's' and move into high-front 'i'. Open the glottis for 'h' and let the breath enter stressed middle-height front 'e'. Round the lips and raise the back of the tongue for the 'w' glide, then open into central 'a'.",
-  "sound_symbolism": "No complete closure interrupts the word. Its sibilant, open glottal breath, and final glide keep a thin stream of air moving through all three syllables, which suits a light wind as an embodied mnemonic.",
+  "description": "'sihewha' selects light wind, felt as a modest movement of air against skin, leaves, cloth, or water. It may cool a warm place, though a cold breeze can make the same place less comfortable. 'howheli' (wind) covers the full range of ordinary moving air.",
+  "articulatory_notes": "Narrow the airstream along the centre of the tongue for unvoiced 's' and move into high-front 'i'. Open the glottis for 'h' and let the breath enter stressed middle-height front 'e'. Round the lips and raise the back of the tongue for unvoiced 'wh', then open into central 'a'.",
+  "sound_symbolism": "No complete closure interrupts the word. Its sibilant, open glottal breath, and final breath keep a thin stream of air moving through all three syllables, which suits a light wind as an embodied mnemonic.",
   "examples": [
     {
-      "phi": "sihewa lo lirowa pesa.",
+      "phi": "sihewha lo lirowha pesa.",
       "translation": "A breeze pushes the leaves."
     }
   ],

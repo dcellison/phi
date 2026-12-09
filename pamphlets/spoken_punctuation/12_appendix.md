@@ -4,8 +4,8 @@
 
 | English commonly writes | Phi form | Scope |
 |---|---|---|
-| `?` after a direct yes-or-no question | `wa` | Slot 0 before the complete proposition |
-| `?` after a content question | one of `sua`, `hina`, `weno`, `kua`, `misa`, `thela`, or `wia` | one gap in the answer's position; `misa` uses its fixed reason position |
+| `?` after a direct yes-or-no question | `re` | Slot 0 before the complete proposition |
+| `?` after a content question | one of `sua`, `hina`, `wheno`, `kua`, `misa`, `thela`, or `ria` | one gap in the answer's position; `misa` uses its fixed reason position |
 | a question inside a statement | `phe ... pho` | embedded question, yes/no or content, before the matrix predicate |
 | quotation marks | `sha ... sho` | exact grammatical Phi wording before a speaking, inquiry, or hearing predicate |
 | a comma of address | `kona` | extra-clausal vocative with its own period |
@@ -33,7 +33,7 @@
 |---|---|---|---|
 | `kia` | hello | `nea` | aha |
 | `pao` | goodbye | `nuo` | um |
-| `lia` | yes | `wao` | wow |
+| `lia` | yes | `whao` | wow |
 | `tua` | no | `lua` | lovely |
 | `mio` | mmhm | `sai` | ouch |
 | `hao` | pardon | `halu` | aww |
@@ -46,8 +46,8 @@ Each is a complete utterance with its own period, and each keeps its lexical mea
 
 ## Working rules
 
-- "Spoken punctuation" is a teaching analogy. `wa`, `kona`, `ne`, and the complementizers remain grammatical words with exact distributions.
-- `wa` asks a direct yes-or-no question. A direct content question uses its gap-word. Every embedded question uses `phe ... pho`, with any gap-word kept inside the frame.
+- "Spoken punctuation" is a teaching analogy. `re`, `kona`, `ne`, and the complementizers remain grammatical words with exact distributions.
+- `re` asks a direct yes-or-no question. A direct content question uses its gap-word. Every embedded question uses `phe ... pho`, with any gap-word kept inside the frame.
 - `sha ... sho` claims exact Phi wording. Source wording in another language stays outside the Phi passage.
 - A `kona` phrase is extra-clausal. A proper name within it keeps `ne` in neutral or portable Phi.
 - Clause families do not share one generic boundary marker.
@@ -70,4 +70,4 @@ The validator enforces lowercase, period-only Phi inside recognized examples and
 - [Manual chapter 21](../../manual/part6_mastery/ch21_social_context/01_the_vocative_kona.md) for direct address and [chapter 23](../../manual/part6_mastery/ch23_source_material/01_where_source_material_lives.md) for source material
 - The complementizer, naming, and source-material pamphlets for extended practice
 
-`wa thia towe nai.` ends with the same period as an assertion. Its first syllable is enough to tell the listener which sentence they have entered.
+`re thia towhe nai.` ends with the same period as an assertion. Its first syllable is enough to tell the listener which sentence they have entered.

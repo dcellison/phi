@@ -1,22 +1,22 @@
-# 1 · womu
+# 1 · whomu
 
 *One sentence shape lives in this chapter: a thing, then something true about it, then* **nai**. *That closing word is the quiet "is" of Phi: it arrives last, after you already know what is being said about what. Read each scene aloud twice.*
 
 ## I
 
-> **womu thiku nai.**
-> **silawo whalo nai.**
-> **womu welao nai.**
-> **silawo welao nai.**
+> **whomu thiku nai.**
+> **silawho whalo nai.**
+> **whomu whelao nai.**
+> **silawho whelao nai.**
 
 | new word | say it | it means |
 |---|---|---|
-| womu | wo · mu | home |
+| whomu | who · mu | home |
 | thiku | thi · ku | small |
 | nai | na · i | is |
-| silawo | si · la · wo | village |
+| silawho | si · la · who | village |
 | whalo | wha · lo | large |
-| welao | we · la · o | good |
+| whelao | whe · la · o | good |
 
 *A small home, a large village, and both of them good. Notice what your ear already learned: the describing word comes before* nai, *and* nai *closes the door.*
 

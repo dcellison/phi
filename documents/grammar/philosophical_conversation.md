@@ -61,7 +61,7 @@ This is intentionally marked provisional: `rilano` is stronger than English *ret
 ### Confirm understanding without agreement
 
 ```
-mia shelomu. whekai mia ma nawo.
+mia shelomu. whekai mia ma nawho.
 1SG understand. CONTR 1SG NEG agree.
 (I understand. However, I do not agree.)
 ```
@@ -87,7 +87,7 @@ A fuller suspension should state what is waiting: a decision, more evidence, res
 ### Consent and refusal
 
 ```
-mia nawo.
+mia nawho.
 1SG agree.
 (I agree.)
 
@@ -101,7 +101,7 @@ Agreement with a proposition should use `tha … tho`; agreement with a person u
 ### Request a source form
 
 ```
-pi wa thia phelui po haolu.
+pi re thia phelui po haolu.
 POL Q 2SG word POT speak.
 (Could you say the word?)
 ```

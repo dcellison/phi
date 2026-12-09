@@ -26,7 +26,7 @@ Everything else is the proposer's work: `word`, `gloss`, `pos`, `description`, `
 
 The site already ships `lexicon.json` to the client for the explorer, so the whole lexicon with parts of speech is available in the page with no server and no new build step. Every check below runs while the proposer types, and each failure names the rule and the conflicting word.
 
-Phonotactics first: onsets drawn from the ten consonants and four digraphs, vowels from the five, an onset on the first syllable, every syllable open, no sequence of three vowels, no repeated syllable that carries an onset, and a total of two or three syllables. One syllable is reserved for particles and base numerals, and four is above the lexical ceiling.
+Phonotactics first: onsets drawn from the nine consonants and four digraphs, vowels from the five, an onset on the first syllable, every syllable open, no sequence of three vowels, no repeated syllable that carries an onset, and a total of two or three syllables. One syllable is reserved for particles and base numerals, and four is above the lexical ceiling.
 
 Then the collision check, which is the one that matters most. A candidate one sound or one letter from an existing content word is rejected outright. A candidate that close to a function word is allowed only when position disambiguates, and the form requires `usage_notes` before it will accept one. This mirrors the ratchet in `documents/validation/minimal_pairs_baseline.txt`, which holds 760 grandfathered pairs and may only shrink, so a proposal that would add a new pair cannot be accepted at all.
 

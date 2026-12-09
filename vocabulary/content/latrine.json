@@ -18,7 +18,7 @@
   "usage_notes": "Latrines are countable. Location and access can be described with the water use. Maintenance and the treatment path belong to the same account. Exact health instructions and technical classifications remain with their sources.",
   "examples": [
     {
-      "phi": "ha womu muneki phelu.",
+      "phi": "ha whomu muneki phelu.",
       "translation": "This home has a latrine."
     }
   ],

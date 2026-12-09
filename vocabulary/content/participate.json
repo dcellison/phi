@@ -1,10 +1,10 @@
 {
-  "word": "pawela",
+  "word": "pawhela",
   "gloss": "participate",
-  "ipa": "/pä.ˈwe̞.lä/",
+  "ipa": "/pä.ˈʍe̞.lä/",
   "syllables": [
     "pa",
-    "we",
+    "whe",
     "la"
   ],
   "pos": "verb",
@@ -13,12 +13,12 @@
     "take part",
     "join in"
   ],
-  "description": "At a meeting, someone listens to the discussion and takes part in the decision. 'pawela' is active involvement in an activity or unfolding process; being present nearby is not enough. A person can participate without agreeing with the outcome or adding a separate contribution.",
-  "articulatory_notes": "Close the lips for unvoiced 'p' and release them into open central unrounded 'a'. Round the lips and raise the back of the tongue for voiced 'w', then move forward and unround into stressed middle-height 'e'. Touch the tongue tip to the alveolar ridge for voiced 'l', let air pass along its sides, and finish with open central 'a'.",
-  "usage_notes": "The activity or process commonly appears in a locative phrase with 'mua'. The event-noun rule supplies participation. 'ruweli' (access) may end at reaching or using something, 'wemari' (member) is a recognised status, and 'shorema' (contribute) adds something to shared work.",
+  "description": "At a meeting, someone listens to the discussion and takes part in the decision. 'pawhela' is active involvement in an activity or unfolding process; being present nearby is not enough. A person can participate without agreeing with the outcome or adding a separate contribution.",
+  "articulatory_notes": "Close the lips for unvoiced 'p' and release them into open central unrounded 'a'. Round the lips and raise the back of the tongue for unvoiced 'wh', then move forward and unround into stressed middle-height 'e'. Touch the tongue tip to the alveolar ridge for voiced 'l', let air pass along its sides, and finish with open central 'a'.",
+  "usage_notes": "The activity or process commonly appears in a locative phrase with 'mua'. The event-noun rule supplies participation. 'ruwheli' (access) may end at reaching or using something, 'whemari' (member) is a recognised status, and 'shorema' (contribute) adds something to shared work.",
   "examples": [
     {
-      "phi": "mia mua lona pawela.",
+      "phi": "mia mua lona pawhela.",
       "translation": "I participate in the meeting."
     }
   ],

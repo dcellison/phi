@@ -1,18 +1,18 @@
 {
-  "word": "weoli",
+  "word": "wheoli",
   "gloss": "reed",
-  "ipa": "/we̞.ˈo̞.li/",
+  "ipa": "/ʍe̞.ˈo̞.li/",
   "syllables": [
-    "we",
+    "whe",
     "o",
     "li"
   ],
   "pos": "noun",
-  "description": "In shallow water or wet ground, a tall grass-like plant with a stiff or hollow stem may be 'weoli'. The everyday reed category crosses several botanical families, so species identification belongs to the local or scientific name. 'whelina' (grass) is broader.",
-  "articulatory_notes": "Voiced 'w' begins with rounded lips and glides into front 'e'. Stressed rounded 'o' stands apart across the hiatus; lateral 'l' then touches the alveolar ridge and releases into high-front 'i'.",
+  "description": "In shallow water or wet ground, a tall grass-like plant with a stiff or hollow stem may be 'wheoli'. The everyday reed category crosses several botanical families, so species identification belongs to the local or scientific name. 'whelina' (grass) is broader.",
+  "articulatory_notes": "Unvoiced 'wh' begins with rounded lips and opens into front 'e'. Stressed rounded 'o' stands apart across the hiatus; lateral 'l' then touches the alveolar ridge and releases into high-front 'i'.",
   "examples": [
     {
-      "phi": "weoli mua phialu kerime thuroa.",
+      "phi": "wheoli mua phialu kerime thuroa.",
       "translation": "Reeds grow at the water's edge."
     }
   ],

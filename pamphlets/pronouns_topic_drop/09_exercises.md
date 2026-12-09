@@ -8,8 +8,8 @@ For each sentence, name the role of every pronoun.
 
 1. `thia mia nila.`
 2. `mia lo thia whaline.`
-3. `thia wei mia shua.`
-4. `mia lohau welao nai.`
+3. `thia seu mia shua.`
+4. `mia lohau whelao nai.`
 5. `lo mia lo shia nila.`
 
 ## Part B: Build the clause
@@ -28,7 +28,7 @@ Render each English sentence in Phi.
 Some items are ungrammatical, some are grammatical but claim the wrong thing for the stated intent, and some are fine. Judge each.
 
 12. `mia lohau nai.` intended as "I have a dog."
-13. `*mia wiso nila.` intended as "we see each other."
+13. `*mia riso nila.` intended as "we see each other."
 14. `lo mia miso nila.` intended as "we see each other."
 15. `*lo ha melu` intended as "these friends."
 16. `mia shelu theo. shelomu.` as a two-sentence account.
@@ -45,9 +45,9 @@ Apply topic-drop where it is safe, and restore the subject where it is not.
 ## Part E: Translate
 
 21. `su lo mia lo ha ru thape.`
-22. `mia nela thia wiso lothea.`
+22. `mia nela thia riso lothea.`
 23. `whu mia to nila peloru mioru nai. thuroa.`
-24. `lo mia wepu. thia ma wepu.`
+24. `lo mia whepu. thia ma whepu.`
 
 ---
 
@@ -55,15 +55,15 @@ Apply topic-drop where it is safe, and restore the subject where it is not.
 
 ### Part A
 
-1. `thia` subject, `mia` object: you see me. 2. `mia` subject, `lo thia` plural object: I thank you all. 3. `thia` subject, `mia` object of the preposition `wei`: you come to me. 4. `mia` possessor inside the subject phrase: my dog is good, and the reading is unambiguous because "I am a good dog" would order the words `mia welao lohau nai.` 5. `lo mia` plural subject, `lo shia` plural object: we see them, the seam falling where the subject phrase ends.
+1. `thia` subject, `mia` object: you see me. 2. `mia` subject, `lo thia` plural object: I thank you all. 3. `thia` subject, `mia` object of the preposition `seu`: you come to me. 4. `mia` possessor inside the subject phrase: my dog is good, and the reading is unambiguous because "I am a good dog" would order the words `mia whelao lohau nai.` 5. `lo mia` plural subject, `lo shia` plural object: we see them, the seam falling where the subject phrase ends.
 
 ### Part B
 
-6. `thia miso sano.` 7. `lo mia miso theala.` 8. `lo shia wiso sano.` 9. `mia nela thia wiso lothea.` 10. `ra shiro ru whalo nai.` 11. `mia ha nai.`
+6. `thia miso sano.` 7. `lo mia miso theala.` 8. `lo shia riso sano.` 9. `mia nela thia riso lothea.` 10. `ra shiro ru whalo nai.` 11. `mia ha nai.`
 
 ### Part C
 
-12. Wrong for the meaning: it says "I am a dog." Ownership takes `phelu`: `mia lohau phelu.` 13. Ungrammatical: the reciprocal needs a plural subject. `lo mia wiso nila.` 14. Grammatical but the mirror, not the meeting: it says we see ourselves. `lo mia wiso nila.` 15. Ungrammatical for the meaning: before a noun the deictic leads. `ha lo melu.` 16. Fine, defend it: the first sentence establishes `mia`, the second drops it while it remains recoverable. This is the pattern working exactly as designed.
+12. Wrong for the meaning: it says "I am a dog." Ownership takes `phelu`: `mia lohau phelu.` 13. Ungrammatical: the reciprocal needs a plural subject. `lo mia riso nila.` 14. Grammatical but the mirror, not the meeting: it says we see ourselves. `lo mia riso nila.` 15. Ungrammatical for the meaning: before a noun the deictic leads. `ha lo melu.` 16. Fine, defend it: the first sentence establishes `mia`, the second drops it while it remains recoverable. This is the pattern working exactly as designed.
 
 ### Part D
 
@@ -71,4 +71,4 @@ Apply topic-drop where it is safe, and restore the subject where it is not.
 
 ### Part E
 
-21. Let us burn these thoroughly. `lo ha` points at the group already in view without repeating its noun. 22. You and I love each other: coordination builds the pair, and `wiso` carries the love between them. 23. The flower that I saw is beautiful. It grows: the relative clause builds the subject once, and the next sentence needs only a verb. 24. We go. You do not go: the contrast clause draws the line that `lo mia` alone leaves open.
+21. Let us burn these thoroughly. `lo ha` points at the group already in view without repeating its noun. 22. You and I love each other: coordination builds the pair, and `riso` carries the love between them. 23. The flower that I saw is beautiful. It grows: the relative clause builds the subject once, and the next sentence needs only a verb. 24. We go. You do not go: the contrast clause draws the line that `lo mia` alone leaves open.

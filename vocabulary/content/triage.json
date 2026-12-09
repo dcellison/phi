@@ -1,11 +1,11 @@
 {
-  "word": "kithawu",
+  "word": "kithawhu",
   "gloss": "triage",
-  "ipa": "/ki.ˈθä.wu/",
+  "ipa": "/ki.ˈθä.ʍu/",
   "syllables": [
     "ki",
     "tha",
-    "wu"
+    "whu"
   ],
   "pos": "verb",
   "valency": "transitive",
@@ -13,12 +13,12 @@
     "prioritize care",
     "care priority"
   ],
-  "description": "When current needs exceed the care immediately available, participants 'kithawu' by setting an order for assessment or care. That order belongs to a stated situation and criteria, and it can change as either one changes. Triage arranges the next actions; it never ranks the worth of the people waiting for them.",
-  "articulatory_notes": "Close the back of the tongue against the soft palate for unvoiced 'k' and release into high-front unrounded 'i'. Rest the tongue tip lightly against the upper teeth for unvoiced 'th', pass air along it, and open into stressed central 'a'. Round the lips and raise the back of the tongue for voiced 'w', then continue into high-back rounded 'u'.",
-  "usage_notes": "The affected people may be the object, or 'kithawu' can stand alone when the process is already clear. Noun use gives triage. Criteria and constraints make the priority intelligible. Available care, uncertainty, and review finish the account without being packed into the verb.",
+  "description": "When current needs exceed the care immediately available, participants 'kithawhu' by setting an order for assessment or care. That order belongs to a stated situation and criteria, and it can change as either one changes. Triage arranges the next actions; it never ranks the worth of the people waiting for them.",
+  "articulatory_notes": "Close the back of the tongue against the soft palate for unvoiced 'k' and release into high-front unrounded 'i'. Rest the tongue tip lightly against the upper teeth for unvoiced 'th', pass air along it, and open into stressed central 'a'. Round the lips and raise the back of the tongue for unvoiced 'wh', then continue into high-back rounded 'u'.",
+  "usage_notes": "The affected people may be the object, or 'kithawhu' can stand alone when the process is already clear. Noun use gives triage. Criteria and constraints make the priority intelligible. Available care, uncertainty, and review finish the account without being packed into the verb.",
   "examples": [
     {
-      "phi": "shia lo miona kithawu.",
+      "phi": "shia lo miona kithawhu.",
       "translation": "They triage people."
     }
   ],

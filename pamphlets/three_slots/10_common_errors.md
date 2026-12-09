@@ -12,15 +12,15 @@ Tense precedes negation. English places "not" among its auxiliaries in ways that
 
 ### Error 2: putting two particles in one rank
 
-**Wrong:** `suliwa hi ti nai.`
+**Wrong:** `suliwha hi ti nai.`
 
-`hi` and `ti` are both evidentials. If the speaker intends to make both source claims, each needs its own clause: `suliwa hi nai. suliwa ti nai.` One clause presents direct perception; the other presents a received report. The one permitted same-rank pair is `se ka` in the voice rank.
+`hi` and `ti` are both evidentials. If the speaker intends to make both source claims, each needs its own clause: `suliwha hi nai. suliwha ti nai.` One clause presents direct perception; the other presents a received report. The one permitted same-rank pair is `se ka` in the voice rank.
 
 ### Error 3: dropping a needed tense
 
-**Wrong for "They left":** `shia wepu.`
+**Wrong for "They left":** `shia whepu.`
 
-**Right:** `shia to wepu.`
+**Right:** `shia to whepu.`
 
 The bare verb is present. A past main clause therefore needs `to`. The reverse error is adding past tense to a general statement that is not located in the past.
 
@@ -46,15 +46,15 @@ The sentence says that the water was not given without identifying a giver. That
 
 ### Error 7: restricting a quantity with `li`
 
-**Wrong:** `li ta shao lipha powea.`
+**Wrong:** `li ta shao lipha powhea.`
 
-`li` restricts identity, not quantity. The count is `ta shao lipha powea`. If the amount fails to meet a relevant need, `henoi ma nai.` adds that judgement. The two thoughts are clearer when neither is asked to impersonate the other.
+`li` restricts identity, not quantity. The count is `ta shao lipha powhea`. If the amount fails to meet a relevant need, `henoi ma nai.` adds that judgement. The two thoughts are clearer when neither is asked to impersonate the other.
 
 ### Error 8: filing the vocative under Slot 0
 
-**Wrong:** `kona melu wa thia towe nai.`
+**Wrong:** `kona melu re thia towhe nai.`
 
-**Right:** `kona melu. wa thia towe nai.`
+**Right:** `kona melu. re thia towhe nai.`
 
 `kona` is an extra-clausal utterance, not a particle. The period marks a structural boundary between the call and the question.
 

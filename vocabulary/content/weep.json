@@ -1,11 +1,11 @@
 {
-  "word": "nuhewa",
+  "word": "nuhewha",
   "gloss": "weep",
-  "ipa": "/n̪u.ˈhe̞.wä/",
+  "ipa": "/n̪u.ˈhe̞.ʍä/",
   "syllables": [
     "nu",
     "he",
-    "wa"
+    "wha"
   ],
   "pos": "verb",
   "valency": "intransitive",
@@ -13,18 +13,18 @@
     "cry",
     "shed tears"
   ],
-  "description": "A child in pain and an adult meeting long-awaited relief may both 'nuhewa': tears are flowing. Sadness and grief are common causes, but the verb leaves room for joy, bodily irritation, exhaustion, or a cause not yet known. 'nuhemi' (grieve) is the continuing process after loss; weeping is the visible bodily event.",
-  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for voiced dental 'n', carry the voice through the nose, and raise the back of the tongue for high-back rounded 'u'. Let unvoiced air pass through the open glottis into stressed middle-height front unrounded 'e'. Round the lips and raise the back of the tongue for voiced 'w', then open into central 'a'.",
-  "sound_symbolism": "'nuhe' (sadness) is heard whole at the opening of 'nuhewa' before the word rounds into 'wa'; 'nuhemi' (grieve) shares that opening but closes nasally. The family resemblance is audible, and the rounded glide gives 'nuhewa' its own open finish.",
-  "usage_notes": "Intransitive 'nuhewa' takes the person weeping as its subject. Tense and aspect can distinguish the onset, duration, or end, while a nearby phrase states the cause when that is known. The noun use gives weeping or an episode of tears; 'mirae phialu' names the tears themselves.",
+  "description": "A child in pain and an adult meeting long-awaited relief may both 'nuhewha': tears are flowing. Sadness and grief are common causes, but the verb leaves room for joy, bodily irritation, exhaustion, or a cause not yet known. 'nuhemi' (grieve) is the continuing process after loss; weeping is the visible bodily event.",
+  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for voiced dental 'n', carry the voice through the nose, and raise the back of the tongue for high-back rounded 'u'. Let unvoiced air pass through the open glottis into stressed middle-height front unrounded 'e'. Round the lips and raise the back of the tongue for unvoiced 'wh', then open into central 'a'.",
+  "sound_symbolism": "'nuhe' (sadness) is heard whole at the opening of 'nuhewha' before the word rounds into 'wha'; 'nuhemi' (grieve) shares that opening but closes nasally. The family resemblance is audible, and the rounded breath gives 'nuhewha' its own open finish.",
+  "usage_notes": "Intransitive 'nuhewha' takes the person weeping as its subject. Tense and aspect can distinguish the onset, duration, or end, while a nearby phrase states the cause when that is known. The noun use gives weeping or an episode of tears; 'mirae phialu' names the tears themselves.",
   "examples": [
     {
-      "phi": "lopia nuhewa.",
+      "phi": "lopia nuhewha.",
       "translation": "The child weeps."
     }
   ],
   "pillars": {
-    "peace-linguistics-practices": "Visible distress can be named without assigning its cause or demanding that the person explain it. 'nuhewa' leaves the person room for privacy and makes care a response rather than an assumption."
+    "peace-linguistics-practices": "Visible distress can be named without assigning its cause or demanding that the person explain it. 'nuhewha' leaves the person room for privacy and makes care a response rather than an assumption."
   },
   "semantic_domains": {
     "emotion": "tears accompanying grief, joy, pain, relief, or another felt response",

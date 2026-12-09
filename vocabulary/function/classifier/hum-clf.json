@@ -13,14 +13,14 @@
   ],
   "description": "The optional classifier for people. Between a numeral and a human noun, 'himo' makes the human category explicit; the same numeral phrase remains complete without it. The classification says what is being counted, not how those people are regarded.",
   "articulatory_notes": "A light stream of breath through 'h' opens stressed 'hi'. Nasal 'm' closes the lips before the second syllable rounds into mid-back 'o'.",
-  "usage_notes": "The order is numeral, optional 'himo', human noun. The quantity interrogative 'wia' may take the numeral position. Ordinary quantifiers modify the noun directly, and a quantified phrase does not also take plural 'lo'.",
+  "usage_notes": "The order is numeral, optional 'himo', human noun. The quantity interrogative 'ria' may take the numeral position. Ordinary quantifiers modify the noun directly, and a quantified phrase does not also take plural 'lo'.",
   "examples": [
     {
-      "phi": "wi himo melu ha nai.",
+      "phi": "ri himo melu ha nai.",
       "translation": "Two friends are here."
     },
     {
-      "phi": "thia wia himo miona nila.",
+      "phi": "thia ria himo miona nila.",
       "translation": "How many people do you see?"
     }
   ]

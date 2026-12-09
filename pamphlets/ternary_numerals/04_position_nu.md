@@ -9,7 +9,7 @@ nu ta lopia
 ORD one child
 (the first child)
 
-nu wi philo
+nu ri philo
 ORD two day
 (the second day)
 
@@ -18,7 +18,7 @@ ORD one three-group story
 (the third story)
 ```
 
-The number inside is ordinary ternary: `nu ta shao` is *third* because `ta shao` is three. Everything Part 2 built transfers: `nu wi phoi ta` is nineteenth, if a nineteenth ever matters, and the length of saying it is the language's gentle opinion about whether it does. Exact ordinals share the cardinal range through 242; larger exact positions remain source material outside the Phi passage.
+The number inside is ordinary ternary: `nu ta shao` is *third* because `ta shao` is three. Everything Part 2 built transfers: `nu ri phoi ta` is nineteenth, if a nineteenth ever matters, and the length of saying it is the language's gentle opinion about whether it does. Exact ordinals share the cardinal range through 242; larger exact positions remain source material outside the Phi passage.
 
 ### Dating the days
 
@@ -30,14 +30,14 @@ ORD one three-group day.
 (The third day.)
 ```
 
-A week of journal dates, aloud: `nu ta philo. nu wi philo. nu ta shao philo. nu ta shao ta philo. nu ta shao wi philo. nu wi shao philo. nu wi shao ta philo.` First day through seventh. Then remember the manual's counsel: date by count *when the count matters*, and by the day's own nature when it does not: `pheralu philo`, a rain-day, is also a date.
+A week of journal dates, aloud: `nu ta philo. nu ri philo. nu ta shao philo. nu ta shao ta philo. nu ta shao ri philo. nu ri shao philo. nu ri shao ta philo.` First day through seventh. Then remember the manual's counsel: date by count *when the count matters*, and by the day's own nature when it does not: `pheralu philo`, a rain-day, is also a date.
 
 ### Position as a thing: `noa`
 
 When position itself is the topic (not a marker on a noun but the subject of discussion) the content word `noa` (position) serves compositionally:
 
 ```
-lopia mua wi noa nai.
+lopia mua ri noa nai.
 child LOC two position be.
 (The child is in the second position.)
 ```

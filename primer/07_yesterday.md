@@ -6,10 +6,10 @@
 
 > **kurisha to shua.**
 > **pheralu to lepa.**
-> **howeli to shua.**
+> **howheli to shua.**
 > **lo neparu to shua.**
-> **lopia mua womu to nulae.**
-> **lohau mua womu to nulae.**
+> **lopia mua whomu to nulae.**
+> **lohau mua whomu to nulae.**
 > **misheko to nulae.**
 
 | new word | say it | it means |
@@ -18,7 +18,7 @@
 | pheralu | phe · ra · lu | rain |
 | kurisha | ku · ri · sha | storm |
 | lepa | le · pa | fall |
-| howeli | ho · we · li | wind |
+| howheli | ho · whe · li | wind |
 | neparu | ne · pa · ru | cloud |
 
 *A storm came: rain fell, wind and clouds followed, and the household slept through all of it. Read the last line twice: for one member of the household,* to *changes nothing that was ever going to be different.*
@@ -43,7 +43,7 @@
 
 > **sileta rihe.**
 > **sileta kerui loa.**
-> **waero welao nai.**
+> **whaero whelao nai.**
 > **lopia mua thepalu thalo.**
 > **lohau mua thepalu thalo.**
 > **misheko nulae.**
@@ -54,10 +54,10 @@
 
 *The friend arrives, and yesterday becomes conversation:*
 
-> melu: **kia. wa pheralu to lepa.**
-> phao: **lia. pheralu to lepa. howeli to shua.**
-> melu: **wa thia mua womu to nulae.**
-> phao: **lia. mia mua womu to nulae. lohau to nulae. misheko to nulae.**
+> melu: **kia. re pheralu to lepa.**
+> phao: **lia. pheralu to lepa. howheli to shua.**
+> melu: **re thia mua whomu to nulae.**
+> phao: **lia. mia mua whomu to nulae. lohau to nulae. misheko to nulae.**
 > lopia: **misheko nulae.**
 
 *Did rain fall? It fell. Did you sleep? We all slept. The child's last line drops the* to*: the cat slept, the cat sleeps, and the tense hardly seems worth marking. Some truths sit outside of time.*

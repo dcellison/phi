@@ -7,19 +7,19 @@ This is an original Phi essay. Phi is the source text, and the English lines fol
 ## The essay
 
 ```
-howeli to shua. loremi to lepa. loremi mua thepalu shuna manolu.
+howheli to shua. loremi to lepa. loremi mua thepalu shuna manolu.
 wind PST come. branch PST fall. branch LOC garden edge stay.
 (The wind came. A branch fell. The branch stays at the garden's edge.)
 
-mawha miona mua wi keloi ha loremi to sone. mawha miona mua wi keloi ha loremi to theonu.
+mawha miona mua ri keloi ha loremi to sone. mawha miona mua ri keloi ha loremi to theonu.
 NONE person LOC two summer PROX branch PST value. NONE person LOC two summer PROX branch PST attend.
 (For two summers, nobody valued this branch. Nobody attended to it.)
 
-mia pheo wi keloi ha loremi to hi somela.
+mia pheo ri keloi ha loremi to hi somela.
 1SG POST two summer PROX branch PST DIR observe.
 (After two summers, I observed the branch directly.)
 
-wa ha loremi rolia phelu.
+re ha loremi rolia phelu.
 Q PROX branch worth hold.
 (Does this branch hold worth?)
 
@@ -27,11 +27,11 @@ sone phoa nai. rolia phoa ma nai. rolia sone ma phelona.
 value do be. worth do NEG be. worth value NEG require.
 (Valuing is an act. Worth is not an act. Worth does not require valuing.)
 
-thena wei sua thaemo nai. ha thilou theali nai.
+thena seu sua thaemo nai. ha thilou theali nai.
 thing DAT who precious be. PROX inquire fitting be.
 (To whom is a thing precious? This inquiry is fitting.)
 
-thena wei sua rolia phelu. mia ha thilou po phoa. ha thilou rolia kirothe ma nai.
+thena seu sua rolia phelu. mia ha thilou po phoa. ha thilou rolia kirothe ma nai.
 thing DAT who worth hold. 1SG PROX inquire POT do. PROX inquire worth define NEG be.
 (For whom does a thing hold worth? I can make this inquiry. The inquiry is not a definition of worth.)
 
@@ -59,11 +59,11 @@ loremi si morume. loremi kau muila si turema. ha morume lo lurepa po leiro.
 branch IPFV decompose. branch ALL earth IPFV return. PROX decompose PL nutrient POT release.
 (The branch is decomposing. It is returning to the earth. This decomposition may release nutrients.)
 
-mia tha rolia mua thena nai tho sherewa.
+mia tha rolia mua thena nai tho sherewha.
 1SG DECL.COMP worth LOC thing be DECL.COMP.CLOSE claim.
 (I claim that worth is in the thing.)
 
-mia ha sherewa whakeru.
+mia ha sherewha whakeru.
 1SG PROX claim object.
 (I object to this claim.)
 
@@ -75,11 +75,11 @@ ha loremi ta porua panuri po nai. whemori nela panuri phiremo phelona.
 PROX branch one purpose resource POT be. waste COORD resource relate require.
 (This branch may be a resource for one purpose. Waste and resource require a relation.)
 
-mia haluma to pilewa. mia ha lo phelui to kanu.
+mia haluma to pilewha. mia ha lo phelui to kanu.
 1SG language PST make. 1SG PROX PL word PST choose.
 (I made the language. I chose these words.)
 
-ha phirae mua haluma nai. wa ha phirae mua loremi nai.
+ha phirae mua haluma nai. re ha phirae mua loremi nai.
 PROX different LOC language be. Q PROX different LOC branch be.
 (This difference is in the language. Is this difference in the branch?)
 
@@ -87,7 +87,7 @@ mia mua haluma ta kanu ki sirami. ha kanu ha loremi rolia remotha ma nai.
 1SG LOC language one choose PFV record. PROX choose PROX branch worth reason NEG be.
 (I have recorded one choice in the language. This choice is not a reason for the branch's worth.)
 
-mia ha whakeru kelomi. ha whakeru mia ta sherewa whekate.
+mia ha whakeru kelomi. ha whakeru mia ta sherewha whekate.
 1SG PROX object accept. PROX object 1SG one claim refute.
 (I accept this objection. It refutes one of my claims.)
 
@@ -95,7 +95,7 @@ mia tha rolia mua thena nai tho nosheku.
 1SG DECL.COMP worth LOC thing be DECL.COMP.CLOSE retract.
 (I retract the claim that worth is in the thing.)
 
-whekai mia tha rolia sone ma phelona tho sherewa.
+whekai mia tha rolia sone ma phelona tho sherewha.
 CONTR 1SG DECL.COMP worth value NEG require DECL.COMP.CLOSE claim.
 (However, I claim that worth does not require valuing.)
 
@@ -103,7 +103,7 @@ lu phao lopia te sone. lopia rolia te ma nai.
 COND parent child CESS value. child worth CESS NEG be.
 (If a parent stops valuing a child, the child's worth does not cease to be.)
 
-ha remotha mia sherewa panoru.
+ha remotha mia sherewha panoru.
 PROX reason 1SG claim support.
 (This reason supports my claim.)
 
@@ -115,7 +115,7 @@ loremi lopia ma nai. whekai lopia nela loremi rolia phelu.
 branch child NEG be. CONTR child COORD branch worth hold.
 (A branch is not a child. However, a child and a branch hold worth.)
 
-ta phelui wi thena senao ka ma kelu.
+ta phelui ri thena senao ka ma kelu.
 one word two thing same CAUS NEG become.
 (One word does not make two things the same.)
 
@@ -123,7 +123,7 @@ whekai ta thilou manolu. tha ha loremi rolia phelu tho hina natheri.
 CONTR one inquire stay. DECL.COMP PROX branch worth hold DECL.COMP.CLOSE what entail.
 (However, one inquiry stays. What does the proposition that this branch holds worth entail?)
 
-ha loremi rolia ha loremi temoe naseru ma pilewa.
+ha loremi rolia ha loremi temoe naseru ma pilewha.
 PROX branch worth PROX branch tend obligation NEG make.
 (The branch's worth does not create an obligation to tend it.)
 
@@ -131,7 +131,7 @@ theula miona lila ha loremi temoe ralu nai. theula miona lila ha loremi shorupo 
 UNIV person PURP PROX branch tend free be. UNIV person PURP PROX branch protect free be.
 (Nobody is required to tend this branch. Nobody is required to protect it.)
 
-ha loremi rolia wei mia ha loremi theonu remotha loa. whekai ha remotha ta phoa ma phelona.
+ha loremi rolia seu mia ha loremi theonu remotha loa. whekai ha remotha ta phoa ma phelona.
 PROX branch worth DAT 1SG PROX branch attend reason give. CONTR PROX reason one do NEG require.
 (The branch's worth gives me a reason to attend to it. However, this reason does not require one act.)
 
@@ -146,7 +146,7 @@ branch LOC garden edge stay. moss ON branch surface IPFV grow. 1SG PROX branch I
 |---|---|---|
 | The scene | A branch falls and remains unattended for two summers. The speaker then observes moss and insects on and within it. | Taken as the essay's situation. The later attention no longer contradicts the earlier absence. |
 | Act and property | Valuing is an act; worth is not. Phi says that worth does not require valuing. | Accepted as a lexical commitment. The essay still has to ask what reason supports it. |
-| The dative question | `wei` can name a beneficiary in either question. Preciousness requires someone who holds a thing dear, while worth does not depend on that approval. | Both questions are grammatical. Their different force comes from the two content words, not from a missing syntactic slot. |
+| The dative question | `seu` can name a beneficiary in either question. Preciousness requires someone who holds a thing dear, while worth does not depend on that approval. | Both questions are grammatical. Their different force comes from the two content words, not from a missing syntactic slot. |
 | Withdrawal | Forgetting the branch or ceasing to value it does not end its worth. | Accepted as a consequence of the commitment. The grammar does not prove it. |
 | The insects | The speaker does not know whether the insects value the branch. Its worth does not depend on their valuing. | Their valuation is left unknown rather than inferred from their presence. |
 | Material change | The branch decomposes and may release nutrients as it returns to the earth. | Accepted as a possible ecological consequence. Neither use nor benefit manufactures worth. |
@@ -161,7 +161,7 @@ branch LOC garden edge stay. moss ON branch surface IPFV grow. 1SG PROX branch I
 
 | Question | Phi treatment | Result |
 |---|---|---|
-| Can Phi ask what a thing is worth to someone? | Yes. `wei` (DAT) is a clause-level recipient or beneficiary, so it can appear with `rolia` (worth) as readily as with `thaemo` (precious). Preciousness names a cherishing relation; worth names the normative property under discussion. | The grammar permits both questions. A dative may name someone affected by the worth without making that person its source. |
+| Can Phi ask what a thing is worth to someone? | Yes. `seu` (DAT) is a clause-level recipient or beneficiary, so it can appear with `rolia` (worth) as readily as with `thaemo` (precious). Preciousness names a cherishing relation; worth names the normative property under discussion. | The grammar permits both questions. A dative may name someone affected by the worth without making that person its source. |
 | Does the essay need a word for grammatical class? | No. `sone phoa nai` says valuing is an act, while `rolia phoa ma nai` says worth is not one. The argument needs that behavior rather than the labels noun and verb. | The description is both shorter and more exact. A future Phi discussion of Phi grammar may still need the class itself. |
 | Can valuing end while worth remains? | Cessative `te` ends the act: `lu miona ha loremi te sone. ha rolia te ma nai.` Forgetting uses ordinary `sahu` and reaches the same claim by another route. | No new root is needed. The grammar makes the withdrawal clear without pretending the consequence is an empirical measurement. |
 | Can the insects remain outside a human account of their minds? | The framed question `phe lo nireku ha loremi sone pho` lets the speaker say they do not know. The next sentence denies that the branch's worth depends on their valuing. Ecological `menuro` (habitat) stays possible rather than certain, since presence alone cannot establish all the conditions a habitat requires. | The branch can matter in the insects' lives without the essay granting or denying them valuation. |

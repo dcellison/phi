@@ -5,7 +5,7 @@ The four particles become useful at their boundaries. A memory may come from som
 ### Memory
 
 ```
-mia suliwa to hi nila.
+mia suliwha to hi nila.
 1SG snake PST DIR see.
 (I saw the snake directly.)
 ```
@@ -25,7 +25,7 @@ An ordinary first-person feeling can remain unmarked because the clause need not
 ### Dreams
 
 ```
-mia mua whemura suliwa to nila.
+mia mua whemura suliwha to nila.
 1SG LOC dream snake PST see.
 (I saw a snake in a dream.)
 ```
@@ -55,11 +55,11 @@ One person's source does not transfer automatically to the next speaker. If a ch
 Negation follows evidentiality in Slot 1:
 
 ```
-shia to hi ma wepu.
+shia to hi ma whepu.
 3SG PST DIR NEG go.
 (They did not leave; I witnessed the interval in question.)
 
-shia to ti ma wepu.
+shia to ti ma whepu.
 3SG PST REP NEG go.
 (They did not leave, according to a report.)
 ```
@@ -69,11 +69,11 @@ Both clauses deny the departure. The first locates that denial in direct percept
 ### Evidentials in questions
 
 ```
-wa thia suliwa hi nila.
+re thia suliwha hi nila.
 Q 2SG snake DIR see.
 (Did you see the snake directly?)
 
-wa suliwa ti nai.
+re suliwha ti nai.
 Q snake REP be.
 (Is there a report that a snake is present?)
 ```

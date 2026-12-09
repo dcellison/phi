@@ -1,28 +1,28 @@
-# 15 · ta wi shao
+# 15 · ta ri shao
 
-*Counting, at last, and Phi counts in threes. This first lesson uses two positive digits and a group-word to take you through eight:* ta *one,* wi *two,* ta shao *one three-group,* ta shao ta *one three-group plus one, and so on. Between a number and its noun may stand an optional* classifier*, a small word assigning what is counted to one of four categories: person, living being, detached or crafted object, or idea and event. A classifier can foreground that category, but omitting it is fully grammatical and using it does not guarantee regard. Market day:*
+*Counting, at last, and Phi counts in threes. This first lesson uses two positive digits and a group-word to take you through eight:* ta *one,* ri *two,* ta shao *one three-group,* ta shao ta *one three-group plus one, and so on. Between a number and its noun may stand an optional* classifier*, a small word assigning what is counted to one of four categories: person, living being, detached or crafted object, or idea and event. A classifier can foreground that category, but omitting it is fully grammatical and using it does not guarantee regard. Market day:*
 
 ## I
 
-> **lo mia kau silawo wepu.**
-> **lopia lo powea kolame.**
-> **ta lipha powea. wi lipha powea. ta shao lipha powea.**
+> **lo mia kau silawho whepu.**
+> **lopia lo powhea kolame.**
+> **ta lipha powhea. ri lipha powhea. ta shao lipha powhea.**
 
 | new word | say it | it means |
 |---|---|---|
 | ta | ta | one |
-| wi | wi | two |
+| ri | ri | two |
 | shao | sha · o | three-group |
 | lipha | li · pha | (classifier: living things) |
-| powea | po · we · a | egg |
+| powhea | po · whe · a | egg |
 
-*Off to the village, the child counts eggs the whole way: one, two, three,* ta, wi, ta shao, *one three-group. These eggs are meant for hatching, so the scene chooses* lipha. *The count remains grammatical with no classifier, which would leave the category unspoken.*
+*Off to the village, the child counts eggs the whole way: one, two, three,* ta, ri, ta shao, *one three-group. These eggs are meant for hatching, so the scene chooses* lipha. *The count remains grammatical with no classifier, which would leave the category unspoken.*
 
 ## II
 
-> **miona mua silawo nai.**
-> **wi himo miona mua silawo nai.**
-> **ta themo tomi. wi themo norola.**
+> **miona mua silawho nai.**
+> **ri himo miona mua silawho nai.**
+> **ta themo tomi. ri themo norola.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -34,27 +34,27 @@
 
 ## III
 
-> **phao wei miona lo powea loa.**
-> **miona wei phao hemilo loa.**
-> **lo shia wisola.**
-> **lopia morisa nila. phao morisa howela.**
+> **phao seu miona lo powhea loa.**
+> **miona seu phao hemilo loa.**
+> **lo shia whisola.**
+> **lopia morisa nila. phao morisa howhela.**
 
 | new word | say it | it means |
 |---|---|---|
 | shia | shi · a | they, he, she, it |
-| wisola | wi · so · la | exchange |
+| whisola | whi · so · la | exchange |
 | hemilo | he · mi · lo | honey |
 | morisa | mo · ri · sa | salt |
 
-*Eggs go to the other person; honey comes back; that two-way giving has a name:* wisola, *exchange. This market uses no coins. People bring what they have and decide together what will change hands. The child spots salt; the parent takes some home.*
+*Eggs go to the other person; honey comes back; that two-way giving has a name:* whisola, *exchange. This market uses no coins. People bring what they have and decide together what will change hands. The child spots salt; the parent takes some home.*
 
 ## IV
 
-> **ta nophe philo. wi nophe philo. ta shao nophe philo.**
-> **nu ta philo. nu wi philo.**
-> lopia: **wireo philo. wa lo mia mua silawo nai.**
-> phao: **tua. lo mia mua womu so nai.**
-> **lo mia kau womu wepu. sileta lepa.**
+> **ta nophe philo. ri nophe philo. ta shao nophe philo.**
+> **nu ta philo. nu ri philo.**
+> lopia: **whireo philo. re lo mia mua silawho nai.**
+> phao: **tua. lo mia mua whomu so nai.**
+> **lo mia kau whomu whepu. sileta lepa.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -66,6 +66,6 @@
 
 ---
 
-*Count something today: steps, breaths, or eggs. When you choose a classifier, the order is number, category, then thing (*ta lipha powea*). Try the same phrase without the classifier and notice that both forms are complete.*
+*Count something today: steps, breaths, or eggs. When you choose a classifier, the order is number, category, then thing (*ta lipha powhea*). Try the same phrase without the classifier and notice that both forms are complete.*
 
 *The machinery, when you want it: the ternary numerals are the manual's chapter 12 and the numeral reference; the classifiers are chapter 11's.*

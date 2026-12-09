@@ -1,10 +1,10 @@
 {
-  "word": "woe",
+  "word": "heu",
   "gloss": "FAR",
-  "ipa": "/ˈwo̞.e̞/",
+  "ipa": "/ˈhe̞.u/",
   "syllables": [
-    "wo",
-    "e"
+    "he",
+    "u"
   ],
   "pos": "preposition",
   "search_terms": [
@@ -13,12 +13,12 @@
     "distant",
     "remote"
   ],
-  "description": "'woe' puts the mountain a substantial distance from the village but supplies no number. Context decides what counts as far. The relation reaches into time too: 'woe wireo' is the distant future. 'pai' (NEAR) names the close side of the pair.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then open into mid-back rounded 'o'. The second syllable moves the tongue forward and releases the rounding for middle-height front 'e'. Stress 'wo'. The adjacent vowels remain separate.",
-  "usage_notes": "The place or thing from which distance is judged comes after 'woe'. A journey and its circumstances supply the scale.",
+  "description": "'heu' puts the mountain a substantial distance from the village but supplies no number. Context decides what counts as far. The relation reaches into time too: 'heu whireo' is the distant future. 'pai' (NEAR) names the close side of the pair.",
+  "articulatory_notes": "Let unvoiced breath pass through the open glottis for 'h' and open into middle-height front 'e'. The second syllable rounds the lips and raises the back of the tongue for high-back 'u'. Stress 'he'. The adjacent vowels remain separate.",
+  "usage_notes": "The place or thing from which distance is judged comes after 'heu'. A journey and its circumstances supply the scale.",
   "examples": [
     {
-      "phi": "tomora woe silawo nai.",
+      "phi": "tomora heu silawho nai.",
       "translation": "The mountain is far from the village."
     }
   ]

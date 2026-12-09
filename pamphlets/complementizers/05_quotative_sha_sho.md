@@ -15,7 +15,7 @@ Everything between `sha` and `sho` is preserved exactly as spoken. The main verb
 **Basic example:**
 
 ```
-shia sha mia wepu sho to haolu
+shia sha mia whepu sho to haolu
 3SG QUOT.COMP 1SG go QUOT.COMP.CLOSE PST speak
 (They said: "I am leaving.")
 ```
@@ -23,7 +23,7 @@ shia sha mia wepu sho to haolu
 Breaking this down:
 - `shia`: main clause subject (the one who spoke)
 - `sha`: opens quotation
-- `mia wepu`, quoted material: "I am leaving"
+- `mia whepu`, quoted material: "I am leaving"
 - `sho`: closes quotation
 - `haolu`: main verb (speak)
 
@@ -49,7 +49,7 @@ This distinction is fundamental:
 
 **Quotation (`sha`/`sho`):** Preserves exact words.
 ```
-shia sha mia wepu sho to haolu
+shia sha mia whepu sho to haolu
 3SG QUOT.COMP 1SG go QUOT.COMP.CLOSE PST speak
 (They said: "I am leaving.")
 ```
@@ -58,7 +58,7 @@ The `mia` is the original speaker's word. They called themselves `mia`.
 
 **Content reporting (`tha`/`tho`):** Conveys meaning with shifted reference.
 ```
-shia tha shia wepu tho to haolu
+shia tha shia whepu tho to haolu
 3SG DECL.COMP 3SG go DECL.COMP.CLOSE PST speak
 (They said that they were leaving.)
 ```
@@ -106,12 +106,12 @@ friend QUOT.COMP PL 1SG FUT return QUOT.COMP.CLOSE PST speak
 ### Asking (direct question quoted)
 
 ```
-shia sha wa thia towe nai sho to thilou
+shia sha re thia towhe nai sho to thilou
 3SG QUOT.COMP Q 2SG well be QUOT.COMP.CLOSE PST inquire
 (They asked: "Are you well?")
 ```
 
-Note: The direct question particle `wa` appears inside the quotation because it was part of what they actually said.
+Note: The direct question particle `re` appears inside the quotation because it was part of what they actually said.
 
 ### Announcing, declaring, proclaiming
 
@@ -126,7 +126,7 @@ person QUOT.COMP 1SG PROX be QUOT.COMP.CLOSE PST utter
 A descriptor before the verb says how the words were delivered:
 
 ```
-shia sha mia wepu sho to shena haolu
+shia sha mia whepu sho to shena haolu
 3SG QUOT.COMP 1SG go QUOT.COMP.CLOSE PST calm speak
 (They said calmly: "I am leaving.")
 ```
@@ -138,7 +138,7 @@ Not all quotations are complete sentences. `sha`/`sho` can frame any linguistic 
 ### Single words
 
 ```
-shia sha shewo sho to haolu
+shia sha shewho sho to haolu
 3SG QUOT.COMP true QUOT.COMP.CLOSE PST speak
 (They said: "True.")
 ```
@@ -160,19 +160,19 @@ shia sha no shua sho to haolu
 ```
 
 ```
-melu sha wao sho to haolu
+melu sha whao sho to haolu
 friend QUOT.COMP wow QUOT.COMP.CLOSE PST speak
 (The friend exclaimed: "Wow!")
 ```
 
 ## Quoting questions
 
-When the quoted material is a question, the question particle `wa` appears inside the quotation:
+When the quoted material is a question, the question particle `re` appears inside the quotation:
 
 ### Yes/no questions
 
 ```
-shia sha wa thia wepu sho to thilou
+shia sha re thia whepu sho to thilou
 3SG QUOT.COMP Q 2SG go QUOT.COMP.CLOSE PST inquire
 (They asked: "Are you leaving?")
 ```
@@ -194,7 +194,7 @@ shia sha thia hina nila sho to thilou
 Compare with embedded questions using `phe`/`pho`:
 
 ```
-shia phe thia wepu pho to thilou
+shia phe thia whepu pho to thilou
 3SG INT.COMP 2SG go INT.COMP.CLOSE PST inquire
 (They asked whether you were leaving.)
 ```
@@ -206,7 +206,7 @@ The `phe`/`pho` version reports the question's content. The `sha`/`sho` version 
 Quotations can be as long as needed. Everything between `sha` and `sho` is quoted material:
 
 ```
-shia sha mia so wepu. mia kau womu na turema. no thia towe nai sho to haolu
+shia sha mia so whepu. mia kau whomu na turema. no thia towhe nai sho to haolu
 3SG QUOT.COMP 1SG FUT go. 1SG ALL home NEC return. IMP 2SG well be QUOT.COMP.CLOSE PST speak
 (They said: "I will leave. I must return home. Be well.")
 ```
@@ -240,7 +240,7 @@ The quoted material preserves its original form. The frame (main clause) can hav
 ### Past frame
 
 ```
-shia sha mia wepu sho to haolu
+shia sha mia whepu sho to haolu
 3SG QUOT.COMP 1SG go QUOT.COMP.CLOSE PST speak
 (They said: "I am leaving.")
 ```
@@ -261,14 +261,14 @@ When the speaker is clear from context:
 
 **Full form:**
 ```
-shia sha mia wepu sho to haolu
+shia sha mia whepu sho to haolu
 3SG QUOT.COMP 1SG go QUOT.COMP.CLOSE PST speak
 (They said: "I am leaving.")
 ```
 
 **With topic-drop:**
 ```
-sha mia wepu sho to haolu
+sha mia whepu sho to haolu
 QUOT.COMP 1SG go QUOT.COMP.CLOSE PST speak
 ((They) said: "I am leaving.")
 ```
@@ -280,13 +280,13 @@ The quoted material remains intact.
 The main clause can question the quotation:
 
 ```
-wa shia sha mia wepu sho to haolu
+re shia sha mia whepu sho to haolu
 Q 3SG QUOT.COMP 1SG go QUOT.COMP.CLOSE PST speak
 (Did they say: "I am leaving"?)
 ```
 
 ```
-wa thia sha shewo sho to hea
+re thia sha shewho sho to hea
 Q 2SG QUOT.COMP true QUOT.COMP.CLOSE PST hear
 (Did you hear (someone say): "True"?)
 ```
@@ -296,7 +296,7 @@ Q 2SG QUOT.COMP true QUOT.COMP.CLOSE PST hear
 Negating that someone said something:
 
 ```
-shia sha mia wepu sho to ma haolu
+shia sha mia whepu sho to ma haolu
 3SG QUOT.COMP 1SG go QUOT.COMP.CLOSE PST NEG speak
 (They did not say: "I am leaving.")
 ```
@@ -304,7 +304,7 @@ shia sha mia wepu sho to ma haolu
 Negation inside the quote (if that's what was said):
 
 ```
-shia sha mia ma wepu sho to haolu
+shia sha mia ma whepu sho to haolu
 3SG QUOT.COMP 1SG NEG go QUOT.COMP.CLOSE PST speak
 (They said: "I am not leaving.")
 ```
@@ -343,7 +343,7 @@ The teacher quotes the words to be learned, then uses regular speech.
 ### Legal or sacred contexts
 
 ```
-shewo nophi sha no wei theula miona lothea loa. no theula melu naphe sho haolu
+shewho nophi sha no seu theula miona lothea loa. no theula melu naphe sho haolu
 true story QUOT.COMP IMP DAT UNIV person love give. IMP UNIV friend help QUOT.COMP.CLOSE speak
 (The true story says: "Give love to all people. Help all friends.")
 ```
@@ -353,7 +353,7 @@ Preserving sacred text exactly as transmitted.
 ### Reporting a conversation
 
 ```
-shia sha wa thia towe nai sho to thilou. mia sha mia towe nai sho to haolu
+shia sha re thia towhe nai sho to thilou. mia sha mia towhe nai sho to haolu
 3SG QUOT.COMP Q 2SG well be QUOT.COMP.CLOSE PST inquire. 1SG QUOT.COMP 1SG well be QUOT.COMP.CLOSE PST speak
 (They asked: "Are you well?" I said: "I am well.")
 ```

@@ -31,7 +31,7 @@ mia whu serao nai shelu theo.
 A location can do the same:
 
 ```
-whu nia tomora nai womu mioru nai.
+whu nia tomora nai whomu mioru nai.
 REL ON mountain be home beautiful be.
 (The home that is on the mountain is beautiful.)
 ```
@@ -93,7 +93,7 @@ mia whu mia mua serao shelira to thalo ruela lothea.
 ```
 
 ```
-whu shia wei lopia mioru nophi to shane miona ha nai.
+whu shia seu lopia mioru nophi to shane miona ha nai.
 REL 3SG DAT child beautiful story PST tell person PROX be.
 (The person who told a beautiful story to the child is here.)
 ```

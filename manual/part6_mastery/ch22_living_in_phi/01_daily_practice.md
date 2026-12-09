@@ -16,7 +16,7 @@ The bare present and plain copula carry the arrival. Change the sentence with th
 
 ## Naming while walking
 
-Walk anywhere and name what you pass, noun by noun, with the demonstratives: `ha shiro` (this tree), `ra womu` (that home), `lo pelori` (birds). When a word is missing, notice what kind of absence it is. The word may already sit in an optional module, the idea may compose, or its exact identity may belong to source material. A recurring ordinary gap is worth recording rather than quietly losing.
+Walk anywhere and name what you pass, noun by noun, with the demonstratives: `ha shiro` (this tree), `ra whomu` (that home), `lo pelori` (birds). When a word is missing, notice what kind of absence it is. The word may already sit in an optional module, the idea may compose, or its exact identity may belong to source material. A recurring ordinary gap is worth recording rather than quietly losing.
 
 ## The evening pair
 

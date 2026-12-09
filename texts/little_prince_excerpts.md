@@ -13,13 +13,13 @@ The sheep request rests mostly on Phi's grammar. In the fox's secret, the heart 
 ### The request
 
 ```
-pi no wei mia ta mophira kire.
+pi no seu mia ta mophira kire.
 [POL [IMP [[DAT 1SG] [one sheep] shape]]].
 (Please draw one sheep for me.)
 woods: "\"If you please—draw me a sheep!\""
 ```
 
-**Notes:** `pi no` makes the request both courteous and unmistakably imperative. `wei mia` keeps the speaker as the recipient, and `ta mophira` gives the indefinite sheep a singular reading. `kire` covers a pencil giving a subject its outline as readily as a hand shaping clay; its exact gloss remains shape, while draw is the natural English here.
+**Notes:** `pi no` makes the request both courteous and unmistakably imperative. `seu mia` keeps the speaker as the recipient, and `ta mophira` gives the indefinite sheep a singular reading. `kire` covers a pencil giving a subject its outline as readily as a hand shaping clay; its exact gloss remains shape, while draw is the natural English here.
 
 ### The secret
 
@@ -45,13 +45,13 @@ woods: "what is essential is invisible to the eye.\""
 ### The responsibility
 
 ```
-thia wei whu thia woenu ki ka kelu nolika naseru pa phelu. thia theula thimu ha naseru phelu.
+thia seu whu thia whoenu ki ka kelu nolika naseru pa phelu. thia theula thimu ha naseru phelu.
 [2SG [DAT [[REL [2SG tame [PFV CAUS become]]] animal]] obligation [INCH hold]]. [2SG [UNIV time] [PROX obligation] hold].
 (You begin to have an obligation to the animal you have tamed. You always have this obligation.)
 woods: "\"You become responsible, forever, for what you have tamed.\""
 ```
 
-**Notes:** Perfective `ki` completes the act that made the animal tame. Because the aspect belongs to the causative event, it matches Woods's "have tamed" without turning `woenu` into a verb. The head `nolika`, animal, closes the relative before `naseru`; without it, the obligation could be mistaken for the head noun. Inchoative `pa` begins the holding of that obligation. The second sentence puts `theula thimu`, all time, after the subject and says that the same obligation continues. `naseru` keeps responsibility as an obligation under the fox's teaching; `thonai` would add willing acceptance that Woods does not state.
+**Notes:** Perfective `ki` completes the act that made the animal tame. Because the aspect belongs to the causative event, it matches Woods's "have tamed" without turning `whoenu` into a verb. The head `nolika`, animal, closes the relative before `naseru`; without it, the obligation could be mistaken for the head noun. Inchoative `pa` begins the holding of that obligation. The second sentence puts `theula thimu`, all time, after the subject and says that the same obligation continues. `naseru` keeps responsibility as an obligation under the fox's teaching; `thonai` would add willing acceptance that Woods does not state.
 
 ---
 
@@ -60,11 +60,11 @@ woods: "\"You become responsible, forever, for what you have tamed.\""
 ```
 thiku miona lue silero
 
-pi no wei mia ta mophira kire.
+pi no seu mia ta mophira kire.
 
 sheno mia kupela nosa ha nai. ha kupela ru siloma nai. miona li roe korua po theali nila. whu noetha nai roe mirae se po ma nila.
 
-thia wei whu thia woenu ki ka kelu nolika naseru pa phelu. thia theula thimu ha naseru phelu.
+thia seu whu thia whoenu ki ka kelu nolika naseru pa phelu. thia theula thimu ha naseru phelu.
 ```
 
 ---

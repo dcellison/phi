@@ -16,7 +16,7 @@ Particles are only one part of Phi grammar. Word order distinguishes subject fro
 
 ## What the system asks of a speaker
 
-Separate words make grammatical choices audible. **wa** declares a yes/no question; **to** places an event in the past; **ke** claims an inferential source; **ma** denies the verb. The distinction can therefore be heard without examining an ending or waiting for intonation.
+Separate words make grammatical choices audible. **re** declares a yes/no question; **to** places an event in the past; **ke** claims an inferential source; **ma** denies the verb. The distinction can therefore be heard without examining an ending or waiting for intonation.
 
 Audibility is not the same as virtue. A source particle can be used carelessly, a polite particle can cover pressure, and an unmarked statement can be entirely responsible. Phi supplies explicit forms. Attention, truthfulness, and care still belong to the people using them.
 

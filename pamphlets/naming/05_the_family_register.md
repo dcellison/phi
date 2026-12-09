@@ -3,7 +3,7 @@
 Formal, neutral, portable, and machine-validated Phi keeps `ne` at every mention. The standard is inexpensive and unambiguous, and it is also a small courtesy: every announcement seats the person in the sentence again, so no reader ever meets a name doing its work unintroduced. It serves every kind of name atom:
 
 ```
-ne sulae shua. ne samira we shua.
+ne sulae shua. ne samira me shua.
 NAME sulae come. NAME samira ALSO come.
 (sulae comes. samira comes too.)
 ```
@@ -15,7 +15,7 @@ Conversation may take one shorter path. After a referent has been introduced, sp
 The primer gives established-reference omission a particular household rhythm. Guests arrive announced:
 
 ```
-ne sulae shua. ne siora we shua.
+ne sulae shua. ne siora me shua.
 NAME sulae come. NAME siora ALSO come.
 (sulae comes. siora comes too.)
 ```
@@ -27,7 +27,7 @@ sulae loami kolame.
 sulae gift carry.
 (sulae carries a gift.)
 
-lopia wei siora sulopa loa.
+lopia seu siora sulopa loa.
 child DAT siora soup give.
 (The child gives siora soup.)
 ```
@@ -67,7 +67,7 @@ For each line, identify whether `ne` is present for portable clarity, first ment
 ```
 1. ne sulae ha ma nai.
 2. sulae loami kolame.
-3. wa ne thinoe welao miona to nai.
+3. re ne thinoe whelao miona to nai.
 4. kona ni moli.
 5. ne siora pao.
 ```

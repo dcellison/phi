@@ -38,9 +38,9 @@ For **o** /o̞/, raise the back of the tongue to mid height and round the lips. 
 
 For **u** /u/, raise the back of the tongue higher and round the lips a little more. Begin directly with the vowel, without the "y" heard before the vowel in some pronunciations of English "cute".
 
-- `womu` /ˈwo̞.mu/ (home)
+- `whomu` /ˈʍo̞.mu/ (home)
 - `nulae` /n̪u.ˈlä.e̞/ (sleep)
-- `wepu` /ˈwe̞.pu/ (go)
+- `whepu` /ˈʍe̞.pu/ (go)
 
 ## A circuit through the vowels
 

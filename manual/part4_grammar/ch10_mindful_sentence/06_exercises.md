@@ -45,7 +45,7 @@ The remaining sentences:
 
 Each answer begins with the appropriate frame.
 
-- **wa thia shelu theo.** — Do you read the book?
+- **re thia shelu theo.** — Do you read the book?
 - **no shelu theo.** — Read the book.
 - **pi no shelu theo.** — Please read the book.
 - **lu thia shelu theo. mia so shelomu.** — If you read the book, I will understand.
@@ -74,10 +74,10 @@ The final step asks what each passive leaves out. One answer then becomes an act
 
 In each noun phrase, every modifier precedes the noun it affects.
 
-- **welao shelu** — good book
+- **whelao shelu** — good book
 - **ha melu** — this friend
 - **lo thepalu** — gardens
-- **ha welao shelu** — this good book
+- **ha whelao shelu** — this good book
 
 The remaining phrases:
 
@@ -118,7 +118,7 @@ Exercise 3:
 
 Exercise 4:
 
-1. **wa melu naphe.** — Does the friend help?
+1. **re melu naphe.** — Does the friend help?
 2. **pi no thepalu temoe.** — Please tend the garden.
 3. **lu thia shelu shelomu. thia mia so naphe.** — If you understand the book, you will help me.
 
@@ -131,15 +131,15 @@ Exercise 6:
 
 1. **ra thepalu** — that garden
 2. **sheloi shelu** — many books
-3. **ha welao phao** — this good parent
+3. **ha whelao phao** — this good parent
 
 Exercise 7:
 
-1. **wa thia ha shelu shelomu.** — Do you understand this book?
-2. **pi no welao thepalu temoe.** — Please tend the good garden.
+1. **re thia ha shelu shelomu.** — Do you understand this book?
+2. **pi no whelao thepalu temoe.** — Please tend the good garden.
 3. **lu mia shelu theo. mia so shelomu.** — If I read the book, I will understand.
 4. **lo melu sheloi shelu to si theo.** — The friends were reading many books.
-5. **wa phao si naphe.** — Is the parent helping?
-6. **mia ha wiru to reshi kolame.** — I carried this basket quickly.
+5. **re phao si naphe.** — Is the parent helping?
+6. **mia ha whiru to reshi kolame.** — I carried this basket quickly.
 
 The longest answers read from left to right by scope: frame, participants, verb particles, manner, verb. If the final verb feels delayed, that feeling is useful information. Repetition can make the order familiar; in time the delay stops feeling like a wait and starts sounding like the language.

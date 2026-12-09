@@ -47,8 +47,8 @@ The example validator checks rank order and the one-per-rank rule. It can reject
 Each sentence is mis-stacked. Repair it and name the displaced rank.
 
 1. `mia ma to nila.`
-2. `shia hi to wepu.`
+2. `shia hi to whepu.`
 3. `pheralu ho so lepa.`
-4. `mia lopia na ka wile.`
+4. `mia lopia na ka whilie.`
 
-Answers: 1 `mia to ma nila.` Negation followed tense. 2 `shia to hi wepu.` Evidentiality followed tense. 3 `pheralu so ho lepa.` Evidentiality followed future tense. 4 `mia lopia ka na wile.` Voice preceded modality.
+Answers: 1 `mia to ma nila.` Negation followed tense. 2 `shia to hi whepu.` Evidentiality followed tense. 3 `pheralu so ho lepa.` Evidentiality followed future tense. 4 `mia lopia ka na whilie.` Voice preceded modality.

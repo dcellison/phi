@@ -28,13 +28,13 @@ The words themselves do not change. Their positions identify the subject and obj
 
 ## A question
 
-To ask a yes or no question, place **wa** at the beginning:
+To ask a yes or no question, place **re** at the beginning:
 
-**wa thia mia lothea.**
+**re thia mia lothea.**
 
 Do you love me?
 
-The clause keeps its ordinary order. `wa` changes the assertion into an inquiry before the proposition arrives, so no one mistakes the question for a claim. To say it, round the lips for `w` and then open into `a`. That widening can recall the room a real answer needs.
+The clause keeps its ordinary order. `re` changes the assertion into an inquiry before the proposition arrives, so no one mistakes the question for a claim. To say it, tap the tongue once for `r` and open into `e`. The open ending can recall the room a real answer needs.
 
 ## Building more
 
@@ -44,11 +44,11 @@ With the same order and a few new words, you can make other short clauses:
 
 I see you.
 
-**wa thia mia sano.**
+**re thia mia sano.**
 
 Do you know me?
 
-**mia shea wilao.**
+**mia shea whilao.**
 
 I long for peace.
 

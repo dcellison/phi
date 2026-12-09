@@ -1,10 +1,10 @@
 {
-  "word": "newai",
+  "word": "newhai",
   "gloss": "fresh",
-  "ipa": "/n̪e̞.ˈwä.i/",
+  "ipa": "/n̪e̞.ˈʍä.i/",
   "syllables": [
     "ne",
-    "wa",
+    "wha",
     "i"
   ],
   "pos": "adjective",
@@ -13,17 +13,17 @@
     "unspoiled",
     "unfaded"
   ],
-  "description": "Something recently made, gathered, or arrived is 'newai' while it keeps the condition expected of it. Fresh fruit has not yet spoiled; fresh air has newly entered and is pleasant to breathe. 'newu' (new) marks recent introduction or possession, while 'wolumi' (healthy) concerns a living system's condition rather than recency.",
-  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for voiced dental 'n' and carry the voice through the nose into true-mid front 'e'. Round the lips and raise the back of the tongue for voiced 'w', then open into stressed central 'a'. Raise the front of the tongue for a separate high-front unrounded 'i' syllable. Keep the 'a.i' hiatus clear.",
-  "sound_symbolism": "The shared 'ne.w' opening keeps 'newai' close to 'newu' (new). Its final 'a.i' hiatus moves sharply from open central 'a' to high-front 'i'; the quick brightening suggests something newly uncovered.",
+  "description": "Something recently made, gathered, or arrived is 'newhai' while it keeps the condition expected of it. Fresh fruit has not yet spoiled; fresh air has newly entered and is pleasant to breathe. 'newhu' (new) marks recent introduction or possession, while 'wholumi' (healthy) concerns a living system's condition rather than recency.",
+  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for voiced dental 'n' and carry the voice through the nose into true-mid front 'e'. Round the lips and raise the back of the tongue for unvoiced 'wh', then open into stressed central 'a'. Raise the front of the tongue for a separate high-front unrounded 'i' syllable. Keep the 'a.i' hiatus clear.",
+  "sound_symbolism": "The shared 'ne.wh' opening keeps 'newhai' close to 'newhu' (new). Its final 'a.i' hiatus moves sharply from open central 'a' to high-front 'i'; the quick brightening suggests something newly uncovered.",
   "examples": [
     {
-      "phi": "ha haowu newai nai.",
+      "phi": "ha haowhu newhai nai.",
       "translation": "This air is fresh."
     }
   ],
   "pillars": {
-    "pre-industrial-wisdom": "Before powered refrigeration, people needed daily practical judgement about whether food and water were still 'newai'."
+    "pre-industrial-wisdom": "Before powered refrigeration, people needed daily practical judgement about whether food and water were still 'newhai'."
   },
   "semantic_domains": {
     "physical": "retention of an expected recent quality before spoilage or fading",

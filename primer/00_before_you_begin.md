@@ -20,14 +20,14 @@ The **a** row uses a mouth position because English keywords move with the accen
 
 ## The consonants
 
-Ten consonants, **h k l m n p r s t w**, are all close to their English sounds. Three ask for a small adjustment: **t** and **n** touch the teeth rather than the ridge behind them, and **r** is a light tap as in Spanish *pero*. Four more sounds are written with two letters each:
+Nine consonants, **h k l m n p r s t**, are all close to their English sounds. Three ask for a small adjustment: **t** and **n** touch the teeth rather than the ridge behind them, and **r** is a light tap as in Spanish *pero*. Four more sounds are written with two letters each:
 
 | Written | Sound |
 |---|---|
 | ph | breath between both lips, like blowing out a candle gently; the teeth stay out of it |
 | th | as in **th**ink (never as in *this*) |
 | sh | as in **sh**ade |
-| wh | an airy w, as in the old-fashioned **wh**ich (w with breath in it) |
+| wh | an airy, unvoiced w, as in the old-fashioned **wh**ich; Phi has no other w |
 
 **ph** is one sound, never a p followed by an h. The same for the other three.
 
@@ -37,7 +37,7 @@ Most Phi syllables begin with a consonant or one of the two-letter sounds and en
 
 ## Stress
 
-Stress the second-to-last syllable, always: **lo · PI · a**, **mi · SHE · ko**, **si · LA · wo**. One rule, no exceptions, like everything else in this language.
+Stress the second-to-last syllable, always: **lo · PI · a**, **mi · SHE · ko**, **si · LA · who**. One rule, no exceptions, like everything else in this language.
 
 ## The one instruction
 

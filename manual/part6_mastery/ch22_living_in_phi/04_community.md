@@ -6,7 +6,7 @@
 
 Two people are enough for an exchange. A partner, friend, child, or correspondent may prefer a small shared practice to a course. Some possible beginnings are:
 
-- Exchange one fixed greeting, such as `kia. wa thia towe nai.`, until both people can reach it easily.
+- Exchange one fixed greeting, such as `kia. re thia towhe nai.`, until both people can reach it easily.
 - Send the three-line journal form from the previous section. Writing leaves time to consult the lexicon before answering.
 - Teach one small distinction to each other. Explaining why `thumela` means teach and `shonela` means learn can expose which one still needs practice.
 
@@ -18,7 +18,7 @@ One possible structure is to let each gathering produce one modest artefact: a t
 
 ## The language as commons
 
-Base `wesoma` can describe a mutual relation. The optional Commons word `kowela` names a continuing council; a speaker who has not learned the module can use `sila lona`, a community meeting, when one gathering is enough. Shared use also needs a stated way to settle changes: anyone may notice a gap or propose a word, while the lexicon remains one public record rather than splitting with every circle. A community grows through what its members can actually return to together.
+Base `whesoma` can describe a mutual relation. The optional Commons word `kowhela` names a continuing council; a speaker who has not learned the module can use `sila lona`, a community meeting, when one gathering is enough. Shared use also needs a stated way to settle changes: anyone may notice a gap or propose a word, while the lexicon remains one public record rather than splitting with every circle. A community grows through what its members can actually return to together.
 
 `su sila thuroa.`
 (May the community grow.)

@@ -13,7 +13,7 @@
   "usage_notes": "Phi states age as years held: subject, numeral, 'torua', then 'phelu' (hold). The optional classifier for a counted year is 'nophe'.",
   "examples": [
     {
-      "phi": "lopia ta shao wi torua phelu.",
+      "phi": "lopia ta shao ri torua phelu.",
       "translation": "The child is five years old."
     }
   ],

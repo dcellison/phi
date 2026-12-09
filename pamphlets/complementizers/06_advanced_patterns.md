@@ -9,14 +9,14 @@ When we think about what others think, or know what others know, we nest `tha`/`
 ### Two levels
 
 ```
-mia tha thia tha shia to wepu tho phaelo tho shelomu
+mia tha thia tha shia to whepu tho phaelo tho shelomu
 1SG DECL.COMP 2SG DECL.COMP 3SG PST go DECL.COMP.CLOSE feel DECL.COMP.CLOSE understand
 (I understand that you feel that they left.)
 ```
 
 Structure:
 ```
-mia tha [thia tha [shia to wepu] tho phaelo] tho shelomu
+mia tha [thia tha [shia to whepu] tho phaelo] tho shelomu
     └────────────────────────────────────────────┘
               └─────────────────────┘
 ```
@@ -26,7 +26,7 @@ Each `tha` has its own `tho`. They nest like parentheses.
 ### Three levels
 
 ```
-shia tha mia tha thia tha melu to wepu tho sano tho nohero tho to haolu
+shia tha mia tha thia tha melu to whepu tho sano tho nohero tho to haolu
 3SG DECL.COMP 1SG DECL.COMP 2SG DECL.COMP friend PST go DECL.COMP.CLOSE know DECL.COMP.CLOSE believe DECL.COMP.CLOSE PST speak
 (They said that I believe that you know that the friend left.)
 ```
@@ -34,7 +34,7 @@ shia tha mia tha thia tha melu to wepu tho sano tho nohero tho to haolu
 This is grammatically correct but approaches the limit of comfortable processing. In practice, speakers break complex nestings into separate sentences:
 
 ```
-melu to wepu. thia tha melu to wepu tho sano. mia tha thia sano tho nohero. shia tha mia nohero tho to haolu
+melu to whepu. thia tha melu to whepu tho sano. mia tha thia sano tho nohero. shia tha mia nohero tho to haolu
 friend PST go. 2SG DECL.COMP friend PST go DECL.COMP.CLOSE know. 1SG DECL.COMP 2SG know DECL.COMP.CLOSE believe. 3SG DECL.COMP 1SG believe DECL.COMP.CLOSE PST speak
 (The friend left. You know that the friend left. I believe that you know. They said that I believe.)
 ```
@@ -60,14 +60,14 @@ Different complementizer types can nest within each other:
 ### Declarative inside interrogative
 
 ```
-mia phe thia tha shia to wepu tho sano pho phaelo
+mia phe thia tha shia to whepu tho sano pho phaelo
 1SG INT.COMP 2SG DECL.COMP 3SG PST go DECL.COMP.CLOSE know INT.COMP.CLOSE feel
 (I wonder whether you know that they left.)
 ```
 
 Structure:
 ```
-mia phe [thia tha [shia to wepu] tho sano] pho phaelo
+mia phe [thia tha [shia to whepu] tho sano] pho phaelo
     └───────────────────────────────────────────────┘
               └──────────────────────┘
 ```
@@ -77,7 +77,7 @@ The `tha`/`tho` pair is inside the `phe`/`pho` pair.
 ### Interrogative inside declarative
 
 ```
-mia tha thia phe shia to wepu pho phaelo tho sano
+mia tha thia phe shia to whepu pho phaelo tho sano
 1SG DECL.COMP 2SG INT.COMP 3SG PST go INT.COMP.CLOSE feel DECL.COMP.CLOSE know
 (I know that you wonder whether they left.)
 ```
@@ -93,7 +93,7 @@ mia tha shia sha mia so turema sho haolu tho shelomu
 ### Declarative inside quotative
 
 ```
-shia sha mia tha thia towe nai tho sano sho to haolu
+shia sha mia tha thia towhe nai tho sano sho to haolu
 3SG QUOT.COMP 1SG DECL.COMP 2SG well be DECL.COMP.CLOSE know QUOT.COMP.CLOSE PST speak
 (They said: "I know that you are well.")
 ```
@@ -105,14 +105,14 @@ Relative clauses (`whu`) can contain embedded clauses:
 ### Relative clause with `tha`/`tho`
 
 ```
-whu mia tha towe nai tho sano miona
+whu mia tha towhe nai tho sano miona
 REL 1SG DECL.COMP well be DECL.COMP.CLOSE know person
 (the person whom I know is well)
 ```
 
 Here, the relative clause contains an embedded declarative. The structure:
 ```
-[whu mia tha [___ towe nai] tho sano] miona
+[whu mia tha [___ towhe nai] tho sano] miona
 ```
 
 The head noun `miona` closes the relative clause and supplies the missing subject inside the embedded statement: the gap a relative clause leaves may sit inside a complement frame, as it does here. The `tha`/`tho` pair is fully contained within the relative clause.
@@ -142,14 +142,14 @@ The embedded clause can itself contain a relative clause:
 ### `tha`/`tho` containing relative clause
 
 ```
-mia tha whu nophi kealo miona to wepu tho sano
+mia tha whu nophi kealo miona to whepu tho sano
 1SG DECL.COMP REL story create person PST go DECL.COMP.CLOSE know
 (I know that the person who creates stories left.)
 ```
 
 Structure:
 ```
-mia tha [[whu nophi kealo] miona to wepu] tho sano
+mia tha [[whu nophi kealo] miona to whepu] tho sano
 ```
 
 The relative clause `whu nophi kealo` modifies `miona`, and the whole noun phrase is subject of the embedded clause.
@@ -157,7 +157,7 @@ The relative clause `whu nophi kealo` modifies `miona`, and the whole noun phras
 ### `phe`/`pho` containing relative clause
 
 ```
-mia phe whu mia to nila shelu shewo nai pho phaelo
+mia phe whu mia to nila shelu shewho nai pho phaelo
 1SG INT.COMP REL 1SG PST see book true be INT.COMP.CLOSE feel
 (I wonder whether the book that I saw is true.)
 ```
@@ -177,7 +177,7 @@ A sentence can contain multiple embedded clauses that are not nested:
 ### Coordinated embedded clauses
 
 ```
-mia tha shia towe nai tho sano nela mia tha shia so turema tho nohero
+mia tha shia towhe nai tho sano nela mia tha shia so turema tho nohero
 1SG DECL.COMP 3SG well be DECL.COMP.CLOSE know COORD 1SG DECL.COMP 3SG FUT return DECL.COMP.CLOSE believe
 (I know that they are well, and I believe that they will return.)
 ```
@@ -185,7 +185,7 @@ mia tha shia towe nai tho sano nela mia tha shia so turema tho nohero
 ### Different embedding types in sequence
 
 ```
-mia tha shia towe nai tho sano thona mia phe shia so turema pho ma sano
+mia tha shia towhe nai tho sano thona mia phe shia so turema pho ma sano
 1SG DECL.COMP 3SG well be DECL.COMP.CLOSE know ADVRS 1SG INT.COMP 3SG FUT return INT.COMP.CLOSE NEG know
 (I know that they are well, but I don't know whether they will return.)
 ```
@@ -229,7 +229,7 @@ mia tha thia phe shia tha melu so turema tho sano pho phaelo tho shelomu
 ### Relative clause with nested embedding
 
 ```
-whu mia tha thia tha towe nai tho phaelo tho sano miona
+whu mia tha thia tha towhe nai tho phaelo tho sano miona
 REL 1SG DECL.COMP 2SG DECL.COMP well be DECL.COMP.CLOSE feel DECL.COMP.CLOSE know person
 (the person about whom I know that you feel that they are well)
 ```

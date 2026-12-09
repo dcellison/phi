@@ -52,7 +52,7 @@ The frame verb may be a verb of speaking (`haolu`, `shemui`, `thilou`), of signi
 
 **A speech of several sentences**: one frame holds the whole speech. The sentences inside keep their periods, `sho` follows the last quoted word with no period before it, and no part of the speech stands outside the frame. A text that sets a long speech in several aligned units opens a new frame in each; the speaker may be left unsaid.
 ```
-ne sulae sha mia so wepu. mia wireo philo so turema sho to shemui.
+ne sulae sha mia so whepu. mia whireo philo so turema sho to shemui.
 NAME sulae QUOT.COMP 1SG FUT go. 1SG future day FUT return QUOT.COMP.CLOSE PST utter.
 (sulae said, "I will go. I will return tomorrow.")
 ```
@@ -63,7 +63,7 @@ shia sha sileta mioru nai sho haolu.
 3SG QUOT.COMP sun beautiful be QUOT.COMP.CLOSE speak.
 (They say, "The sun is beautiful.")
 
-mia sha mia so wepu sho to haolu.
+mia sha mia so whepu sho to haolu.
 1SG QUOT.COMP 1SG FUT go QUOT.COMP.CLOSE PST speak.
 (I said: "I will leave.")
 ```
@@ -83,11 +83,11 @@ mia sha mia so wepu sho to haolu.
 
 **Examples**:
 ```
-mia tha shia to wepu tho shelomu.
+mia tha shia to whepu tho shelomu.
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE understand.
 (I understand that they left.)
 
-shia tha thia to wepu tho to haolu.
+shia tha thia to whepu tho to haolu.
 3SG DECL.COMP 2SG PST go DECL.COMP.CLOSE PST speak.
 (They said that you left.)
 
@@ -98,7 +98,7 @@ mia tha sileta sulae nai tho phaelo.
 
 **Nesting**: `tha`/`tho` clauses can nest. Each `tha` must have its own `tho`:
 ```
-mia tha thia tha shia to wepu tho phaelo tho shelomu.
+mia tha thia tha shia to whepu tho phaelo tho shelomu.
 1SG DECL.COMP 2SG DECL.COMP 3SG PST go DECL.COMP.CLOSE feel DECL.COMP.CLOSE understand.
 (I understand that you feel that they left.)
 ```
@@ -112,8 +112,8 @@ DECL.COMP 3SG FUT NEG come DECL.COMP.CLOSE POT be.
 Negation stays in the inner stack and possibility in the outer one, so neither particle leaves its rank.
 
 **Comparison with `sha`/`sho`**:
-- `shia sha mia wepu sho to haolu` = They said: "I'm leaving." (exact words)
-- `shia tha thia to wepu tho to haolu` = They said that you left. (reported content)
+- `shia sha mia whepu sho to haolu` = They said: "I'm leaving." (exact words)
+- `shia tha thia to whepu tho to haolu` = They said that you left. (reported content)
 
 ---
 
@@ -128,7 +128,7 @@ Negation stays in the inner stack and possibility in the outer one, so neither p
 
 **Examples**:
 ```
-mia phe shia to wepu pho phaelo.
+mia phe shia to whepu pho phaelo.
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE feel.
 (I wonder whether they left.)
 
@@ -148,17 +148,17 @@ mia phe ne sulae kua nai pho ma sano.
 An embedded content question contains one gap-word. A second unknown takes a coordinated question clause or a separate sentence. Within the frame, the reason order is `[subject] misa [rest of clause]`; topic-drop removes the subject but leaves that order otherwise intact.
 
 **Distinction from related words**:
-- `wa` (question particle): Marks direct yes/no questions expecting a response
+- `re` (question particle): Marks direct yes/no questions expecting a response
 - a bare gap-word: Marks a direct content question
 - `lu` (Slot 0 conditional particle): Marks hypothetical conditions with consequences
 - `phe`/`pho` (interrogative complementizer pair): Embeds every kind of question as content
 
 **Comparison**:
-- `wa thia wepu` = Are you going? (direct question)
-- `thia kua wepu` = Where are you going? (direct content question)
-- `lu thia wepu. mia so ma towe phaelo` = If you go, I won't feel well. (conditional)
-- `mia phe thia wepu pho phaelo` = I wonder whether you're going. (embedded question)
-- `mia phe thia kua wepu pho ma sano` = I do not know where you are going. (embedded content question)
+- `re thia whepu` = Are you going? (direct question)
+- `thia kua whepu` = Where are you going? (direct content question)
+- `lu thia whepu. mia so ma towhe phaelo` = If you go, I won't feel well. (conditional)
+- `mia phe thia whepu pho phaelo` = I wonder whether you're going. (embedded question)
+- `mia phe thia kua whepu pho ma sano` = I do not know where you are going. (embedded content question)
 
 ---
 
@@ -187,7 +187,7 @@ kona melu. mia ha nai.
 VOC friend. 1SG PROX be.
 (Friend, I am here.)
 
-kona ne sa sulae. wa thia towe nai.
+kona ne sa sulae. re thia towhe nai.
 VOC NAME HON.RESPECT sulae. Q 2SG well be.
 (Honored sulae, are you well?)
 

@@ -8,8 +8,8 @@ For each item, name the joiner, its level, and what is claimed.
 
 1. `mia shea nela lothea phaelo.`
 2. `shiro mioru nai thona thiku nai.`
-3. `wa thia theo sola sheluo.`
-4. `lo lopia mua thepalu wile. we lohau wile.`
+3. `re thia theo sola sheluo.`
+4. `lo lopia mua thepalu whilie. me lohau whilie.`
 5. `shiro nela peloru nela whelina.`
 
 ## Part B: Build the join
@@ -28,10 +28,10 @@ Render each English item in Phi.
 Some items are ungrammatical, some claim the wrong thing for the stated intent, and some are fine. Judge each.
 
 12. `*shiro nela peloru whelina.` intended as "trees, flowers, and grass."
-13. `*shiro we peloru` intended as "trees and flowers."
+13. `*shiro me peloru` intended as "trees and flowers."
 14. `mia to theo thona to ma shelomu.` intended as "I read, but did not understand."
 15. `*mia peloru nela thia theo nila.` intended as "I see the flower and you read."
-16. `lohau we wile.` intended as "the dog joins the players."
+16. `lohau me whilie.` intended as "the dog joins the players."
 
 ## Part D: Choose the joiner
 
@@ -55,19 +55,19 @@ Name the relation, then say which joiner carries it and why.
 
 ### Part A
 
-1. `nela` at word level: two objects of the feeling, level, together. 2. `thona` at clause level: both qualities asserted, the smallness set against the expectation the beauty raised. 3. `sola` inside a question: the fork stands within `wa`, and the listener may take either path. 4. `we` opening the second sentence: the dog is added to the established players, participant as news. 5. `nela` at every list boundary: three members, each join audible.
+1. `nela` at word level: two objects of the feeling, level, together. 2. `thona` at clause level: both qualities asserted, the smallness set against the expectation the beauty raised. 3. `sola` inside a question: the fork stands within `re`, and the listener may take either path. 4. `me` opening the second sentence: the dog is added to the established players, participant as news. 5. `nela` at every list boundary: three members, each join audible.
 
 ### Part B
 
-6. `mia theo nela sheluo.` 7. `sileta sulae nai nela howeli phaelu nai.` 8. `shia shaelo thona thesua nai.` 9. `mia so theo sola mia so thalo.` 10. `thia shea sola maeli pula.` 11. `melu shua. we thiku miona shua.`
+6. `mia theo nela sheluo.` 7. `sileta sulae nai nela howheli phaelu nai.` 8. `shia shaelo thona thesua nai.` 9. `mia so theo sola mia so thalo.` 10. `thia shea sola maeli pula.` 11. `melu shua. me thiku miona shua.`
 
 ### Part C
 
-12. Ungrammatical for the meaning: the list needs every joint. `shiro nela peloru nela whelina.` 13. Ungrammatical: `we` reaches back, and nothing is established to reach back to. `shiro nela peloru.` 14. Fine, defend it: clause coordination with the second subject dropped while it remains recoverable, tense and negation intact. The machinery composing exactly as designed. 15. Ungrammatical: an object noun cannot pair with a clause. `mia peloru nila nela thia theo.` 16. Grammatical but the wrong edge: it adds playing to the dog's doings. The new participant takes `we` before the subject: `we lohau wile.`
+12. Ungrammatical for the meaning: the list needs every joint. `shiro nela peloru nela whelina.` 13. Ungrammatical: `me` reaches back, and nothing is established to reach back to. `shiro nela peloru.` 14. Fine, defend it: clause coordination with the second subject dropped while it remains recoverable, tense and negation intact. The machinery composing exactly as designed. 15. Ungrammatical: an object noun cannot pair with a clause. `mia peloru nila nela thia theo.` 16. Grammatical but the wrong edge: it adds playing to the dog's doings. The new participant takes `me` before the subject: `me lohau whilie.`
 
 ### Part D
 
-17. `thona`, the local contrast inside one sentence: `mia shelomu thona thia ma shelomu.` 18. `whekai` after a period; the turn redirects the whole line, and the conjunction's scope is too small to hold it. 19. `wa` with `sola` inside: `wa sileta sulae nai sola howeli pelui nai.` 20. `we` opening the addition: `melu to shua. we lopia to shua.`
+17. `thona`, the local contrast inside one sentence: `mia shelomu thona thia ma shelomu.` 18. `whekai` after a period; the turn redirects the whole line, and the conjunction's scope is too small to hold it. 19. `re` with `sola` inside: `re sileta sulae nai sola howheli pelui nai.` 20. `me` opening the addition: `melu to shua. me lopia to shua.`
 
 ### Part E
 

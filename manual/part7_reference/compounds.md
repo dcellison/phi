@@ -22,8 +22,8 @@ A registered compound can be used when its recorded analysis fits. Free composit
 | `remo kire` | thought-shape | a fixed view, an opinion held rigidly | The image treats a rigid view as a shape formed and held in thought. |
 | `phelu pula` | holding-wish | envy, jealousy | The wish is directed towards what another holds. When that possession relation does not fit, direct `rinu` states wanting without adding it. |
 | `nulo sano` | deep knowing | wisdom | Wisdom is presented as knowing with depth. A source tradition may give that depth a more exact account of its own. |
-| `remo tiwa` | thought-tying | puzzlement, confusion | The compound pictures thoughts caught together when a person cannot yet find a clear path through them. |
-| `tawi remo` | counting-thought | mathematics | This is Phi's broad ordinary label for mathematical thought. An exact field, method, or notation remains in its source form. |
+| `remo tiwha` | thought-tying | puzzlement, confusion | The compound pictures thoughts caught together when a person cannot yet find a clear path through them. |
+| `tari remo` | counting-thought | mathematics | This is Phi's broad ordinary label for mathematical thought. An exact field, method, or notation remains in its source form. |
 
 ## Cosmos and orientation
 
@@ -44,16 +44,16 @@ A registered compound can be used when its recorded analysis fits. Free composit
 | `mirae hisae` | eye-skin | eyelid | The movable skin that covers the eye needs no hidden anatomical label in ordinary speech. |
 | `nophae phae` | nose-opening | nostril | The event noun of `phae` names the opening itself, and `nophae` says exactly where it is. |
 | `pelio kesho kiparu` | arm-middle joint | elbow | The arm's middle joint is a stable landmark even when its exact anatomical structures are left to medical terminology. |
-| `manuwe kiparu` | hand-joint | wrist | The joint adjoining the hand is easy to locate and keeps the general body word visible. |
+| `manuwhe kiparu` | hand-joint | wrist | The joint adjoining the hand is easy to locate and keeps the general body word visible. |
 | `paloi kiparu` | foot-joint | ankle | The joint adjoining the foot follows the same pattern as the wrist, so neither compound has to be memorised alone. |
 | `nolika whila` | animal hair | fur | The animal possessor narrows general `whila` (hair) to fur. |
-| `mirae phialu` | eye-water | tears | The bodily source narrows water to tears. Direct `nuhewa` names the act of weeping. |
+| `mirae phialu` | eye-water | tears | The bodily source narrows water to tears. Direct `nuhewha` names the act of weeping. |
 
 ## Sound and speech
 
 | Compound | Literal | Meaning | Why compositional |
 |---|---|---|---|
-| `haoni welisha` | voice-color | timbre, tone of voice | Voice-colour compares audible character to visible colour. Pitch, volume, wording, and other traits can be stated separately when they matter. |
+| `haoni whelisha` | voice-color | timbre, tone of voice | Voice-colour compares audible character to visible colour. Pitch, volume, wording, and other traits can be stated separately when they matter. |
 
 ## Writing
 
@@ -67,10 +67,10 @@ A registered compound can be used when its recorded analysis fits. Free composit
 
 | Compound | Literal | Meaning | Why compositional |
 |---|---|---|---|
-| `kerou welisha` | stone color | gray | Stone is a familiar neutral-grey anchor. A modifier or source sample can narrow the shade. |
-| `therona welisha` | fire color | orange | Fire is the ordinary orange anchor, though a particular flame may have another colour. |
-| `horathe welisha` | dawn color | pink | Dawn is the ordinary pale-red or pink anchor. The visible source remains part of the expression. |
-| `norawhi welisha` | dusk color | violet, purple | Dusk is the ordinary violet or purple anchor and the temporal counterpart to dawn-colour. |
+| `kerou whelisha` | stone color | gray | Stone is a familiar neutral-grey anchor. A modifier or source sample can narrow the shade. |
+| `therona whelisha` | fire color | orange | Fire is the ordinary orange anchor, though a particular flame may have another colour. |
+| `horathe whelisha` | dawn color | pink | Dawn is the ordinary pale-red or pink anchor. The visible source remains part of the expression. |
+| `norawhi whelisha` | dusk color | violet, purple | Dusk is the ordinary violet or purple anchor and the temporal counterpart to dawn-colour. |
 
 ## Time
 
@@ -78,7 +78,7 @@ A registered compound can be used when its recorded analysis fits. Free composit
 |---|---|---|---|
 | `ha philo` | this day | today | Proximal `ha` locates the day that contains the utterance. |
 | `luera philo` | past day | yesterday | `luera` locates the relevant day in the past, normally the preceding day in context. |
-| `wireo philo` | future day | tomorrow | `wireo` locates the relevant day in the future, normally the following day in context. |
+| `whireo philo` | future day | tomorrow | `whireo` locates the relevant day in the future, normally the following day in context. |
 | `theula philo` | all days | every day | Universal `theula` distributes the claim across days. |
 | `theula thimu` | all time | always | Universal `theula` extends the claim across the whole relevant span of time. |
 | `mawha thimu` | no time | never | Null `mawha` denies any time within the relevant span. |
@@ -94,28 +94,28 @@ A registered compound can be used when its recorded analysis fits. Free composit
 
 | Compound | Literal | Meaning | Why compositional |
 |---|---|---|---|
-| `we ko` | also, in focus | even | `we` says the item joins the others, and `ko` says it is the one worth remarking. A negated verb after the pair gives not even. |
+| `me ko` | also, in focus | even | `me` says the item joins the others, and `ko` says it is the one worth remarking. A negated verb after the pair gives not even. |
 
 ## Beings and life
 
 | Compound | Literal | Meaning | Why compositional |
 |---|---|---|---|
-| `wea thowia shua` | come toward birth | seeking birth; the not-yet-born | Birth lies ahead, but nothing in the phrase says that the approach was chosen. The Metta Sutta fixes this reading. |
-| `thowia phao` | birth parent | the parent in the birth relation | Birth names the relevant parent without assigning gender to parenthood as a whole. The Metta Sutta uses the phrase in its parent and child simile. |
-| `shero phiwapi` | night butterfly | moth in ordinary descriptive reference | The night-active image gives an ordinary reading for moth. Exact species identity remains with its source. |
+| `tiu thowhia shua` | come toward birth | seeking birth; the not-yet-born | Birth lies ahead, but nothing in the phrase says that the approach was chosen. The Metta Sutta fixes this reading. |
+| `thowhia phao` | birth parent | the parent in the birth relation | Birth names the relevant parent without assigning gender to parenthood as a whole. The Metta Sutta uses the phrase in its parent and child simile. |
+| `shero phiwhapi` | night butterfly | moth in ordinary descriptive reference | The night-active image gives an ordinary reading for moth. Exact species identity remains with its source. |
 | `nuko pelori` | black bird | black bird; blackbird in ordinary context | Colour and bird identify the creature in ordinary context. Exact species identity remains with its source. |
-| `shiro pakewu` | tree stem | trunk | A trunk is a tree's principal stem. The compound also works for trees with several trunks and leaves exact botanical boundaries with their sources. |
-| `peloru lirowa` | flower leaf | petal | A petal is the leaf-like part of a flower in ordinary description. Exact modified structures can retain their botanical account. |
+| `shiro pakewhu` | tree stem | trunk | A trunk is a tree's principal stem. The compound also works for trees with several trunks and leaves exact botanical boundaries with their sources. |
+| `peloru lirowha` | flower leaf | petal | A petal is the leaf-like part of a flower in ordinary description. Exact modified structures can retain their botanical account. |
 | `tokemi lureko` | fungus fruit | mushroom; fungal fruiting body | The visible fruiting body is only one part of the fungus. Keeping `tokemi` audible prevents the mushroom from standing for the whole organism. |
-| `wotami sholei` | shrub gathering | thicket | A thicket is encountered as shrubs growing closely together. The phrase keeps the plants visible instead of treating the place as an unrelated landform. |
+| `whotami sholei` | shrub gathering | thicket | A thicket is encountered as shrubs growing closely together. The phrase keeps the plants visible instead of treating the place as an unrelated landform. |
 | `lureko shiro koshira` | fruit-tree grove | orchard | Fruit identifies the trees and grove identifies the place. A source can still name the crop, ownership, or cultivation arrangement. |
-| `sorila phireo` | cultivation plant | crop; cultivated plant | The expression names a plant through the act of cultivation. Harvested produce, yield, and legal crop categories remain separate. |
-| `wuloe nolika paloi` | soft animal foot | paw | Yielding contact distinguishes the familiar paw from a hard hoof. Exact pads, claws, and species anatomy can be stated when they matter. |
+| `sorila phiene` | cultivation plant | crop; cultivated plant | The expression names a plant through the act of cultivation. Harvested produce, yield, and legal crop categories remain separate. |
+| `whuloe nolika paloi` | soft animal foot | paw | Yielding contact distinguishes the familiar paw from a hard hoof. Exact pads, claws, and species anatomy can be stated when they matter. |
 | `kethua nolika paloi` | hard animal foot | hoof | The hard animal foot is the ordinary visible distinction. Split and unsplit hooves keep their exact source descriptions. |
 | `kethua pelori phulae` | hard bird mouth | beak; bill | The bird and its hard mouth structure remain audible together. Shape and feeding use can be stated for the particular bird. |
 | `keloe nolika` | companion animal | pet | Companionship names a present relation rather than ownership. A household can state care, residence, and responsibility separately. |
-| `pelori womu` | bird home | nest | The bird's home is the ordinary nest expression. Material, location, eggs, and present occupation remain separate observations. |
-| `hemoko womu` | bee home | hive; bee nest | Bee identifies the residents and home the structure. Colony, managed hive, and exact species remain distinct. |
+| `pelori whomu` | bird home | nest | The bird's home is the ordinary nest expression. Material, location, eggs, and present occupation remain separate observations. |
+| `hemoko whomu` | bee home | hive; bee nest | Bee identifies the residents and home the structure. Colony, managed hive, and exact species remain distinct. |
 | `limu nolika` | young animal | young animal | The same age word works across species until an exact life stage or husbandry class matters. |
 | `nolika haoni` | animal voice | animal call | The expression reports a vocal sound without pretending that every species or situation has one fixed call. |
 | `nolika sholei` | animal gathering | animal group; herd, flock, pack, or swarm in ordinary reference | The gathering stays generic while the animal noun identifies its members. Exact social structure or biological terminology remains available from its source. |
@@ -125,35 +125,35 @@ A registered compound can be used when its recorded analysis fits. Free composit
 
 | Compound | Literal | Meaning | Why compositional |
 |---|---|---|---|
-| `koma nuwera` | head-bed | pillow | This is the transparent base-vocabulary paraphrase. Household `komalu` is the optional direct word for a pillow that supports the head or another body part. |
+| `koma nuwhera` | head-bed | pillow | This is the transparent base-vocabulary paraphrase. Household `komalu` is the optional direct word for a pillow that supports the head or another body part. |
 | `kerou lureko` | stone-fruit | nut | Hardness gives the fruit its ordinary name while species and exact structure remain available to state. |
 | `kaelo kirae` | sweet crystal | sugar | Sugar is met as sweetness in crystal form. Honey keeps its own word, `hemilo`, and the plant a sugar comes from can be named in front. |
-| `nuore phireo` | food plant | vegetable | A vegetable is a plant grown to be eaten. Kitchens draw the line between vegetable, fruit, and grain in different places, and the phrase leaves that to the cook. |
+| `nuore phiene` | food plant | vegetable | A vegetable is a plant grown to be eaten. Kitchens draw the line between vegetable, fruit, and grain in different places, and the phrase leaves that to the cook. |
 | `keli korua` | device-heart | mainspring, a mechanism's driving part | The heart image marks the part that drives a mechanism. An exact mechanism can name its part in the source record. |
 | `moriwhe kerou` | sea-stone | pearl | The sea is the conventional setting in the image, while stone describes the small hard form. An exact account can identify a freshwater or marine origin and the mollusc in which the pearl formed. |
-| `phemi womu` | guest-home | guest-house | The compound names a home arranged for a guest's temporary stay without assigning ownership. |
-| `halemu womu` | remembering-house | museum | The institution is described as a place where a community keeps material connected with remembering. |
+| `phemi whomu` | guest-home | guest-house | The compound names a home arranged for a guest's temporary stay without assigning ownership. |
+| `halemu whomu` | remembering-house | museum | The institution is described as a place where a community keeps material connected with remembering. |
 | `whelina sholei` | grass-gathering | hay-harvest, haymaking | The event noun of `sholei` (gather) takes grass as the material being gathered. |
 | `lona lokue` | meeting-place | hall | The place is identified by its recurring use for meetings and gatherings. |
-| `wisola lokue` | exchange-place | market | Repeated exchange gives the place its ordinary name. A speaker can add what passes between whom and under what terms; the place itself does not smuggle a price into the event. |
+| `whisola lokue` | exchange-place | market | Repeated exchange gives the place its ordinary name. A speaker can add what passes between whom and under what terms; the place itself does not smuggle a price into the event. |
 | `mueri kerou` | clay stone | brick | A brick is shaped clay hardened until it can take a stone's place in a wall. The compound already carries the material contrast at the centre of Babel. |
 | `shumeko muralo` | sticky material | glue; adhesive | Stickiness names the property that matters in ordinary joining. Chemistry, curing behaviour, and safe use belong to the particular adhesive. |
 | `therona muralo` | fire material | fuel | The material is fuel because it feeds a fire. The expression says what it does without praising the fuel or hiding its origin. |
 | `theru pelua` | thick paper | card; cardboard | Thick paper covers ordinary card and cardboard where the sheet form matters. Corrugation, lamination, and exact grade can be added when they change the object. |
-| `welotu keluo` | mixed metal | alloy | An alloy is metal made from a deliberate material mixture. Its material description states the constituents and their proportions. |
-| `muwi toru` | interior roof | ceiling | The roof names the upper cover; the interior tells us which face a person sees from inside. A suspended or decorated ceiling can add its material and construction. |
+| `whelotu keluo` | mixed metal | alloy | An alloy is metal made from a deliberate material mixture. Its material description states the constituents and their proportions. |
+| `muwhi toru` | interior roof | ceiling | The roof names the upper cover; the interior tells us which face a person sees from inside. A suspended or decorated ceiling can add its material and construction. |
 | `rihe ruela` | rising path | stairs; stairway | Stairs are a route whose ordinary course rises or falls between levels. Step shape, handrails, gradient, and access remain available as separate facts. |
-| `muwi ruela` | interior path | corridor; hallway | A corridor is the path through the inside of a building. Its width, doors, turns, and uses can be stated without making one institutional floor plan universal. |
+| `muwhi ruela` | interior path | corridor; hallway | A corridor is the path through the inside of a building. Its width, doors, turns, and uses can be stated without making one institutional floor plan universal. |
 | `norui ponu` | boundary door | gate | A gate is the movable closure at a boundary. The compound does not decide who set that boundary, who holds a key, or who may pass. |
 | `norui moru` | boundary wall | fence; enclosing wall | A fence gives a boundary material form, whether its construction is open or solid. Material and height can distinguish wire, rails, woven panels, masonry, or another local form. |
 | `thumiro ruela` | smoke route | chimney; flue | A chimney gives smoke a made route out of an occupied place. Draft, heat, soot, and exact safe construction remain part of the source guidance for the structure in use. |
 | `sorila lokue` | cultivating-place | farm | The farm takes its name from the work done on it. Its fields and its animals have their own words when one of them is meant. |
 | `theala lokue` | healing-place | hospital; clinic | People go there to be healed, and that is all the name says. How large the place is and who runs it are for the sentence to add. |
-| `silawo ruela` | village path | street | A street is a path with a settlement along it. Bare `ruela` still serves once the houses are in view. |
-| `newu shane` | new telling | news | News is whatever someone tells that the listener has not heard yet. Because `shane` is a verb of telling, there is always a teller to ask how they know. |
-| `howeli rolu` | wind wheel | windmill; wind turbine | The wind turns the wheel, and the phrase stops there. Grinding grain or making electricity is what the wheel is then put to. |
+| `silawho ruela` | village path | street | A street is a path with a settlement along it. Bare `ruela` still serves once the houses are in view. |
+| `newhu shane` | new telling | news | News is whatever someone tells that the listener has not heard yet. Because `shane` is a verb of telling, there is always a teller to ask how they know. |
+| `howheli rolu` | wind wheel | windmill; wind turbine | The wind turns the wheel, and the phrase stops there. Grinding grain or making electricity is what the wheel is then put to. |
 | `roke keli` | moving device | motor; engine | The motor is the device that makes the rest move. What feeds it can stand in front. |
-| `thewaki molune` | electricity container | battery | A battery holds electricity for later, as a jar holds grain. It may be one cell in a lamp or a bank of them under a roof. |
+| `thewhaki molune` | electricity container | battery | A battery holds electricity for later, as a jar holds grain. It may be one cell in a lamp or a bank of them under a roof. |
 | `kimopa keli` | photographing device | camera | The camera is named for the one thing it is for. |
 | `roke kimopa` | moving photograph | film; video | A film is photographs shown fast enough to move, whether they sit on a reel or a screen. |
 | `morume muila` | rotted earth | compost | Kitchen scraps and fallen leaves rot down into something dark that goes back on the garden. The phrase follows that material from the heap to the bed. |

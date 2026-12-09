@@ -43,16 +43,16 @@ These two are the only same-rank pair in the language, and their order is fixed:
 |---|---|---|
 | the object starts here | `ku` | `phao lopia ku shelu theo.` |
 
-Without `ku` that sentence is the parent's child reading a book or the parent reading the child's book, and the listener chooses. With it, the object is `shelu` and the two nouns before it are one subject. Where a subject is said it is optional, like the four source particles below: said when the edge matters. An object standing alone always takes it, since a lone phrase before a verb is the subject. Before `nai` or `kelu` it opens the complement in the same way: `mia phao ku weru nai` is my parent is a poet, and `mia ku phao weru nai` is I am the parent's poet.
+Without `ku` that sentence is the parent's child reading a book or the parent reading the child's book, and the listener chooses. With it, the object is `shelu` and the two nouns before it are one subject. Where a subject is said it is optional, like the four source particles below: said when the edge matters. An object standing alone always takes it, since a lone phrase before a verb is the subject. Before `nai` or `kelu` it opens the complement in the same way: `mia phao ku wheru nai` is my parent is a poet, and `mia ku phao wheru nai` is I am the parent's poet.
 
 ## Naming where your claim comes from
 
 | You want to say | Reach for | Example |
 |---|---|---|
-| I saw or heard it myself | `hi` | `suliwa hi nai.` |
-| I worked it out from evidence | `ke` | `suliwa ke nai.` |
-| somebody told me | `ti` | `suliwa ti nai.` |
-| I am supposing | `ho` | `suliwa ho nai.` |
+| I saw or heard it myself | `hi` | `suliwha hi nai.` |
+| I worked it out from evidence | `ke` | `suliwha ke nai.` |
+| somebody told me | `ti` | `suliwha ti nai.` |
+| I am supposing | `ho` | `suliwha ho nai.` |
 
 Leaving all four out is not evasion. It is the ordinary way to state something you are simply prepared to assert.
 
@@ -64,7 +64,7 @@ Leaving all four out is not evasion. It is the ordinary way to state something y
 | it has to happen | `na` | `thia na shua.` |
 | it cannot | `po ma` | `thia po ma shua.` |
 | it must not | `na ma` | `thia na ma shua.` |
-| there is no need | the `lila` freedom frame | `thia lila wepu ralu nai.` |
+| there is no need | the `lila` freedom frame | `thia lila whepu ralu nai.` |
 | it might not | a `tha ... tho` frame with `po` outside | `tha thia ma shua tho po nai.` |
 
 Need not is the one that surprises people. It is not a particle at all; the freedom construction carries it. Might not is the second surprise. `po ma` already means cannot, so the negated clause goes inside a frame and `po` waits outside it.
@@ -81,14 +81,14 @@ Need not is the one that surprises people. It is not a particle at all; the free
 
 | You want to say | Reach for | Example |
 |---|---|---|
-| is this so? | `wa` | `wa thia shua.` |
+| is this so? | `re` | `re thia shua.` |
 | do this | `no` | `no shua.` |
 | if this, then that | `lu` | `lu pheralu lepa. mia so manolu.` |
-| if this were so, contrary to fact | `lu he` | `lu he mia pelori nai. mia wapi.` |
-| may it be so | `su` | `su thia welao nai.` |
-| said with courtesy | `pi` | `pi wa thia po shua.` |
+| if this were so, contrary to fact | `lu he` | `lu he mia pelori nai. mia whapi.` |
+| may it be so | `su` | `su thia whelao nai.` |
+| said with courtesy | `pi` | `pi re thia po shua.` |
 
-These stand at the very front, before everything, and only `pi wa`, `pi no` and `lu he` may combine.
+These stand at the very front, before everything, and only `pi re`, `pi no` and `lu he` may combine.
 
 ## Measuring a degree
 
@@ -97,7 +97,7 @@ These stand at the very front, before everything, and only `pi wa`, `pi no` and 
 | very | `ru` | `sulopa ru sulae nai.` |
 | a little | `la` | `sulopa la sulae nai.` |
 | enough for the purpose | `pe` | `sulopa pe sulae nai.` |
-| more than the purpose allows | `wo` | `sulopa wo sulae nai.` |
+| more than the purpose allows | `mi` | `sulopa mi sulae nai.` |
 
 One at a time, immediately before the word being measured. Nouns take them too: `ru nuhe` is much sadness, and `nuhe` has no adjective to carry the degree instead.
 
@@ -106,8 +106,8 @@ One at a time, immediately before the word being measured. Nouns take them too: 
 | You want to say | Reach for | Example |
 |---|---|---|
 | more than something | `mo` with `sheo` | `lohau sheo misheko mo whalo nai.` |
-| more, standard understood | `mo` | `ha napa mo welao nai.` |
-| most of all | `mo ko` | `ha napa mo ko welao nai.` |
+| more, standard understood | `mo` | `ha napa mo whelao nai.` |
+| most of all | `mo ko` | `ha napa mo ko whelao nai.` |
 
 Put `mo` in front of something countable and it weighs amounts rather than degrees: `mo thena` is more things.
 
@@ -119,10 +119,10 @@ Put `mo` in front of something countable and it weighs amounts rather than degre
 | that one, over there | `ra` | `ra melu` |
 | this one as against the others | `ko` | `ko mia thia nila.` |
 | only this one | `li` | `li shia sano.` |
-| this one too | `we` | `we lohau wile.` |
-| even this one | `we ko` | `we ko lopia ha sano.` |
+| this one too | `me` | `me lohau whilie.` |
+| even this one | `me ko` | `me ko lopia ha sano.` |
 
-`li` fences identity and never counts. Only three eggs is a numeral's work, not `li`'s. `we ko` is two particles doing one job, addition and then focus.
+`li` fences identity and never counts. Only three eggs is a numeral's work, not `li`'s. `me ko` is two particles doing one job, addition and then focus.
 
 ## Counting and ordering
 

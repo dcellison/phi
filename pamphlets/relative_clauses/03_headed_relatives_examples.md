@@ -39,7 +39,7 @@ REL grow flower beautiful be
 ```
 
 ```
-whu mioru nai womu mia womu nai
+whu mioru nai whomu mia whomu nai
 REL beautiful be home 1SG home be
 (The home that is beautiful is my home.)
 ```
@@ -81,7 +81,7 @@ REL IPFV grow tree large be
 ### With negation
 
 ```
-wa whu to ma shua miona shia nai
+re whu to ma shua miona shia nai
 Q REL PST NEG come person 3SG be
 (Is the person who didn't come them?)
 ```
@@ -123,7 +123,7 @@ REL 1SG PST read book old be
 ```
 
 ```
-whu shia to howela peloru mioru nai
+whu shia to howhela peloru mioru nai
 REL 3SG PST receive flower beautiful be
 (The flower that they received is beautiful.)
 ```
@@ -131,13 +131,13 @@ REL 3SG PST receive flower beautiful be
 ### With multiple actors
 
 ```
-mia whu thia wei mia to haolu nophi shelomu
+mia whu thia seu mia to haolu nophi shelomu
 1SG REL 2SG DAT 1SG PST speak story understand
 (I understand the story that you told me.)
 ```
 
 ```
-mia whu shia wei lopia to loa peloru sano
+mia whu shia seu lopia to loa peloru sano
 1SG REL 3SG DAT child PST give flower know
 (I know the flower that they gave the child.)
 ```
@@ -165,7 +165,7 @@ REL 1SG PST NEG see person 3SG be
 ```
 
 ```
-mia whu thia to ma theo shelu wilao
+mia whu thia to ma theo shelu whilao
 1SG REL 2SG PST NEG read book long-for
 (I long for the book that you didn't read.)
 ```
@@ -183,13 +183,13 @@ REL 1SG LOC PST walk forest beautiful be
 ```
 
 ```
-whu shia mua nai womu whalo nai
+whu shia mua nai whomu whalo nai
 REL 3SG LOC be home large be
 (The home that they are in is large.)
 ```
 
 ```
-whu mia mua to nulae womu mia womu nai
+whu mia mua to nulae whomu mia whomu nai
 REL 1SG LOC PST sleep home 1SG home be
 (The home that I slept in is my home.)
 ```
@@ -199,13 +199,13 @@ The preposition stays inside the clause; only its object is gapped. Hearing a pr
 ### Recipient
 
 ```
-whu mia wei to haolu miona ha nai
+whu mia seu to haolu miona ha nai
 REL 1SG DAT PST speak person PROX be
 (The person whom I spoke to is here.)
 ```
 
 ```
-whu shia wei peloru to loa miona mia melu nai
+whu shia seu peloru to loa miona mia melu nai
 REL 3SG DAT flower PST give person 1SG friend be
 (The person to whom they gave a flower is my friend.)
 ```
@@ -255,7 +255,7 @@ mia whu shia to kealo nophi theo
 ```
 
 ```
-wa thia whu mia to nila miona sano
+re thia whu mia to nila miona sano
 Q 2SG REL 1SG PST see person know
 (Do you know the person whom I saw?)
 ```
@@ -273,7 +273,7 @@ shia whu mua shelira nai ruela nila
 ```
 
 ```
-lo mia whu womu to kealo miona naphe
+lo mia whu whomu to kealo miona naphe
 PL 1SG REL home PST create person help
 (We help the person who created the home.)
 ```
@@ -289,13 +289,13 @@ mia nia whu mua shelira nai ruela thalo
 ```
 
 ```
-shia mua whu mia to kealo womu nai
+shia mua whu mia to kealo whomu nai
 3SG LOC REL 1SG PST create home be
 (They are in the home that I created.)
 ```
 
 ```
-mia wei whu shea kealo miona haolu
+mia seu whu shea kealo miona haolu
 1SG DAT REL peace create person speak
 (I speak to the person who creates peace.)
 ```
@@ -319,7 +319,7 @@ REL grow large beautiful tree 1SG tree be
 ```
 
 ```
-mia whu shia to kealo newu mioru nophi theo
+mia whu shia to kealo newhu mioru nophi theo
 1SG REL 3SG PST create new beautiful story read
 (I read the new beautiful story that they created.)
 ```
@@ -359,7 +359,7 @@ whu mua shelira nai ruela mioru nai.
 REL LOC forest be path beautiful be.
 (The path that is in the forest is beautiful.)
 
-mia nia ha ruela to thalo. mua whu mia to nila womu to kamo.
+mia nia ha ruela to thalo. mua whu mia to nila whomu to kamo.
 1SG ON PROX path PST walk. LOC REL 1SG PST see home PST arrive.
 (I walked on this path. [I] arrived at the home that I saw.)
 ```

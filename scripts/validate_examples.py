@@ -116,13 +116,12 @@ PROHIBITED_HYPHENATED_CONSTRUCTION = re.compile(
     re.IGNORECASE,
 )
 
-CONSONANTS = set("hklmnprstw")
+CONSONANTS = set("hklmnprst")
 DIGRAPHS = ("ph", "th", "sh", "wh")
-# The one digraph whose plain counterpart differs from it by voicing alone,
-# and which the majority of English speakers merge (the wine-whine merger).
-MERGED_DIGRAPH, MERGED_PLAIN = "wh", "w"
 VOWELS = set("aeiou")
-PHI_LETTERS = CONSONANTS | VOWELS
+# `w` is a letter of Phi only inside the digraph `wh`; the syllable parser
+# rejects it anywhere else.
+PHI_LETTERS = CONSONANTS | VOWELS | {"w"}
 
 COMPLEMENT_PAIRS = {
     "tha": "tho",
@@ -132,7 +131,7 @@ COMPLEMENT_PAIRS = {
 COMPLEMENT_CLOSERS = {
     closer: opener for opener, closer in COMPLEMENT_PAIRS.items()
 }
-SLOT0_WORDS = {"pi", "wa", "no", "lu", "he", "su"}
+SLOT0_WORDS = {"pi", "re", "no", "lu", "he", "su"}
 DISCOURSE_MARKERS = {
     "phisu", "shekoi", "shelao", "sheno", "shorela", "thelao", "whekai",
 }
@@ -243,7 +242,7 @@ SLOT1_ORDER = {
 # frame begins. A complementizer opener resets the local clause boundary,
 # and a coordinating conjunction begins a new coordinate.
 PURPOSE_FRAME_PREFIXES = {
-    "wa", "no", "lu", "he", "su", "pi",
+    "re", "no", "lu", "he", "su", "pi",
     "phisu", "shekoi", "shelao", "sheno", "shorela", "thelao", "whekai",
     "pheo", "phoe", "lao", "shai", "whu",
 }
@@ -253,7 +252,7 @@ COORDINATING_CONJUNCTIONS = {"nela", "thona", "sola"}
 
 IPA_CONSONANTS = {
     "h": "h", "k": "k", "l": "l", "m": "m", "n": "n̪", "p": "p",
-    "r": "r", "s": "s", "t": "t̪", "w": "w",
+    "r": "r", "s": "s", "t": "t̪",
     "ph": "ɸ", "th": "θ", "sh": "ʃ", "wh": "ʍ",
 }
 IPA_VOWELS = {"a": "ä", "e": "e̞", "i": "i", "o": "o̞", "u": "u"}
@@ -608,24 +607,6 @@ def check_lexicon(entries):
             f"stale baseline line: '{pair[0]} {pair[1]}' is no longer a "
             f"minimal pair; prune it from documents/validation/minimal_pairs_baseline.txt"
         )
-
-    # The merged-pronunciation rule: no two words may differ only by `wh`
-    # against `w`, in any position and across every word class. Most English
-    # speakers merge /ʍ/ into /w/, so such a pair is one word for them. The
-    # other three digraphs stand apart from their plain consonants by more
-    # than voicing and are judged by ear under the collision rule instead.
-    all_words = {d.get("word", "") for _, d in entries}
-    for word in sorted(w for w in all_words if MERGED_DIGRAPH in w):
-        merged = {word.replace(MERGED_DIGRAPH, MERGED_PLAIN)} | {
-            word[: m.start()] + MERGED_PLAIN + word[m.end():]
-            for m in re.finditer(MERGED_DIGRAPH, word)
-        }
-        for form in sorted(merged & all_words - {word}):
-            errors.append(
-                f"merged-pronunciation collision: '{word}' and '{form}' "
-                f"differ only by '{MERGED_DIGRAPH}' against '{MERGED_PLAIN}', "
-                f"which most English speakers do not distinguish; rename one"
-            )
 
     # Phi examples quoted inside JSON prose fields must use real words
     # in canon Slot 1 order, and single-word citations "'word' (gloss)"
@@ -1044,8 +1025,8 @@ def preposition_misplacements(raw_line, prepositions, slot1_rank):
     directly before the verb phrase (canon's oblique-relative ruling).
     Sentences of fewer than two tokens are skipped: a single-token span
     is a word mention, not an ordered phrase. A preposition directly
-    before another preposition stays legal (the Metta Sutta's 'wei leo
-    waero', to the sky above), and a postposed preposition followed by
+    before another preposition stays legal (the Metta Sutta's 'seu leo
+    whaero', to the sky above), and a postposed preposition followed by
     a plain noun reads the same as a well-formed phrase, so this check
     is a net, not a proof; the grammar-order pass in review remains the
     full check."""
@@ -1337,8 +1318,8 @@ def discourse_frame_errors(raw_line):
 
     allowed_prefixes = {
         (),
-        ("pi",), ("wa",), ("no",), ("su",), ("lu",),
-        ("pi", "wa"), ("pi", "no"), ("pi", "su"), ("pi", "lu"),
+        ("pi",), ("re",), ("no",), ("su",), ("lu",),
+        ("pi", "re"), ("pi", "no"), ("pi", "su"), ("pi", "lu"),
         ("lu", "he"), ("pi", "lu", "he"),
     }
     errors = []
@@ -1736,7 +1717,7 @@ def check_docs(lexicon_words, paths=None, gloss_of=None, prepositions=None,
                 candidates += [
                     (c, True, True)
                     for c in re.findall(r"\*([^*\n]+)\*", rest)
-                    # A syllabification gloss such as *we.la.o* is one token
+                    # A syllabification gloss such as *whe.la.o* is one token
                     # with internal dots: pronunciation notation, not a Phi
                     # sentence. Its syllables can spell real words, so it
                     # would otherwise be parsed as one.

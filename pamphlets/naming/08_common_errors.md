@@ -42,7 +42,7 @@ The chain announces in order: that a name is coming, then how you stand to its b
 
 **Wrong, in two directions:**
 
-A gloss line reading `NAME seed` under `ne thinoe`, or English narration saying *Seed told them to plant*: the name dragged back into meaning. And the reverse: reading the North Wind's `sulae wetha` as *sulae's cloth*, meaning dragged up into personhood that no `ne` ever announced.
+A gloss line reading `NAME seed` under `ne thinoe`, or English narration saying *Seed told them to plant*: the name dragged back into meaning. And the reverse: reading the North Wind's `sulae whetha` as *sulae's cloth*, meaning dragged up into personhood that no `ne` ever announced.
 
 A name is carried, not translated, and the traffic control runs one way: `ne` present, a person crosses into the gloss and the narration as themselves; `ne` absent in careful text, the word is only ever a word. Formal writing's unfailing announcements are precisely what keep a lexicon full of adjectives safe to name people with.
 
@@ -50,7 +50,7 @@ A name is carried, not translated, and the traffic control runs one way: `ne` pr
 
 **Grammatical, but claiming something else:**
 ```
-kona ni keruko. pi wa thia mia naphe.
+kona ni keruko. pi re thia mia naphe.
 VOC HON.INTIM keruko. POL Q 2SG 1SG help.
 (Dear keruko — could you help me?)
 ```
@@ -61,7 +61,7 @@ Spoken to a man you met this afternoon, the grammar holds and the claim does not
 
 **Grammatical, but claiming something else:**
 ```
-siora kau silawo so shua.
+siora kau silawho so shua.
 siora ALL village FUT come.
 ```
 

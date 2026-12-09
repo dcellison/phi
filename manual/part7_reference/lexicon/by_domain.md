@@ -17,25 +17,25 @@
 | `hasenu` | recess | a pause held inside a larger proceeding |
 | `hasi` | wait | continuing through an interval in expectation |
 | `hasoru` | pending | a task, request, or decision awaiting its next action or condition |
-| `hekawi` | find | coming upon a person, object, place, or answer |
+| `hekawhi` | find | coming upon a person, object, place, or answer |
 | `helaki` | amend | formally changing part of a continuing rule, decision, or record |
-| `heloa` | remedy | a practical means intended to address an ailment |
 | `helolu` | redress | acting to address a social harm and its continuing effects |
+| `helone` | remedy | a practical means intended to address an ailment |
 | `heno` | satisfy | a condition or criterion met by an action or result |
-| `hewe` | wipe | a clearing or spreading stroke made with a hand, cloth, or similar surface |
-| `hinawu` | accommodate | changing a practice so a stated action becomes possible |
+| `hewhe` | wipe | a clearing or spreading stroke made with a hand, cloth, or similar surface |
+| `hinawhu` | accommodate | changing a practice so a stated action becomes possible |
 | `hinolu` | adapt | deliberate or responsive adjustment to conditions |
-| `howela` | receive | coming into possession of an object or becoming the endpoint of a transfer |
+| `howhela` | receive | coming into possession of an object or becoming the endpoint of a transfer |
 | `kaeshu` | bold | readiness to step forward or risk an uncertain action |
 | `kalei` | climb | effortful ascent along a supporting route |
 | `kamo` | arrive | reaching the endpoint of travel or another process |
 | `kanelu` | err | an action or course taken in error |
 | `kanu` | choose | selecting one action or course from alternatives |
-| `kanuwa` | authorize | granting bounded permission or power for a stated action |
+| `kanuwha` | authorize | granting bounded permission or power for a stated action |
 | `kasira` | vote | formally registering a choice or stance in a procedure |
 | `katemu` | offcut | a piece created when work separates material from its intended main form |
 | `kati` | cut | using an edge to divide or open material |
-| `kawepa` | catch | meeting a moving body or object to stop or support its motion |
+| `kawhepa` | catch | meeting a moving body or object to stop or support its motion |
 | `kawhera` | coerce | power or threat closing practical alternatives available to another person or animal |
 | `kealo` | create | bringing a new work, idea, or arrangement into existence |
 | `keiro` | way | a manner or approach through which an action proceeds |
@@ -52,24 +52,24 @@
 | `kiranu` | qualified | eligibility for a stated role or activity |
 | `kire` | shape | working material or a line into a chosen configuration |
 | `kisome` | assess | evaluating a performance, condition, or result |
-| `kithawu` | triage | assessing and ordering care under immediate constraints |
-| `kiwate` | bite | teeth closing on or into a person or thing |
+| `kithawhu` | triage | assessing and ordering care under immediate constraints |
+| `kiwhate` | bite | teeth closing on or into a person or thing |
 | `koema` | enter | crossing inward into a bounded place or activity |
-| `koewi` | input | something entering and participating in a process |
+| `koewhi` | input | something entering and participating in a process |
 | `kolame` | carry | supporting a person or thing throughout movement |
 | `koluma` | unite | forming one group or whole from separate participants or parts |
 | `kolupe` | bucket | a handled container used while carrying liquid or loose material |
 | `kopharu` | barrier | a condition obstructing a stated action |
 | `korei` | fulfill | a purpose or undertaking carried into actual performance |
 | `kothe` | problem | whatever stands in the way of something people are trying to do |
-| `kowanu` | governance | the continuing practice through which collective decisions are made and carried out |
+| `kowhanu` | governance | the continuing practice through which collective decisions are made and carried out |
 | `kuneshi` | kneel | work and attention carried out close to the ground |
 | `kupe` | hide | deliberately placing a person or thing beyond an observer's perception |
 | `kuremi` | grind | working material repeatedly against hard surfaces |
 | `laniru` | journey | extended travel gathered into one event |
 | `leiro` | release | ending a hold or containment so something can move away |
 | `lepa` | fall | an event in which a body loses support and descends |
-| `lesawi` | consent | permitting a stated action that affects oneself or a relationship for which one may speak |
+| `lesawhi` | consent | permitting a stated action that affects oneself or a relationship for which one may speak |
 | `liroa` | playful | a play-seeking manner brought to an action or interaction |
 | `lisaku` | lick | moving the tongue across a person, object, or substance |
 | `loa` | give | directing something towards a recipient through an act of giving |
@@ -98,7 +98,7 @@
 | `mesatu` | try | undertaking an action whose completion or success remains open |
 | `milau` | drink | taking liquid into the body as a drink |
 | `misharo` | consult | seeking a view before a pending action |
-| `molawi` | cooperate | adjusting separate actions so they work compatibly |
+| `molawhi` | cooperate | adjusting separate actions so they work compatibly |
 | `moloi` | apprentice | learning a craft through guided practice |
 | `moluki` | transform | extensive change caused or undergone |
 | `mophiku` | shear | the practical work of removing an animal's fleece by cutting |
@@ -125,7 +125,7 @@
 | `norathu` | procedure | a specified sequence of actions directed towards a result |
 | `norelu` | form | bringing people, parts, or material into an organised arrangement |
 | `norupe` | spoon | a utensil used while scooping, eating, measuring, or stirring |
-| `nuawe` | together | an action carried out jointly by more than one participant |
+| `nuawhe` | together | an action carried out jointly by more than one participant |
 | `nukesa` | expert | deeply practised capacity within a stated domain |
 | `numelo` | nurture | sustained care directed towards development |
 | `numike` | negotiate | working through changeable terms towards a possible arrangement |
@@ -135,18 +135,18 @@
 | `nurima` | wander | movement allowed to find its course as it proceeds |
 | `nuroa` | kitchen | a place organised around preparing and cooking food |
 | `nurome` | meal | one occasion of eating |
-| `nuwera` | bed | the ordinary place prepared for sleep and bodily rest |
+| `nuwhera` | bed | the ordinary place prepared for sleep and bodily rest |
 | `palo` | touch | the act of making contact with a person or thing |
 | `panoru` | support | providing what another activity or condition depends on |
 | `panuri` | resource | something treated as available for a stated purpose or process |
 | `pashenu` | petition | presenting a formal request for a stated action |
-| `pawela` | participate | taking an active part in an event or process |
+| `pawhela` | participate | taking an active part in an event or process |
 | `peki` | squeeze | compressing a person or thing from opposing directions |
-| `perawi` | expose | contact between an entity and a stated environmental agent |
+| `perawhi` | expose | contact between an entity and a stated environmental agent |
 | `pesa` | push | applying force through pressure against a person or thing |
 | `pesenu` | pollute | an introduced agent causing or contributing to environmental impairment |
 | `phae` | open | the act that produces an open state |
-| `phaluwe` | flood | water covering or overflowing beyond a stated usual boundary |
+| `phaluwhe` | flood | water covering or overflowing beyond a stated usual boundary |
 | `phaneo` | transit | the event of passing through or across an intervening span |
 | `phanoi` | portion | dividing a whole into portions for recipients or uses |
 | `phanuli` | allocate | assigning a resource, opportunity, period, or burden |
@@ -166,11 +166,11 @@
 | `pholeni` | depart | leaving a current place or setting |
 | `phora` | sail | equipment used in travel by wind |
 | `phoselu` | power | rate of energy transfer or conversion in a process |
-| `phowe` | share | making something available for use with others |
-| `phurewa` | sweep | moving loose material with repeated brush strokes |
+| `phowhe` | share | making something available for use with others |
+| `phurewha` | sweep | moving loose material with repeated brush strokes |
 | `phurilo` | broom | an instrument used while sweeping |
 | `phuro` | renew | beginning another period of use or practice |
-| `pilewa` | make | work that brings about a concrete or abstract result |
+| `pilewha` | make | work that brings about a concrete or abstract result |
 | `pilora` | exploit | securing disproportionate benefit from another person, animal, or group through power or vulnerability |
 | `pilu` | take | actively bringing something into immediate control or use |
 | `pina` | sew | joining or finishing material with repeated stitches |
@@ -191,11 +191,11 @@
 | `rashelo` | run | running for travel, play, or bodily exertion |
 | `rato` | turn | redirecting oneself or turning another object |
 | `renoa` | liberate | the act that removes imposed control or confinement |
-| `rewa` | oar | an implement used in the repeated work of rowing or paddling |
+| `rewhame` | oar | an implement used in the repeated work of rowing or paddling |
 | `rihe` | rise | an upward change treated as an event |
 | `rilano` | refuse | declining participation, an offer, or a proposed course |
-| `rilowa` | assign | designating an expected performer for a task |
-| `rimawu` | drudgery | work experienced or structured as depleting |
+| `rilowha` | assign | designating an expected performer for a task |
+| `rimawhu` | drudgery | work experienced or structured as depleting |
 | `rinoka` | project | a bounded undertaking made from related tasks |
 | `riola` | labor | sustained purposeful work rather than one bounded task |
 | `ripati` | ladder | the tool for reaching fruit, a roof, or a loft |
@@ -208,9 +208,9 @@
 | `rulami` | adventure | an undertaking whose course is not fully known at the outset |
 | `ruloi` | flourish | a practice or art developing with abundant activity |
 | `runaki` | wayfind | maintaining orientation while moving |
-| `ruweli` | access | reaching or using a stated activity or resource |
-| `sawa` | wash | cleaning a body, cloth, dish, or other object with a liquid |
-| `sawathi` | soap | a material used during washing |
+| `ruwheli` | access | reaching or using a stated activity or resource |
+| `sawha` | wash | cleaning a body, cloth, dish, or other object with a liquid |
+| `sawhathi` | soap | a material used during washing |
 | `sekaru` | transfer | directed movement from a source to a recipient |
 | `selomi` | weave | interlacing flexible strands through repeated crossings |
 | `selu` | flow | continuous movement treated as an ongoing process |
@@ -223,12 +223,12 @@
 | `seruni` | commit | undertaking to follow a stated course of action |
 | `sethoni` | handoff | transferring a bounded stage of work or care |
 | `shalimo` | alliance | continuing cooperation organised around a shared purpose |
-| `shaweri` | advocate | acting in support of a stated position or change |
+| `shawheri` | advocate | acting in support of a stated position or change |
 | `shemoli` | harmonize | deliberate adjustment that brings unlike parts into accord |
 | `sheraki` | search | sustained action directed towards finding something |
 | `shimalo` | discipline | self-guidance that keeps repeated action aligned with an intention |
 | `shireku` | sift | moving loose material across a mesh or perforated surface |
-| `shiwolu` | integrate | coordinating parts within a wider arrangement |
+| `shiwholu` | integrate | coordinating parts within a wider arrangement |
 | `sholei` | gather | bringing separate things or participants together |
 | `sholu` | complete | a task or process with every required step finished |
 | `shonela` | learn | an ongoing practice through which knowledge or skill is acquired |
@@ -237,9 +237,9 @@
 | `shua` | come | movement towards the reference point of a scene |
 | `shuneki` | vaccinate | administering a vaccine for a stated protective purpose |
 | `sikanu` | certify | the act of issuing a formal criteria claim |
-| `sitawi` | inventory | recording and reviewing held items |
+| `sitawhi` | inventory | recording and reviewing held items |
 | `sithora` | role | a position defined through its expected or permitted work |
-| `siwe` | sweat | a bodily substance often produced during physical exertion |
+| `siwhe` | sweat | a bodily substance often produced during physical exertion |
 | `soki` | settle | beginning or establishing continuing residence |
 | `soleki` | follow | keeping to a path, a guide, or advice |
 | `somaki` | test | performing a defined evidential procedure |
@@ -249,26 +249,26 @@
 | `soranu` | screen | a systematic health check with a stated follow-up path |
 | `sorila` | cultivate | deliberate repeated work that supports development |
 | `sotira` | hang | putting washing, tools, or food up to dry or to keep |
-| `soweri` | reach | an attempt to touch or take within arm's range |
+| `sowheri` | reach | an attempt to touch or take within arm's range |
 | `sulema` | exclude | preventing or omitting participation in a stated action |
 | `sulopa` | soup | a dish prepared, served, and eaten as food |
 | `supili` | wrap | enclosing a thing in cloth, leaf, or paper to carry or keep it |
 | `takori` | load | required work or throughput relative to a technical function |
 | `talome` | restore | work directed towards a stated earlier or reference condition |
 | `tapu` | close | the act that brings an opening or access point into a closed state |
-| `tawemi` | cover | placing or extending material over another thing |
-| `tawi` | count | enumerating the members of a set for a practical purpose |
+| `tari` | count | enumerating the members of a set for a practical purpose |
+| `tawhemi` | cover | placing or extending material over another thing |
 | `telo` | farmer | cultivating land and tending crops |
 | `temoe` | tend | recurring practical attention to what needs looking after |
 | `tenoa` | tool | an implement selected for carrying out a task |
 | `teru` | process | work carried through connected operations |
 | `terura` | system | an organized whole whose components participate in processes |
 | `teshori` | quarantine | limiting contact after possible exposure |
-| `tewema` | partner | a partner may share one bounded undertaking with another person |
+| `tewhema` | partner | a partner may share one bounded undertaking with another person |
 | `thalo` | walk | ordinary travel and practice on foot |
 | `thape` | burn | setting or allowing material to burn |
 | `thapori` | thresh | working a harvested crop to release its grain or seed |
-| `thaweno` | reward | a benefit connected to an act or result |
+| `thawheno` | reward | a benefit connected to an act or result |
 | `theala` | heal | care or remedy supporting recovery |
 | `theali` | fitting | an action or method suited to its present purpose and conditions |
 | `theama` | care | attentive practical work directed towards need or wellbeing |
@@ -291,7 +291,7 @@
 | `thiranu` | maintain | recurring upkeep and adjustment |
 | `thiru` | exit | crossing outward from a bounded place or activity |
 | `thirulo` | output | something produced or released by a process |
-| `thiwera` | scatter | deliberate distribution of separate things over an area |
+| `thiwhera` | scatter | deliberate distribution of separate things over an area |
 | `thola` | bring | bringing a person or thing towards a reference destination |
 | `thole` | practice | deliberate repetition used to develop a skill or disposition |
 | `thonuki` | fail | loss or absence of a required technical function |
@@ -305,51 +305,51 @@
 | `thuo` | prosper | an undertaking faring well by its practical purpose |
 | `tinako` | rigid | limited adjustability in a plan or procedure |
 | `tisharu` | puncture | making an opening by driving a point into material |
-| `tiwa` | tie | fastening or binding with a flexible line |
+| `tiwha` | tie | fastening or binding with a flexible line |
 | `tolena` | staff | a support used while walking or testing the ground |
 | `tomi` | pot | a vessel used in cooking and food preparation |
 | `tukelu` | recycle | processing recovered or discarded material into another input or material |
 | `tukiro` | review | systematically reconsidering an earlier decision, record, or action |
-| `tulawe` | reversible | acts and changes that admit a way back to the earlier condition |
+| `tulawhe` | reversible | acts and changes that admit a way back to the earlier condition |
 | `tumana` | bend | curving the body or a material on purpose |
 | `tumoa` | heavy | work or obligation experienced as burdensome through metaphorical weight |
 | `tupeka` | burden | a difficult demand borne through action or responsibility |
 | `tupi` | jump | a jump treated as one bounded bodily act |
 | `turelo` | feedback | a returned effect that alters an ongoing process |
 | `turema` | return | coming or going back towards an earlier place, state, relation, or use |
-| `wapho` | throw | launching a person or thing through applied force and release |
-| `wapi` | fly | movement through air by a living or carried subject |
-| `welotu` | mix | combining materials by moving them together |
-| `welura` | spread | an agent distributing or extending something |
-| `wemi` | ally | practical support committed within a shared undertaking |
-| `wenola` | collaborate | working jointly on one undertaking or result |
-| `wenuha` | wear | the daily act of dressing and undressing |
-| `wepanu` | redundant | continued function through an alternate component, path, or method |
-| `wephari` | coordinate | arranging relations among dependent activities |
-| `wepu` | go | going from a present situation along a path |
-| `wepuri` | progress | movement towards a selected practical stage or criterion |
-| `wesaki` | lose | ceasing to possess or know the location of a particular thing |
-| `wesha` | lazy | avoidable reluctance to exert effort in a chosen or accepted activity |
-| `weshapi` | decorate | the act of adding ornament to a thing |
-| `wethaki` | towel | cloth used while wiping or drying |
-| `wethate` | laundry | cloth moving through washing, drying, or folding |
 | `whano` | stand | holding or entering an upright posture |
+| `whapho` | throw | launching a person or thing through applied force and release |
+| `whapi` | fly | movement through air by a living or carried subject |
+| `whelotu` | mix | combining materials by moving them together |
+| `whelura` | spread | an agent distributing or extending something |
+| `whemie` | ally | practical support committed within a shared undertaking |
+| `whenola` | collaborate | working jointly on one undertaking or result |
+| `whenuha` | wear | the daily act of dressing and undressing |
+| `whepanu` | redundant | continued function through an alternate component, path, or method |
 | `wheparu` | discriminate | category-shaped treatment producing disadvantage |
 | `whepelo` | retaliate | imposing a disadvantage in response to a stated prior action |
+| `whephari` | coordinate | arranging relations among dependent activities |
+| `whepu` | go | going from a present situation along a path |
+| `whepuri` | progress | movement towards a selected practical stage or criterion |
 | `wheraku` | erode | detachment and movement of earth or rock |
+| `whesaki` | lose | ceasing to possess or know the location of a particular thing |
+| `whesha` | lazy | avoidable reluctance to exert effort in a chosen or accepted activity |
+| `wheshapi` | decorate | the act of adding ornament to a thing |
 | `whesu` | blow | a person or device sending a stream of air |
+| `whethaki` | towel | cloth used while wiping or drying |
+| `whethate` | laundry | cloth moving through washing, drying, or folding |
 | `whetuma` | appeal | requesting formal reconsideration of a prior decision |
+| `whilemo` | toy | an object used within play |
+| `whilie` | play | recreation or a game pursued for participation and enjoyment |
+| `whinora` | plan | organizing intended actions and the conditions around them |
+| `whiresu` | postpone | moving a planned action to a later time |
+| `whishe` | swim | self-propelled passage through water |
+| `whisola` | exchange | participants giving and receiving within one reciprocal arrangement |
+| `whonepa` | table | a shared or individual surface arranged for meals, work, or meeting |
 | `whori` | mend | hands-on closure of a tear, split, or modest break |
+| `whoru` | keeper | a role of keeping, maintaining, watching over, or preserving something |
+| `whosanu` | absorb | a receiving body taking material into itself |
 | `whunei` | breathe | breathing as a continuing bodily act |
-| `wile` | play | recreation or a game pursued for participation and enjoyment |
-| `wilemo` | toy | an object used within play |
-| `winora` | plan | organizing intended actions and the conditions around them |
-| `wiresu` | postpone | moving a planned action to a later time |
-| `wishe` | swim | self-propelled passage through water |
-| `wisola` | exchange | participants giving and receiving within one reciprocal arrangement |
-| `wonepa` | table | a shared or individual surface arranged for meals, work, or meeting |
-| `woru` | keeper | a role of keeping, maintaining, watching over, or preserving something |
-| `wosanu` | absorb | a receiving body taking material into itself |
 
 ## aesthetic (73)
 
@@ -370,8 +370,8 @@
 | `liro` | green | green color on living and made surfaces |
 | `liru` | fabric | textile structure whose weave, texture, and drape shape visual work |
 | `loriphi` | rainbow | a naturally ordered display of visible colours |
-| `lowi` | vine | a living source of curving lines shaped by growth and support |
-| `luwae` | graceful | flowing movement or form perceived as graceful |
+| `lowhi` | vine | a living source of curving lines shaped by growth and support |
+| `luwhae` | graceful | flowing movement or form perceived as graceful |
 | `maeli` | quiet | quiet or silence used as part of an audible composition |
 | `meliho` | sing | melody and vocal form perceived or shaped through singing |
 | `meliphe` | music | sound shaped and received as music |
@@ -388,11 +388,11 @@
 | `pelori` | bird | a living source of observed song, colour, and flight |
 | `peloru` | flower | a recurring source of colour, scent, form, and ornament |
 | `perola` | rose | a layered flower frequently used in scent, colour, and ornament |
-| `phaewi` | studio | a place arranged around sustained artistic practice |
+| `phaewhi` | studio | a place arranged around sustained artistic practice |
 | `phanu` | canvas | a prepared surface whose texture enters the appearance of a painted work |
 | `pheroni` | fern | frond structures used in observed organic pattern |
 | `phirole` | elegant | refinement perceived in the proportion, economy, or manner of a form |
-| `phiwapi` | butterfly | a living pattern of wing colour and motion |
+| `phiwhapi` | butterfly | a living pattern of wing colour and motion |
 | `pholuo` | luminous | steady or diffused light perceived as filling a source or surface |
 | `phui` | flute | a breath-driven instrument used for melody, sustained tone, and ornament |
 | `piloe` | spot | a small contrasting mark within a visible pattern |
@@ -408,26 +408,26 @@
 | `shiloa` | pure | an unmixed colour, tone, or formal quality |
 | `shilu` | blue | blue on surfaces and in visible light |
 | `shioli` | silver | a pale reflective metal used where surface and light matter |
-| `shonuwa` | sound | the audible material of music and other sound art |
+| `shonuwha` | sound | the audible material of music and other sound art |
 | `siloma` | simple | few-part or minimally arranged form |
 | `simoe` | rich | perceptible depth or concentration in colour, flavour, sound, or texture |
 | `solai` | gold | a yellow metal used where colour, reflection, or surface matters |
 | `soriu` | yellow | yellow across pale and saturated shades |
 | `sulai` | musician | a person engaged in the making or performance of music |
 | `telui` | rhythm | perceived timing that shapes sound, movement, speech, or art |
-| `thewuni` | legible | letterform or tactile form distinguishable to a reader |
+| `thewhuni` | legible | letterform or tactile form distinguishable to a reader |
 | `thiro` | serene | visible or audible composure in a person, scene, or work |
 | `thurai` | vibrant | strongly perceptible intensity in colour, sound, movement, or a scene |
 | `tinoa` | dye | a substance used to establish colour within a material |
 | `tukoni` | sour | an acidic taste encountered in food and drink |
-| `welisha` | color | the visual category used to name and compare colors |
-| `weloa` | loom | a device through which woven pattern and texture take form |
-| `weru` | poet | someone composing patterned works for voice or page |
-| `weshapi` | decorate | visible additions made chiefly for their effect on form or appearance |
 | `whekelu` | magic | magic as a frame within story, performance, or imaginative art |
+| `whelisha` | color | the visual category used to name and compare colors |
+| `wheloa` | loom | a device through which woven pattern and texture take form |
+| `wheru` | poet | someone composing patterned works for voice or page |
+| `wheshapi` | decorate | visible additions made chiefly for their effect on form or appearance |
 | `whilaru` | comb | a grooming tool whose visible form may be deliberately ornamented |
-| `whilo` | white | achromatic color at high perceived lightness |
-| `woraka` | appreciate | positive recognition of a sensory or artistic quality |
+| `whilume` | white | achromatic color at high perceived lightness |
+| `whoraka` | appreciate | positive recognition of a sensory or artistic quality |
 
 ## cognition (250)
 
@@ -436,13 +436,13 @@
 | `halemu` | remember | past experience or knowledge retained in or returned to present memory |
 | `harusi` | emergence | a system-level relation proposed and assessed through component interactions |
 | `hea` | hear | sound arriving in perception |
-| `hekawi` | find | recognising that the sought or discovered thing has been found |
+| `hekawhi` | find | recognising that the sought or discovered thing has been found |
 | `helui` | change | revision of a belief, interpretation, or mental state |
 | `heno` | satisfy | judgement that stated requirements have been met |
 | `henora` | capacity | a specified limit whose interpretation depends on object, conditions, and time |
 | `herani` | trend | a pattern inferred from an ordered series of observations |
 | `hinolu` | adapt | revision of a method or practice after new information |
-| `hiru` | intuit | a judgement or expectation arising without consciously followed reasoning |
+| `hirune` | intuit | a judgement or expectation arising without consciously followed reasoning |
 | `hisaro` | clinical finding | an observation whose stated method makes it available for interpretation |
 | `hisophi` | contaminant | an agent classified relative to a stated expected condition |
 | `hosari` | correlation | an observed relation of covariation kept distinct from causal explanation |
@@ -462,17 +462,17 @@
 | `kirethu` | legitimate | a judgement made under identifiable grounds and standpoint |
 | `kiro` | precise | narrow scope, exact expression, or little unintended variation |
 | `kirothe` | define | setting out a term's meaning or conditions of application |
-| `kirowi` | signal | a detectable variation interpreted as carrying information |
+| `kirowhi` | signal | a detectable variation interpreted as carrying information |
 | `kisholu` | specification | a reference against which properties and performance may be assessed |
 | `kisome` | assess | comparing evidence with a stated criterion |
-| `kithawu` | triage | a revisable priority judgement under stated criteria |
+| `kithawhu` | triage | a revisable priority judgement under stated criteria |
 | `kithela` | valid | the quality of an argument whose premises entail its conclusion |
 | `kithero` | diagnose | forming a clinical conclusion from evidence and criteria |
-| `koewi` | input | information or influence classified relative to an analytical boundary |
+| `koewhi` | input | information or influence classified relative to an analytical boundary |
 | `koluri` | reliable | an evidence-bounded claim about performance under conditions |
 | `kothe` | problem | a matter that has to be worked out before things can go on |
 | `kuelo` | curious | interest directed towards learning or examining what is not yet known |
-| `kuewa` | strange | something outside a stated person's or community's present familiarity |
+| `kuewha` | strange | something outside a stated person's or community's present familiarity |
 | `kupela` | secret | information known by some people and deliberately withheld from others |
 | `leiro` | release | carrying arithmetic subtraction through an operation and remainder |
 | `letharo` | consistent | the quality of propositions that can be true together |
@@ -487,7 +487,7 @@
 | `meluri` | climate | a scoped account of long-term atmospheric distribution and variability |
 | `meraku` | brain | the bodily organ involved in memory, thought, and perception |
 | `mesatu` | try | acting on an aim without claiming its result |
-| `mewali` | interested | continued mental engagement with a subject or activity |
+| `mewhali` | interested | continued mental engagement with a subject or activity |
 | `mikasu` | dose | a specified intervention amount interpreted through an exact source |
 | `mirae` | eye | the sensory organ through which visual perception reaches awareness |
 | `miratu` | recognize | a present perception or proposition connected with prior knowledge |
@@ -507,7 +507,7 @@
 | `nasholu` | rule | a stated prescription that can be interpreted and evaluated |
 | `natheri` | entail | a necessary truth-preserving relation between propositions |
 | `nathoku` | contraindicated | a sourced clinical judgement about a proposed intervention |
-| `nawo` | agree | holding the same proposition or judgement as another participant |
+| `nawho` | agree | holding the same proposition or judgement as another participant |
 | `nelore` | preserve | keeping records or knowledge available |
 | `nila` | see | visual information entering awareness |
 | `nilaki` | inspect | a structured relation among observations, scope, and assessment |
@@ -522,11 +522,11 @@
 | `norea` | soul | continuing or immaterial personal identity considered as a soul |
 | `norethi` | confident | the experienced strength of a belief or judgment |
 | `nosheku` | retract | a changed commitment to what one previously put forward |
-| `nowae` | awaken | return of waking awareness after sleep |
+| `nowhane` | awaken | return of waking awareness after sleep |
 | `nukesa` | expert | extensive domain understanding supported by practice and study |
 | `nulae` | sleep | reduced waking awareness and responsiveness during sleep |
 | `nurima` | wander | thought moving without a chosen conclusion |
-| `nuwi` | clear | meaning or structure that can be followed without a tangle |
+| `nuwhi` | clear | meaning or structure that can be followed without a tangle |
 | `palethu` | tactile | information distinguished through tactile perception |
 | `panoru` | support | evidence or reasoning that supports a claim |
 | `parelu` | deserve | a judgement that an outcome fits someone under stated grounds |
@@ -551,16 +551,16 @@
 | `phirena` | meditate | deliberate contemplative practice involving attention and awareness |
 | `phisoe` | creative | inventive thought expressed in an approach, proposal, or solution |
 | `phisuri` | sample | a selected portion whose relation to a larger source must be justified |
-| `phisuwa` | example | a particular case used to illuminate a broader idea |
+| `phisuwha` | example | a particular case used to illuminate a broader idea |
 | `phiwheki` | counterexample | a scoped case that disproves a general claim as stated |
 | `phoka` | lens | an optical aid that changes what visual perception can resolve |
 | `phue` | wise | sound judgement informed by understanding and experience |
 | `pokera` | competent | a judgement of practical capacity grounded in evidence |
-| `porewi` | side effect | an attributed additional effect with stated uncertainty |
+| `porewhi` | side effect | an attributed additional effect with stated uncertainty |
 | `porua` | purpose | an intended use or end held in thought before or during action |
 | `poruli` | efficient | an assessment whose result depends on selected inputs, outputs, and boundaries |
 | `pothu` | stink | a contextual judgement that an odour is strongly unpleasant |
-| `poweshi` | voltage | a named technical parameter used to interpret an electrical record |
+| `powheshi` | voltage | a named technical parameter used to interpret an electrical record |
 | `pula` | wish | representing an outcome as desired without asserting its likelihood |
 | `pushali` | overload | information or sensory input exceeding current processing capacity |
 | `relo` | symbol | a form understood through a representative relation |
@@ -579,7 +579,7 @@
 | `sahu` | forget | something no longer retained or presently available in memory |
 | `samethu` | equivalent | a selected match in meaning or function |
 | `sano` | know | information, a person, a method, or an answer held in present knowledge |
-| `sanowu` | predictable | advance anticipation of an event or pattern from prior information |
+| `sanowhu` | predictable | advance anticipation of an event or pattern from prior information |
 | `seloi` | insightful | perception of a relation or significance that is not immediately apparent |
 | `selu` | flow | a discernible course taken by thought or attention |
 | `selua` | aware | awareness directed towards a present fact, sensation, event, or condition |
@@ -594,11 +594,11 @@
 | `shelu` | book | an extended written work a reader can follow beyond one sitting |
 | `sheluo` | listen | attention deliberately directed towards sound |
 | `sheraki` | search | a search for an answer, fact, or other unknown |
-| `sherewa` | claim | a proposition selected and put forward for assessment |
-| `shewo` | true | accord between a claim or account and reality |
+| `sherewha` | claim | a proposition selected and put forward for assessment |
+| `shewho` | true | accord between a claim or account and reality |
 | `shiloa` | pure | one intention, factor, or line of thought considered without another mixed through it |
 | `shimalo` | discipline | attention and choice used to regulate one's own practice |
-| `shiwolu` | integrate | bringing information or ideas into a coherent account |
+| `shiwholu` | integrate | bringing information or ideas into a coherent account |
 | `sholu` | complete | an account, set, or explanation containing what its stated scope requires |
 | `shonela` | learn | new knowledge or capacity becoming available to a learner |
 | `shoraku` | interpret | understanding one expression well enough to convey its meaning |
@@ -606,7 +606,7 @@
 | `shorune` | dull | attention or thought with reduced acuity |
 | `siloma` | simple | an explanation or arrangement with few parts or relations to follow |
 | `sirelu` | disclose | movement of previously held knowledge |
-| `sitawi` | inventory | a structured representation of material on hand |
+| `sitawhi` | inventory | a structured representation of material on hand |
 | `solae` | explain | reasons and relations arranged so that they can be understood |
 | `soleha` | luck | an interpretation of the unplanned and unearned part of an outcome |
 | `soliru` | hope | regarding a desired but unresolved outcome as possible |
@@ -619,10 +619,10 @@
 | `sorame` | insight | a clarifying grasp of a relation, pattern, or meaning |
 | `soranu` | screen | identifying possible need for further evaluation |
 | `sorila` | cultivate | a skill or disposition developed through practice |
-| `sowelu` | disabled | cognitive disability and its relation to access |
+| `sowhelu` | disabled | cognitive disability and its relation to access |
 | `takori` | load | a quantity interpreted in relation to capacity and conditions |
-| `tawi` | count | keeping track of successive items during enumeration |
-| `tawimo` | foolish | an act or choice made without enough attention to what it requires |
+| `tari` | count | keeping track of successive items during enumeration |
+| `tawhimo` | foolish | an act or choice made without enough attention to what it requires |
 | `telua` | accurate | agreement between a representation and the fact or reference it represents |
 | `teru` | process | ordered handling of information |
 | `terura` | system | a bounded unit selected for analysis and explanation |
@@ -643,7 +643,7 @@
 | `thesani` | skill | procedural knowledge developed through practice |
 | `thesori` | evidence | material considered for what it supports or counts against |
 | `thesua` | mindful | deliberate attention to present experience or action |
-| `thewuni` | legible | marks available for the act of reading |
+| `thewhuni` | legible | marks available for the act of reading |
 | `thilonu` | prepare | forethought applied to the conditions an activity will need |
 | `thilou` | inquire | seeking information where knowledge is incomplete |
 | `thirulo` | output | information or effect classified relative to an analytical boundary |
@@ -659,30 +659,30 @@
 | `tiso` | sharp | keen attention or thought that detects fine distinctions |
 | `tukiro` | review | reassessment conducted under stated evidence or criteria |
 | `turelo` | feedback | a relation used to explain changing system behavior |
-| `waeli` | conscious | the presence of subjective experience or wakefulness |
-| `wakomi` | surprise | an event encountered outside the experiencer's formed expectation |
-| `waora` | wondrous | an experience judged to exceed the expectation brought to it |
-| `weni` | imagine | forming mental content beyond what is presently perceived |
-| `wephari` | coordinate | tracking the order and information by which work connects |
-| `wepuri` | progress | a comparison between present work and an intended state |
-| `wesaki` | lose | loss of a thing's known location |
-| `weshaku` | outbreak | a cluster or excess defined against stated expectations |
-| `wesho` | locate | determining where a person, thing, or place is |
+| `whaene` | conscious | the presence of subjective experience or wakefulness |
 | `whakeru` | object | identifying a specific problem in reasoning |
+| `whakomi` | surprise | an event encountered outside the experiencer's formed expectation |
 | `whamoi` | doubt | an unsettled stance toward a proposition or its support |
+| `whaora` | wondrous | an experience judged to exceed the expectation brought to it |
 | `whekaro` | adverse effect | an adverse relation reported with stated evidence and uncertainty |
 | `whekate` | refute | demonstrating that a claim or inference fails |
 | `whekelu` | magic | an event or working understood through a magical account |
 | `whemaki` | allergy | a clinically supported hypersensitivity claim |
 | `whemura` | dream | dream experience during sleep or a waking vision held as a dream |
+| `wheni` | imagine | forming mental content beyond what is presently perceived |
 | `wheparu` | discriminate | an assigned or perceived category directing action |
+| `whephari` | coordinate | tracking the order and information by which work connects |
+| `whepuri` | progress | a comparison between present work and an intended state |
+| `whesaki` | lose | loss of a thing's known location |
+| `wheshaku` | outbreak | a cluster or excess defined against stated expectations |
+| `whesho` | locate | determining where a person, thing, or place is |
+| `whiame` | imaginative | the capacity to form possibilities beyond what is presently perceived |
+| `whinora` | plan | forming a revisable arrangement for an undertaking |
 | `whinu` | smell | an odour becoming perceptible and recognisable |
-| `wiame` | imaginative | the capacity to form possibilities beyond what is presently perceived |
-| `winora` | plan | forming a revisable arrangement for an undertaking |
-| `wireki` | prognosis | a conditional inference about a health course |
-| `woraka` | appreciate | attention that recognises value in a person, act, thing, or condition |
-| `wuneri` | variable | a selected feature used in models, records, tests, and comparisons |
-| `wurashi` | crave | attention repeatedly pulled towards satisfying a persistent desire |
+| `whireki` | prognosis | a conditional inference about a health course |
+| `whoraka` | appreciate | attention that recognises value in a person, act, thing, or condition |
+| `whuneri` | variable | a selected feature used in models, records, tests, and comparisons |
+| `whurashi` | crave | attention repeatedly pulled towards satisfying a persistent desire |
 
 ## communication (146)
 
@@ -692,10 +692,10 @@
 | `haolu` | speak | the general vocal production of language |
 | `haoni` | voice | the vocal medium through which speech, song, and other calls are heard |
 | `hea` | hear | spoken language becoming available to a hearer |
-| `hewasu` | audible | speech or a signal distinguishable to its intended listener |
+| `hewhasu` | audible | speech or a signal distinguishable to its intended listener |
 | `hola` | laugh | an audible social response whose meaning comes from its occasion and manner |
 | `hoshemi` | hypothesis | a provisional account made available for shared testing |
-| `howela` | receive | receiving a message, account, or other communicative object |
+| `howhela` | receive | receiving a message, account, or other communicative object |
 | `kapura` | shout | a voice projected forcefully to carry a call or words |
 | `kathu` | seal | an authenticating mark attached to a record or message |
 | `kela` | rejoice | strong joy made perceptible to another person |
@@ -705,58 +705,58 @@
 | `kimopa` | photograph | a picture that shows others what was there to be seen |
 | `kiroa` | sign | a perceivable form used to convey information or instruction |
 | `kirothe` | define | making a proposed usage boundary explicit for others |
-| `kirowi` | signal | a technical communication relation that does not guarantee shared meaning |
+| `kirowhi` | signal | a technical communication relation that does not guarantee shared meaning |
 | `kisholu` | specification | a shareable statement of requirements that may still be disputed or revised |
 | `kithero` | diagnose | stating a potentially revisable health conclusion |
-| `kowela` | council | a continuing body in which collective deliberation may occur |
+| `kowhela` | council | a continuing body in which collective deliberation may occur |
 | `kupela` | secret | a chosen limit on whether particular information is told |
 | `lakari` | map | a record that tells a traveler how a place is laid out |
 | `lathoe` | tongue | a speech organ that shapes breath into articulated sound |
-| `lesawi` | consent | giving, withholding, or withdrawing a bounded answer |
+| `lesawhi` | consent | giving, withholding, or withdrawing a bounded answer |
 | `lilea` | clarify | wording repaired so that its intended reference is easier to follow |
 | `lona` | meeting | an event organised around exchange among participants |
 | `lonae` | respond | the return turn after a question or other prompt |
 | `lophae` | storyteller | a person who gives narrative a spoken or written telling |
 | `lumishe` | mentor | continuing guidance through demonstration, questions, and counsel |
-| `manawi` | compromise | an outcome of negotiating differing aims |
+| `manawhi` | compromise | an outcome of negotiating differing aims |
 | `manushi` | sign (language) | producing language in a signed mode |
 | `menoa` | face | the region where much visible human expression appears |
 | `menua` | counselor | a role that offers considered guidance through listening, questions, or advice |
 | `mihonu` | deaf | a condition that shapes the mode in which a person speaks and is spoken to |
 | `milaro` | message | a bounded expression directed towards a recipient |
-| `mirewu` | private | chosen limits on access to a conversation, record, or information |
+| `mirewhu` | private | chosen limits on access to a conversation, record, or information |
 | `misharo` | consult | an exchange intended to inform later action |
 | `mishoa` | express | thought or feeling given a perceptible form |
 | `moli` | gentle | speech delivered with mild pressure or force |
 | `moreko` | articulate | clear verbal expression available for another person's response |
 | `mothime` | premise | a claim participants can grant, question, or revise explicitly |
-| `naweso` | consensus | participants' stated positions considered under a consensus procedure |
-| `nawo` | agree | stating accord on a proposition or proposed course |
+| `nawheso` | consensus | participants' stated positions considered under a consensus procedure |
+| `nawho` | agree | stating accord on a proposition or proposed course |
 | `noeli` | warm (emotional) | warmth expressed through voice, greeting, or parting |
 | `noemi` | authentic | a voice or expression faithful to the speaker's lived commitments |
 | `nomei` | name | the form used to identify and address a particular referent |
 | `nomela` | encourage | words or gestures that give confidence or hope |
 | `nophi` | story | a narrative formed for telling, reading, or sharing |
 | `nosheku` | retract | withdrawal of an earlier claim or proposal from one's present contribution |
-| `nowiso` | interface | an informational interface can mediate exchange without guaranteeing understanding |
+| `nowhiso` | interface | an informational interface can mediate exchange without guaranteeing understanding |
 | `numike` | negotiate | discussing terms with one or more counterparts |
 | `pashenu` | petition | directing a request to an identified person or institution |
 | `pelua` | paper | a sheet material commonly used to carry writing and marks |
-| `penuwa` | page | a bounded unit through which written material is presented |
+| `penuwha` | page | a bounded unit through which written material is presented |
 | `peshu` | lie | an utterance or expressive act intended to produce a false belief |
 | `phae` | open | beginning access to an exchange or response |
 | `phamori` | symptom | the person's own account of bodily or mental experience |
 | `phari` | pen | an implement used to put writing or drawing into a visible record |
-| `phelotu` | format | a communication form selected for sending and receiving meaning |
+| `phelime` | format | a communication form selected for sending and receiving meaning |
 | `phelui` | word | a basic lexical or grammatical unit used in expression |
 | `phenale` | kind | consideration made audible in a reply or choice of words |
 | `phenima` | thoughtful | consideration made visible in speech or response |
 | `phiketu` | contradict | a precise conflict that clarification may confirm or dissolve |
 | `phimei` | lip | a movable part of the mouth used in shaping speech |
 | `phiremo` | relate | making a claimed relation explicit for other speakers |
-| `phisuwa` | example | a case speakers can offer, compare, and discuss explicitly |
+| `phisuwha` | example | a case speakers can offer, compare, and discuss explicitly |
 | `phiwheki` | counterexample | a concrete way to challenge overgeneralisation |
-| `phowe` | share | sharing information or expression with other people |
+| `phowhe` | share | sharing information or expression with other people |
 | `phulae` | mouth | the body opening through which spoken language is articulated |
 | `relo` | symbol | a conventional carrier through which further meaning can be conveyed |
 | `remotha` | reason | a ground offered for others to examine |
@@ -773,11 +773,11 @@
 | `sepho` | send | sending a message, letter, or other communicative object |
 | `shalori` | represent | speaking on behalf of another party within a stated matter |
 | `shane` | tell | an account directed to a listener |
-| `shanewi` | notify | information formally directed from a source to a recipient |
+| `shanewhi` | notify | information formally directed from a source to a recipient |
 | `shapelu` | throat | the internal bodily region through which voice passes |
 | `sharemi` | persuade | using reasons or another communicative appeal to influence a listener |
 | `shareo` | discuss | spoken or written exchange centred on one topic |
-| `shaweri` | advocate | speaking publicly for a position without implied representation authority |
+| `shawheri` | advocate | speaking publicly for a position without implied representation authority |
 | `shelema` | signify | indication carried by a sign, gesture, symbol, or signal |
 | `shelomu` | understand | comprehension of another person's words or account |
 | `shelu` | book | writing gathered for readers as one work |
@@ -785,7 +785,7 @@
 | `shemui` | utter | a particular stretch of words produced aloud |
 | `sheori` | communicate | meaning made available through a usable medium |
 | `sherelo` | right (normative) | a claim whose source and fulfillment can be examined |
-| `sherewa` | claim | the act of asserting a proposition to other people |
+| `sherewha` | claim | the act of asserting a proposition to other people |
 | `shonui` | ear | the bodily organ that receives speech and other sound |
 | `shoraku` | interpret | carrying meaning between languages or communication modes |
 | `shorema` | contribute | contributing words or information to a shared exchange |
@@ -825,15 +825,15 @@
 | `thunesi` | asynchronous | an exchange designed for replies without simultaneous presence |
 | `thusemi` | point | directing another person's attention by gesture rather than by naming |
 | `toloi` | messenger | a participant who conveys a message or communicative object |
-| `welura` | spread | a story or account becoming present among more people |
-| `wero` | honest | speech or conduct free from knowing deception |
 | `whakeru` | object | placing a challenge into discussion for response |
 | `whaline` | thank | gratitude expressed to another participant |
 | `whekate` | refute | a reasoned showing that a stated claim or argument does not hold |
 | `whelani` | welcome | greeting an arrival or making reception explicit |
+| `whelura` | spread | a story or account becoming present among more people |
+| `whero` | honest | speech or conduct free from knowing deception |
 | `whishela` | whisper | speech produced in a breath-led manner for limited audible reach |
+| `whisola` | exchange | exchanging stories, knowledge, or other communicative material |
 | `wholeo` | invite | communicating an opening to enter or take part |
-| `wisola` | exchange | exchanging stories, knowledge, or other communicative material |
 
 ## community (278)
 
@@ -846,12 +846,12 @@
 | `helia` | youth | a young person recognised within social life |
 | `heloi` | generous | readiness to give or share with regard for others |
 | `helolu` | redress | an institutional response shaped by affected people and the loss they identify |
-| `hinawu` | accommodate | a particular response to an access requirement |
+| `hinawhu` | accommodate | a particular response to an access requirement |
 | `holia` | festival | a gathering or occasion organised for shared celebration |
-| `howela` | receive | receiving something from another participant in a social relation |
+| `howhela` | receive | receiving something from another participant in a social relation |
 | `kalora` | horse | a horse in a stated relation with people or shared work |
 | `kanuro` | decision | a decision made within a group or institutional process |
-| `kanuwa` | authorize | a social grant with an identifiable source and recipient |
+| `kanuwha` | authorize | a social grant with an identifiable source and recipient |
 | `karami` | authority | claimed or recognised power to decide or act within a social scope |
 | `kasira` | vote | a participant's recorded position within collective decision making |
 | `kasuno` | selfish | a choice or pattern that discounts other people's relevant needs or claims |
@@ -864,20 +864,20 @@
 | `kima` | scribe | a recognised role in keeping durable records |
 | `kiranu` | qualified | eligibility defined by a social or institutional source |
 | `kirethu` | legitimate | evaluation of an authority, role, rule, or decision within a social relation |
-| `kithawu` | triage | distribution of care timing and resources among affected people |
+| `kithawhu` | triage | distribution of care timing and resources among affected people |
 | `kolo` | equal | equal standing among participants within a group |
 | `koluma` | unite | people joining into a shared body or effort |
 | `kopharu` | barrier | an arrangement that restricts participation |
 | `korei` | fulfill | a promise or commitment carried out where others may rely on it |
 | `koru` | harmonious | different participants maintaining a workable relation |
-| `kowanu` | governance | an arrangement connecting participation, authority, procedure, and review |
-| `kowela` | council | a collective body organised around a community or shared purpose |
-| `kuewa` | strange | an unfamiliar person, practice, or custom encountered without an implied verdict |
+| `kowhanu` | governance | an arrangement connecting participation, authority, procedure, and review |
+| `kowhela` | council | a collective body organised around a community or shared purpose |
+| `kuewha` | strange | an unfamiliar person, practice, or custom encountered without an implied verdict |
 | `kulo` | guide | an accompanying relation between a knowledgeable guide and another traveller |
 | `kupela` | secret | a confidence or withheld fact held within a social relationship |
 | `laenu` | commons | land, space, or resources held in a shared community relation |
 | `leini` | harmony | participants maintaining a workable accord without becoming uniform |
-| `lesawi` | consent | a permission relation among affected participants |
+| `lesawhi` | consent | a permission relation among affected participants |
 | `limoe` | creature | a non-human participant encountered in story or shared life |
 | `loa` | give | giving objects, help, or other resources to another person or group |
 | `loami` | gift | something given within a relationship without a required counterpart |
@@ -901,7 +901,7 @@
 | `lumishe` | mentor | an agreed role within a learning relationship |
 | `luseri` | provenance | custody, contribution, and transfer among participants |
 | `makelu` | abstain | a participant's recorded nonselection within collective decision making |
-| `manawi` | compromise | a settlement reached through concessions among participants |
+| `manawhi` | compromise | a settlement reached through concessions among participants |
 | `meliho` | sing | singing shared in work, ceremony, teaching, or recreation |
 | `meliphe` | music | music practised or heard as part of collective life |
 | `melu` | friend | a chosen interpersonal relation recognised as friendship |
@@ -910,12 +910,12 @@
 | `meropi` | cherish | tender regard sustained within a particular relationship |
 | `miona` | person | a human participant in social and relational life |
 | `mipi` | baby | the youngest person in a family or household, in everyone's care |
-| `mirewu` | private | a personal or shared boundary respected by other people |
+| `mirewhu` | private | a personal or shared boundary respected by other people |
 | `misharo` | consult | considering an affected person's knowledge or experience |
 | `misheko` | cat | a cat participating in or near human households |
 | `misuki` | mouse | a mouse encountered in or around a human dwelling |
 | `moenu` | culture | shared meaning learned and practised among people |
-| `molawi` | cooperate | cooperation among participants towards an understood outcome |
+| `molawhi` | cooperate | cooperation among participants towards an understood outcome |
 | `molei` | evolve | gradual development of a culture or shared practice |
 | `moloi` | apprentice | a recognised learning role within a craft relationship |
 | `mophira` | sheep | sheep living in a stated flock, household, or husbandry relation |
@@ -926,9 +926,9 @@
 | `naseru` | obligation | a requirement borne by a person, role, or institution under a social source |
 | `nashaku` | enforce | institutional enforcement with stated methods and review |
 | `nasholu` | rule | a requirement, permission, or prohibition claimed within a social process |
-| `nawea` | respect | respect for another person's standing, agency, or boundary |
-| `naweso` | consensus | a collective decision condition defined for a particular group |
-| `nawo` | agree | a shared position among named participants |
+| `nawhea` | respect | respect for another person's standing, agency, or boundary |
+| `nawheso` | consensus | a collective decision condition defined for a particular group |
+| `nawho` | agree | a shared position among named participants |
 | `nephoru` | treat | a treatment relation among a person and care participants |
 | `nilua` | shy | reserve felt under other people's attention |
 | `noa` | position | a place within an ordering, queue, role arrangement, or priority scheme |
@@ -940,8 +940,8 @@
 | `norathu` | procedure | an ordered process that arranges collective participation |
 | `norui` | boundary | a stated limit within a relationship, institution, or shared arrangement |
 | `norulo` | jurisdiction | the people or matters included in an authority claim |
-| `noruwa` | generation | people grouped by a shared position in social time |
-| `nuawe` | together | people sharing an action or state while remaining distinct participants |
+| `noruwha` | generation | people grouped by a shared position in social time |
+| `nuawhe` | together | people sharing an action or state while remaining distinct participants |
 | `numelo` | nurture | nurture within family, friendship, or another continuing relation |
 | `numike` | negotiate | seeking an arrangement among participants with differing positions |
 | `nunoa` | forager | a role shaped by access, knowledge, permission, and shared practice |
@@ -952,7 +952,7 @@
 | `panuri` | resource | availability whose access, authority, and governance may be shared or contested |
 | `parelu` | deserve | a merit claim made within a social relation or practice |
 | `pashenu` | petition | individual or collective petition within a social process |
-| `pawela` | participate | participating in shared work or collective decisions |
+| `pawhela` | participate | participating in shared work or collective decisions |
 | `peloma` | harmful | effects that diminish another person's or a community's wellbeing |
 | `pemaru` | hazard | a condition whose exposure and consequences may be shared or unequal |
 | `phaelu` | peaceful | a nonviolent and workable condition among people |
@@ -972,13 +972,13 @@
 | `phemiru` | visit | company held through a temporary guest relation |
 | `phenale` | kind | benevolent regard expressed through conduct towards another person |
 | `phenori` | ownership | socially defined powers and claims over a thing, place, or resource |
-| `phewani` | neighbor | a social relation created by recurring proximity |
-| `phewo` | sage | a person regarded by others as having practical or reflective wisdom |
+| `phewhani` | neighbor | a social relation created by recurring proximity |
+| `phewho` | sage | a person regarded by others as having practical or reflective wisdom |
 | `phimela` | kiss | a kiss used within affection, greeting, blessing, or farewell |
 | `phiora` | spirit | a shared disposition expressed through collective conduct |
 | `phitura` | well (water) | a water source whose access and upkeep may be organised among people |
 | `phomila` | offspring | a person's direct relation to the next generation in a family line |
-| `phowe` | share | shared use of things, resources, or activities |
+| `phowhe` | share | shared use of things, resources, or activities |
 | `phuro` | renew | continuation of a commitment or shared arrangement |
 | `pilora` | exploit | an unequal social or material relation that separates benefit from burden |
 | `pirumo` | trader | a role connecting participants or places through exchange |
@@ -990,15 +990,15 @@
 | `renoa` | liberate | a person or group freed from a coercive social relation |
 | `repora` | propose | opening a collective action to deliberation before decision |
 | `rilano` | refuse | setting a boundary within a social relation |
-| `rilowa` | assign | a work relation between a source and an assignee |
-| `rimawu` | drudgery | labour conditions shaped by social distribution and power |
+| `rilowha` | assign | a work relation between a source and an assignee |
+| `rimawhu` | drudgery | labour conditions shaped by social distribution and power |
 | `rinoka` | project | a frame within which people may coordinate their participation |
 | `riola` | labor | effort understood as contribution beyond the worker alone |
 | `ritako` | workload | work distributed among people or groups |
 | `rolia` | worth | dignity or worth recognised in relations among people |
 | `ruesha` | compassionate | concern for suffering that shapes a response to another person |
 | `ruloi` | flourish | vigorous growth in a community or language |
-| `ruweli` | access | practical entry into shared services and processes |
+| `ruwheli` | access | practical entry into shared services and processes |
 | `salenu` | unclothed | a neutral clothing-state description where privacy, custom, and consent may matter |
 | `sano` | know | familiarity with people and knowledge held or exchanged within a group |
 | `seluwhe` | outage | loss of a stated shared or infrastructure service for affected participants |
@@ -1009,14 +1009,14 @@
 | `shalimo` | alliance | a deliberately formed association of people or groups |
 | `shalori` | represent | acting for represented people under a recognised source of standing |
 | `shane` | tell | news and stories passed from person to person |
-| `shanewi` | notify | notice created under a shared or institutional arrangement |
-| `shaweri` | advocate | support for a person's expressed interests or a shared cause |
+| `shanewhi` | notify | notice created under a shared or institutional arrangement |
+| `shawheri` | advocate | support for a person's expressed interests or a shared cause |
 | `shea` | peace | accord among people or groups without violence |
 | `shemoli` | harmonize | participants or perspectives adjusted towards a workable relation |
 | `sheori` | communicate | information exchanged among people through different forms of access |
 | `sherelo` | right (normative) | a normative claim held among people, groups, or institutions |
 | `shereni` | entitlement | a claim recognised within a social arrangement and bounded by its scope |
-| `shiwolu` | integrate | participation of distinct people or groups within a shared structure |
+| `shiwholu` | integrate | participation of distinct people or groups within a shared structure |
 | `sholei` | gather | people or shared materials assembled in one place |
 | `shorai` | commune | a continuing practice of sharing daily life and responsibility |
 | `shorema` | contribute | adding something to a collective undertaking or pool |
@@ -1026,7 +1026,7 @@
 | `shuroa` | shelter | a place that may be provided or shared for protection |
 | `sikanu` | certify | a formal status assigned by a person or institution |
 | `sila` | community | a continuing group joined by shared life, purpose, or place |
-| `silawo` | village | several homes or households gathered in one settlement |
+| `silawho` | village | several homes or households gathered in one settlement |
 | `sirami` | record | a shared or institutional account of events, observations, or decisions |
 | `sirelu` | disclose | changing who may know bounded information |
 | `sithora` | role | a continuing social position that can pass between holders |
@@ -1037,19 +1037,19 @@
 | `sonu` | alone | the social circumstance of being without company |
 | `soranu` | screen | a health practice offered to selected people or populations |
 | `sorule` | circle | people or other participants arranged in a circle |
-| `sowelu` | disabled | disabled identity and participation in relation to barriers |
+| `sowhelu` | disabled | disabled identity and participation in relation to barriers |
 | `sulai` | musician | a musical role that may be practised within a household or gathering |
 | `sulema` | exclude | keeping someone outside a group or shared process |
 | `telo` | farmer | a livelihood and food-provision role whose land and labour relations may be shared or contested |
 | `temoe` | tend | practical tending of another person |
 | `temu` | guild | an association formed around shared skilled practice |
 | `teshori` | quarantine | a public-health relation with material and social obligations |
-| `tewema` | partner | a paired practical or personal relationship |
+| `tewhema` | partner | a paired practical or personal relationship |
 | `thaemo` | precious | a person, object, or practice cherished within a relationship or group |
 | `thalume` | ancestor | a person related to later people through descent or recognised lineage |
 | `thaluni` | kin | people connected through an acknowledged family relation |
 | `thasu` | modest | unshowy self-presentation in relation to other people |
-| `thaweno` | reward | recognition or material benefit offered within a social relation |
+| `thawheno` | reward | recognition or material benefit offered within a social relation |
 | `theama` | care | care given within a relationship or shared setting |
 | `thekamu` | intervene | an action affecting a person within a care relation |
 | `thekao` | acknowledge | acknowledging another participant or their stated position |
@@ -1075,7 +1075,7 @@
 | `thorea` | ceremony | a significant occasion held among participants |
 | `thorelu` | converse | informal talk through which people maintain relationships |
 | `thoreni` | bless | a blessing offered within a relationship or at a shared transition |
-| `thowia` | born | birth as the relation that connects a child with a birth parent |
+| `thowhia` | born | birth as the relation that connects a child with a birth parent |
 | `thua` | fair | equitable treatment assessed in relation to needs and circumstances |
 | `thuleni` | comfort | comfort offered within a caring relationship |
 | `thumela` | teach | a learning relationship between teacher and learner |
@@ -1086,43 +1086,43 @@
 | `thuroa` | grow | growth in a community or shared practice |
 | `thuroi` | resilient | shared capacities restored after disruption |
 | `toloi` | messenger | a person connecting separated participants through carried communication |
-| `towe` | well | the overall welfare of a person or group |
+| `towhe` | well | the overall welfare of a person or group |
 | `tupeka` | burden | weight or demand understood through its effect on a living bearer |
-| `warosha` | reconcile | work on a relationship after conflict, estrangement, or harm |
-| `welira` | thrive | a community developing in sustained good health |
-| `wema` | belong | a lived relation of belonging within a group or relationship |
-| `wemari` | member | recognised participation in a group or institution under a stated criterion |
-| `wemi` | ally | a chosen relation of solidarity with a person, group, or cause |
-| `wenola` | collaborate | participants shaping shared work together |
-| `wepanu` | redundant | a resilience practice for shared infrastructure and services |
-| `wephari` | coordinate | organising shared activity without encoding authority over participants |
-| `weru` | poet | a recognised practice that brings poems into shared memory and speech |
-| `wesha` | lazy | a bounded judgement about effort where an accepted contribution is at issue |
-| `weshaku` | outbreak | a health pattern within a selected population and place |
-| `wesoma` | mutual | reciprocity among people in a shared relationship |
-| `wethate` | laundry | a recurring body of domestic work within a household |
 | `whaline` | thank | acknowledgement of a gift, act, presence, or contribution |
+| `wharosha` | reconcile | work on a relationship after conflict, estrangement, or harm |
 | `whelani` | welcome | receiving another person's presence as wanted |
+| `whema` | belong | a lived relation of belonging within a group or relationship |
+| `whemari` | member | recognised participation in a group or institution under a stated criterion |
+| `whemie` | ally | a chosen relation of solidarity with a person, group, or cause |
 | `whemori` | waste | a status assigned by a holder, process, or institution with consequences for others |
+| `whenae` | thrive | a community developing in sustained good health |
+| `whenola` | collaborate | participants shaping shared work together |
 | `wheo` | elder | an older person holding a recognised social role |
+| `whepanu` | redundant | a resilience practice for shared infrastructure and services |
 | `wheparu` | discriminate | unequal treatment of a person or group |
 | `whepelo` | retaliate | retaliation through a social or institutional power relation |
+| `whephari` | coordinate | organising shared activity without encoding authority over participants |
+| `wheru` | poet | a recognised practice that brings poems into shared memory and speech |
+| `whesha` | lazy | a bounded judgement about effort where an accepted contribution is at issue |
+| `wheshaku` | outbreak | a health pattern within a selected population and place |
+| `whesoma` | mutual | reciprocity among people in a shared relationship |
+| `whethate` | laundry | a recurring body of domestic work within a household |
 | `whetuma` | appeal | an appeal directed to an institution or authorised review body |
+| `whiresu` | postpone | a schedule change affecting shared participation |
 | `whishela` | whisper | near-range speech shaped for a particular listener or small group |
+| `whisola` | exchange | reciprocal transfer among people or groups |
+| `whoenu` | tame | an individual animal's accustomed proximity to people |
 | `wholeo` | invite | inviting another person into a shared place or activity |
-| `wiresu` | postpone | a schedule change affecting shared participation |
-| `wisola` | exchange | reciprocal transfer among people or groups |
-| `woenu` | tame | an individual animal's accustomed proximity to people |
-| `wolumi` | healthy | collective conditions that support people in continuing life |
-| `womu` | home | the felt relation that turns a dwelling into a place of rest and return |
-| `womuri` | household | a person or group sharing domestic arrangements |
-| `woru` | keeper | a person recognised as responsible for stated continuing care |
+| `wholumi` | healthy | collective conditions that support people in continuing life |
+| `whomu` | home | the felt relation that turns a dwelling into a place of rest and return |
+| `whomuri` | household | a person or group sharing domestic arrangements |
+| `whoru` | keeper | a person recognised as responsible for stated continuing care |
 
 ## creation (179)
 
 | Word | Gloss | In this domain |
 |---|---|---|
-| `heloa` | remedy | a preparation intended for a particular health problem |
+| `helone` | remedy | a preparation intended for a particular health problem |
 | `henora` | capacity | a design property used in sizing and comparing infrastructure |
 | `heruna` | herb | plant material prepared for cooking, fragrance, or care |
 | `kapenu` | concrete | a composite material placed and hardened in buildings and infrastructure |
@@ -1168,8 +1168,8 @@
 | `lunale` | vision | an artistic or practical conception that can direct later making |
 | `lupaki` | fold | forming layers and a deliberate crease |
 | `luseri` | provenance | the source history of materials and artifacts |
-| `luwaro` | rubber | an elastic material made into seals, soles, tyres, and flexible parts |
-| `manuwe` | hand | the body part through which much manual craft is performed |
+| `luwharo` | rubber | an elastic material made into seals, soles, tyres, and flexible parts |
+| `manuwhe` | hand | the body part through which much manual craft is performed |
 | `masuro` | calibrate | maintenance of measuring and signaling tools |
 | `meliho` | sing | music or song produced through the voice |
 | `meliphe` | music | audible form made through voice, instruments, or both |
@@ -1196,24 +1196,24 @@
 | `napako` | bake | turning dough or another food into a baked result |
 | `naphelu` | assistive | a tool or arrangement shaped for an access purpose |
 | `nepha` | medicine | a prepared substance made or selected for medical use |
-| `newu` | new | a work or object recently brought into being |
+| `newhu` | new | a work or object recently brought into being |
 | `nilaki` | inspect | a practice supporting maintenance, repair, and checked workmanship |
 | `nirame` | cord | a flexible line made for tying, lacing, and light support |
 | `noporu` | design | guiding making through an intentional specification |
 | `norelu` | form | a definite structure coming into existence |
 | `norupe` | spoon | a handled tool ending in a shallow bowl |
-| `nowiso` | interface | a designed means through which systems or components interact |
+| `nowhiso` | interface | a designed means through which systems or components interact |
 | `nurako` | railway | a built route and connected infrastructure made for rail vehicles |
-| `palowe` | shoe | footwear shaped or assembled for use against a walking surface |
+| `palowhe` | shoe | footwear shaped or assembled for use against a walking surface |
 | `pelua` | paper | pressed fibre formed into sheets for writing, wrapping, filtering, or construction |
-| `phaewi` | studio | workspace holding the tools and materials of creative work |
+| `phaewhi` | studio | workspace holding the tools and materials of creative work |
 | `phaliso` | network | a designed arrangement of connected devices, places, or services |
 | `phanu` | canvas | cloth arranged to receive pigment during painting |
 | `pharelo` | cook | turning ingredients into a cooked food or dish |
 | `phareme` | ingredient | one material from which a dish or drink is made |
 | `phari` | pen | a tool that feeds ink into controlled marks |
 | `phelasi` | shelf | a made surface supported above the floor |
-| `phelotu` | format | the shaped presentation of content |
+| `phelime` | format | the shaped presentation of content |
 | `phemua` | inspire | creative desire or direction awakened by another person, act, or work |
 | `phielo` | glass | a manufactured material shaped into windows, vessels, and optical objects |
 | `philu` | candle | a made light source that combines a wick with consumable fuel |
@@ -1224,7 +1224,7 @@
 | `phui` | flute | a made wind instrument played through controlled airflow |
 | `phuri` | brush | a bristled tool used to apply or arrange material |
 | `phurilo` | broom | a long-handled brush made for floors or ground |
-| `pilewa` | make | making an object, preparation, or shared condition |
+| `pilewha` | make | making an object, preparation, or shared condition |
 | `pina` | sew | making or mending cloth work with needle and thread |
 | `polenu` | plastic | a polymer material formed into manufactured objects and fibres |
 | `poru` | productive | a workshop, garden, or system that yields an actual result |
@@ -1238,7 +1238,7 @@
 | `rolu` | wheel | a rotating component used in craft, transport, or machinery |
 | `ruka` | complex | a designed object or system with interacting parts |
 | `runae` | resin | a plant-derived or synthetic material used in coatings, adhesives, and formed objects |
-| `sawathi` | soap | a prepared cleansing substance |
+| `sawhathi` | soap | a prepared cleansing substance |
 | `selomi` | weave | making fabric or another structure from strands |
 | `senalu` | style | recurring formal choices by which made works resemble one another |
 | `sephori` | supply | material flow that supports making and repair |
@@ -1248,7 +1248,7 @@
 | `shireku` | sift | separating ingredients or working material for later use |
 | `shiro` | tree | a living source of wood, fibre, food, shade, and other materials |
 | `shiroka` | repair | technical restoration of a damaged object's function |
-| `shiwolu` | integrate | parts made to function within a constructed whole |
+| `shiwholu` | integrate | parts made to function within a constructed whole |
 | `shorema` | contribute | contributing material or work to a made result |
 | `sileo` | silk | an animal-produced filament made into thread and fabric |
 | `sima` | thread | a fine strand used to sew or assemble textile material |
@@ -1279,28 +1279,28 @@
 | `tinoa` | dye | a colouring material applied to textiles, paper, food, and other substances |
 | `tisharu` | puncture | point-made openings used in sewing, drilling, and craft |
 | `tisu` | needle | a pointed sewing implement that carries thread through material |
-| `tiwa` | tie | making a knot or secured bundle |
+| `tiwha` | tie | making a knot or secured bundle |
 | `toka` | hammer | a striking implement used to fit, drive, break, or shape material |
 | `torali` | tower | a tall structure assembled from material parts |
 | `toreku` | arch | a built span assembled or cut over an opening |
 | `toru` | roof | the upper covering built across a structure |
 | `tukelu` | recycle | transforming prior material for further making or use |
-| `weloa` | loom | a frame or machine that holds threads for weaving |
-| `welotu` | mix | distributing ingredients through a preparation |
-| `weni` | imagine | imagining a possible work, design, story, or arrangement before or during making |
-| `wenola` | collaborate | jointly making or revising a shared result |
-| `wenu` | tonic | a medicinal drink prepared for restorative use |
-| `weoli` | reed | a plant used in weaving, thatching, paper, and instruments |
-| `wepanu` | redundant | a design quality based on independent alternative means |
-| `weshapi` | decorate | ornament added during or after making |
-| `wetha` | cloth | textile material handled directly in ordinary making and care |
-| `wethalu` | garment | an item shaped or assembled for wear |
-| `wethamo` | blanket | a large made cloth covering |
+| `wheloa` | loom | a frame or machine that holds threads for weaving |
+| `whelotu` | mix | distributing ingredients through a preparation |
+| `wheni` | imagine | imagining a possible work, design, story, or arrangement before or during making |
+| `whenola` | collaborate | jointly making or revising a shared result |
+| `whenu` | tonic | a medicinal drink prepared for restorative use |
+| `wheoli` | reed | a plant used in weaving, thatching, paper, and instruments |
+| `whepanu` | redundant | a design quality based on independent alternative means |
+| `wheshapi` | decorate | ornament added during or after making |
+| `whetha` | cloth | textile material handled directly in ordinary making and care |
+| `whethalu` | garment | an item shaped or assembled for wear |
+| `whethamo` | blanket | a large made cloth covering |
+| `whiame` | imaginative | a story, design, or plan shaped by imagined possibilities |
+| `whilie` | play | open exploration that may invent roles or patterns |
+| `whiru` | basket | a container formed through weaving or interlacing |
+| `wholea` | wood | plant material worked into structures and objects or remade as fuel and paper |
 | `whori` | mend | material work that returns an object to use |
-| `wiame` | imaginative | a story, design, or plan shaped by imagined possibilities |
-| `wile` | play | open exploration that may invent roles or patterns |
-| `wiru` | basket | a container formed through weaving or interlacing |
-| `wolea` | wood | plant material worked into structures and objects or remade as fuel and paper |
 
 ## emotion (87)
 
@@ -1328,7 +1328,7 @@
 | `melu` | friend | friendship commonly carries affection or personal trust |
 | `meraho` | relieved | felt easing after pain, pressure, or worry lessens |
 | `meropi` | cherish | affection towards someone or something held dear |
-| `mewali` | interested | the felt inclination to stay with what has caught one's interest |
+| `mewhali` | interested | the felt inclination to stay with what has caught one's interest |
 | `mishoa` | express | an inward feeling made available through outward form |
 | `monelu` | amused | light pleasure in finding something funny or entertaining |
 | `moshaki` | bored | the felt state of low engagement and wanted stimulation |
@@ -1344,7 +1344,7 @@
 | `norethi` | confident | felt steadiness in one's understanding or ability |
 | `nuhe` | sadness | the felt heaviness of sorrow or unhappiness |
 | `nuhemi` | grieve | the continuing process of grief after a loss |
-| `nuhewa` | weep | tears accompanying grief, joy, pain, relief, or another felt response |
+| `nuhewha` | weep | tears accompanying grief, joy, pain, relief, or another felt response |
 | `nuloe` | content | satisfaction with present circumstances or sufficiency |
 | `numea` | nestle | closeness sought as comfort or safety |
 | `nupira` | shame | the painful feeling of being diminished or exposed |
@@ -1357,8 +1357,8 @@
 | `phemua` | inspire | an urge or hopeful energy stirred in the inspired person |
 | `pula` | wish | wanting an outcome to occur |
 | `puro` | strength | the inward capacity to continue under felt pressure |
-| `rashowe` | excited | heightened glad energy around a present or expected event |
-| `rimawu` | drudgery | tedium or loss of meaning felt within work |
+| `rashowhe` | excited | heightened glad energy around a present or expected event |
+| `rimawhu` | drudgery | tedium or loss of meaning felt within work |
 | `rinu` | want | the experience of wanting without a fixed degree or duration |
 | `ruesha` | compassionate | fellow-feeling joined to a wish that suffering ease |
 | `seniku` | smile | a smile associated with warmth, amusement, tension, or another felt state |
@@ -1382,17 +1382,17 @@
 | `thoruna` | proud | satisfaction or dignity connected to achievement, identity, or relationship |
 | `thuleni` | comfort | relief or companionship offered in response to distress |
 | `thurai` | vibrant | lively energy apparent in a manner or shared activity |
-| `wakomi` | surprise | the felt response when expectation is overtaken by an event |
-| `waora` | wondrous | a person, event, or thing that prompts a felt response of wonder |
-| `wema` | belong | felt attachment to people or place |
-| `weshoru` | anxious | unease oriented towards an uncertain future or capacity to respond |
+| `whakomi` | surprise | the felt response when expectation is overtaken by an event |
 | `whaline` | thank | felt gratitude given outward form |
-| `wilao` | long-for | sustained or intense desire for someone, something, or an outcome |
-| `wile` | play | play entered for enjoyment or lightness rather than a required result |
-| `wipha` | restless | felt agitation or difficulty settling |
-| `wirona` | hopeful | felt expectation that a desired outcome remains possible |
-| `woraka` | appreciate | the favourable response that accompanies recognised value |
-| `wurashi` | crave | desire experienced as pressure that is hard to set aside |
+| `whaora` | wondrous | a person, event, or thing that prompts a felt response of wonder |
+| `whema` | belong | felt attachment to people or place |
+| `wheshoru` | anxious | unease oriented towards an uncertain future or capacity to respond |
+| `whilao` | long-for | sustained or intense desire for someone, something, or an outcome |
+| `whilie` | play | play entered for enjoyment or lightness rather than a required result |
+| `whipha` | restless | felt agitation or difficulty settling |
+| `whirona` | hopeful | felt expectation that a desired outcome remains possible |
+| `whoraka` | appreciate | the favourable response that accompanies recognised value |
+| `whurashi` | crave | desire experienced as pressure that is hard to set aside |
 
 ## ethics (42)
 
@@ -1404,10 +1404,10 @@
 | `kawhera` | coerce | the removal of practical choice through power or threat |
 | `kolo` | equal | equality considered separately from fairness and inherent worth |
 | `lerasu` | cruel | a judgement that conduct knowingly or callously causes avoidable suffering |
-| `lesawi` | consent | consent as a condition of respectful conduct and relationship |
+| `lesawhi` | consent | consent as a condition of respectful conduct and relationship |
 | `lothoni` | accountable | review that keeps answerability distinct from presumed blame |
 | `naremu` | guilt | an affective response to a judgement about conduct or responsibility |
-| `nawea` | respect | conduct shaped by recognition of another person's worth and autonomy |
+| `nawhea` | respect | conduct shaped by recognition of another person's worth and autonomy |
 | `noemi` | authentic | fidelity between a person's conduct and the commitments they recognize as their own |
 | `nophei` | loyal | loyalty weighed alongside refusal and the effects of remaining |
 | `parelu` | deserve | deservingness distinguished from inherent worth and rights |
@@ -1428,24 +1428,24 @@
 | `taleri` | virtuous | ethical excellence attributed to a person, act, or pattern of conduct |
 | `teoki` | warn | care for another person's safety that leaves the choice with them |
 | `thamei` | sincere | a claimed feeling or intention matched by its expression |
-| `thaweno` | reward | a reward whose fairness and claimed deservingness remain open questions |
+| `thawheno` | reward | a reward whose fairness and claimed deservingness remain open questions |
 | `theama` | care | conduct that answers another being's welfare or a responsibility of upkeep |
 | `theloma` | justice | a normative account of what fair treatment and redress require |
 | `tholira` | forgive | forgiveness considered alongside harm, repair, and future boundaries |
 | `thonai` | responsible | willingly taking up care or answerability for a matter |
 | `thua` | fair | an arrangement weighed against the needs and circumstances that matter |
 | `thunoa` | dignified | conduct or treatment that acknowledges a person's inherent worth |
-| `tulawe` | reversible | the weight a decision carries when its effects cannot be undone |
-| `warosha` | reconcile | reconciliation pursued alongside acknowledgement and repair |
-| `welao` | good | the broad favourable term when conduct or its effects are being weighed |
-| `wero` | honest | a person's choice not to deceive in speech or conduct |
+| `tulawhe` | reversible | the weight a decision carries when its effects cannot be undone |
+| `wharosha` | reconcile | reconciliation pursued alongside acknowledgement and repair |
+| `whelao` | good | the broad favourable term when conduct or its effects are being weighed |
 | `whepelo` | retaliate | a harmful reprisal directed at someone for an earlier act |
+| `whero` | honest | a person's choice not to deceive in speech or conduct |
 
 ## nature (253)
 
 | Word | Gloss | In this domain |
 |---|---|---|
-| `haowu` | air | the atmospheric medium around living places and weather |
+| `haowhu` | air | the atmospheric medium around living places and weather |
 | `harisu` | desert | a long-term arid region with sparse or specially adapted life |
 | `harusi` | emergence | whole-level patterns arising through ecological relations |
 | `hasumi` | tea | plant material selected and prepared for an infusion |
@@ -1457,9 +1457,9 @@
 | `hisophi` | contaminant | a material or organism investigated within an environmental medium |
 | `horathe` | dawn | the return of visible light around sunrise |
 | `horuma` | thunder | the sound produced by air expanding around lightning |
-| `howai` | evening | settling daylight around the day's transition towards darkness |
-| `howeli` | wind | air moving within local weather and across a landscape |
-| `howenu` | weather | atmospheric conditions and events at a particular place |
+| `howhai` | evening | settling daylight around the day's transition towards darkness |
+| `howheli` | wind | air moving within local weather and across a landscape |
+| `howhenu` | weather | atmospheric conditions and events at a particular place |
 | `kalora` | horse | the horse as a domestic or feral animal |
 | `karume` | goat | a wild or domesticated hoofed browsing mammal |
 | `keloi` | summer | the warm, long-day portion of a temperate year |
@@ -1472,7 +1472,7 @@
 | `kerou` | stone | naturally occurring rock or mineral matter |
 | `keruma` | illumination | light reaching a living being or the habitat, water, and soil around it |
 | `keshoa` | reptile | a major vertebrate class that includes snakes, lizards, turtles, and crocodilians |
-| `kewati` | thorn | a stiff sharp point growing from a plant structure |
+| `kewhati` | thorn | a stiff sharp point growing from a plant structure |
 | `kirae` | crystal | ordered mineral or other solid structures found in natural settings |
 | `kirua` | sand | loose grains transported and deposited by water, wind, or gravity |
 | `kokapi` | chicken | the familiar yard bird kept for its eggs |
@@ -1485,16 +1485,16 @@
 | `kurisha` | storm | an unusually intense weather event |
 | `kurona` | horn | a hard projecting growth from an animal's head |
 | `leru` | beach | a water-shaped deposit of sand or pebbles along a shore |
-| `lewonu` | valley | lower land formed between neighbouring heights |
+| `lewhonu` | valley | lower land formed between neighbouring heights |
 | `likori` | species | a source-defined grouping of living organisms |
 | `liloni` | population | organisms of a stated biological category within a selected scope |
 | `lima` | alive | the living condition shared by organisms |
 | `limoe` | creature | an animate being whose exact kind need not be settled |
 | `liona` | live | the ongoing life of a person or other organism |
 | `lioru` | life | the condition shared by living beings |
-| `lirowa` | leaf | a plant organ commonly used for photosynthesis and gas exchange |
+| `lirowha` | leaf | a plant organ commonly used for photosynthesis and gas exchange |
 | `litero` | ecosystem | relations among living beings and the materials, energy, water, and place around them |
-| `liweso` | ecological community | several living populations considered together in ecological relation |
+| `liwheso` | ecological community | several living populations considered together in ecological relation |
 | `lohau` | dog | the domestic dog across breeds and living arrangements |
 | `lomathu` | manure | animal-derived material gathered for use in soil care |
 | `lorahu` | wolf | a wild canid closely related to the domestic dog |
@@ -1503,7 +1503,7 @@
 | `loriphi` | rainbow | an atmospheric optical form produced by light and water droplets |
 | `lorua` | abundant | plentiful growth, water, food, or other provisions in a living system |
 | `lorui` | afternoon | the daily descent of daylight after the sun's height |
-| `lowi` | vine | a climbing or trailing plant with long stems |
+| `lowhi` | vine | a climbing or trailing plant with long stems |
 | `lumeo` | die | the death of a person or other organism |
 | `lumera` | nourish | nutrients or food supporting an organism's growth |
 | `lunei` | moon | a natural body orbiting a planet, especially Earth's moon in local speech |
@@ -1540,14 +1540,14 @@
 | `muhena` | dust | fine particles carried or deposited by air and ordinary environmental processes |
 | `muholi` | dig | working soil in gardens, fields, and water access |
 | `muila` | earth | soil, ground, dry land, and Earth as the terrestrial world |
-| `mukowa` | cow | domestic cattle considered without an unmarked sex or age distinction |
+| `mukowha` | cow | domestic cattle considered without an unmarked sex or age distinction |
 | `munari` | sediment | particulate material moved or deposited by environmental processes |
 | `muphia` | mud | earth softened or mobilised by water in a landscape |
 | `muraki` | harvest | cultivated growth gathered at maturity |
-| `muriwe` | worm | an everyday category for long soft-bodied animals without limbs |
+| `muriwhe` | worm | an everyday category for long soft-bodied animals without limbs |
 | `muroa` | fertile | the capacity of soil, organisms, or conditions to support growth or reproduction |
 | `napari` | rice | a cereal plant and its harvested edible seed |
-| `napewa` | husk | an outer plant covering around grain, seed, or fruit |
+| `napewha` | husk | an outer plant covering around grain, seed, or fruit |
 | `napuro` | grain | edible seed harvested from cereal grasses |
 | `nekuma` | meat | animal tissue understood through the species and body from which it came |
 | `nelore` | preserve | protection of a living place, species, or ecological continuity |
@@ -1555,45 +1555,45 @@
 | `neri` | cool | moderately low temperature in air, water, shade, or weather |
 | `nireku` | insect | the six-legged arthropod class across varied forms and ecological relations |
 | `niro` | web | an interconnected strand structure made by a spider or found in a living setting |
-| `nirowe` | spider | an eight-legged arachnid across both web-building and non-web-building species |
+| `nirowhe` | spider | an eight-legged arachnid across both web-building and non-web-building species |
 | `nitho` | north | a cardinal direction related to Earth's rotation and the observed sky |
 | `nolika` | animal | the broad zoological category of animal life |
 | `nomira` | collect | collecting specimens or useful material from a living or physical setting |
 | `nophali` | pollen | reproductive grains produced by seed plants |
 | `norawhi` | dusk | the final fading of daylight around sunset |
-| `nowari` | planet | a nearly round world whose principal orbit is around a star |
+| `nowhari` | planet | a nearly round world whose principal orbit is around a star |
 | `nowhu` | cave | a naturally formed chamber within earth or rock |
 | `numelo` | nurture | care that supports the development of a living thing |
 | `nunoa` | forager | harvest in direct relation to habitats and seasonal growth |
 | `nuola` | eat | feeding relations among living organisms |
 | `nuphari` | fog | ground-level suspended droplets within local weather |
 | `nuri` | cycle | recurring courses in living and environmental systems |
-| `pakewu` | stem | the supporting plant axis that bears leaves and reproductive structures |
+| `pakewhu` | stem | the supporting plant axis that bears leaves and reproductive structures |
 | `panoru` | support | relations that allow organisms or ecological processes to continue |
 | `pareshi` | cliff | an exposed steep face of rock, earth, or ice |
 | `pekira` | toxic | potential biological effects on organisms or living groups |
 | `pelori` | bird | a feathered winged vertebrate, whether or not it flies |
 | `peloru` | flower | the reproductive structure of a flowering plant |
-| `pelowa` | meadow | open land dominated by grasses and other non-woody plants |
+| `pelowha` | meadow | open land dominated by grasses and other non-woody plants |
 | `pelui` | cold | low temperature in air, water, weather, or a season |
 | `pemuki` | pig | a familiar farm animal and its wild kin in the woods |
-| `perawi` | expose | an ecological relation among organisms, places, materials, and energy |
+| `perawhi` | expose | an ecological relation among organisms, places, materials, and energy |
 | `perola` | rose | a rose shrub or its flower, resolved by context |
 | `pesenu` | pollute | harmful change in ecological media, conditions, or use |
 | `peshiro` | infection | an infectious agent acting in relation to a host |
 | `phaliso` | network | relations connecting organisms, habitats, or ecological processes |
-| `phaluwe` | flood | water passing usual bounds through a water body, precipitation, melt, or drainage system |
+| `phaluwhe` | flood | water passing usual bounds through a water body, precipitation, melt, or drainage system |
 | `pheluka` | lightning | an electrical discharge within storm weather |
 | `pheralu` | rain | liquid precipitation falling from clouds |
 | `pheroni` | fern | a spore-producing vascular plant commonly bearing fronds |
 | `phialu` | water | water across weather, waterways, soils, and living bodies |
+| `phiene` | plant | the familiar living category containing trees, grasses, ferns, and flowering plants |
 | `philea` | feather | a keratin structure growing from a bird's skin |
 | `philima` | biodiversity | variation among living beings across one or more biological levels |
 | `philo` | day | the recurring light-and-dark cycle shaped by the sun |
 | `phirali` | blossom | a flower, especially one associated with later fruit |
 | `phirenu` | snow | frozen precipitation falling or accumulated on the ground |
-| `phireo` | plant | the familiar living category containing trees, grasses, ferns, and flowering plants |
-| `phiwapi` | butterfly | an adult scaled-wing insect conventionally classified as a butterfly |
+| `phiwhapi` | butterfly | an adult scaled-wing insect conventionally classified as a butterfly |
 | `phoemu` | midnight | the central station of the recurring dark span |
 | `pholui` | bamboo | a group of grasses with characteristically jointed stems |
 | `phuliro` | stream | a small natural watercourse within a landscape |
@@ -1601,7 +1601,7 @@
 | `piloe` | spot | a spot, dapple, or speckle on a living or natural surface |
 | `pilomu` | sycamore | a tree locally or textually called sycamore |
 | `pisha` | split | seeds, branches, and other living forms opening or dividing |
-| `powea` | egg | an animal reproductive structure in which an embryo may develop |
+| `powhea` | egg | an animal reproductive structure in which an embryo may develop |
 | `pukea` | danger | danger arising in weather, water, terrain, fire, or other living conditions |
 | `ronua` | south | a cardinal direction related to Earth's rotation and the observed sky |
 | `ruka` | complex | a living or ecological system with many interacting relations |
@@ -1609,7 +1609,7 @@
 | `runae` | resin | a secretion produced by particular plants |
 | `selu` | flow | water and other environmental material moving in currents |
 | `seroli` | mature | developmental maturity in organisms and crops |
-| `sewaro` | transmit | movement of an infectious agent through a biological pathway |
+| `sewharo` | transmit | movement of an infectious agent through a biological pathway |
 | `shaemu` | organic | matter derived from living processes |
 | `shalu` | fish | aquatic animal life in fresh, brackish, or salt water |
 | `shalumi` | salmon | fish species conventionally grouped as salmon across varied life cycles |
@@ -1623,7 +1623,7 @@
 | `shorupo` | protect | living beings or habitats guarded from a stated threat |
 | `shumu` | moss | small non-vascular plants commonly forming mats or cushions |
 | `shupi` | plateau | a raised landform with a broadly level upper surface |
-| `sihewa` | breeze | a light movement of air within local weather |
+| `sihewha` | breeze | a light movement of air within local weather |
 | `sileo` | silk | protein fibre produced by silkworms and other animals |
 | `silero` | star | a luminous celestial body in the class that includes the sun |
 | `sileta` | sun | the particular star that gives Earth daylight |
@@ -1633,7 +1633,7 @@
 | `suilo` | dew | water condensed onto exposed surfaces under local cooling |
 | `sukaro` | hot | weather or environmental heat that is strongly felt |
 | `sulae` | warm | moderate warmth in air, water, sunlight, or weather |
-| `suliwa` | snake | a limbless elongated reptile across varied species and habitats |
+| `suliwha` | snake | a limbless elongated reptile across varied species and habitats |
 | `sumeri` | temperature | a thermal condition of living beings and inhabited places or their surrounding air, water, and soil |
 | `sunai` | health | the condition of life-sustaining functions in an organism or living system |
 | `sunoe` | regenerate | regrowth or replenishment in a living system |
@@ -1653,12 +1653,12 @@
 | `thepalu` | garden | tended ground where plants and other life are deliberately supported |
 | `theriko` | frost | ice crystals formed on exposed surfaces under freezing conditions |
 | `therona` | fire | combustion occurring in landscapes or weather-shaped conditions |
-| `thewaki` | electricity | physical phenomena associated with electric charge in natural and built settings |
+| `thewhaki` | electricity | physical phenomena associated with electric charge in natural and built settings |
 | `thinoe` | seed | a plant reproductive structure containing an embryo |
-| `thiwera` | scatter | seed, light, or organisms dispersed through a living place |
+| `thiwhera` | scatter | seed, light, or organisms dispersed through a living place |
 | `thokaru` | volcano | a landform and vent produced by material rising from within a planetary body |
 | `thophe` | sow | seed entering the conditions in which a plant may grow |
-| `thowia` | born | birth or hatching among living animals |
+| `thowhia` | born | birth or hatching among living animals |
 | `thula` | spring | a natural point where groundwater reaches the surface |
 | `thumiro` | smoke | airborne material from wild or managed burning |
 | `thuroa` | grow | increase and development in organisms or populations |
@@ -1670,55 +1670,55 @@
 | `tuleno` | frog | an amphibian whose adult form is tailless and adapted for jumping and swimming |
 | `tulira` | tail | the rear extension of an animal's body |
 | `tumeki` | root | a plant organ involved in anchoring, uptake, or storage |
-| `tupiwa` | rabbit | a long-eared mammal adapted for hopping |
-| `waero` | sky | the visible field in which weather and celestial bodies appear |
-| `waeshi` | wild | plants, animals, or habitats living outside cultivation or domestication |
-| `wapi` | fly | the ordinary flight of birds and wind-borne living material |
-| `wapile` | wing | a paired animal structure adapted for flight or aerodynamic control |
-| `welamu` | elm | an elm tree, with exact species supplied when needed |
-| `welathi` | contagious | an infectious agent's capacity to pass between living hosts |
-| `welira` | thrive | healthy development in an organism or population |
-| `welura` | spread | an organism or ecological occurrence extending through a place |
-| `wemo` | plain | a broad landform with little local relief |
-| `weoli` | reed | a tall slender wet-ground or shallow-water plant |
+| `tupiwha` | rabbit | a long-eared mammal adapted for hopping |
+| `whaero` | sky | the visible field in which weather and celestial bodies appear |
+| `whaeshi` | wild | plants, animals, or habitats living outside cultivation or domestication |
+| `whapi` | fly | the ordinary flight of birds and wind-borne living material |
+| `whapile` | wing | a paired animal structure adapted for flight or aerodynamic control |
 | `wheiru` | mist | fine droplets suspended close to land or water |
+| `whelamu` | elm | an elm tree, with exact species supplied when needed |
+| `whelathi` | contagious | an infectious agent's capacity to pass between living hosts |
 | `whelina` | grass | grass plants or the ground cover they form |
+| `whelura` | spread | an organism or ecological occurrence extending through a place |
+| `whemo` | plain | a broad landform with little local relief |
+| `whenae` | thrive | healthy development in an organism or population |
+| `wheoli` | reed | a tall slender wet-ground or shallow-water plant |
 | `wheraku` | erode | a land-forming process in which living or nonliving agents detach and move earth |
 | `whesu` | blow | wind and atmospheric air moving through an environment |
+| `whilanu` | dissolve | dispersion of one substance through another in natural or living processes |
+| `whimura` | humidity | water vapour considered as a condition of weather, climate, or habitat |
+| `whiralu` | runoff | water moving across land or built surfaces |
+| `whireme` | spring (season) | the temperate season associated with warming and renewed growth |
+| `whirua` | wet | moisture present in land, weather, air, or living surfaces |
+| `whishe` | swim | the motion of aquatic animals as well as human swimmers |
+| `whoeli` | natural | origins, patterns, or development arising from nature or from their own conditions |
+| `whoenu` | tame | animal behaviour changed through familiarity with human presence or handling |
+| `wholea` | wood | fibrous structural tissue produced by woody plants |
+| `wholumi` | healthy | sound life-supporting relations in an organism or ecosystem |
+| `whosanu` | absorb | soil or a living body taking in water or another material |
+| `whotami` | shrub | a usually low woody plant with several stems near the ground |
 | `whunei` | breathe | respiration among living organisms in their surrounding medium |
-| `wilanu` | dissolve | dispersion of one substance through another in natural or living processes |
-| `wimura` | humidity | water vapour considered as a condition of weather, climate, or habitat |
-| `wirae` | spring (season) | the temperate season associated with warming and renewed growth |
-| `wiralu` | runoff | water moving across land or built surfaces |
-| `wirua` | wet | moisture present in land, weather, air, or living surfaces |
-| `wishe` | swim | the motion of aquatic animals as well as human swimmers |
-| `woeli` | natural | origins, patterns, or development arising from nature or from their own conditions |
-| `woenu` | tame | animal behaviour changed through familiarity with human presence or handling |
-| `wolea` | wood | fibrous structural tissue produced by woody plants |
-| `wolumi` | healthy | sound life-supporting relations in an organism or ecosystem |
-| `wosanu` | absorb | soil or a living body taking in water or another material |
-| `wotami` | shrub | a usually low woody plant with several stems near the ground |
 
 ## physical (535)
 
 | Word | Gloss | In this domain |
 |---|---|---|
 | `haoni` | voice | sound produced by airflow and the vocal tract |
-| `haowu` | air | the gaseous matter taken into the body through breathing |
+| `haowhu` | air | the gaseous matter taken into the body through breathing |
 | `hasumi` | tea | a prepared drink made by steeping plant material |
 | `hea` | hear | auditory reception through the body |
 | `helanu` | recover | movement towards a prior or desired health state |
 | `helia` | youth | a human developmental stage after childhood |
-| `heloa` | remedy | a means intended to relieve illness or discomfort |
+| `helone` | remedy | a means intended to relieve illness or discomfort |
 | `helu` | smooth | an even surface or passage with little catching against touch or motion |
 | `helui` | change | an observable difference in material or condition |
 | `hemilo` | honey | a sweet viscous food with a distinct material identity |
 | `heno` | satisfy | bodily need met by food, water, rest, or another provision |
 | `henora` | capacity | a conditioned amount or rate a material system can hold or handle |
-| `heshowa` | gas | matter that spreads through the available volume under the conditions at hand |
+| `heshowha` | gas | matter that spreads through the available volume under the conditions at hand |
 | `hesura` | ash | fine solid material left by combustion |
-| `hewasu` | audible | sound available through hearing under particular bodily and environmental conditions |
-| `hewe` | wipe | material removed from or spread across a surface through sliding contact |
+| `hewhasu` | audible | sound available through hearing under particular bodily and environmental conditions |
+| `hewhe` | wipe | material removed from or spread across a surface through sliding contact |
 | `hieru` | narrow | restricted width in passages and openings |
 | `hisae` | skin | the living outer organ of a human or animal body |
 | `hisaro` | clinical finding | an observation concerning bodily or health condition |
@@ -1728,10 +1728,10 @@
 | `hopu` | hole | a gap or hollow in a material thing |
 | `horae` | radiant | light visibly extending from a source |
 | `horuma` | thunder | a pressure wave heard and sometimes felt as vibration |
-| `howela` | receive | taking delivery of a material object or substance |
-| `howeli` | wind | gaseous matter in motion relative to the ground |
+| `howhela` | receive | taking delivery of a material object or substance |
+| `howheli` | wind | gaseous matter in motion relative to the ground |
 | `hureki` | dirty | unwanted matter visible on a physical thing or worked into it |
-| `huwa` | weak | limited capacity to exert or withstand force in the relevant situation |
+| `huwha` | weak | limited capacity to exert or withstand force in the relevant situation |
 | `kaelo` | sweet | the taste associated with sugar, honey, and ripe fruit |
 | `kalei` | climb | bodily movement maintained through successive contact |
 | `kanomi` | pelvis | the bony basin at the base of the trunk |
@@ -1742,8 +1742,8 @@
 | `kathoru` | jaw | the hinged facial structure that holds the teeth |
 | `kati` | cut | separation produced by a sharp edge |
 | `katiru` | knife | a handled cutting implement for kitchens and workshops |
-| `kawepa` | catch | the contact that changes a moving body's course or brings it to rest |
-| `kaworu` | injury | damage or a health-relevant change in the body |
+| `kawhepa` | catch | the contact that changes a moving body's course or brings it to rest |
+| `kawhoru` | injury | damage or a health-relevant change in the body |
 | `kehota` | cough | a forceful expulsion of air from the lungs |
 | `keli` | device | a functional object or assembly |
 | `kelo` | frame | the material support that holds an opening or overall shape |
@@ -1759,7 +1759,7 @@
 | `kesiri` | shrink | decrease in bodily or material extent |
 | `kethua` | hard | resistance to indentation or deformation under pressure |
 | `ketumi` | hiccup | an involuntary diaphragmatic contraction followed by a brief throat closure |
-| `kewati` | thorn | a pointed plant structure that can catch or pierce |
+| `kewhati` | thorn | a pointed plant structure that can catch or pierce |
 | `kiparu` | joint | a bodily articulation where firm parts meet and movement occurs |
 | `kiphira` | fault | an abnormal condition in a technical component or relation |
 | `kipona` | pain | pain experienced in or through the body |
@@ -1767,13 +1767,13 @@
 | `kirae` | crystal | a solid with a repeating internal arrangement |
 | `kirato` | lock | a device released by a matching key or method |
 | `kire` | shape | changing the configuration of material |
-| `kirowi` | signal | a signal requires a detectable material or symbolic form |
+| `kirowhi` | signal | a signal requires a detectable material or symbolic form |
 | `kiru` | chisel | a tool that concentrates guided pressure at a shaped cutting edge |
 | `kirua` | sand | a granular material of small durable particles |
 | `kishu` | thirsty | the need for water or another drink as felt in the body |
 | `kitenu` | corner | the part of a table or a building where two of its sides turn |
-| `kiwate` | bite | tooth contact strong enough to grip or mark |
-| `koewi` | input | matter or energy crossing into a selected system |
+| `kiwhate` | bite | tooth contact strong enough to grip or mark |
+| `koewhi` | input | matter or energy crossing into a selected system |
 | `kohura` | noise | sound heard as irregular, indistinct, or interfering in context |
 | `kolai` | pigment | finely divided insoluble matter held in another material or medium |
 | `kolame` | carry | bearing a body, object, or substance while moving |
@@ -1797,9 +1797,9 @@
 | `kuri` | right | the right side of an oriented body |
 | `kuroi` | muscle | contractile tissue that moves or stabilises a body |
 | `kurona` | horn | a durable pointed or branching body structure |
-| `larewu` | liquid | matter that keeps roughly its volume while taking the shape of its container |
+| `larewhu` | liquid | matter that keeps roughly its volume while taking the shape of its container |
 | `lathoe` | tongue | the muscular organ used for taste and oral movement |
-| `lawe` | left | the left side of an oriented body |
+| `lawhe` | left | the left side of an oriented body |
 | `leiro` | release | letting a person, object, or substance leave restraint or containment |
 | `leko` | surface | the material layer or face at an object's outside or interface |
 | `lemi` | thin | little material thickness or sparse substance |
@@ -1810,7 +1810,7 @@
 | `lina` | string (instrument) | a strand held under tension so that it can vibrate |
 | `linua` | fiber | a long thin natural or manufactured material element |
 | `liona` | live | biological living as an activity or condition |
-| `lirowa` | leaf | a thin plant structure with varied shape and texture |
+| `lirowha` | leaf | a thin plant structure with varied shape and texture |
 | `liru` | fabric | a continuous flexible textile structure |
 | `lirupa` | bag | a soft-sided holder that changes shape around its contents |
 | `lisaku` | lick | surface contact made by the tongue |
@@ -1841,12 +1841,12 @@
 | `lurepa` | nutrient | a substance whose biological role depends on form, amount, and conditions |
 | `luroi` | nervous | bodily arousal that accompanies nervous anticipation |
 | `lushe` | hip | the outer region and joint where the upper leg meets the pelvis |
-| `luwae` | graceful | controlled motion with little visible strain or interruption |
-| `luwaro` | rubber | a material defined in ordinary use by deformation and elastic recovery |
-| `luwi` | flexible | bending or changing shape without damage |
+| `luwhae` | graceful | controlled motion with little visible strain or interruption |
+| `luwharo` | rubber | a material defined in ordinary use by deformation and elastic recovery |
+| `luwhi` | flexible | bending or changing shape without damage |
 | `maeli` | quiet | little or no sound in a source, event, or place |
 | `malomi` | balance | a body or object kept in position by redistributed weight or force |
-| `manuwe` | hand | the grasping and touching part at the end of an arm |
+| `manuwhe` | hand | the grasping and touching part at the end of an arm |
 | `mashuri` | flesh | the soft bodily substance around bone and beneath skin |
 | `masue` | measure | determining a magnitude of a body, object, or material |
 | `meilo` | sit | bodily posture supported by a seat or the haunches |
@@ -1899,11 +1899,11 @@
 | `mureo` | stable | retention of position or form under disturbance |
 | `murethi` | impairment | a stated bodily or sensory functional difference |
 | `muthari` | nausea | a bodily sensation associated with the possibility of vomiting |
-| `muwi` | interior | the inner part of an object, body, vessel, or structure |
+| `muwhi` | interior | the inner part of an object, body, vessel, or structure |
 | `napa` | bread | cooked grain food handled as a loaf, piece, or substance |
 | `napako` | bake | heat reaching food from an enclosing chamber |
 | `napari` | rice | rice handled or prepared as food |
-| `napewa` | husk | a removable fibrous, leaflike, or shell-like layer |
+| `napewha` | husk | a removable fibrous, leaflike, or shell-like layer |
 | `naphelu` | assistive | support for a bodily or sensory function |
 | `napuro` | grain | grain handled as a crop, stored material, or food |
 | `narine` | blind | the body's sight, absent or too slight to rely on |
@@ -1916,7 +1916,7 @@
 | `nephoru` | treat | an action directed towards bodily or health change |
 | `neri` | cool | temperature below warm but milder than cold |
 | `nesile` | eyebrow | the hair on the ridge above the eye |
-| `newai` | fresh | retention of an expected recent quality before spoilage or fading |
+| `newhai` | fresh | retention of an expected recent quality before spoilage or fading |
 | `nila` | see | perception through sight |
 | `nirame` | cord | several strands held together as a flexible line |
 | `nirelo` | pleasant | pleasure arising through bodily sensation |
@@ -1933,9 +1933,9 @@
 | `norola` | bowl | an open hollow vessel used for food or other contents |
 | `norui` | boundary | a limit that may be marked by a physical feature |
 | `norupe` | spoon | a small hollow carried at the end of a handle |
-| `nowae` | awaken | bodily transition out of sleep |
+| `nowhane` | awaken | bodily transition out of sleep |
 | `nuelo` | dark | little light reaching a place, surface, or viewer |
-| `nuhewa` | weep | the bodily event of tears flowing |
+| `nuhewha` | weep | the bodily event of tears flowing |
 | `nulae` | sleep | recurring bodily state of sleep |
 | `nulomi` | guts | the intestines and other abdominal inner workings considered collectively |
 | `numaro` | numbness | reduced or absent ordinary sensation in a body region |
@@ -1943,18 +1943,18 @@
 | `nuola` | eat | oral intake of food |
 | `nuore` | food | material taken into the body as nourishment |
 | `nuphari` | fog | airborne water dense enough to reduce visibility |
-| `nurawi` | chronic | persistence or recurrence in a bodily health condition |
+| `nurawhi` | chronic | persistence or recurrence in a bodily health condition |
 | `nurome` | meal | a bounded preparation of food offered together |
 | `nusho` | depth | inward or downward extent within a body, object, or opening |
-| `nuwera` | bed | a surface or furnishing made for lying down |
-| `nuwesu` | mucus | a protective bodily fluid made by moist inner surfaces |
-| `nuwi` | clear | low visual obstruction in water, air, or another material |
-| `pakewu` | stem | a plant structure that supports growth and carries material |
+| `nuwhera` | bed | a surface or furnishing made for lying down |
+| `nuwhesu` | mucus | a protective bodily fluid made by moist inner surfaces |
+| `nuwhi` | clear | low visual obstruction in water, air, or another material |
+| `pakewhu` | stem | a plant structure that supports growth and carries material |
 | `pakiro` | sudden | an abrupt beginning perceived in an event or motion |
 | `palethu` | tactile | touch used as the sensory channel |
 | `palo` | touch | bodily or material contact at a surface |
 | `paloi` | foot | the terminal part of the leg that supports standing and walking |
-| `palowe` | shoe | a covering or support worn on the foot |
+| `palowhe` | shoe | a covering or support worn on the foot |
 | `palu` | plate | a shallow dish used to hold or present food |
 | `pamolu` | weight | the supporting or lifting force associated with an object |
 | `panoru` | support | bearing weight or holding a structure in place |
@@ -1968,8 +1968,8 @@
 | `pelua` | paper | a thin fibrous sheet material |
 | `pelui` | cold | temperature felt as a strong chill rather than mild coolness |
 | `pemaru` | hazard | a material, energy source, condition, or process capable of harm |
-| `penuwa` | page | one face of a leaf or a page-shaped display unit |
-| `perawi` | expose | contact through a route over a duration |
+| `penuwha` | page | one face of a leaf or a page-shaped display unit |
+| `perawhi` | expose | contact through a route over a duration |
 | `pesa` | push | outward force transmitted through direct contact |
 | `pesenu` | pollute | movement or presence of matter, organisms, or energy with harmful effects |
 | `peshiro` | infection | a biological process in or on a body |
@@ -1982,9 +1982,9 @@
 | `phareme` | ingredient | an edible substance considered during preparation |
 | `pharoe` | chest | the upper front torso and the cavity holding the heart and lungs |
 | `phelasi` | shelf | a level support for kept objects |
+| `phelime` | format | a sensory form such as audible, visual, or tactile presentation |
 | `phelo` | light | low physical weight relative to the force needed for lifting or support |
 | `phelona` | require | food, water, shelter, or care required by a body |
-| `phelotu` | format | a sensory form such as audible, visual, or tactile presentation |
 | `phelu` | hold | keeping a person or object in a sustained grasp |
 | `pheluka` | lightning | a discharge that produces light, heat, and expanding air |
 | `phelure` | store | keeping matter or energy in a place or system across an interval |
@@ -2005,13 +2005,13 @@
 | `pholuo` | luminous | a source or material that emits, transmits, or appears suffused with light |
 | `phora` | sail | cloth or another surface placed in moving air |
 | `phoselu` | power | a technical relation between energy and time |
-| `phowe` | share | making a material thing available to several users |
+| `phowhe` | share | making a material thing available to several users |
 | `phulae` | mouth | the opening and cavity used for eating, drinking, breathing, and speech |
 | `phunelo` | sap | a plant liquid whose composition and movement vary |
-| `phurewa` | sweep | surface cleaning through bristle contact |
+| `phurewha` | sweep | surface cleaning through bristle contact |
 | `phuri` | brush | a hand implement that acts through repeated surface contact |
 | `phurilo` | broom | bristles arranged to move loose material across a surface |
-| `phuwai` | lung | one of the paired organs that exchange gases between air and blood |
+| `phuwhai` | lung | one of the paired organs that exchange gases between air and blood |
 | `piloe` | spot | a localized patch of color on another surface |
 | `pilu` | take | taking hold of a person or material object |
 | `pina` | sew | thread passing through material to hold it together |
@@ -2019,10 +2019,10 @@
 | `polenu` | plastic | a broad family of flexible or rigid polymer materials |
 | `ponalu` | size | the overall extent of a physical thing |
 | `ponu` | door | a movable closure controlling entry or passage |
-| `porewi` | side effect | an effect beyond an intervention's stated target |
+| `porewhi` | side effect | an effect beyond an intervention's stated target |
 | `pothu` | stink | a strong odour emitted from a source and received through the nose |
-| `powea` | egg | a protected structure that may contain nourishment and a developing embryo |
-| `poweshi` | voltage | electrical potential difference between two stated points |
+| `powhea` | egg | a protected structure that may contain nourishment and a developing embryo |
+| `powheshi` | voltage | electrical potential difference between two stated points |
 | `pukate` | break | complete loss of wholeness in an object or material |
 | `pukea` | danger | possible bodily or material harm under the conditions being discussed |
 | `pukeri` | damage | adverse change to the condition or function of a tangible thing |
@@ -2039,7 +2039,7 @@
 | `rato` | turn | rotation around a point or axis |
 | `relua` | mirror | an object or surface prepared to return a visible image |
 | `reshi` | fast | a high rate of bodily or material movement |
-| `rewa` | oar | a long water-moving tool with a flattened blade |
+| `rewhame` | oar | a long water-moving tool with a flattened blade |
 | `rihe` | rise | a body or material becoming higher |
 | `rikina` | twist | one part of a thing turned against another |
 | `ripati` | ladder | a portable frame of two poles and the rungs between them |
@@ -2059,10 +2059,10 @@
 | `runae` | resin | a sticky material that may harden into a solid |
 | `salenu` | unclothed | absence of clothing from a person or body area |
 | `saphei` | shallow | a vessel, cut, or body of water with little depth |
-| `sawa` | wash | water or another washing liquid carrying unwanted matter from a surface |
-| `sawathi` | soap | material that loosens oil and dirt in water |
+| `sawha` | wash | water or another washing liquid carrying unwanted matter from a surface |
+| `sawhathi` | soap | material that loosens oil and dirt in water |
 | `sekaru` | transfer | movement of matter or energy between components or systems |
-| `selawi` | slippery | contact that permits comparatively easy sliding between surfaces |
+| `selawhi` | slippery | contact that permits comparatively easy sliding between surfaces |
 | `selomi` | weave | over-and-under crossings holding separate strands together |
 | `selu` | flow | fluid or loose matter passing continuously |
 | `seluto` | pour | a controlled flow across the lip of a vessel |
@@ -2070,7 +2070,7 @@
 | `sephaki` | current | an electrical flow distinct from the energy it may transfer |
 | `sepho` | send | dispatching a material object for transport |
 | `seroli` | mature | ripeness or full bodily development |
-| `sewaro` | transmit | passage between hosts, reservoirs, or environments |
+| `sewharo` | transmit | passage between hosts, reservoirs, or environments |
 | `shalu` | fish | an animal body typically shaped for movement through water |
 | `shapelu` | throat | the internal region behind the mouth used in breathing and swallowing |
 | `shelu` | book | a bound or otherwise embodied volume that can be held and kept |
@@ -2081,7 +2081,7 @@
 | `shireku` | sift | division according to what passes through an opening |
 | `sholu` | complete | an object or assembly with every required part present |
 | `shonui` | ear | the external and internal organ of hearing |
-| `shonuwa` | sound | an acoustic event or the medium available to hearing |
+| `shonuwha` | sound | an acoustic event or the medium available to hearing |
 | `shorenu` | immune | bodily protection or reduced susceptibility under stated conditions |
 | `shorui` | weary | bodily depletion after effort, wakefulness, strain, or illness |
 | `shorune` | dull | an edge or point that no longer cuts or pierces readily |
@@ -2092,18 +2092,18 @@
 | `shuneki` | vaccinate | an intervention intended to induce bodily protection |
 | `shurano` | safe | a body, path, object, or action assessed as sufficiently protected from relevant harm |
 | `shuroa` | shelter | a structure or cover that reduces physical exposure |
-| `sihewa` | breeze | moving air felt gently against a surface or body |
+| `sihewha` | breeze | moving air felt gently against a surface or body |
 | `sikoru` | itch | a localised bodily sensation that prompts scratching or rubbing |
 | `sileo` | silk | a fine protein filament with distinctive tensile behaviour and surface |
 | `sima` | thread | a continuous slender strand made from fibres or filament |
-| `siwe` | sweat | watery fluid released through the skin for cooling |
+| `siwhe` | sweat | watery fluid released through the skin for cooling |
 | `soeli` | cup | a hand-sized vessel used for drinking |
 | `solai` | gold | a dense corrosion-resistant metallic element |
 | `somela` | observe | sustained sensory observation of a material object or change |
 | `sophae` | cotton | a soft cellulose fibre with variable length and treatment |
 | `sorule` | circle | a closed round outline or form |
-| `sowelu` | disabled | bodily or sensory disability and its relation to access |
-| `soweri` | reach | an arm or hand extended toward something not yet held |
+| `sowhelu` | disabled | bodily or sensory disability and its relation to access |
+| `sowheri` | reach | an arm or hand extended toward something not yet held |
 | `suhari` | saliva | the bodily fluid that moistens the mouth and food |
 | `suilo` | dew | small liquid drops resting on a surface |
 | `sukaro` | hot | high temperature strongly felt through contact or surrounding air |
@@ -2121,7 +2121,7 @@
 | `tapu` | close | a door, lid, or container moved into closure |
 | `tapulo` | jar | a holder reached through an opening wider than a bottle neck |
 | `tapuri` | lid | a separate object that meets the rim of a container |
-| `tawemi` | cover | one thing lying over another so that view or contact is limited |
+| `tawhemi` | cover | one thing lying over another so that view or contact is limited |
 | `tekari` | straight | an extended object or edge continuing without a bend |
 | `telui` | rhythm | recurrence felt through bodily movement, breath, or contact |
 | `teneki` | tight | held, stretched, or fitted so closely that nothing gives |
@@ -2144,8 +2144,8 @@
 | `therilu` | rest | rest of a body or bodily capacity |
 | `therona` | fire | a heat-producing combustion phenomenon |
 | `theru` | thick | substantial material thickness, density, or viscosity |
-| `thewaki` | electricity | electrical effects produced by the presence or movement of charge |
-| `thewuni` | legible | reading made possible under visual or tactile conditions |
+| `thewhaki` | electricity | electrical effects produced by the presence or movement of charge |
+| `thewhuni` | legible | reading made possible under visual or tactile conditions |
 | `thiku` | small | small overall size or amount relative to the immediate comparison |
 | `thinu` | put | moving and releasing a body or object into place |
 | `thiranu` | maintain | preservation of an object's condition or function through work |
@@ -2170,15 +2170,15 @@
 | `tisharu` | puncture | penetration that leaves a hole |
 | `tiso` | sharp | a fine edge or point able to cut or pierce readily |
 | `tisu` | needle | a slender tool with a point and usually an eye |
-| `tiwa` | tie | holding objects together or against a point with cord or rope |
+| `tiwha` | tie | holding objects together or against a point with cord or rope |
 | `toka` | hammer | a hand tool that transfers force through a weighted head |
 | `tolae` | leg | a lower limb used for support and movement |
 | `tolena` | staff | a long pole held for balance or support |
 | `tomae` | floor | the constructed lower surface that supports bodies and objects |
-| `tomewu` | urine | liquid bodily waste released through the urinary tract |
+| `tomewhu` | urine | liquid bodily waste released through the urinary tract |
 | `tomi` | pot | a deep rigid receptacle that can hold contents during heating |
 | `toru` | roof | an exterior cover that spans and protects occupied space |
-| `towe` | well | a present report that one's bodily condition is good |
+| `towhe` | well | a present report that one's bodily condition is good |
 | `tukelu` | recycle | a material process with inputs, outputs, losses, and changed properties |
 | `tukoni` | sour | gustatory acidity such as citrus or vinegar |
 | `tulira` | tail | a body structure used in varied forms of movement, balance, or signalling |
@@ -2187,63 +2187,63 @@
 | `tumoa` | heavy | weight that requires substantial force to move or support |
 | `tupeka` | burden | a weight supported by a living body |
 | `tupi` | jump | the body's push away from a supporting surface |
-| `wapho` | throw | propulsion followed by unsupported movement |
-| `wapi` | fly | a body held aloft without surface support |
-| `wapile` | wing | a body structure that produces lift or controls movement through air |
-| `weilo` | balanced | equilibrium among weights or forces |
-| `welathi` | contagious | transmission potential under stated bodily or environmental conditions |
-| `welira` | thrive | a living body's health across development |
-| `welisha` | color | a perceived property of surfaces or light |
-| `weloa` | loom | a tensioned structure supporting the interlacing of threads |
-| `weloni` | body | the complete physical form of a living or once-living being |
-| `welotu` | mix | separate materials moving through one another |
-| `welua` | fragile | easy breakage or damage under comparatively small force |
-| `welura` | spread | material distributed across a surface or area |
-| `wenu` | tonic | a drink intended to support bodily strength or condition |
-| `wenuha` | wear | a garment resting on and moving with the body |
-| `wetha` | cloth | a flexible piece or amount of textile |
-| `wethaki` | towel | an absorbent textile kept to receive moisture |
-| `wethalu` | garment | clothing worn on or around the body |
-| `wethamo` | blanket | a covering used to retain bodily warmth |
-| `wethate` | laundry | garments and household cloth gathered as one load |
 | `whalo` | large | overall size or amount considered against a contextual scale |
 | `whano` | stand | upright bodily posture or object orientation |
+| `whapho` | throw | propulsion followed by unsupported movement |
+| `whapi` | fly | a body held aloft without surface support |
+| `whapile` | wing | a body structure that produces lift or controls movement through air |
+| `wheilo` | balanced | equilibrium among weights or forces |
 | `wheiru` | mist | a light airborne water suspension with limited obscuring effect |
 | `whekaro` | adverse effect | a harmful or burdensome bodily effect |
+| `whelathi` | contagious | transmission potential under stated bodily or environmental conditions |
 | `whelina` | grass | a low plant cover made from many narrow leaves and stems |
+| `whelisha` | color | a perceived property of surfaces or light |
+| `wheloa` | loom | a tensioned structure supporting the interlacing of threads |
+| `wheloni` | body | the complete physical form of a living or once-living being |
+| `whelotu` | mix | separate materials moving through one another |
+| `whelua` | fragile | easy breakage or damage under comparatively small force |
+| `whelura` | spread | material distributed across a surface or area |
 | `whemaki` | allergy | an immune-mediated bodily response to an agent |
 | `whemori` | waste | material or energy lacking further intended use in its present relation |
+| `whenae` | thrive | a living body's health across development |
+| `whenu` | tonic | a drink intended to support bodily strength or condition |
+| `whenuha` | wear | a garment resting on and moving with the body |
 | `wheraku` | erode | transport of soil, sediment, or rock from a surface |
 | `whesu` | blow | directed motion of air |
+| `whetha` | cloth | a flexible piece or amount of textile |
+| `whethaki` | towel | an absorbent textile kept to receive moisture |
+| `whethalu` | garment | clothing worn on or around the body |
+| `whethamo` | blanket | a covering used to retain bodily warmth |
+| `whethate` | laundry | garments and household cloth gathered as one load |
 | `whila` | hair | fine strands growing from human or animal skin |
+| `whilanu` | dissolve | loss of a substance's separate boundary as it disperses through a medium |
 | `whilaru` | comb | a row of teeth used to separate and arrange hair |
+| `whilemo` | toy | a made or selected thing handled as a plaything |
+| `whiloru` | dizziness | a bodily disturbance of orientation or balance as the person experiences it |
+| `whimura` | humidity | an atmospheric parameter whose exact measure depends on a stated method and reference |
+| `whinone` | window | an opening or fitted assembly that admits light, air, or a view |
 | `whinu` | smell | olfactory perception through the nose |
-| `whoa` | whole | an object or body whose relevant parts are present and joined |
+| `whipha` | restless | recurrent movement or an urge to move |
+| `whiralu` | runoff | a mobile body of surface water that may carry material |
+| `whiru` | basket | a portable self-supporting receptacle |
+| `whirua` | wet | liquid coating a surface or absorbed into a material |
+| `whishe` | swim | propulsion of one's own body through water |
+| `whisola` | exchange | exchanging material objects or substances |
+| `whoane` | whole | an object or body whose relevant parts are present and joined |
+| `wholea` | wood | a firm cellular material whose behaviour follows grain and moisture |
+| `wholumi` | healthy | a living body's health in the context relevant to that body |
+| `whonepa` | table | a supported flat surface that holds objects during use |
 | `whori` | mend | joining damaged material at the failed place |
+| `whosanu` | absorb | material entering and remaining within a body or substance |
+| `whuloe` | soft | a yielding texture or contact that cushions pressure |
 | `whunei` | breathe | respiration through exchange with the surrounding medium |
-| `wilanu` | dissolve | loss of a substance's separate boundary as it disperses through a medium |
-| `wilemo` | toy | a made or selected thing handled as a plaything |
-| `wiloru` | dizziness | a bodily disturbance of orientation or balance as the person experiences it |
-| `wimura` | humidity | an atmospheric parameter whose exact measure depends on a stated method and reference |
-| `wipha` | restless | recurrent movement or an urge to move |
-| `wira` | window | an opening or fitted assembly that admits light, air, or a view |
-| `wiralu` | runoff | a mobile body of surface water that may carry material |
-| `wiru` | basket | a portable self-supporting receptacle |
-| `wirua` | wet | liquid coating a surface or absorbed into a material |
-| `wishe` | swim | propulsion of one's own body through water |
-| `wisola` | exchange | exchanging material objects or substances |
-| `wolea` | wood | a firm cellular material whose behaviour follows grain and moisture |
-| `wolumi` | healthy | a living body's health in the context relevant to that body |
-| `wonepa` | table | a supported flat surface that holds objects during use |
-| `wosanu` | absorb | material entering and remaining within a body or substance |
-| `wuloe` | soft | a yielding texture or contact that cushions pressure |
-| `wurashi` | crave | craving felt through bodily appetite or urge |
+| `whurashi` | crave | craving felt through bodily appetite or urge |
 
 ## quantity (45)
 
 | Word | Gloss | In this domain |
 |---|---|---|
-| `hirawo` | distance | a measurable separation between two spatial referents |
+| `hirawho` | distance | a measurable separation between two spatial referents |
 | `hosari` | correlation | a relation assessed across stated observations or cases |
 | `kelai` | equals | equality between quantities or the result of a calculation |
 | `kesiri` | shrink | an overall size or volume becoming smaller |
@@ -2252,7 +2252,7 @@
 | `leiro` | release | removing a selected amount from a starting quantity |
 | `lonai` | width | a dimension available for comparison or measurement |
 | `lorua` | abundant | a supply large in relation to the scale or need under discussion |
-| `maewo` | threshold | a stated point whose crossing changes a classification or response |
+| `maewho` | threshold | a stated point whose crossing changes a classification or response |
 | `malomi` | balance | proportions adjusted so their effects remain workable together |
 | `masue` | measure | measurement that produces or compares a magnitude |
 | `mepe` | half | one of two equal parts of a whole |
@@ -2266,28 +2266,28 @@
 | `phoi` | nine-group | the nine scale used in exact and approximate enumeration |
 | `phoselu` | power | a rate whose exact value and unit remain in a source record |
 | `ponalu` | size | overall extent treated as a dimension for comparison or measurement |
-| `poweshi` | voltage | a parameter whose exact value remains in its source notation |
+| `powheshi` | voltage | a parameter whose exact value remains in its source notation |
 | `raeli` | height | a measurable vertical extent |
 | `rei` | eighty-one-group | the eighty-one scale used in exact and approximate enumeration |
+| `ri` | two | the exact quantity two and the coefficient two in ternary numerals |
 | `rishonu` | charge | a technical property whose exact amount and sign may be recorded |
 | `shao` | three-group | the three scale used in exact and approximate enumeration |
 | `sharoi` | exceed | one amount standing above another amount or threshold |
 | `sholei` | gather | addition expressed as the combination of commensurable quantities |
 | `ta` | one | the exact quantity one and the coefficient one in ternary numerals |
+| `tari` | count | determining how many members a set contains |
 | `tasa` | other | what remains of a set after part of it has been named |
-| `tawi` | count | determining how many members a set contains |
 | `thenoi` | falls-short | one amount remaining below another amount or threshold |
 | `thiku` | small | a small amount when the comparison concerns quantity rather than spatial extent |
 | `thuroa` | grow | an amount becoming greater |
 | `ture` | again | one more of a kind already present or counted |
-| `waleru` | length | a dimension that can be compared or measured along a chosen course |
-| `weilo` | balanced | proportions kept workable among competing needs or considerations |
-| `welura` | spread | multiplication in Phi's arithmetic construction |
+| `whaleru` | length | a dimension that can be compared or measured along a chosen course |
 | `whalo` | large | a large amount when the comparison concerns quantity rather than spatial extent |
+| `wheilo` | balanced | proportions kept workable among competing needs or considerations |
+| `whelura` | spread | multiplication in Phi's arithmetic construction |
 | `whemoa` | empty | no contents or occupants within the boundary being considered |
-| `whoa` | whole | all relevant parts included in the total under discussion |
-| `wi` | two | the exact quantity two and the coefficient two in ternary numerals |
-| `wuneri` | variable | a named quantity that may take different recorded values |
+| `whoane` | whole | all relevant parts included in the total under discussion |
+| `whuneri` | variable | a named quantity that may take different recorded values |
 
 ## ritual (26)
 
@@ -2297,7 +2297,7 @@
 | `keluro` | honor | formal or repeated acts of honour |
 | `lopha` | vessel | a receptacle whose stated use may carry ceremonial material |
 | `lumeo` | die | the event named in mourning and death ceremonies |
-| `maewo` | threshold | a crossing point that can organize a ceremony or transition |
+| `maewho` | threshold | a crossing point that can organize a ceremony or transition |
 | `menai` | dedicate | dedication expressed through a repeated or ceremonial practice |
 | `nelu` | revere | the inward regard that may underlie veneration or ceremonial honour |
 | `norea` | soul | soul language used in religious, commemorative, or poetic accounts |
@@ -2325,10 +2325,10 @@
 | Word | Gloss | In this domain |
 |---|---|---|
 | `harisu` | desert | a broad landscape defined by persistent low precipitation |
-| `hekawi` | find | reaching something that had been elsewhere or unknown |
+| `hekawhi` | find | reaching something that had been elsewhere or unknown |
 | `hieru` | narrow | limited span from one side to the other |
-| `hinawu` | accommodate | altering an environment or route for access |
-| `hirawo` | distance | separation between places, objects, or other spatial referents |
+| `hinawhu` | accommodate | altering an environment or route for access |
+| `hirawho` | distance | separation between places, objects, or other spatial referents |
 | `hopu` | hole | an opening that something can pass through or fall into |
 | `kalei` | climb | travel from a lower position towards a higher one |
 | `kamo` | arrive | arrival at a destination |
@@ -2354,16 +2354,16 @@
 | `laenu` | commons | a place may be organised as a commons for shared use |
 | `lakari` | map | a drawing of where places lie in relation to one another |
 | `laniru` | journey | a passage across a substantial route |
-| `lawe` | left | a body-relative side extended to an oriented scene |
+| `lawhe` | left | a body-relative side extended to an oriented scene |
 | `leko` | surface | an extended face with edges and an orientation |
 | `lemi` | thin | a small distance between opposing surfaces or across a cross-section |
 | `lepa` | fall | a path from a higher position to a lower one |
 | `leru` | beach | a traversable strip at the meeting of land and water |
 | `lerua` | exterior | the outer region contrasted with an interior |
-| `lewonu` | valley | an elongated low route through higher terrain |
+| `lewhonu` | valley | an elongated low route through higher terrain |
 | `liloni` | population | a living group bounded by an area |
 | `liona` | live | living in a stated home, habitat, or other place |
-| `liweso` | ecological community | co-occurrence within a selected place or distributed area |
+| `liwheso` | ecological community | co-occurrence within a selected place or distributed area |
 | `lokane` | accessible | a path or place reachable for the movement at issue |
 | `lokue` | place | a particular location treated as somewhere |
 | `lonai` | width | breadth across selected opposing sides |
@@ -2375,13 +2375,13 @@
 | `lupho` | float | a supported level within or upon a fluid |
 | `luphonu` | boat | a means of travel across water |
 | `luphore` | river | a channel and flowing route across land |
-| `maewo` | threshold | the sill, doorway, or line crossed between places |
+| `maewho` | threshold | the sill, doorway, or line crossed between places |
 | `manolu` | stay | continued presence at a location |
 | `meilo` | sit | seated position in relation to a place or supporting surface |
 | `melothe` | pond | a contained area of water within land |
 | `menui` | dwell | continuing residence in a location |
 | `menuro` | habitat | a bounded or distributed area understood relative to an organism |
-| `mirewu` | private | a place reserved from uninvited entry or observation |
+| `mirewhu` | private | a place reserved from uninvited entry or observation |
 | `moeli` | hearth | a fixed place for fire within or beside a dwelling |
 | `mola` | island | a distinct land area separated by water from other land |
 | `molira` | hill | raised ground that can orient a route or view |
@@ -2392,7 +2392,7 @@
 | `muila` | earth | land distinguished from open water in a place or route |
 | `mulu` | low | position near the lower end of a vertical scale |
 | `muneki` | latrine | a bounded sanitation place in or near a dwelling |
-| `muwi` | interior | an enclosed region contrasted with an exterior |
+| `muwhi` | interior | an enclosed region contrasted with an exterior |
 | `nai` | be | location stated through a place predicate |
 | `natu` | pull | movement towards a puller or along an attached course |
 | `niro` | web | strands arranged through a connected open structure |
@@ -2401,28 +2401,28 @@
 | `norui` | boundary | the selected extent of an area, object, or region |
 | `norulo` | jurisdiction | the places across which an authority claims jurisdiction |
 | `noshi` | near (adj) | small separation from a contextual place or object |
-| `nowari` | planet | a world located and moving within a stellar system |
+| `nowhari` | planet | a world located and moving within a stellar system |
+| `nowhiso` | interface | a boundary or contact location across which exchange occurs |
 | `nowhu` | cave | an interior place reached through an opening in the ground or stone |
-| `nowiso` | interface | a boundary or contact location across which exchange occurs |
-| `nuawe` | together | people or things present together in one place |
+| `nuawhe` | together | people or things present together in one place |
 | `nulo` | deep | substantial distance inward or downward from a reference surface |
 | `nurako` | railway | a fixed path linking places by rail |
 | `nurima` | wander | a route or destination left unsettled |
 | `nuroa` | kitchen | a room or area identified by food preparation |
 | `nusho` | depth | distance inward or downward from a reference surface |
 | `pareshi` | cliff | a sharp vertical change between higher and lower terrain |
-| `pelowa` | meadow | a recognisable opening within cultivated or wilder land |
+| `pelowha` | meadow | a recognisable opening within cultivated or wilder land |
 | `pesa` | push | movement away from the point of pushing contact |
 | `phae` | open | removing or moving a closure so passage, access, flow, or view becomes possible |
-| `phaewi` | studio | a bounded room, building, or area used as a studio |
-| `phaluwe` | flood | water extending into a place outside its stated usual extent |
+| `phaewhi` | studio | a bounded room, building, or area used as a studio |
+| `phaluwhe` | flood | water extending into a place outside its stated usual extent |
 | `phaneo` | transit | movement through a place, boundary, or intermediate area |
 | `phelasi` | shelf | storage arranged along a raised edge |
 | `phemi` | guest | a visitor accepted into another person's place or gathering |
 | `phemila` | host | the receiving role within a place or gathering |
 | `pheno` | full | the degree to which contents occupy a bounded space |
 | `phesari` | flee | movement away from a threatening place, pursuer, or condition |
-| `phewani` | neighbor | a person located near another's regular place |
+| `phewhani` | neighbor | a person located near another's regular place |
 | `phitura` | well (water) | a fixed access point connecting the surface to water below |
 | `pholeni` | depart | movement away from a source |
 | `phuliro` | stream | a narrow channel that may feed or leave another body of water |
@@ -2442,7 +2442,7 @@
 | `ruela` | path | the physical line of ground or structure available for travel |
 | `ruemi` | lie down | horizontal or reclined position against a surface |
 | `runaki` | wayfind | finding a route through a physical or informational place |
-| `ruweli` | access | access to a place or route under stated conditions |
+| `ruwheli` | access | access to a place or route under stated conditions |
 | `saphei` | shallow | small distance from a surface or opening to the bottom |
 | `sekaru` | transfer | a source-to-goal relation across a boundary |
 | `selu` | flow | a current following a channel or pathway |
@@ -2457,7 +2457,7 @@
 | `shuna` | edge | the outermost part of an object, area, or visible extent |
 | `shupi` | plateau | high ground extending across a substantial area |
 | `shuroa` | shelter | a place entered or occupied for protection |
-| `silawo` | village | a shared locality containing a village settlement |
+| `silawho` | village | a shared locality containing a village settlement |
 | `siru` | marker | a placed reference used in wayfinding or position |
 | `soki` | settle | transition into residence at a location |
 | `soleki` | follow | moving along the course that another person or thing takes |
@@ -2466,7 +2466,7 @@
 | `sotira` | hang | held from above with nothing beneath |
 | `sulema` | exclude | denying entry to a place or route |
 | `tapu` | close | passage or access ended at a boundary |
-| `tawemi` | cover | an overlying relation that limits view or contact |
+| `tawhemi` | cover | an overlying relation that limits view or contact |
 | `tekari` | straight | a course that does not curve or turn over the relevant extent |
 | `teku` | short | limited end-to-end extent in a path or object |
 | `teshori` | quarantine | a temporary boundary around contact and movement |
@@ -2481,7 +2481,7 @@
 | `thiku` | small | limited extent considered as a whole rather than along one axis |
 | `thinu` | put | establishing a stated location or arrangement |
 | `thiru` | exit | movement from inside to outside |
-| `thiwera` | scatter | separate items or paths moving out from one place |
+| `thiwhera` | scatter | separate items or paths moving out from one place |
 | `thokaru` | volcano | a geological source point and the landform built around it |
 | `thola` | bring | directed movement towards a place or participant |
 | `tholu` | space | open or occupied room in which an arrangement can exist |
@@ -2497,26 +2497,26 @@
 | `toru` | roof | the upper boundary of a building or shelter |
 | `tupi` | jump | a brief airborne path between positions |
 | `turema` | return | movement back towards a previous location |
-| `waero` | sky | the apparent expanse above and around an observer |
-| `waleru` | length | end-to-end extent along an object, path, or chosen course |
-| `wapho` | throw | a launched path across a gap or into a target area |
-| `wapi` | fly | an airborne path across a place |
-| `welura` | spread | an extent widening or reaching more places |
-| `wema` | belong | belonging to a place experienced as home |
-| `wemo` | plain | open level terrain across which routes and views extend |
-| `wepu` | go | directed travel through space |
-| `wesaki` | lose | a previously held thing becoming missing from its expected place |
-| `wesho` | locate | establishing a position within a place or route |
+| `whaero` | sky | the apparent expanse above and around an observer |
+| `whaleru` | length | end-to-end extent along an object, path, or chosen course |
 | `whalo` | large | considerable extent without selecting a particular dimension |
 | `whano` | stand | vertical position relative to a surface |
+| `whapho` | throw | a launched path across a gap or into a target area |
+| `whapi` | fly | an airborne path across a place |
+| `whelura` | spread | an extent widening or reaching more places |
+| `whema` | belong | belonging to a place experienced as home |
+| `whemo` | plain | open level terrain across which routes and views extend |
 | `whemoa` | empty | a bounded container or place with no contents or occupants |
-| `wira` | window | a controlled opening between an interior and another place |
-| `wiralu` | runoff | movement from a source surface toward a lower or receiving place |
-| `wishe` | swim | a route within a body of water |
-| `womu` | home | a dwelling understood as home rather than location alone |
-| `womuri` | household | daily life organized around a dwelling |
-| `wotami` | shrub | a woody growth form occupying the layer below or beside trees |
-| `wuero` | far (adj) | substantial separation from a contextual place or object |
+| `whepu` | go | directed travel through space |
+| `whesaki` | lose | a previously held thing becoming missing from its expected place |
+| `whesho` | locate | establishing a position within a place or route |
+| `whinone` | window | a controlled opening between an interior and another place |
+| `whiralu` | runoff | movement from a source surface toward a lower or receiving place |
+| `whishe` | swim | a route within a body of water |
+| `whomu` | home | a dwelling understood as home rather than location alone |
+| `whomuri` | household | daily life organized around a dwelling |
+| `whotami` | shrub | a woody growth form occupying the layer below or beside trees |
+| `whuero` | far (adj) | substantial separation from a contextual place or object |
 
 ## temporal (160)
 
@@ -2534,8 +2534,8 @@
 | `holia` | festival | a bounded occasion often tied to a recurring event or season |
 | `holume` | loss | the condition that remains after something held is gone |
 | `horathe` | dawn | the threshold station between night and morning |
-| `howai` | evening | the late daily span after afternoon and before night |
-| `howenu` | weather | a changing environmental condition observed over a limited time |
+| `howhai` | evening | the late daily span after afternoon and before night |
+| `howhenu` | weather | a changing environmental condition observed over a limited time |
 | `hurao` | patient | a disposition towards delay and processes that take time |
 | `kaena` | phase | a distinguishable segment within a process or recurring cycle |
 | `kamo` | arrive | the bounded moment when a journey or process reaches its endpoint |
@@ -2568,7 +2568,7 @@
 | `lunisa` | tide | a repeating coastal and oceanic cycle with local phases |
 | `lunoa` | month | a lunar or conventional calendar span between a week and a year |
 | `luseri` | provenance | a sequence of prior stages leading to a present state |
-| `maewo` | threshold | the point at which a process or state begins to change |
+| `maewho` | threshold | the point at which a process or state begins to change |
 | `manolu` | stay | continuation across a stated or contextual interval |
 | `mehalu` | busy | reports that the present holds no room, which is how speakers negotiate when something can happen |
 | `meloa` | persevere | a course resumed or sustained across obstacles and delay |
@@ -2589,19 +2589,19 @@
 | `mureo` | stable | a system or condition that persists through ordinary variation |
 | `murethi` | impairment | a function that may be temporary, lasting, or variable |
 | `nelore` | preserve | continuity kept available across time |
-| `newai` | fresh | recent making, gathering, arrival, or exposure |
-| `newu` | new | recent arrival, acquisition, introduction, or beginning |
+| `newhai` | fresh | recent making, gathering, arrival, or exposure |
+| `newhu` | new | recent arrival, acquisition, introduction, or beginning |
 | `nomi` | present | the span currently being lived between past and future |
 | `noraku` | blocked | a stoppage that may end when its obstacle changes |
 | `norawhi` | dusk | the threshold station between evening and night |
-| `noruwa` | generation | a cohort or interval within succession through time |
+| `noruwha` | generation | a cohort or interval within succession through time |
 | `nosa` | now | the current time used as the location of an act or condition |
 | `noshi` | near (adj) | a time close to the present or another stated moment |
-| `nowae` | awaken | the boundary between a sleep period and wakefulness |
+| `nowhane` | awaken | the boundary between a sleep period and wakefulness |
 | `nulae` | sleep | sleep occurring in periods and daily cycles |
-| `nurawi` | chronic | continuation or return across a duration set by a clinical source |
+| `nurawhi` | chronic | continuation or return across a duration set by a clinical source |
 | `nuri` | cycle | an ordered course that returns to a comparable beginning |
-| `nuwoe` | stage | a position or portion within a directed development |
+| `nuwhoe` | stage | a position or portion within a directed development |
 | `pakiro` | sudden | the unannounced onset of a change, apart from its speed |
 | `phaeno` | week | a calendar span of seven days |
 | `pharea` | adult | the life stage following youth |
@@ -2619,7 +2619,7 @@
 | `rohemi` | wear down | a change distinguished by its accumulation over time |
 | `rulami` | adventure | an experience extending through an uncertain course |
 | `sahu` | forget | memory becoming unavailable as time and experience change |
-| `sanowu` | predictable | advance knowability of timing or sequence |
+| `sanowhu` | predictable | advance knowability of timing or sequence |
 | `seluwhe` | outage | a bounded period of unavailability or interruption |
 | `serao` | old | long duration judged within the context at hand |
 | `seroli` | mature | a stage reached after sufficient development |
@@ -2632,7 +2632,7 @@
 | `shila` | winter | the season between autumn and spring |
 | `shimalo` | discipline | a chosen course sustained through repeated returns |
 | `shua` | come | an event, time, or condition becoming present |
-| `sitawi` | inventory | a record bounded to the time it describes |
+| `sitawhi` | inventory | a record bounded to the time it describes |
 | `sitheku` | transcribe | preserving passing language for later use |
 | `soleha` | luck | chance conditions encountered as events unfold |
 | `somethi` | monitor | attention repeated across a stated interval and duration |
@@ -2662,7 +2662,7 @@
 | `tholua` | ancient | existence or origin in a past far beyond ordinary age |
 | `thorea` | ceremony | an event used to mark a transition, return, or remembered occasion |
 | `thorui` | beginning | the opening of a time span, event, or process |
-| `thowia` | born | a dated threshold in an animal's life |
+| `thowhia` | born | a dated threshold in an animal's life |
 | `thunaro` | train | practice developed across repeated attempts |
 | `thunesi` | asynchronous | participation distributed across different moments |
 | `thuroa` | grow | development traced across time |
@@ -2671,23 +2671,23 @@
 | `ture` | again | an event that comes round a further time after an earlier one |
 | `turelo` | feedback | a later state or output affects a continuing or subsequent process |
 | `turema` | return | an earlier relation providing the reference for what comes back later |
-| `welira` | thrive | good health and development continuing through time |
-| `wepuri` | progress | change traced across stages of an undertaking |
-| `weshaku` | outbreak | cases considered within a stated period |
+| `whenae` | thrive | good health and development continuing through time |
 | `wheo` | elder | a role associated with the later part of a life |
-| `winora` | plan | relating actions across a proposed order or schedule |
-| `wirae` | spring (season) | the season between winter and summer |
-| `wireki` | prognosis | an expected course or outcome over time |
-| `wireo` | future | later time made available as a subject of thought or action |
-| `wiresu` | postpone | later placement without cancellation |
-| `wirona` | hopeful | anticipation directed towards a future condition |
-| `wuero` | far (adj) | a time well removed from the present or another stated moment |
+| `whepuri` | progress | change traced across stages of an undertaking |
+| `wheshaku` | outbreak | cases considered within a stated period |
+| `whinora` | plan | relating actions across a proposed order or schedule |
+| `whireki` | prognosis | an expected course or outcome over time |
+| `whireme` | spring (season) | the season between winter and summer |
+| `whireo` | future | later time made available as a subject of thought or action |
+| `whiresu` | postpone | later placement without cancellation |
+| `whirona` | hopeful | anticipation directed towards a future condition |
+| `whuero` | far (adj) | a time well removed from the present or another stated moment |
 
 ## wisdom (47)
 
 | Word | Gloss | In this domain |
 |---|---|---|
-| `hiru` | intuit | immediate judgement that may draw on accumulated experience before explanation |
+| `hirune` | intuit | immediate judgement that may draw on accumulated experience before explanation |
 | `keiro` | way | a guiding course shaped through practice and reflection |
 | `kethira` | infer | recognizing the mind's movement beyond what was directly given |
 | `kirema` | criterion | an explicit basis whose relevance and authority can be examined |
@@ -2697,7 +2697,7 @@
 | `leiro` | release | release considered as a practice of loosening attachment |
 | `letharo` | consistent | holding plurality without confusing compatibility with truth |
 | `lumishe` | mentor | experience offered for the learner's considered use |
-| `manawi` | compromise | a practical settlement whose fairness still needs examination |
+| `manawhi` | compromise | a practical settlement whose fairness still needs examination |
 | `menua` | counselor | experience or judgement offered for another person's consideration |
 | `motu` | humble | self-appraisal kept open to correction and further learning |
 | `noetha` | essential | practical judgement about what a course cannot lose and still meet its purpose |
@@ -2706,7 +2706,7 @@
 | `nukesa` | expert | understanding refined through long practice and reflection |
 | `nulo` | deep | sustained inquiry or knowing that reaches beneath an initial account |
 | `phenima` | thoughtful | reflection on likely effects before action |
-| `phewo` | sage | judgement shaped through sustained reflection, experience, or practice |
+| `phewho` | sage | judgement shaped through sustained reflection, experience, or practice |
 | `phiwheki` | counterexample | attention to particulars that require a broad rule to be revised |
 | `phue` | wise | practical and reflective understanding applied to what matters |
 | `remole` | concept | a revisable mental pattern whose boundaries can be examined |
@@ -2722,7 +2722,7 @@
 | `soneho` | tradeoff | attention to what every available option preserves and relinquishes |
 | `sorame` | insight | understanding that can inform judgment while remaining revisable |
 | `taleri` | virtuous | virtue examined through practice and reasons rather than treated as an unquestionable essence |
-| `tawimo` | foolish | sound judgement absent where the circumstances call for it |
+| `tawhimo` | foolish | sound judgement absent where the circumstances call for it |
 | `theali` | fitting | selection of a response appropriate to the situation and relationship |
 | `theko` | craft | knowledge held and demonstrated through repeated practice |
 | `theloa` | truth | careful attention to what can honestly be said |
@@ -2731,6 +2731,6 @@
 | `thesani` | skill | practical understanding refined across repeated experience |
 | `thesori` | evidence | support whose source, relevance, and limits remain open to examination |
 | `thuni` | intuitive | immediate judgement that may draw on experience and still remains open to checking |
-| `welao` | good | a contextual favourable judgement whose grounds remain open to examination |
-| `weloni` | body | the whole body as an object of sustained contemplative attention |
 | `whamoi` | doubt | recognition that judgment may remain open while inquiry continues |
+| `whelao` | good | a contextual favourable judgement whose grounds remain open to examination |
+| `wheloni` | body | the whole body as an object of sustained contemplative attention |

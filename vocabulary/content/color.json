@@ -1,9 +1,9 @@
 {
-  "word": "welisha",
+  "word": "whelisha",
   "gloss": "color",
-  "ipa": "/we̞.ˈli.ʃä/",
+  "ipa": "/ʍe̞.ˈli.ʃä/",
   "syllables": [
-    "we",
+    "whe",
     "li",
     "sha"
   ],
@@ -12,12 +12,12 @@
     "hue",
     "colour"
   ],
-  "description": "The visual quality that distinguishes a red flower from a blue one is 'welisha'. A source noun can stand before it: 'kerou welisha' (stone color) is gray. The registered compound 'haoni welisha' (voice color) carries the same image into timbre.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then unround into true-mid front 'e'. Touch the tongue tip to the alveolar ridge for 'l' and move into stressed high-front 'i'. Raise the tongue blade toward the postalveolar region for voiceless 'sh', then open into central 'a'.",
-  "usage_notes": "As a noun, 'welisha' takes a source before it. This pattern covers shades outside the seven adjective roots; 'horathe welisha' is dawn color, pink.",
+  "description": "The visual quality that distinguishes a red flower from a blue one is 'whelisha'. A source noun can stand before it: 'kerou whelisha' (stone color) is gray. The registered compound 'haoni whelisha' (voice color) carries the same image into timbre.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then unround into true-mid front 'e'. Touch the tongue tip to the alveolar ridge for 'l' and move into stressed high-front 'i'. Raise the tongue blade toward the postalveolar region for voiceless 'sh', then open into central 'a'.",
+  "usage_notes": "As a noun, 'whelisha' takes a source before it. This pattern covers shades outside the seven adjective roots; 'horathe whelisha' is dawn color, pink.",
   "examples": [
     {
-      "phi": "ha hina welisha nai.",
+      "phi": "ha hina whelisha nai.",
       "translation": "What color is this?"
     }
   ],

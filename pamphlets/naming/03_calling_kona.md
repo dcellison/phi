@@ -7,7 +7,7 @@ kona ne sulae. whelani.
 VOC NAME sulae. welcome.
 (sulae — welcome.)
 
-kona lopia. no wei mia shua.
+kona lopia. no seu mia shua.
 VOC child. IMP DAT 1SG come.
 (Child — come to me.)
 ```

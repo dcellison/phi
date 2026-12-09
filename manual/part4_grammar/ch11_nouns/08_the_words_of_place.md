@@ -20,22 +20,22 @@ friend ABL north come.
 ```
 
 ```
-mia wea sileta thorui thalo.
+mia tiu sileta thorui thalo.
 1SG TOWARD sun beginning walk.
 (I walk toward the east.)
 ```
 
 ## Whose left
 
-*lawe* (left) and *kuri* (right) name sides a body lends to the scene. Their distinct forms help, but the reference body still matters. Bare, they are the speaker's sides:
+*lawhe* (left) and *kuri* (right) name sides a body lends to the scene. Their distinct forms help, but the reference body still matters. Bare, they are the speaker's sides:
 
 ```
-womu mua lawe nai.
+whomu mua lawhe nai.
 home LOC left be.
 (The house is on my left.)
 ```
 
-A possessor re-anchors them: *thia lawe* is your left, *keruko kuri* is keruko's right. There is no unmarked absolute left in Phi. When the reference body is not obvious, the possessor says whose orientation governs the scene.
+A possessor re-anchors them: *thia lawhe* is your left, *keruko kuri* is keruko's right. There is no unmarked absolute left in Phi. When the reference body is not obvious, the possessor says whose orientation governs the scene.
 
 ## The household of relations
 
@@ -54,7 +54,7 @@ moss ON stone grow.
 ```
 
 ```
-lo shalu phou repha wepu.
+lo shalu phou repha whepu.
 PL fish BELOW bridge go.
 (The fish pass below the bridge.)
 ```
@@ -68,7 +68,7 @@ cat BEHIND pot sleep.
 ```
 
 ```
-womu tae wi shiro nai.
+whomu tae ri shiro nai.
 home BETWEEN two tree be.
 (The house stands between two trees.)
 ```
@@ -79,10 +79,10 @@ PL child AROUND fire dance.
 (The children dance around the fire.)
 ```
 
-The passage set is *muo* (into), *mue* (out of), *thue* (through), and *phei* (away from). They join the motion three you already know: *kau* (to, with arrival promised), *lue* (from), and *wea* (toward, promising nothing).
+The passage set is *muo* (into), *mue* (out of), *thue* (through), and *phei* (away from). They join the motion three you already know: *kau* (to, with arrival promised), *lue* (from), and *tiu* (toward, promising nothing).
 
 ```
-shalu thue phialu wepu.
+shalu thue phialu whepu.
 fish THROUGH water go.
 (The fish goes through the water.)
 ```
@@ -95,29 +95,29 @@ dog AWAY fire walk.
 
 ## Near, far, and the natural ruler
 
-*pai* (near) and *woe* (far) complete the set, and they carry no numbers:
+*pai* (near) and *heu* (far) complete the set, and they carry no numbers:
 
 ```
-shelira pai silawo nai.
+shelira pai silawho nai.
 forest NEAR village be.
 (The forest is near the village.)
 ```
 
 ```
-tomora woe silawo nai.
+tomora heu silawho nai.
 mountain FAR village be.
 (The mountain is far from the village.)
 ```
 
-Near and far are judgements. *hirawo* (distance) names the separation before either judgement is made:
+Near and far are judgements. *hirawho* (distance) names the separation before either judgement is made:
 
 ```
-shia tae wi silawo hirawo masue.
+shia tae ri silawho hirawho masue.
 3SG BETWEEN two village distance measure.
 (They measure the distance between the two villages.)
 ```
 
-A road is under no obligation to be *tekari* (straight). Straightness follows the road's shape; *thenui* (direct) asks whether its route reaches the destination without a detour. Its *waleru* (length) may grow when a bridge closes while the villages' *hirawo* stays put.
+A road is under no obligation to be *tekari* (straight). Straightness follows the road's shape; *thenui* (direct) asks whether its route reaches the destination without a detour. Its *whaleru* (length) may grow when a bridge closes while the villages' *hirawho* stays put.
 
 ```
 ha ruela tekari nai.
@@ -136,7 +136,7 @@ bowl circle shape be.
 *ponalu* (size) names a thing's overall physical scale before anyone calls it large or small:
 
 ```
-ha wi themo molune ponalu kolo nai.
+ha ri themo molune ponalu kolo nai.
 PROX two THING.CLF container size equal be.
 (These two containers are equal in size.)
 ```
@@ -144,7 +144,7 @@ PROX two THING.CLF container size equal be.
 None of these words contains a metre, mile, kilogram, or litre. Phi keeps ruler and scale units outside, just as chapter 14 will keep clock units outside. It offers honest gauging instead. *masue* (measure) means comparing against a shared standard, not counting units:
 
 ```
-shia sheo pelio wetha masue.
+shia sheo pelio whetha masue.
 3SG THAN arm cloth measure.
 (They measure the cloth against an arm.)
 ```
@@ -168,7 +168,7 @@ mountain THAN tree CMPR tall be.
 Travel time can still describe the scale of a journey, one noun phrase describing another:
 
 ```
-ruela wi philo thalo nai.
+ruela ri philo thalo nai.
 path two day walk be.
 (The path is a two-day walk.)
 ```
@@ -178,8 +178,8 @@ The neutral noun says what is being gauged. The adjectives make the judgement.
 | Neutral noun | What it isolates | Judging words |
 |---|---|---|
 | *ponalu* (size) | overall physical scale | *whalo* large, *thiku* small |
-| *waleru* (length) | end-to-end spatial extent | *laeno* long, *teku* short |
-| *hirawo* (distance) | spatial separation | *noshi* near, *wuero* far |
+| *whaleru* (length) | end-to-end spatial extent | *laeno* long, *teku* short |
+| *hirawho* (distance) | spatial separation | *noshi* near, *whuero* far |
 | *raeli* (height) | vertical extent | *raelu* tall, *mulu* low |
 | *lonai* (width) | side-to-side extent | *losha* wide, *hieru* narrow |
 | *nusho* (depth) | extent below a surface or into a thing | *nulo* deep, *saphei* shallow |

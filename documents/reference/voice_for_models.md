@@ -191,7 +191,7 @@ Reference register with an image that is also the definition. The em dash is quo
 
 Each pair is real: the left column shipped in the wrong register and was rewritten to the right column, which is now merged. The lesson follows each pair.
 
-A dictionary entry's opening (rilowa, assign). Before:
+A dictionary entry's opening (rilowha, assign). Before:
 
 > To designate a person, group, or role as the expected performer of a stated task under a stated source or process. Assignment reports the designation, not its legitimacy or effect. It does not establish authority, acceptance, obligation, competence, capacity, compensation, responsibility for the result, or freedom from refusal.
 

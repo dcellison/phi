@@ -22,8 +22,8 @@ Same two words, traded places, opposite meaning. Where English swaps I for me, P
 |---|---|---|
 | subject | `mia thia nila.` | I see you. |
 | object | `thia mia nila.` | You see me. |
-| prepositional object | `thia wei mia shua.` | You come to me. |
-| possessor | `mia shelu welao nai.` | My book is good. |
+| prepositional object | `thia seu mia shua.` | You come to me. |
+| possessor | `mia shelu whelao nai.` | My book is good. |
 
 The third row puts `mia` after a preposition, and the fourth puts it before a noun it possesses. Four grammatical relationships, one form, position doing all the work.
 
@@ -48,12 +48,12 @@ mia lohau phelu.
 And a possessor inside a larger phrase reads cleanly because the sentence has somewhere else to put the subject meaning:
 
 ```
-mia lohau welao nai.
+mia lohau whelao nai.
 1SG dog good be.
 (My dog is good.)
 ```
 
-No ambiguity survives: "I am a good dog" would order the words `mia welao lohau nai.`, so the grammar has already separated the readings for you. Hear the two shapes a few times and the right one starts arriving unbidden.
+No ambiguity survives: "I am a good dog" would order the words `mia whelao lohau nai.`, so the grammar has already separated the readings for you. Hear the two shapes a few times and the right one starts arriving unbidden.
 
 ### Practice: trade the seats
 
@@ -62,4 +62,4 @@ No ambiguity survives: "I am a good dog" would order the words `mia welao lohau 
 3. You come to me.
 4. My book is good. Then say what `mia shelu nai.` claims instead.
 
-Answers: 1 `mia shia sano.` 2 `shia mia sano.` 3 `thia wei mia shua.` 4 `mia shelu welao nai.` And `mia shelu nai.` is the subject reading, "I am a book": a fine sentence for a story, and a reminder that the first bare pronoun of a predicate clause has claimed the subject's seat.
+Answers: 1 `mia shia sano.` 2 `shia mia sano.` 3 `thia seu mia shua.` 4 `mia shelu whelao nai.` And `mia shelu nai.` is the subject reading, "I am a book": a fine sentence for a story, and a reminder that the first bare pronoun of a predicate clause has claimed the subject's seat.

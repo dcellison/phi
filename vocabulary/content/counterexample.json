@@ -14,11 +14,11 @@
   ],
   "description": "Suppose a general claim assigns a property to every case in its stated scope. A case within that scope that lacks the property is a 'phiwheki'; it shows that the claim is false as stated. A surprising case outside the scope is not a counterexample.",
   "articulatory_notes": "Bring the lips close together for unvoiced bilabial 'ph' and release the narrow breath into high-front unrounded 'i'. Keep the lips rounded and raise the back of the tongue for voiceless 'wh', then open into stressed middle-height front 'e'. Close the back of the tongue against the soft palate for unvoiced 'k' and finish with high-front unrounded 'i'.",
-  "sound_symbolism": "The opening 'phi' recalls 'phisuwa' (example). Rounded, breathy 'whe' widens the middle before 'ki' closes at the soft palate and narrows into high 'i', as though a broad statement had met one exact case.",
-  "usage_notes": "'phiwheki' is a countable noun. The targeted claim may stand before it as possessor: 'sherewa phiwheki' (a counterexample to the claim). An ordinary 'phisuwa' (example) illustrates; a 'phiwheki' tests a universal claim and shows that it needs revision.",
+  "sound_symbolism": "The opening 'phi' recalls 'phisuwha' (example). Rounded, breathy 'whe' widens the middle before 'ki' closes at the soft palate and narrows into high 'i', as though a broad statement had met one exact case.",
+  "usage_notes": "'phiwheki' is a countable noun. The targeted claim may stand before it as possessor: 'sherewha phiwheki' (a counterexample to the claim). An ordinary 'phisuwha' (example) illustrates; a 'phiwheki' tests a universal claim and shows that it needs revision.",
   "examples": [
     {
-      "phi": "ha phiwheki ra sherewa whekate.",
+      "phi": "ha phiwheki ra sherewha whekate.",
       "translation": "This counterexample refutes that claim."
     }
   ],

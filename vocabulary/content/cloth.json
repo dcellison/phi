@@ -1,9 +1,9 @@
 {
-  "word": "wetha",
+  "word": "whetha",
   "gloss": "cloth",
-  "ipa": "/ˈwe̞.θä/",
+  "ipa": "/ˈʍe̞.θä/",
   "syllables": [
-    "we",
+    "whe",
     "tha"
   ],
   "pos": "noun",
@@ -11,12 +11,12 @@
     "piece of cloth",
     "textile cloth"
   ],
-  "description": "A piece or amount of flexible textile handled for covering, wiping, wrapping, or sewing is 'wetha'. It may be woven, knitted, felted, or made by another textile process. 'liru' (fabric) keeps the sheet material and its construction in view; 'wetha' is the cloth in the hand.",
-  "articulatory_notes": "Rounded lips carry voiced 'w' into stressed front 'e'. The tongue tip then rests behind the upper teeth while unvoiced dental 'th' releases into final open 'a'.",
-  "usage_notes": "Optional 'themo' marks one countable piece of cloth; continuous cloth needs none. The established 'wetha' family also appears in words for garment, towel, blanket, and laundry.",
+  "description": "A piece or amount of flexible textile handled for covering, wiping, wrapping, or sewing is 'whetha'. It may be woven, knitted, felted, or made by another textile process. 'liru' (fabric) keeps the sheet material and its construction in view; 'whetha' is the cloth in the hand.",
+  "articulatory_notes": "Rounded lips carry unvoiced 'wh' into stressed front 'e'. The tongue tip then rests behind the upper teeth while unvoiced dental 'th' releases into final open 'a'.",
+  "usage_notes": "Optional 'themo' marks one countable piece of cloth; continuous cloth needs none. The established 'whetha' family also appears in words for garment, towel, blanket, and laundry.",
   "examples": [
     {
-      "phi": "mia roe wetha norola tawemi.",
+      "phi": "mia roe whetha norola tawhemi.",
       "translation": "I cover the bowl with cloth."
     }
   ],

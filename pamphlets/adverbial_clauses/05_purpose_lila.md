@@ -29,12 +29,12 @@ One speaker, many understanders. The frame says whose outcome is intended; the m
 `lila` has one other established home, and it is not an adverbial frame:
 
 ```
-thia lila wepu ralu nai.
+thia lila whepu ralu nai.
 2SG PURP go free be.
 (You need not go.)
 ```
 
-Here `lila wepu` names the respect in which the subject is free, and `ralu nai` predicates the freedom. Absence of obligation is stated as presence of freedom; negation stays in its fixed rank and nothing moves. The two constructions share a word and nothing else: the purpose frame opens a sentence and precedes a main clause, while the freedom construction sits inside one clause around its own predicate. Hearing `lila` therefore asks one quick question: is a main clause coming, or is `ralu nai`?
+Here `lila whepu` names the respect in which the subject is free, and `ralu nai` predicates the freedom. Absence of obligation is stated as presence of freedom; negation stays in its fixed rank and nothing moves. The two constructions share a word and nothing else: the purpose frame opens a sentence and precedes a main clause, while the freedom construction sits inside one clause around its own predicate. Hearing `lila` therefore asks one quick question: is a main clause coming, or is `ralu nai`?
 
 ### Practice: put the purpose first
 
@@ -42,4 +42,4 @@ Here `lila wepu` names the respect in which the subject is free, and `ralu nai` 
 2. They cook so that the guests eat. Build it.
 3. Say that the child is free as to playing.
 
-Answers: 1 `lila mia lo silero nila mia sui norawhi thalo.` The seeing frame completes at `nila`, and the main clause keeps its own shape, the time phrase before the verb. 2 `lila lo phemi nuola shia pharelo.` The intended outcome belongs to the guests; the cooking belongs to the actor. 3 `lopia lila wile ralu nai.` No main clause follows, because this is the freedom construction: playing is the respect in which the child is free.
+Answers: 1 `lila mia lo silero nila mia sui norawhi thalo.` The seeing frame completes at `nila`, and the main clause keeps its own shape, the time phrase before the verb. 2 `lila lo phemi nuola shia pharelo.` The intended outcome belongs to the guests; the cooking belongs to the actor. 3 `lopia lila whilie ralu nai.` No main clause follows, because this is the freedom construction: playing is the respect in which the child is free.

@@ -7,10 +7,10 @@ Answers follow at the end. Before checking any form, say which event, reason, pu
 For each sentence, name the relator's relation and mark where the frame ends.
 
 1. `pheo melu to kamo lo mia to haolu.`
-2. `lao pheralu ruela wirua nai.`
+2. `lao pheralu ruela whirua nai.`
 3. `lila lo miona shelomu shia haolu.`
 4. `shai shelira thiku nai shelira mioru nai.`
-5. `melu phoe wi philo to kamo.`
+5. `melu phoe ri philo to kamo.`
 
 ## Part B: Build the frame
 
@@ -29,8 +29,8 @@ Some items are ungrammatical, some are grammatical but claim the wrong thing for
 11. `*mia thole lila mia shonela.` intended as "I practice in order to learn."
 12. `phoe lo phemi shua lo mia pharelo.` intended as "We cook before the guests come."
 13. `*mia tei melu to kamo to thole.` intended as "I practiced until the friend arrived."
-14. `lao pheralu to lepa ruela wirua nai.` intended as "Because the rain fell, the path is wet."
-15. `*lu pheralu lepa lo mia mua womu meilo.` as one sentence, intended as a condition.
+14. `lao pheralu to lepa ruela whirua nai.` intended as "Because the rain fell, the path is wet."
+15. `*lu pheralu lepa lo mia mua whomu meilo.` as one sentence, intended as a condition.
 
 ## Part D: One sentence or two
 
@@ -44,9 +44,9 @@ Choose the relator inside one sentence or the discourse marker across two, and b
 ## Part E: Translate
 
 20. `lila mia lo silero nila mia sui norawhi thalo.`
-21. `shai howeli lo phemi shua.`
-22. `pheralu phoe wi philo to lepa.`
-23. `lopia lila wile ralu nai.`
+21. `shai howheli lo phemi shua.`
+22. `pheralu phoe ri philo to lepa.`
+23. `lopia lila whilie ralu nai.`
 
 ---
 
@@ -54,19 +54,19 @@ Choose the relator inside one sentence or the discourse marker across two, and b
 
 ### Part A
 
-1. Sequence: the frame holds the earlier event and ends at `kamo`. 2. Cause over a noun phrase: the frame ends at `pheralu`, and the reason has no verb of its own. 3. Purpose: the frame holds the intended outcome and ends at `shelomu`. 4. Concession: the frame concedes smallness and ends at the first `nai`. 5. Sequence over counted time: `phoe wi philo` reaches back, and past `to` belongs to `kamo`.
+1. Sequence: the frame holds the earlier event and ends at `kamo`. 2. Cause over a noun phrase: the frame ends at `pheralu`, and the reason has no verb of its own. 3. Purpose: the frame holds the intended outcome and ends at `shelomu`. 4. Concession: the frame concedes smallness and ends at the first `nai`. 5. Sequence over counted time: `phoe ri philo` reaches back, and past `to` belongs to `kamo`.
 
 ### Part B
 
-6. `pheo pheralu to lepa lo peloru thuroa.` 7. `phoe lo phemi shua lo mia pharelo.` 8. `lao lopia kumoli nai phao pharelo.` 9. `lila mia shonela mia sheluo.` 10. `shai ruela wirua nai lo mia thalo.`
+6. `pheo pheralu to lepa lo peloru thuroa.` 7. `phoe lo phemi shua lo mia pharelo.` 8. `lao lopia kumoli nai phao pharelo.` 9. `lila mia shonela mia sheluo.` 10. `shai ruela whirua nai lo mia thalo.`
 
 ### Part C
 
-11. Ungrammatical: the purpose frame trails. Repair: `lila mia shonela mia thole.` 12. Grammatical and correct for the intent: `phoe` introduces the later reference event, the guests' coming, and the cooking precedes it. Defend it. 13. Ungrammatical: a tensed clause under `tei` stands first. Repair: `tei melu to kamo mia to thole.` 14. Grammatical and correct: a full reason clause with its own past tense. Defend it. 15. Ungrammatical as one sentence: the `lu` condition takes its own period. Repair: `lu pheralu lepa. lo mia mua womu meilo.`
+11. Ungrammatical: the purpose frame trails. Repair: `lila mia shonela mia thole.` 12. Grammatical and correct for the intent: `phoe` introduces the later reference event, the guests' coming, and the cooking precedes it. Defend it. 13. Ungrammatical: a tensed clause under `tei` stands first. Repair: `tei melu to kamo mia to thole.` 14. Grammatical and correct: a full reason clause with its own past tense. Defend it. 15. Ungrammatical as one sentence: the `lu` condition takes its own period. Repair: `lu pheralu lepa. lo mia mua whomu meilo.`
 
 ### Part D
 
-16. `lao phialu sulae nai lopia wile.` 17. The conclusion takes its own sentence after the evidence, opened by the marker: `thelao ruela wirua nai.` 18. `shai lohau serao nai lohau wile.` 19. `lohau serao nai. whekai lohau wile.`
+16. `lao phialu sulae nai lopia whilie.` 17. The conclusion takes its own sentence after the evidence, opened by the marker: `thelao ruela whirua nai.` 18. `shai lohau serao nai lohau whilie.` 19. `lohau serao nai. whekai lohau whilie.`
 
 ### Part E
 

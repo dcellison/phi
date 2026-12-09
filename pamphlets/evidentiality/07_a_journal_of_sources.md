@@ -44,7 +44,7 @@ pheralu to ke lepa. muila lue phialu nai.
 rain PST INFER fall. earth ABL water be.
 (I infer that rain fell. The ground is wet.)
 
-suliwa ti nai. ne siora mia shane.
+suliwha ti nai. ne siora mia shane.
 snake REP be. NAME siora 1SG tell.
 (There is a snake, according to a report. siora told me.)
 ```

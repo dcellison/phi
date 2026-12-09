@@ -1,10 +1,10 @@
 {
-  "word": "sewaro",
+  "word": "sewharo",
   "gloss": "transmit",
-  "ipa": "/se̞.ˈwä.ro̞/",
+  "ipa": "/se̞.ˈʍä.ro̞/",
   "syllables": [
     "se",
-    "wa",
+    "wha",
     "ro"
   ],
   "pos": "verb",
@@ -13,13 +13,13 @@
     "pass infection",
     "infectious transmission"
   ],
-  "description": "An infectious agent 'sewaro' when it passes between hosts, reservoirs, or environments along a pathway. Transmission may occur before a person feels ill, and contact alone may end without it. 'perawi' (expose) names contact with the agent; 'peshiro' (infection) begins when the agent establishes itself in or on a host.",
-  "articulatory_notes": "Send unvoiced air through a narrow groove along the tongue for 's', then move into true-mid front unrounded 'e'. Round the lips and raise the back of the tongue for voiced 'w', then open into stressed central 'a'. Make a tap or short trill with the tongue tip and draw the tongue back into true-mid rounded back 'o'.",
-  "sound_symbolism": "The medial glide and final tongue turn give the word a felt path through the mouth. That travelling contour offers a mnemonic for an agent passing along a route.",
+  "description": "An infectious agent 'sewharo' when it passes between hosts, reservoirs, or environments along a pathway. Transmission may occur before a person feels ill, and contact alone may end without it. 'perawhi' (expose) names contact with the agent; 'peshiro' (infection) begins when the agent establishes itself in or on a host.",
+  "articulatory_notes": "Send unvoiced air through a narrow groove along the tongue for 's', then move into true-mid front unrounded 'e'. Round the lips and raise the back of the tongue for unvoiced 'wh', then open into stressed central 'a'. Make a tap or short trill with the tongue tip and draw the tongue back into true-mid rounded back 'o'.",
+  "sound_symbolism": "The medial breath and final tongue turn give the word a felt path through the mouth. That travelling contour offers a mnemonic for an agent passing along a route.",
   "usage_notes": "Transitive use follows an agent passing something to a host; intransitive use keeps the process itself in view. A 'thue' phrase can introduce the pathway. The same form names the event, transmission.",
   "examples": [
     {
-      "phi": "peshiro thue phialu po sewaro.",
+      "phi": "peshiro thue phialu po sewharo.",
       "translation": "The infection may transmit through water."
     }
   ],

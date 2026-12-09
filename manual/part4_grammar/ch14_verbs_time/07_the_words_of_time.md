@@ -12,7 +12,7 @@ Phi divides the day into eight stations of light:
 | *kelua* | morning | the early daylight span |
 | *thaeso* | midday | the sun at its height |
 | *lorui* | afternoon | the span after midday |
-| *howai* | evening | the day settling |
+| *howhai* | evening | the day settling |
 | *norawhi* | dusk | last light |
 | *shero* | night | the dark span |
 | *phoemu* | midnight | the still point |
@@ -26,7 +26,7 @@ mia sui kelua theo.
 ```
 
 ```
-lopia tei norawhi wile.
+lopia tei norawhi whilie.
 child UNTIL dusk play.
 (The child plays until dusk.)
 ```
@@ -41,18 +41,18 @@ Phi keeps eight natural stations and has no internal words for hour, minute, sec
 
 ## The calendar
 
-Above the day, the units are the ones the sky and the ground already keep: *philo* (day), *phaeno* (week), *lunoa* (month), *meluna* (season), *torua* (year), and for the long view *noruwa* (generation). The seasons are *wirae* (spring), *keloi* (summer), *muero* (autumn), *shila* (winter).
+Above the day, the units are the ones the sky and the ground already keep: *philo* (day), *phaeno* (week), *lunoa* (month), *meluna* (season), *torua* (year), and for the long view *noruwha* (generation). The seasons are *whireme* (spring), *keloi* (summer), *muero* (autumn), *shila* (winter).
 
 ```
-lo peloru mua wirae thuroa.
+lo peloru mua whireme thuroa.
 PL flower LOC spring grow.
 (The flowers grow in spring.)
 ```
 
-Counted time takes *nophe*, and the classifier is optional, as classifiers always are: *ta nophe philo* or *ta philo* (one day), *wi nophe lunoa* (two months).
+Counted time takes *nophe*, and the classifier is optional, as classifiers always are: *ta nophe philo* or *ta philo* (one day), *ri nophe lunoa* (two months).
 
 ```
-mia sui wi philo thalo.
+mia sui ri philo thalo.
 1SG DUR two day walk.
 (I walk for two days.)
 ```
@@ -61,18 +61,18 @@ Every span, whatever its size, has *thorui* (beginning), *kesho* (middle), and *
 
 ## Yesterday, tomorrow, and the distance between
 
-The near days compose from words you already know: *ha philo* (today), *luera philo* (yesterday), *wireo philo* (tomorrow). The primer's journal chapter dates its entries this way, and the compounds keep the tense system visible every time they are said.
+The near days compose from words you already know: *ha philo* (today), *luera philo* (yesterday), *whireo philo* (tomorrow). The primer's journal chapter dates its entries this way, and the compounds keep the tense system visible every time they are said.
 
 For distances beyond a day, *pheo* and *phoe* do the work. Chapter 19 will teach them as subordinators over clauses; with time phrases, they occupy the ordinary preposition-phrase position after the subject and before the object.
 
 ```
-mia pheo wi philo so shua.
+mia pheo ri philo so shua.
 1SG POST two day FUT come.
 (I will come in two days.)
 ```
 
 ```
-melu phoe wi philo to kamo.
+melu phoe ri philo to kamo.
 friend ANT two day PST arrive.
 (The friend arrived two days ago.)
 ```
@@ -81,7 +81,7 @@ The missing machinery matters: there is no separate word for "ago" and none for 
 
 ## Time as a thing, time as a place
 
-*luera* (past), *nomi* (present), *wireo* (future), *nosa* (now), and *thimu* (time) are nouns. The tense particles place your clause in time; the nouns let time itself be what the clause is about.
+*luera* (past), *nomi* (present), *whireo* (future), *nosa* (now), and *thimu* (time) are nouns. The tense particles place your clause in time; the nouns let time itself be what the clause is about.
 
 ```
 wheo luera halemu.
@@ -99,7 +99,7 @@ The first sentence talks about time. The second stands in it. Phi keeps the two 
 
 ## The turning words
 
-Five nouns keep repetition and change apart. *nuri* (cycle) returns to a comparable starting condition. *telui* (rhythm) is perceived recurrence in breath, footfall, song, or another changing medium. *kaena* (phase) is one segment of a cycle or process. *mosha* (period) is a bounded span that need not recur. *nuwoe* (stage) is a position in a development whose direction matters.
+Five nouns keep repetition and change apart. *nuri* (cycle) returns to a comparable starting condition. *telui* (rhythm) is perceived recurrence in breath, footfall, song, or another changing medium. *kaena* (phase) is one segment of a cycle or process. *mosha* (period) is a bounded span that need not recur. *nuwhoe* (stage) is a position in a development whose direction matters.
 
 ```
 lo meluna nuri nai.
@@ -112,13 +112,13 @@ PL season cycle be.
 Age is a count of years, and Phi says it with the ordinary possession sentence (*mia lohau phelu*, I have a dog): subject, the count, *torua*, and *phelu* (hold).
 
 ```
-mia wi phoi ta shao torua phelu.
+mia ri phoi ta shao torua phelu.
 1SG two nine-group one three-group year hold.
 (I hold twenty-one years. I am twenty-one.)
 ```
 
 ```
-lopia ta shao wi torua phelu.
+lopia ta shao ri torua phelu.
 child one three-group two year hold.
 (The child holds five years.)
 ```
@@ -136,7 +136,7 @@ mia sheloi shemu thalo.
 ```
 
 ```
-lopia theula thimu wile.
+lopia theula thimu whilie.
 child UNIV time play.
 (The child always plays.)
 ```
@@ -170,7 +170,7 @@ mia phoe nosa ki nuola.
 ```
 
 ```
-lopia mua ha womu to te menui.
+lopia mua ha whomu to te menui.
 child LOC PROX home PST CESS dwell.
 (The child no longer lives in this home.)
 ```
@@ -188,7 +188,7 @@ shia to ture hola.
 Before a noun the same word is one more of a kind: *ture soeli*, another cup. And the shortest waits are simply counted. *pheo mu thimu*, after zero time, is at once; *pheo teku shemu* with *so* is soon.
 
 ```
-lo mia pheo mu thimu to wepu.
+lo mia pheo mu thimu to whepu.
 PL 1SG POST zero time PST go.
 (We left at once.)
 ```
@@ -198,7 +198,7 @@ PL 1SG POST zero time PST go.
 The journal practice of chapter 22 uses these words, and the evidentiality pamphlet's journal of sources uses them too:
 
 ```
-lopia sui philo to wile.
+lopia sui philo to whilie.
 child DUR day PST play.
 (The child played during the day.)
 ```

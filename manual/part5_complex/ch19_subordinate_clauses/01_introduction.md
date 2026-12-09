@@ -11,12 +11,12 @@ Phi uses complementizer frames for clauses that occupy an argument position. Cla
 `[relator] [dependent clause] [main clause]`
 
 ```
-lao shia to wepu mia nuhe phaelo.
+lao shia to whepu mia nuhe phaelo.
 BECAUSE 3SG PST go 1SG sadness feel.
 (Because they left, I feel sadness.)
 ```
 
-The verb **wepu** completes the reason introduced by **lao**. The main clause, **mia nuhe phaelo**, states what that reason explains. Purpose keeps the same order: **lila** opens the intended outcome before the action it explains. Chapter 19 closes with all six relators.
+The verb **whepu** completes the reason introduced by **lao**. The main clause, **mia nuhe phaelo**, states what that reason explains. Purpose keeps the same order: **lila** opens the intended outcome before the action it explains. Chapter 19 closes with all six relators.
 
 ## Complementizer frames
 
@@ -25,7 +25,7 @@ A complement clause occupies the object position of a verb such as **sano**. Its
 `[subject] [opener] [embedded clause] [closer] [main verb]`
 
 ```
-mia tha shia to wepu tho sano.
+mia tha shia to whepu tho sano.
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE know.
 (I know that they left.)
 ```

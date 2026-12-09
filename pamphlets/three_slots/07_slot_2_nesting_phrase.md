@@ -2,7 +2,7 @@
 
 `ha lo melu` is not a loose handful of particles. `ha` reaches across `lo melu`, while `lo` supplies the plurality inside that demonstrative phrase. Slot 2 orders such layers from wider scope to narrower scope:
 
-**`we` / `li` > `ha` / `ra` > `lo` / numeral > `ko` > degree > word**
+**`me` / `li` > `ha` / `ra` > `lo` / numeral > `ko` > degree > word**
 
 The broadest addition or restriction comes first, followed by deixis, quantity, focus, and degree. The content word arrives last.
 
@@ -10,20 +10,20 @@ The broadest addition or restriction comes first, followed by deixis, quantity, 
 ha lo melu
 (these friends)
 
-ra nu wi shiro
+ra nu ri shiro
 (that second tree)
 
 ha mo ko mioru peloru
 (this most beautiful flower)
 
-we ha melu
+me ha melu
 (this friend too)
 
 li ha lo melu
 (only these friends)
 ```
 
-`we` and `li` do not stack on the same phrase. Three local constructions also keep fixed internal orders: `mo ko` forms the superlative, `ne` precedes an honorific, and `nu` precedes the numeral it makes ordinal.
+`me` and `li` do not stack on the same phrase. Three local constructions also keep fixed internal orders: `mo ko` forms the superlative, `ne` precedes an honorific, and `nu` precedes the numeral it makes ordinal.
 
 ### `li`: restriction
 
@@ -39,7 +39,7 @@ RESTR NAME sulae path know.
 (Only sulae knows the path.)
 ```
 
-The restriction does not apply directly to a quantity. English "only three eggs" may mean an exact count or an insufficient amount. Phi gives the count as `ta shao lipha powea`; when it falls short of a need, `henoi ma nai.` says so. The number does not have to perform the disappointment as well.
+The restriction does not apply directly to a quantity. English "only three eggs" may mean an exact count or an insufficient amount. Phi gives the count as `ta shao lipha powhea`; when it falls short of a need, `henoi ma nai.` says so. The number does not have to perform the disappointment as well.
 
 ### `ko`: focus
 
@@ -69,4 +69,4 @@ Use the scope order to form each phrase.
 6. sulae as the only person in scope
 7. sulae as the person selected for contrast
 
-Answers: 1 `ha lo shiro`. 2 `ra nu wi shiro`. 3 `li ha lopia`. 4 `we lohau`. 5 `ha lo ru mioru peloru`. 6 `li ne sulae`. 7 `ko ne sulae`. If a phrase becomes crowded enough that its noun is hard to find, a second clause is often kinder than another particle.
+Answers: 1 `ha lo shiro`. 2 `ra nu ri shiro`. 3 `li ha lopia`. 4 `me lohau`. 5 `ha lo ru mioru peloru`. 6 `li ne sulae`. 7 `ko ne sulae`. If a phrase becomes crowded enough that its noun is hard to find, a second clause is often kinder than another particle.

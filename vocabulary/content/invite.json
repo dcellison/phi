@@ -17,7 +17,7 @@
   "usage_notes": "The invited person is the direct object, and a destination or activity can take 'muo'. The event-noun rule supplies an invitation. An invitation offers entry or participation; the invited person's answer and practical access remain separate.",
   "examples": [
     {
-      "phi": "mia muo womu thia wholeo.",
+      "phi": "mia muo whomu thia wholeo.",
       "translation": "I invite you into the home."
     }
   ],

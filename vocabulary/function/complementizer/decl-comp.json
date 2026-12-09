@@ -15,7 +15,7 @@
   "usage_notes": "The frame has the order subject, 'tha', embedded clause, 'tho', main verb. The embedded clause keeps ordinary word order and its own tense. Frames may nest, but each opener requires its own closer.",
   "examples": [
     {
-      "phi": "mia tha shia to wepu tho shelomu.",
+      "phi": "mia tha shia to whepu tho shelomu.",
       "translation": "I understand that they left."
     }
   ],

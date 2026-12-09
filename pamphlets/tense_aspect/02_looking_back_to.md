@@ -33,7 +33,7 @@ The first sentence is past and nothing more; the view stays open. The second add
 `to` is also silent about the source of the claim. A memory, a record, and a neighbor's account all concern the past, and the sentence works with any of them:
 
 ```
-shia to wepu.
+shia to whepu.
 3SG PST go.
 (They left.)
 ```
@@ -48,4 +48,4 @@ Translate, and mark only what each sentence actually claims.
 2. I saw the sun.
 3. I was reading. Mark the flow.
 
-Answers: 1 `howeli to shua.` 2 `mia sileta to nila.` The object stands before the particle and verb, and `to` stays beside the verb it serves. 3 `mia to si theo.` Tense first, then the view: the order inside Slot 1 never varies.
+Answers: 1 `howheli to shua.` 2 `mia sileta to nila.` The object stands before the particle and verb, and `to` stays beside the verb it serves. 3 `mia to si theo.` Tense first, then the view: the order inside Slot 1 never varies.

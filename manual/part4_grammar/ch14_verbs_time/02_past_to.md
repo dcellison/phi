@@ -25,8 +25,8 @@ A past event may be complete, ongoing at a past reference point, beginning, endi
 
 The particle says when, not how the speaker knows. A memory, record, inference, or report can all concern the past. An evidential appears only when the source claim belongs in the sentence:
 
-**shia to hi wepu.** — They left, as I directly witnessed.
+**shia to hi whepu.** — They left, as I directly witnessed.
 
-**shia to ke wepu.** — They left, as I infer from evidence.
+**shia to ke whepu.** — They left, as I infer from evidence.
 
-An unmarked **shia to wepu.** simply asserts that they left and leaves provenance unstated. Past time has enough work of its own.
+An unmarked **shia to whepu.** simply asserts that they left and leaves provenance unstated. Past time has enough work of its own.

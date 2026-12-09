@@ -28,4 +28,4 @@ The pairing from Part 4 repeats here exactly. `shai` concedes inside one sentenc
 2. Say the same pair as two sentences, the turn marked across the boundary.
 3. Despite the wind, the guests come. Build it with a noun-phrase concession.
 
-Answers: 1 `shai lohau serao nai lohau wile.` The concession completes at `nai`, and the overturning claim follows in the same sentence. 2 `lohau serao nai. whekai lohau wile.` The first sentence stands whole, and the marker opens the reversal. 3 `shai howeli lo phemi shua.` The bare noun phrase concedes the circumstance, and the coming overturns what it led the listener to expect.
+Answers: 1 `shai lohau serao nai lohau whilie.` The concession completes at `nai`, and the overturning claim follows in the same sentence. 2 `lohau serao nai. whekai lohau whilie.` The first sentence stands whole, and the marker opens the reversal. 3 `shai howheli lo phemi shua.` The bare noun phrase concedes the circumstance, and the coming overturns what it led the listener to expect.

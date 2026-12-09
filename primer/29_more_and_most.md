@@ -18,7 +18,7 @@
 
 ## II
 
-> **ha napa mo welao nai.**
+> **ha napa mo whelao nai.**
 > **ha philo mo sulae nai.**
 > **luphore mo reshi nai.**
 
@@ -30,7 +30,7 @@
 
 ## III
 
-> **ha napa mo ko welao nai.**
+> **ha napa mo ko whelao nai.**
 > **ha thepalu mo ko mioru nai.**
 > **wheo nophi mo ko laeno nai.**
 

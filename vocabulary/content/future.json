@@ -1,18 +1,18 @@
 {
-  "word": "wireo",
+  "word": "whireo",
   "gloss": "future",
-  "ipa": "/wi.ˈre̞.o̞/",
+  "ipa": "/ʍi.ˈre̞.o̞/",
   "syllables": [
-    "wi",
+    "whi",
     "re",
     "o"
   ],
   "pos": "noun",
-  "description": "'wireo' gathers time after the present and events that have not happened. As a noun, it lets the future itself become a subject of thought or speech; the particle 'so' separately places a clause there.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then release into high-front unrounded 'i'. Tap or briefly trill the tongue at the alveolar ridge and continue into stressed middle-height front 'e'. Keep the final rounded middle-height 'o' separate across the vowel hiatus.",
+  "description": "'whireo' gathers time after the present and events that have not happened. As a noun, it lets the future itself become a subject of thought or speech; the particle 'so' separately places a clause there.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then release into high-front unrounded 'i'. Tap or briefly trill the tongue at the alveolar ridge and continue into stressed middle-height front 'e'. Keep the final rounded middle-height 'o' separate across the vowel hiatus.",
   "examples": [
     {
-      "phi": "mia wireo weni.",
+      "phi": "mia whireo wheni.",
       "translation": "I imagine the future."
     }
   ],

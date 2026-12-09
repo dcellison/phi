@@ -31,7 +31,7 @@
 ```
 
 ```
-mia tha shia to wepu tho shelomu
+mia tha shia to whepu tho shelomu
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE understand
 (I understand that they left.)
 ```
@@ -43,7 +43,7 @@ mia tha shia to wepu tho shelomu
 ```
 
 ```
-mia phe shia to wepu pho phaelo
+mia phe shia to whepu pho phaelo
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE feel
 (I wonder whether they left.)
 ```
@@ -55,7 +55,7 @@ mia phe shia to wepu pho phaelo
 ```
 
 ```
-shia sha mia wepu sho to haolu
+shia sha mia whepu sho to haolu
 3SG QUOT.COMP 1SG go QUOT.COMP.CLOSE PST speak
 (They said: "I am leaving.")
 ```
@@ -85,16 +85,16 @@ REL story create person
 | Use when | Paraphrasing, summarizing | Exact wording matters |
 
 **Example contrast:**
-- `shia tha shia wepu tho to haolu` = They said that they were leaving.
-- `shia sha mia wepu sho to haolu` = They said: "I am leaving."
+- `shia tha shia whepu tho to haolu` = They said that they were leaving.
+- `shia sha mia whepu sho to haolu` = They said: "I am leaving."
 
-### `phe`/`pho` vs. `wa` vs. `lu`
+### `phe`/`pho` vs. `re` vs. `lu`
 
 | Word | Function | Example |
 |------|----------|---------|
-| `wa` | Direct question (expects answer) | `wa thia wepu` = Are you leaving? |
-| `phe`/`pho` | Embedded question (content of wondering) | `mia phe thia wepu pho phaelo` = I wonder whether you're leaving. |
-| `lu` | Conditional (if-then) | `lu thia wepu. mia so ma towe phaelo` = If you leave, I won't feel well. |
+| `re` | Direct question (expects answer) | `re thia whepu` = Are you leaving? |
+| `phe`/`pho` | Embedded question (content of wondering) | `mia phe thia whepu pho phaelo` = I wonder whether you're leaving. |
+| `lu` | Conditional (if-then) | `lu thia whepu. mia so ma towhe phaelo` = If you leave, I won't feel well. |
 
 ---
 
@@ -114,7 +114,7 @@ REL story create person
 
 **Nested example:**
 ```
-mia tha thia phe shia wepu pho phaelo tho shelomu
+mia tha thia phe shia whepu pho phaelo tho shelomu
     └─────────────────────────────────────────┘
               └───────────────────┘
 ```

@@ -1,9 +1,9 @@
 {
-  "word": "wero",
+  "word": "whero",
   "gloss": "honest",
-  "ipa": "/ˈwe̞.ro̞/",
+  "ipa": "/ˈʍe̞.ro̞/",
   "syllables": [
-    "we",
+    "whe",
     "ro"
   ],
   "pos": "adjective",
@@ -12,18 +12,18 @@
     "candid",
     "free from deceit"
   ],
-  "description": "'wero' applies to a person, account, or act that does not knowingly deceive. An honest speaker may be mistaken or may keep a confidence that is not theirs to disclose; honesty does not compel total disclosure. 'shewo' (true) assesses a claim against reality. 'thamei' (sincere) asks whether expression matches actual feeling or intention.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then release the rounding as the tongue moves forward into true-mid 'e'. Make a tap or short trill at the alveolar ridge for 'r', draw the tongue back, and round the lips for true-mid back 'o'. Stress falls on 'we'.",
-  "sound_symbolism": "Rounded 'w' opens into front 'e', a brief tap turns the word, and the lips round again for 'o': a short, unblocked line that makes directness audible.",
+  "description": "'whero' applies to a person, account, or act that does not knowingly deceive. An honest speaker may be mistaken or may keep a confidence that is not theirs to disclose; honesty does not compel total disclosure. 'shewho' (true) assesses a claim against reality. 'thamei' (sincere) asks whether expression matches actual feeling or intention.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then release the rounding as the tongue moves forward into true-mid 'e'. Make a tap or short trill at the alveolar ridge for 'r', draw the tongue back, and round the lips for true-mid back 'o'. Stress falls on 'whe'.",
+  "sound_symbolism": "Rounded 'wh' opens into front 'e', a brief tap turns the word, and the lips round again for 'o': a short, unblocked line that makes directness audible.",
   "usage_notes": "The quality-noun rule supplies honesty. The word covers a reply or course of conduct as well as a person; surrounding clauses may name what the speaker knew and what they chose not to disclose.",
   "examples": [
     {
-      "phi": "shia wero nai. whekai shia phelira nai.",
+      "phi": "shia whero nai. whekai shia phelira nai.",
       "translation": "They are honest. However, they are mistaken."
     }
   ],
   "pillars": {
-    "secular-buddhist-philosophy": "Right Speech makes freedom from deliberate falsehood one part of ethical speech. Accuracy and kindness remain further questions rather than hidden senses of 'wero'.",
+    "secular-buddhist-philosophy": "Right Speech makes freedom from deliberate falsehood one part of ethical speech. Accuracy and kindness remain further questions rather than hidden senses of 'whero'.",
     "peace-linguistics-practices": "Honesty keeps disagreement and repair in contact with what a speaker actually knows. It allows a mistaken statement to be corrected without first accusing its speaker of deceit."
   },
   "semantic_domains": {

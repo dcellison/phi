@@ -1,12 +1,12 @@
-# 18 · nuawe
+# 18 · nuawhe
 
-*Part III closes with the words that join.* **nela** *is and: it stands between the things it joins.* **sola** *is or: it stands where a choice stands.* *And* **nuawe** *(together) is not a joiner at all but a manner word, standing before the verb like* maeli, *saying that the doing is done as more than one. A day of joint work:*
+*Part III closes with the words that join.* **nela** *is and: it stands between the things it joins.* **sola** *is or: it stands where a choice stands.* *And* **nuawhe** *(together) is not a joiner at all but a manner word, standing before the verb like* maeli, *saying that the doing is done as more than one. A day of joint work:*
 
 ## I
 
 > **lopia nela siora mua thepalu nai.**
-> **sulae nela phao mua wonepa meilo.**
-> **lohau nela misheko mua womu nulae.**
+> **sulae nela phao mua whonepa meilo.**
+> **lohau nela misheko mua whomu nulae.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -18,7 +18,7 @@
 
 > phao: **sulopa sola napa.**
 > sulae: **napa. mea.**
-> lopia: **wa siora sulopa sola milura nuola.** *Loosely: soup or milk for siora?*
+> lopia: **re siora sulopa sola milura nuola.** *Loosely: soup or milk for siora?*
 > siora: **milura.**
 
 | new word | say it | it means |
@@ -30,15 +30,15 @@
 
 ## III
 
-> **lo mia nuawe riola.**
-> **phao nela sulae moru nuawe shiroka.**
-> **lopia nela siora lo kerou nuawe kolame.**
-> **we lohau nuawe riola.** *In the dog's assessment.*
+> **lo mia nuawhe riola.**
+> **phao nela sulae moru nuawhe shiroka.**
+> **lopia nela siora lo kerou nuawhe kolame.**
+> **me lohau nuawhe riola.** *In the dog's assessment.*
 > **misheko lo miona nila.**
 
 | new word | say it | it means |
 |---|---|---|
-| nuawe | nu · a · we | together (before the verb) |
+| nuawhe | nu · a · whe | together (before the verb) |
 | riola | ri · o · la | work, labor |
 
 *We work together: the wall from chapter ten gets its yearly looking-after, four hands at a time, stones traveling in pairs. The dog also works together, in the dog's assessment. The cat holds the supervisory role it has never once resigned.*
@@ -46,7 +46,7 @@
 ## IV
 
 > **shero shua. theula miona mua thepalu meilo.**
-> wheo: **lo mia po nuawe thuroa.**
+> wheo: **lo mia po nuawhe thuroa.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -56,6 +56,6 @@
 
 ---
 
-*Part III closes here. Directives now sit apart from permission and necessity. The household can refuse, count what it shares, and meet visitors by name. It can coordinate people or things, among them yourselves:* lo mia po nuawe thuroa. *Part IV teaches Phi to speak about speaking: saying that, asking whether, quoting Phi words, and marking a claimed source. After that, the fable is waiting, with glosses beside grammar and vocabulary that lie beyond the household.*
+*Part III closes here. Directives now sit apart from permission and necessity. The household can refuse, count what it shares, and meet visitors by name. It can coordinate people or things, among them yourselves:* lo mia po nuawhe thuroa. *Part IV teaches Phi to speak about speaking: saying that, asking whether, quoting Phi words, and marking a claimed source. After that, the fable is waiting, with glosses beside grammar and vocabulary that lie beyond the household.*
 
-*The machinery, when you want it: coordination is the manual's Part V, chapter 17; nuawe's story is in its own lexicon entry.*
+*The machinery, when you want it: coordination is the manual's Part V, chapter 17; nuawhe's story is in its own lexicon entry.*

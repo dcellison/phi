@@ -9,13 +9,13 @@ mia thia whaline.
 ```
 
 ```
-su thia towe nai.
+su thia towhe nai.
 OPT 2SG well be.
 (May you be well.)
 ```
 
 ```
-pi wa mia ha lo melu so po nila.
+pi re mia ha lo melu so po nila.
 POL Q 1SG PROX PL friend FUT POT see.
 (Might I see these friends?)
 ```
@@ -51,7 +51,7 @@ shia to si ke thalo.
 ```
 
 ```
-suliwa mua phitura nai.
+suliwha mua phitura nai.
 snake LOC well be.
 (A snake is at the well.)
 ```
@@ -69,7 +69,7 @@ mia mua muila ruela nila.
 ```
 
 ```
-melu to ke wepu.
+melu to ke whepu.
 friend PST INFER go.
 (The friend left.)
 ```
@@ -81,13 +81,13 @@ mia ko lothea sano.
 ```
 
 ```
-wi himo pirumo mua silawo nai.
+ri himo pirumo mua silawho nai.
 two HUM.CLF trader LOC village be.
 (Two traders are at the village.)
 ```
 
 ```
-lo mia mua womu wi shao ta himo miona nai.
+lo mia mua whomu ri shao ta himo miona nai.
 PL 1SG LOC home two three-group one HUM.CLF person be.
 (At home we are seven people.)
 ```
@@ -99,7 +99,7 @@ ENOUGH soup be.
 ```
 
 ```
-wia himo miona so shua.
+ria himo miona so shua.
 how many HUM.CLF person FUT come.
 (How many people will come?)
 ```
@@ -111,13 +111,13 @@ tree beautiful COORD large be.
 ```
 
 ```
-shia sha mia wepu sho to haolu.
+shia sha mia whepu sho to haolu.
 3SG QUOT.COMP 1SG go QUOT.COMP.CLOSE PST speak.
 (They said, "I am leaving.")
 ```
 
 ```
-mia tha shia to wepu tho sano.
+mia tha shia to whepu tho sano.
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE know.
 (I know that they left.)
 ```

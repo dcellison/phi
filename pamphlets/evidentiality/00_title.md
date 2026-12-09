@@ -27,4 +27,4 @@ This pamphlet assumes the particle system in manual chapter 9, tense and aspect 
 
 ---
 
-The elder ends the primer's story with `theula miona shewo haolu`, everyone spoke truly. That is the elder's judgement after the account. The four particles did not supply it.
+The elder ends the primer's story with `theula miona shewho haolu`, everyone spoke truly. That is the elder's judgement after the account. The four particles did not supply it.

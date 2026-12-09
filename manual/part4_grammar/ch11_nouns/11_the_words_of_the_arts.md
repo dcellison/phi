@@ -4,7 +4,7 @@ Phi's Art Nouveau pillar concerns deliberate form and sensuous material. Its art
 
 ## The music family
 
-Music keeps one sound the way life does: *meliho* (sing), *melira* (song), *meliphe* (music). Around them stand *sulai* (musician), *haoni* (voice), *shonuwa* (sound), and *telui* (rhythm), with the registry's *haoni welisha* (voice-color) for timbre.
+Music keeps one sound the way life does: *meliho* (sing), *melira* (song), *meliphe* (music). Around them stand *sulai* (musician), *haoni* (voice), *shonuwha* (sound), and *telui* (rhythm), with the registry's *haoni whelisha* (voice-color) for timbre.
 
 ```
 mia meliphe sheluo.
@@ -26,10 +26,10 @@ music joy give.
 
 ## The instruments
 
-The three complete instruments are *kuma* (drum), *phui* (flute), and *teli* (bell). *lina* names the tensioned string of an instrument. The optional sound symbolism in *kuma* can recall a stroke opening into resonance, while *phui* begins on audible breath; these are whole-word mnemonics, not meanings hidden in their syllables. Playing an instrument uses ordinary *wile* (play):
+The three complete instruments are *kuma* (drum), *phui* (flute), and *teli* (bell). *lina* names the tensioned string of an instrument. The optional sound symbolism in *kuma* can recall a stroke opening into resonance, while *phui* begins on audible breath; these are whole-word mnemonics, not meanings hidden in their syllables. Playing an instrument uses ordinary *whilie* (play):
 
 ```
-sulai kuma wile.
+sulai kuma whilie.
 musician drum play.
 (The musician plays the drum.)
 ```
@@ -50,7 +50,7 @@ PL voice harmony.
 
 ## The makers
 
-The making verbs are carved, and each names a different hand: *kealo* (create) brings the new into being, *pilewa* (make) transforms material at hand, *theko* (craft) is skilled shaping, *kire* (shape) forms and also draws, *selomi* (weave) works threads, and its own entry extends it where every language eventually goes:
+The making verbs are carved, and each names a different hand: *kealo* (create) brings the new into being, *pilewha* (make) transforms material at hand, *theko* (craft) is skilled shaping, *kire* (shape) forms and also draws, *selomi* (weave) works threads, and its own entry extends it where every language eventually goes:
 
 ```
 mia nophi selomi.

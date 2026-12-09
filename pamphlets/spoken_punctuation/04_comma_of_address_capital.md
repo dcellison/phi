@@ -52,12 +52,12 @@ VOC NAME sulae. welcome.
 
 ### Practice: hear each distinction
 
-For each line, identify the work done by `kona`, `ne`, an honorific, or `wa`. Then give a natural English rendering.
+For each line, identify the work done by `kona`, `ne`, an honorific, or `re`. Then give a natural English rendering.
 
 ```
-1. kona lopia. wa thia wile.
+1. kona lopia. re thia whilie.
 2. kona ne siora. kia.
 3. kona ne ni moli.
 ```
 
-Answers: 1. `kona` addresses the child and `wa` asks a direct question: "Child, do you want to play?" 2. `kona` addresses siora, `ne` marks the name, and `kia` greets: "siora, hello." 3. `kona` marks the call, `ne` marks moli as a name, and `ni` states the speaker's established close bond: "Dear moli." English punctuation can show the address, but it does not encode the relationship claimed by `ni`.
+Answers: 1. `kona` addresses the child and `re` asks a direct question: "Child, do you want to play?" 2. `kona` addresses siora, `ne` marks the name, and `kia` greets: "siora, hello." 3. `kona` marks the call, `ne` marks moli as a name, and `ni` states the speaker's established close bond: "Dear moli." English punctuation can show the address, but it does not encode the relationship claimed by `ni`.
