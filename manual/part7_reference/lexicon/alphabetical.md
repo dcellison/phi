@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1347 words.*
+*1346 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -641,7 +641,6 @@
 | `phae` | open | /ˈɸä.e̞/ | verb |
 | `phaeli` | tender | /ɸä.ˈe̞.li/ | adjective |
 | `phaelo` | feel | /ɸä.ˈe̞.lo̞/ | verb |
-| `phaelu` | peaceful | /ɸä.ˈe̞.lu/ | adjective |
 | `phaeno` | week | /ɸä.ˈe̞.n̪o̞/ | noun |
 | `phaewhi` | studio | /ɸä.ˈe̞.ʍi/ | noun |
 | `phaliso` | network | /ɸä.ˈli.so̞/ | noun |

@@ -21,7 +21,6 @@ The adjective states, worn with *nai*:
 | *siora* | joy |
 | *loshi* | joyful |
 | *shena* | calm |
-| *phaelu* | peaceful |
 | *noalu* | tranquil |
 | *thiro* | serene |
 | *nuloe* | content |
@@ -55,7 +54,7 @@ shia nupira to leiro.
 
 ## The carved calm
 
-Phi has six words in peace's neighborhood, and each holds its own ground. *shea* is peace itself, the noun you feel and wish. *phaelu* is the abiding disposition, peacefulness as character. *shena* is the stillness of this moment. *noalu* is the deeper settled form, the tranquility of a lake that has been calm a long time. *thiro* is serene, composure with some height in it. *nuloe* is content, satisfaction with what is. Choosing among them is not a vocabulary test; it is a moment of noticing what, exactly, is true.
+Phi has five words in peace's neighborhood, and each holds its own ground. *shea* is peace itself: the noun you feel and wish, and the word for a person or a gathering whose lasting character is peace. *shena* is the stillness of this moment. *noalu* is the deeper settled form, the tranquility of a lake that has been calm a long time. *thiro* is serene, composure with some height in it. *nuloe* is content, satisfaction with what is. Choosing among them is not a vocabulary test; it is a moment of noticing what, exactly, is true.
 
 The joy pair carves the same way: *siora* is felt joy, the upwelling in the one who feels it, and *loshi* is the joy-giving character of things, a festival day, good news, a bright morning.
 

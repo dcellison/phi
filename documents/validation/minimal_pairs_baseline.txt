@@ -325,15 +325,12 @@ pelui telui
 phae phao
 phae phue
 phaeli phaelo
-phaeli phaelu
 phaeli phaewhi
-phaelo phaelu
 phaelo phaeno
 phaelo pharelo
 phaelo phelo
 phaelo phielo
 phaelo shaelo
-phaelu phelu
 phaeno pheno
 phamo phao
 phao shao
@@ -680,7 +677,6 @@ palu shalu
 peloma theloma
 pesa thesa
 phaeli raeli
-phaelu raelu
 phelo relo
 phelo telo
 phelu selu

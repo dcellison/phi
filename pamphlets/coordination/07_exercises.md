@@ -17,7 +17,7 @@ For each item, name the joiner, its level, and what is claimed.
 Render each English item in Phi.
 
 6. I read and listen.
-7. The sun is warm, and the wind is peaceful.
+7. The sun is warm, and the wind is calm.
 8. They are brave but mindful.
 9. I will read, or I will walk.
 10. You wish for peace or quiet.
@@ -59,7 +59,7 @@ Name the relation, then say which joiner carries it and why.
 
 ### Part B
 
-6. `mia theo nela sheluo.` 7. `sileta sulae nai nela howheli phaelu nai.` 8. `shia shaelo thona thesua nai.` 9. `mia so theo sola mia so thalo.` 10. `thia shea sola maeli pula.` 11. `melu shua. me thiku miona shua.`
+6. `mia theo nela sheluo.` 7. `sileta sulae nai nela howheli shena nai.` 8. `shia shaelo thona thesua nai.` 9. `mia so theo sola mia so thalo.` 10. `thia shea sola maeli pula.` 11. `melu shua. me thiku miona shua.`
 
 ### Part C
 

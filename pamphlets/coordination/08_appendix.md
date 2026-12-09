@@ -28,7 +28,7 @@ Across a sentence boundary, the discourse markers take over: `whekai` for the re
 |---|---|---|
 | `lumani` | lu · ma · ni | family |
 | `whelina` | whe · li · na | grass |
-| `phaelu` | pha · e · lu | peaceful |
+| `shena` | she · na | calm |
 | `pelui` | pe · lu · i | cold |
 | `shaelo` | sha · e · lo | brave |
 | `thesua` | the · su · a | mindful |

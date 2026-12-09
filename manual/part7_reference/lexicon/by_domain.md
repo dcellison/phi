@@ -835,7 +835,7 @@
 | `whisola` | exchange | exchanging stories, knowledge, or other communicative material |
 | `wholeo` | invite | communicating an opening to enter or take part |
 
-## community (278)
+## community (277)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -955,7 +955,6 @@
 | `pawhela` | participate | participating in shared work or collective decisions |
 | `peloma` | harmful | effects that diminish another person's or a community's wellbeing |
 | `pemaru` | hazard | a condition whose exposure and consequences may be shared or unequal |
-| `phaelu` | peaceful | a nonviolent and workable condition among people |
 | `phaeno` | week | a conventional shared cycle for calendars and recurring activity |
 | `phaliso` | network | relations connecting people, groups, or institutions |
 | `phamo` | console | solace offered to a bereaved or grieving person |
@@ -1302,7 +1301,7 @@
 | `wholea` | wood | plant material worked into structures and objects or remade as fuel and paper |
 | `whori` | mend | material work that returns an object to use |
 
-## emotion (87)
+## emotion (86)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -1351,7 +1350,6 @@
 | `pasharo` | frustrated | agitation produced by a repeatedly blocked effort, need, or course |
 | `phaeli` | tender | gentle feeling towards someone or something held dear or vulnerable |
 | `phaelo` | feel | an emotional state as it is experienced |
-| `phaelu` | peaceful | peacefulness held as a settled disposition |
 | `phamo` | console | companionship and comfort directed specifically towards grief |
 | `pharuki` | celebrate | joy given an outward communal or personal form |
 | `phemua` | inspire | an urge or hopeful energy stirred in the inspired person |

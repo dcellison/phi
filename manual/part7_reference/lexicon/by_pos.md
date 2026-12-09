@@ -8,7 +8,7 @@
 *Content words appear under their listed lexical class. A rule-supplied event or quality noun does not add another class to the entry. Function words are grouped by grammatical class.*
 
 
-## adjective (229)
+## adjective (228)
 
 | Word | Gloss |
 |---|---|
@@ -119,7 +119,6 @@
 | `peloma` | harmful |
 | `pelui` | cold |
 | `phaeli` | tender |
-| `phaelu` | peaceful |
 | `phelira` | mistaken |
 | `phelo` | light |
 | `phenale` | kind |

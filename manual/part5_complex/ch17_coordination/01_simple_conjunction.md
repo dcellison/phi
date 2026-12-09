@@ -55,9 +55,9 @@ mia theo nela thia sheluo.
 ```
 
 ```
-sileta sulae nai nela howheli phaelu nai.
-sun warm be COORD wind peaceful be.
-(The sun is warm, and the wind is peaceful.)
+sileta sulae nai nela howheli shena nai.
+sun warm be COORD wind calm be.
+(The sun is warm, and the wind is calm.)
 ```
 
 The first verb completes its clause. **nela** then opens a second coordinated clause inside the same Phi sentence, so the period waits until both clauses are complete.

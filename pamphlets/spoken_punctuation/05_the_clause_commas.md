@@ -49,9 +49,9 @@ mia tha shia to whepu tho sano.
 ### Conjunctions stand between equals
 
 ```
-sileta sulae nai nela howheli phaelu nai.
-sun warm be COORD wind peaceful be.
-(The sun is warm, and the wind is peaceful.)
+sileta sulae nai nela howheli shena nai.
+sun warm be COORD wind calm be.
+(The sun is warm, and the wind is calm.)
 ```
 
 The first predicate completes its clause, `nela` joins it to an equal clause, and the period waits until the coordination is complete. `thona` does the same structural work while marking contrast, and `sola` offers an alternative.

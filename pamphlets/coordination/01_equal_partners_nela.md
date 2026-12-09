@@ -39,9 +39,9 @@ mia theo nela thia sheluo.
 ```
 
 ```
-sileta sulae nai nela howheli phaelu nai.
-sun warm be COORD wind peaceful be.
-(The sun is warm, and the wind is peaceful.)
+sileta sulae nai nela howheli shena nai.
+sun warm be COORD wind calm be.
+(The sun is warm, and the wind is calm.)
 ```
 
 The first verb completes its clause; `nela` opens the second; one sentence holds the pair. Whether two facts belong in one sentence or two is a real choice, and part 5 takes it up.
