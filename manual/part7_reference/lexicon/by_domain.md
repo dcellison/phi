@@ -8,7 +8,7 @@
 *Content words grouped by semantic domain. Words in several domains appear under each one.*
 
 
-## activity (338)
+## activity (339)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -303,6 +303,7 @@
 | `thunaro` | train | guiding repeated practice towards a practical capacity |
 | `thunesi` | asynchronous | contributions joining one process at different times |
 | `thuo` | prosper | an undertaking faring well by its practical purpose |
+| `tiale` | able | what a person can do, taken as their own present capacity |
 | `tinako` | rigid | limited adjustability in a plan or procedure |
 | `tisharu` | puncture | making an opening by driving a point into material |
 | `tiwha` | tie | fastening or binding with a flexible line |
@@ -684,7 +685,7 @@
 | `whuneri` | variable | a selected feature used in models, records, tests, and comparisons |
 | `whurashi` | crave | attention repeatedly pulled towards satisfying a persistent desire |
 
-## communication (146)
+## communication (148)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -693,6 +694,7 @@
 | `haoni` | voice | the vocal medium through which speech, song, and other calls are heard |
 | `hea` | hear | spoken language becoming available to a hearer |
 | `hewhasu` | audible | speech or a signal distinguishable to its intended listener |
+| `hinoma` | forbid | telling someone they are not to do a thing |
 | `hola` | laugh | an audible social response whose meaning comes from its occasion and manner |
 | `hoshemi` | hypothesis | a provisional account made available for shared testing |
 | `howhela` | receive | receiving a message, account, or other communicative object |
@@ -766,6 +768,7 @@
 | `rilano` | refuse | giving an explicit negative answer or rejecting a claim |
 | `riti` | line | one row of words in a written text |
 | `roela` | scroll | a rolled carrier that can hold writing or images |
+| `saluhe` | permit | telling someone they may do a thing |
 | `samethu` | equivalent | comparison between different expressions or formats |
 | `sekuna` | accuse | saying that a named person is answerable for a harm |
 | `selomi` | weave | the established extension from interlaced thread to a story woven from events |
@@ -835,7 +838,7 @@
 | `whisola` | exchange | exchanging stories, knowledge, or other communicative material |
 | `wholeo` | invite | communicating an opening to enter or take part |
 
-## community (277)
+## community (280)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -847,6 +850,7 @@
 | `heloi` | generous | readiness to give or share with regard for others |
 | `helolu` | redress | an institutional response shaped by affected people and the loss they identify |
 | `hinawhu` | accommodate | a particular response to an access requirement |
+| `hinoma` | forbid | a limit one party sets on another's conduct |
 | `holia` | festival | a gathering or occasion organised for shared celebration |
 | `howhela` | receive | receiving something from another participant in a social relation |
 | `kalora` | horse | a horse in a stated relation with people or shared work |
@@ -923,6 +927,7 @@
 | `muraki` | harvest | a harvest carried out or marked by a household or community |
 | `naphe` | help | help directed towards another person or shared undertaking |
 | `narine` | blind | a word people use of themselves and of one another without apology |
+| `naseme` | obliged | a person held to an act by a promise, role, or rule |
 | `naseru` | obligation | a requirement borne by a person, role, or institution under a social source |
 | `nashaku` | enforce | institutional enforcement with stated methods and review |
 | `nasholu` | rule | a requirement, permission, or prohibition claimed within a social process |
@@ -999,6 +1004,7 @@
 | `ruloi` | flourish | vigorous growth in a community or language |
 | `ruwheli` | access | practical entry into shared services and processes |
 | `salenu` | unclothed | a neutral clothing-state description where privacy, custom, and consent may matter |
+| `saluhe` | permit | leave one party gives for another's conduct |
 | `sano` | know | familiarity with people and knowledge held or exchanged within a group |
 | `seluwhe` | outage | loss of a stated shared or infrastructure service for affected participants |
 | `sephori` | supply | provision from one participant or place to another |
@@ -1392,7 +1398,7 @@
 | `whoraka` | appreciate | the favourable response that accompanies recognised value |
 | `whurashi` | crave | desire experienced as pressure that is hard to set aside |
 
-## ethics (42)
+## ethics (43)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -1405,6 +1411,7 @@
 | `lesawhi` | consent | consent as a condition of respectful conduct and relationship |
 | `lothoni` | accountable | review that keeps answerability distinct from presumed blame |
 | `naremu` | guilt | an affective response to a judgement about conduct or responsibility |
+| `naseme` | obliged | what one owes, apart from what one wants or needs |
 | `nawhea` | respect | conduct shaped by recognition of another person's worth and autonomy |
 | `noemi` | authentic | fidelity between a person's conduct and the commitments they recognize as their own |
 | `nophei` | loyal | loyalty weighed alongside refusal and the effects of remaining |

@@ -168,6 +168,9 @@ class SentenceParserTest(unittest.TestCase):
             "whau ne kulo haolu lo mia shua.",
             "pheo ri philo melu so shua.",
             "thia lila whepu ralu nai.",
+            "mia lila whepu naseme nai.",
+            "mia lila thalo tiale nai.",
+            "mia lila thalo tiale ma nai.",
             "whekai lao pheralu lepa lo mia mua whomu therilu.",
         ):
             with self.subTest(text=text):

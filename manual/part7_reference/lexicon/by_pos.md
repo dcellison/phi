@@ -8,7 +8,7 @@
 *Content words appear under their listed lexical class. A rule-supplied event or quality noun does not add another class to the entry. Function words are grouped by grammatical class.*
 
 
-## adjective (228)
+## adjective (230)
 
 | Word | Gloss |
 |---|---|
@@ -89,6 +89,7 @@
 | `muroa` | fertile |
 | `naphelu` | assistive |
 | `narine` | blind |
+| `naseme` | obliged |
 | `nathoku` | contraindicated |
 | `nemo` | grateful |
 | `neri` | cool |
@@ -208,6 +209,7 @@
 | `thunoa` | dignified |
 | `thurai` | vibrant |
 | `thuroi` | resilient |
+| `tiale` | able |
 | `tinako` | rigid |
 | `tiso` | sharp |
 | `towhe` | well |
@@ -1038,7 +1040,7 @@
 | `theula` | UNIV |
 | `wheli` | ANY |
 
-## verb (380)
+## verb (382)
 
 *The last column says what each verb takes. A verb marked either way lets the thing affected stand alone as its subject or be the object of whoever acts on it.*
 
@@ -1059,6 +1061,7 @@
 | `hewhe` | wipe | a subject and an object |
 | `hinawhu` | accommodate | a subject and an object |
 | `hinolu` | adapt | either way |
+| `hinoma` | forbid | a subject and an object |
 | `hirune` | intuit | a subject and an object |
 | `hola` | laugh | a subject |
 | `howhela` | receive | a subject and an object |
@@ -1257,6 +1260,7 @@
 | `runaki` | wayfind | a subject |
 | `ruwheli` | access | a subject and an object |
 | `sahu` | forget | a subject and an object |
+| `saluhe` | permit | a subject and an object |
 | `sano` | know | a subject and an object |
 | `sawha` | wash | a subject and an object |
 | `sekaru` | transfer | a subject and an object |

@@ -343,6 +343,31 @@ class VocabularySchemaTests(unittest.TestCase):
             ),
             [],
         )
+        for sentence in (
+            "mia lila whepu naseme nai",
+            "mia lila thalo tiale nai",
+            "mia lila thalo tiale ma nai",
+            "mia lila whepu naseme to nai",
+            "mia lue ha seruni lila naphe naseme nai",
+        ):
+            with self.subTest(sentence=sentence):
+                self.assertEqual(
+                    validate_examples.purpose_frame_misplacements(
+                        sentence.split()
+                    ),
+                    [],
+                )
+        for sentence in (
+            "mia lila whepu siora nai",
+            "mia lila whepu naseme kelu",
+            "mia whepu lila thalo tiale",
+        ):
+            with self.subTest(sentence=sentence):
+                self.assertTrue(
+                    validate_examples.purpose_frame_misplacements(
+                        sentence.split()
+                    )
+                )
 
     def test_empty_required_prose_is_rejected(self):
         entry = copy.deepcopy(self.by_word["sileta"])

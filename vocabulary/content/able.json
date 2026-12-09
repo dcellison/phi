@@ -1,0 +1,32 @@
+{
+  "word": "tiale",
+  "gloss": "able",
+  "ipa": "/t̪i.ˈä.le̞/",
+  "syllables": [
+    "ti",
+    "a",
+    "le"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "can",
+    "capable",
+    "ability"
+  ],
+  "description": "A child who has learned the letters is 'tiale' as to reading, and someone whose leg has healed is 'tiale' as to walking. The word puts the ability in the person, as something they have now. The particle 'po' (POT) covers ability, leave, and bare possibility together; 'tiale' picks out the first. 'pokera' (competent) goes a step further and measures the doing against a task's criterion.",
+  "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't' and releases into high-front 'i'. Stressed open central 'a' takes a syllable of its own across the 'i.a' hiatus: the jaw drops, and no glide slips in between. The tip then rises to the alveolar ridge for 'l', and the word ends on true-mid front 'e'.",
+  "usage_notes": "The adjective predicates with 'nai', and the action stands before it under 'lila': 'mia lila thalo tiale nai' (I am able to walk). 'ma' before 'nai' denies the ability. In noun position the word is ability. Where the question is leave and not capacity, the verb is 'saluhe' (permit).",
+  "examples": [
+    {
+      "phi": "mia lila thalo tiale nai.",
+      "translation": "I am able to walk."
+    },
+    {
+      "phi": "mia lila thalo tiale ma nai.",
+      "translation": "I am not able to walk."
+    }
+  ],
+  "semantic_domains": {
+    "activity": "what a person can do, taken as their own present capacity"
+  }
+}

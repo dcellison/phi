@@ -1263,6 +1263,17 @@
         "CV-ORD-81",
         "CV-ORD-82"
       ]
+    },
+    {
+      "id": "everyday-modal-words",
+      "heading": "Everyday modal words",
+      "migration_status": "complete",
+      "decision_status": "closed",
+      "candidate_ids": [
+        "CV-ORD-07",
+        "CV-ORD-83",
+        "CV-ORD-84"
+      ]
     }
   ],
   "candidates": [
@@ -6312,17 +6323,22 @@
     {
       "id": "CV-ORD-07",
       "concept": "allow, permit, and forbid",
-      "status": "compositional",
-      "placement": "base `lesawhi`, `po`, and `na ma`",
-      "summary": "Permission over what affects oneself is `lesawhi` (consent), and refusing it is `ma lesawhi`. A bare may is `po`, and a rule against something is `na ma`. Granted institutional power is module `kanuwha`. Phi frames permission as consent and does not coin a verb for one person licensing another's conduct.",
-      "expressions": [
-        "mia ha palo lesawhi",
-        "mia ha palo ma lesawhi",
-        "thia po whepu",
-        "thia na ma whepu"
-      ],
+      "status": "implemented",
+      "placement": "base `saluhe` and `hinoma`, beside `lesawhi`, `po`, and `na ma`",
+      "summary": "The first ordinary-words set found these sayable: permission over what affects oneself is `lesawhi` (consent), a bare may is `po`, and a rule against something is `na ma`; it recorded that Phi does not coin a verb for one person licensing another's conduct. Section 4.5 of the November 2026 assessment pointed out that `po` and `na ma` cannot say who gave leave or set a limit. By the maintainer's ruling of 2026-12-09, made with the earlier sentence before him, that sentence is superseded: transitive verb `saluhe` is to permit and `hinoma` is to forbid. Each puts the one who does it in the subject's place and claims nothing about that person's standing. `lesawhi` remains a person's own consent, which no permission from elsewhere supplies, and `kanuwha` remains the institutional grant.",
+      "implementation": {
+        "words": [
+          "saluhe",
+          "hinoma"
+        ],
+        "files": [
+          "vocabulary/content/permit.json",
+          "vocabulary/content/forbid.json"
+        ]
+      },
       "batches": [
-        "ordinary-words-first-set"
+        "ordinary-words-first-set",
+        "everyday-modal-words"
       ]
     },
     {
@@ -7511,6 +7527,42 @@
       ],
       "batches": [
         "ordinary-words-seventh-set"
+      ]
+    },
+    {
+      "id": "CV-ORD-83",
+      "concept": "be able",
+      "status": "implemented",
+      "placement": "base ability vocabulary, beside the particle `po`",
+      "summary": "`po` covers ability, leave, and bare possibility together, and the only word for ability was Work `pokera` (competent), which measures a performance against a criterion. By the maintainer's ruling of 2026-12-09 adjective `tiale` is able: the ability is the person's own and present. It takes its action under `lila` before `nai`, the frame canon extended on the same day from `ralu` to the three modal adjectives.",
+      "implementation": {
+        "words": [
+          "tiale"
+        ],
+        "files": [
+          "vocabulary/content/able.json"
+        ]
+      },
+      "batches": [
+        "everyday-modal-words"
+      ]
+    },
+    {
+      "id": "CV-ORD-84",
+      "concept": "be obliged",
+      "status": "implemented",
+      "placement": "base obligation vocabulary, beside the particle `na`",
+      "summary": "`na` runs obligation together with need and logical necessity, and the only word for obligation was `naseru`, a Commons and Work noun for one set out with its source. By the maintainer's ruling of 2026-12-09 adjective `naseme` is obliged, the counterpart of `ralu` (free) in the same `lila` frame; a `lue` phrase gives what binds. `naseru` keeps its module place, and the `naseru phelu` construction of `CV-ETH-05` stands.",
+      "implementation": {
+        "words": [
+          "naseme"
+        ],
+        "files": [
+          "vocabulary/content/obliged.json"
+        ]
+      },
+      "batches": [
+        "everyday-modal-words"
       ]
     }
   ],
