@@ -21,10 +21,6 @@
       "translation": "This specification describes the capacity."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "An open specification can make shared infrastructure easier to inspect and repair. Its authors and consequences remain open to challenge.",
-    "peace-linguistics-practices": "A requirement can be quoted without turning its technical wording into unquestionable command."
-  },
   "semantic_domains": {
     "cognition": "a reference against which properties and performance may be assessed",
     "communication": "a shareable statement of requirements that may still be disputed or revised",

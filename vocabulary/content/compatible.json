@@ -24,8 +24,7 @@
     }
   ],
   "pillars": {
-    "solarpunk-values": "A community can keep an old tool in service when a new part meets its interface instead of forcing the whole system into the discard pile.",
-    "peace-linguistics-practices": "A claim about technical fit does not quietly decide whether the result is accessible, consensual, or useful to the person involved."
+    "solarpunk-values": "A community can keep an old tool in service when a new part meets its interface instead of forcing the whole system into the discard pile."
   },
   "semantic_domains": {
     "activity": "components working together for a selected purpose",

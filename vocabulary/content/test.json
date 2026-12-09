@@ -23,7 +23,6 @@
     }
   ],
   "pillars": {
-    "solarpunk-values": "Repairable tools and shared infrastructure require tests whose conditions and limits remain visible to maintainers and users.",
     "peace-linguistics-practices": "One test gives bounded evidence. Approval and safety require more."
   },
   "semantic_domains": {

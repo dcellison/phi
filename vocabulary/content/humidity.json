@@ -22,9 +22,6 @@
       "translation": "The humidity is increasing."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Humidity links weather and habitat to the design of buildings and cultivation. Energy use and comfort become separate consequences in that account."
-  },
   "semantic_domains": {
     "nature": "water vapour considered as a condition of weather, climate, or habitat",
     "physical": "an atmospheric parameter whose exact measure depends on a stated method and reference"

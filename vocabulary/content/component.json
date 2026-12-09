@@ -21,10 +21,6 @@
       "translation": "This component is in this system."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Naming components makes repair, replacement, resource tracing, and shared technical explanation more precise.",
-    "art-nouveau-aesthetics": "Like a line or leaf within a larger pattern, a component gains its role through relation to the whole."
-  },
   "semantic_domains": {
     "creation": "a functionally identified part of a designed or analyzed whole",
     "physical": "a part that may be material, though the term also permits informational and procedural components"

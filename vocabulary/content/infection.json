@@ -21,9 +21,6 @@
       "translation": "This infection may not be contagious."
     }
   ],
-  "pillars": {
-    "peace-linguistics-practices": "A biological process stays bounded to agent and host, which resists extending contamination or purity language to people and communities."
-  },
   "semantic_domains": {
     "nature": "an infectious agent acting in relation to a host",
     "physical": "a biological process in or on a body"

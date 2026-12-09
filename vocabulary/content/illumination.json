@@ -22,9 +22,6 @@
       "translation": "This illumination supports the plant's growth."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Illumination brings daylight and habitat needs into the same account as access and cultivation. Energy use remains another consequence."
-  },
   "semantic_domains": {
     "nature": "light reaching a living being or the habitat, water, and soil around it",
     "physical": "a received-light condition selected for comparison or monitoring",

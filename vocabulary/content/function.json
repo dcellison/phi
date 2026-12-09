@@ -23,10 +23,6 @@
       "translation": "This component functions."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Clear function language supports repairable, understandable infrastructure instead of treating technology as an opaque authority.",
-    "pre-industrial-wisdom": "Practical knowledge often distinguishes what a part is meant to do from whether it currently does it well, safely, or durably."
-  },
   "semantic_domains": {
     "activity": "performance of a characteristic or required system operation",
     "creation": "the role for which a component or system is arranged"

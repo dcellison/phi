@@ -22,8 +22,7 @@
     }
   ],
   "pillars": {
-    "solarpunk-values": "Capacity lets a community plan within actual material limits instead of treating infrastructure as an endless promise.",
-    "pre-industrial-wisdom": "People have long understood tools, stores, waterways, and shared works through what they can hold or sustain under real conditions."
+    "solarpunk-values": "Capacity lets a community plan within actual material limits instead of treating infrastructure as an endless promise."
   },
   "semantic_domains": {
     "cognition": "a specified limit whose interpretation depends on object, conditions, and time",

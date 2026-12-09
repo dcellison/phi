@@ -22,10 +22,6 @@
       "translation": "I accept this conclusion."
     }
   ],
-  "pillars": {
-    "secular-buddhist-philosophy": "A conclusion is a role occupied within a particular chain of reasoning, not an inherently permanent or self-validating truth.",
-    "peace-linguistics-practices": "Naming the conclusion lets participants accept, reject, or revise the result separately from the premises and from one another."
-  },
   "semantic_domains": {
     "cognition": "the proposition reached from stated premises",
     "communication": "the result of an argument that participants may assess separately"

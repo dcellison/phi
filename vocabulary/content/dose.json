@@ -21,9 +21,6 @@
       "translation": "I do not understand the meaning of this dose."
     }
   ],
-  "pillars": {
-    "peace-linguistics-practices": "A dose can be questioned and explained without letting an exact instruction impersonate consent or understanding."
-  },
   "semantic_domains": {
     "cognition": "a specified intervention amount interpreted through an exact source",
     "physical": "an amount intended or delivered to a body",

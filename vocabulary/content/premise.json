@@ -22,10 +22,6 @@
       "translation": "The premises support this conclusion."
     }
   ],
-  "pillars": {
-    "secular-buddhist-philosophy": "Naming a premise encourages attention to what has been provisionally taken up rather than treating the whole argument as an indivisible certainty.",
-    "peace-linguistics-practices": "Speakers can challenge a starting claim while preserving the rest of an exchange and without implying hostility toward its author."
-  },
   "semantic_domains": {
     "cognition": "a proposition serving as a starting point in inference",
     "communication": "a claim participants can grant, question, or revise explicitly"

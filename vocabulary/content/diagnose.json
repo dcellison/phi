@@ -22,9 +22,6 @@
       "translation": "They diagnose that I have this disease."
     }
   ],
-  "pillars": {
-    "peace-linguistics-practices": "A sourced and revisable diagnosis cannot replace the person or speak beyond the evidence used to reach it."
-  },
   "semantic_domains": {
     "cognition": "forming a clinical conclusion from evidence and criteria",
     "communication": "stating a potentially revisable health conclusion"

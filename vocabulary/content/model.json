@@ -21,10 +21,6 @@
       "translation": "This model describes the ecosystem."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "A model can guide ecological choices, but its omissions and authority remain open to question.",
-    "secular-buddhist-philosophy": "The word makes representation distinct from reality and treats every model as conditioned by purpose, scale, and available evidence."
-  },
   "semantic_domains": {
     "cognition": "a structured representation used for explanation, comparison, exploration, or prediction",
     "creation": "a deliberately constructed representation with selected features and relations"

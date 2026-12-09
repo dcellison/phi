@@ -21,10 +21,6 @@
       "translation": "This population grows in the habitat."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Population language helps track how decisions affect living groups across place and time. Ecological value cannot be reduced to that one count.",
-    "peace-linguistics-practices": "The term keeps biological description separate from a political population, a claim of representation, or a judgment of worth."
-  },
   "semantic_domains": {
     "nature": "organisms of a stated biological category within a selected scope",
     "spatial": "a living group bounded by an area",

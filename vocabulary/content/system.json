@@ -21,10 +21,6 @@
       "translation": "This system connects the components."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Systems vocabulary helps communities trace material, energy, and information relations while keeping boundaries, purposes, and consequences open to examination.",
-    "art-nouveau-aesthetics": "The concept treats a whole through the living relations among its parts rather than as an inert sum of isolated pieces."
-  },
   "semantic_domains": {
     "activity": "an organized whole whose components participate in processes",
     "cognition": "a bounded unit selected for analysis and explanation",

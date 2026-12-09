@@ -22,9 +22,6 @@
       "translation": "I have a fever."
     }
   ],
-  "pillars": {
-    "peace-linguistics-practices": "A person can report fever without letting one reading become an automatic diagnosis or command."
-  },
   "semantic_domains": {
     "physical": "an elevated bodily temperature state",
     "temporal": "a temperature state observed over a stated period"

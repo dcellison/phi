@@ -22,9 +22,6 @@
       "translation": "This device requires electrical energy."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "The word lets speakers discuss electrical generation, transfer, use, and interruption without hiding those relations inside the broader idea of energy."
-  },
   "semantic_domains": {
     "nature": "physical phenomena associated with electric charge in natural and built settings",
     "physical": "electrical effects produced by the presence or movement of charge"
