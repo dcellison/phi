@@ -13,6 +13,7 @@
 | `halemu` | remember | /hä.ˈle̞.mu/ | verb |
 | `halu` | aww | /ˈhä.lu/ | interjection |
 | `haluma` | language | /hä.ˈlu.mä/ | noun |
+| `hamure` | break | /hä.ˈmu.re̞/ | verb |
 | `hanelo` | avoid | /hä.ˈn̪e̞.lo̞/ | verb |
 | `hao` | pardon | /ˈhä.o̞/ | interjection |
 | `haolu` | speak | /hä.ˈo̞.lu/ | verb |
@@ -20,6 +21,7 @@
 | `haowhu` | air | /hä.ˈo̞.ʍu/ | noun |
 | `harisu` | desert | /hä.ˈri.su/ | noun |
 | `haromi` | meet | /hä.ˈro̞.mi/ | verb |
+| `harue` | damage | /hä.ˈru.e̞/ | verb |
 | `harusi` | emergence | /hä.ˈru.si/ | noun |
 | `hasenu` | recess | /hä.ˈse̞.n̪u/ | noun |
 | `hasi` | wait | /ˈhä.si/ | verb |
@@ -763,10 +765,6 @@
 | `pothu` | stink | /ˈpo̞.θu/ | verb |
 | `powhea` | egg | /po̞.ˈʍe̞.ä/ | noun |
 | `powheshi` | voltage | /po̞.ˈʍe̞.ʃi/ | noun |
-| `pukate` | break | /pu.ˈkä.t̪e̞/ | verb |
-| `pukea` | danger | /pu.ˈke̞.ä/ | noun |
-| `pukeri` | damage | /pu.ˈke̞.ri/ | verb |
-| `puko` | bitter | /ˈpu.ko̞/ | adjective |
 | `pula` | wish | /ˈpu.lä/ | verb |
 | `pumari` | suck | /pu.ˈmä.ri/ | verb |
 | `pumeli` | knead | /pu.ˈme̞.li/ | verb |
@@ -1037,6 +1035,7 @@
 | `talome` | restore | /t̪ä.ˈlo̞.me̞/ | verb |
 | `talua` | shoulder | /t̪ä.ˈlu.ä/ | noun |
 | `tamoha` | thigh | /t̪ä.ˈmo̞.hä/ | noun |
+| `tanure` | danger | /t̪ä.ˈn̪u.re̞/ | noun |
 | `tapu` | close | /ˈt̪ä.pu/ | verb |
 | `tapulo` | jar | /t̪ä.ˈpu.lo̞/ | noun |
 | `tapuri` | lid | /t̪ä.ˈpu.ri/ | noun |
@@ -1236,6 +1235,7 @@
 | `ture` | again | /ˈt̪u.re̞/ | adjective |
 | `turelo` | feedback | /t̪u.ˈre̞.lo̞/ | noun |
 | `turema` | return | /t̪u.ˈre̞.mä/ | verb |
+| `tusoe` | bitter | /t̪u.ˈso̞.e̞/ | adjective |
 | `whaene` | conscious | /ʍä.ˈe̞.n̪e̞/ | adjective |
 | `whaero` | sky | /ʍä.ˈe̞.ro̞/ | noun |
 | `whaeshi` | wild | /ʍä.ˈe̞.ʃi/ | adjective |

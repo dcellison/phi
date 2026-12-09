@@ -133,7 +133,6 @@
 | `pokera` | competent |
 | `poru` | productive |
 | `poruli` | efficient |
-| `puko` | bitter |
 | `raelu` | tall |
 | `ralemi` | independent |
 | `ralu` | free |
@@ -216,6 +215,7 @@
 | `tulawhe` | reversible |
 | `tumoa` | heavy |
 | `ture` | again |
+| `tusoe` | bitter |
 | `whaene` | conscious |
 | `whaeshi` | wild |
 | `whalo` | large |
@@ -702,7 +702,6 @@
 | `porua` | purpose |
 | `powhea` | egg |
 | `powheshi` | voltage |
-| `pukea` | danger |
 | `punoa` | society |
 | `punoki` | institution |
 | `raeli` | height |
@@ -798,6 +797,7 @@
 | `takori` | load |
 | `talua` | shoulder |
 | `tamoha` | thigh |
+| `tanure` | danger |
 | `tapulo` | jar |
 | `tapuri` | lid |
 | `tariki` | fox |
@@ -1044,9 +1044,11 @@
 | Word | Gloss | Takes |
 |---|---|---|
 | `halemu` | remember | a subject and an object |
+| `hamure` | break | a subject |
 | `hanelo` | avoid | a subject and an object |
 | `haolu` | speak | a subject and an object |
 | `haromi` | meet | a subject and an object |
+| `harue` | damage | a subject |
 | `hasi` | wait | a subject |
 | `hea` | hear | a subject and an object |
 | `hekawhi` | find | a subject and an object |
@@ -1226,8 +1228,6 @@
 | `pina` | sew | a subject and an object |
 | `pisha` | split | either way |
 | `pothu` | stink | a subject |
-| `pukate` | break | a subject |
-| `pukeri` | damage | a subject |
 | `pula` | wish | a subject and an object |
 | `pumari` | suck | a subject and an object |
 | `pumeli` | knead | a subject and an object |

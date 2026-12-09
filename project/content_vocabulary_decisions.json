@@ -2319,7 +2319,7 @@
       "status": "declined",
       "placement": "retired vocabulary",
       "summary": "A general impact root gathers contact, displacement, damage, and bodily injury under an unmarked verb whose ordinary reach includes interpersonal blows.",
-      "decision": "Retire patore. Forceful contact uses kema palo, while pesa, pukeri, or kawhoru states movement or consequence when the event establishes it.",
+      "decision": "Retire patore. Forceful contact uses kema palo, while pesa, harue, or kawhoru states movement or consequence when the event establishes it.",
       "batches": [
         "contact-force-and-placement",
         "ritual-play-and-expressive-response"
@@ -2334,7 +2334,7 @@
       "expressions": [
         "kema palo",
         "pesa",
-        "pukeri",
+        "harue",
         "kawhoru"
       ],
       "batches": [
@@ -3359,11 +3359,11 @@
       "concept": "chimes, alarms, and other audible alert devices",
       "status": "compositional",
       "placement": "base words with Systems vocabulary or exact source records where needed",
-      "summary": "`teli` names the resonant bell or chime, while `kirowhi` names a detected signal and `pukea` can state danger. A technical alarm account can add the source and sound, then say who should notice it and how they interpret it.",
+      "summary": "`teli` names the resonant bell or chime, while `kirowhi` names a detected signal and `tanure` can state danger. A technical alarm account can add the source and sound, then say who should notice it and how they interpret it.",
       "expressions": [
         "teli",
         "teli kirowhi",
-        "pukea kirowhi"
+        "tanure kirowhi"
       ],
       "batches": [
         "tools-travel-and-practical-objects"
@@ -3618,9 +3618,9 @@
       "concept": "ordinary danger, hazard, exposure, possible harm, and practical safety",
       "status": "compositional",
       "placement": "base safety vocabulary with Medical and Systems relations where needed",
-      "summary": "`pukea` names possible harm in the conditions being discussed, `pemaru` its potential source or condition, `perawhi` relevant contact, `peloma` a harmful effect or tendency, and `shurano` a practical safety judgement. Evidence, affected people, and conditions can be added without treating one risk word as the whole account.",
+      "summary": "`tanure` names possible harm in the conditions being discussed, `pemaru` its potential source or condition, `perawhi` relevant contact, `peloma` a harmful effect or tendency, and `shurano` a practical safety judgement. Evidence, affected people, and conditions can be added without treating one risk word as the whole account.",
       "expressions": [
-        "pukea",
+        "tanure",
         "pemaru",
         "perawhi",
         "peloma",
@@ -4470,7 +4470,7 @@
         "kati",
         "thape",
         "lorika selu",
-        "tholau pukate",
+        "tholau hamure",
         "kiparu murase",
         "whetha tawhemi",
         "theama"
@@ -4601,7 +4601,7 @@
       "placement": "base danger, time, necessity, care, communication, and Medical triage relations",
       "summary": "Urgency joins possible harm to the time available for action; severity alone cannot supply it. A direct account can say what is happening, who needs care, and what must happen next. Triage enters only when constrained capacity requires an order, while an exact emergency category or service name stays with its institution.",
       "expressions": [
-        "pukea",
+        "tanure",
         "mosha",
         "na",
         "phelona",
@@ -4893,7 +4893,7 @@
       "placement": "base danger, route, notice, assistance, refusal, and time relations with Accessibility wayfinding",
       "summary": "An emergency account begins with the present danger, the available route, the notice given, and the help offered. `runaki` keeps orientation with the person; consent or refusal still applies to contact and assistance. Exact service names and evacuation plans remain with their sources.",
       "expressions": [
-        "pukea",
+        "tanure",
         "shorupo",
         "shoeka",
         "runaki",
@@ -5144,9 +5144,9 @@
       "expressions": [
         "thueli",
         "ma",
-        "pukea",
+        "tanure",
         "pemaru",
-        "pukeri",
+        "harue",
         "kawhoru",
         "shiroka",
         "somaki",
@@ -5870,7 +5870,7 @@
         "whelao ma",
         "peloma",
         "phelira",
-        "pukea",
+        "tanure",
         "towhe",
         "mo"
       ],

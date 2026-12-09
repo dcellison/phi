@@ -176,7 +176,7 @@ COND 2SG INS love POT NEG labor COORD RESTR WITHOUT like labor. 2SG ABL labor de
 (If you cannot work with love and labour only without liking it, depart from the work. Sit at the threshold of a sacred place and receive gifts from people who work with joy. This course is better than labour without liking it.)
 gibran: "And if you cannot work with love but only with distaste, it is better that you should leave your work and sit at the gate of the temple and take alms of those who work with joy."
 
-lu thia whuo theama napa napako. thia [whu miona li thiku lumera] puko napa napako.
+lu thia whuo theama napa napako. thia [whu miona li thiku lumera] tusoe napa napako.
 COND 2SG WITHOUT care bread bake. 2SG [REL person RESTR small nourish] bitter bread bake.
 (If you bake bread without care, you bake bitter bread that nourishes a person only a little.)
 gibran: "For if you bake bread with indifference, you bake a bitter bread that feeds but half man’s hunger."
@@ -205,7 +205,7 @@ lu whekai thia kipona phaelo. thia tha thowhia peloma nai nela mashuri panoru [w
 
 roe lothea riola hina nai. lu he [whu thia meropi] miona ha whetha so whenuha. thia roe [whu lue thia korua se natu] lo sima whetha selomi. lu he [whu thia meropi] miona mua ha whomu so menui. thia roe noeli lothea ha whomu lorima. lu he [whu thia meropi] miona ha lureko so nuola. thia roe phaeli lo thinoe thophe. thia roe siora lureko muraki. thia theula [whu thia kire] thena roe thia phiora ta whunei pheno ka kelu. thia tha theula [whu to lumeo nela to se thoreni] miona roa thia whano nela somela tho sano. mia lue thia phea [whu nulae] miona tha [whu kerou theko nela mua kerou miso norea kire hekawhi] miona sheo [whu muila sorila] miona mo thunoa nai tho ro ti hea. mia lue thia tha [whu loriphi kema pilu nela nia whetha phea miona loriphi whelisha kire] miona sheo [whu seu lo mia lo palowhe theko] miona mo thunoa nai tho me ro ti hea. whekai mua thaeso mia ma nulae. mia ru selua nai. howheli seu lo whalo shiro kaelo haolu. shia seu mo ko thiku whelina senao keiro haolu. li [whu howheli haoni melira ka kelu] miona thunoa nai. shia lothea ha melira mo kaelo ka kelu.
 
-riola [whu se po nila] lothea nai. lu thia roe lothea po ma riola nela li whuo kaeli riola. thia lue riola pholeni. thia mua thunepa maewho meilo. thia lue [whu roe siora riola] miona loami howhela. ha keiro sheo whuo kaeli riola mo whelao nai. lu thia whuo theama napa napako. thia [whu miona li thiku lumera] puko napa napako. lu thia lo lowhi mirulo peki ma kaeli. thia phaelo lureko milau pekira ka kelu. lu thia phea lo thoepa phiora meliho nela thia meliho ma lothea. thia philo haoni nela shero haoni seu lo miona hewhasu te ka kelu.
+riola [whu se po nila] lothea nai. lu thia roe lothea po ma riola nela li whuo kaeli riola. thia lue riola pholeni. thia mua thunepa maewho meilo. thia lue [whu roe siora riola] miona loami howhela. ha keiro sheo whuo kaeli riola mo whelao nai. lu thia whuo theama napa napako. thia [whu miona li thiku lumera] tusoe napa napako. lu thia lo lowhi mirulo peki ma kaeli. thia phaelo lureko milau pekira ka kelu. lu thia phea lo thoepa phiora meliho nela thia meliho ma lothea. thia philo haoni nela shero haoni seu lo miona hewhasu te ka kelu.
 ```
 
 ## Translation limits

@@ -690,7 +690,7 @@ PL home AS alive thing PST INFER be. PL home COM PL dwell person life harmonious
 (They seemed alive and in harmony with the lives of their inhabitants.)
 morris: "and as if they were, so to say, alive, and sympathetic with the life of the dwellers in them."
 
-neo lo whomu ta whuo pukate thepalu to nai. thepalu tiu mulu kau luphore kerime to whepu.
+neo lo whomu ta whuo hamure thepalu to nai. thepalu tiu mulu kau luphore kerime to whepu.
 FRONT PL home one WITHOUT break garden PST be. garden TOWARD low ALL river shore PST go.
 (One unbroken garden lay in front of them and ran down to the water's edge.)
 morris: "There was a continuous garden in front of them, going down to the water's edge,"
@@ -801,7 +801,7 @@ Q 2SG tide speak. tide now NEAR turn be.
 (Do you mean the tide? It is close to turning now.)
 morris: "Do you mean the tide? If so, it is close on the turn now.\""
 
-mia menoa rulo to kelu. mia roe pukate haoni to haolu.
+mia menoa rulo to kelu. mia roe hamure haoni to haolu.
 1SG face red PST become. 1SG INS break voice PST speak.
 (I blushed. My voice broke as I spoke.)
 morris: "I blushed, and said, stammering,"

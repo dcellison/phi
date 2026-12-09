@@ -7,11 +7,11 @@ This is an original Phi essay. Phi is the source text, and the English lines fol
 ## The essay
 
 ```
-melu sui norawhi shua. shia seu mia tha repha ki pukate tho shane.
+melu sui norawhi shua. shia seu mia tha repha ki hamure tho shane.
 friend DUR dusk come. 3SG DAT 1SG DECL.COMP bridge PFV break DECL.COMP.CLOSE tell.
 (A friend comes at dusk. They tell me that the bridge has broken.)
 
-mia melu hi hea. whekai mia repha ma nila. repha ki ti pukate.
+mia melu hi hea. whekai mia repha ma nila. repha ki ti hamure.
 1SG friend DIR hear. CONTR 1SG bridge NEG see. bridge PFV REP break.
 (I hear the friend myself. However, I do not see the bridge. The bridge has broken, according to the report.)
 
@@ -51,7 +51,7 @@ whekai hirawho whalo nai nela shero nuelo nai. mia sui shero po kanelu.
 CONTR distance large be COORD night dark be. 1SG DUR night POT err.
 (However, the distance is great and the night is dark. I may err during the night.)
 
-lopia sui kelua thue repha so whepu. lu repha ki pukate. lopia mua pukea po nai.
+lopia sui kelua thue repha so whepu. lu repha ki hamure. lopia mua tanure po nai.
 child DUR morning THROUGH bridge FUT go. COND bridge PFV break. child LOC danger POT be.
 (A child will go by way of the bridge in the morning. If the bridge has broken, the child may be in danger.)
 
@@ -83,7 +83,7 @@ lu theula shane nilaki remotha loa. miona po peshu nela shia phirae miona ka po 
 COND UNIV tell inspect reason give. person POT lie COORD 3SG different person CAUS POT move.
 (If every report gives a reason to inspect, a person can lie and move another person.)
 
-miona sheloi shemu tha repha ki pukate tho po shane. phirae miona sheloi shemu repha po nilaki.
+miona sheloi shemu tha repha ki hamure tho po shane. phirae miona sheloi shemu repha po nilaki.
 person MANY moment DECL.COMP bridge PFV break DECL.COMP.CLOSE POT tell. different person MANY moment bridge POT inspect.
 (A person can report many times that the bridge has broken. Another person can inspect it many times.)
 
@@ -115,11 +115,11 @@ mia repha hi nila. ha nila nela ha shane phirae thesori nai.
 1SG bridge DIR see. PROX see COORD PROX tell different evidence be.
 (I see the bridge directly. This seeing and this telling are different evidence.)
 
-haluma ha thesori phirae lilea. repha ki ti pukate.
+haluma ha thesori phirae lilea. repha ki ti hamure.
 language PROX evidence different clarify. bridge PFV REP break.
 (The language clarifies this difference in evidence. The bridge has broken, according to the report.)
 
-lu miona sheloi shemu tha repha ki pukate tho shane nela mawha miona repha nila. repha ki ti pukate.
+lu miona sheloi shemu tha repha ki hamure tho shane nela mawha miona repha nila. repha ki ti hamure.
 COND person MANY moment DECL.COMP bridge PFV break DECL.COMP.CLOSE tell COORD NONE person bridge see. bridge PFV REP break.
 (If a person reports many times that the bridge has broken and nobody sees it, the bridge has broken, according to a report.)
 
@@ -153,7 +153,7 @@ mia ha shemu repha nilaki. whekai mia theula nilaki tupeka po ma kolame. mia ha 
 | Question | Phi treatment | Result |
 |---|---|---|
 | Does Phi need a noun dedicated to reports or testimony? | Event-noun `shane` is a telling or report, `thesori` covers its possible role as evidence, and `ti` marks a finite proposition learned through report. | No new root is needed. The noun, evidential role, and grammatical source marker remain three different things. |
-| Can Phi express verification without pretending one claim changes its source? | Shared Systems and Work verb `nilaki` is inspection against a criterion. Direct `hi nila` then gives the speaker's seeing, while the earlier bridge proposition remains `ki ti pukate`. | Inspection supplies new evidence. It does not turn a reported assertion into the same assertion with a different history. |
+| Can Phi express verification without pretending one claim changes its source? | Shared Systems and Work verb `nilaki` is inspection against a criterion. Direct `hi nila` then gives the speaker's seeing, while the earlier bridge proposition remains `ki ti hamure`. | Inspection supplies new evidence. It does not turn a reported assertion into the same assertion with a different history. |
 | Does `tulawhe` still do useful work here? | Yes, but not in the old claim that a walk is reversible. `whu tulawhe ma nai kawhoru` describes an injury that cannot be undone, while `po phelu` keeps that injury possible rather than certain. The essay separately admits that the walk consumes time that does not return. | Reversibility keeps its strict meaning: the earlier condition can be regained. Walking home again does not make the first walk unhappen. |
 | Can a reason remain distinct from duty and choice? | `remotha` lets the report offer a reason, Commons and Work `naseru` denies that it creates an obligation, and `kanu` leaves the inspection as a choice. | The report can matter without issuing a command, and the speaker can act without claiming compulsion. |
 | Can repeated checking keep its human cost visible? | Base `tupeka` is a burden borne by a living being. Shared Accessibility, Household, and Work term `ritako` gathers repeated inspections into a workload that needs a limit. | Five optional roots carry ten memberships across six learning paths; no new root is coined. |

@@ -8,7 +8,7 @@ Put one noun before another and the first modifies the second. This single patte
 | `shiro lirowha` | tree leaf | the tree's leaf |
 | `nitho ruela` | north path | the north path |
 | `shiro whomu` | tree home | a tree house |
-| `pukea ruela` | danger path | a dangerous path |
+| `tanure ruela` | danger path | a dangerous path |
 
 The first two rows read as possession or part; the next reads as direction; then kind; then character. Nothing in the grammar labels which relation is meant. The nouns stand adjacent, and meaning plus context choose among owner, source, direction, kind, and association, the way "tree house" and "tree leaf" resolve differently in English without anyone consulting a rule.
 
@@ -18,7 +18,7 @@ Adjacency offers the relation without certifying it. `sila kerou`, a community s
 
 ### The one-way bridge
 
-This pattern is the nouns' own contribution to description, and it runs beside the quality-noun rule rather than merging with it. An adjective can stand as its quality; a noun before a noun modifies by association. What no word does is change class: `pukea` stays a noun even while `pukea ruela` does an adjective's practical work, a danger path rather than a dangerous one, and the lexicon lists every word exactly once.
+This pattern is the nouns' own contribution to description, and it runs beside the quality-noun rule rather than merging with it. An adjective can stand as its quality; a noun before a noun modifies by association. What no word does is change class: `tanure` stays a noun even while `tanure ruela` does an adjective's practical work, a danger path rather than a dangerous one, and the lexicon lists every word exactly once.
 
 ### Practice: read the relation
 
@@ -27,4 +27,4 @@ This pattern is the nouns' own contribution to description, and it runs beside t
 3. A dangerous path, built from a noun.
 4. The community's story, and say what stays open.
 
-Answers: 1 `melu thepalu.` 2 `shiro whomu`, the kind of home named by its material and place. 3 `pukea ruela`, danger standing in front as the path's character. 4 `sila nophi`; whether the community owns the story, tells it, or lives inside it stays open, and a following sentence can settle whichever relation the moment needs.
+Answers: 1 `melu thepalu.` 2 `shiro whomu`, the kind of home named by its material and place. 3 `tanure ruela`, danger standing in front as the path's character. 4 `sila nophi`; whether the community owns the story, tells it, or lives inside it stays open, and a following sentence can settle whichever relation the moment needs.

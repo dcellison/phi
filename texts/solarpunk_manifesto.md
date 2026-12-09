@@ -35,7 +35,7 @@ solarpunk: "The aesthetics of solarpunk merge the practical with the beautiful, 
 ### Hope amid calamity
 
 ```
-ha moenu mioru whireo wheni po nai. shia li whirona po nai sola shia tiu mo whelao muila lo whu miona meloa keiro po theama thona shia mawha peloma whireo wheni nai. lao mua lo mia muila ru pukeri nela ru kipona si shua lo mia lo keiro phelona. li lo pukea shanewhi henoi ma nai.
+ha moenu mioru whireo wheni po nai. shia li whirona po nai sola shia tiu mo whelao muila lo whu miona meloa keiro po theama thona shia mawha peloma whireo wheni nai. lao mua lo mia muila ru harue nela ru kipona si shua lo mia lo keiro phelona. li lo tanure shanewhi henoi ma nai.
 PROX culture beautiful future imagine POT be. 3SG RESTR hopeful POT be DISJ 3SG TOWARD CMPR good earth PL REL person persevere way POT care ADVRS 3SG NONE harmful future imagine be. BECAUSE LOC PL 1SG earth INTS damage COORD INTS pain IPFV come PL 1SG PL way require. RESTR PL danger notify ENOUGH NEG be.
 (This culture can be a beautiful imagining of the future. It may be merely hopeful, or it may care for the ways people persevere toward a better earth, but it is not an imagining of a harmful future. Because great damage and pain are coming to our earth, we need ways. Warnings about dangers alone are not enough.)
 solarpunk: "Solarpunk can be utopian, just optimistic, or concerned with the struggles en route to a better world ,  but never dystopian. As our world roils with calamity, we need solutions, not only warnings."
@@ -273,7 +273,7 @@ solarpunk: "1800s age-of-sail/frontier living (but with more bicycles)"
 ```
 
 ```
-mua nosa lo sila panoru terura lo newhu porua phisoe howhela. pheo muila to ru pukeri soli keiro shua. soli keiro mua kuewha nosa nai.
+mua nosa lo sila panoru terura lo newhu porua phisoe howhela. pheo muila to ru harue soli keiro shua. soli keiro mua kuewha nosa nai.
 LOC now PL community support system PL new purpose creative receive. POST earth PST INTS damage SOME way come. SOME way LOC strange now be.
 (Now, systems that support communities receive new purposes in creative ways. Some ways emerge after the earth was badly damaged. Some of these ways exist in a strange present.)
 solarpunk: "Creative reuse of existing infrastructure (sometimes post-apocalyptic, sometimes present-weird)"
@@ -341,7 +341,7 @@ solarpunk: "Solarpunk envisions a built environment creatively adapted for solar
 ### 21. From overlords to gardeners
 
 ```
-lila lo mia muila te ka sheramu pukeri lo mia lue peloma ruela theali thimu to whepu. lo mia lo whu roe lo thesori somaki sano phue phoa keiro ki shonela. lo mia roe ha sano lo mia liona mo whelao ka kelu. lo mia phea muila monaki nai. lo mia muila karami te phelu. lo mia lo theluo nai. lo mia lo whu thepalu temoe miona nai.
+lila lo mia muila te ka sheramu harue lo mia lue peloma ruela theali thimu to whepu. lo mia lo whu roe lo thesori somaki sano phue phoa keiro ki shonela. lo mia roe ha sano lo mia liona mo whelao ka kelu. lo mia phea muila monaki nai. lo mia muila karami te phelu. lo mia lo theluo nai. lo mia lo whu thepalu temoe miona nai.
 PURP PL 1SG earth CESS CAUS slow damage PL 1SG ABL harmful path fitting time PST go. PL 1SG PL REL INS PL evidence test know wise do way PFV learn. PL 1SG INS PROX know PL 1SG live CMPR good CAUS become. PL 1SG AS earth component be. PL 1SG earth authority CESS hold. PL 1SG PL steward be. PL 1SG PL REL garden tend person be.
 (We left a harmful path at a suitable time to stop causing slow damage to the earth. We have learned ways to act wisely using knowledge from testing evidence. With this knowledge, we make the way we live better. We are part of the earth. We stop holding authority over the earth. We are stewards. We are people who tend gardens.)
 solarpunk: "In Solarpunk we’ve pulled back just in time to stop the slow destruction of our planet. We’ve learned to use science wisely, for the betterment of our life conditions as part of our planet. We’re no longer overlords. We’re caretakers. We’re gardeners."
@@ -399,7 +399,7 @@ ha sileta kenua whireo moenu lo whireo wheni nophi nela shela nela whetha senalu
 
 ha moenu senalu towhe kelitho nela mioru shemoli. shia towhe noporu nela liro pheno thuroa shemoli. shia kerui whelisha mioru nela phea muila patoku muralo mioru shemoli.
 
-ha moenu mioru whireo wheni po nai. shia li whirona po nai sola shia tiu mo whelao muila lo whu miona meloa keiro po theama thona shia mawha peloma whireo wheni nai. lao mua lo mia muila ru pukeri nela ru kipona si shua lo mia lo keiro phelona. li lo pukea shanewhi henoi ma nai.
+ha moenu mioru whireo wheni po nai. shia li whirona po nai sola shia tiu mo whelao muila lo whu miona meloa keiro po theama thona shia mawha peloma whireo wheni nai. lao mua lo mia muila ru harue nela ru kipona si shua lo mia lo keiro phelona. li lo tanure shanewhi henoi ma nai.
 
 ha lo keiro ha lo porua phelu. lo mia whuo lo whu lue tholua lioru se phelure kenua whenae. lu lo panuri henoi ma nai. lo mia lo shia thua phanuli. lu lo panuri lorua nai. lo mia lo shia phowhe. lu lo panuri henoi nai. lo mia tha lo shia henoi ma nai tho sherewha ma panoru. lu lo panuri lorua ma nai. lo mia tha lo shia lorua nai tho sherewha ma panoru. lo mia seu riso nela seu whu lo mia phowhe muila mo phenale phoa.
 
@@ -443,7 +443,7 @@ ha moenu whu se nila senalu lo newhu thena po pharune. shia si molei. mua nosa s
 
 ha senalu phora thimu nela norui lokue liona nai thona shia mo sheloi kolame keli phelu. ha lo keli ri rolu phelu.
 
-mua nosa lo sila panoru terura lo newhu porua phisoe howhela. pheo muila to ru pukeri soli keiro shua. soli keiro mua kuewha nosa nai.
+mua nosa lo sila panoru terura lo newhu porua phisoe howhela. pheo muila to ru harue soli keiro shua. soli keiro mua kuewha nosa nai.
 
 theali lo keli nela lo norae.
 
@@ -459,7 +459,7 @@ lila lo miona mua lo silawho thalo mua ha whireo lo silawho se noporu nela lorim
 
 ha moenu lo whu lo miona lorima lokue wheni. lila lo lokue sileta kenua ruwheli lo miona roe lo phirae keli nela norae lo shia phisoe hinolu. lo miona seu lo phirae porua lo shia me hinolu. porua tha lo sila miso thenoki nela lo shia mua whoeli henora liona tho nai.
 
-lila lo mia muila te ka sheramu pukeri lo mia lue peloma ruela theali thimu to whepu. lo mia lo whu roe lo thesori somaki sano phue phoa keiro ki shonela. lo mia roe ha sano lo mia liona mo whelao ka kelu. lo mia phea muila monaki nai. lo mia muila karami te phelu. lo mia lo theluo nai. lo mia lo whu thepalu temoe miona nai.
+lila lo mia muila te ka sheramu harue lo mia lue peloma ruela theali thimu to whepu. lo mia lo whu roe lo thesori somaki sano phue phoa keiro ki shonela. lo mia roe ha sano lo mia liona mo whelao ka kelu. lo mia phea muila monaki nai. lo mia muila karami te phelu. lo mia lo theluo nai. lo mia lo whu thepalu temoe miona nai.
 
 ha moenu ha lo sherewha phelu.
 

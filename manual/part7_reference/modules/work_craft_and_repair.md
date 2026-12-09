@@ -13,7 +13,7 @@ The module does not replace what Phi already says about making and mending. It a
 | Area | Core Phi resources |
 |---|---|
 | Work and making | `riola` purposeful labor, `theko` craft, `pilewha` make, `kealo` create, `lorima` build, `phoa` do, `porua` purpose |
-| Repair and continuity | `shiroka` repair, `whori` mend, `talome` restore, `thiranu` maintain, `thenoki` sustain, `whoane` whole, `pukate` break, `helui` change |
+| Repair and continuity | `shiroka` repair, `whori` mend, `talome` restore, `thiranu` maintain, `thenoki` sustain, `whoane` whole, `hamure` break, `helui` change |
 | Tools and materials | `tenoa` tool, `keli` device, `toka` hammer, `katiru` knife, `tisu` needle, `rolu` wheel, `wholea` wood, `kerou` stone, `mueri` clay, `keluo` metal |
 | Learning and knowledge | `norae` method, `thole` practice, `thumela` teach, `shonela` learn, `thunai` student, `solae` explain, `somela` observe, `shelomu` understand, `sano` know |
 | Choice and responsibility | `lesawhi` consent, `kanu` choose, `nawho` agree, `rilano` refuse, `kelomi` accept, `thekao` acknowledge, `seruni` commit, `thonai` willingly responsible, `ralu` free |

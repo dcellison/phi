@@ -46,7 +46,7 @@ Pick the phrase each situation supports, and say why.
 
 21. `mia lo melu nila.`
 22. `ta shao mioru thepalu`
-23. `pukea ruela`
+23. `tanure ruela`
 24. `mia ri themo whiru phelu.`
 
 ---

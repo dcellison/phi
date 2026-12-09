@@ -344,7 +344,7 @@ boat person THAN weave person CMPR good custom PST hold. CONTR PROX different sm
 (The boat worker had better manners than the weaver, though only a little better. Soon the weaver spoke to me rather roughly.)
 morris: "Presently the weaver, who was scarcely so well mannered a man as the ferryman, said to me rather awkwardly:"
 
-kona phemi. lo mia phe lo mia thia hina shemui pho ma sano. re thia nomei thilou soli keno pukate nai.
+kona phemi. lo mia phe lo mia thia hina shemui pho ma sano. re thia nomei thilou soli keno hamure nai.
 VOC guest. PL 1SG INT.COMP PL 1SG 2SG what utter INT.COMP.CLOSE NEG know. Q 2SG name inquire SOME custom break be.
 ("Guest, we do not know what to call you. Would it break some custom if we asked your name?")
 morris: "\"Guest, we don't know what to call you: is there any indiscretion in asking you your name?\""
@@ -521,7 +521,7 @@ morris: "At that point I suddenly remembered Dick's date, and stopped short rath
 ## ria torua — How many years
 
 ```
-therua selomi miona mia remo tiwha to ma morae. shia roa shia miso keno pukate pai selua to ke nai. shia to reshi haolu.
+therua selomi miona mia remo tiwha to ma morae. shia roa shia miso keno hamure pai selua to ke nai. shia to reshi haolu.
 eager weave person 1SG think tie PST NEG sense. 3SG AROUND 3SG REFL custom break NEAR aware PST INFER be. 3SG PST fast speak.
 (The eager Weaver did not notice my tangled thoughts. They seemed almost aware that they had broken a custom, and spoke quickly:)
 morris: "The eager weaver didn't notice my confusion, but said hastily, as if he were almost aware of his breach of good manners,"

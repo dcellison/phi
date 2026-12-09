@@ -110,7 +110,7 @@ PHL002	kire	texts/news_from_nowhere/chapter_06.md	1	lo shia monelu kire seu mia 
 PHL002	koma	texts/news_from_nowhere/chapter_02.md	1	pheo mia koma leo phialu me rihe mia tiu lunisa to rato.
 PHL002	koma	texts/news_from_nowhere/chapter_06.md	1	shia menoa pheo teku shemu rulo to kelu nela shia koma phei mia to rato.
 PHL002	koma	texts/velveteen_rabbit.md	1	shia koma thue phae to whepu.
-PHL002	korua	texts/velveteen_rabbit.md	1	lo shia lo keli korua pheo soli thimu to pukate.
+PHL002	korua	texts/velveteen_rabbit.md	1	lo shia lo keli korua pheo soli thimu to hamure.
 PHL002	kulo	texts/news_from_nowhere/chapter_05.md	1	mia tha mia ne kulo seu ra phelui luseri ma lilea tho to kanu.
 PHL002	lomea	vocabulary/content/sibling.json	1	mia lomea nua mia whilie.
 PHL002	manuwhe	texts/news_from_nowhere/chapter_06.md	1	shai theula thena to ki nai mia manuwhe muo mia whethalu lirupa to whepu.
@@ -204,7 +204,7 @@ PHL004	mua	texts/news_from_nowhere/chapter_04.md	1	lao mua phirae thimu thia mo 
 PHL004	mua	texts/news_from_nowhere/chapter_04.md	1	mua ha philo whuero shemu lo mia lo ponu so po nilaki.
 PHL004	mua	texts/news_from_nowhere/chapter_04.md	1	shia tha mua mawha phirae thimu shia ra menoa so nila tho po remo.
 PHL004	mua	texts/news_from_nowhere/chapter_05.md	1	lila lo shia mua shelira whilie mua keloi lo shia sui sheloi phaeno nuawhe ro shua.
-PHL004	mua	texts/news_from_nowhere/chapter_05.md	1	mia tha mua lo mia punoa thorui lo miona shia theula pukate to thueli tho nohero.
+PHL004	mua	texts/news_from_nowhere/chapter_05.md	1	mia tha mua lo mia punoa thorui lo miona shia theula hamure to thueli tho nohero.
 PHL004	mua	texts/news_from_nowhere/chapter_05.md	1	mua keloi lumae lo shia tiu shia so na turema.
 PHL004	mua	texts/news_from_nowhere/chapter_05.md	1	mua luera shia phina phelamo to phoa.
 PHL004	mua	texts/news_from_nowhere/chapter_05.md	1	mua mia kuri thue shelira laeno phae lokue mia to nila.
@@ -214,7 +214,7 @@ PHL004	mua	texts/news_from_nowhere/chapter_05.md	1	mua ra lo lokue shia leo lo w
 PHL004	mua	texts/news_from_nowhere/chapter_05.md	1	mua ra shemu lo mia tiu raelu muila lumae to kamo.
 PHL004	mua	texts/news_from_nowhere/chapter_05.md	1	mua ta reo lo mia ra phelui phea lo shalu sholei ro shemui.
 PHL004	mua	texts/news_from_nowhere/chapter_05.md	1	mua thorui reo lo mia ra phelui phea lo lopia sholei po shemui.
-PHL004	mua	texts/north_wind_and_sun.md	1	mua thorui shia kerui loa moli to nai nela pheo nitho howheli puko pelui to te nai whu laniru miona mua nirelo sulae whethalu to phae nela shia nia miso lo talua whethalu to ka ralu manolu.
+PHL004	mua	texts/north_wind_and_sun.md	1	mua thorui shia kerui loa moli to nai nela pheo nitho howheli tusoe pelui to te nai whu laniru miona mua nirelo sulae whethalu to phae nela shia nia miso lo talua whethalu to ka ralu manolu.
 PHL004	mua	texts/solarpunk_manifesto.md	1	mua lo mia whireo lo mia lo serao thena seu lo newhu porua na loa.
 PHL004	mua	texts/solarpunk_manifesto.md	1	mua nosa shia ha lo keiro nuawhe pharune.
 PHL004	mua	texts/velveteen_rabbit.md	1	lila ne lopia whano mua ta philo ne lopia ralu to se ka kelu.

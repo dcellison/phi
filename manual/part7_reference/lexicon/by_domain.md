@@ -12,6 +12,7 @@
 
 | Word | Gloss | In this domain |
 |---|---|---|
+| `hamure` | break | an event in which a whole loses the structure or continuity that held it together |
 | `hanelo` | avoid | keeping clear of a thing, a place, or an outcome on purpose |
 | `haromi` | meet | encountering another participant in concurrent presence or exchange |
 | `hasenu` | recess | a pause held inside a larger proceeding |
@@ -180,7 +181,6 @@
 | `poru` | productive | work or a process that reaches useful or intended results |
 | `porua` | purpose | the end or use towards which an action or arrangement is directed |
 | `poruli` | efficient | a relation between resources used and useful performance |
-| `pukate` | break | an event in which a whole loses the structure or continuity that held it together |
 | `pumari` | suck | drawing inward with the mouth around a person, object, or substance |
 | `pumeli` | knead | repeatedly pressing, folding, and turning a soft mass |
 | `pumi` | use | putting a tool, a material, or any means to work |
@@ -397,7 +397,6 @@
 | `pholuo` | luminous | steady or diffused light perceived as filling a source or surface |
 | `phui` | flute | a breath-driven instrument used for melody, sustained tone, and ornament |
 | `piloe` | spot | a small contrasting mark within a visible pattern |
-| `puko` | bitter | bitterness encountered and sometimes sought in food, drink, or medicine |
 | `rotiku` | dance | rhythm and bodily form experienced or shaped as a dance |
 | `rulo` | red | ordinary reds, whether bright or dark |
 | `senalu` | style | a recognisable manner shared across works, practices, or periods |
@@ -421,6 +420,7 @@
 | `thurai` | vibrant | strongly perceptible intensity in colour, sound, movement, or a scene |
 | `tinoa` | dye | a substance used to establish colour within a material |
 | `tukoni` | sour | an acidic taste encountered in food and drink |
+| `tusoe` | bitter | bitterness encountered and sometimes sought in food, drink, or medicine |
 | `whekelu` | magic | magic as a frame within story, performance, or imaginative art |
 | `whelisha` | color | the visual category used to name and compare colors |
 | `wheloa` | loom | a device through which woven pattern and texture take form |
@@ -985,7 +985,6 @@
 | `phuro` | renew | continuation of a commitment or shared arrangement |
 | `pilora` | exploit | an unequal social or material relation that separates benefit from burden |
 | `pirumo` | trader | a role connecting participants or places through exchange |
-| `pukea` | danger | possible harm that may require a warning or shared protective response |
 | `punoa` | society | the wider social field formed by relationships, customs, and institutions |
 | `punoki` | institution | an organised social arrangement maintained across changes of participant |
 | `ralemi` | independent | personal agency exercised with or without chosen support |
@@ -1044,6 +1043,7 @@
 | `sowhelu` | disabled | disabled identity and participation in relation to barriers |
 | `sulai` | musician | a musical role that may be practised within a household or gathering |
 | `sulema` | exclude | keeping someone outside a group or shared process |
+| `tanure` | danger | possible harm that may require a warning or shared protective response |
 | `telo` | farmer | a livelihood and food-provision role whose land and labour relations may be shared or contested |
 | `temoe` | tend | practical tending of another person |
 | `temu` | guild | an association formed around shared skilled practice |
@@ -1605,7 +1605,6 @@
 | `pilomu` | sycamore | a tree locally or textually called sycamore |
 | `pisha` | split | seeds, branches, and other living forms opening or dividing |
 | `powhea` | egg | an animal reproductive structure in which an embryo may develop |
-| `pukea` | danger | danger arising in weather, water, terrain, fire, or other living conditions |
 | `ronua` | south | a cardinal direction related to Earth's rotation and the observed sky |
 | `ruka` | complex | a living or ecological system with many interacting relations |
 | `ruloi` | flourish | abundant growth in plants or a living place |
@@ -1640,6 +1639,7 @@
 | `sumeri` | temperature | a thermal condition of living beings and inhabited places or their surrounding air, water, and soil |
 | `sunoe` | regenerate | regrowth or replenishment in a living system |
 | `talome` | restore | ecological work towards a selected reference condition |
+| `tanure` | danger | danger arising in weather, water, terrain, fire, or other living conditions |
 | `tariki` | fox | a familiar wild animal of fields and woods, and of fables |
 | `telame` | amphibian | a vertebrate class that includes frogs, salamanders, and caecilians |
 | `telo` | farmer | work through soil and water, shaped by weather, seed, and living growth |
@@ -1705,8 +1705,10 @@
 
 | Word | Gloss | In this domain |
 |---|---|---|
+| `hamure` | break | complete loss of wholeness in an object or material |
 | `haoni` | voice | sound produced by airflow and the vocal tract |
 | `haowhu` | air | the gaseous matter taken into the body through breathing |
+| `harue` | damage | adverse change to the condition or function of a tangible thing |
 | `hasumi` | tea | a prepared drink made by steeping plant material |
 | `hea` | hear | auditory reception through the body |
 | `helanu` | recover | movement towards a prior or desired health state |
@@ -2025,10 +2027,6 @@
 | `pothu` | stink | a strong odour emitted from a source and received through the nose |
 | `powhea` | egg | a protected structure that may contain nourishment and a developing embryo |
 | `powheshi` | voltage | electrical potential difference between two stated points |
-| `pukate` | break | complete loss of wholeness in an object or material |
-| `pukea` | danger | possible bodily or material harm under the conditions being discussed |
-| `pukeri` | damage | adverse change to the condition or function of a tangible thing |
-| `puko` | bitter | a bitter gustatory quality distinct from acidity |
 | `pumari` | suck | oral pressure used to draw material or hold something at the mouth |
 | `pumeli` | knead | changing a soft mass through repeated pressure and folding |
 | `puse` | spit | an outward movement of material through the lips |
@@ -2118,6 +2116,7 @@
 | `takori` | load | a demand placed on material support, transmission, or processing |
 | `talua` | shoulder | the joint and region where an arm meets the torso |
 | `tamoha` | thigh | the upper leg, between the hip and the knee |
+| `tanure` | danger | possible bodily or material harm under the conditions being discussed |
 | `tapu` | close | a door, lid, or container moved into closure |
 | `tapulo` | jar | a holder reached through an opening wider than a bottle neck |
 | `tapuri` | lid | a separate object that meets the rim of a container |
@@ -2187,6 +2186,7 @@
 | `tumoa` | heavy | weight that requires substantial force to move or support |
 | `tupeka` | burden | a weight supported by a living body |
 | `tupi` | jump | the body's push away from a supporting surface |
+| `tusoe` | bitter | a bitter gustatory quality distinct from acidity |
 | `whalo` | large | overall size or amount considered against a contextual scale |
 | `whano` | stand | upright bodily posture or object orientation |
 | `whapho` | throw | propulsion followed by unsupported movement |
