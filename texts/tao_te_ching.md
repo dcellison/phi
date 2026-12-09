@@ -217,7 +217,7 @@ person [REL small be] thing large see. 3SG AS many thing few thing see.
 (One sees what is small as great and a few things as many.)
 legge: "to consider what is small as great, and a few as many;"
 
-miona wei [whu wei shia peloma phoa] miona phena loa.
+miona wei [whu wei shia peloma phoa] miona phenale loa.
 person DAT [REL DAT 3SG harmful do] person kind give.
 (A person gives kindness to the person who acts harmfully towards them.)
 legge: "and to recompense injury with kindness."
@@ -340,7 +340,7 @@ lo miona mua mo ko tholua thimu tha [whu punoa karami phelu] lo miona nai tho to
 
 lo miona tha lo shia norethi ma nai tho to nila. lo shia thiku to haolu. lo shia miso lo phelui to sone. lo shia riola sholu to nai. lo shia lo rinoka to korei. theula miona sha lo mia lue miso phea lo mia nai sho to haolu.
 
-miona whuo phoa remo phoa. miona lo riola phoa. shia tupeka ma phaelo. miona thena thorima. shia thorima phirae ma nila. miona [whu thiku nai] thena whalo nila. shia phea sheloi thena phina thena nila. miona wei [whu wei shia peloma phoa] miona phena loa.
+miona whuo phoa remo phoa. miona lo riola phoa. shia tupeka ma phaelo. miona thena thorima. shia thorima phirae ma nila. miona [whu thiku nai] thena whalo nila. shia phea sheloi thena phina thena nila. miona wei [whu wei shia peloma phoa] miona phenale loa.
 
 phoe lo riola kethua kelu [whu ha keiro thole] miona lo riola thilonu. [whu ha keiro thole] miona [whu so whalo kelu] lo thiku thena phoa. theula [whu kethua nai] muila thena lue [whu kethua ma nai] mirela shua. theula whalo thena lue thiku thena shua. phewo whalo thena mawha thimu phoa. thelao phewo lo mo ko whalo thena po korei.
 

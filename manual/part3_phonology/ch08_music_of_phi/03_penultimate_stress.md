@@ -22,11 +22,11 @@ Count the vowels to find the syllables, then step back one from the end. A one-s
 - Three syllables: `lothea` becomes lo-**the**-a, `lumani` becomes lu-**ma**-ni, and `thomari` becomes tho-**ma**-ri.
 - Four syllables: only a productive name may be this long, and its third syllable carries the stress.
 
-The fixed rule removes one item from lexical memory. Once the syllables are right, the stress follows. It does not make every accent sound alike, nor should it.
+The fixed rule removes one item from lexical memory. Once the syllables are right, the stress follows. It does not make every voice sound alike, nor should it.
 
 ## What prominence sounds like
 
-Speakers may mark a stressed syllable through a little more duration, a pitch movement, greater intensity, or some combination of these. Accents distribute those cues differently. Bold type in the examples locates prominence; it does not ask an English speaker to hammer the syllable into the table.
+Speakers may mark a stressed syllable through a little more duration, a pitch movement, greater intensity, or some combination of these. Speakers distribute those cues differently. Bold type in the examples locates prominence; it does not ask an English speaker to hammer the syllable into the table.
 
 Stress does not distinguish Phi words or grammatical meanings. Moving it will sound noncanonical, but it will not turn a noun into a verb or a statement into a question.
 

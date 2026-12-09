@@ -1,6 +1,6 @@
 # Phi near-term development plan
 
-This document records the recommended sequence after the first ten isolated translation certifications and before further expansion of the public corpus. It is a near-term execution plan, not a new authority over the language. [`canon.md`](../canon.md) governs Phi, the [development roadmap](roadmap.md) governs the broader programme, the [translation certification register](translation_process_status.json) owns the live certification state, and the [deferred-questions ledger](deferred_questions.md) owns work that has deliberately been parked.
+This document records the recommended sequence after the first ten isolated translation certifications and before further expansion of the public corpus. It is a near-term execution plan, not a new authority over the language. [`canon.md`](../canon.md) governs Phi, the [translation certification register](translation_process_status.json) owns the live certification state, and the [deferred-questions ledger](deferred_questions.md) owns work that has deliberately been parked.
 
 ## Assessment
 

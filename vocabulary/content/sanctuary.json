@@ -1,11 +1,11 @@
 {
-  "word": "thelui",
+  "word": "thenule",
   "gloss": "sanctuary",
-  "ipa": "/θe̞.ˈlu.i/",
+  "ipa": "/θe̞.ˈn̪u.le̞/",
   "syllables": [
     "the",
-    "lu",
-    "i"
+    "nu",
+    "le"
   ],
   "pos": "noun",
   "search_terms": [
@@ -13,12 +13,12 @@
     "protected place",
     "sacred refuge"
   ],
-  "description": "A room, house, or patch of ground set apart for refuge or protection is 'thelui'. The practice, community, or institution behind it may also regard the place as sacred, but sacredness is not required. Calling a place sanctuary does not guarantee that it is safe or accessible. 'shuroa' (shelter) reduces exposure to immediate physical danger, while 'thunepa' (sacred place) concerns reverence rather than refuge.",
-  "articulatory_notes": "Rest the tongue tip lightly against the upper teeth for unvoiced 'th', let air pass along it, and move into true-mid front 'e'. Touch the tongue tip to the alveolar ridge for lateral 'l' and continue into stressed high-back rounded 'u'. Keep the final vowel separate across the hiatus, spread the lips, and raise the front of the tongue for high-front unrounded 'i'.",
+  "description": "A room, house, or patch of ground set apart for refuge or protection is 'thenule'. The practice, community, or institution behind it may also regard the place as sacred, but sacredness is not required. Calling a place sanctuary does not guarantee that it is safe or accessible. 'shuroa' (shelter) reduces exposure to immediate physical danger, while 'thunepa' (sacred place) concerns reverence rather than refuge.",
+  "articulatory_notes": "Rest the tongue tip lightly against the upper teeth for unvoiced 'th', let air pass along it, and move into true-mid front 'e'. Keep the tip at the backs of the teeth for voiced dental 'n', then round the lips into stressed high-back 'u'. Touch the alveolar ridge for lateral 'l' and finish on true-mid front 'e' with the lips spread again.",
   "usage_notes": "A surrounding account can name who established the sanctuary, whom it is meant to receive, and what protection is promised. Conditions of entry or continued presence may need another sentence. Legal sanctuary, asylum, refugee status, and institutional guarantees remain with the source that defines them.",
   "examples": [
     {
-      "phi": "thelui shurano nai.",
+      "phi": "thenule shurano nai.",
       "translation": "The sanctuary is safe."
     }
   ],

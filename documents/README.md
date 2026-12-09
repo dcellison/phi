@@ -47,7 +47,6 @@ The [grammar index](grammar/) leads to the authoritative machinery references an
 | [Narrative test corpus](evaluation/narrative_test_corpus.md) | Validated physical-action passages written to strain, with gap logs separating what the grammar already covers from what wants roots. |
 | [Philosophical transformation prompts](evaluation/philosophical_reasoning_transformation_prompts.md) and [key](evaluation/philosophical_reasoning_transformation_key.md) | Phi-only premise and conclusion transformations with separate comparison material. |
 | [Solo evaluation tasks](evaluation/solo_evaluation_tasks.md) | Reproducible choice, paraphrase, transformation, and repair tasks. |
-| [Listening audit](evaluation/listening_audit.md) | Protocol and evidence gate for perceptual collisions and pronunciation variation. |
 
 ## Practice profiles
 

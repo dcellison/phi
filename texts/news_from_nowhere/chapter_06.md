@@ -201,7 +201,7 @@ one INTS beautiful person pattern hold silk garment PST INTS bright wear. SIMUL 
 (A very beautiful person wore a bright patterned silk garment. As they walked slowly past us, they looked into the windows.)
 morris: "A very handsome woman, splendidly clad in figured silk, was slowly passing by, looking into the windows as she went."
 
-ne kulo sha kona phewani. wa lila lo mia muo womu teku shemu wepu thia mia kalora po phena phelu sho to thilou. shia phena seniku to phoa. lila shia kelomi mishoa shia koma to roke. thelao shia roe mioru manuwe kalora to moli rohi.
+ne kulo sha kona phewani. wa lila lo mia muo womu teku shemu wepu thia mia kalora po phenale phelu sho to thilou. shia phenale seniku to phoa. lila shia kelomi mishoa shia koma to roke. thelao shia roe mioru manuwe kalora to moli rohi.
 NAME kulo QUOT.COMP VOC neighbor. Q PURP PL 1SG INTO home short moment go 2SG 1SG horse POT kind hold QUOT.COMP.CLOSE PST inquire. 3SG kind smile PST do. PURP 3SG accept express 3SG head PST move. CONS 3SG INS beautiful hand horse PST gentle rub.
 (Guide asked, "Neighbour, while we go into the home for a short time, would you kindly hold our horse?" The person smiled kindly and nodded in acceptance. Therefore, they gently stroked the horse with a beautiful hand.)
 morris: "To her quoth Dick: \"Maiden, would you kindly hold our horse while we go in for a little?\" She nodded to us with a kind smile, and fell to patting the horse with her pretty hand."
@@ -282,7 +282,7 @@ one child QUOT.COMP yes. 1SG POT help QUOT.COMP.CLOSE PST speak. 3SG calm COORD 
 (One child said, "Yes. I can help." The child wore a calm, aware expression. I found this amusing.)
 morris: "\"O yes, certainly,\" said the girl with a sort of demure alertness which was somewhat amusing."
 
-phirae lopia koma to rihe. shia sui laeno shemu mia kuewa wethalu to nila. shia menoa pheo teku shemu rulo to kelu nela shia koma phei mia to rato. shia tha shia phena ma phoa tho to ke sano.
+phirae lopia koma to rihe. shia sui laeno shemu mia kuewa wethalu to nila. shia menoa pheo teku shemu rulo to kelu nela shia koma phei mia to rato. shia tha shia phenale ma phoa tho to ke sano.
 different child head PST rise. 3SG DUR long moment 1SG strange garment PST see. 3SG face POST short moment red PST become COORD 3SG head AWAY 1SG PST turn. 3SG DECL.COMP 3SG kind NEG do DECL.COMP.CLOSE PST INFER know.
 (The other child raised their head and looked at my strange clothes for a long moment. After a short while, the child's face reddened, and they turned their head away from me. They seemed to know that they had not acted kindly.)
 morris: "The boy looked up, and fell to staring at my outlandish attire, but presently reddened and turned his head, as if he knew that he was not behaving prettily."
@@ -332,7 +332,7 @@ child QUOT.COMP VOC neighbor. 1SG DAT 2SG thing THAN DIST cotton cloth CMPR good
 (The child said, "Neighbour, I can give you something better than that cotton cloth." They hurried through the exchange-house and returned. As they walked beside the other child, they whispered into the other child's ear. The other child nodded in acceptance, stood, and went out of the home.)
 morris: "\"Dear neighbour, I can give you something much better than that cotton rag.\" And she tripped up the shop and came back presently, and as she passed the boy whispered something in his ear, and he nodded and got up and went out."
 
-lopia thei thumai nela whalo thumai rulo kori lirupa to phelu. lirupa roe kerui sima to se weshapi. shia sha mia wei thia ha to kanu. ha loami nai. mia wei thia shia so loa. shia mioru nai nela sheloi thena po phelu sho to haolu.
+lopia tae thumai nela whalo thumai rulo kori lirupa to phelu. lirupa roe kerui sima to se weshapi. shia sha mia wei thia ha to kanu. ha loami nai. mia wei thia shia so loa. shia mioru nai nela sheloi thena po phelu sho to haolu.
 child BETWEEN finger COORD large finger red leather bag PST hold. bag INS bright thread PST PASS decorate. 3SG QUOT.COMP 1SG DAT 2SG PROX PST choose. PROX gift be. 1SG DAT 2SG 3SG FUT give. 3SG beautiful be COORD MANY thing POT hold QUOT.COMP.CLOSE PST speak.
 (The child held a red leather bag between a finger and thumb. It was decorated with bright thread. The child said, "I chose this for you. It is a gift. I will give it to you. It is beautiful and can hold many things.")
 morris: "The girl held up in her finger and thumb a red morocco bag, gaily embroidered, and said, \"There, I have chosen one for you, and you are to have it: it is pretty, and will hold a lot.\""
@@ -402,7 +402,7 @@ mia pheo laeno shemu sha mea. mia thia ru woraka sho to haolu. mia muo mia wetha
 (After a long while, I said, "Thank you. I appreciate you very much." I put the smoke-device into the bag in my garment. However, I felt a little afraid that I might soon stand before a person of authority.)
 morris: "\"Thank you so very much,\" I said at last, effusively, as I put the pipe in my pocket, not without a qualm of doubt as to whether I shouldn't find myself before a magistrate presently."
 
-lopia sha ru whelani sho to haolu. shia pharea miona phena haolu kire to wile. ha kire ru kuelo to nai.
+lopia sha ru whelani sho to haolu. shia pharea miona phenale haolu kire to wile. ha kire ru kuelo to nai.
 child QUOT.COMP INTS welcome QUOT.COMP.CLOSE PST speak. 3SG adult person kind speak shape PST play. PROX shape INTS curious PST be.
 (The child said, "You are very welcome." They acted out an adult's kind way of speaking. Their manner showed great curiosity.)
 morris: "\"O, you are so very welcome,\" said the little lass, with an affectation of grown-up manners at their best which was very quaint."
@@ -423,7 +423,7 @@ morris: "\"Yes, my dear,\" quoth I, \"I have been a great traveller.\""
 ## lureko milau — The fruit drink
 
 ```
-lila mia phena nai mia to peshu. whau mia ha phoa phirae lopia to turema. shia roe manuwe whalo palu to kolame. mia nia palu laeno lophani nela wi mioru phielo lopha to nila.
+lila mia phenale nai mia to peshu. whau mia ha phoa phirae lopia to turema. shia roe manuwe whalo palu to kolame. mia nia palu laeno lophani nela wi mioru phielo lopha to nila.
 PURP 1SG kind be 1SG PST lie. SIMUL 1SG PROX do different child PST return. 3SG INS hand large plate PST carry. 1SG ON plate long bottle COORD two beautiful glass vessel PST see.
 (I lied to be kind. While I did so, the other child returned carrying a large tray. On it, I saw a long bottle and two beautiful glass vessels.)
 morris: "As I told this lie from pure politeness, in came the lad again, with a tray in his hands, on which I saw a long flask and two beautiful glasses."
@@ -640,7 +640,7 @@ shia sha hina kuewa mokanu. ra phelui theali po nai sho to haolu.
 (They said, "What a strange disease. That word may be fitting.")
 morris: "\"What a queer disease! it may well be called Mulleygrubs!\""
 
-ne kulo we ru kenua nela ru theisa to pa hola. mia tha ha lue shia phena keno phirae to nai tho to remo. lila mia nua shia nai mia we to hola. whekai mia roe phulae lo kulai li to hola. mia monelu to ma nai. ko mia tha lo miona riola ma kaeli tho to ma monelu nila. thia ha po weni.
+ne kulo we ru kenua nela ru theisa to pa hola. mia tha ha lue shia phenale keno phirae to nai tho to remo. lila mia nua shia nai mia we to hola. whekai mia roe phulae lo kulai li to hola. mia monelu to ma nai. ko mia tha lo miona riola ma kaeli tho to ma monelu nila. thia ha po weni.
 NAME kulo ALSO INTS energy COORD INTS loud PST INCH laugh. 1SG DECL.COMP PROX ABL 3SG kind custom different PST be DECL.COMP.CLOSE PST think. PURP 1SG COM 3SG be 1SG ALSO PST laugh. CONTR 1SG INS mouth PL tooth RESTR PST laugh. 1SG amused PST NEG be. FOC 1SG DECL.COMP PL person labor NEG like DECL.COMP.CLOSE PST NEG amused see. 2SG PROX POT imagine.
 (Guide began to laugh loudly and energetically again. I thought this differed from their customary kindness. I laughed too so that I could be with them, but only with my mouth and teeth. I was not amused. I myself found nothing amusing in people who did not like work. You can imagine this.)
 morris: "And he laughed out again most boisterously; rather too much so, I thought, for his usual good manners; and I laughed with him for company's sake, but from the teeth outward only; for _I_ saw nothing funny in people not liking to work, as you may well imagine."

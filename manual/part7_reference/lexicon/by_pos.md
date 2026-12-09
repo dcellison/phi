@@ -122,7 +122,7 @@
 | `phaelu` | peaceful |
 | `phelira` | mistaken |
 | `phelo` | light |
-| `phena` | kind |
+| `phenale` | kind |
 | `phenima` | thoughtful |
 | `pheno` | full |
 | `phirae` | different |
@@ -823,7 +823,6 @@
 | `theloa` | truth |
 | `theloma` | justice |
 | `thelomi` | lake |
-| `thelui` | sanctuary |
 | `thelumo` | ritual |
 | `theluo` | steward |
 | `thema` | guardian |
@@ -831,6 +830,7 @@
 | `themone` | argument |
 | `thena` | thing |
 | `thenari` | deer |
+| `thenule` | sanctuary |
 | `thepalu` | garden |
 | `thephaku` | inflammation |
 | `therema` | tradition |
@@ -1005,8 +1005,8 @@
 | `sheo` | THAN |
 | `sio` | BESIDE |
 | `sui` | DUR |
+| `tae` | BETWEEN |
 | `tei` | UNTIL |
-| `thei` | BETWEEN |
 | `thoa` | AMONG |
 | `thue` | THROUGH |
 | `wea` | TOWARD |
@@ -1208,10 +1208,10 @@
 | `phelu` | hold | a subject and an object |
 | `phelure` | store | a subject and an object |
 | `phemiru` | visit | a subject and an object |
+| `phemua` | inspire | a subject and an object |
 | `pherami` | depend | a subject and an object |
 | `pheruli` | endure | a subject and an object |
 | `phesari` | flee | a subject |
-| `phesua` | inspire | a subject and an object |
 | `phiketu` | contradict | a subject and an object |
 | `phimela` | kiss | a subject and an object |
 | `phiremo` | relate | a subject and an object |

@@ -1,10 +1,10 @@
 {
-  "word": "thei",
+  "word": "tae",
   "gloss": "BETWEEN",
-  "ipa": "/ˈθe̞.i/",
+  "ipa": "/ˈt̪ä.e̞/",
   "syllables": [
-    "the",
-    "i"
+    "ta",
+    "e"
   ],
   "pos": "preposition",
   "search_terms": [
@@ -12,13 +12,13 @@
     "in the space between",
     "two landmarks"
   ],
-  "description": "Two trees can bound a place without putting it halfway between them. 'thei' marks that two-sided relation and leaves the exact distances open. The pair may belong to space, time, or a stated set. Three or more surrounding reference points take 'thoa' (AMONG).",
-  "articulatory_notes": "Extend the tongue tip slightly between the teeth and let unvoiced air pass around it for 'th', then withdraw into middle-height front 'e'. Preserve the hiatus while raising the tongue into high-front unrounded 'i'. Stress 'the'.",
-  "sound_symbolism": "The tongue itself occupies a narrow space between the teeth at the start of 'thei'. Within Phi, that physical placement offers a direct mnemonic for the two-sided relation.",
-  "usage_notes": "A counted plural phrase or two coordinated nouns can supply the reference points. 'thei' precedes that whole expression.",
+  "description": "Two trees can bound a place without putting it halfway between them. 'tae' marks that two-sided relation and leaves the exact distances open. The pair may belong to space, time, or a stated set. Three or more surrounding reference points take 'thoa' (AMONG).",
+  "articulatory_notes": "Place the tongue tip against the backs of the upper front teeth for unvoiced dental 't' and release it into open central 'a'. Preserve the hiatus while the tongue moves forward and up to middle-height front 'e' for the separate second syllable. Stress 'ta'.",
+  "sound_symbolism": "The tongue tip starts at the teeth, as it does in 'thoa' (AMONG), and the mouth then narrows from open 'a' to 'e'. A speaker may hear that closing movement as the narrower space two sides leave.",
+  "usage_notes": "A counted plural phrase or two coordinated nouns can supply the reference points. 'tae' precedes that whole expression.",
   "examples": [
     {
-      "phi": "womu thei wi shiro nai.",
+      "phi": "womu tae wi shiro nai.",
       "translation": "The house stands between two trees."
     }
   ]

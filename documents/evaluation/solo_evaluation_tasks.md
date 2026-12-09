@@ -26,23 +26,19 @@ For the name prompts, include:
 
 Repeat one chosen onym at least ten times in a short narrative and record its burden while keeping the source name separately available.
 
-## 3. Function-word boundary recognition
-
-Use `scripts/audit_phonetic_neighbors.py` to generate fixed-seed ABX prompts for dense function-word pairs. Follow `documents/evaluation/listening_audit.md`. Keep results separated by careful and conversational production.
-
-## 4. Source-separation and rendering safety
+## 3. Source-separation and rendering safety
 
 Build the site with surrounding source examples containing mixed case, non-Latin script, punctuation, a URL, mathematical notation, and HTML-looking text. Confirm that none appears inside a Phi code block, that the Markdown renderer escapes it safely, and that Tengwar rendering is attempted only for complete Phi lines.
 
-## 5. Open-reference philosophical paraphrase
+## 4. Open-reference philosophical paraphrase
 
 Choose one unread Phi-only prompt whose answer key you have not seen. Paraphrase it immediately or later, consulting the grammar and lexicon if useful but keeping the proposition key closed until the interpretation is complete. Record the conditions of the reading, including references used, and distinguish vocabulary-learning friction from possible ambiguity in the language.
 
-## 6. Argument transformation
+## 5. Argument transformation
 
 For each corpus dialogue, change one premise while preserving the conclusion, then preserve the premises while changing the conclusion. Use the result as writing practice and as one source of ideas for clearer phrasing, teaching, compounds, or vocabulary; it is not an admission gate.
 
-## 7. Conversation repair
+## 6. Conversation repair
 
 Read both roles of one dialogue aloud without rehearsal. At each artificial misunderstanding, use only the conventions in `documents/grammar/philosophical_conversation.md`: pardon, clarify, non-knowledge, error, rephrase, understanding without agreement, turn handoff, wait, agreement, or refusal. Record which repair required English.
 
@@ -54,7 +50,6 @@ Read both roles of one dialogue aloud without rehearsal. At each artificial misu
 | 2026-07-10 | 2026.2 candidate | structural regression | productive name forms | 937 entries; 0 errors; 0 warnings; 12 name-form tests passed | no structural failure found | run repeated-name narrative task |
 | 2026-07-10 | post-2026.2 main | argument transformation | Rain and the River; Grain for Hunger and Seed; Definition Under Pressure | six Phi-only prompts and a separate proposition key authored and structurally validated | no human interpretation recorded; the intended learner has not viewed the key | use any prompt immediately with the key closed and record whether references were used |
 | pending | post-2026.2 main | open-reference paraphrase | philosophical transformation prompt packet | available immediately | no Phi-only paraphrase has been recorded | interpret one unread prompt without viewing the key, using the lexicon and grammar as needed |
-| pending | post-frame-removal main | function-word boundary recognition | recorded ABX prompts | no recordings yet | maintainer audio unavailable in repository work | record in a separate session |
 
 ## External evidence boundary
 

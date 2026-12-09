@@ -429,6 +429,13 @@ class VocabularySchemaTests(unittest.TestCase):
             and any({x, y} == {"l", "r"} for x, y in zip(a, b) if x != y)
         ]
         self.assertEqual(liquid_pairs, [])
+        units = validate_examples.sound_units
+        breath_pairs = [
+            (a, b) for a, b in live
+            if len(units(a)) == len(units(b))
+            and [{x, y} for x, y in zip(units(a), units(b)) if x != y] == [{"ph", "th"}]
+        ]
+        self.assertEqual(breath_pairs, [])
 
     def test_search_terms_are_nonempty_and_unique(self):
         entry = self.target_entry()

@@ -55,7 +55,7 @@ Compare the English word with the Phi word. Pay attention to the named contact:
 | aspirated / unaspirated k | "kin" | the `k` in `kati` |
 | lip and teeth / two lips | "file" | the `ph` in `phirole` |
 
-The right column gives the careful reference. An accepted conversational variant may bring some of the left column back.
+The right column is Phi. The left is the habit it replaces.
 
 ## Exercise 5: Fricative digraphs
 

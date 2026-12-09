@@ -1,6 +1,6 @@
 # Deferred questions and parked work
 
-This ledger contains only questions and work that remain deliberately open or parked after maintainer review. Each entry records where the matter stands and what would bring it back into active work. Completed work belongs in the [status roadmap](roadmap.md) or [development log](development_log.md), not here. This file is a memory aid, not a source of language law; [`canon.md`](../canon.md) remains authoritative until a new decision changes it.
+This ledger contains only questions and work that remain deliberately open or parked after maintainer review. Each entry records where the matter stands and what would bring it back into active work. Completed work belongs in the [development log](development_log.md), not here. This file is a memory aid, not a source of language law; [`canon.md`](../canon.md) remains authoritative until a new decision changes it.
 
 ## Design and language questions
 
@@ -184,7 +184,7 @@ Status: Parked. Raised by D146 on 2026-12-07.
 
 Until D146 the validator's collision rule compared letters, so a fricative digraph against an unrelated consonant passed as two changes. Counting sounds brought 199 pairs into view that were already in the lexicon, such as `kelu` (become) against `phelu` (hold) and `shelu` (book). They are grandfathered in a dated section of `documents/validation/minimal_pairs_baseline.txt`, which may only shrink.
 
-None has been judged. Most set a fricative against a stop, a nasal, or a liquid, which is a stronger contrast than `l` against `r`. The ones worth a look are those that also share a part of speech and a field of use, the test D146 used. Take them up on the maintainer's word.
+D148 on 2026-12-09 removed one of them with `thelui`. None of the rest has been judged. Most set a fricative against a stop, a nasal, or a liquid, which is a stronger contrast than `l` against `r`. The ones worth a look are those that also share a part of speech and a field of use, the test D146 used. Take them up on the maintainer's word.
 
 ### Lexical relations between content words
 
@@ -195,6 +195,16 @@ Revised definitions already cite the nearest Phi neighbour when the distinction 
 A future schema revision may add an optional `lexical_relations` array. Each item would name a canonical word and its controlled relationship, with a brief note where the boundary needs explanation. A link might record a contrast or place one word beneath a broader term. Validation can confirm that the target exists and apply reciprocal rules only where the relationship requires them.
 
 This would be a curated lexical graph, not a substitute for vector search. Embeddings could later infer looser similarities from definitions and examples; curated links would preserve distinctions that the lexicon states outright. Revisit the field when the lexicon explorer needs related-word navigation or the project chooses to maintain an explicit lexical graph. The current schema and completed prose migration do not depend on that decision.
+
+### The certification queue, the novel, and the next original work
+
+Status: Parked. Carried over from the near-term plan of 2026-08-06 when D151 archived it on 2026-12-09.
+
+Eight translations are pending in `project/translation_process_status.json`: Gibran's *On Work*, the *Tao Te Ching* selections, the *Heart Sutra*, and chapters 2 through 6 of *News from Nowhere*. Chapter 1 was certified on 2026-11-24 (D129). The same day the maintainer turned the work from the shelf to the language: "I'm not sure why we are concentrating so much on the books and pamphlets, etc. I specifically wanted to fix the language itself." No chapter after the sixth has been begun.
+
+The archived plan also proposed one more sustained original Phi work, a release checkpoint, and reading modes for the texts shelf (Phi only, Phi with gloss, full apparatus). None was started.
+
+What brings this back: the maintainer's word that the language-level work is settled enough to return to the texts, or a command naming one of these items.
 
 ### Tengwar renderer verification
 

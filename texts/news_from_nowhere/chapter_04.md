@@ -160,7 +160,7 @@ BECAUSE PL path LOC PROX place meet 1SG DECL.COMP 1SG PROX place recognize DECL.
 (Because the roads met here, I thought I recognized the place.)
 morris: "I thought I knew the Broadway by the lie of the roads that still met there."
 
-mua nitho ruela phanoi lo mulu lorima nela lo thei lo lorima whemoa lokue to whano.
+mua nitho ruela phanoi lo mulu lorima nela lo tae lo lorima whemoa lokue to whano.
 LOC north path portion PL low build COORD PL BETWEEN PL build empty place PST stand.
 (On the north side of the road stood low buildings and open places between them.)
 morris: "On the north side of the road was a range of buildings and courts, low,"
@@ -332,7 +332,7 @@ PL 1SG MOST moment LOC summer LOC PL field BESIDE river HAB meet.
 (In summer we usually meet in the fields beside the river.)
 morris: "for in summer we mostly meet in the fields down by the river"
 
-luphore thei lo mia nela ra welamu lokue nai.
+luphore tae lo mia nela ra welamu lokue nai.
 river BETWEEN PL 1SG COORD DIST elm place be.
 (The river lies between us and that place of elms.)
 morris: "opposite Barn Elms."
@@ -417,12 +417,12 @@ PURP 3SG season COORD hot day honor 3SG beautiful white green garment PST wear.
 (To honor the season and the hot day, they wore a beautiful pale-green garment.)
 morris: "dressed in a pretty light-green dress in honour of the season and the hot day,"
 
-shia wea mia to phena seniku.
+shia wea mia to phenale seniku.
 3SG TOWARD 1SG PST kind smile.
 (They smiled kindly at me.)
 morris: "who smiled kindly on me,"
 
-mia tha shia wea ne kulo to mo phena seniku tho to remo.
+mia tha shia wea ne kulo to mo phenale seniku tho to remo.
 1SG DECL.COMP 3SG TOWARD NAME kulo PST CMPR kind smile DECL.COMP.CLOSE PST think.
 (I thought they smiled more kindly at Guide.)
 morris: "and more kindly still, I thought on Dick;"

@@ -22,7 +22,7 @@ That is enough machinery for a greeting. *The Short Road* follows the principle 
 
 Try the word for dog: **lo · ha · u**. Each syllable is open, with no consonant closing it, and the final two vowels remain separate. The opening **lo** leans toward *lothea*, love; the final **a · u** falls away like a howl. The wolf is still audible at the end of the word.
 
-The lexicon records a careful pronunciation for every word, but speech need not sound like beads placed one by one on a tray. Everyday pace and the speaker's own accent are welcome while the contrasts that keep one word from becoming another remain clear.
+The lexicon records one pronunciation for every word, but speech need not sound like beads placed one by one on a tray. An everyday pace is welcome. What stays fixed is the sound of each word, so that none of them drifts into another.
 
 ## Punctuation speaks
 

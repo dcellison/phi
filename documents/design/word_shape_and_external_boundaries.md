@@ -26,7 +26,7 @@ The external boundary pairs `hasha ... hasho` and `patha ... patho` are removed 
 
 The exact frame is the clearest mismatch. `patha ... patho` preserves source material by suspending Phi interpretation, which means the payload is not really Phi. That becomes especially visible in alternate scripts. Tengwar can render the boundary words, but the payload may remain Latin text, mathematical notation, source-script names, URLs, legal identifiers, or punctuation-rich fragments. The result is not script parity; it is a mode break.
 
-The guest frame is less severe but still awkward. It creates a third category of material: not core vocabulary, not a productive name, not a transparent compound, not a module term, and not fully external. It also adds validator rules, listening-audit burden, punctuation constraints, and teaching complexity for a feature whose main job can now be handled by clearer mechanisms.
+The guest frame is less severe but still awkward. It creates a third category of material: not core vocabulary, not a productive name, not a transparent compound, not a module term, and not fully external. It also adds validator rules, collision-check burden, punctuation constraints, and teaching complexity for a feature whose main job can now be handled by clearer mechanisms.
 
 Vocabulary modules change the tradeoff. Instead of saying that Phi can carry anything if properly framed, the cleaner model is:
 

@@ -106,7 +106,7 @@ Spam scales with attention rather than with time. At no speakers the volume will
 
 ## Changes this would require elsewhere
 
-`project/development_protocol.md` currently defers a public RFC process until recurring users make one useful. A proposal form is a light RFC process, so that sentence needs rewriting in the same change rather than being left to contradict the site.
+`project/development_protocol.md` no longer mentions an RFC process (D149), and the handoff says Phi is not one. A proposal form is a light RFC process, so building it would need the maintainer's word on that point first.
 
 The decision register gains a source. A refused proposal is still a noticed question, and the rule that no noticed gap disappears into conversation applies to a stranger's proposal exactly as it applies to one of the maintainer's own. Each refusal wants an identifier and a status.
 

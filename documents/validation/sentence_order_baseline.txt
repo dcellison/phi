@@ -60,7 +60,7 @@ PHL001	pasharo	texts/news_from_nowhere/chapter_05.md	1	mia pasharo to phaelo.
 PHL001	peloma	texts/news_from_nowhere/chapter_02.md	1	pi mia mua wei thia thilou peloma ma thueli.
 PHL001	peloma	texts/news_from_nowhere/chapter_02.md	1	whekai shia peloma to ma phaelo.
 PHL001	peloma	texts/news_from_nowhere/chapter_06.md	1	ha hina peloma po thola.
-PHL001	phena	texts/news_from_nowhere/chapter_06.md	1	shia tha shia phena ma phoa tho to ke sano.
+PHL001	phenale	texts/news_from_nowhere/chapter_06.md	1	shia tha shia phenale ma phoa tho to ke sano.
 PHL001	phenima	texts/news_from_nowhere/chapter_05.md	1	shia phenima to pa haolu.
 PHL001	phirae	texts/news_from_nowhere/chapter_06.md	1	thia phirae po pilu.
 PHL001	phirae	texts/tao_te_ching.md	1	shia thorima phirae ma nila.
