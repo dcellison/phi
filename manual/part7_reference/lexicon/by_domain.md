@@ -221,7 +221,7 @@
 | `sepho` | send | causing someone or something to travel away towards a destination |
 | `sephori` | supply | making a resource available for a stated practical use |
 | `seruni` | commit | undertaking to follow a stated course of action |
-| `sethoni` | handoff | transferring a bounded stage of work or care |
+| `sethoni` | hand-off | transferring a bounded stage of work or care |
 | `shalimo` | alliance | continuing cooperation organised around a shared purpose |
 | `shawheri` | advocate | acting in support of a stated position or change |
 | `shemoli` | harmonize | deliberate adjustment that brings unlike parts into accord |
@@ -365,7 +365,7 @@
 | `kolai` | pigment | particulate colour material used in visual work |
 | `koru` | harmonious | parts perceived as fitting together into a pleasing whole |
 | `kuma` | drum | a struck instrument whose pulse, tone, and resonance support rhythmic form |
-| `leini` | harmony | distinct sounds or forms fitting into a pleasing whole |
+| `leini` | accord | distinct sounds or forms fitting into a pleasing whole |
 | `lina` | string (instrument) | a tensioned strand whose vibration produces musical sound |
 | `liro` | green | green color on living and made surfaces |
 | `liru` | fabric | textile structure whose weave, texture, and drape shape visual work |
@@ -450,7 +450,7 @@
 | `kanelu` | err | a mistake made in thought, memory, judgement, or understanding |
 | `kanu` | choose | settling on one alternative from those considered or available |
 | `kanuro` | decision | a choice treated as settled enough to guide later action |
-| `kelai` | equals | the stated answer to an arithmetic operation |
+| `kelai` | amount-to | the stated answer to an arithmetic operation |
 | `kelomi` | accept | adopting something presented for consideration |
 | `kethira` | infer | deriving a conclusion from premises |
 | `ketora` | control | control depends on a selected state or range rather than an unspecified desire |
@@ -569,7 +569,7 @@
 | `remori` | reason (faculty) | the faculty for examining reasons and following inferential paths |
 | `remotha` | reason | a consideration used to justify a belief, claim, choice, or action |
 | `remuma` | conclusion | the proposition reached from stated premises |
-| `reo` | meaning | a sense understood in relation to an expression or symbol |
+| `reo` | mean | a sense understood in relation to an expression or symbol |
 | `rese` | sort | grouping things by a likeness the speaker has picked out |
 | `reteru` | model | a structured representation used for explanation, comparison, exploration, or prediction |
 | `rinu` | want | directing ordinary desire towards a thing, action, or outcome |
@@ -633,9 +633,9 @@
 | `theloa` | truth | the accord of an understanding or claim with reality |
 | `themio` | reflect | returning in thought to experience or material already considered |
 | `themone` | argument | an organized relation of premises to a conclusion |
-| `themuna` | faith | a person or process judged worthy of sustained confidence under uncertainty |
+| `themuna` | have-faith | a person or process judged worthy of sustained confidence under uncertainty |
 | `thena` | thing | a general referent used when a more specific category is unknown or irrelevant |
-| `thenoi` | falls-short | a quantitative shortfall established by comparison |
+| `thenoi` | fall-short | a quantitative shortfall established by comparison |
 | `theo` | read | decoding written marks as language or another readable system |
 | `theomi` | trust | judgement that a person, process, or thing can be relied upon in a stated respect |
 | `theonu` | attend | awareness deliberately directed or held towards a chosen object |
@@ -761,7 +761,7 @@
 | `relo` | symbol | a conventional carrier through which further meaning can be conveyed |
 | `remotha` | reason | a ground offered for others to examine |
 | `remuma` | conclusion | the result of an argument that participants may assess separately |
-| `reo` | meaning | the relation through which an expression or symbol carries a sense |
+| `reo` | mean | the relation through which an expression or symbol carries a sense |
 | `repora` | propose | putting a possible action before others for response |
 | `rilano` | refuse | giving an explicit negative answer or rejecting a claim |
 | `riti` | line | one row of words in a written text |
@@ -876,7 +876,7 @@
 | `kulo` | guide | an accompanying relation between a knowledgeable guide and another traveller |
 | `kupela` | secret | a confidence or withheld fact held within a social relationship |
 | `laenu` | commons | land, space, or resources held in a shared community relation |
-| `leini` | harmony | participants maintaining a workable accord without becoming uniform |
+| `leini` | accord | participants maintaining a workable accord without becoming uniform |
 | `lesawhi` | consent | a permission relation among affected participants |
 | `limoe` | creature | a non-human participant encountered in story or shared life |
 | `loa` | give | giving objects, help, or other resources to another person or group |
@@ -1004,7 +1004,7 @@
 | `sephori` | supply | provision from one participant or place to another |
 | `serathi` | principled | conduct that remains answerable to stated ethical commitments in shared life |
 | `seruni` | commit | a commitment on which another person or group may rely |
-| `sethoni` | handoff | a transition between participants without implied acceptance |
+| `sethoni` | hand-off | a transition between participants without implied acceptance |
 | `shalimo` | alliance | a deliberately formed association of people or groups |
 | `shalori` | represent | acting for represented people under a recognised source of standing |
 | `shane` | tell | news and stories passed from person to person |
@@ -1074,7 +1074,7 @@
 | `thorea` | ceremony | a significant occasion held among participants |
 | `thorelu` | converse | informal talk through which people maintain relationships |
 | `thoreni` | bless | a blessing offered within a relationship or at a shared transition |
-| `thowhia` | born | birth as the relation that connects a child with a birth parent |
+| `thowhia` | be-born | birth as the relation that connects a child with a birth parent |
 | `thua` | fair | equitable treatment assessed in relation to needs and circumstances |
 | `thuleni` | comfort | comfort offered within a caring relationship |
 | `thumela` | teach | a learning relationship between teacher and learner |
@@ -1364,14 +1364,14 @@
 | `shea` | peace | peace felt as an inward condition |
 | `sheli` | impatient | agitation felt during an unwanted delay |
 | `shena` | calm | low agitation in present feeling or manner |
-| `siora` | joy | joy experienced as present gladness or delight |
+| `siora` | glad | joy experienced as present gladness or delight |
 | `soliru` | hope | felt orientation towards an outcome one would welcome |
 | `sukima` | fear | alarm felt in response to perceived danger |
 | `thaemo` | precious | someone or something held dear by a stated person |
 | `thamei` | sincere | genuine feeling made present in words or gesture |
 | `theala` | heal | recovery from a stated emotional hurt |
 | `themoka` | treasure | a particular referent held especially dear |
-| `themuna` | faith | felt confidence that permits continued engagement before an outcome is known |
+| `themuna` | have-faith | felt confidence that permits continued engagement before an outcome is known |
 | `theomi` | trust | felt confidence that permits reliance under uncertainty |
 | `therua` | eager | keen anticipation before an action or event |
 | `thiro` | serene | calm settled into a poised manner |
@@ -1656,7 +1656,7 @@
 | `thiwhera` | scatter | seed, light, or organisms dispersed through a living place |
 | `thokaru` | volcano | a landform and vent produced by material rising from within a planetary body |
 | `thophe` | sow | seed entering the conditions in which a plant may grow |
-| `thowhia` | born | birth or hatching among living animals |
+| `thowhia` | be-born | birth or hatching among living animals |
 | `thula` | spring | a natural point where groundwater reaches the surface |
 | `thumiro` | smoke | airborne material from wild or managed burning |
 | `thuroa` | grow | increase and development in organisms or populations |
@@ -2243,7 +2243,7 @@
 |---|---|---|
 | `hirawho` | distance | a measurable separation between two spatial referents |
 | `hosari` | correlation | a relation assessed across stated observations or cases |
-| `kelai` | equals | equality between quantities or the result of a calculation |
+| `kelai` | amount-to | equality between quantities or the result of a calculation |
 | `kesiri` | shrink | an overall size or volume becoming smaller |
 | `kolo` | equal | sameness in a stated amount, measure, or rank |
 | `lau` | twenty-seven-group | the twenty-seven scale used in exact and approximate enumeration |
@@ -2275,7 +2275,7 @@
 | `ta` | one | the exact quantity one and the coefficient one in ternary numerals |
 | `tari` | count | determining how many members a set contains |
 | `tasa` | other | what remains of a set after part of it has been named |
-| `thenoi` | falls-short | one amount remaining below another amount or threshold |
+| `thenoi` | fall-short | one amount remaining below another amount or threshold |
 | `thiku` | small | a small amount when the comparison concerns quantity rather than spatial extent |
 | `thuroa` | grow | an amount becoming greater |
 | `ture` | again | one more of a kind already present or counted |
@@ -2622,7 +2622,7 @@
 | `serao` | old | long duration judged within the context at hand |
 | `seroli` | mature | a stage reached after sufficient development |
 | `seruni` | commit | an undertaking meant to continue beyond the moment it is made |
-| `sethoni` | handoff | movement from one stage or custodian to the next |
+| `sethoni` | hand-off | movement from one stage or custodian to the next |
 | `sheli` | impatient | difficulty allowing waiting to continue |
 | `shemu` | moment | a brief interval or particular occasion in time |
 | `sheramu` | slow | an action or change that proceeds slowly |
@@ -2660,7 +2660,7 @@
 | `tholua` | ancient | existence or origin in a past far beyond ordinary age |
 | `thorea` | ceremony | an event used to mark a transition, return, or remembered occasion |
 | `thorui` | beginning | the opening of a time span, event, or process |
-| `thowhia` | born | a dated threshold in an animal's life |
+| `thowhia` | be-born | a dated threshold in an animal's life |
 | `thunaro` | train | practice developed across repeated attempts |
 | `thunesi` | asynchronous | participation distributed across different moments |
 | `thuroa` | grow | development traced across time |

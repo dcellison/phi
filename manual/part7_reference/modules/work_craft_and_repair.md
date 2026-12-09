@@ -90,7 +90,7 @@ Neither word belongs to a module. Someone can plan tomorrow's meal or a journey;
 | `rilowha` | verb | assign; designate an expected performer for a task | Assignment names an expected performer; acceptance stays the performer's own act. |
 | `whephari` | verb | coordinate; arrange relations among dependent activities | Coordination holds the threads, not the people. |
 | `someru` | verb | supervise; attend to work under claimed responsibility | Supervision watches under a claimed responsibility; `somela` just watches. |
-| `sethoni` | verb | handoff; transfer the next stage of work | A handoff passes the next stage to other hands; accountability does not vanish with it. |
+| `sethoni` | verb | hand-off; transfer the next stage of work | A handoff passes the next stage to other hands; accountability does not vanish with it. |
 | `thesani` | noun | skill; learned repeatable practical capacity | A skill stays a person's own between uses; `pokera` is meeting today's criterion. |
 | `pokera` | adjective | competent; able to meet a stated performance criterion | Competent is measured against a stated criterion, here and now. |
 | `nukesa` | adjective | expert; possessing deep domain practice and understanding | Expertise runs deeper than any one criterion; it is not a rank. |
@@ -202,7 +202,7 @@ shia shiroka someru.
 
 ```
 mia seu thia riporu sethoni.
-1SG DAT 2SG task handoff.
+1SG DAT 2SG task hand-off.
 (I hand the task off to you.)
 ```
 
@@ -326,7 +326,7 @@ A bowl offered after a repair might be a gift, a reward, or part of an exchange.
 
 ```
 ha siora shia thawheno nai.
-PROX joy 3SG reward be.
+PROX glad 3SG reward be.
 (This joy is their reward.)
 ```
 

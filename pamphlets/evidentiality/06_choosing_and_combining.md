@@ -16,7 +16,7 @@ Saying this later still identifies the earlier event as something the speaker sa
 
 ```
 mia siora phaelo.
-1SG joy feel.
+1SG glad feel.
 (I feel joy.)
 ```
 

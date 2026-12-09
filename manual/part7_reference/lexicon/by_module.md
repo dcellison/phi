@@ -275,7 +275,7 @@
 | `phamori` | symptom | noun |
 | `phisuri` | sample | noun |
 | `porewhi` | side effect | noun |
-| `sethoni` | handoff | verb |
+| `sethoni` | hand-off | verb |
 | `sewharo` | transmit | verb |
 | `shorenu` | immune | adjective |
 | `shuneki` | vaccinate | verb |
@@ -450,7 +450,7 @@
 | `ritako` | workload | noun |
 | `sephaki` | current | noun |
 | `sephori` | supply | verb |
-| `sethoni` | handoff | verb |
+| `sethoni` | hand-off | verb |
 | `shireku` | sift | verb |
 | `sikanu` | certify | verb |
 | `sitawhi` | inventory | noun |

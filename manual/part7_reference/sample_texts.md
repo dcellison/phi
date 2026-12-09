@@ -102,7 +102,7 @@ The complete texts live on the Phi text shelf. Each short work has one file; a l
 
 ```
 su theula miona nela theula limoe siora korua phelu.
-OPT UNIV person COORD UNIV creature joy heart hold.
+OPT UNIV person COORD UNIV creature glad heart hold.
 (May every person and every creature hold a joyful heart.)
 ```
 

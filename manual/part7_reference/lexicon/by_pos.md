@@ -170,7 +170,7 @@
 | `shurano` | safe |
 | `siloma` | simple |
 | `simoe` | rich |
-| `siora` | joy |
+| `siora` | glad |
 | `sonu` | alone |
 | `soriu` | yellow |
 | `sowhelu` | disabled |
@@ -1076,7 +1076,7 @@
 | `kealo` | create | a subject and an object |
 | `kehota` | cough | a subject |
 | `kela` | rejoice | a subject |
-| `kelai` | equals | a subject |
+| `kelai` | amount-to | a subject |
 | `kelitho` | function | a subject |
 | `kelomi` | accept | a subject and an object |
 | `kelu` | become | a complement |
@@ -1102,7 +1102,7 @@
 | `kuremi` | grind | a subject and an object |
 | `kureno` | wither | a subject |
 | `laniru` | journey | a subject |
-| `leini` | harmony | a subject |
+| `leini` | accord | a subject |
 | `leiro` | release | a subject and an object |
 | `lepa` | fall | a subject |
 | `lesawhi` | consent | a subject and an object |
@@ -1238,7 +1238,7 @@
 | `rato` | turn | either way |
 | `remo` | think | a subject and an object |
 | `renoa` | liberate | a subject and an object |
-| `reo` | meaning | a subject and an object |
+| `reo` | mean | a subject and an object |
 | `repora` | propose | a subject and an object |
 | `rihe` | rise | a subject |
 | `rikina` | twist | either way |
@@ -1268,7 +1268,7 @@
 | `sepho` | send | a subject and an object |
 | `sephori` | supply | a subject and an object |
 | `seruni` | commit | a subject and an object |
-| `sethoni` | handoff | a subject and an object |
+| `sethoni` | hand-off | a subject and an object |
 | `sewharo` | transmit | either way |
 | `shalori` | represent | a subject and an object |
 | `shane` | tell | a subject and an object |
@@ -1342,8 +1342,8 @@
 | `thelane` | dialogue | a subject |
 | `thelima` | describe | a subject and an object |
 | `themio` | reflect | a subject and an object |
-| `themuna` | faith | a subject and an object |
-| `thenoi` | falls-short | a subject |
+| `themuna` | have-faith | a subject and an object |
+| `thenoi` | fall-short | a subject |
 | `thenoki` | sustain | a subject and an object |
 | `theo` | read | a subject and an object |
 | `theomi` | trust | a subject and an object |
@@ -1364,7 +1364,7 @@
 | `thorelu` | converse | a subject |
 | `thoreni` | bless | a subject and an object |
 | `thorima` | taste | a subject and an object |
-| `thowhia` | born | a subject |
+| `thowhia` | be-born | a subject |
 | `thueli` | intend | a subject and an object |
 | `thuleni` | comfort | a subject and an object |
 | `thumela` | teach | a subject and an object |

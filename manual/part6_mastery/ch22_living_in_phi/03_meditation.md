@@ -32,7 +32,7 @@ The text shelf includes *lothea thole*, a complete translation of the Metta Sutt
 
 ```
 su theula miona nela theula limoe siora korua phelu.
-OPT UNIV person COORD UNIV creature joy heart hold.
+OPT UNIV person COORD UNIV creature glad heart hold.
 (May every person and every creature hold a joyful heart.)
 ```
 

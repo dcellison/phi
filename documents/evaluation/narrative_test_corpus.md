@@ -163,7 +163,7 @@ friend PFV retract. REPH friend QUOT.COMP PL 1SG FUT NEG go QUOT.COMP.CLOSE spea
 (The friend took it back. In other words, the friend says: "We will not go.")
 
 mia phe melu hina reo pho thilou.
-1SG INT.COMP friend what meaning INT.COMP.CLOSE inquire.
+1SG INT.COMP friend what mean INT.COMP.CLOSE inquire.
 (I ask what the friend means.)
 
 nuo. melu ma lonae.

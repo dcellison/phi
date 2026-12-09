@@ -70,7 +70,7 @@ No other punctuation exists in any mode of writing Phi. What English marks silen
 | `maeli` | quiet |
 | `towhe` | well |
 | `whoru` | keeper |
-| `leini` | harmony |
+| `leini` | accord |
 | `moli` | gentle |
 
 ### Cross-references

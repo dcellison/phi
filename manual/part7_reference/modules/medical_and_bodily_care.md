@@ -16,7 +16,7 @@ The module does not replace what Phi already says about bodies and their care. I
 | Ordinary bodily acts | `whunei` breathe, `kehota` cough, `mupelo` vomit, `lisaku` lick, `pumari` suck, `nishoku` sneeze, `ketumi` hiccup, `rumeka` belch, `murase` swell, `kesiri` shrink, `nulae` sleep, `therilu` rest |
 | Health and care | `sunai` health, `wholumi` healthy, `theama` care, `theala` heal, `nepha` medicine, `naphe` help, `panoru` support, `thuleni` comfort, `shorupo` protect, `shurano` safe, `pukea` danger |
 | Autonomy and interaction | `lesawhi` consent, `palo` touch, `loa` give, `kanu` choose, `nawho` agree, `rilano` refuse, `kelomi` accept, `thekao` acknowledge, `nawhea` respect, `kawhera` coerce, `whepelo` retaliate, `hasi` wait, `pi` politeness, `re` question |
-| Explanation and understanding | `reo` meaning, `thelima` describe, `solae` explain, `lilea` clarify, `shelomu` understand, `sano` know, `nohero` believe, `nila` see, `hea` hear |
+| Explanation and understanding | `reo` mean, `thelima` describe, `solae` explain, `lilea` clarify, `shelomu` understand, `sano` know, `nohero` believe, `nila` see, `hea` hear |
 | Evidence and modality | `masue` measure, `siru` marker, `sirami` record, `sherewha` claim, `thesori` evidence, `remotha` reason, `kirema` criterion, `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `na` necessity, `ma` negation, and separately preserved source material |
 | Planning and status | `whinora` plan, `hasoru` pending |
 
@@ -231,7 +231,7 @@ shia ha thekamu phoa.
 
 ```
 mia ha mikasu reo ma shelomu.
-1SG PROX dose meaning NEG understand.
+1SG PROX dose mean NEG understand.
 (I do not understand the meaning of this dose.)
 ```
 

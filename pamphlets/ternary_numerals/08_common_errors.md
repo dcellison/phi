@@ -72,7 +72,7 @@ You cannot add two guests to three bowls: addition requires commensurable quanti
 **Right:**
 ```text
 ta shao nela ri sholei. ta shao ri kelai.
-one three-group COORD two gather. one three-group two equals.
+one three-group COORD two gather. one three-group two amount-to.
 (Three plus two results in five.)
 ```
 

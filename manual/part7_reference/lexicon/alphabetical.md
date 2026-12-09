@@ -115,7 +115,7 @@
 | `kehota` | cough | /ke̞.ˈho̞.t̪ä/ | verb |
 | `keiro` | way | /ke̞.ˈi.ro̞/ | noun |
 | `kela` | rejoice | /ˈke̞.lä/ | verb |
-| `kelai` | equals | /ke̞.ˈlä.i/ | verb |
+| `kelai` | amount-to | /ke̞.ˈlä.i/ | verb |
 | `kelasu` | usable | /ke̞.ˈlä.su/ | adjective |
 | `keli` | device | /ˈke̞.li/ | noun |
 | `kelitho` | function | /ke̞.ˈli.θo̞/ | verb |
@@ -239,7 +239,7 @@
 | `lau` | twenty-seven-group | /ˈlä.u/ | noun |
 | `lawhe` | left | /ˈlä.ʍe̞/ | noun |
 | `le` | HON.ROLE | /ˈle̞/ | particle |
-| `leini` | harmony | /le̞.ˈi.n̪i/ | verb |
+| `leini` | accord | /le̞.ˈi.n̪i/ | verb |
 | `leiro` | release | /le̞.ˈi.ro̞/ | verb |
 | `leko` | surface | /ˈle̞.ko̞/ | noun |
 | `lemi` | thin | /ˈle̞.mi/ | adjective |
@@ -793,7 +793,7 @@
 | `remotha` | reason | /re̞.ˈmo̞.θä/ | noun |
 | `remuma` | conclusion | /re̞.ˈmu.mä/ | noun |
 | `renoa` | liberate | /re̞.ˈn̪o̞.ä/ | verb |
-| `reo` | meaning | /ˈre̞.o̞/ | verb |
+| `reo` | mean | /ˈre̞.o̞/ | verb |
 | `repha` | bridge | /ˈre̞.ɸä/ | noun |
 | `repora` | propose | /re̞.ˈpo̞.rä/ | verb |
 | `rese` | sort | /ˈre̞.se̞/ | noun |
@@ -876,7 +876,7 @@
 | `serathi` | principled | /se̞.ˈrä.θi/ | adjective |
 | `seroli` | mature | /se̞.ˈro̞.li/ | adjective |
 | `seruni` | commit | /se̞.ˈru.n̪i/ | verb |
-| `sethoni` | handoff | /se̞.ˈθo̞.n̪i/ | verb |
+| `sethoni` | hand-off | /se̞.ˈθo̞.n̪i/ | verb |
 | `seu` | DAT | /ˈse̞.u/ | preposition |
 | `sewharo` | transmit | /se̞.ˈʍä.ro̞/ | verb |
 | `sha` | QUOT.COMP | /ˈʃä/ | complementizer |
@@ -973,7 +973,7 @@
 | `simoe` | rich | /si.ˈmo̞.e̞/ | adjective |
 | `sinaro` | internet | /si.ˈn̪ä.ro̞/ | noun |
 | `sio` | BESIDE | /ˈsi.o̞/ | preposition |
-| `siora` | joy | /si.ˈo̞.rä/ | adjective |
+| `siora` | glad | /si.ˈo̞.rä/ | adjective |
 | `sirami` | record | /si.ˈrä.mi/ | verb |
 | `sirelu` | disclose | /si.ˈre̞.lu/ | verb |
 | `siru` | marker | /ˈsi.ru/ | noun |
@@ -1104,10 +1104,10 @@
 | `themo` | THING.CLF | /ˈθe̞.mo̞/ | classifier |
 | `themoka` | treasure | /θe̞.ˈmo̞.kä/ | noun |
 | `themone` | argument | /θe̞.ˈmo̞.n̪e̞/ | noun |
-| `themuna` | faith | /θe̞.ˈmu.n̪ä/ | verb |
+| `themuna` | have-faith | /θe̞.ˈmu.n̪ä/ | verb |
 | `thena` | thing | /ˈθe̞.n̪ä/ | noun |
 | `thenari` | deer | /θe̞.ˈn̪ä.ri/ | noun |
-| `thenoi` | falls-short | /θe̞.ˈn̪o̞.i/ | verb |
+| `thenoi` | fall-short | /θe̞.ˈn̪o̞.i/ | verb |
 | `thenoki` | sustain | /θe̞.ˈn̪o̞.ki/ | verb |
 | `thenui` | direct | /θe̞.ˈn̪u.i/ | adjective |
 | `thenule` | sanctuary | /θe̞.ˈn̪u.le̞/ | noun |
@@ -1170,7 +1170,7 @@
 | `thorui` | beginning | /θo̞.ˈru.i/ | noun |
 | `thoruna` | proud | /θo̞.ˈru.n̪ä/ | adjective |
 | `thosami` | compatible | /θo̞.ˈsä.mi/ | adjective |
-| `thowhia` | born | /θo̞.ˈʍi.ä/ | verb |
+| `thowhia` | be-born | /θo̞.ˈʍi.ä/ | verb |
 | `thua` | fair | /ˈθu.ä/ | adjective |
 | `thue` | THROUGH | /ˈθu.e̞/ | preposition |
 | `thueli` | intend | /θu.ˈe̞.li/ | verb |

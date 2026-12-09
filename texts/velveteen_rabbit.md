@@ -876,7 +876,7 @@ FOC NAME lopia PROX PST PFV speak.
 williams: "The Boy himself had said it."
 
 shia ha shero ru siora to nai. thelao nulae seu shia to sheramu shua.
-3SG PROX night INTS joy PST be. CONS sleep DAT 3SG PST slow come.
+3SG PROX night INTS glad PST be. CONS sleep DAT 3SG PST slow come.
 (Lopia was full of joy that night. Consequently, sleep came slowly to Lopia.)
 williams: "That night he was almost too happy to sleep,"
 
@@ -1108,7 +1108,7 @@ small NAME tupiwha QUOT.COMP 1SG PROX POT jump. 1SG THAN UNIV thing CMPR tall PO
 williams: "\"I can!\" said the little Rabbit. \"I can jump higher than anything!\""
 
 shia haolu tha lu ne lopia shia to whapho. shia sheo theula thena mo raelu po tupi tho to reo.
-3SG speak DECL.COMP COND NAME lopia 3SG PST throw. 3SG THAN UNIV thing CMPR tall POT jump DECL.COMP.CLOSE PST meaning.
+3SG speak DECL.COMP COND NAME lopia 3SG PST throw. 3SG THAN UNIV thing CMPR tall POT jump DECL.COMP.CLOSE PST mean.
 (Tupiwha's words meant that if Lopia threw Tupiwha, Tupiwha could jump higher than anything.)
 williams: "He meant when the Boy threw him,"
 
@@ -2139,7 +2139,7 @@ shia ta tupi to tupi.
 williams: "He gave one leap"
 
 shia shia rokai tolae phoa siora ru whalo to nai.
-3SG 3SG back leg do joy INTS large PST be.
+3SG 3SG back leg do glad INTS large PST be.
 (Its joy in what its hind legs could do was immense.)
 williams: "and the joy of using those hind legs was so great"
 

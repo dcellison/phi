@@ -46,7 +46,7 @@ child one LIFE.CLF egg hold. PL 1SG LOC home two three-group one HUM.CLF person 
 (The child holds one egg. At home we are seven people.)
 
 ta lipha powhea nela ri shao ta himo miona phanoi. mu lipha powhea kelai. ta lipha powhea therilu. henoi ma nai.
-one LIFE.CLF egg COORD two three-group one HUM.CLF person portion. zero LIFE.CLF egg equals. one LIFE.CLF egg rest. ENOUGH NEG be.
+one LIFE.CLF egg COORD two three-group one HUM.CLF person portion. zero LIFE.CLF egg amount-to. one LIFE.CLF egg rest. ENOUGH NEG be.
 (One egg divided among seven people results in zero whole eggs for each, with one egg remaining. It is not enough.)
 
 phao seniku. phao sha su lo mia sulopa kealo sho haolu.

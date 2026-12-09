@@ -511,6 +511,15 @@ def load_lexicon():
     return entries, errors
 
 
+def cited_gloss_present(gloss, paren):
+    """True when a parenthetical cites the gloss as whole words. A
+    substring test would accept (meaning) for the gloss 'mean'."""
+    return bool(re.search(
+        r"(?<![a-z-])" + re.escape(gloss.lower()) + r"(?![a-z-])",
+        paren.lower(),
+    ))
+
+
 def check_lexicon(entries):
     errors = list(MIGRATION_ERRORS)
     warnings = []
@@ -709,7 +718,7 @@ def check_lexicon(entries):
                         continue  # label gloss; the parenthetical explains meaning
                     if not re.fullmatch(r"[a-z ,/-]+", paren) or len(paren.split()) > 3:
                         continue  # example, translation, or long explanation
-                    if g.lower() not in paren.lower():
+                    if not cited_gloss_present(g, paren):
                         errors.append(
                             f"{rel}: {field} cites '{cited}' as ({paren}) "
                             f"but its gloss is '{gloss_by_word[cited]}'"

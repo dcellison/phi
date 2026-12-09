@@ -57,15 +57,15 @@ This matrix is a development instrument, not a claim of philosophical completene
 
 ```
 ha relo hina reo.
-PROX symbol what meaning.
+PROX symbol what mean.
 (What does this symbol mean?)
 
 ha relo shea reo.
-PROX symbol peace meaning.
+PROX symbol peace mean.
 (This symbol means peace.)
 
 pi no reo lilea.
-POL IMP meaning clarify.
+POL IMP mean clarify.
 (Please clarify the meaning.)
 ```
 
@@ -147,7 +147,7 @@ PL 1SG PROX tell PST hear.
 (We heard this saying.)
 
 lo mia ha reo shareo.
-PL 1SG PROX meaning discuss.
+PL 1SG PROX mean discuss.
 (We discuss this meaning.)
 ```
 

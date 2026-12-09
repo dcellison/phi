@@ -14,7 +14,7 @@ Article 1 needs a right that can remain a right when an institution denies it, r
 
 ```
 theula miona ralu thowhia. lo shia lue lo shia thowhia kolo rolia nela lo kolo sherelo phelu.
-[UNIV person] [free born]. [PL 3SG] [ABL [PL 3SG born]] [[equal worth] COORD [PL [equal right]]] hold.
+[UNIV person] [free be-born]. [PL 3SG] [ABL [PL 3SG be-born]] [[equal worth] COORD [PL [equal right]]] hold.
 (All people are born free. From birth, they have equal worth and equal rights.)
 udhr: "All human beings are born free and equal in dignity and rights."
 ```

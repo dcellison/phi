@@ -69,7 +69,7 @@
 0.47	1	whinu	smell	content	whenu	tonic	content	15
 0.47	1	luwhi	flexible	content	lowhi	vine	content	14
 0.47	1	nurawhi	chronic	content	norawhi	dusk	content	14
-0.47	1	thenui	direct	content	thenoi	falls-short	content	11
+0.47	1	thenui	direct	content	thenoi	fall-short	content	11
 0.47	1	thonai	responsible	content	thunai	student	content	11
 0.47	1	kiru	chisel	content	kiro	precise	content	10
 0.47	1	lumira	descendant	content	lumera	nourish	content	9
@@ -152,7 +152,7 @@
 0.50	1	kua	where	function	tua	no	interjection	47
 0.50	1	mi	EXC	function	ni	HON.INTIM	function	46
 0.50	1	shai	CONC	function	sai	ouch	interjection	44
-0.50	1	thenoi	falls-short	content	henoi	ENOUGH	function	43
+0.50	1	thenoi	fall-short	content	henoi	ENOUGH	function	43
 0.50	1	thua	fair	content	sua	who	function	42
 0.50	1	thuo	prosper	content	whuo	WITHOUT	function	42
 0.50	1	whuo	WITHOUT	function	phuo	phew	interjection	42
@@ -183,7 +183,7 @@
 0.50	1	phao	parent	content	whao	wow	interjection	167
 0.50	1	phao	parent	content	hao	pardon	interjection	156
 0.50	1	phoa	do	content	soa	sorry	interjection	142
-0.50	1	siora	joy	content	phiora	spirit	content	137
+0.50	1	siora	glad	content	phiora	spirit	content	137
 0.50	1	phewho	sage	content	shewho	true	content	135
 0.50	1	shao	three-group	content	whao	wow	interjection	134
 0.50	1	noshi	near (adj)	content	nophi	story	content	125

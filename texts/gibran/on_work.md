@@ -49,7 +49,7 @@ DAT 2SG DECL.COMP labor [REL ABL harmful speak come] burden be COORD labor harmf
 gibran: "Always you have been told that work is a curse and labour a misfortune."
 
 whekai mia seu thia haolu. lu thia riola. thia mua muila mo ko whuero whemura ta porua korei. whau ha whemura to thowhia ha porua seu thia to se rilowha.
-CONTR 1SG DAT 2SG speak. COND 2SG labor. 2SG LOC earth CMPR FOC far dream one purpose fulfill. SIMUL PROX dream PST born PROX purpose DAT 2SG PST PASS assign.
+CONTR 1SG DAT 2SG speak. COND 2SG labor. 2SG LOC earth CMPR FOC far dream one purpose fulfill. SIMUL PROX dream PST be-born PROX purpose DAT 2SG PST PASS assign.
 (But I say this to you. When you work, you fulfil one purpose within earth's furthest dream. When this dream was born, this purpose was assigned to you.)
 gibran: "But I say to you that when you work you fulfil a part of earth’s furthest dream, assigned to you when that dream was born,"
 
@@ -70,7 +70,7 @@ gibran: "And to love life through labour is to be intimate with life’s inmost 
 
 ```
 lu whekai thia kipona phaelo. thia tha thowhia peloma nai nela mashuri panoru [whu nia thia komeri se thekiro] tupeka nai tho haolu. mia seu thia lonae. li thia komeri siwhe [whu se thekiro] thena so sawha.
-COND CONTR 2SG pain feel. 2SG DECL.COMP born harmful be COORD flesh support [REL ON 2SG forehead PASS write] burden be DECL.COMP.CLOSE speak. 1SG DAT 2SG respond. RESTR 2SG forehead sweat [REL PASS write] thing FUT wash.
+COND CONTR 2SG pain feel. 2SG DECL.COMP be-born harmful be COORD flesh support [REL ON 2SG forehead PASS write] burden be DECL.COMP.CLOSE speak. 1SG DAT 2SG respond. RESTR 2SG forehead sweat [REL PASS write] thing FUT wash.
 (But if you feel pain, you say that birth is harmful and the support of flesh is a burden written on your forehead. I answer you: only the sweat of your forehead will wash what is written.)
 gibran: "But if you in your pain call birth an affliction and the support of the flesh a curse written upon your brow, then I answer that naught but the sweat of your brow shall wash away that which is written."
 
@@ -126,7 +126,7 @@ COND IRR [REL 2SG cherish] person LOC PROX home FUT dwell. 2SG INS warm (emotion
 gibran: "It is to build a house with affection, even as if your beloved were to dwell in that house."
 
 lu he [whu thia meropi] miona ha lureko so nuola. thia roe phaeli lo thinoe thophe. thia roe siora lureko muraki.
-COND IRR [REL 2SG cherish] person PROX fruit FUT eat. 2SG INS tender PL seed sow. 2SG INS joy fruit harvest.
+COND IRR [REL 2SG cherish] person PROX fruit FUT eat. 2SG INS tender PL seed sow. 2SG INS glad fruit harvest.
 (If the person you cherish were to eat this fruit, you sow seeds tenderly and harvest fruit with joy.)
 gibran: "It is to sow seeds with tenderness and reap the harvest with joy, even as if your beloved were to eat the fruit."
 
@@ -172,7 +172,7 @@ labor [REL PASS POT see] love be.
 gibran: "Work is love made visible."
 
 lu thia roe lothea po ma riola nela li whuo kaeli riola. thia lue riola pholeni. thia mua thunepa maewho meilo. thia lue [whu roe siora riola] miona loami howhela. ha keiro sheo whuo kaeli riola mo whelao nai.
-COND 2SG INS love POT NEG labor COORD RESTR WITHOUT like labor. 2SG ABL labor depart. 2SG LOC sacred place threshold sit. 2SG ABL [REL INS joy labor] person gift receive. PROX way THAN WITHOUT like labor CMPR good be.
+COND 2SG INS love POT NEG labor COORD RESTR WITHOUT like labor. 2SG ABL labor depart. 2SG LOC sacred place threshold sit. 2SG ABL [REL INS glad labor] person gift receive. PROX way THAN WITHOUT like labor CMPR good be.
 (If you cannot work with love and labour only without liking it, depart from the work. Sit at the threshold of a sacred place and receive gifts from people who work with joy. This course is better than labour without liking it.)
 gibran: "And if you cannot work with love but only with distaste, it is better that you should leave your work and sit at the gate of the temple and take alms of those who work with joy."
 

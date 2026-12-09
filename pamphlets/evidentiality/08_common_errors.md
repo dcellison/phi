@@ -72,7 +72,7 @@ The trail itself may be directly seen. The snake's earlier movement is inferred 
 
 ```
 thia siora phaelo.
-2SG joy feel.
+2SG glad feel.
 (You feel joy.)
 ```
 

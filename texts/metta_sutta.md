@@ -71,7 +71,7 @@ OPT 3SG [REL PL different wise person DAT 3SG DECL.COMP fitting NEG be DECL.COMP
 fausboll: "3. And let him not do anything mean for which others who are wise might reprove (him);"
 
 su theula miona nela theula limoe siora nai.
-OPT UNIV person COORD UNIV creature joy be.
+OPT UNIV person COORD UNIV creature glad be.
 (May all people and all creatures be joyful.)
 fausboll: "may all beings be happy"
 
@@ -81,7 +81,7 @@ OPT UNIV person COORD UNIV creature safe be.
 fausboll: "and secure,"
 
 su theula miona nela theula limoe siora korua phelu.
-OPT UNIV person COORD UNIV creature joy heart hold.
+OPT UNIV person COORD UNIV creature glad heart hold.
 (May all people and all creatures have joyful hearts.)
 fausboll: "may they be happy- minded."
 ```
@@ -133,12 +133,12 @@ fausboll: "5. Either seen or which are not seen,"
 fausboll: "and which live far (or) near,"
 
 [whu ki thowhia] sola [whu tiu thowhia shua].
-[REL PFV born] DISJ [REL TOWARD born come].
+[REL PFV be-born] DISJ [REL TOWARD be-born come].
 (Those who have been born or those who are coming toward birth.)
 fausboll: "either born or seeking birth,"
 
 su theula miona nela theula limoe siora korua phelu.
-OPT UNIV person COORD UNIV creature joy heart hold.
+OPT UNIV person COORD UNIV creature glad heart hold.
 (May all people and all creatures have joyful hearts.)
 fausboll: "may al] creatures be happy-minded."
 ```
@@ -170,7 +170,7 @@ fausboll: "let him not out of anger or resentment wish harm to another."
 
 ```
 thowhia phao miso lioru mua pukea nai. shia sui ha pukea miso ta lopia shorupo.
-born parent REFL life LOC danger be. 3SG DUR PROX danger REFL one child protect.
+be-born parent REFL life LOC danger be. 3SG DUR PROX danger REFL one child protect.
 (A birth parent's own life is in danger. During this danger, they protect their one child.)
 fausboll: "7, As a mother at the risk of her life watches over her own child, her only child,"
 
@@ -243,7 +243,7 @@ shia sholu sorame phelu.
 fausboll: "endowed with (perfect) vision,"
 
 pheo shia [lo morae nirelo whurashi] shena ka nai shia mawha thimu muo thowhia phao mokura so turema.
-POST 3SG [PL sense pleasant crave] calm CAUS be 3SG NONE time INTO born parent belly FUT return.
+POST 3SG [PL sense pleasant crave] calm CAUS be 3SG NONE time INTO be-born parent belly FUT return.
 (After they calm the craving for sensory pleasures, they will never return into a birth parent's belly.)
 fausboll: "after subduing greediness for sensual pleasures, will never again go to a mother’s womb."
 ```

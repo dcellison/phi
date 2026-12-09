@@ -446,6 +446,15 @@ class VocabularySchemaTests(unittest.TestCase):
         self.assertEqual(lip_pairs, [])
         self.assertFalse([w for w in content if re.search(r"w(?!h)", w)])
 
+    def test_cited_gloss_must_match_whole_words(self):
+        present = validate_examples.cited_gloss_present
+        self.assertTrue(present("mean", "mean"))
+        self.assertTrue(present("harmonize", "harmonize something"))
+        self.assertTrue(present("side effect", "side effect"))
+        self.assertFalse(present("mean", "meaning"))
+        self.assertFalse(present("fall-short", "falls-short"))
+        self.assertFalse(present("born", "be-born"))
+
     def test_search_terms_are_nonempty_and_unique(self):
         entry = self.target_entry()
         entry["search_terms"] = ["day star", "day star"]

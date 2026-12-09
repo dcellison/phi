@@ -78,7 +78,7 @@ shia sulae whetha to phelu.
 (They held a warm cloth.)
 
 tupiwha siora to phaelo.
-rabbit joy PST feel.
+rabbit glad PST feel.
 (The rabbit felt joy.)
 ```
 

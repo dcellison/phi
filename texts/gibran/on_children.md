@@ -118,7 +118,7 @@ lila ha lo thena reshi nela whuero whapi ha miona puro thia luwhi ka kelu.
 gibran: "and He bends you with His might that His arrows may go swift and far."
 
 su lila thia siora nai thia mua ha miona manuwhe luwhi kelu.
-[OPT [PURP [2SG joy be] [2SG [LOC [[PROX person] hand]] flexible become]]].
+[OPT [PURP [2SG glad be] [2SG [LOC [[PROX person] hand]] flexible become]]].
 (May you become flexible in this person's hand so that you are joyful.)
 gibran: "Let your bending in the Archer’s hand be for gladness;"
 
