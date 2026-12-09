@@ -112,9 +112,9 @@ ta ruela mawha lumae phelu. ta siru mua ha ruela nai. ha lo thena tiu ha siru wh
 (One path has no end. One marker is on this path. These things fly toward this marker. One person sends these things with these tools. This person sees this marker.)
 gibran: "The archer sees the mark upon the path of the infinite,"
 
-lila ha lo thena reshi nela whuero whapi ha miona puro thia luwhi ka kelu.
-[PURP [[PROX PL thing] [[fast COORD far] fly]]] [[[PROX person] strength] [2SG flexible [CAUS become]]].
-(This person's strength makes you flexible so that these things fly fast and far.)
+lila ha lo thena reshi nela whuero whapi ha miona kema thia luwhi ka kelu.
+[PURP [[PROX PL thing] [[fast COORD far] fly]]] [[[PROX person] strong] [2SG flexible [CAUS become]]].
+(So that these things may fly fast and far, this person's strength makes you flexible.)
 gibran: "and He bends you with His might that His arrows may go swift and far."
 
 su lila thia siora nai thia mua ha miona manuwhe luwhi kelu.
@@ -141,7 +141,7 @@ thia seu lo shia thia lothea po loa. whekai lo shia lo remo phelu. ha lo remo th
 
 lila thia phea lo shia nai thia po meloa. whekai lioru tiu luera ma whepu nela shia nua luera philo ma manolu. no thelao tha thia lo shia phea thia ka kelu tho ma mesatu.
 
-thia lo luwhi tenoa nai. ha lo tenoa nirame phelu. thia lo phomila phea lo [whu whapi] lima tekari tiso thena lue ha lo tenoa se sepho. ta ruela mawha lumae phelu. ta siru mua ha ruela nai. ha lo thena tiu ha siru whapi. ta himo miona roe ha lo tenoa ha lo thena sepho. ha miona ha siru nila. lila ha lo thena reshi nela whuero whapi ha miona puro thia luwhi ka kelu. su lila thia siora nai thia mua ha miona manuwhe luwhi kelu. ha miona [whu whapi] lima tekari tiso thena lothea. ha mureo luwhi tenoa nirame phelu. ha miona me ha tenoa lothea. ri lothea senao nai.
+thia lo luwhi tenoa nai. ha lo tenoa nirame phelu. thia lo phomila phea lo [whu whapi] lima tekari tiso thena lue ha lo tenoa se sepho. ta ruela mawha lumae phelu. ta siru mua ha ruela nai. ha lo thena tiu ha siru whapi. ta himo miona roe ha lo tenoa ha lo thena sepho. ha miona ha siru nila. lila ha lo thena reshi nela whuero whapi ha miona kema thia luwhi ka kelu. su lila thia siora nai thia mua ha miona manuwhe luwhi kelu. ha miona [whu whapi] lima tekari tiso thena lothea. ha mureo luwhi tenoa nirame phelu. ha miona me ha tenoa lothea. ri lothea senao nai.
 ```
 
 ## Translation limits

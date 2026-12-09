@@ -273,7 +273,6 @@ muko nuko
 muko puko
 mureo muro
 muro muroa
-muro puro
 muro suro
 muroa nuroa
 muwhi nuwhi
@@ -364,15 +363,12 @@ pholui pholuo
 phue phui
 phui phuri
 phuri phuro
-phuro puro
 ponu poru
 ponu sonu
 poru porua
 poru toru
 poru whoru
 porua torua
-puko puro
-puro suro
 raeli raelu
 raelu ralu
 ralu rolu
@@ -446,7 +442,6 @@ solae tolae
 solai sulai
 sone sonu
 sulae sulai
-sulai sunai
 talua telua
 teku temu
 teku teru
@@ -510,7 +505,6 @@ thua thula
 thua thuo
 thumai thunai
 thumai thurai
-thunai thuni
 thunai thurai
 thunoa thuroa
 thurai thuroi
@@ -714,7 +708,6 @@ sila whila
 siora sithora
 siru thiru
 solae sophae
-sunai thunai
 tesu whesu
 theloa wheloa
 thema whema

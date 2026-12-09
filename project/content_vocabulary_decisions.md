@@ -111,6 +111,7 @@ The register is a memory aid, not proof that Phi has no other gaps. An unnoticed
 | [Ordinary words, sixth set](#ordinary-words-sixth-set) | complete | closed | 11 |
 | [Ordinary words, seventh set](#ordinary-words-seventh-set) | complete | closed | 13 |
 | [Everyday modal words](#everyday-modal-words) | complete | closed | 3 |
+| [One root or two](#one-root-or-two) | complete | closed | 3 |
 
 ## Core material qualities
 
@@ -1112,6 +1113,14 @@ No lexical question from this batch remains outside an explicit coverage decisio
 | `CV-ORD-07` | allow, permit, and forbid | Implemented | base `saluhe` and `hinoma`, beside `lesawhi`, `po`, and `na ma` | See the complete decision under [Ordinary words, first set](#ordinary-words-first-set). |
 | `CV-ORD-83` | be able | Implemented | base ability vocabulary, beside the particle `po` | Words: `tiale`. `po` covers ability, leave, and bare possibility together, and the only word for ability was Work `pokera` (competent), which measures a performance against a criterion. By the maintainer's ruling of 2026-12-09 adjective `tiale` is able: the ability is the person's own and present. It takes its action under `lila` before `nai`, the frame canon extended on the same day from `ralu` to the three modal adjectives. |
 | `CV-ORD-84` | be obliged | Implemented | base obligation vocabulary, beside the particle `na` | Words: `naseme`. `na` runs obligation together with need and logical necessity, and the only word for obligation was `naseru`, a Commons and Work noun for one set out with its source. By the maintainer's ruling of 2026-12-09 adjective `naseme` is obliged, the counterpart of `ralu` (free) in the same `lila` frame; a `lue` phrase gives what binds. `naseru` keeps its module place, and the `naseru phelu` construction of `CV-ETH-05` stands. |
+
+## One root or two
+
+| ID | Concept | Status | Placement | Decision or return condition |
+|---|---|---|---|---|
+| `CV-ORD-85` | health beside healthy | Compositional | base `wholumi` in noun position | `thia wholumi`, `mia ku thia wholumi pula`. The lexicon held noun `sunai` (health) beside adjective `wholumi` (healthy), and the two entries defined the same condition. Canon gives every adjective its quality noun, so by the maintainer's ruling of 2026-12-09 `sunai` is retired and health is `wholumi` in noun position. |
+| `CV-ORD-86` | strength beside strong | Compositional | base `kema` in noun position | `roe kema`, `ha miona kema`. The lexicon held noun `puro` (strength) beside adjective `kema` (strong). By the maintainer's ruling of 2026-12-09 `puro` is retired and strength is `kema` in noun position; where the noun stands directly before a verb, `ku` keeps it from reading as manner. |
+| `CV-ORD-87` | intuitive beside intuit | Compositional | base `hirune` as event noun and modifier | `hirune remo`. The lexicon held adjective `thuni` (intuitive) beside verb `hirune` (intuit), and the adjective's own entry gave intuition as its noun. Neither word had been used outside its entry. By the maintainer's ruling of 2026-12-09 `thuni` is retired: an intuition is the event noun of `hirune`, and before another noun it says that a judgement came that way. |
 
 ## Prompt sources
 

@@ -8,7 +8,7 @@
 *Content words appear under their listed lexical class. A rule-supplied event or quality noun does not add another class to the entry. Function words are grouped by grammatical class.*
 
 
-## adjective (230)
+## adjective (229)
 
 | Word | Gloss |
 |---|---|
@@ -205,7 +205,6 @@
 | `thosami` | compatible |
 | `thua` | fair |
 | `thunesi` | asynchronous |
-| `thuni` | intuitive |
 | `thunoa` | dignified |
 | `thurai` | vibrant |
 | `thuroi` | resilient |
@@ -327,7 +326,7 @@
 | `thela` | how |
 | `wheno` | when |
 
-## noun (599)
+## noun (597)
 
 | Word | Gloss |
 |---|---|
@@ -706,7 +705,6 @@
 | `pukea` | danger |
 | `punoa` | society |
 | `punoki` | institution |
-| `puro` | strength |
 | `raeli` | height |
 | `rei` | eighty-one-group |
 | `relo` | symbol |
@@ -796,7 +794,6 @@
 | `sulopa` | soup |
 | `suloru` | fever |
 | `sumeri` | temperature |
-| `sunai` | health |
 | `suro` | rope |
 | `takori` | load |
 | `talua` | shoulder |

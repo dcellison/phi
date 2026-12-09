@@ -39,6 +39,7 @@ phesua
 phireo
 phiro
 piru
+puro
 rena
 rewha
 sena
@@ -51,6 +52,7 @@ shoru
 sorae
 sorai
 sorui
+sunai
 tawhi
 teluno
 thaemu
@@ -63,6 +65,7 @@ themui
 thero
 thorai
 thoru
+thuni
 tolu
 tuko
 wha
