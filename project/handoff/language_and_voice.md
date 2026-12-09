@@ -23,7 +23,7 @@ When sources disagree:
 5. The language guide and design rationale explain why.
 6. `archive/` records history and has no current authority.
 
-`canon.md` records settled cross-cutting decisions and tells lower documents what to repair. The project protocol governs how changes are made. The roadmap governs what work is active. A generated reference never outranks the JSON that generated it.
+`canon.md` records settled cross-cutting decisions and tells lower documents what to repair. The project protocol governs how changes are made. The maintainer's commands govern what work is active; `project/handoff/current_state.md` records the position and `project/deferred_questions.md` what is parked. A generated reference never outranks the JSON that generated it.
 
 ## One grammar and one organizing principle
 
@@ -217,6 +217,6 @@ For new prose, follow the current voice guide and the local file without turning
 
 Daniel often asks exploratory questions and explicitly distinguishes them from commands. Answer the question without editing when he says "just discuss," "take no action," or asks what you think. Once he gives a command such as "proceed," carry it through implementation, validation, commit, push, PR, and CI unless he sets a stopping point.
 
-He prefers direct technical explanation and will challenge decisions that hide behind process. Do not invent an audience, approval gate, or evidence burden for his personal language. At the same time, preserve the roadmap's real evidence boundaries: one maintainer cannot generate learner, listener, cultural, or community evidence by writing more confidently.
+He prefers direct technical explanation and will challenge decisions that hide behind process. Do not invent an audience, approval gate, or evidence burden for his personal language. At the same time, one maintainer cannot generate learner, listener, cultural, or community evidence by writing more confidently, so do not claim any.
 
 When a correction reveals a systemic failure, repair the process as well as the immediate item. The decision register exists because possible coinages were once lost. The peace-linguistics audit exists because combat metaphors slipped into entries. The voice guide's batch count exists because individually plausible prose repeated itself across files. Use those instruments; they were paid for already.

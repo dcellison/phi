@@ -217,9 +217,8 @@ A completed semantic prose batch normally changes:
 3. `project/content_vocabulary_decisions.json`, with reciprocal batch and candidate links.
 4. Generated `project/content_vocabulary_decisions.md`.
 5. `project/development_log.md`, normally one new D-numbered decision summarizing the batch.
-6. `project/roadmap.md`, with the remaining queue count and evidence references.
-7. Generated `documents/validation/vocabulary_prose_coverage.json`.
-8. Generated Part VII lexicon references whose source data changed, often `manual/part7_reference/lexicon/by_domain.md` and possibly the other generated indexes.
+6. Generated `documents/validation/vocabulary_prose_coverage.json`.
+7. Generated Part VII lexicon references whose source data changed, often `manual/part7_reference/lexicon/by_domain.md` and possibly the other generated indexes.
 9. `documents/reference/compounds.md` and generated `manual/part7_reference/compounds.md` when a new registered composition is accepted.
 10. A speaker-facing module chapter only when new module vocabulary is implemented or existing module guidance must change.
 
@@ -266,7 +265,7 @@ For each match or likely workaround:
 3. Replace it only when the current root improves fidelity or naturalness.
 4. Update glosses, translations, citations, compound notes, exercises, and repeated excerpts that depend on the changed line.
 5. Preserve before-state evaluation material whose old limitation is itself evidence.
-6. Record the review in `documents/evaluation/active_text_corpus_review.md` or the roadmap artifact chosen for SEM-09D.
+6. Record the review in `documents/evaluation/active_text_corpus_review.md` or `documents/evaluation/active_teaching_corpus_review.md`.
 7. Validate targeted paths first, then run the whole suite and site build.
 
 Changing an English lexicon definition is not a reason to rewrite a Phi text. A corpus passage changes because the language available to that passage improved.

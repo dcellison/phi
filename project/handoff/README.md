@@ -12,7 +12,7 @@ Before changing anything, read these sources in order:
 2. [`canon.md`](../../canon.md) for the authority order and settled language decisions.
 3. [`documents/reference/voice_for_models.md`](../../documents/reference/voice_for_models.md) in full, then the complete Humanizer skill installed for this model, before generating reader-facing Phi project prose. Locate the skill through the active installation's own skill registry rather than a remembered absolute path.
 4. [`project/development_protocol.md`](../development_protocol.md) for word creation, source material, names, semantic choices, and validation.
-5. [`project/roadmap.md`](../roadmap.md) for the execution sequence and evidence gates.
+5. [`project/deferred_questions.md`](../deferred_questions.md) for what is deliberately open or parked.
 6. [`project/content_vocabulary_coverage.md`](../content_vocabulary_coverage.md) and the generated [`project/content_vocabulary_decisions.md`](../content_vocabulary_decisions.md) for the completed migration record and any later vocabulary work.
 7. The four files beside this one for the exact handoff state and operating method.
 
@@ -81,7 +81,7 @@ A replacement model can use this opening checklist:
 1. Confirm the newest user request and whether it is a question or a command.
 2. Read AGENTS.md and canon.md. If the request creates or revises reader-facing prose, also read the full voice guide and load the full Humanizer skill.
 3. Run git status --short --branch and verify that main is clean and current.
-4. Read current_state.md, project/deferred_questions.md, and project/roadmap.md before assuming that an older sequence is still active.
+4. Read current_state.md and project/deferred_questions.md before assuming that an older sequence is still active.
 5. If revising a translation, read the translate skill and use separate source-to-Phi and Phi-to-English working views. For other corpus work, inspect the passage's declared relationship, dependencies, module vocabulary, and validated examples.
 6. Create a feature branch only after the scope is understood.
 7. Carry the work through drafting, any applicable Humanizer and voice audit, validation, commit, push, PR, and CI unless the user explicitly asks to pause.

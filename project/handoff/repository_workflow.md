@@ -22,7 +22,7 @@ Phi is maintained as repository source, generated views, and machine checks. A r
 | `tengwar/` | Current Tengwar specification, renderer outlines, and source font. |
 | `site/` | Maintained browser assets. No generated pages or data belong here. |
 | `build/` | Ignored, disposable build products such as the site and SQLite lexicon. |
-| `project/` | Operational protocol, roadmap, decisions, publishing strategy, releases, and this handoff. |
+| `project/` | Operational protocol, decisions, publishing strategy, releases, and this handoff. |
 | `scripts/` | Current validation, generation, audit, build, lookup, catalogue, and writing-system utilities; [`scripts/README.md`](../../scripts/README.md) is their maintained index. |
 | `archive/` | Historical material only. Never use it to establish current Phi. |
 

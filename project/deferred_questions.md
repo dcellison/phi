@@ -1,6 +1,6 @@
 # Deferred questions and parked work
 
-This ledger contains only questions and work that remain deliberately open or parked after maintainer review. Each entry records where the matter stands and what would bring it back into active work. Completed work belongs in the [status roadmap](roadmap.md) or [development log](development_log.md), not here. This file is a memory aid, not a source of language law; [`canon.md`](../canon.md) remains authoritative until a new decision changes it.
+This ledger contains only questions and work that remain deliberately open or parked after maintainer review. Each entry records where the matter stands and what would bring it back into active work. Completed work belongs in the [development log](development_log.md), not here. This file is a memory aid, not a source of language law; [`canon.md`](../canon.md) remains authoritative until a new decision changes it.
 
 ## Design and language questions
 

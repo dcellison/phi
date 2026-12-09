@@ -17,7 +17,7 @@ The initial retrospective covered the six semantic batches completed in PRs #346
 | **SETTLED** | Canon deliberately closes the lexical question. |
 | **OPEN** | One or more registered lexical decisions remain open in the batch even though its inherited prose migration may be complete. |
 
-Work package states in the next table use the [roadmap status vocabulary](roadmap.md#status-vocabulary).
+In the next table, **DONE** means implemented, documented, and verified at the level the row claims, and **IN PROGRESS** means begun and not yet complete.
 
 ## Current position
 
