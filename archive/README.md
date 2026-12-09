@@ -34,6 +34,7 @@ For the authority order of current documentation, see `/canon.md`.
 | `small_words_study.md` | The text survey and source-blind reading test behind the small-word and clause-relation rulings and the `ture` coinage (2026-11-24); the rules live in `/canon.md` and the registry in `documents/reference/small_words.md` |
 | `function_word_shape_audit.md` | The 113-word audit behind the function-word shape charter (2026-07-06); the ruling lives in `/canon.md` |
 | `digraph_merger_audit.md` | Every digraph word measured against its plain-consonant twin (2026-07-26); the `wh` against `w` ruling lives in `/canon.md` |
+| `listening_audit.md` | A solo listening-audit protocol (recorded comparison prompts, an observation table that was never filled, and a gate making renames wait on repeated listening trials), written by a model in July 2026 and never commissioned by the maintainer; archived 2026-12-09 (D147). Close pairs are repaired under canon's rulings *Phi's sound is liquid and airy* and *The collision rule governs content words* |
 | `synonym_carve_audit.md` | The 36-cluster near-synonym audit closing the consistency-sweeps program (2026-07-06); 13 carves completed, zero retirements |
 | `time_system_audit.md` | The survey behind the four time rulings — natural clock, age, temporal distance, frequency (2026-07-06); the rulings live in `/canon.md` |
 | `color_system_audit.md` | The survey behind the color-composes ruling (2026-07-06): seven basics match the Berlin-Kay universals, further hues compose with `welisha`; the ruling lives in `/canon.md` |

@@ -358,7 +358,7 @@ shia mioru limu miona to nai.
 (They were a beautiful young person.)
 morris: "He was a handsome young fellow,"
 
-phirae nirelo nela phena menoa kire mua shia lo mirae to nai. ha menoa kire wei mia mua ra thimu ru newu to nai. whekai pheo teku thimu mia ha to sano.
+phirae nirelo nela phenale menoa kire mua shia lo mirae to nai. ha menoa kire wei mia mua ra thimu ru newu to nai. whekai pheo teku thimu mia ha to sano.
 different pleasant COORD kind face shape LOC 3SG PL eye PST be. PROX face shape DAT 1SG LOC DIST time INTS new PST be. CONTR POST short time 1SG PROX PST know.
 (Their eyes held an unusually pleasant and kind expression. It was entirely new to me then, but I soon came to know it well.)
 morris: "with a peculiarly pleasant and friendly look about his eyes,--an expression which was quite new to me then, though I soon became familiar with it."
@@ -841,7 +841,7 @@ mia tha shia shewo luphonu miona nai tho to remo. shia whu shia po pilu thena to
 (I thought they really were a boat worker and were considering what they might take. That was my assumption.)
 morris: "I thought, Well after all, he _is_ a waterman, and is considering what he may venture to take."
 
-shia phena miona ke nai. thelao mia wei shia soli mo thena loa to rinu.
+shia phenale miona ke nai. thelao mia wei shia soli mo thena loa to rinu.
 3SG kind person INFER be. CONS 1SG DAT 3SG SOME CMPR thing give PST want.
 (They seemed kind, so I wanted to give them something more.)
 morris: "He seems such a nice fellow that I'm sure I don't grudge him a little over-payment."
@@ -972,7 +972,7 @@ morris: "\"I am fond of working in gold and fine metals; this buckle here is an 
 ## kulo — The guide
 
 ```
-lao mia ra whamoi to phelu mia la nilua to nai. thelao shia haolu to reshi tapu. shia roe phena haoni to haolu.
+lao mia ra whamoi to phelu mia la nilua to nai. thelao shia haolu to reshi tapu. shia roe phenale haoni to haolu.
 BECAUSE 1SG DIST doubt PST hold 1SG ATTEN shy PST be. CONS 3SG speak PST fast close. 3SG INS kind voice PST speak.
 (The doubt made me look a little shy of them. So they quickly broke off and spoke in a kind voice.)
 morris: "No doubt I looked a little shy of him under the influence of that doubt as to his sanity. So he broke off short, and said in a kind voice:"
@@ -992,12 +992,12 @@ COND 1SG now DAT 2SG PROX place UNIV know give. PROX 2SG FUT NEG help. 2SG PROX 
 (If I give you all the knowledge of this place now, it will not help you. You must drink it in small portions.)
 morris: "But also it is clear that it won't do to overdose you with information about this place, and that you had best suck it in little by little."
 
-lu thia tha mia whu wei thia lo mia newu punoa ka nila miona kelu tho kelomi. sheno lao thia lue soleha mia nu ta to hekawi ha wei mia ru phena so nai.
+lu thia tha mia whu wei thia lo mia newu punoa ka nila miona kelu tho kelomi. sheno lao thia lue soleha mia nu ta to hekawi ha wei mia ru phenale so nai.
 COND 2SG DECL.COMP 1SG REL DAT 2SG PL 1SG new society CAUS see person become DECL.COMP.CLOSE accept. ADD BECAUSE 2SG ABL luck 1SG ORD one PST find PROX DAT 1SG INTS kind FUT be.
 (If you accept me as the person who shows you our new society, then, since you happened to find me first, that will be very kind to me.)
 morris: "Further, I should take it as very kind in you if you would allow me to be the showman of our new world to you, since you have stumbled on me first."
 
-whekai li ha thia phena loami so nai. pai theula miona thia phea mia towe po kulo. sheloi miona thia sheo mia mo towe po kulo.
+whekai li ha thia phenale loami so nai. pai theula miona thia phea mia towe po kulo. sheloi miona thia sheo mia mo towe po kulo.
 CONTR RESTR PROX 2SG kind gift FUT be. NEAR UNIV person 2SG AS 1SG well POT guide. MANY person 2SG THAN 1SG CMPR well POT guide.
 (Still, this will only be a kind gift from you: almost anyone could guide you as well as I, and many could guide you better.)
 morris: "Though indeed it will be a mere kindness on your part, for almost anybody would make as good a guide, and many much better.\""
@@ -1012,7 +1012,7 @@ COND ADD 3SG mistaken think hold. 1SG AWAY 3SG go hard FUT NEG be. 1SG PROX PST 
 (Besides, if they held mistaken thoughts, it would not be hard for me to get away from them. That was my thought.)
 morris: "and besides I thought I could easily shake him off if it turned out that he really was mad;"
 
-thelao mia sha thia loa ru phena nai. whekai ha kelomi wei mia kethua nai. sho to haolu. mia to te haolu.
+thelao mia sha thia loa ru phenale nai. whekai ha kelomi wei mia kethua nai. sho to haolu. mia to te haolu.
 CONS 1SG QUOT.COMP 2SG give INTS kind be. CONTR PROX accept DAT 1SG hard be. QUOT.COMP.CLOSE PST speak. 1SG PST CESS speak.
 (So I said, "It is a very kind offer, but it is difficult for me to accept." Then I stopped speaking.)
 morris: "so I said: \"It is a very kind offer, but it is difficult for me to accept it, unless--\""
@@ -1077,7 +1077,7 @@ POST MANY day PL friend REFL DAT PL 1SG FUT PFV prepare.
 (After many days, the friends will have made themselves ready for us.)
 morris: "but they won't be ready for us for more than a week:"
 
-sheno thia nua mia po wepu. thia soli ru phena miona so nila. thia mua ra muila lo mia keno we po thekiro.
+sheno thia nua mia po wepu. thia soli ru phenale miona so nila. thia mua ra muila lo mia keno we po thekiro.
 ADD 2SG COM 1SG POT go. 2SG SOME INTS kind person FUT see. 2SG LOC DIST earth PL 1SG custom ALSO POT write.
 (You might also come with me. You would see some very kind people, and you could write down our customs in that country.)
 morris: "and besides, you might go with me, you know, and see some very nice people, besides making notes of our ways in Oxfordshire."
@@ -1128,7 +1128,7 @@ shia whila kirua welisha to nai. shia menoa thiku welisha to nai. shia theru ma 
 (They had sand-colored hair and a pale face, and they were not thickset.)
 morris: "being sandy-haired, rather pale, and not stout-built;"
 
-whekai ra loshi nela phena menoa kire mua shia menoa we to nai.
+whekai ra loshi nela phenale menoa kire mua shia menoa we to nai.
 CONTR DIST joyful COORD kind face shape LOC 3SG face ALSO PST be.
 (But their face also held that joyful, kind expression.)
 morris: "but his face was not wanting in that happy and friendly expression which I had noticed in his friend."
@@ -1163,7 +1163,7 @@ shia tiwa shioli to nai. shioli phea lo lemi sima to se kati.
 (Their belt was silver. The metal was cut into forms like thin threads.)
 morris: "and his belt being of filagree silver-work."
 
-shia wei mia ru phena welao philo to haolu. shia wei miso melu to siora haolu.
+shia wei mia ru phenale welao philo to haolu. shia wei miso melu to siora haolu.
 3SG DAT 1SG INTS kind good day PST speak. 3SG DAT REFL friend PST joy speak.
 (They greeted me very kindly and wished me a good day. They greeted their friend joyfully and said:)
 morris: "He gave me good-day very civilly, and greeting his friend joyously, said:"
@@ -1213,7 +1213,7 @@ new person PL hand RECP PST rub. 3SG joy PST feel.
 (The newcomer rubbed their hands with joy.)
 morris: "The newcomer rubbed his hands with glee,"
 
-whekai shia wea mia to rato. shia roe phena haoni to haolu.
+whekai shia wea mia to rato. shia roe phenale haoni to haolu.
 CONTR 3SG TOWARD 1SG PST turn. 3SG INS kind voice PST speak.
 (But they turned to me and spoke in a kind voice:)
 morris: "but turning to me, said in a friendly voice:"

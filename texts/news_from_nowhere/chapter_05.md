@@ -627,7 +627,7 @@ mia lo shia remo thumela reo phelu.
 (I mean the teaching of their minds.)
 morris: "the teaching of their minds,\" said I,"
 
-mia ha phelui to phena solae.
+mia ha phelui to phenale solae.
 1SG PROX word PST kind explain.
 (I kindly explained my phrase.)
 morris: "kindly translating my phrase."
@@ -893,7 +893,7 @@ mia phao phao phao tha mua lo whu punoa to tiwa nela lo miona wiso peloma riola 
 (My great-grandparent often says that people care deeply about history in times when society is tangled and people do harmful work to one another.)
 morris: "I have heard my great-grandfather say that it is mostly in periods of turmoil and strife and confusion that people care much about history;"
 
-ne kulo to phena seniku.
+ne kulo to phenale seniku.
 NAME kulo PST kind smile.
 (Guide smiled kindly.)
 morris: "and you know,\" said my friend, with an amiable smile,"
@@ -1074,7 +1074,7 @@ ADD PROX PL student MOST INTS pleasant person be.
 (Besides, these students are generally such pleasant people.)
 morris: "And besides, these students are generally such pleasant people;"
 
-lo shia phena nela moli nai.
+lo shia phenale nela moli nai.
 PL 3SG kind COORD gentle be.
 (They are kind and gentle.)
 morris: "so kind and sweet tempered;"

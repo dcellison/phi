@@ -27,7 +27,6 @@ helu shelu
 helui pelui
 helui phelui
 helui telui
-helui thelui
 heno keno
 heno pheno
 hieru hiru
@@ -370,13 +369,8 @@ phelu phelui
 phelu philu
 phelu shelu
 phelui pholui
-phelui thelui
 phemila phomila
-phena pheno
-phena shena
-phena thena
 pheno phewo
-phesua thesua
 phewo shewo
 phialu philu
 phielo philo
@@ -489,7 +483,6 @@ teli telo
 teli telui
 telua telui
 telua welua
-telui thelui
 temu teru
 temu tesu
 tenoa tinoa
@@ -506,13 +499,10 @@ theama thema
 theisa thesa
 thekao theko
 theko theo
-thelai thelui
 thelima theloma
 theloa theloma
 theloma thelomi
 thelomi theomi
-thelui theluo
-thelui thenui
 thelumo theluo
 thema thena
 thema thesa
@@ -728,7 +718,6 @@ palo thalo
 palo whalo
 palu shalu
 peloma theloma
-pelui thelui
 pesa thesa
 phaeli raeli
 phaeli waeli

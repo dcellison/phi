@@ -673,7 +673,8 @@
 | `phemi` | guest | /ˈɸe̞.mi/ | noun |
 | `phemila` | host | /ɸe̞.ˈmi.lä/ | noun |
 | `phemiru` | visit | /ɸe̞.ˈmi.ru/ | verb |
-| `phena` | kind | /ˈɸe̞.n̪ä/ | adjective |
+| `phemua` | inspire | /ɸe̞.ˈmu.ä/ | verb |
+| `phenale` | kind | /ɸe̞.ˈn̪ä.le̞/ | adjective |
 | `phenima` | thoughtful | /ɸe̞.ˈn̪i.mä/ | adjective |
 | `pheno` | full | /ˈɸe̞.n̪o̞/ | adjective |
 | `phenori` | ownership | /ɸe̞.ˈn̪o̞.ri/ | noun |
@@ -684,7 +685,6 @@
 | `pheroni` | fern | /ɸe̞.ˈro̞.n̪i/ | noun |
 | `pheruli` | endure | /ɸe̞.ˈru.li/ | verb |
 | `phesari` | flee | /ɸe̞.ˈsä.ri/ | verb |
-| `phesua` | inspire | /ɸe̞.ˈsu.ä/ | verb |
 | `phewani` | neighbor | /ɸe̞.ˈwä.n̪i/ | noun |
 | `phewo` | sage | /ˈɸe̞.wo̞/ | noun |
 | `phialu` | water | /ɸi.ˈä.lu/ | noun |
@@ -1023,6 +1023,7 @@
 | `suro` | rope | /ˈsu.ro̞/ | noun |
 | `sute` | happen | /ˈsu.t̪e̞/ | verb |
 | `ta` | one | /ˈt̪ä/ | numeral |
+| `tae` | BETWEEN | /ˈt̪ä.e̞/ | preposition |
 | `takori` | load | /t̪ä.ˈko̞.ri/ | noun |
 | `taleri` | virtuous | /t̪ä.ˈle̞.ri/ | adjective |
 | `talome` | restore | /t̪ä.ˈlo̞.me̞/ | verb |
@@ -1073,7 +1074,6 @@
 | `theala` | heal | /θe̞.ˈä.lä/ | verb |
 | `theali` | fitting | /θe̞.ˈä.li/ | adjective |
 | `theama` | care | /θe̞.ˈä.mä/ | verb |
-| `thei` | BETWEEN | /ˈθe̞.i/ | preposition |
 | `theisa` | loud | /θe̞.ˈi.sä/ | adjective |
 | `thekamu` | intervene | /θe̞.ˈkä.mu/ | verb |
 | `thekao` | acknowledge | /θe̞.ˈkä.o̞/ | verb |
@@ -1090,7 +1090,6 @@
 | `theloa` | truth | /θe̞.ˈlo̞.ä/ | noun |
 | `theloma` | justice | /θe̞.ˈlo̞.mä/ | noun |
 | `thelomi` | lake | /θe̞.ˈlo̞.mi/ | noun |
-| `thelui` | sanctuary | /θe̞.ˈlu.i/ | noun |
 | `thelumo` | ritual | /θe̞.ˈlu.mo̞/ | noun |
 | `theluo` | steward | /θe̞.ˈlu.o̞/ | noun |
 | `thema` | guardian | /ˈθe̞.mä/ | noun |
@@ -1104,6 +1103,7 @@
 | `thenoi` | falls-short | /θe̞.ˈn̪o̞.i/ | verb |
 | `thenoki` | sustain | /θe̞.ˈn̪o̞.ki/ | verb |
 | `thenui` | direct | /θe̞.ˈn̪u.i/ | adjective |
+| `thenule` | sanctuary | /θe̞.ˈn̪u.le̞/ | noun |
 | `theo` | read | /ˈθe̞.o̞/ | verb |
 | `theomi` | trust | /θe̞.ˈo̞.mi/ | verb |
 | `theonu` | attend | /θe̞.ˈo̞.n̪u/ | verb |

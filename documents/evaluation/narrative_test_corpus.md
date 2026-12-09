@@ -270,7 +270,7 @@ lumoi leo wonepa nai. molupa phou wonepa nai.
 lantern ABOVE table be. box BELOW table be.
 (The lantern is above the table. The box is below the table.)
 
-ruela thue thepalu wepu. ruela thei moru nela luphore nai.
+ruela thue thepalu wepu. ruela tae moru nela luphore nai.
 path THROUGH garden go. path BETWEEN wall COORD river be.
 (A path goes through the garden. The path is between the wall and the river.)
 

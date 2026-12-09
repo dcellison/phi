@@ -103,7 +103,7 @@ The protocol is a quality checklist, not a burden-of-proof process. Phi is a per
   - The designed opener/closer paradigms are the sole same-class exception in the current inventory: each grammatical clause pair shares its first syllable and contrasts final `a` with `o`
   - A content-word candidate may stand one step from a function word where position disambiguates; add a useful warning to `usage_notes` when running speech could still invite confusion
   - **Never let `wh` against `w` be the only difference** between a candidate and any existing word, in any position and whatever the word classes. Most English speakers merge the two sounds, so the pair would be one word for them; the validator rejects it outright and no baseline grandfathers it. The other three digraphs may stand beside their plain consonants, judged by ear
-  - That `wh` line is the only one of its kind and sets no precedent for the other three digraphs. Phi specifies how a word should sound and expects care in the saying, rather than reshaping its vocabulary to survive every accent's substitutions. A hard contrast is the speaker's to master; `wh` against `w` was barred because the majority pronunciation no longer holds it at all, so nothing is left to master. The accepted variants in `documents/reference/phonetics.md` section 5.2 show the working policy: each names a permitted realization and then keeps the contrast
+  - That `wh` line is the only one of its kind and sets no precedent for the other three digraphs. Phi specifies how a word should sound and expects care in the saying, rather than reshaping its vocabulary to survive every accent's substitutions. A hard contrast is the speaker's to master; `wh` against `w` was barred because the majority pronunciation no longer holds it at all, so nothing is left to master. Canon's ruling *One pronunciation* is the working policy: the lexicon IPA is how a word is said, and no substitute realization is accepted
   - For natural opposites (left/right, give/take), prefer maximal phonetic dissimilarity, never a minimal pair
   - Prefer three syllables unless the concept truly belongs to the daily round: the two-syllable space is the most collision-congested (about five thousand legal forms, heavily grandfathered), while three syllables offer more than 360,000 legal forms and remain the absolute lexical maximum
 
@@ -123,7 +123,7 @@ The protocol is a quality checklist, not a burden-of-proof process. Phi is a per
 ### Step 5: Compositional Testing
 - Can this word combine with others meaningfully?
 - Does it maintain Phi's aesthetic when spoken?
-- Does it remain distinct in careful and conversational speech?
+- Does it remain distinct at a careful pace and at a quick one?
 - Does it improve the intended expressions without creating a broader ambiguity?
 
 ### Step 6: Canonical Entry and Teaching

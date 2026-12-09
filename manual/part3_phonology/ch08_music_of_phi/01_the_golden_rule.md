@@ -31,7 +31,7 @@ The same method works through longer routes:
 - `nulae` (*nu.la.e*) moves from rounded `u` through `a` to front `e`.
 - `lothea` (*lo.the.a*) keeps its final `e.a` as two syllables under one smooth movement.
 
-Record a few attempts if hearing the boundary from inside the word proves difficult. The recording is evidence about one attempt, not a verdict on the speaker's accent.
+Record a few attempts if hearing the boundary from inside the word proves difficult. The recording is evidence about one attempt, not a verdict on the speaker.
 
 ## No third consecutive vowel
 

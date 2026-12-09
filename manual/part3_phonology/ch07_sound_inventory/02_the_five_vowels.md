@@ -2,9 +2,9 @@
 
 ## One target for each letter
 
-Phi uses **a, e, i, o, u**. In careful reference speech, each letter aims at one vowel quality and does not turn into a diphthong. An English speaker may need particular care with `e` and `o`, since the vowels in words such as "day" and "go" usually move before they finish.
+Phi uses **a, e, i, o, u**. Each letter aims at one vowel quality and does not turn into a diphthong. An English speaker may need particular care with `e` and `o`, since the vowels in words such as "day" and "go" usually move before they finish.
 
-Each accent will land around these targets in its own way. Phi asks that the five categories remain distinct and that adjacent vowels stay in separate syllables.
+The five targets hold in every word and at every pace, and adjacent vowels stay in separate syllables.
 
 | Vowel | IPA | Mouth position | Approximate model |
 |-------|-----|----------------|-------------------|

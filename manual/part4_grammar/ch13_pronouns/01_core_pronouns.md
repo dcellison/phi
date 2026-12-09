@@ -21,7 +21,7 @@ Phi has four singular personal pronouns: one for the speaker, one for the addres
 
 **mia shea lothea.** — I love peace.
 
-In careful speech, **mia** has two syllables: stressed **mi**, then a separate unstressed **a**. The same hiatus pattern unites all four core pronouns.
+The pronoun **mia** has two syllables: stressed **mi**, then a separate unstressed **a**. The same hiatus pattern unites all four core pronouns.
 
 ## thia: the addressee
 

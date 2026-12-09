@@ -11,7 +11,7 @@ Phi is maintained as repository source, generated views, and machine checks. A r
 | `documents/grammar/` | Canonical grammar inventories for particles, complementizers, numerals, prepositions, and conversation practice. |
 | `documents/reference/` | Current phonology, phonetics, compounds, taught patterns, language overview, and model voice. |
 | `documents/design/` | Design rationale, including modifier-first syntax and the measurement refusal. |
-| `documents/evaluation/` | Capability, corpus, vocabulary, listening, peace-linguistic, and solo-evaluation records. |
+| `documents/evaluation/` | Capability, corpus, vocabulary, peace-linguistic, and solo-evaluation records. |
 | `documents/modules/` | Eight active vocabulary profiles and profile assessments. |
 | `documents/validation/` | Committed baselines and migration evidence. |
 | `manual/` | Complete teaching reference and generated Part VII views. |

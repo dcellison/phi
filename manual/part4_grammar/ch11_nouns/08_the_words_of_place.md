@@ -59,7 +59,7 @@ PL fish BELOW bridge go.
 (The fish pass below the bridge.)
 ```
 
-The neighborhood: *noe* (behind), *neo* (in front of), *sio* (beside), *thei* (between two), *thoa* (among many), *roa* (around).
+The neighborhood: *noe* (behind), *neo* (in front of), *sio* (beside), *tae* (between two), *thoa* (among many), *roa* (around).
 
 ```
 misheko noe tomi nulae.
@@ -68,7 +68,7 @@ cat BEHIND pot sleep.
 ```
 
 ```
-womu thei wi shiro nai.
+womu tae wi shiro nai.
 home BETWEEN two tree be.
 (The house stands between two trees.)
 ```
@@ -112,7 +112,7 @@ mountain FAR village be.
 Near and far are judgements. *hirawo* (distance) names the separation before either judgement is made:
 
 ```
-shia thei wi silawo hirawo masue.
+shia tae wi silawo hirawo masue.
 3SG BETWEEN two village distance measure.
 (They measure the distance between the two villages.)
 ```

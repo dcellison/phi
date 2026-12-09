@@ -83,8 +83,8 @@ Likewise, the five pillars are a strong artistic identity, not cultural neutrali
 |---|---|---|
 | State Phi's primary identity rather than treating it as an auxlang | **Done** | Revisit only if actual use changes the purpose. |
 | Establish clear handling for names and outside source material | **Done** | Preserve the distinction between productive Phi-form names and source material that remains outside Phi passages. |
-| Add phoneme-aware collision analysis | **Partial** | The audit and baseline exist; prioritize only collisions confirmed by listening evidence. |
-| Define acceptable accented and conversational pronunciation | **Ready for evidence** | Record careful and conversational speech, then test listeners across language backgrounds. |
+| Add phoneme-aware collision analysis | **Done** | The audit and baseline exist. Close pairs are repaired by renaming the rarer member on the maintainer's ear (D146, D148). |
+| Define acceptable accented and conversational pronunciation | **Closed** | The maintainer ruled on 2026-12-09 that Phi has one pronunciation and accepts no variant (D147). |
 | Test real scenarios and sustained philosophical discussion | **Partial** | Fifteen regression dialogues and eight profiles exist; transformation, repair, independent-reader, and longer-form tests remain. |
 | Run a learner study before stronger ease or cognitive-effect claims | **Evidence required** | Begin only when a small outside cohort and an ethical observation plan exist. |
 

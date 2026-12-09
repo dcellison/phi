@@ -540,9 +540,9 @@
 | `phelira` | mistaken | a person, belief, statement, or course presently in error |
 | `phelu` | hold | holding a thought, view, or other mental content |
 | `phelui` | word | a conventional form recalled and understood as one unit |
+| `phemua` | inspire | an idea or possibility becoming newly imaginable to someone |
 | `phenima` | thoughtful | careful thought that includes another person's needs or circumstances |
 | `pherami` | depend | an analyzed requirement relation between system elements |
-| `phesua` | inspire | an idea or possibility becoming newly imaginable to someone |
 | `phiketu` | contradict | logical incompatibility between claims under shared conditions |
 | `philima` | biodiversity | a scoped and measured account of living variation |
 | `phiora` | spirit | animating presence, disposition, or nonmaterial character considered as spirit |
@@ -749,7 +749,7 @@
 | `phari` | pen | an implement used to put writing or drawing into a visible record |
 | `phelotu` | format | a communication form selected for sending and receiving meaning |
 | `phelui` | word | a basic lexical or grammatical unit used in expression |
-| `phena` | kind | consideration made audible in a reply or choice of words |
+| `phenale` | kind | consideration made audible in a reply or choice of words |
 | `phenima` | thoughtful | consideration made visible in speech or response |
 | `phiketu` | contradict | a precise conflict that clarification may confirm or dissolve |
 | `phimei` | lip | a movable part of the mouth used in shaping speech |
@@ -970,7 +970,7 @@
 | `phemi` | guest | a person temporarily received through hospitality |
 | `phemila` | host | one side of a temporary hospitality relation |
 | `phemiru` | visit | company held through a temporary guest relation |
-| `phena` | kind | benevolent regard expressed through conduct towards another person |
+| `phenale` | kind | benevolent regard expressed through conduct towards another person |
 | `phenori` | ownership | socially defined powers and claims over a thing, place, or resource |
 | `phewani` | neighbor | a social relation created by recurring proximity |
 | `phewo` | sage | a person regarded by others as having practical or reflective wisdom |
@@ -1055,12 +1055,12 @@
 | `thekao` | acknowledge | acknowledging another participant or their stated position |
 | `thelane` | dialogue | a shared practice for examining disagreement while consensus stays open |
 | `theloma` | justice | fair standing and accountable response within shared life and institutions |
-| `thelui` | sanctuary | a refuge established and maintained through a social or institutional practice |
 | `thelumo` | ritual | an observance recognised or maintained among participants |
 | `theluo` | steward | an accountable role in caring for shared resources or collective life |
 | `thema` | guardian | a continuing social role of protective responsibility |
 | `themoka` | treasure | a person, place, living thing, object, or memory cherished within a relationship |
 | `thenoki` | sustain | resources and work that keep a group functioning |
+| `thenule` | sanctuary | a refuge established and maintained through a social or institutional practice |
 | `theomi` | trust | reliance placed within a social relationship |
 | `thepalu` | garden | ground that may be tended and used in common |
 | `therema` | tradition | an inheritance received within a community or lineage |
@@ -1214,7 +1214,7 @@
 | `phari` | pen | a tool that feeds ink into controlled marks |
 | `phelasi` | shelf | a made surface supported above the floor |
 | `phelotu` | format | the shaped presentation of content |
-| `phesua` | inspire | creative desire or direction awakened by another person, act, or work |
+| `phemua` | inspire | creative desire or direction awakened by another person, act, or work |
 | `phielo` | glass | a manufactured material shaped into windows, vessels, and optical objects |
 | `philu` | candle | a made light source that combines a wick with consumable fuel |
 | `phisoe` | creative | making or action that puts an idea into a new practical or artistic form |
@@ -1354,7 +1354,7 @@
 | `phaelu` | peaceful | peacefulness held as a settled disposition |
 | `phamo` | console | companionship and comfort directed specifically towards grief |
 | `pharuki` | celebrate | joy given an outward communal or personal form |
-| `phesua` | inspire | an urge or hopeful energy stirred in the inspired person |
+| `phemua` | inspire | an urge or hopeful energy stirred in the inspired person |
 | `pula` | wish | wanting an outcome to occur |
 | `puro` | strength | the inward capacity to continue under felt pressure |
 | `rashowe` | excited | heightened glad energy around a present or expected event |
@@ -1413,7 +1413,7 @@
 | `parelu` | deserve | deservingness distinguished from inherent worth and rights |
 | `peloma` | harmful | damage, suffering, or lost capacity as grounds for evaluating conduct and conditions |
 | `peshu` | lie | knowing deception distinguished from an honest mistake |
-| `phena` | kind | benevolent regard visible in conduct towards another person |
+| `phenale` | kind | benevolent regard visible in conduct towards another person |
 | `phenima` | thoughtful | attention to another person's likely needs or experience before action |
 | `ralu` | free | freedom considered in relation to coercion and imposed restraint |
 | `renoa` | liberate | an imposed constraint removed so that another person's course opens |
@@ -2309,8 +2309,8 @@
 | `rotiku` | dance | dance performed as part of a ceremony or repeated observance |
 | `shoraku` | interpret | interpretation where exact communal or ceremonial wording matters |
 | `teli` | bell | a bell used to open, close, or gather attention around an observance |
-| `thelui` | sanctuary | a sanctuary that may also be set apart through sacred observance |
 | `thelumo` | ritual | meaning carried through an enacted and often repeated form |
+| `thenule` | sanctuary | a sanctuary that may also be set apart through sacred observance |
 | `therema` | tradition | a transmitted observance or account with enacted significance |
 | `thoepa` | sacred | a person, place, time, or object treated with reverence in ceremony |
 | `thole` | practice | a repeated observance whose form carries shared or personal meaning |
@@ -2474,8 +2474,8 @@
 | `thalo` | walk | a walking route across a place |
 | `thaluro` | ocean | a global water expanse divided into named regions by convention |
 | `thelomi` | lake | water contained within a surrounding area of land |
-| `thelui` | sanctuary | a place designated for refuge or protection |
 | `thenui` | direct | a route that reaches its destination without an intervening detour |
+| `thenule` | sanctuary | a place designated for refuge or protection |
 | `thepalu` | garden | a place identified by ongoing cultivation or care |
 | `theru` | thick | a relatively large distance between opposing surfaces or across a cross-section |
 | `thiku` | small | limited extent considered as a whole rather than along one axis |

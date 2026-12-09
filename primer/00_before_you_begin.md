@@ -4,7 +4,7 @@ This prelude needs one short sitting. After that, everything in the primer is Ph
 
 ## The vowels
 
-Phi distinguishes five vowels. In careful reference pronunciation, each has the same target wherever it occurs:
+Phi distinguishes five vowels. Each has the same target wherever it occurs:
 
 | Letter | IPA | First approach |
 |---|---|---|
@@ -16,15 +16,15 @@ Phi distinguishes five vowels. In careful reference pronunciation, each has the 
 
 The **a** row uses a mouth position because English keywords move with the accent. Open the jaw comfortably and keep the tongue low near the centre, without rounding the lips.
 
-"Held pure" describes the careful form. English often glides a vowel, so *note* drifts towards "no-oot." A Phi vowel keeps one quality from start to finish. Accents may shift the exact quality, but the five contrasts stay distinct and adjacent vowels remain separate syllables.
+"Held pure" means one quality from start to finish. English often glides a vowel, so *note* drifts towards "no-oot." A Phi vowel does not move, and adjacent vowels remain separate syllables.
 
 ## The consonants
 
-Ten consonants, **h k l m n p r s t w**, are all close to their English sounds. Three refinements can grow with practice: **t** and **n** touch the teeth rather than the ridge behind them, while **r** is a light tap as in Spanish *pero*. Four more sounds are written with two letters each:
+Ten consonants, **h k l m n p r s t w**, are all close to their English sounds. Three ask for a small adjustment: **t** and **n** touch the teeth rather than the ridge behind them, and **r** is a light tap as in Spanish *pero*. Four more sounds are written with two letters each:
 
 | Written | Sound |
 |---|---|
-| ph | a soft f made with both lips, like blowing out a candle gently |
+| ph | breath between both lips, like blowing out a candle gently; the teeth stay out of it |
 | th | as in **th**ink (never as in *this*) |
 | sh | as in **sh**ade |
 | wh | an airy w, as in the old-fashioned **wh**ich (w with breath in it) |

@@ -6,7 +6,7 @@ Phi writes four consonant sounds with two roman letters: **ph, th, sh, wh**. Eac
 
 The digraphs give Phi much of its audible breath, but they do not reveal a word's meaning. `shiro` is a tree and `shelomu` is understanding. Any association a speaker hears belongs to the whole word, not to a secret definition inside `sh`.
 
-| Digraph | Reference IPA | Description | Useful approach |
+| Digraph | IPA | Description | Useful approach |
 |---------|---------------|-------------|-----------------|
 | ph | /ɸ/ | voiceless bilabial fricative | air between the lips, without the teeth |
 | th | /θ/ | voiceless dental fricative | English "think" |
@@ -17,7 +17,7 @@ The digraphs give Phi much of its audible breath, but they do not reveal a word'
 
 For **ph** /ɸ/, bring the lips close without sealing them and send air through the narrow gap. The teeth take no part. A hand in front of the mouth should feel steady air rather than the brief release of `p`.
 
-Conversational [f] is accepted. Learning /ɸ/ still gives a speaker access to the shared reference pronunciation and to the contrast between continuous `ph` and the brief closure of `p`.
+English spelling will suggest [f], made with the lower lip against the upper teeth. That is another sound. If the teeth want to join in, round the lips a little, as if cooling a spoonful of soup, and they stay out of the way.
 
 - `phirole` /ɸi.ˈro̞.le̞/ (elegant)
 - `nophi` /ˈn̪o̞.ɸi/ (story)
@@ -26,7 +26,7 @@ Conversational [f] is accepted. Learning /ɸ/ still gives a speaker access to th
 
 For **th** /θ/, rest the tongue tip lightly between the teeth or just behind the upper front teeth, then let air pass through the gap without voice. A hand on the throat helps distinguish the quiet vocal folds of English "think" from the vibration in "this".
 
-A mildly affricated [t̪θ] is accepted. The important contrast is that `th` remains distinguishable from `t`, `s`, and `ph`.
+Let the air flow from the first instant, with no stop in front of it. `th` has three near neighbours to stay clear of: `t`, `s`, and `ph`.
 
 - `thomari` /θo̞.ˈmä.ri/ (courage)
 - `thesua` /θe̞.ˈsu.ä/ (mindful)
@@ -45,7 +45,7 @@ For **sh** /ʃ/, raise the front of the tongue behind the tooth ridge and leave 
 
 For **wh** /ʍ/, take the lip and tongue position for `w` but leave the vocal folds quiet. Some English accents preserve this difference in "which" and "witch". Speakers who do not have it can begin with a softly whispered `w`.
 
-Conversational [w̥] and [hw] are accepted. In each case, keep `wh` distinct from voiced `w` so that pairs of Phi words do not collapse into one another.
+The voice waits for the vowel. A `wh` that begins voiced has become `w`, and Phi keeps the two apart.
 
 - `whemura` /ʍe̞.ˈmu.rä/ (dream)
 - `whelani` /ʍe̞.ˈlä.n̪i/ (welcome)

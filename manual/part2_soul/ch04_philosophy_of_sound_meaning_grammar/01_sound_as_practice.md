@@ -14,6 +14,6 @@ Repetition may turn these gestures into cues. A familiar fricative or vowel boun
 
 The Buddhist tradition names Right Speech as a practice: truthful, kind, useful. Every word leaves the body as breath, an intention riding out on air, and Phi's phonology keeps that departure audible: a fricative made almost entirely of breath, a vowel allowed to finish. The speaker answers Right Speech's questions; the sound keeps the asking close to the mouth.
 
-There is a cost to record. The fricatives that do much of this work are not universal: /θ/ and /ʍ/ are rare sounds, and some learners will need sustained practice or accepted conversational variants. Phi accepts that difficulty as part of its particular sound, not as a test of character. Careful reference pronunciation remains available, and accented speech remains Phi when its contrasts and syllable count can be recovered.
+There is a cost to record. The fricatives that do much of this work are not universal: /ɸ/, /θ/, and /ʍ/ are rare sounds, and some learners will need sustained practice before they come. Phi accepts that difficulty as part of its particular sound, not as a test of character. It does not ease the cost by letting a nearer sound stand in: the four breaths are what the language sounds like.
 
 The practice is not to speak at one approved speed. Give every vowel its own syllable, keep the contrasts available to the listener, and notice the breath carrying the sentence. In an emergency, mindful Phi may be quick. At a bedside, it may be slow. Presence, not tempo, is the discipline in the mouth.

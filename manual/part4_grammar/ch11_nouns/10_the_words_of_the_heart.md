@@ -30,7 +30,7 @@ The adjective states, worn with *nai*:
 | *phaeli* | tender |
 | *hurao* | patient |
 | *shaelo* | brave |
-| *phena* | kind |
+| *phenale* | kind |
 | *thoruna* | proud |
 
 ```

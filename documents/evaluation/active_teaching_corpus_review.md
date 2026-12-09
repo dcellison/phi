@@ -486,7 +486,7 @@ The reference-documents pass reviews the five language-facing files under `docum
 | `reference/language_guide.md` | Revised | The three samples end in periods and lint for the first time; the mindful-building sample takes the ruled descriptor position and the corpus gloss labels; the greeting header stops calling love a greeting; §2.2 stops saying the particles name how a claim is known; the former alternate rendering's back-translation matches `muroa` (fertile); the old title-case furniture takes sentence case; the learning path gains the breath-given-shape line. |
 | `reference/compounds.md` | Reviewed | The registry checks against the completed lexicon and its recent Part VII reconciliation. Claimed saturated; no change. |
 | `reference/phonology_rules.md` | Revised | The digraph-onset case stops illustrating itself with single-consonant syllables; the structural hierarchy gains the charter's missing frame tier and the content-shaped classes; the dead `reference_grammar.md` pointer becomes the live grammar directory and compact grammar. |
-| `reference/phonetics.md` | Revised | The hiatus section's three phantom words, one of them spelled out as ko-a-la, become `phaelo`, `mioru`, and `lue` from the lexicon, and the section gains the second-step line. The listening-audit pointer checks out: that file exists. |
+| `reference/phonetics.md` | Revised | The hiatus section's three phantom words, one of them spelled out as ko-a-la, become `phaelo`, `mioru`, and `lue` from the lexicon, and the section gains the second-step line. |
 
 ### Lexical and canonical result
 
@@ -527,7 +527,7 @@ All fourteen files under `documents/evaluation/` are reviewed, the sweep's last 
 | File | State | Finding and disposition |
 |---|---|---|
 | `modifier_first_invariant_audit.md` | Revised | The predicate-clause row gains the predicative complement under the later complement-order ruling, and the span counts move into the review's own past tense. |
-| `listening_audit.md` | Revised | The intro opens on its concrete stake, one consonant between past and future, and the closing pointer now names the assessment's recommendation table, which actually holds the open questions. |
+| `listening_audit.md` | Archived | Revised in this pass, then archived on 2026-12-09 (D147): the maintainer never commissioned a listening audit. |
 | `solo_evaluation_tasks.md` | Revised | The intro adds the rehearsal-not-audience line. |
 | `language_assessment.md` | Revised | The minimal-pair baseline and content-root counts now match the current lexicon, and the tempo criticism addresses the teaching Phi actually gives, since no current document claims the language cannot be spoken fast. |
 | `work_craft_repair_vocabulary_audit.md` | Reviewed | Headings move to sentence case; the preserved before-state is otherwise exact against the register and module. Claimed saturated. |

@@ -19,7 +19,7 @@ Prepositions over clauses are the five hiatus-shaped clause relators `lao` (BECA
 | `neo` | FRONT | in front of, facing | `wheo neo womu nai.` (The elder is in front of the house.) |
 | `noe` | BEHIND | behind, at the rear of | `misheko noe tomi nulae.` (The cat sleeps behind the pot.) |
 | `sio` | BESIDE | beside, alongside | `lo peloru sio ruela thuroa.` (The flowers grow beside the path.) |
-| `thei` | BETWEEN | between (two) | `womu thei wi shiro nai.` (The house stands between two trees.) |
+| `tae` | BETWEEN | between (two) | `womu tae wi shiro nai.` (The house stands between two trees.) |
 | `thoa` | AMONG | among (many) | `wheo thoa lo lopia nai.` (The elder is among the children.) |
 | `roa` | AROUND | around, encircling | `lo lopia roa therona rotiku.` (The children dance around the fire.) |
 

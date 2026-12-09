@@ -56,7 +56,7 @@ Lexical words have at most three syllables without exception, including module w
 
 Content words use two or three syllables. Two-syllable space is crowded and belongs mainly to frequent daily concepts. Three syllables are normal and provide ample room. Four syllables do not signal semantic breadth and cannot enter vocabulary.
 
-Careful IPA keeps penultimate stress, separate adjacent vowels, dental `t` and `n`, the four fricative digraphs `/ɸ θ ʃ ʍ/`, and a tap or trill for `r`. Conversational variants are accepted when contrasts and syllable count remain recoverable. Accent and tempo are not moral registers.
+The lexicon IPA is Phi's one pronunciation: penultimate stress, separate adjacent vowels, dental `t` and `n`, unaspirated stops, the four fricative digraphs `/ɸ θ ʃ ʍ/`, and a tap or trill for `r`. No variant is accepted, and `ph` is never [f]. The July 2026 list of accepted conversational and accented variants was withdrawn on 9 December 2026 (D147) as never the maintainer's ruling; do not restore it or describe any substitution as accepted. Pace is free and is not a moral register.
 
 ## Productive names
 

@@ -1,10 +1,11 @@
 {
-  "word": "phena",
+  "word": "phenale",
   "gloss": "kind",
-  "ipa": "/ˈɸe̞.n̪ä/",
+  "ipa": "/ɸe̞.ˈn̪ä.le̞/",
   "syllables": [
     "phe",
-    "na"
+    "na",
+    "le"
   ],
   "pos": "adjective",
   "search_terms": [
@@ -12,18 +13,18 @@
     "considerate",
     "kindly"
   ],
-  "description": "'phena' is benevolent regard made visible in how someone acts or responds; it fits a small courtesy, patient help, or a choice that takes another person's wellbeing seriously. 'ruesha' (compassionate) is drawn specifically by suffering, while 'moli' (gentle) stays with low force or mild manner whether or not kindness motivated it.",
-  "articulatory_notes": "Bring the lips close without sealing them and pass unvoiced air through the gap for 'ph', then move into true-mid front 'e'. Place the tongue tip against the backs of the upper teeth for voiced dental 'n', let the voice continue through the nose, and open into central 'a'. Stress falls on 'phe'.",
-  "sound_symbolism": "The word begins in breath between the lips and settles into the hum of a dental nasal before the mouth opens on 'a'. Its small, even movement suits a quality often known through ordinary gestures rather than display.",
-  "usage_notes": "The quality-noun rule supplies kindness. Before a verb, 'phena' describes the manner of the act, which keeps one considerate response from becoming a permanent claim about the actor's character.",
+  "description": "'phenale' is benevolent regard made visible in how someone acts or responds; it fits a small courtesy, patient help, or a choice that takes another person's wellbeing seriously. 'ruesha' (compassionate) is drawn specifically by suffering, while 'moli' (gentle) stays with low force or mild manner whether or not kindness motivated it.",
+  "articulatory_notes": "Bring the lips close without sealing them and pass unvoiced air through the gap for 'ph', then move into true-mid front 'e'. Place the tongue tip against the backs of the upper teeth for voiced dental 'n', let the voice continue through the nose, and open into stressed central 'a'. Lift the tip to the alveolar ridge for lateral 'l', let the voice pass along its sides, and close on true-mid front 'e'.",
+  "sound_symbolism": "The word begins in breath between the lips, settles into the hum of a dental nasal, and runs on through 'l'. Nothing in it is struck, which suits a quality known through ordinary gestures more than display.",
+  "usage_notes": "The quality-noun rule supplies kindness. Before a verb, 'phenale' describes the manner of the act, which keeps one considerate response from becoming a permanent claim about the actor's character.",
   "examples": [
     {
-      "phi": "shia phena lonae.",
+      "phi": "shia phenale lonae.",
       "translation": "They respond kindly."
     }
   ],
   "pillars": {
-    "secular-buddhist-philosophy": "'phena' gives loving-kindness a place in ordinary conduct: a reply, gift, or refusal may wish another person well without surrendering truth or boundaries.",
+    "secular-buddhist-philosophy": "'phenale' gives loving-kindness a place in ordinary conduct: a reply, gift, or refusal may wish another person well without surrendering truth or boundaries.",
     "peace-linguistics-practices": "Kindness changes how difficult speech is delivered. It appears in timing, wording, tone, or a response that leaves the other person's dignity intact."
   },
   "semantic_domains": {

@@ -184,7 +184,7 @@ Status: Parked. Raised by D146 on 2026-12-07.
 
 Until D146 the validator's collision rule compared letters, so a fricative digraph against an unrelated consonant passed as two changes. Counting sounds brought 199 pairs into view that were already in the lexicon, such as `kelu` (become) against `phelu` (hold) and `shelu` (book). They are grandfathered in a dated section of `documents/validation/minimal_pairs_baseline.txt`, which may only shrink.
 
-None has been judged. Most set a fricative against a stop, a nasal, or a liquid, which is a stronger contrast than `l` against `r`. The ones worth a look are those that also share a part of speech and a field of use, the test D146 used. Take them up on the maintainer's word.
+D148 on 2026-12-09 removed one of them with `thelui`. None of the rest has been judged. Most set a fricative against a stop, a nasal, or a liquid, which is a stronger contrast than `l` against `r`. The ones worth a look are those that also share a part of speech and a field of use, the test D146 used. Take them up on the maintainer's word.
 
 ### Lexical relations between content words
 

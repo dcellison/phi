@@ -2,7 +2,7 @@
 
 Phi writes ten consonants with one roman letter each: **m, n, p, t, k, l, r, s, h, w**. The four consonant digraphs come on the next page. Keeping the groups separate matters for spelling, not for rank; `sh` is as much one consonant sound as `s` is.
 
-| Consonant | Reference IPA | Type | Useful approach |
+| Consonant | IPA | Type | Useful approach |
 |-----------|---------------|------|-----------------|
 | m | /m/ | nasal | English "mother" |
 | n | /n̪/ | dental nasal | tongue at the back of the upper teeth |
@@ -19,7 +19,7 @@ Phi writes ten consonants with one roman letter each: **m, n, p, t, k, l, r, s, 
 
 A stop briefly closes the vocal tract and then releases it. **P** /p/ closes at the lips. **T** /t̪/ places the tongue tip against the back of the upper teeth. **K** /k/ closes farther back, where the tongue meets the soft palate.
 
-The careful reference stops are unaspirated. Put a hand near the mouth while comparing the `p` in English "pin" with the `p` in "spin"; the second has much less of a following puff. Light aspiration from a speaker's accent is accepted in conversational Phi because aspiration distinguishes no words.
+Phi's stops are unaspirated. Put a hand near the mouth while comparing the `p` in English "pin" with the `p` in "spin"; the second has much less of a following puff, and it is the one Phi uses.
 
 - `wepu` /ˈwe̞.pu/ (go)
 - `tomi` /ˈt̪o̞.mi/ (pot)
@@ -27,7 +27,7 @@ The careful reference stops are unaspirated. Put a hand near the mouth while com
 
 ## The nasals: m and n
 
-For **m** /m/, close the lips while voice and air continue through the nose. For **n** /n̪/, make the same kind of nasal sound with the tongue at the back of the upper teeth. The dental placement is the careful target; alveolar [n], made on the ridge just behind the teeth, remains an accepted accent variant.
+For **m** /m/, close the lips while voice and air continue through the nose. For **n** /n̪/, make the same kind of nasal sound with the tongue at the back of the upper teeth. English makes its `n` on the ridge just behind them, so the tongue has a short way forward to travel.
 
 - `mia` /ˈmi.ä/ (I)
 - `lumani` /lu.ˈmä.n̪i/ (family)
@@ -35,7 +35,7 @@ For **m** /m/, close the lips while voice and air continue through the nose. For
 
 ## The liquids: l and r
 
-For **l** /l/, touch the tongue to the ridge behind the upper teeth and let air pass along its sides. For the reference **r**, use either a trill /r/, with repeated contact at that ridge, or a tap /ɾ/, with one quick contact. Both belong to careful Phi. Conversational [ɹ], familiar from many English accents, is accepted as well.
+For **l** /l/, touch the tongue to the ridge behind the upper teeth and let air pass along its sides. For **r**, use either a trill /r/, with repeated contact at that ridge, or a tap /ɾ/, with one quick contact. Both are Phi. The English `r`, in which the tongue touches nothing, is not.
 
 - `lothea` /lo̞.ˈθe̞.ä/ (love)
 - `shelira` /ʃe̞.ˈli.rä/ (forest)

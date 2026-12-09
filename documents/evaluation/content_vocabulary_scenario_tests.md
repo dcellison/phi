@@ -341,7 +341,7 @@ PROX village FAR DIST village be.
 Phi can also measure a chosen path and describe the journey in bodily time:
 
 ```
-shia thei wi silawo ruela masue.
+shia tae wi silawo ruela masue.
 3SG BETWEEN two village path measure.
 (They measure the path between the two villages.)
 
@@ -353,7 +353,7 @@ path two day walk be.
 These are useful facts, but neither gives the separation between the villages. A winding path may grow longer after a bridge closes while the villages stay where they are. Travel time changes again with the ground and the traveller. The quality noun of `wuero` (far) is marked in the same way as largeness and longness:
 
 ```
-shia thei wi silawo wuero masue.
+shia tae wi silawo wuero masue.
 3SG BETWEEN two village far measure.
 (They measure the farness between the two villages.)
 ```
@@ -386,7 +386,7 @@ wi wetha lonai kolo nai. wi wetha waleru kolo ma nai.
 two cloth width equal be. two cloth length equal NEG be.
 (The two pieces of cloth have equal width but different lengths.)
 
-shia thei wi silawo hirawo masue.
+shia tae wi silawo hirawo masue.
 3SG BETWEEN two village distance measure.
 (They measure the distance between the two villages.)
 ```

@@ -356,7 +356,7 @@ hope LOC now pleasant PST PFV become.
 (The hope had now become pleasant.)
 morris: "that was now become a pleasure,"
 
-shia whu shea nela therilu phelu philo to soliru. shia we whu hiso nai philo to soliru. shia we whu seniku phena phelu philo to soliru.
+shia whu shea nela therilu phelu philo to soliru. shia we whu hiso nai philo to soliru. shia we whu seniku phenale phelu philo to soliru.
 3SG REL peace COORD rest hold day PST hope. 3SG ALSO REL clean be day PST hope. 3SG ALSO REL smile kind hold day PST hope.
 (They hoped for days that hold peace and rest. They hoped, too, for days that are clean. They hoped, too, for days that hold a smiling kindness.)
 morris: "for days of peace and rest, and cleanness and smiling goodwill."

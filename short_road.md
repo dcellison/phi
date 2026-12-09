@@ -4,9 +4,9 @@
 
 ## Let the vowels finish
 
-The greeting and the dog first appeared as glimpses. Here they become examples. Phi has five vowels, each kept full in careful speech. Its syllables are open, and adjacent vowels remain separate: `kia` is **ki · a**, while `lohau` is **lo · ha · u**. Stress falls on the next-to-last syllable, so `lohau` leans on **ha**.
+The greeting and the dog first appeared as glimpses. Here they become examples. Phi has five vowels, each kept full. Its syllables are open, and adjacent vowels remain separate: `kia` is **ki · a**, while `lohau` is **lo · ha · u**. Stress falls on the next-to-last syllable, so `lohau` leans on **ha**.
 
-Careful speech also distinguishes `ph`, `th`, `sh`, and `wh`. Conversational Phi may move faster and carry an accent. Enough of each word's shape must remain for a listener to recover it.
+Phi also has four breathed sounds, `ph`, `th`, `sh`, and `wh`, and each is made one way: the first of them with the two lips and never the teeth. Conversation may move faster. The sounds stay the same.
 
 ## One organizing principle
 

@@ -112,7 +112,7 @@ aesop: "and, to escape the blazing sunshine, threw himself down in the welcome s
 ### The moral
 
 ```
-moli nela phena sharemi porua korei.
+moli nela phenale sharemi porua korei.
 gentle COORD kind persuade purpose fulfill.
 (Gentleness and kind persuasion fulfill the purpose.)
 aesop: "Gentleness and kind persuasion win"
@@ -123,7 +123,7 @@ CONTR coerce purpose NEG fulfill COORD loud shout purpose NEG fulfill.
 aesop: "where force and bluster fail."
 ```
 
-**Notes:** The verb `sharemi` is persuasion, communicative influence that still leaves an answer to the listener. The adjective `phena` supplies the source's kindness rather than building it into persuasion itself. Aesop uses "win" and "fail" for success against a stated aim, so the Phi pair says that one method fulfills the purpose and the others do not. The marker `whekai` makes that contrast audible. Coercion and loud shouting each receive a complete clause, so both failures stay plain. The verb `kawhera` takes the coercive sense of force in this moral, while `theisa kapura`, loud shouting, is the audible part of bluster. The story's final flight into shade leaves Aesop's claim open to the reader's judgment.
+**Notes:** The verb `sharemi` is persuasion, communicative influence that still leaves an answer to the listener. The adjective `phenale` supplies the source's kindness rather than building it into persuasion itself. Aesop uses "win" and "fail" for success against a stated aim, so the Phi pair says that one method fulfills the purpose and the others do not. The marker `whekai` makes that contrast audible. Coercion and loud shouting each receive a complete clause, so both failures stay plain. The verb `kawhera` takes the coercive sense of force in this moral, while `theisa kapura`, loud shouting, is the audible part of bluster. The story's final flight into shade leaves Aesop's claim open to the reader's judgment.
 
 ## Complete translation
 
@@ -138,7 +138,7 @@ roe nu ta teku kema howeli lo wethalu shuna roa laniru miona weloni to reshi tir
 
 sileta to pa kerui loa. mua thorui shia kerui loa moli to nai nela pheo nitho howeli puko pelui to te nai whu laniru miona mua nirelo sulae wethalu to phae nela shia nia miso lo talua wethalu to ka ralu manolu. sileta kerui loa mo sulae to kelu. shia mo sulae to kelu. miona miso koma wethalu to leiro. shia miso komeri to hewe. pheo laeno shemu shia ru sukaro to kelu. thelao shia lue miso weloni miso wethalu to natu. shia wethalu to leiro. sio ruela ta shiro to whano. lila miona lue whu thape sileta kerui phesari miona wea muila muo whu shia whelani shiro shomelu miso to wapho.
 
-moli nela phena sharemi porua korei. whekai kawhera porua ma korei nela theisa kapura porua ma korei.
+moli nela phenale sharemi porua korei. whekai kawhera porua ma korei nela theisa kapura porua ma korei.
 ```
 
 ## Translation limits
@@ -164,6 +164,6 @@ moli nela phena sharemi porua korei. whekai kawhera porua ma korei nela theisa k
 | pulled off | pulled from the body, then released | Two verbs hold the source motion and result. |
 | blazing sunshine | brightness of the burning Sun | A relative clause places the burning with the Sun while its brightness remains the thing escaped. |
 | escape and threw himself down | fled from the burning brightness and threw themself toward the earth | `phesari` states the danger-shaped departure; the reflexive action and downward direction remain explicit. |
-| kind persuasion | `phena sharemi` | Kindness modifies the neutral persuasion verb. |
+| kind persuasion | `phenale sharemi` | Kindness modifies the neutral persuasion verb. |
 | win and fail | fulfill purpose and not fulfill purpose | The stated contest aim supplies the measure of success. |
 | force and bluster | coercion and loud shouting | The moral's force narrows to constrained choice; bluster narrows to its audible action. |

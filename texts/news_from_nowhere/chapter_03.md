@@ -156,7 +156,7 @@ LOC 1SG society LOC PL 3SG person concept MANY person AS seat full HAB become.
 (In my own society, many people in that category habitually become as stuffed as seats.)
 morris: "as most women of our time are."
 
-lo wethalu thei tholua punoa wethalu kire nela serao punoa siloma wethalu kire to whano. whekai ha nuwi to nai. lo wethalu noe ha kire sola ra kire to ma wepu.
+lo wethalu tae tholua punoa wethalu kire nela serao punoa siloma wethalu kire to whano. whekai ha nuwi to nai. lo wethalu noe ha kire sola ra kire to ma wepu.
 PL garment BETWEEN ancient society garment shape COORD old society simple garment shape PST stand. CONTR PROX clear PST be. PL garment BEHIND PROX shape DISJ DIST shape PST NEG go.
 (Their clothing stood between the style of an ancient society and a simpler style from an old society. Clearly, however, it followed neither.)
 morris: "In short, their dress was somewhat between that of the ancient classical costume and the simpler forms of the fourteenth century garments, though it was clearly not an imitation of either:"
@@ -166,7 +166,7 @@ PL cloth light COORD bright PST be. PL cloth DAT season well PST be.
 (The fabrics were light and bright, and well suited to the season.)
 morris: "the materials were light and gay to suit the season."
 
-lo miona nila ru nirelo thena to nai. lo miona menoa kire ru phena nela siora to nai.
+lo miona nila ru nirelo thena to nai. lo miona menoa kire ru phenale nela siora to nai.
 PL person see INTS pleasant thing PST be. PL person face shape INTS kind COORD joy PST be.
 (They were a genuine pleasure to look at, with such kind and happy expressions.)
 morris: "As to the women themselves, it was pleasant indeed to see them, they were so kind and happy-looking in expression of face,"
@@ -272,7 +272,7 @@ CONTR PROX FEW berry AS REL 2SG LOC PROX morning LOC PROX place POT find berry g
 (Still, these few berries are as good as what you could find here this morning.)
 morris: "however, there are a few about as good as you will get them anywhere in Hammersmith this morning.\""
 
-ne selomi shia koma to phena palo. lo mia kelua nurome to pa nuola.
+ne selomi shia koma to phenale palo. lo mia kelua nurome to pa nuola.
 NAME selomi 3SG head PST kind touch. PL 1SG morning meal PST INCH eat.
 (Weaver patted their head kindly, and we began to eat breakfast.)
 morris: "Robert patted her on the head in a friendly manner; and we fell to on our breakfast,"
@@ -328,7 +328,7 @@ DUR 1SG PROX PL write read REL 1SG feel thing tell DAT 2SG hard be.
 (It is hard to tell you what I felt while I read the writing.)
 morris: "It is difficult to tell you how I felt as I read these words,"
 
-lao wi mia melu mia to kuelo nila mia tha mia menoa mia korua ru roke to ka nila tho to ho remo. thei lo mia maeli teku thimu to manolu.
+lao wi mia melu mia to kuelo nila mia tha mia menoa mia korua ru roke to ka nila tho to ho remo. tae lo mia maeli teku thimu to manolu.
 BECAUSE two 1SG friend 1SG PST curious see 1SG DECL.COMP 1SG face 1SG heart INTS move PST CAUS see DECL.COMP.CLOSE PST ASSUM think. BETWEEN PL 1SG quiet short time PST stay.
 (Because both my friends looked at me inquisitively, I assumed that my face showed how deeply my heart had been moved. Silence stayed between us for a little while.)
 morris: "and I suppose my face showed how much I was moved, for both my friends looked curiously at me, and there was silence between us for a little while."
@@ -364,7 +364,7 @@ COND PL 2SG want. PL 2SG ON PROX one different name POT tie.
 (If you wish, you may attach one other name to it.)
 morris: "and add William to it if you please.\""
 
-ne kulo roe koma wei mia phena kiroa to loa. whekai la weshoru kire leo ne selomi menoa to wepu. shia to haolu. su mia thilou wei thia peloma ma nai. whekai thia lue kua shua. pi no wei mia shane. mia roa ha kire lo thena kuelo nai. mia lo shelu welao remotha phelu.
+ne kulo roe koma wei mia phenale kiroa to loa. whekai la weshoru kire leo ne selomi menoa to wepu. shia to haolu. su mia thilou wei thia peloma ma nai. whekai thia lue kua shua. pi no wei mia shane. mia roa ha kire lo thena kuelo nai. mia lo shelu welao remotha phelu.
 NAME kulo INS head DAT 1SG kind sign PST give. CONTR ATTEN anxious shape ABOVE NAME selomi face PST go. 3SG PST speak. OPT 1SG inquire DAT 2SG harmful NEG be. CONTR 2SG ABL where come. POL IMP DAT 1SG tell. 1SG AROUND PROX shape PL thing curious be. 1SG PL book good reason hold.
 (Guide nodded kindly to me, but a trace of anxiety crossed Weaver's face. They said, "I hope my question does not harm you. But where do you come from? Please tell me. I am curious about such things, and I have good bookish reasons.")
 morris: "Dick nodded kindly to me; but a shade of anxiousness passed over the weaver's face, and he said--\"I hope you don't mind my asking, but would you tell me where you come from? I am curious about such things for good reasons, literary reasons.\""
@@ -420,7 +420,7 @@ quiet weave person CAUS POT NEG stay. 3SG PST speak.
 (Silence could not hold Weaver. They spoke:)
 morris: "Quoth the irrepressible weaver:"
 
-kona phena phewani. thia phoe soli torua ra shelira to sano.
+kona phenale phewani. thia phoe soli torua ra shelira to sano.
 VOC kind neighbor. 2SG ANT SOME year DIST forest PST know.
 ("Dear neighbour, you knew that forest some years ago.")
 morris: "\"Dear neighbour, since you knew the Forest some time ago,"
@@ -586,7 +586,7 @@ PURP 2SG ABL brain PL small net POT wash 2SG now OUT.OF home labor NEC take.
 (You must take up work outside the home now, so that you may wash the little nets out of your brain.)
 morris: "Really, it is about time for you to take to some open-air work, so that you may clear away the cobwebs from your brain.\""
 
-selomi miona to phena hola. ra limu miona wea shia to wepu. shia selomi miona meshoi to moli palo. shia roe hola haoni to haolu.
+selomi miona to phenale hola. ra limu miona wea shia to wepu. shia selomi miona meshoi to moli palo. shia roe hola haoni to haolu.
 weave person PST kind laugh. DIST young person TOWARD 3SG PST go. 3SG weave person cheek PST gentle touch. 3SG INS laugh voice PST speak.
 (Weaver laughed kindly. The young person walked over, gently touched their cheek, and spoke with laughter in their voice:)
 morris: "The weaver only laughed good-humouredly; and the girl went up to him and patted his cheek and said laughingly,"
@@ -681,7 +681,7 @@ CONTR PROX zero surprise NEC be. BECAUSE 2SG journey PST PFV do.
 (But there need be no surprise in that, because you have travelled.)
 morris: "But surely there need be no wonder in that, since you have been travelling;"
 
-thia lo haolu ha to ka nuwi nila. thia mua whu lo miona wiso phena ma nai lo muila laniru to ki phoa.
+thia lo haolu ha to ka nuwi nila. thia mua whu lo miona wiso phenale ma nai lo muila laniru to ki phoa.
 2SG PL speak PROX PST CAUS clear see. 2SG LOC REL PL person RECP kind NEG be PL earth journey PST PFV do.
 (Your words made one thing clear: you have travelled through lands where people are unkind to one another.)
 morris: "and clearly from all you have been saying, in unsocial countries."
@@ -973,7 +973,7 @@ shia raelu to nai. shia whila nuelo to nai. shia ru mioru to nai.
 (They were tall, dark-haired, and very beautiful.)
 morris: "The man himself was tall, dark-haired, and exceedingly handsome,"
 
-shia menoa kire phea lo phirae miona menoa kire phena to nai. whekai shia roe la thoruna kire to roke.
+shia menoa kire phea lo phirae miona menoa kire phenale to nai. whekai shia roe la thoruna kire to roke.
 3SG face shape AS PL different person face shape kind PST be. CONTR 3SG INS ATTEN proud shape PST move.
 (Their face was as kind as the other people's faces. Still, they moved in a rather proud way.)
 morris: "and though his face was no less kindly in expression than that of the others, he moved with that somewhat haughty mien"
@@ -1200,7 +1200,7 @@ CONS UNIV 1SG PST rise. PL 1SG INTO door place PST go.
 (So we all rose and went into the doorway.)
 morris: "so we all got up and went into the porch,"
 
-mua neo ra lokue rolutha lo mia to hasi. thei rolutha wi laeno wolea kema kerou welisha kalora to whano. mia ha rolutha to na morae.
+mua neo ra lokue rolutha lo mia to hasi. tae rolutha wi laeno wolea kema kerou welisha kalora to whano. mia ha rolutha to na morae.
 LOC FRONT DIST place wagon PL 1SG PST wait. BETWEEN wagon two long wood strong stone color horse PST stand. 1SG PROX wagon PST NEC sense.
 (A wagon waited for us in front of the doorway. A strong, stone-coloured horse stood between its two long wooden shafts. I could not help noticing the wagon.)
 morris: "before which, with a strong grey horse in the shafts, stood a carriage ready for us which I could not help noticing."
@@ -1230,7 +1230,7 @@ PURP PL young person PL 1SG depart see PL 3SG INTO door place PST PFV come. PL p
 (The young people had come into the doorway to watch us leave. They waved to us.)
 morris: "The girls, who had come into the porch to see us off, waved their hands to us;"
 
-selomi miona roe koma phena kiroa to loa. muhena miona phea sulai koma mulu kiroa to luwae loa.
+selomi miona roe koma phenale kiroa to loa. muhena miona phea sulai koma mulu kiroa to luwae loa.
 weave person INS head kind sign PST give. dust person AS musician head low sign PST graceful give.
 (Weaver nodded kindly, and the dust-worker bowed as gracefully as a musician.)
 morris: "the weaver nodded kindly; the dustman bowed as gracefully as a troubadour;"

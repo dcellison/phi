@@ -46,7 +46,7 @@ solarpunk: "Solarpunk can be utopian, just optimistic, or concerned with the str
 ### What the solutions must do
 
 ```
-ha lo keiro ha lo porua phelu. lo mia whuo lo whu lue tholua lioru se phelure kenua welira. lu lo panuri henoi ma nai. lo mia lo shia thua phanuli. lu lo panuri lorua nai. lo mia lo shia phowe. lu lo panuri henoi nai. lo mia tha lo shia henoi ma nai tho sherewa ma panoru. lu lo panuri lorua ma nai. lo mia tha lo shia lorua nai tho sherewa ma panoru. lo mia wei wiso nela wei whu lo mia phowe muila mo phena phoa.
+ha lo keiro ha lo porua phelu. lo mia whuo lo whu lue tholua lioru se phelure kenua welira. lu lo panuri henoi ma nai. lo mia lo shia thua phanuli. lu lo panuri lorua nai. lo mia lo shia phowe. lu lo panuri henoi nai. lo mia tha lo shia henoi ma nai tho sherewa ma panoru. lu lo panuri lorua ma nai. lo mia tha lo shia lorua nai tho sherewa ma panoru. lo mia wei wiso nela wei whu lo mia phowe muila mo phenale phoa.
 PROX PL way PROX PL purpose hold. PL 1SG WITHOUT PL REL ABL ancient life PASS store energy thrive. COND PL resource ENOUGH NEG be. PL 1SG PL 3SG fair allocate. COND PL resource abundant be. PL 1SG PL 3SG share. COND PL resource ENOUGH be. PL 1SG DECL.COMP PL 3SG ENOUGH NEG be DECL.COMP.CLOSE claim NEG support. COND PL resource abundant NEG be. PL 1SG DECL.COMP PL 3SG abundant be DECL.COMP.CLOSE claim NEG support. PL 1SG DAT RECP COORD DAT REL PL 1SG share earth CMPR kind do.
 (These ways have these purposes. We thrive without energy stored from ancient life. If resources are not enough, we allocate them fairly. If resources are abundant, we share them. If resources are enough, we do not support the claim that they are not enough. If resources are not abundant, we do not support the claim that they are abundant. We act more kindly toward one another and toward the earth we share.)
 solarpunk: "Solutions to thrive without fossil fuels, to equitably manage real scarcity and share in abundance instead of supporting false scarcity and false abundance, to be kinder to each other and to the planet we share."
@@ -215,7 +215,7 @@ solarpunk: "Solarpunk recognizes science fiction as not just entertainment but a
 ### 14. Three futures countered
 
 ```
-ha moenu tha lila ta shao wireo weni ma shua shia phoa tho rinu. mua ta weni muila sheramu lumeo. nu wi weni thei sheloi panuri phelu miona nela phina panuri phelu miona ta whu se po ma phae kopharu phelu. mua nu ta shao weni lo phenori phelu punoki punoa karami phelu. ha porua woe wireo ma nai. lo mia shia po ruweli.
+ha moenu tha lila ta shao wireo weni ma shua shia phoa tho rinu. mua ta weni muila sheramu lumeo. nu wi weni tae sheloi panuri phelu miona nela phina panuri phelu miona ta whu se po ma phae kopharu phelu. mua nu ta shao weni lo phenori phelu punoki punoa karami phelu. ha porua woe wireo ma nai. lo mia shia po ruweli.
 PROX culture DECL.COMP PURP one three-group future imagine NEG come 3SG do DECL.COMP.CLOSE want. LOC one imagine earth slow die. ORD two imagine BETWEEN MANY resource hold person COORD FEW resource hold person one REL PASS POT NEG open barrier hold. LOC ORD one three-group imagine PL ownership hold institution society authority hold. PROX purpose FAR future NEG be. PL 1SG 3SG POT access.
 (This culture wants to act so that three imaginings of the future do not come. In one imagining, the earth dies slowly. The second imagining holds one barrier that cannot be opened between a person holding many resources and a person holding few. In the third imagining, institutions that hold ownership hold society's authority. This purpose is not far in the future. We can access it.)
 solarpunk: "Solarpunk wants to counter the scenarios of a dying earth, an insuperable gap between rich and poor, and a society controlled by corporations. Not in hundreds of years, but within reach."
@@ -401,7 +401,7 @@ ha moenu senalu towe kelitho nela mioru shemoli. shia towe noporu nela liro phen
 
 ha moenu mioru wireo weni po nai. shia li wirona po nai sola shia wea mo welao muila lo whu miona meloa keiro po theama thona shia mawha peloma wireo weni nai. lao mua lo mia muila ru pukeri nela ru kipona si shua lo mia lo keiro phelona. li lo pukea shanewi henoi ma nai.
 
-ha lo keiro ha lo porua phelu. lo mia whuo lo whu lue tholua lioru se phelure kenua welira. lu lo panuri henoi ma nai. lo mia lo shia thua phanuli. lu lo panuri lorua nai. lo mia lo shia phowe. lu lo panuri henoi nai. lo mia tha lo shia henoi ma nai tho sherewa ma panoru. lu lo panuri lorua ma nai. lo mia tha lo shia lorua nai tho sherewa ma panoru. lo mia wei wiso nela wei whu lo mia phowe muila mo phena phoa.
+ha lo keiro ha lo porua phelu. lo mia whuo lo whu lue tholua lioru se phelure kenua welira. lu lo panuri henoi ma nai. lo mia lo shia thua phanuli. lu lo panuri lorua nai. lo mia lo shia phowe. lu lo panuri henoi nai. lo mia tha lo shia henoi ma nai tho sherewa ma panoru. lu lo panuri lorua ma nai. lo mia tha lo shia lorua nai tho sherewa ma panoru. lo mia wei wiso nela wei whu lo mia phowe muila mo phenale phoa.
 
 ha moenu wireo lunale nela phenima whu lo miona ka remo thena nela liona keiro nela lo whu se po phoa repora nai. lila lo mia mua ha wireo kamo lo shia se po phoa.
 
@@ -431,7 +431,7 @@ ha moenu tha sui luera kowanu nela lo thesori somaki sano weni nophi wiso to ka 
 
 lo thesori somaki sano weni nophi lo miona monelu ka po kelu thona lo shia we shaweri keiro nai. ha moenu ha lo thena miratu.
 
-ha moenu tha lila ta shao wireo weni ma shua shia phoa tho rinu. mua ta weni muila sheramu lumeo. nu wi weni thei sheloi panuri phelu miona nela phina panuri phelu miona ta whu se po ma phae kopharu phelu. mua nu ta shao weni lo phenori phelu punoki punoa karami phelu. ha porua woe wireo ma nai. lo mia shia po ruweli.
+ha moenu tha lila ta shao wireo weni ma shua shia phoa tho rinu. mua ta weni muila sheramu lumeo. nu wi weni tae sheloi panuri phelu miona nela phina panuri phelu miona ta whu se po ma phae kopharu phelu. mua nu ta shao weni lo phenori phelu punoki punoa karami phelu. ha porua woe wireo ma nai. lo mia shia po ruweli.
 
 ha moenu helia pilewa moenu nela lo pai sila keiro nela lo pai sila thewaki sekaru phaliso nela lo miso ketora terura kealo keiro sone. ha lo terura kelitho. ha moenu muila lothea.
 

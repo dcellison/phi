@@ -1,10 +1,10 @@
 {
-  "word": "phesua",
+  "word": "phemua",
   "gloss": "inspire",
-  "ipa": "/ɸe̞.ˈsu.ä/",
+  "ipa": "/ɸe̞.ˈmu.ä/",
   "syllables": [
     "phe",
-    "su",
+    "mu",
     "a"
   ],
   "pos": "verb",
@@ -12,19 +12,19 @@
   "search_terms": [
     "awaken possibility"
   ],
-  "description": "A song may make a listener want to create, while a neighbour's experiment may open a course they had not imagined. 'phesua' awakens an urge, idea, or sense of possibility in another person, especially around creative action. 'nomela' (encourage) strengthens confidence for an action already in view.",
-  "articulatory_notes": "Narrow the space between the lips for unvoiced 'ph' and release the breath onto unrounded front 'e' at middle height. Bring the tongue blade near the alveolar ridge for stressed 's', send air through the groove, and round into high-back 'u'. Preserve the 'u.a' hiatus by opening the jaw into a separate final central 'a'.",
-  "sound_symbolism": "Soft breath narrows to the clear stream of 's', then the final hiatus opens the mouth wide. Possibility seems to gain room inside the form.",
-  "usage_notes": "The inspirer or source comes first, and the affected person comes before the verb. A later clause can name the idea, feeling, or work that follows, since inspiration does not guarantee a particular response. As a noun, 'phesua' is inspiration.",
+  "description": "A song may make a listener want to create, while a neighbour's experiment may open a course they had not imagined. 'phemua' awakens an urge, idea, or sense of possibility in another person, especially around creative action. 'nomela' (encourage) strengthens confidence for an action already in view.",
+  "articulatory_notes": "Narrow the space between the lips for unvoiced 'ph' and release the breath onto unrounded front 'e' at middle height. Close the lips fully for 'm' while the voice passes through the nose, then open them, rounded, into stressed high-back 'u'. Preserve the 'u.a' hiatus by opening the jaw into a separate final central 'a'.",
+  "sound_symbolism": "The lips nearly meet for 'ph' and close for 'm', then the final hiatus opens the mouth wide. Possibility seems to gain room inside the form.",
+  "usage_notes": "The inspirer or source comes first, and the affected person comes before the verb. A later clause can name the idea, feeling, or work that follows, since inspiration does not guarantee a particular response. As a noun, 'phemua' is inspiration.",
   "examples": [
     {
-      "phi": "thia mia phesua.",
+      "phi": "thia mia phemua.",
       "translation": "You inspire me."
     }
   ],
   "pillars": {
     "solarpunk-values": "A working garden, repair practice, or shared system can make a different future imaginable because someone can see it already taking form.",
-    "art-nouveau-aesthetics": "An organic line or crafted object may prompt another maker to see a form that was not available to them before. 'phesua' names that awakening without making imitation the required result."
+    "art-nouveau-aesthetics": "An organic line or crafted object may prompt another maker to see a form that was not available to them before. 'phemua' names that awakening without making imitation the required result."
   },
   "semantic_domains": {
     "cognition": "an idea or possibility becoming newly imaginable to someone",

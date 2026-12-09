@@ -6,9 +6,9 @@ This document provides the definitive guide to the pronunciation of the Phi lang
 
 Phi's phonetic system is built on three core principles:
 
-1.  **A teachable reference:** Lexicon IPA records one careful pronunciation so examples, recordings, and tools have a shared target.
-2.  **Accent tolerance:** Phi accepts predictable variants when lexical contrasts and syllable count remain recoverable. The four fricatives (/ɸ/, /θ/, /ʃ/, /ʍ/) are cross-linguistically marked and require explicit teaching rather than claims of universal ease.
-3.  **Systematic contrast:** The distinction between single consonants and digraphs, and the separate syllables of vowel hiatus, support word recognition. Actual intelligibility remains a matter for listening evidence.
+1.  **One pronunciation:** Lexicon IPA records how each word is said, so examples, recordings, and tools share a single target.
+2.  **Honest difficulty:** The four fricatives (/ɸ/, /θ/, /ʃ/, /ʍ/) are cross-linguistically marked and require explicit teaching rather than claims of universal ease.
+3.  **Systematic contrast:** The distinction between single consonants and digraphs, and the separate syllables of vowel hiatus, support word recognition. Whether a given pair of words is distinct enough is judged by ear.
 
 ## 2. Consonant Pronunciation
 
@@ -29,7 +29,7 @@ Phi's phonetic system is built on three core principles:
 
 These two-letter combinations represent a single, distinct sound.
 
-*   **ph** /ɸ/ - A voiceless bilabial fricative. It is the sound of blowing out a candle, made only with the lips, without the teeth touching the lip (as in English /f/).
+*   **ph** /ɸ/ - A voiceless bilabial fricative. It is the sound of blowing out a candle, made only with the lips. The teeth do not touch the lip: English /f/ is a different sound and is not Phi's `ph`.
 *   **th** /θ/ - A voiceless dental fricative, as in the English word "**th**in".
 *   **sh** /ʃ/ - A voiceless postalveolar fricative, as in the English word "**sh**ip".
 *   **wh** /ʍ/ - A voiceless 'w' sound, preserved in some English dialects in the word "**wh**ich" (as opposed to "witch").
@@ -52,25 +52,27 @@ As defined in `phonology_rules.md`, all vowel pairs are pronounced in **hiatus**
 *   **`mioru`** (beautiful) is pronounced /mi.ˈo̞.ru/ (three syllables: mi-o-ru), not /mio̞.ru/.
 *   **`lue`** (ABL) is pronounced /ˈlu.e̞/ (two syllables: lu-e), not a glided /lwe̞/.
 
-This rule is fundamental to the reference rhythm. Conversational speech may shorten the vowels and the transition between them, but both syllables remain present and no pair becomes a diphthong or single long vowel. The hiatus is Phi's signature rhythm: where English glides, Phi takes the second step.
+This rule is fundamental to Phi's rhythm. Quick speech may shorten the vowels and the transition between them, but both syllables remain present and no pair becomes a diphthong or single long vowel. The hiatus is Phi's signature rhythm: where English glides, Phi takes the second step.
 
-## 5. Careful and Conversational Pronunciation
+## 5. One Pronunciation
 
-### 5.1. Careful reference
+### 5.1. The standard
 
-Use the lexicon IPA for teaching, deliberate reading, citation, and canonical recordings: full vowel hiatus, penultimate stress, dental /t̪ n̪/, /ɸ θ ʃ ʍ/, and a trill or tap for `r`. This is a reference target, not a test of belonging.
+The lexicon IPA is Phi's pronunciation in teaching, reading, conversation, and recordings alike: full vowel hiatus, penultimate stress, dental /t̪ n̪/, unaspirated stops, /ɸ θ ʃ ʍ/, and a trill or tap for `r`. Phi has no separate conversational or accented standard.
 
-### 5.2. Accepted conversational and accented variants
+### 5.2. Pace and practice
 
-- `/ɸ/` may be [f].
-- `/ʍ/` may be [w̥] or [hw], but it remains distinct from voiced `w`.
-- `r` may be [r], [ɾ], or [ɹ].
-- Dental /t̪ n̪/ may be alveolar [t n] because Phi has no dental-alveolar contrast.
-- Stops may carry light aspiration when an accent supplies it; aspiration is not contrastive.
-- `/θ/` may be mildly affricated [t̪θ], but it remains distinct from `t`, `s`, and `ph`.
-- Vowels may be shorter and may vary within recognizable five-vowel regions, but adjacent vowels remain separate syllables and no vowel contrast may merge.
+Pace is free. Quick speech shortens durations and changes nothing else: each vowel keeps its quality and its own syllable, and each consonant keeps its place and manner.
 
-These variants describe an initial acceptance policy to test, not a complete catalogue of future accents. A listener's repeated difficulty belongs in `documents/evaluation/listening_audit.md`; it should not be dismissed as incorrect accent or converted directly into a rename.
+A habit carried over from another language is something to practise out of. It is not an alternative form. These are the ones an English speaker most often brings:
+
+- [f], with the lower lip against the upper teeth, for `ph`. `ph` is /ɸ/, made with the two lips alone.
+- Voiced [w] for `wh`. `wh` is /ʍ/, with the vocal folds quiet until the vowel.
+- English [ɹ] for `r`. `r` is a trill or a tap.
+- `t` and `n` made on the ridge behind the teeth. Both are dental.
+- A puff of air after `p`, `t`, or `k`. The stops are unaspirated.
+- A stop at the start of `th`. `th` is breath throughout and stays clear of `t`, `s`, and `ph`.
+- A glide on `e` or `o`. Each vowel keeps one quality.
 
 ### 5.3. Source material
 

@@ -15,7 +15,7 @@ Success would mean that speakers can:
 - preserve names, testimony, technical facts, harmful terminology, and tradition-specific concepts without silently adopting them as core vocabulary;
 - repair misunderstanding and separate comprehension from agreement;
 - discuss ecological stewardship, commons, mutual aid, consent, accountability, accessibility, technology, and collective futures with enough precision for disagreement;
-- use careful or conversational pronunciation without losing the language's contrasts;
+- pronounce Phi as the lexicon records it, at any pace;
 - learn from materials whose difficulty and effects are described honestly;
 - influence future development through observed use rather than being recruited as evidence for claims already decided.
 
@@ -43,7 +43,7 @@ Success would mean that speakers can:
 | **EVIDENCE** | Repository preparation may be complete, but the outcome requires elapsed time or observations from actual use. |
 | **DEFERRED** | Intentionally postponed until the stated trigger occurs. |
 
-An item is not **DONE** merely because a protocol, prompt, or script exists. A listening protocol with no recordings is **READY**; a language change waiting on those recordings is **PENDING**; a learner study with no learners is **EVIDENCE**.
+An item is not **DONE** merely because a protocol, prompt, or script exists. A test protocol with no trials is **READY**; a language change waiting on those recordings is **PENDING**; a learner study with no learners is **EVIDENCE**.
 
 ## Current snapshot
 
@@ -55,7 +55,7 @@ An item is not **DONE** merely because a protocol, prompt, or script exists. A l
 | Three-syllable lexical ceiling | **DONE** | All 112 inherited four-syllable entries have replacements, and the validator permits no lexical exception. |
 | Philosophical capability | **PARTIAL** | Matrix, repair conventions, fifteen test dialogues, one sustained literary dialogue, and three reviewed philosophical essays exist; several operations still need further connected use. |
 | Solo evaluation | **READY** | Structural checks are complete; choice, paraphrase, transformation, and repair trials remain available after the breaking migration. |
-| Speech and listening evidence | **READY** | Audit tooling and protocols exist; recordings and perception results do not. |
+| Speech | **DONE** | Phi has one pronunciation and accepts no variant (D147). The neighbor audit stays as a coinage aid; the listening-audit protocol is archived as never commissioned. |
 | Evidence-led semantic growth | **PARTIAL** | All eight active profiles have completed first vocabulary passes, every recovered content-vocabulary question has an explicit decision, the complete lexicon follows the target prose contract, and the legacy corpus retrofit is complete. Later source-led additions and placement decisions remain recorded in the development log and vocabulary decision register rather than repeated as a fragile inventory snapshot here. |
 | Isolated translation certification | **PARTIAL** | D102 governs the two one-way phases; D103, D105 through D113, and D119 certify the first eleven works; the generated [certification ledger](../documents/evaluation/translation_process_status.md) owns the exact complete queue and current counts; and D114 gives certified work a public mark and explanation without claiming that it is error-free. |
 | Practice and domain profiles | **DONE** | Eight active profiles are established vocabulary modules with speaker chapters, and further possibilities remain recorded separately. |
@@ -133,20 +133,20 @@ An item is not **DONE** merely because a protocol, prompt, or script exists. A l
 | EVA-07 | **READY** | Productive-name burden trial. | NAM-05 | Test repeated onym use while preserving the source name separately and without changing the referent. |
 | EVA-08 | **READY** | Consolidated evaluation record. | Result table in `documents/evaluation/solo_evaluation_tasks.md` | Add dated results, material, failures, and follow-up; never replace a pending row with an undocumented impression. |
 
-## Phase 5: Speech, phonology, and listening
+## Phase 5: Speech and phonology
 
-**Objective:** Preserve a clear reference pronunciation while designing for real accents, conversational tempo, and perceptual evidence.
+**Objective:** Keep one pronunciation, the one the lexicon records, and keep close word forms apart.
 
 | ID | Status | Deliverable | Evidence | Completion or next criterion |
 |---|---|---|---|---|
-| SPH-01 | **DONE** | Separate careful reference pronunciation from accepted conversational and accented variants. | Canon pronunciation ruling; phonetics documents | New teaching avoids moralizing accent or tempo. |
+| SPH-01 | **DONE** | One pronunciation: the lexicon IPA, with no accepted variant. | Canon ruling *One pronunciation* (D147), which withdraws the July 2026 variant list; phonetics documents | Teaching treats a substitution as a habit to practise out of and does not moralize pace. |
 | SPH-02 | **DONE** | Phoneme-aware, feature-weighted neighbor audit and reproducible baseline. | `scripts/audit_phonetic_neighbors.py`; phonetic baseline | Baseline regenerates exactly and remains advisory. |
-| SPH-03 | **DONE** | Rename gate requiring repeated observed confusion rather than distance alone. | `documents/evaluation/listening_audit.md` | No discretionary or collision-driven rename bypasses the gate; an independently accepted structural migration records and validates its separate reason. |
-| SPH-04 | **READY** | Maintainer ABX recordings for high-priority function pairs. | Listening-audit protocol and prompt generator | Record careful and conversational sessions on three nonconsecutive days, in quiet and moderate noise. |
-| SPH-05 | **READY** | Record observations and replay/confidence data. | Pending observation table | Fill actual trials for valid productive names, current-function rejection, and prioritized dense pairs. |
-| SPH-06 | **EVIDENCE** | Outside-listener results across accents and language backgrounds. | No outside result yet | Begin with function words, productive names, current-function rejection, and dense pairs; preserve consent and keep raw voice private by default. |
-| SPH-07 | **EVIDENCE** | Learner-facing reference recordings and accepted-variation examples. | No curated audio set yet | Publish only reviewed recordings whose speaker consent and purpose are recorded. |
-| SPH-08 | **DEFERRED** | Broad collision-driven lexical renaming campaign. | Explicitly excluded from Phi 2026.1 | Reconsider only after repeated, high-impact perceptual confusion survives careful-production review; the accepted three-syllable migration is a separate structural change. |
+| SPH-03 | **DONE** | Close pairs are repaired by renaming the rarer member, on the maintainer's ear. | Canon rulings *Phi's sound is liquid and airy* and *The collision rule governs content words* (D146, D148) | The ratchet rejects any new content pair one sound or one letter apart. |
+| SPH-06 | **EVIDENCE** | Outside-listener results across language backgrounds. | No outside result yet | Begin with function words, productive names, current-function rejection, and dense pairs; preserve consent and keep raw voice private by default. |
+| SPH-07 | **EVIDENCE** | Learner-facing reference recordings. | No curated audio set yet | Publish only reviewed recordings whose speaker consent and purpose are recorded. |
+| SPH-08 | **PARTIAL** | Collision-driven renaming of close pairs. | D146 renamed forty-three content words and D148 three more and one preposition, each on the maintainer's ruling and ear | The pairs one sound apart that remain are parked in `project/deferred_questions.md` and wait for the maintainer's word. |
+
+SPH-04 and SPH-05, the maintainer listening recordings and their observation table, were withdrawn on 2026-12-09 with the listening-audit protocol, which the maintainer never commissioned (D147).
 
 ## Phase 6: Semantic growth and optional modules
 
@@ -316,18 +316,6 @@ All 112 replacements preserve the vocabulary schema and active uses under forms 
 
 **Exit criterion:** optional; completed practice may improve teaching or revision but does not gate vocabulary development.
 
-### Work package E: Later listening baseline
-
-**Roadmap items:** SPH-04, SPH-05.
-
-1. Generate fixed-seed ABX prompts.
-2. Record careful and conversational versions on three nonconsecutive days.
-3. Test quiet and moderate-noise conditions without visible spelling.
-4. Enter trials, errors, replays, and confidence in the listening audit.
-5. Open a discretionary or collision-driven rename candidate only if the existing rename gate is met.
-
-**Exit criterion:** a prioritized function-word set has actual observation rows; automated scores alone trigger no rename.
-
 ### Work package F: First outside-reader packet
 
 **Roadmap items:** PHL-08, SPH-06, PED-04, COM-03.
@@ -348,7 +336,7 @@ These labels describe logical milestones, not promised dates.
 | Phi 2026.2: productive names | **DONE** | NAM-01 through NAM-04 and strict name validation. |
 | Three-syllable lexical migration | **DONE** | SEM-08A through SEM-08E; 112 replacements and an unconditional lexical ceiling. |
 | Solo evidence baseline | **READY** | Work packages A through D. |
-| First evidence-led philosophical expansion | **PENDING** | Work package E and one narrowly justified release. |
+| First evidence-led philosophical expansion | **PENDING** | One narrowly justified release. |
 | Outside-reader pilot | **EVIDENCE** | Work package F. |
 | Recurring community practice | **EVIDENCE** | COM-03 through COM-06. |
 | Public governance and print | **DEFERRED** | COM-07, PUB-03 through PUB-05, GOV-03. |

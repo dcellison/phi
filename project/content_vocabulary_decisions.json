@@ -3726,11 +3726,11 @@
       "concept": "temple, shrine, sacred grove, pilgrimage place, sanctuary, and other revered or protected places",
       "status": "compositional",
       "placement": "base place, sacredness, building, refuge, and ritual vocabulary",
-      "summary": "`thunepa` covers a particular place regarded as sacred, `thoepa` the wider sacred quality, and `thelui` a place set apart for refuge or protection. Physical form, customary use, pilgrimage, ceremony, and protection can be stated when they matter instead of importing one tradition's place hierarchy into the base lexicon.",
+      "summary": "`thunepa` covers a particular place regarded as sacred, `thoepa` the wider sacred quality, and `thenule` a place set apart for refuge or protection. Physical form, customary use, pilgrimage, ceremony, and protection can be stated when they matter instead of importing one tradition's place hierarchy into the base lexicon.",
       "expressions": [
         "thunepa",
         "thoepa",
-        "thelui",
+        "thenule",
         "lokue",
         "thelumo"
       ],
@@ -6467,7 +6467,7 @@
       "concept": "opposite",
       "status": "implemented",
       "placement": "base spatial and cognition vocabulary",
-      "summary": "The entry for `phirae` says that it makes neither thing an opposite, and the texts render the facing side with `thei`, `ra`, or `phirae`. Adjective `tetaru` puts two things at the two ends of one line, for the facing side, the reverse direction, and the far end of a scale. `lue` marks the other end, as it does with `phirae`.",
+      "summary": "The entry for `phirae` says that it makes neither thing an opposite, and the texts render the facing side with `tae`, `ra`, or `phirae`. Adjective `tetaru` puts two things at the two ends of one line, for the facing side, the reverse direction, and the far end of a scale. `lue` marks the other end, as it does with `phirae`.",
       "implementation": {
         "words": [
           "tetaru"
