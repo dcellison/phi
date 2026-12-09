@@ -3,7 +3,7 @@
 There is a cat in Phi's primer, and the cat is asleep.
 
 ```
-wa misheko nulae.
+re misheko nulae.
 Q cat sleep.
 (Is the cat asleep?)
 
@@ -86,7 +86,7 @@ OPT 2SG gentle practice.
 
 Here is the chapter's whole account, gathered. Learning this language is serious leisure, one of the most reliably good ways a person can spend their unclaimed hours, and inside it live four smaller practices: a journal that matches the strongest form expressive writing takes, a way of sitting that belongs to the proven family of deliberate practices, a standing creative constraint with a children's classic for a proof, and the makings of daily ritual. The sizes are what they are: a .26, a .075, a third of a standard deviation, an eight percent worth knowing about. None of it is a Damascus road, and the book promised in its first pages to say small when the evidence says small.
 
-But look at what smallness comes to when a practice gathers it. A sentence at waking. Two lines at dusk. A greeting at the door, a blessing over a friend's journey, one rhyme's worth of constraint met beautifully at the kitchen table. The primer's household has been demonstrating the arithmetic all along: nothing in it is large, and the sum is a home. In the chapter that teaches relative clauses the sleeping cat has become a riddle, the animal who sleeps for all time, and a child answers it three times over, for the joy of it, as the primer notes: `misheko. misheko. misheko.` And the cat does rise, here and there across the book, always at the hour the household rests. Its day begins where everyone else's pauses. Only once does it rise to join them. It is the chapter where the household shares a meal. Everyone eats, the dog eats, and then: `misheko rihe. misheko we shua.` The cat rises; the cat, too, comes. Even the cat has one practice, and it chose the table where everything is shared. It is enough. `su thia moli thole.`
+But look at what smallness comes to when a practice gathers it. A sentence at waking. Two lines at dusk. A greeting at the door, a blessing over a friend's journey, one rhyme's worth of constraint met beautifully at the kitchen table. The primer's household has been demonstrating the arithmetic all along: nothing in it is large, and the sum is a home. In the chapter that teaches relative clauses the sleeping cat has become a riddle, the animal who sleeps for all time, and a child answers it three times over, for the joy of it, as the primer notes: `misheko. misheko. misheko.` And the cat does rise, here and there across the book, always at the hour the household rests. Its day begins where everyone else's pauses. Only once does it rise to join them. It is the chapter where the household shares a meal. Everyone eats, the dog eats, and then: `misheko rihe. misheko me shua.` The cat rises; the cat, too, comes. Even the cat has one practice, and it chose the table where everything is shared. It is enough. `su thia moli thole.`
 
 ## References
 

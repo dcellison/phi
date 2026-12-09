@@ -7,13 +7,13 @@ Phi separates quoted Phi wording from a report of what someone meant. **sha ... 
 **sha** opens a quotation and **sho** closes it. The surrounding verb follows the closer and says whether the framed words were spoken or heard.
 
 ```
-ne sulae sha mia so wepu sho to shemui.
+ne sulae sha mia so whepu sho to shemui.
 NAME sulae QUOT.COMP 1SG FUT go QUOT.COMP.CLOSE PST utter.
 (sulae said, "I will go.")
 ```
 
 ```
-mia sha wa thia towe nai sho to hea.
+mia sha re thia towhe nai sho to hea.
 1SG QUOT.COMP Q 2SG well be QUOT.COMP.CLOSE PST hear.
 (I heard "Are you well?")
 ```
@@ -24,12 +24,12 @@ mia sha mia thia lothea sho to shemui.
 (I said, "I love you.")
 ```
 
-Inside the frame, pronouns, tense, and clause force remain as spoken. The first quotation therefore keeps **mia**, the original speaker's "I," and the second keeps its direct-question particle **wa**.
+Inside the frame, pronouns, tense, and clause force remain as spoken. The first quotation therefore keeps **mia**, the original speaker's "I," and the second keeps its direct-question particle **re**.
 
 A speech does not have to be one sentence. The frame stays open until the speaker has finished. Each sentence inside ends in its own period, and **sho** comes straight after the last quoted word, with no period before it:
 
 ```
-ne sulae sha mia so wepu. mia wireo philo so turema sho to shemui.
+ne sulae sha mia so whepu. mia whireo philo so turema sho to shemui.
 NAME sulae QUOT.COMP 1SG FUT go. 1SG future day FUT return QUOT.COMP.CLOSE PST utter.
 (sulae said, "I will go. I will return tomorrow.")
 ```
@@ -43,7 +43,7 @@ The claim of exactness applies to grammatical Phi wording. If the source used an
 Indirect speech reports content without claiming to preserve the wording:
 
 ```
-ne sulae tha shia so wepu tho to shemui.
+ne sulae tha shia so whepu tho to shemui.
 NAME sulae DECL.COMP 3SG FUT go DECL.COMP.CLOSE PST utter.
 (sulae said that they would go.)
 ```
@@ -63,7 +63,7 @@ Direct speech is appropriate when the Phi wording itself matters and the reporte
 Evidential **ti** can mark the matrix speech event as received information:
 
 ```
-shia tha ne sulae so wepu tho to ti shemui.
+shia tha ne sulae so whepu tho to ti shemui.
 3SG DECL.COMP NAME sulae FUT go DECL.COMP.CLOSE PST REP utter.
 (They reportedly said that sulae would go.)
 ```

@@ -12,9 +12,9 @@
     "catalogue",
     "items in order"
   ],
-  "description": "Before a journey someone says what to bring, and someone else writes it down so that nothing is forgotten: that run of items, one under another, is a 'sikuno'. A list need not be on paper, and one held in the head and said aloud is a 'sikuno' too. 'sirami' (record) keeps an account of something that happened, and module 'sitawi' (inventory) is a record of what a store holds.",
+  "description": "Before a journey someone says what to bring, and someone else writes it down so that nothing is forgotten: that run of items, one under another, is a 'sikuno'. A list need not be on paper, and one held in the head and said aloud is a 'sikuno' too. 'sirami' (record) keeps an account of something that happened, and module 'sitawhi' (inventory) is a record of what a store holds.",
   "articulatory_notes": "Air runs along a groove in the tongue for voiceless 's' and into high front 'i'. For 'k' the tongue's back shuts against the soft palate, then drops away into stressed high back 'u' as the lips round. The tongue tip touches the upper teeth for 'n', and the lips stay rounded for final mid back 'o'.",
-  "sound_symbolism": "It shares its first syllable with 'sirami' (record) and 'sitawi' (inventory), so the three words for things set down sound like kin.",
+  "sound_symbolism": "It shares its first syllable with 'sirami' (record) and 'sitawhi' (inventory), so the three words for things set down sound like kin.",
   "usage_notes": "What is listed goes before it: 'nomei sikuno' (a list of names). A thing is on the list with 'mua' (LOC), and 'nu' (ORD) gives its place, as in 'nu ta' for the first.",
   "examples": [
     {
@@ -22,7 +22,7 @@
       "translation": "I wrote a list of names."
     },
     {
-      "phi": "wa hasumi mua sikuno nai.",
+      "phi": "re hasumi mua sikuno nai.",
       "translation": "Is tea on the list?"
     },
     {

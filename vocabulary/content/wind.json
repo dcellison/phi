@@ -1,19 +1,19 @@
 {
-  "word": "howeli",
+  "word": "howheli",
   "gloss": "wind",
-  "ipa": "/ho̞.ˈwe̞.li/",
+  "ipa": "/ho̞.ˈʍe̞.li/",
   "syllables": [
     "ho",
-    "we",
+    "whe",
     "li"
   ],
   "pos": "noun",
-  "description": "Air moving relative to the ground is 'howeli'. Wind can be steady or shifting, warm or cold, gentle or forceful, and the relevant quality can be stated. 'sihewa' (breeze) is specifically light wind; 'kurisha' (storm) is a wider weather event that may contain strong wind.",
-  "articulatory_notes": "An open glottis releases unvoiced breath into middle-height rounded 'o'. Round the lips and raise the back of the tongue for the 'w' glide into stressed middle-height front 'e'. Touch the tongue tip to the alveolar ridge for lateral 'l' and finish with high-front unrounded 'i'.",
-  "sound_symbolism": "The open breath and rounded glide in 'ho.we' are shared with 'howenu' (weather). Final lateral 'li' keeps the voice moving around the tongue rather than stopping it, a useful physical cue for air in motion.",
+  "description": "Air moving relative to the ground is 'howheli'. Wind can be steady or shifting, warm or cold, gentle or forceful, and the relevant quality can be stated. 'sihewha' (breeze) is specifically light wind; 'kurisha' (storm) is a wider weather event that may contain strong wind.",
+  "articulatory_notes": "An open glottis releases unvoiced breath into middle-height rounded 'o'. Round the lips and raise the back of the tongue for unvoiced 'wh' into stressed middle-height front 'e'. Touch the tongue tip to the alveolar ridge for lateral 'l' and finish with high-front unrounded 'i'.",
+  "sound_symbolism": "The open breath and rounded breath in 'ho.whe' are shared with 'howhenu' (weather). Final lateral 'li' keeps the voice moving around the tongue rather than stopping it, a useful physical cue for air in motion.",
   "examples": [
     {
-      "phi": "howeli lo neparu kolame.",
+      "phi": "howheli lo neparu kolame.",
       "translation": "The wind carries clouds."
     }
   ],

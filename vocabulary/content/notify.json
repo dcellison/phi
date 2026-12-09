@@ -1,11 +1,11 @@
 {
-  "word": "shanewi",
+  "word": "shanewhi",
   "gloss": "notify",
-  "ipa": "/ʃä.ˈn̪e̞.wi/",
+  "ipa": "/ʃä.ˈn̪e̞.ʍi/",
   "syllables": [
     "sha",
     "ne",
-    "wi"
+    "whi"
   ],
   "pos": "verb",
   "valency": "transitive",
@@ -13,13 +13,13 @@
     "give notice",
     "formal notification"
   ],
-  "description": "To 'shanewi' is to direct information formally from an identifiable source to a recipient. The act creates notice under the relevant arrangement, but receipt and understanding remain later facts. 'shane' (tell) is ordinary communication without this formal relation.",
-  "articulatory_notes": "Raise the tongue blade behind the alveolar ridge for unvoiced 'sh' and release into central 'a'. Place the tongue tip against the backs of the upper teeth for voiced dental 'n', carry the sound through the nose, and hold stressed true-mid front 'e'. Round the lips for voiced 'w' and glide into final high-front 'i'.",
-  "sound_symbolism": "'shane' (tell) sounds through the opening, from broad breath into the stressed dental centre. Final 'wi' gathers the lips and glides towards bright 'i'. The message acquires an audible direction beyond the telling itself.",
-  "usage_notes": "A notifying clause begins with its source, 'wei' introduces the recipient, and the information is the direct object before 'shanewi'. Method, time, and format can be added when relevant. Event-noun use supplies notification or notice. Publication and disclosure concern different changes in who may receive or know the information.",
+  "description": "To 'shanewhi' is to direct information formally from an identifiable source to a recipient. The act creates notice under the relevant arrangement, but receipt and understanding remain later facts. 'shane' (tell) is ordinary communication without this formal relation.",
+  "articulatory_notes": "Raise the tongue blade behind the alveolar ridge for unvoiced 'sh' and release into central 'a'. Place the tongue tip against the backs of the upper teeth for voiced dental 'n', carry the sound through the nose, and hold stressed true-mid front 'e'. Round the lips for unvoiced 'wh' and move into final high-front 'i'.",
+  "sound_symbolism": "'shane' (tell) sounds through the opening, from broad breath into the stressed dental centre. Final 'whi' gathers the lips and glides towards bright 'i'. The message acquires an audible direction beyond the telling itself.",
+  "usage_notes": "A notifying clause begins with its source, 'seu' introduces the recipient, and the information is the direct object before 'shanewhi'. Method, time, and format can be added when relevant. Event-noun use supplies notification or notice. Publication and disclosure concern different changes in who may receive or know the information.",
   "examples": [
     {
-      "phi": "punoki wei lo wemari ha kanuro shanewi.",
+      "phi": "punoki seu lo whemari ha kanuro shanewhi.",
       "translation": "The institution notifies the members of this decision."
     }
   ],

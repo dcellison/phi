@@ -3,22 +3,22 @@
 Compare two short lines:
 
 ```
-thia towe nai.
+thia towhe nai.
 2SG well be.
 (You are well.)
 
-wa thia towe nai.
+re thia towhe nai.
 Q 2SG well be.
 (Are you well?)
 ```
 
-The period closes both written utterances. The difference between assertion and question is already present in `wa`, so Phi needs no question mark at the far end.
+The period closes both written utterances. The difference between assertion and question is already present in `re`, so Phi needs no question mark at the far end.
 
 Canon phrases the wider rule this way: a silent mark is justified only where no word is visible to do its work. Sentence-end has no word of its own, so the period stays. The table below treats English punctuation as a functional comparison rather than a word-for-mark substitution.
 
 | English commonly writes | Phi uses |
 |---|---|
-| `?` after a yes-or-no question | `wa` before the proposition |
+| `?` after a yes-or-no question | `re` before the proposition |
 | `?` after a content question | a gap-word in the answer's position |
 | quotation marks around exact speech | `sha ... sho` around exact grammatical Phi wording |
 | a comma around direct address | a separate `kona` phrase |
@@ -42,10 +42,10 @@ Romanization and Tengwar can both represent canonical Phi words. Latin case and 
 For each line, identify the form that tells you how to parse it. Then give a natural English rendering.
 
 ```
-1. wa lo thia so shua.
+1. re lo thia so shua.
 2. kona ne sulae. whelani.
-3. lu pheralu lepa. lo mia mua womu meilo.
-4. ne thinoe sha muila theula howela sho to haolu.
+3. lu pheralu lepa. lo mia mua whomu meilo.
+4. ne thinoe sha muila theula howhela sho to haolu.
 ```
 
-Answers: 1. `wa` makes a direct yes-or-no question: "Will you all come?" 2. `kona` marks direct address and `ne` marks sulae as a name: "sulae, welcome." Phi's project convention keeps the Phi name lowercase even in English narration. 3. `lu` opens a condition that ends with its own period: "If rain falls, we sit at home." 4. `ne` identifies thinoe as the speaker's name, while `sha ... sho` bounds her exact Phi words: "thinoe said, 'The earth receives all.'"
+Answers: 1. `re` makes a direct yes-or-no question: "Will you all come?" 2. `kona` marks direct address and `ne` marks sulae as a name: "sulae, welcome." Phi's project convention keeps the Phi name lowercase even in English narration. 3. `lu` opens a condition that ends with its own period: "If rain falls, we sit at home." 4. `ne` identifies thinoe as the speaker's name, while `sha ... sho` bounds her exact Phi words: "thinoe said, 'The earth receives all.'"

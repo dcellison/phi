@@ -6,7 +6,7 @@
 
 > **lopia phe pheralu so lepa pho ma sano.**
 > **phao phe pheralu so lepa pho ma sano.**
-> **wheo waero nila.**
+> **wheo whaero nila.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -17,15 +17,15 @@
 
 ## II
 
-> lopia: **wa ne siora so shua.**
+> lopia: **re ne siora so shua.**
 > sulae: **lia. siora so shua.**
 > **nosa lopia tha siora so shua tho sano.**
 
-*The embedded question and the plain question are cousins: to wonder whether is* phe … pho; *to ask outright is chapter four's* wa. *A content question keeps the gap-word it would use aloud, but carries that word between* phe *and* pho *when another sentence holds it. The child skips the wondering, asks, and receives an answer. What was unresolved can now enter a* tha … tho *statement as known content.*
+*The embedded question and the plain question are cousins: to wonder whether is* phe … pho; *to ask outright is chapter four's* re. *A content question keeps the gap-word it would use aloud, but carries that word between* phe *and* pho *when another sentence holds it. The child skips the wondering, asks, and receives an answer. What was unresolved can now enter a* tha … tho *statement as known content.*
 
 ## III
 
-> **phao phe lo mia nekuma sola shalu pilewa pho remo.**
+> **phao phe lo mia nekuma sola shalu pilewha pho remo.**
 > **phao sulae thilou.**
 > sulae: **shalu. mea.**
 
@@ -39,7 +39,7 @@
 ## IV
 
 > **shero shua.**
-> **lopia phe wireo philo welao so nai pho remo.**
+> **lopia phe whireo philo whelao so nai pho remo.**
 > **lopia nulae.**
 
 *The child falls asleep wondering whether tomorrow will be good, which is the correct thing to fall asleep wondering, at that age or any other.*

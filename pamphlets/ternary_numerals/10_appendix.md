@@ -6,13 +6,13 @@
 |---|---|---|
 | `mu` | 0 | base numeral |
 | `ta` | 1 | base numeral |
-| `wi` | 2 | base numeral |
+| `ri` | 2 | base numeral |
 | `shao` | 3 | scale unit (three-group) |
 | `phoi` | 9 | scale unit (nine-group) |
 | `lau` | 27 | scale unit (twenty-seven-group) |
 | `rei` | 81 | scale unit (eighty-one-group) |
 
-Composition: largest unit first, digits `ta` or `wi` before each scale, units last, zero places omitted, never a remainder of three, and never a repeated scale. `wi phoi ta shao ta` = 18 + 3 + 1 = 22. The exact range is 0-242; the maximum is `wi rei wi lau wi phoi wi shao wi`. Exact values from 243 upward remain source material outside the Phi passage. A numeral or quantifier already marks quantity and never combines with plural `lo`.
+Composition: largest unit first, digits `ta` or `ri` before each scale, units last, zero places omitted, never a remainder of three, and never a repeated scale. `ri phoi ta shao ta` = 18 + 3 + 1 = 22. The exact range is 0-242; the maximum is `ri rei ri lau ri phoi ri shao ri`. Exact values from 243 upward remain source material outside the Phi passage. A numeral or quantifier already marks quantity and never combines with plural `lo`.
 
 ### The four natures
 
@@ -29,26 +29,26 @@ Always optional; nature-*now* decides when a classifier is chosen, and declining
 
 | Form | Means |
 |---|---|
-| `ta shao wi powea` | five eggs, counted |
-| `shao powea` | some three eggs |
+| `ta shao ri powhea` | five eggs, counted |
+| `shao powhea` | some three eggs |
 | `phoi miona` | nine or so people |
 | `lau shiro` | many trees |
 | `rei silero` | stars on roughly an eighty-one-group scale; a great many stars |
 | `henoi sulopa` | enough soup for the context under discussion |
 
-Quantifier row: `theula` (UNIV), `sheloi` (MANY), `shelami` (MOST), `soli` (SOME), `phina` (FEW), `theli` (EACH), `wheli` (ANY), `mawha` (NONE), `henoi` (ENOUGH). The question: `wia` (HOW MANY), `wia himo miona` (how many people?).
+Quantifier row: `theula` (UNIV), `sheloi` (MANY), `shelami` (MOST), `soli` (SOME), `phina` (FEW), `theli` (EACH), `wheli` (ANY), `mawha` (NONE), `henoi` (ENOUGH). The question: `ria` (HOW MANY), `ria himo miona` (how many people?).
 
 ### Position
 
-`nu` (ORD) + cardinal + noun: `nu ta shao philo`, the third day. Position as topic: `[cardinal] noa`, `lopia mua wi noa nai.` An ordinal states position; who set the order, and what follows from it, are separate facts.
+`nu` (ORD) + cardinal + noun: `nu ta shao philo`, the third day. Position as topic: `[cardinal] noa`, `lopia mua ri noa nai.` An ordinal states position; who set the order, and what follows from it, are separate facts.
 
 ### The five verbs of arithmetic
 
 | Verb | Operation | Pattern |
 |---|---|---|
-| `sholei` | gather (+) | `wi nela ta shao sholei. ta shao wi kelai.` |
-| `leiro` | release (−) | `ta phoi nela ta shao leiro. wi shao kelai.` |
-| `welura` | spread (×) | `ta shao nela wi welura. wi shao kelai.` |
+| `sholei` | gather (+) | `ri nela ta shao sholei. ta shao ri kelai.` |
+| `leiro` | release (−) | `ta phoi nela ta shao leiro. ri shao kelai.` |
+| `whelura` | spread (×) | `ta shao nela ri whelura. ri shao kelai.` |
 | `phanoi` | portion (÷) | `ta phoi nela ta shao phanoi. ta shao kelai.` |
 | `kelai` | result or equality | closes a result clause; pure equality also uses `nela` between quantities |
 
@@ -62,14 +62,14 @@ Quantifier row: `theula` (UNIV), `sheloi` (MANY), `shelami` (MOST), `soli` (SOME
 
 | Phi | Gloss |
 |---|---|
-| powea | egg |
+| powhea | egg |
 | pirumo | trader |
-| silawo | village |
+| silawho | village |
 | norola | bowl |
 | tomi | pot |
-| wiru | basket |
+| whiru | basket |
 | shalu | fish |
-| wolea | wood |
+| wholea | wood |
 | shonui | ear |
 | torua | year |
 | noa | position |
@@ -79,4 +79,4 @@ Quantifier row: `theula` (UNIV), `sheloi` (MANY), `shelami` (MOST), `soli` (SOME
 - Doctrine: the manual, Part IV ch12 (foundation, building, approximation, position and kind, conscious calculation); `documents/grammar/numeral_reference.md` for the full inventory.
 - The classifier ruling and the nature-now rule: `canon.md`, Classifiers.
 - Measurement, power, and numeral design: `documents/design/psychological_violence_of_measurement.md`.
-- The scenes this pamphlet drills: primer ch15, *ta wi shao*, market day; the well of primer ch24, pronounced clear with `mawha suliwa`; the journal dates of manual ch22; the velveteen story's eighteen scenes.
+- The scenes this pamphlet drills: primer ch15, *ta ri shao*, market day; the well of primer ch24, pronounced clear with `mawha suliwha`; the journal dates of manual ch22; the velveteen story's eighteen scenes.

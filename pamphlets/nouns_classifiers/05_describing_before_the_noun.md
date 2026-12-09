@@ -24,7 +24,7 @@ Phi sets no universal hierarchy among adjective meanings; the order is yours, an
 
 ### Every adjective is also its quality
 
-The quality-noun rule doubles the vocabulary at no cost: every adjective is also its own quality noun, form unchanged. `thua` is fair and fairness; `wesoma` is mutual and mutuality; `siloma` is simple and simplicity. Position tells the listener which use is live: before a noun, the word describes; in a noun's own position, it is the quality itself.
+The quality-noun rule doubles the vocabulary at no cost: every adjective is also its own quality noun, form unchanged. `thua` is fair and fairness; `whesoma` is mutual and mutuality; `siloma` is simple and simplicity. Position tells the listener which use is live: before a noun, the word describes; in a noun's own position, it is the quality itself.
 
 ```
 mia siloma lothea.
@@ -41,4 +41,4 @@ The adjective walked into the object position and became the thing loved. One le
 3. Many good friends.
 4. Say that you love fairness.
 
-Answers: 1 `welao nuore.` 2 `serao mioru shelu`; the age frames the beauty, an old thing that is beautiful, and reversing the order would frame the age instead. 3 `sheloi welao melu`, the quantity claim first, then the description, then the noun. 4 `mia thua lothea.` The adjective stands in the object position and means the quality entire.
+Answers: 1 `whelao nuore.` 2 `serao mioru shelu`; the age frames the beauty, an old thing that is beautiful, and reversing the order would frame the age instead. 3 `sheloi whelao melu`, the quantity claim first, then the description, then the noun. 4 `mia thua lothea.` The adjective stands in the object position and means the quality entire.

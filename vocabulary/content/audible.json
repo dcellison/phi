@@ -1,10 +1,10 @@
 {
-  "word": "hewasu",
+  "word": "hewhasu",
   "gloss": "audible",
-  "ipa": "/he̞.ˈwä.su/",
+  "ipa": "/he̞.ˈʍä.su/",
   "syllables": [
     "he",
-    "wa",
+    "wha",
     "su"
   ],
   "pos": "adjective",
@@ -12,13 +12,13 @@
     "audibility",
     "can be heard"
   ],
-  "description": "Speech, a signal, or another sound is 'hewasu' when a particular listener can distinguish it where and when it is heard. Loudness may help, but distance, competing sound, equipment, and the listener's hearing also affect the result. 'hea' (hear) reports reception; 'hewasu' is sound available to that act.",
-  "articulatory_notes": "Let unvoiced air pass through the open glottis for 'h' and move into true-mid front unrounded 'e'. Round the lips and raise the back of the tongue for voiced 'w', then open into stressed central 'a'. Raise the tongue blade towards the alveolar ridge for unvoiced 's', direct air through the narrow channel, and finish with high rounded back 'u'.",
-  "sound_symbolism": "Breathy 'he' repeats the opening of 'hea' (hear). The word then opens wide at stressed 'wa' before final 'su' narrows it to a hiss. That movement from open sound to a fine edge offers a mnemonic for something becoming distinguishable to the ear.",
+  "description": "Speech, a signal, or another sound is 'hewhasu' when a particular listener can distinguish it where and when it is heard. Loudness may help, but distance, competing sound, equipment, and the listener's hearing also affect the result. 'hea' (hear) reports reception; 'hewhasu' is sound available to that act.",
+  "articulatory_notes": "Let unvoiced air pass through the open glottis for 'h' and move into true-mid front unrounded 'e'. Round the lips and raise the back of the tongue for unvoiced 'wh', then open into stressed central 'a'. Raise the tongue blade towards the alveolar ridge for unvoiced 's', direct air through the narrow channel, and finish with high rounded back 'u'.",
+  "sound_symbolism": "Breathy 'he' repeats the opening of 'hea' (hear). The word then opens wide at stressed 'wha' before final 'su' narrows it to a hiss. That movement from open sound to a fine edge offers a mnemonic for something becoming distinguishable to the ear.",
   "usage_notes": "The listener and relevant conditions may appear in the surrounding clause. The ordinary quality-noun rule supplies audibility, while 'theisa' (loud) separately marks high perceived intensity.",
   "examples": [
     {
-      "phi": "ha haolu hewasu nai.",
+      "phi": "ha haolu hewhasu nai.",
       "translation": "This speech is audible."
     }
   ],

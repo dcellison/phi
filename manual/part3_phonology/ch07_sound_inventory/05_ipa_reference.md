@@ -25,7 +25,6 @@ The tables below summarize every Phi sound in International Phonetic Alphabet no
 | r | /r/ or /ɾ/ | liquid |
 | s | /s/ | fricative |
 | h | /h/ | fricative |
-| w | /w/ | glide |
 
 ## Fricative digraphs
 
@@ -42,4 +41,4 @@ Vowel pairs always show a syllable break with a dot: `au` is /ä.u/, `oi` is /o�
 
 ## One pronunciation
 
-These transcriptions are how Phi is spoken, by every speaker and at any pace. Quick speech shortens durations and leaves the rest alone: `wh` stays apart from `w`, `th` from `t`, `s`, and `ph`, and adjacent vowels keep their separate syllables.
+These transcriptions are how Phi is spoken, by every speaker and at any pace. Quick speech shortens durations and leaves the rest alone: `wh` stays unvoiced, `th` stays apart from `t`, `s`, and `ph`, and adjacent vowels keep their separate syllables.

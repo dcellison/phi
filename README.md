@@ -59,4 +59,4 @@ Phi separates the language from the work that describes it. **The language itsel
 
 ---
 
-*lo mia po nuawe thuroa.* — We can grow together.
+*lo mia po nuawhe thuroa.* — We can grow together.

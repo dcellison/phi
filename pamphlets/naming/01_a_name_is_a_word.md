@@ -46,7 +46,7 @@ mia nomei ne samira nai.
 (My name is samira.)
 ```
 
-`samira` has three legal open syllables, begins with a Phi onset, stays lowercase, and duplicates no syllable. It has no dictionary gloss or part of speech. The four-syllable `saweriko` is equally valid because an onym is a designation, not a shared vocabulary item. A bearer may hold personal associations with either form, but listeners cannot treat those associations as shared lexical meaning. Outside an established conversational context, a bare productive onym is not a Phi word; `ne` is what licenses it as a proper designation.
+`samira` has three legal open syllables, begins with a Phi onset, stays lowercase, and duplicates no syllable. It has no dictionary gloss or part of speech. The four-syllable `sawheriko` is equally valid because an onym is a designation, not a shared vocabulary item. A bearer may hold personal associations with either form, but listeners cannot treat those associations as shared lexical meaning. Outside an established conversational context, a bare productive onym is not a Phi word; `ne` is what licenses it as a proper designation.
 
 The charter is deliberately narrow: one token, two, three, or four syllables, ordinary Phi phonotactics, and no duplicated syllable with an onset. The form does not enter the minimal-pair baseline because names are an open class. Similar or shared names are clarified in conversation rather than solved by pretending every person can have a globally unique word.
 
@@ -71,7 +71,7 @@ Cover everything below the line. For each sentence, say aloud whether the cast-w
 ```
 1. mia sulae sulopa nuola.
 2. ne siora seniku.
-3. muila lo thinoe howela.
+3. muila lo thinoe howhela.
 4. siora shua.
 ```
 

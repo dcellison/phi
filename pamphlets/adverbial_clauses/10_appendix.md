@@ -4,8 +4,8 @@
 
 | Relator | Gloss | Relation | Frame holds | Over a noun phrase |
 |---|---|---|---|---|
-| `pheo` | POST | after | the earlier event | a time phrase: `pheo wi philo`, in two days, with `so` |
-| `phoe` | ANT | before | the later reference event | a time phrase: `phoe wi philo`, two days ago, with `to` |
+| `pheo` | POST | after | the earlier event | a time phrase: `pheo ri philo`, in two days, with `so` |
+| `phoe` | ANT | before | the later reference event | a time phrase: `phoe ri philo`, two days ago, with `to` |
 | `whau` | SIMUL | overlap | the event sharing the time, long or brief | no: `sui` (DUR) takes the noun instead |
 | `lao` | BECAUSE | cause | the claimed reason | yes: because of |
 | `shai` | CONC | concession | the conceded circumstance | yes: despite |
@@ -42,11 +42,11 @@ One shape for all six: `[relator] [dependent clause] [main clause]`, the frame c
 | `pharelo` | pha · re · lo | cook |
 | `phemi` | phe · mi | guest |
 | `kumoli` | ku · mo · li | hungry |
-| `wirua` | wi · ru · a | wet |
+| `whirua` | whi · ru · a | wet |
 | `serao` | se · ra · o | old |
-| `wile` | wi · le | play |
+| `whilie` | whi · li · e | play |
 | `ralu` | ra · lu | free |
-| `howai` | ho · wa · i | evening |
+| `howhai` | ho · wha · i | evening |
 | `philo` | phi · lo | day |
 | `silero` | si · le · ro | star |
 

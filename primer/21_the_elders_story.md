@@ -24,7 +24,7 @@
 
 ## III
 
-> wheo: **ne thinoe sha no wei muila thinoe loa. no wei muila phialu loa. muila theula howela sho to haolu.**
+> wheo: **ne thinoe sha no seu muila thinoe loa. no seu muila phialu loa. muila theula howhela sho to haolu.**
 > **lopia sheluo. siora sheluo. theula miona sheluo.**
 
 | new word | say it | it means |
@@ -37,8 +37,8 @@
 
 ## IV
 
-> lopia: **wa ne thinoe welao miona to nai.**
-> wheo: **lia. mia sha muila theula howela sho ro haolu.**
+> lopia: **re ne thinoe whelao miona to nai.**
+> wheo: **lia. mia sha muila theula howhela sho ro haolu.**
 > **shero shua. lo mia nulae.**
 
 *Was thinoe good? Yes, and the elder still says her words, habitually,* ro haolu: *the quotation carried forward like a seed, planted in a new season every time it is spoken. That is what quotation is for, in the end. It is how a household outlives its members. This garden, with its trees and its flowers, is thinoe's sentence, still being said.*

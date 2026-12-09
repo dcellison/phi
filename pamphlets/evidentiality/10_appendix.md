@@ -4,10 +4,10 @@
 
 | Particle | Gloss | Claimed source | Example |
 |---|---|---|---|
-| `hi` | DIR | direct sensory perception of the event or state | `shia to hi wepu.` |
-| `ke` | INFER | a conclusion from evidence specific to the case | `shia to ke wepu.` |
-| `ti` | REP | information received from another source | `shia to ti wepu.` |
-| `ho` | ASSUM | background expectation without case-specific evidence | `shia to ho wepu.` |
+| `hi` | DIR | direct sensory perception of the event or state | `shia to hi whepu.` |
+| `ke` | INFER | a conclusion from evidence specific to the case | `shia to ke whepu.` |
+| `ti` | REP | information received from another source | `shia to ti whepu.` |
+| `ho` | ASSUM | background expectation without case-specific evidence | `shia to ho whepu.` |
 
 An unmarked assertion names no source. There is no fifth, silent member of the set, and the grammar assigns the bare form no special level of confidence or care.
 
@@ -16,7 +16,7 @@ An unmarked assertion names no source. There is no fifth, silent member of the s
 Slot 1 has one fixed order: Tense > Aspect > Voice > Evidentiality > Modality > Negation.
 
 ```
-shia to si ke ma wepu.
+shia to si ke ma whepu.
 3SG PST IPFV INFER NEG go.
 (I infer that they were not leaving.)
 ```
@@ -59,15 +59,15 @@ The event described is the same. Only the speaker's stated source changes.
 ### Useful two-sentence patterns
 
 ```
-suliwa ke nai. mia mua muila ruela nila.
+suliwha ke nai. mia mua muila ruela nila.
 snake INFER be. 1SG LOC earth path see.
 (I infer that a snake is present. I see a trail in the earth.)
 
-suliwa ti nai. ne siora mia shane.
+suliwha ti nai. ne siora mia shane.
 snake REP be. NAME siora 1SG tell.
 (There is a snake, according to a report. siora told me.)
 
-suliwa ki ho wepu. suliwa lo miona ma lothea.
+suliwha ki ho whepu. suliwha lo miona ma lothea.
 snake PFV ASSUM go. snake PL person NEG love.
 (I assume the snake has gone. Snakes do not love crowds.)
 ```
@@ -82,15 +82,15 @@ The three-line journal may place a perceived event, a present feeling, and a wis
 
 | Phi | Gloss |
 |---|---|
-| `suliwa` | snake |
+| `suliwha` | snake |
 | `phitura` | well |
 | `ruela` | path, trail |
 | `muila` | earth |
-| `wiru` | basket |
+| `whiru` | basket |
 | `shane` | tell |
 | `shorui` | weary |
 | `nulae` | sleep |
-| `shewo` | true |
+| `shewho` | true |
 
 ### Cross-references
 

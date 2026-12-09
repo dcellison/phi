@@ -8,7 +8,7 @@ Two skills interleave throughout. The first is mechanical: matching each consona
 
 By the end of this pamphlet, you will:
 
-- Read the fifteen consonant tengwar and place a vowel tehta above or below one without pausing
+- Read the fourteen consonant tengwar and place a vowel tehta above or below one without pausing
 - Write any hiatus pair (the mode's one true invention) with no carrier at all
 - Choose rómen or órë by a word's own shape, not by guessing
 - Explain why every Phi s is written silmë nuquerna, never plain silmë

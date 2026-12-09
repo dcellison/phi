@@ -28,7 +28,7 @@ Read each pair aloud and make the difference easy to hear:
 | o / u | mid back / high back |
 | i / u | unrounded front / rounded back |
 
-Now compare the opening syllables of `lawe`, `lepa`, `lioru`, `lothea`, and `lumani`. Each is a Phi word, and the shared `l` lets the first vowel do the changing.
+Now compare the opening syllables of `lawhe`, `lepa`, `lioru`, `lothea`, and `lumani`. Each is a Phi word, and the shared `l` lets the first vowel do the changing.
 
 ## Exercise 3: Hiatus
 
@@ -39,7 +39,7 @@ Read these words at a teaching pace. Keep adjacent vowels in separate syllables:
 | `shea` | she.a | peace |
 | `lothea` | lo.the.a | love |
 | `nulae` | nu.la.e | sleep |
-| `welao` | we.la.o | good |
+| `whelao` | whe.la.o | good |
 
 Repeat them at an ordinary conversational pace. Shorten the movement without losing either vowel.
 
@@ -51,7 +51,7 @@ Compare the English word with the Phi word. Pay attention to the named contact:
 |----------|--------------|----------|
 | alveolar / dental n | "no" | the opening of `nulae` |
 | alveolar / dental t | "two" | the opening of `tomi` |
-| aspirated / unaspirated p | "pin" | the `p` in `wepu` |
+| aspirated / unaspirated p | "pin" | the `p` in `whepu` |
 | aspirated / unaspirated k | "kin" | the `k` in `kati` |
 | lip and teeth / two lips | "file" | the `ph` in `phirole` |
 
@@ -93,7 +93,7 @@ Each word below asks the mouth to coordinate more than one feature:
 |------|-----|-------|
 | `shea` | /ˈʃe̞.ä/ | `sh`, hiatus, first-syllable stress |
 | `lothea` | /lo̞.ˈθe̞.ä/ | `th`, hiatus, middle stress |
-| `welao` | /we̞.ˈlä.o̞/ | three vowel qualities, hiatus |
+| `whelao` | /ʍe̞.ˈlä.o̞/ | three vowel qualities, hiatus |
 | `thomari` | /θo̞.ˈmä.ri/ | voiceless `th`, tap or trill, middle stress |
 | `shelira` | /ʃe̞.ˈli.rä/ | `sh`, `l`, tap or trill |
 | `mioru` | /mi.ˈo̞.ru/ | `m`, hiatus, tap or trill |

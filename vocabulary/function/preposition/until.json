@@ -20,11 +20,11 @@
   "usage_notes": "The endpoint follows 'tei'. A noun phrase, whether a time such as dusk or a named boundary such as 'lumae' (end), stands where adjuncts stand, after the subject. A clause comes first instead, ends at its own verb with no closer, and carries its own tense. Over 'nosa' (now), 'tei nosa' is up to now: still, or with a negated verb not yet.",
   "examples": [
     {
-      "phi": "lopia tei norawhi wile.",
+      "phi": "lopia tei norawhi whilie.",
       "translation": "The child plays until dusk."
     },
     {
-      "phi": "tei pheralu to te lepa lo mia mua womu to manolu.",
+      "phi": "tei pheralu to te lepa lo mia mua whomu to manolu.",
       "translation": "Until the rain stopped falling, we stayed at home."
     },
     {

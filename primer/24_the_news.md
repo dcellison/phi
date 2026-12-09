@@ -5,11 +5,11 @@
 ## I
 
 > **lopia lue phitura shua. lopia haolu.**
-> lopia: **suliwa mua phitura nai. mia suliwa hi nila.**
+> lopia: **suliwha mua phitura nai. mia suliwha hi nila.**
 
 | new word | say it | it means |
 |---|---|---|
-| suliwa | su · li · wa | snake |
+| suliwha | su · li · wha | snake |
 | hi | hi | (I perceived it myself) |
 
 *A snake at the well, and the child says* hi*: perceived directly, in this case with the eyes.* hi *does not outrank the other particles or guarantee accuracy. It puts the child on record as a witness.*
@@ -17,9 +17,9 @@
 ## II
 
 > **sulae shua.**
-> sulae: **suliwa ti nai. siora mia shane.**
+> sulae: **suliwha ti nai. siora mia shane.**
 > **wheo kau phitura thalo. wheo muila nila.**
-> wheo: **suliwa ke nai. mia suliwa ma nila. mia mua muila ruela nila.**
+> wheo: **suliwha ke nai. mia suliwha ma nila. mia mua muila ruela nila.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -30,9 +30,9 @@
 
 ## III
 
-> phao: **suliwa ki ho wepu. suliwa lo miona ma lothea.**
-> wheo: **lia. suliwa maeli nolika nai.**
-> **lo mia mua phitura phialu kolame. mawha suliwa.**
+> phao: **suliwha ki ho whepu. suliwha lo miona ma lothea.**
+> wheo: **lia. suliwha maeli nolika nai.**
+> **lo mia mua phitura phialu kolame. mawha suliwha.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -44,12 +44,12 @@
 ## IV
 
 > **shero shua. lopia nophi shane.**
-> lopia: **mia suliwa hi nila. sulae ti sano. wheo ke sano. phao ho sano.**
-> wheo: **lia. theula miona shewo haolu.**
+> lopia: **mia suliwha hi nila. sulae ti sano. wheo ke sano. phao ho sano.**
+> wheo: **lia. theula miona shewho haolu.**
 
 | new word | say it | it means |
 |---|---|---|
-| shewo | she · wo | true |
+| shewho | she · who | true |
 
 *The child retells the day as a study in sources: I perceived; sulae received a report; the elder inferred; the parent assumed. The elder then says that everyone spoke truly. That is a later judgement within the story, not a gift conferred by the particles. A witness can be mistaken, a report unreliable, an inference poor, or an assumption wrong. Phi keeps claimed source, truth, and confidence as separate questions.*
 

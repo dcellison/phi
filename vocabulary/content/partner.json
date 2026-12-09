@@ -1,10 +1,10 @@
 {
-  "word": "tewema",
+  "word": "tewhema",
   "gloss": "partner",
-  "ipa": "/t̪e̞.ˈwe̞.mä/",
+  "ipa": "/t̪e̞.ˈʍe̞.mä/",
   "syllables": [
     "te",
-    "we",
+    "whe",
     "ma"
   ],
   "pos": "noun",
@@ -12,13 +12,13 @@
     "romantic partner",
     "work partner"
   ],
-  "description": "Two people in a shared life, close relationship, or paired undertaking may call one another 'tewema'. The word covers romantic and practical partnerships when the participants claim that relation. Phi leaves marriage as source material; the partnership itself carries no gender mark.",
-  "articulatory_notes": "Touch the tongue tip to the upper teeth for unvoiced dental 't' and release into middle-height front unrounded 'e'. Round the lips and raise the back of the tongue for voiced 'w', then move into stressed middle-height front unrounded 'e'. Close the lips for voiced 'm', let the sound resonate through the nose, and finish with open central 'a'.",
-  "sound_symbolism": "Stressed 'we' sits at the centre and also opens 'wemi' (ally). The echo makes partner and ally easier to remember as neighbouring relations without turning 'we' into a productive piece of either word.",
-  "usage_notes": "A plural subject can predicate with the noun, as in 'lo mia tewema nai' (we are partners). The surrounding account states the kind of partnership and whatever commitments its participants have made.",
+  "description": "Two people in a shared life, close relationship, or paired undertaking may call one another 'tewhema'. The word covers romantic and practical partnerships when the participants claim that relation. Phi leaves marriage as source material; the partnership itself carries no gender mark.",
+  "articulatory_notes": "Touch the tongue tip to the upper teeth for unvoiced dental 't' and release into middle-height front unrounded 'e'. Round the lips and raise the back of the tongue for unvoiced 'wh', then move into stressed middle-height front unrounded 'e'. Close the lips for voiced 'm', let the sound resonate through the nose, and finish with open central 'a'.",
+  "sound_symbolism": "Stressed 'whe' sits at the centre and also opens 'whemie' (ally). The echo makes partner and ally easier to remember as neighbouring relations without turning 'whe' into a productive piece of either word.",
+  "usage_notes": "A plural subject can predicate with the noun, as in 'lo mia tewhema nai' (we are partners). The surrounding account states the kind of partnership and whatever commitments its participants have made.",
   "examples": [
     {
-      "phi": "lo mia tewema nai.",
+      "phi": "lo mia tewhema nai.",
       "translation": "We are partners."
     }
   ],

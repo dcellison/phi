@@ -1,10 +1,10 @@
 {
-  "word": "thewuni",
+  "word": "thewhuni",
   "gloss": "legible",
-  "ipa": "/θe̞.ˈwu.n̪i/",
+  "ipa": "/θe̞.ˈʍu.n̪i/",
   "syllables": [
     "the",
-    "wu",
+    "whu",
     "ni"
   ],
   "pos": "adjective",
@@ -13,13 +13,13 @@
     "readable",
     "can be read"
   ],
-  "description": "Writing, a sign, or a tactile inscription is 'thewuni' when its intended reader can distinguish the marks well enough to read them under present conditions. The result may change with the marks, their spacing and contrast, the surface or display, and the reader's familiarity with the script. 'theo' (read) is the act; 'thewuni' stops at availability for reading without claiming understanding or accuracy.",
-  "articulatory_notes": "Rest the tongue tip lightly against the upper teeth for unvoiced 'th', let air pass along it, and move into true-mid front unrounded 'e'. Round the lips and raise the back of the tongue for voiced 'w', then keep that position for stressed high rounded back 'u'. Place the tongue tip against the backs of the upper teeth for voiced dental 'n', carry the voice through the nose, and finish with high-front unrounded 'i'.",
-  "sound_symbolism": "The opening 'the' is shared with 'theo' (read). From there the word rounds into stressed 'wu' and rises to final 'ni', an audible family resemblance that keeps the readable form beside the act of reading.",
-  "usage_notes": "'thewuni' can stand before writing or another readable object, or follow it with 'nai' (be). Its noun use is legibility. English readable may also mean easy to understand; 'nuwi' (clear) or 'shelomu' (understand) carries that further claim.",
+  "description": "Writing, a sign, or a tactile inscription is 'thewhuni' when its intended reader can distinguish the marks well enough to read them under present conditions. The result may change with the marks, their spacing and contrast, the surface or display, and the reader's familiarity with the script. 'theo' (read) is the act; 'thewhuni' stops at availability for reading without claiming understanding or accuracy.",
+  "articulatory_notes": "Rest the tongue tip lightly against the upper teeth for unvoiced 'th', let air pass along it, and move into true-mid front unrounded 'e'. Round the lips and raise the back of the tongue for unvoiced 'wh', then keep that position for stressed high rounded back 'u'. Place the tongue tip against the backs of the upper teeth for voiced dental 'n', carry the voice through the nose, and finish with high-front unrounded 'i'.",
+  "sound_symbolism": "The opening 'the' is shared with 'theo' (read). From there the word rounds into stressed 'whu' and rises to final 'ni', an audible family resemblance that keeps the readable form beside the act of reading.",
+  "usage_notes": "'thewhuni' can stand before writing or another readable object, or follow it with 'nai' (be). Its noun use is legibility. English readable may also mean easy to understand; 'nuwhi' (clear) or 'shelomu' (understand) carries that further claim.",
   "examples": [
     {
-      "phi": "ha thekiro thewuni nai.",
+      "phi": "ha thekiro thewhuni nai.",
       "translation": "This writing is legible."
     }
   ],

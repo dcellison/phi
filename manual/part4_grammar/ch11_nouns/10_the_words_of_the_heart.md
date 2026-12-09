@@ -61,7 +61,7 @@ The joy pair carves the same way: *siora* is felt joy, the upwelling in the one 
 
 ## The named and composed heart
 
-The list above gives a learner the core feeling patterns, but Phi's heart has more than one shelf. Beyond it are *monelu* (amused), *wirona* (hopeful), *luroi* (nervous), and *nilua* (shy). *therua* (eager), *sheli* (impatient), and *wipha* (restless) belong there too. Each word has a useful carve of its own.
+The list above gives a learner the core feeling patterns, but Phi's heart has more than one shelf. Beyond it are *monelu* (amused), *whirona* (hopeful), *luroi* (nervous), and *nilua* (shy). *therua* (eager), *sheli* (impatient), and *whipha* (restless) belong there too. Each word has a useful carve of its own.
 
 Several other feelings keep their parts visible. Anger is *korua therona*, heart-fire, and hatred uses the same settled expression. Contempt is *thiku nila*, seeing-as-small, framed as an act of perception and never a fact about another person's worth. Envy is *phelu pula*, a wish aimed at what another holds. Loneliness combines *sonu* with *nuhe*, sadness in being alone. These expressions expose Phi's chosen analysis without proving that every person experiences the feeling in exactly that way. A direct word remains possible when it carries a useful distinction.
 
@@ -75,9 +75,9 @@ mia phe lopia nulae pho phaelo.
 
 ## The verbs of the heart
 
-Some of the heart's work is verbs, and they take ordinary objects: *lothea* (love), *rinu* (want), *wilao* (long for), *pula* (wish), *soliru* (hope), *theomi* (trust), *nuhemi* (grieve, from the turning of a life), and *nelu* (revere, the inward awe). These are not rungs on one ladder. *rinu* is ordinary desire, *wilao* gives desire a sustained or intense pull, *pula* presents an outcome one would welcome, and *soliru* regards that welcome outcome as possible while it remains uncertain.
+Some of the heart's work is verbs, and they take ordinary objects: *lothea* (love), *rinu* (want), *whilao* (long for), *pula* (wish), *soliru* (hope), *theomi* (trust), *nuhemi* (grieve, from the turning of a life), and *nelu* (revere, the inward awe). These are not rungs on one ladder. *rinu* is ordinary desire, *whilao* gives desire a sustained or intense pull, *pula* presents an outcome one would welcome, and *soliru* regards that welcome outcome as possible while it remains uncertain.
 
-One further pair is worth keeping straight: *woraka* is felt appreciation and *whaline* is its expression, so gratitude runs from the *nemo* heart through *woraka* to the spoken *whaline*:
+One further pair is worth keeping straight: *whoraka* is felt appreciation and *whaline* is its expression, so gratitude runs from the *nemo* heart through *whoraka* to the spoken *whaline*:
 
 ```
 mia thia lothea.

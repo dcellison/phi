@@ -2,13 +2,13 @@
 
 Slot 0 comes before the subject because it applies to the utterance as a whole. A listener hears the frame before the content it frames.
 
-## wa: yes/no question
+## re: yes/no question
 
-**wa** turns a statement into a yes/no question without moving anything else.
+**re** turns a statement into a yes/no question without moving anything else.
 
 **thia mia sano.** — You know me.
 
-**wa thia mia sano.** — Do you know me?
+**re thia mia sano.** — Do you know me?
 
 The particle settles the clause type at the first syllable, so nobody spends the sentence wondering whether it will end up being asked.
 
@@ -32,7 +32,7 @@ A directive cannot hide inside a bare verb: whoever hears `no` knows at once wha
 
 For an unreal, imagined, or counterfactual condition, **he** follows **lu**:
 
-**lu he mia to naphe. shia to ma wepu.** — If I had helped, although I did not, they would not have left.
+**lu he mia to naphe. shia to ma whepu.** — If I had helped, although I did not, they would not have left.
 
 The extra particle marks irrealis status. The surrounding tense still belongs to each clause's own verb.
 
@@ -40,7 +40,7 @@ The extra particle marks irrealis status. The surrounding tense still belongs to
 
 **su** marks an utterance as a wish, hope, blessing, or prayer rather than an assertion.
 
-**su sila towe nai.** — May the community be well.
+**su sila towhe nai.** — May the community be well.
 
 **su shea shua.** — May peace come.
 
@@ -54,7 +54,7 @@ A wish leaves its fulfilment open. The frame gives hope its own grammar, so a bl
 
 **pi no mia naphe.** — Please help me.
 
-**pi wa thia po shua.** — Could you please come?
+**pi re thia po shua.** — Could you please come?
 
 Politeness can express care, convention, distance, or deference; the occasion decides which. The syllable's whole job is to make the stance audible.
 

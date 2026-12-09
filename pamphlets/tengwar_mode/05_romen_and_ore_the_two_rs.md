@@ -9,7 +9,7 @@ mia roela theo.
 `roela` opens on r, and that r is rómen. Spoken Phi lets its `r` trill or tap freely: a speaker's own habit, never a choice that changes meaning. Written Phi does not. A word-initial `r` is always rómen and a word-internal `r` is always órë, no matter how the speaker who wrote it happens to say the sound aloud. The written mode is stricter than speech needs it to be, on purpose: a reader should never have to guess which shape a writer meant.
 
 ```
-mia keruko manuwe theomi.
+mia keruko manuwhe theomi.
 1SG sturdy hand trust.
 (I trust a sturdy hand.)
 ```

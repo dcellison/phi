@@ -60,4 +60,4 @@ Bare `ki` completes at the present, `to ki` at a past reference point, `so ki` a
 2. The guests have eaten.
 3. I will have repaired the wall. Give the promise its finish line.
 
-Answers: 1 `lopia si wile.` One occasion, caught flowing. 2 `lo phemi ki nuola.` The eating stands complete as of now. 3 `mia moru so ki shiroka.` Future reference point, event whole at it: `so` sets the moment and `ki` closes the work there.
+Answers: 1 `lopia si whilie.` One occasion, caught flowing. 2 `lo phemi ki nuola.` The eating stands complete as of now. 3 `mia moru so ki shiroka.` Future reference point, event whole at it: `so` sets the moment and `ki` closes the work there.

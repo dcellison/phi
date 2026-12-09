@@ -1,9 +1,9 @@
 {
-  "word": "wotami",
+  "word": "whotami",
   "gloss": "shrub",
-  "ipa": "/wo̞.ˈt̪ä.mi/",
+  "ipa": "/ʍo̞.ˈt̪ä.mi/",
   "syllables": [
-    "wo",
+    "who",
     "ta",
     "mi"
   ],
@@ -12,12 +12,12 @@
     "bush",
     "woody bush"
   ],
-  "description": "Usually lower than a tree and rising on several woody stems, a plant of this form is 'wotami'. Species, climate, and local practice blur its boundary with 'shiro' (tree), so no universal height decides the word.",
-  "articulatory_notes": "Rounded lips carry voiced 'w' directly into back 'o'. Stressed dental 'ta' puts the tongue tip behind the upper teeth; the lips then meet for nasal 'm' and reopen onto high-front 'i'.",
-  "usage_notes": "'lo wotami' names shrubs generally. Registered 'wotami sholei' is a thicket or close gathering of shrubs when their collective growth matters.",
+  "description": "Usually lower than a tree and rising on several woody stems, a plant of this form is 'whotami'. Species, climate, and local practice blur its boundary with 'shiro' (tree), so no universal height decides the word.",
+  "articulatory_notes": "Rounded lips carry unvoiced 'wh' directly into back 'o'. Stressed dental 'ta' puts the tongue tip behind the upper teeth; the lips then meet for nasal 'm' and reopen onto high-front 'i'.",
+  "usage_notes": "'lo whotami' names shrubs generally. Registered 'whotami sholei' is a thicket or close gathering of shrubs when their collective growth matters.",
   "examples": [
     {
-      "phi": "wotami mua thepalu thuroa.",
+      "phi": "whotami mua thepalu thuroa.",
       "translation": "A shrub grows in the garden."
     }
   ],

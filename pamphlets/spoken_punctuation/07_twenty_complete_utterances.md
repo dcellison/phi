@@ -6,7 +6,7 @@ English keeps its smallest words in the margins. It dresses them in italics, pro
 |---|---|---|---|
 | `kia` | hello | `nea` | aha |
 | `pao` | goodbye | `nuo` | um |
-| `lia` | yes | `wao` | wow |
+| `lia` | yes | `whao` | wow |
 | `tua` | no | `lua` | lovely |
 | `mio` | mmhm | `sai` | ouch |
 | `hao` | pardon | `halu` | aww |
@@ -22,7 +22,7 @@ Part 6 met six of these doing the exclamation mark's work. The rest of the class
 `kia` opens an encounter at any hour and grades nobody by rank. `pao` closes one without predicting how long the separation will last.
 
 ```
-pao. su thia towe nai.
+pao. su thia towhe nai.
 goodbye. OPT 2SG well be.
 (Goodbye. May you be well.)
 ```
@@ -47,7 +47,7 @@ Two neighbors keep these honest. `mio` is the listener's sound while someone els
 
 ### Feeling aloud
 
-Seven words let feeling speak before a sentence is ready, and each keeps its own territory. `wao` says expectation was exceeded; `nea` says something clicked. Surprise is not understanding:
+Seven words let feeling speak before a sentence is ready, and each keeps its own territory. `whao` says expectation was exceeded; `nea` says something clicked. Surprise is not understanding:
 
 ```
 nea. mia sano.
@@ -95,7 +95,7 @@ Each situation offers two candidates. Choose one and say why its neighbor loses.
 
 1. A friend lifts the lid and the soup smells wonderful: `lua` or `mea`.
 2. The elder is mid-story and you want them to continue: `mio` or `lia`.
-3. The recipe's confusing step suddenly makes sense: `nea` or `wao`.
+3. The recipe's confusing step suddenly makes sense: `nea` or `whao`.
 4. A loose stone starts sliding toward the path below: `hei` or `teo`.
 5. The stuck jar finally opens: `phuo` or `hoi`.
 6. You bump the table and spill a guest's tea: `soa` or `sai`.

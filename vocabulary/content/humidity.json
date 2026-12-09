@@ -1,9 +1,9 @@
 {
-  "word": "wimura",
+  "word": "whimura",
   "gloss": "humidity",
-  "ipa": "/wi.ˈmu.rä/",
+  "ipa": "/ʍi.ˈmu.rä/",
   "syllables": [
-    "wi",
+    "whi",
     "mu",
     "ra"
   ],
@@ -12,13 +12,13 @@
     "air moisture",
     "atmospheric moisture"
   ],
-  "description": "'wimura' is the amount or condition of water vapour in air. A room, forest, or weather record may have high or low humidity even when no surface is wet. 'wirua' describes wet material or moisture-laden air as a felt quality; 'wimura' selects the atmospheric parameter for comparison or monitoring.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then glide into high-front 'i'. Close the lips for 'm' and carry voicing through the nose into stressed high-back rounded 'u'. Make a tap or short trill with the tongue tip and open into central 'a'.",
-  "sound_symbolism": "Rounded 'wi' and stressed 'mu' keep the mouth gathered before final 'ra' opens broadly. The small-to-wide movement can recall moisture dispersing through air, while the opening also gives a distant echo of 'wirua' (wet).",
-  "usage_notes": "A source record identifies the technical measure behind 'wimura': relative humidity, absolute humidity, or dew point. It also carries the value and method. The Phi noun selects the atmospheric parameter being compared or monitored.",
+  "description": "'whimura' is the amount or condition of water vapour in air. A room, forest, or weather record may have high or low humidity even when no surface is wet. 'whirua' describes wet material or moisture-laden air as a felt quality; 'whimura' selects the atmospheric parameter for comparison or monitoring.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then move into high-front 'i'. Close the lips for 'm' and carry voicing through the nose into stressed high-back rounded 'u'. Make a tap or short trill with the tongue tip and open into central 'a'.",
+  "sound_symbolism": "Rounded 'whi' and stressed 'mu' keep the mouth gathered before final 'ra' opens broadly. The small-to-wide movement can recall moisture dispersing through air, while the opening also gives a distant echo of 'whirua' (wet).",
+  "usage_notes": "A source record identifies the technical measure behind 'whimura': relative humidity, absolute humidity, or dew point. It also carries the value and method. The Phi noun selects the atmospheric parameter being compared or monitored.",
   "examples": [
     {
-      "phi": "wimura si thuroa.",
+      "phi": "whimura si thuroa.",
       "translation": "The humidity is increasing."
     }
   ],

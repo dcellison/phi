@@ -8,7 +8,7 @@ Name the job of every word.
 
 1. `mia ha serao shelu`
 2. `ta shao themo kerou`
-3. `sheloi welao melu`
+3. `sheloi whelao melu`
 4. `sila nophi`
 5. `lo shiro`
 
@@ -29,7 +29,7 @@ Some items are ungrammatical, some claim the wrong thing for the stated intent, 
 
 12. `*sheloi lo melu` intended as "many friends."
 13. `*ta himo shao melu` intended as "exactly three friends, classified."
-14. `shao wiru` reported after counting the baskets one by one: three.
+14. `shao whiru` reported after counting the baskets one by one: three.
 15. `*serao mia shelu` intended as "my old book."
 16. `ta nophe nophi` intended as "one story."
 
@@ -47,7 +47,7 @@ Pick the phrase each situation supports, and say why.
 21. `mia lo melu nila.`
 22. `ta shao mioru thepalu`
 23. `pukea ruela`
-24. `mia wi themo wiru phelu.`
+24. `mia ri themo whiru phelu.`
 
 ---
 
@@ -55,19 +55,19 @@ Pick the phrase each situation supports, and say why.
 
 ### Part A
 
-1. `mia` possessor, `ha` pointer, `serao` descriptor, `shelu` the noun: this old book of mine. 2. `ta shao` the exact count, `themo` the classifier after the whole number, `kerou` the noun: exactly three stones, as objects. 3. `sheloi` the quantity judgment, `welao` the descriptor, `melu` the noun: many good friends. 4. `sila` a noun modifying `nophi`: the community's story, the exact relation left open. 5. `lo` unquantified plurality over `shiro`: trees, more than one, no count.
+1. `mia` possessor, `ha` pointer, `serao` descriptor, `shelu` the noun: this old book of mine. 2. `ta shao` the exact count, `themo` the classifier after the whole number, `kerou` the noun: exactly three stones, as objects. 3. `sheloi` the quantity judgment, `whelao` the descriptor, `melu` the noun: many good friends. 4. `sila` a noun modifying `nophi`: the community's story, the exact relation left open. 5. `lo` unquantified plurality over `shiro`: trees, more than one, no count.
 
 ### Part B
 
-6. `lo melu.` 7. `wi lipha shiro.` 8. `phina shiro.` 9. `shiro womu.` 10. `mia melu shelu.` 11. `mia wi themo wiru phelu.`
+6. `lo melu.` 7. `ri lipha shiro.` 8. `phina shiro.` 9. `shiro whomu.` 10. `mia melu shelu.` 11. `mia ri themo whiru phelu.`
 
 ### Part C
 
-12. Ungrammatical: two quantity markers. `sheloi melu.` 13. Ungrammatical: the classifier interrupted the number. The count completes first: `ta shao himo melu.` 14. Wrong for the claim: the tally supports exactness, so say `ta shao wiru.` Bare `shao` claims a scale you did better than. 15. Ungrammatical for the meaning: the possessor leads. `mia serao shelu.` 16. Fine, defend it: the classifier is optional, correctly placed after the numeral, and `ta nophi` would be equally correct.
+12. Ungrammatical: two quantity markers. `sheloi melu.` 13. Ungrammatical: the classifier interrupted the number. The count completes first: `ta shao himo melu.` 14. Wrong for the claim: the tally supports exactness, so say `ta shao whiru.` Bare `shao` claims a scale you did better than. 15. Ungrammatical for the meaning: the possessor leads. `mia serao shelu.` 16. Fine, defend it: the classifier is optional, correctly placed after the numeral, and `ta nophi` would be equally correct.
 
 ### Part D
 
-17. `wi wiru.` The count happened; the phrase reports it. 18. `sheloi peloru.` The judgment is many; `lo peloru` would claim only plurality and waste what the look told you. 19. `henoi napa.` Sufficiency against tonight's purpose, which no exact count states better. 20. `mu melu` for the audit's exact zero; `mawha melu` for the bench where no friends sit. Same absence, two claims, each true to what the moment knows.
+17. `ri whiru.` The count happened; the phrase reports it. 18. `sheloi peloru.` The judgment is many; `lo peloru` would claim only plurality and waste what the look told you. 19. `henoi napa.` Sufficiency against tonight's purpose, which no exact count states better. 20. `mu melu` for the audit's exact zero; `mawha melu` for the bench where no friends sit. Same absence, two claims, each true to what the moment knows.
 
 ### Part E
 

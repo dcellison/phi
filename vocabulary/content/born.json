@@ -1,10 +1,10 @@
 {
-  "word": "thowia",
+  "word": "thowhia",
   "gloss": "born",
-  "ipa": "/θo̞.ˈwi.ä/",
+  "ipa": "/θo̞.ˈʍi.ä/",
   "syllables": [
     "tho",
-    "wi",
+    "whi",
     "a"
   ],
   "pos": "verb",
@@ -14,12 +14,12 @@
     "hatch"
   ],
   "description": "For a child or other animal to be born or hatch. The arrival itself gets the verb; parenthood and the circumstances of birth belong to the surrounding clause. Plants ordinarily 'thuroa' (grow) from seed unless a speaker deliberately chooses a birth image.",
-  "articulatory_notes": "Rest the tongue tip lightly against the upper teeth for unvoiced 'th' and let the breath pass into rounded middle-height back 'o'. Round the lips and lift the back of the tongue for 'w', then move into stressed high-front 'i'. Keep the final open central 'a' in its own syllable.",
+  "articulatory_notes": "Rest the tongue tip lightly against the upper teeth for unvoiced 'th' and let the breath pass into rounded middle-height back 'o'. Round the lips and lift the back of the tongue for 'wh', then move into stressed high-front 'i'. Keep the final open central 'a' in its own syllable.",
   "sound_symbolism": "The form narrows to breath, brightens under stress, and opens once more: a small contour of arrival.",
-  "usage_notes": "Use 'thowia' intransitively. By the general rule, noun use means birth, as in 'thia thowia philo' (the day of your birth). Established phrases include 'thowia phao' (birth parent) and 'wea thowia shua' (come towards birth), which points forwards without assigning intention.",
+  "usage_notes": "Use 'thowhia' intransitively. By the general rule, noun use means birth, as in 'thia thowhia philo' (the day of your birth). Established phrases include 'thowhia phao' (birth parent) and 'tiu thowhia shua' (come towards birth), which points forwards without assigning intention.",
   "examples": [
     {
-      "phi": "lopia to thowia.",
+      "phi": "lopia to thowhia.",
       "translation": "The child was born."
     }
   ],

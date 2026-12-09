@@ -1,22 +1,23 @@
 {
-  "word": "wira",
+  "word": "whinone",
   "gloss": "window",
-  "ipa": "/ˈwi.rä/",
+  "ipa": "/ʍi.ˈn̪o̞.n̪e̞/",
   "syllables": [
-    "wi",
-    "ra"
+    "whi",
+    "no",
+    "ne"
   ],
   "pos": "noun",
   "search_terms": [
     "light opening",
     "view opening"
   ],
-  "description": "Light, air, or a view enters through 'wira', an opening in a wall or roof. Windows may be glazed, screened, shuttered, or left open. 'ponu' (door) controls ordinary passage through an entrance; a window need not permit a person to cross.",
-  "articulatory_notes": "Round the lips for voiced 'w', then unround as the tongue rises into stressed high-front 'i'. Tap the tongue tip briefly at the alveolar ridge for 'r' and finish on open 'a'.",
+  "description": "Light, air, or a view enters through 'whinone', an opening in a wall or roof. Windows may be glazed, screened, shuttered, or left open. 'ponu' (door) controls ordinary passage through an entrance; a window need not permit a person to cross.",
+  "articulatory_notes": "Round the lips for unvoiced 'wh', then unround as the tongue rises into high-front 'i'. Place the tongue tip against the backs of the upper teeth for dental 'n' and round into stressed middle-height back 'o'. Return to the teeth for a second 'n' and finish on front 'e'.",
   "usage_notes": "Windows differ in glazing, direction, opening mechanism, and access. Ventilation, privacy, and usable daylight depend on form and setting.",
   "examples": [
     {
-      "phi": "miona wira phae.",
+      "phi": "miona whinone phae.",
       "translation": "The person opens the window."
     }
   ],

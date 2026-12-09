@@ -1,9 +1,9 @@
 {
-  "word": "wesha",
+  "word": "whesha",
   "gloss": "lazy",
-  "ipa": "/ˈwe̞.ʃä/",
+  "ipa": "/ˈʍe̞.ʃä/",
   "syllables": [
-    "we",
+    "whe",
     "sha"
   ],
   "pos": "adjective",
@@ -12,13 +12,13 @@
     "reluctant to work",
     "indolent"
   ],
-  "description": "'wesha' describes avoidable reluctance to exert effort in an activity a person has chosen or accepted. Someone lying down may instead be weary or resting; nothing in the posture alone establishes laziness. 'shorui' (weary) reports depleted capacity, while 'rilano' (refuse) states a boundary rather than a character judgement.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then unround and move the tongue forward into stressed true-mid front 'e'. Raise the tongue blade towards the postalveolar region for unvoiced 'sh', pass air through the narrow channel, and finish with open central 'a'.",
-  "sound_symbolism": "A brief rounded glide opens into stressed 'e', then the longer postalveolar stream releases into broad 'a'. The final exhalation can recall effort trailing off.",
+  "description": "'whesha' describes avoidable reluctance to exert effort in an activity a person has chosen or accepted. Someone lying down may instead be weary or resting; nothing in the posture alone establishes laziness. 'shorui' (weary) reports depleted capacity, while 'rilano' (refuse) states a boundary rather than a character judgement.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then unround and move the tongue forward into stressed true-mid front 'e'. Raise the tongue blade towards the postalveolar region for unvoiced 'sh', pass air through the narrow channel, and finish with open central 'a'.",
+  "sound_symbolism": "A brief rounded breath opens into stressed 'e', then the longer postalveolar stream releases into broad 'a'. The final exhalation can recall effort trailing off.",
   "usage_notes": "The adjective can modify an action or describe a bounded pattern of conduct. Applied to a person, it is strongest when context identifies the activity and evidence behind the judgement. The corresponding quality is laziness.",
   "examples": [
     {
-      "phi": "shia wesha riola.",
+      "phi": "shia whesha riola.",
       "translation": "They work lazily."
     }
   ],

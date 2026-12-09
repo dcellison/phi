@@ -77,15 +77,15 @@ mia lopia shena ka nai.
 
 **phao lopia melu ku shelu ka theo** has a parent, a child, a friend, and a book, and only the book is marked. Either the parent has the child's friend read it, or the parent's child has the friend read it. **ku** is spent on the object, so nothing is left for the edge between the one who causes and the one who is made to act.
 
-When that edge matters, the caused event takes a clause of its own inside **tha ... tho**, under **pilewa** (make):
+When that edge matters, the caused event takes a clause of its own inside **tha ... tho**, under **pilewha** (make):
 
 ```
-phao tha lopia melu ku shelu theo tho pilewa.
+phao tha lopia melu ku shelu theo tho pilewha.
 parent DECL.COMP child friend OBJ book read DECL.COMP.CLOSE make.
 (The parent has the child's friend read the book.)
 ```
 
-Each clause now has one subject. If it is the parent's child who does the causing, the frame opens one word later: **phao lopia tha melu ku shelu theo tho pilewa**.
+Each clause now has one subject. If it is the parent's child who does the causing, the frame opens one word later: **phao lopia tha melu ku shelu theo tho pilewha**.
 
 A verb with no object of its own never meets the problem. The one made to act is the causative's object and can take **ku**, so **wheo ku melu lopia ka nulae** is the elder putting the friend's child to sleep.
 

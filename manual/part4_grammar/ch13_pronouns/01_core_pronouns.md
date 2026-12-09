@@ -27,11 +27,11 @@ The pronoun **mia** has two syllables: stressed **mi**, then a separate unstress
 
 **thia** refers to one person or thing being addressed:
 
-**wa thia shea nai.** — Are you at peace?
+**re thia shea nai.** — Are you at peace?
 
 **mia thia whaline.** — I thank you.
 
-**thia womu lothea.** — You love home.
+**thia whomu lothea.** — You love home.
 
 Second person has one form across formal and informal settings. Politeness, when wanted, belongs to **pi**, and named relationships may use an honorific. The single form declines to encode rank, so the grammar never asks who outranks whom before you can say you. Its `th` asks the tongue for a moment of deliberate placement, and some speakers like it that the word for you begins with a sound that cannot be said carelessly.
 
@@ -43,7 +43,7 @@ Second person has one form across formal and informal settings. Politeness, when
 
 **mia shia sano.** — I know them. I know it.
 
-**shia womu mioru nai.** — Their home is beautiful.
+**shia whomu mioru nai.** — Their home is beautiful.
 
 The pronoun marks neither gender nor animacy. English may render it as singular *they*, *he*, *she*, or *it* according to the referent. A noun or productive name can identify someone more specifically when it matters; the pronoun's whole ambition is to let a person be mentioned without being categorized.
 
@@ -52,7 +52,7 @@ The pronoun marks neither gender nor animacy. English may render it as singular 
 A story with one other person in it needs only **shia**. Put a second person in and the word starts to wobble:
 
 ```
-wheo wei lopia to haolu. shia to hola.
+wheo seu lopia to haolu. shia to hola.
 elder DAT child PST speak. 3SG PST laugh.
 (The elder spoke to the child. One of them laughed.)
 ```
@@ -60,21 +60,21 @@ elder DAT child PST speak. 3SG PST laugh.
 The grammar does not say who laughed, and a listener picks whoever the scene favors. **hia** says it was the other one, the one who was not the subject a moment ago:
 
 ```
-wheo wei lopia to haolu. hia to hola.
+wheo seu lopia to haolu. hia to hola.
 elder DAT child PST speak. 3ALT PST laugh.
 (The elder spoke to the child. The child laughed.)
 ```
 
 Inside a single clause the reference point is that clause's own subject. **miso** is the subject again; **hia** is someone else:
 
-**shia miso womu to nila.** — They saw their own home.
+**shia miso whomu to nila.** — They saw their own home.
 
-**shia hia womu to nila.** — They saw the other one's home.
+**shia hia whomu to nila.** — They saw the other one's home.
 
 When **hia** owns the subject, the clause has no subject of its own yet for it to differ from, so it looks back one sentence, as a subject does:
 
 ```
-phao nua lopia to thalo. hia manuwe neri to nai.
+phao nua lopia to thalo. hia manuwhe neri to nai.
 parent COM child PST walk. 3ALT hand cool PST be.
 (The parent walked with the child. The child's hand was cool.)
 ```
@@ -91,8 +91,8 @@ The forms do not change as subject, object, possessor, or prepositional object:
 |---|---|---|
 | subject | **mia thia nila.** | I see you. |
 | object | **thia mia nila.** | You see me. |
-| prepositional object | **thia wei mia shua.** | You come to me. |
-| possessor | **mia shelu welao nai.** | My book is good. |
+| prepositional object | **thia seu mia shua.** | You come to me. |
+| possessor | **mia shelu whelao nai.** | My book is good. |
 
 A bare pronoun at the start of a predicate clause is the subject. Predicative possession uses **phelu**, as chapter 11 explains.
 
@@ -115,7 +115,7 @@ mia shelu theo. shelomu.
 An unsaid subject is the subject of the sentence before. In a story that makes the dropped subject the firmest choice a teller has, because it can only mean that the same one went on:
 
 ```
-ne sulae mua nuwera to meilo. wei woru to haolu.
+ne sulae mua nuwhera to meilo. seu whoru to haolu.
 NAME sulae LOC bed PST sit. DAT keeper PST speak.
 (Sulae sat in bed and spoke to the keeper.)
 ```

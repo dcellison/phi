@@ -9,7 +9,7 @@ mia thia nila.
 ```
 
 ```
-wa thia shea nai.
+re thia shea nai.
 Q 2SG peace be.
 (Are you at peace?)
 ```
@@ -45,4 +45,4 @@ All three pronouns are hiatus disyllables: a stressed first syllable, then a sep
 3. Are you at peace? Ask it of the friend on the step.
 4. They arrive. Announce the third guest.
 
-Answers: 1 `mia thia whaline.` 2 `thia mia sano.` 3 `wa thia shea nai.` 4 `shia shua.` Four sentences into the visit and every person present already has a word, the same word they will keep all evening.
+Answers: 1 `mia thia whaline.` 2 `thia mia sano.` 3 `re thia shea nai.` 4 `shia shua.` Four sentences into the visit and every person present already has a word, the same word they will keep all evening.

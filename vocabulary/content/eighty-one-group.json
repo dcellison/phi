@@ -11,17 +11,17 @@
     "eighty-one",
     "great many"
   ],
-  "description": "The scale ladder ends at 'rei', a group of eighty-one. With 'ta' or 'wi' before it, the word contributes an exact eighty-one-group. Bare 'rei' before a noun estimates around eighty-one and may read naturally as 'a great many'; the word names a large learned grouping, not infinity.",
+  "description": "The scale ladder ends at 'rei', a group of eighty-one. With 'ta' or 'ri' before it, the word contributes an exact eighty-one-group. Bare 'rei' before a noun estimates around eighty-one and may read naturally as 'a great many'; the word names a large learned grouping, not infinity.",
   "articulatory_notes": "A tap or short trill begins 're' and releases into true-mid front 'e'. The tongue then rises high and forward for a separate 'i'. Stress stays on 're'; the second vowel is lighter but still distinct.",
   "sound_symbolism": "The hiatus rises from mid 'e' to high 'i'. As Phi's highest scale word, 'rei' can make that small upward movement useful as a mnemonic.",
-  "usage_notes": "The exact form 'ta rei' is eighty-one and 'wi rei' is one hundred sixty-two. Lower scales and final units may follow. The scale 'rei' appears once at most and is never recursively counted; with every coefficient at 'wi', the exact range ends at 242. Bare 'rei' before a noun is approximate, as in 'rei silero' (a great many stars).",
+  "usage_notes": "The exact form 'ta rei' is eighty-one and 'ri rei' is one hundred sixty-two. Lower scales and final units may follow. The scale 'rei' appears once at most and is never recursively counted; with every coefficient at 'ri', the exact range ends at 242. Bare 'rei' before a noun is approximate, as in 'rei silero' (a great many stars).",
   "examples": [
     {
-      "phi": "ta rei himo miona mua silawo nai.",
+      "phi": "ta rei himo miona mua silawho nai.",
       "translation": "Eighty-one people are in the village."
     },
     {
-      "phi": "rei silero leo silawo nai.",
+      "phi": "rei silero leo silawho nai.",
       "translation": "A great many stars are above the village."
     }
   ],

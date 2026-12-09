@@ -12,7 +12,7 @@ The project calls this pattern "announce, then deliver." The phrase is a memory 
 
 Descriptors and determiners gather before a noun:
 
-- **welao shelu** — good book
+- **whelao shelu** — good book
 - **sheloi melu** — many friends
 - **ha thepalu** — this garden
 

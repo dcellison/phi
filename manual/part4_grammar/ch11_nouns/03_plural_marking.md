@@ -30,7 +30,7 @@ A numeral or quantifier already supplies quantity information, so `lo` is prohib
 
 | Correct | Incorrect | Meaning |
 |---|---|---|
-| `wi melu` | `*wi lo melu` | two friends |
+| `ri melu` | `*ri lo melu` | two friends |
 | `ta shao nophi` | `*ta shao lo nophi` | exactly three stories |
 | `sheloi melu` | `*sheloi lo melu` | many friends |
 | `phina shiro` | `*phina lo shiro` | few trees |
@@ -83,7 +83,7 @@ NONE friend
 | `melu` | friend or friends; number unstated |
 | `lo melu` | more than one friend; no count |
 | `ta melu` | exactly one friend |
-| `wi melu` | exactly two friends |
+| `ri melu` | exactly two friends |
 | `ta shao melu` | exactly three friends |
 | `shao melu` | friends on approximately a three-group scale |
 | `soli melu` | some friends; relative size unstated |
@@ -93,15 +93,15 @@ Exact, approximate, quantified, and unquantified forms make different claims; kn
 
 ## Noun phrase order
 
-The number-related alternatives are `[numeral] ([classifier]) [noun]`, `[quantifier] [noun]`, `wia ([classifier]) [noun]`, or `lo [noun]` for an unquantified plural. Other modifiers keep the canonical order summarized in Part VII, using only semantically compatible elements; numeral and quantifier are alternative quantity strategies, and an ordinary quantifier does not take a classifier. A possessor precedes the phrase it owns.
+The number-related alternatives are `[numeral] ([classifier]) [noun]`, `[quantifier] [noun]`, `ria ([classifier]) [noun]`, or `lo [noun]` for an unquantified plural. Other modifiers keep the canonical order summarized in Part VII, using only semantically compatible elements; numeral and quantifier are alternative quantity strategies, and an ordinary quantifier does not take a classifier. A possessor precedes the phrase it owns.
 
 | Phi | Components | English |
 |---|---|---|
 | `shelu` | N | book or books |
 | `mioru shelu` | ADJ + N | beautiful book |
 | `mia shelu` | POSS + N | my book |
-| `wi shelu` | NUM + N | two books |
-| `wi themo shelu` | NUM + CLF + N | two books, classified as objects |
+| `ri shelu` | NUM + N | two books |
+| `ri themo shelu` | NUM + CLF + N | two books, classified as objects |
 | `mia ha serao shelu` | POSS + DEM + ADJ + N | this old book of mine |
 | `theula melu` | QUANT + N | all friends |
 

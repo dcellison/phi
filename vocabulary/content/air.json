@@ -1,23 +1,23 @@
 {
-  "word": "haowu",
+  "word": "haowhu",
   "gloss": "air",
-  "ipa": "/hä.ˈo̞.wu/",
+  "ipa": "/hä.ˈo̞.ʍu/",
   "syllables": [
     "ha",
     "o",
-    "wu"
+    "whu"
   ],
   "pos": "noun",
   "search_terms": [
     "atmosphere",
     "breathable air"
   ],
-  "description": "The gases around a place, including the mixture a body breathes, are 'haowu'. Air can fill the open atmosphere, a room, or a vessel. 'howeli' (wind) is this air moving relative to the ground; cleanliness and safety are further conditions.",
-  "articulatory_notes": "Let unvoiced breath pass through an open glottis into central 'a'. Keep the voice moving across the hiatus into stressed middle-height rounded 'o'. Round the lips more firmly and raise the back of the tongue for the 'w' glide, then finish with high-back rounded 'u'.",
-  "sound_symbolism": "The word begins as breath, crosses an open vowel boundary, and ends in a rounded glide. That uninterrupted airflow gives 'haowu' an airy contour without making any one sound a hidden word for air.",
+  "description": "The gases around a place, including the mixture a body breathes, are 'haowhu'. Air can fill the open atmosphere, a room, or a vessel. 'howheli' (wind) is this air moving relative to the ground; cleanliness and safety are further conditions.",
+  "articulatory_notes": "Let unvoiced breath pass through an open glottis into central 'a'. Keep the voice moving across the hiatus into stressed middle-height rounded 'o'. Round the lips more firmly and raise the back of the tongue for unvoiced 'wh', then finish with high-back rounded 'u'.",
+  "sound_symbolism": "The word begins as breath, crosses an open vowel boundary, and ends in a rounded breath. That uninterrupted airflow gives 'haowhu' an airy contour without making any one sound a hidden word for air.",
   "examples": [
     {
-      "phi": "ha womu haowu newai nai.",
+      "phi": "ha whomu haowhu newhai nai.",
       "translation": "The air in this house is fresh."
     }
   ],

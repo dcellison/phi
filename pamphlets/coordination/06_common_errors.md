@@ -20,17 +20,17 @@ English drops its and until the last boundary; Phi sounds every joint: `shiro ne
 
 `thona` marks a local contrast between two coordinated elements. When the turn redirects a whole line of thought, end the sentence and open the next with `whekai`. The conjunction and the marker split one job by scope, exactly as `lao` and `thelao` split reason, and choosing the period is often the stronger contrast.
 
-### Error 4: `we` asked to build a pair
+### Error 4: `me` asked to build a pair
 
-**Wrong:** `*shiro we peloru` intended as "trees and flowers."
+**Wrong:** `*shiro me peloru` intended as "trees and flowers."
 
-`we` reaches back to an established alternative; it does not stand between two elements named now. The pair belongs to `nela`: `shiro nela peloru.` Save `we` for the second sentence, where the newcomer joins what the first has set up.
+`me` reaches back to an established alternative; it does not stand between two elements named now. The pair belongs to `nela`: `shiro nela peloru.` Save `me` for the second sentence, where the newcomer joins what the first has set up.
 
-### Error 5: `we` on the wrong edge
+### Error 5: `me` on the wrong edge
 
-**Wrong for the meaning:** `lohau we wile.` intended as "the dog joins the players."
+**Wrong for the meaning:** `lohau me whilie.` intended as "the dog joins the players."
 
-Grammatical, and it adds the playing to what the dog already does. To add the dog to the players, the participant is the news, and `we` stands before the subject: `we lohau wile.` The particle's position names what is being added; put it at the edge of exactly that.
+Grammatical, and it adds the playing to what the dog already does. To add the dog to the players, the participant is the news, and `me` stands before the subject: `me lohau whilie.` The particle's position names what is being added; put it at the edge of exactly that.
 
 ### Error 6: `sola` read as a command to choose
 

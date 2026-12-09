@@ -9,7 +9,7 @@ The doctrine is manual ch21 §3, and its center holds in one line: Phi's honorif
 | `le` | HON.ROLE | respect for a person in their community role or function |
 
 ```
-kona ne sa sulae. pi wa thia towe nai.
+kona ne sa sulae. pi re thia towhe nai.
 VOC NAME HON.RESPECT sulae. POL Q 2SG well be.
 (Honored sulae — are you well?)
 

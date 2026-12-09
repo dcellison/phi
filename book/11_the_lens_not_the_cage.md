@@ -44,10 +44,10 @@ The matching results drew a more useful boundary. Participants made exact matche
 
 Frank and colleagues therefore called number words a cognitive technology. The phrase does not mean that words create quantity. It means that a stable numeral can preserve exact cardinality when the objects themselves no longer keep their places. Spools and balloons did a modest amount of philosophical work in this study, as laboratory equipment sometimes does.
 
-Phi's numerals are a technology chosen in the open. Three digits, `mu ta wi`, zero, one, two, combine with named powers of three, and the structure remains audible:
+Phi's numerals are a technology chosen in the open. Three digits, `mu ta ri`, zero, one, two, combine with named powers of three, and the structure remains audible:
 
 ```
-mia wi phoi ta shao torua phelu.
+mia ri phoi ta shao torua phelu.
 1SG two nine-group one three-group year hold.
 (I hold twenty-one years.)
 ```
@@ -89,7 +89,7 @@ The result is task-bound. Tosun and colleagues found a memory asymmetry for mark
 Phi cannot simply borrow even the first Turkish result. Its evidential particles are optional, and an unmarked sentence claims no source. The grammar offers a place where a speaker may disclose how they know, but it does not force the disclosure. Phi has four such markers: `hi` for witnessed knowledge, `ke` for inference, `ti` for report, and `ho` for assumption. An evidential is one syllable before the verb:
 
 ```
-shia to ke wepu.
+shia to ke whepu.
 3SG PST INFER go.
 (She left [I infer from evidence].)
 ```

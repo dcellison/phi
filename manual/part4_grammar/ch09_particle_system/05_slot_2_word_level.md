@@ -12,7 +12,7 @@ Slot 2 particles do not gather in one sentence-wide block. Each stands immediate
 
 **mia lo melu lothea.** — I love my friends.
 
-A numeral or quantifier replaces **lo**: **wi melu** is two friends, **ta shao shiro** is three trees, and **sheloi miona** is many people. Forms such as `*lo wi melu` say the quantity twice and are not grammatical.
+A numeral or quantifier replaces **lo**: **ri melu** is two friends, **ta shao shiro** is three trees, and **sheloi miona** is many people. Forms such as `*lo ri melu` say the quantity twice and are not grammatical.
 
 ## nu: ordinal position
 
@@ -20,7 +20,7 @@ A numeral or quantifier replaces **lo**: **wi melu** is two friends, **ta shao s
 
 **nu ta lopia** — the first child
 
-**nu wi philo** — the second day
+**nu ri philo** — the second day
 
 **nu** comes before the whole numeral, including a compound one: **nu ta shao philo** is the third day.
 
@@ -46,7 +46,7 @@ The fixed pair **mo ko** forms a superlative:
 
 Put **mo** in front of something countable and it compares amounts instead:
 
-**mia wei thia mo thena loa.** — I give you more.
+**mia seu thia mo thena loa.** — I give you more.
 
 One particle, two jobs, and the noun decides which.
 
@@ -62,7 +62,7 @@ Comparison states a relation. Greater size, speed, or beauty carries no extra wo
 
 The same particles can be locative predicates with **nai**: **mia ha nai.** means "I am here," and **shia ra nai.** means "They are there."
 
-## ru, la, pe, wo: degree
+## ru, la, pe, mi: degree
 
 Four particles share one position, immediately before the word they measure. Only one may stand there at a time, because a degree cannot be raised and lowered at once.
 
@@ -82,39 +82,39 @@ The other two measure a degree against what the moment asks rather than against 
 
 **phialu pe sukaro nai.** — The water is hot enough.
 
-**sulopa wo sukaro nai.** — The soup is too hot.
+**sulopa mi sukaro nai.** — The soup is too hot.
 
-**pe** says the degree meets the need and **wo** says it has gone past it. Both take their standard from the purpose at hand, so the same heat can be enough for a bath and too much for a mouth. Negation gives the missing corner: **pe sukaro ma nai** is not hot enough.
+**pe** says the degree meets the need and **mi** says it has gone past it. Both take their standard from the purpose at hand, so the same heat can be enough for a bath and too much for a mouth. Negation gives the missing corner: **pe sukaro ma nai** is not hot enough.
 
-All four sit on the word underneath, and that word does not have to be a quality or an action. Phi names several states with nouns and gives them no adjective at all: **nuhe** is sadness, **sukima** fear, **wiloru** dizziness, **tupeka** burden. Their degrees arrive the same way.
+All four sit on the word underneath, and that word does not have to be a quality or an action. Phi names several states with nouns and gives them no adjective at all: **nuhe** is sadness, **sukima** fear, **whiloru** dizziness, **tupeka** burden. Their degrees arrive the same way.
 
 **mia ru nuhe phaelo.** — I feel deep sadness.
 
-Nothing forbids **ru womu**, very house. Nothing needs to. A house has no degree to raise, and the phrase stops making sense before any rule reaches it.
+Nothing forbids **ru whomu**, very house. Nothing needs to. A house has no degree to raise, and the phrase stops making sense before any rule reaches it.
 
-Degree is not comparison. **ru mioru** strengthens one description, while **mo mioru** measures it against another. And **ru** is not **wo**: a thing that is very hot may be exactly right for the work in hand, where **wo** says it has stopped being right.
+Degree is not comparison. **ru mioru** strengthens one description, while **mo mioru** measures it against another. And **ru** is not **mi**: a thing that is very hot may be exactly right for the work in hand, where **mi** says it has stopped being right.
 
 ## we and li: addition and restriction
 
-**we** adds a constituent to what the discourse has already established:
+**me** adds a constituent to what the discourse has already established:
 
-**we lohau wile.** — The dog plays too.
+**me lohau whilie.** — The dog plays too.
 
 **li** restricts the claim to the constituent it marks:
 
 **li shia sano.** — Only they know.
 
-**li** restricts identity, not quantity. "Only three eggs" is stated as the exact count, or as a shortfall with **henoi ma nai** when insufficiency is the point. **we** and **li** do not stack on the same phrase.
+**li** restricts identity, not quantity. "Only three eggs" is stated as the exact count, or as a shortfall with **henoi ma nai** when insufficiency is the point. **me** and **li** do not stack on the same phrase.
 
 *Except* needs no word of its own. Put **li** on the exception and turn the verb:
 
-**li phao kau kowela to ma shua.** — Only the parent did not come to the council.
+**li phao kau kowhela to ma shua.** — Only the parent did not come to the council.
 
-Everyone else came. **we** has a pairing of its own: with **ko** after it, **we ko** is *even*, and chapter 17 shows it at work.
+Everyone else came. **me** has a pairing of its own: with **ko** after it, **me ko** is *even*, and chapter 17 shows it at work.
 
 When either one applies to a verb, it stands before the whole verb phrase, Slot 1 particles included:
 
-**shia we to pa nulae.** — They also fell asleep.
+**shia me to pa nulae.** — They also fell asleep.
 
 ## ne: name
 
@@ -144,12 +144,12 @@ The three honorifics follow **ne** and state the speaker's relationship to the n
 
 **phao lopia ku shelu theo.** — The parent's child reads the book.
 
-It stands before everything else in its phrase, **we** and **li** included, and wherever a subject is said it is optional. Before **nai** and **kelu** it opens the complement, which has the same kind of edge. Chapter 10 shows what it settles, and the one place it is needed.
+It stands before everything else in its phrase, **me** and **li** included, and wherever a subject is said it is optional. Before **nai** and **kelu** it opens the complement, which has the same kind of edge. Chapter 10 shows what it settles, and the one place it is needed.
 
 ## Nesting Slot 2
 
 Wider scope comes first:
 
-**ku > we / li > ha / ra > lo / numeral > ko > degree > word**
+**ku > me / li > ha / ra > lo / numeral > ko > degree > word**
 
-This gives **ha lo melu** (these friends), **ra nu wi shiro** (that second tree), **ha mo ko mioru peloru** (this most beautiful flower), and **li ha lo melu** (only these friends). The sequence is learned once, but a crowded phrase still takes effort to hear. When a stack begins to obscure its noun, another sentence is available.
+This gives **ha lo melu** (these friends), **ra nu ri shiro** (that second tree), **ha mo ko mioru peloru** (this most beautiful flower), and **li ha lo melu** (only these friends). The sequence is learned once, but a crowded phrase still takes effort to hear. When a stack begins to obscure its noun, another sentence is available.

@@ -1,9 +1,9 @@
 {
-  "word": "we",
+  "word": "me",
   "gloss": "ALSO",
-  "ipa": "/ˈwe̞/",
+  "ipa": "/ˈme̞/",
   "syllables": [
-    "we"
+    "me"
   ],
   "slot": 2,
   "pos": "particle",
@@ -13,20 +13,20 @@
     "additive focus",
     "even"
   ],
-  "description": "Additive 'we' places the following constituent alongside an alternative already established in speech or context. It can add a participant, an object, an action, or another constituent. The conjunction 'nela' (COORD) joins grammatical equals within one expression; 'we' reaches back to what is already understood.",
-  "articulatory_notes": "The lips round while the back of the tongue rises for voiced 'w'. They relax as the tongue shifts forward into true-mid 'e', and full stress covers the monosyllable.",
-  "usage_notes": "At the outer edge of a Slot 2 phrase, 'we' precedes every narrower modifier. A phrase carries 'we' or 'li' (RESTR), not both. Position fixes the addition: 'we lohau wile' adds the dog, while 'ne siora we shua' adds the act of coming. When the verb has Slot 1 particles, 'we' stands before all of them: 'shia we to pa nulae' (they also fell asleep). Followed directly by 'ko' (FOC), it becomes even: 'we ko lopia' is even a child. A second occurrence of the same act belongs to 'ture' (again).",
+  "description": "Additive 'me' places the following constituent alongside an alternative already established in speech or context. It can add a participant, an object, an action, or another constituent. The conjunction 'nela' (COORD) joins grammatical equals within one expression; 'me' reaches back to what is already understood.",
+  "articulatory_notes": "Close the lips for 'm' while the voice passes through the nose. They open as the tongue settles into true-mid front 'e', and full stress covers the monosyllable.",
+  "usage_notes": "At the outer edge of a Slot 2 phrase, 'me' precedes every narrower modifier. A phrase carries 'me' or 'li' (RESTR), not both. Position fixes the addition: 'me lohau whilie' adds the dog, while 'ne siora me shua' adds the act of coming. When the verb has Slot 1 particles, 'me' stands before all of them: 'shia me to pa nulae' (they also fell asleep). Followed directly by 'ko' (FOC), it becomes even: 'me ko lopia' is even a child. A second occurrence of the same act belongs to 'ture' (again).",
   "examples": [
     {
-      "phi": "we lohau wile.",
+      "phi": "me lohau whilie.",
       "translation": "The dog plays too."
     },
     {
-      "phi": "we ko lopia ha shelu po theo.",
+      "phi": "me ko lopia ha shelu po theo.",
       "translation": "Even a child can read this book."
     }
   ],
   "pillars": {
-    "peace-linguistics-practices": "The marked constituent joins an existing set and leaves its earlier members in place. In deliberation, 'we' can make an added participant or concern explicit."
+    "peace-linguistics-practices": "The marked constituent joins an existing set and leaves its earlier members in place. In deliberation, 'me' can make an added participant or concern explicit."
   }
 }

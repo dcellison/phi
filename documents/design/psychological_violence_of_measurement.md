@@ -51,9 +51,9 @@ A bilingual study found that number-word length affected digit-span performance 
 
 Phi defines the following linguistic mechanisms:
 
-- Three digit words: `mu` (0), `ta` (1), and `wi` (2).
+- Three digit words: `mu` (0), `ta` (1), and `ri` (2).
 - Four scale units: `shao` (3), `phoi` (9), `lau` (27), and `rei` (81).
-- Canonical exact integers from 0 through 242, with each scale used at most once and counted only by `ta` or `wi`.
+- Canonical exact integers from 0 through 242, with each scale used at most once and counted only by `ta` or `ri`.
 - Bare scale units for contextual approximation without fixed rounding intervals.
 - Quantifiers including `sheloi` (many), `soli` (some), `phina` (few), and `henoi` (enough).
 - Four optional classifiers that can foreground whether a count concerns people, living beings, detached or crafted things, or abstract entities and events.

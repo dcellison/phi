@@ -1,20 +1,20 @@
 {
-  "word": "tupiwa",
+  "word": "tupiwha",
   "gloss": "rabbit",
-  "ipa": "/t̪u.ˈpi.wä/",
+  "ipa": "/t̪u.ˈpi.ʍä/",
   "syllables": [
     "tu",
     "pi",
-    "wa"
+    "wha"
   ],
   "pos": "noun",
-  "description": "Long ears and strong hind legs adapted for hopping mark a 'tupiwa', a rabbit. The word covers wild, feral, and domestic animals until a narrower kind matters. 'nolika' (animal) is the wider class.",
-  "articulatory_notes": "Dental 't' releases from behind the upper teeth into high-back rounded 'u'. The lips meet for stressed 'pi', then round into voiced 'w' and open onto final 'a'.",
-  "sound_symbolism": "The opening reproduces 'tupi' (jump). Added final 'wa' opens the form after the motion word and helps the animal and its familiar hop stay paired in memory.",
-  "usage_notes": "Counts can insert optional 'lipha'. 'waeshi tupiwa' specifies a wild rabbit.",
+  "description": "Long ears and strong hind legs adapted for hopping mark a 'tupiwha', a rabbit. The word covers wild, feral, and domestic animals until a narrower kind matters. 'nolika' (animal) is the wider class.",
+  "articulatory_notes": "Dental 't' releases from behind the upper teeth into high-back rounded 'u'. The lips meet for stressed 'pi', then round into unvoiced 'wh' and open onto final 'a'.",
+  "sound_symbolism": "The opening reproduces 'tupi' (jump). Added final 'wha' opens the form after the motion word and helps the animal and its familiar hop stay paired in memory.",
+  "usage_notes": "Counts can insert optional 'lipha'. 'whaeshi tupiwha' specifies a wild rabbit.",
   "examples": [
     {
-      "phi": "tupiwa mua whelina tupi.",
+      "phi": "tupiwha mua whelina tupi.",
       "translation": "The rabbit jumps in the grass."
     }
   ],

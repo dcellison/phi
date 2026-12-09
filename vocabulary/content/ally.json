@@ -1,27 +1,28 @@
 {
-  "word": "wemi",
+  "word": "whemie",
   "gloss": "ally",
-  "ipa": "/ˈwe̞.mi/",
+  "ipa": "/ʍe̞.ˈmi.e̞/",
   "syllables": [
-    "we",
-    "mi"
+    "whe",
+    "mi",
+    "e"
   ],
   "pos": "noun",
   "search_terms": [
     "supporter in a cause"
   ],
-  "description": "A person or group becomes a 'wemi' by committing practical support to another person, group, or cause through a shared struggle or undertaking. The relation is chosen and need not be friendship. 'tewema' (partner) centres a pair, while allyship can join many participants around one course.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then move into stressed middle-height front unrounded 'e'. Close the lips for voiced 'm', carry the sound through the nose, and release into high-front unrounded 'i'.",
-  "sound_symbolism": "The opening 'we' is also the stressed centre of 'tewema' (partner). Here it begins the shorter word and closes quickly at the lips. The neighbouring relation has a more compact sound.",
-  "usage_notes": "Possessor-first 'mia wemi' means my ally. The surrounding account names the cause and the acts of support, which are what allow an alliance to be judged.",
+  "description": "A person or group becomes a 'whemie' by committing practical support to another person, group, or cause through a shared struggle or undertaking. The relation is chosen and need not be friendship. 'tewhema' (partner) centres a pair, while allyship can join many participants around one course.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then move into middle-height front unrounded 'e'. Close the lips for voiced 'm', carry the sound through the nose, and release into stressed high-front unrounded 'i'. Keep final 'e' in its own syllable across the 'i.e' hiatus.",
+  "sound_symbolism": "The opening 'whe' is also the stressed centre of 'tewhema' (partner). Here it begins the word and closes quickly at the lips before the ending opens again.",
+  "usage_notes": "Possessor-first 'mia whemie' means my ally. The surrounding account names the cause and the acts of support, which are what allow an alliance to be judged.",
   "examples": [
     {
-      "phi": "mia wemi mia shorupo.",
+      "phi": "mia whemie mia shorupo.",
       "translation": "My ally protects me."
     }
   ],
   "pillars": {
-    "solarpunk-values": "Collective action needs words for people who take another group's struggle into their own practical commitments. 'wemi' names that relation while the work itself stays visible."
+    "solarpunk-values": "Collective action needs words for people who take another group's struggle into their own practical commitments. 'whemie' names that relation while the work itself stays visible."
   },
   "semantic_domains": {
     "activity": "practical support committed within a shared undertaking",

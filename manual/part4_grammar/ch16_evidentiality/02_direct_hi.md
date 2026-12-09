@@ -4,7 +4,7 @@
 
 **mia hi nila.** — I see this directly.
 
-**shia to hi wepu.** — They left; I witnessed it.
+**shia to hi whepu.** — They left; I witnessed it.
 
 **peloru rulo hi nai.** — The flower is red, as I directly perceive it.
 
@@ -16,9 +16,9 @@ Direct evidence may come through sight, hearing, touch, taste, smell, or another
 
 The contrast:
 
-**shia to hi wepu.** — I witnessed them leave.
+**shia to hi whepu.** — I witnessed them leave.
 
-**shia to ke wepu.** — I infer from evidence that they left.
+**shia to ke whepu.** — I infer from evidence that they left.
 
 The first may matter in testimony; the second may be the more accurate account when the speaker returned to an empty room. Neither particle tells the listener how good the eyesight, lighting, memory, or inference was.
 
@@ -28,6 +28,6 @@ Breath passes through the open glottis for **h** and moves into high front **i**
 
 Evidentiality follows voice and precedes modality. Past witnesshood keeps tense first:
 
-**womu to se hi lorima.** — The house was built; I witnessed it.
+**whomu to se hi lorima.** — The house was built; I witnessed it.
 
 Witnessing can be worth stating when accounts differ. It also puts a clear responsibility on the claim: **hi** says the speaker perceived this event, and another person may ask what, where, and under what conditions.

@@ -35,7 +35,7 @@
 
 > **pheralu lepa.**
 > **pheralu te lepa.**
-> **howeli te shua.**
+> **howheli te shua.**
 > **sileta kerui loa.**
 
 | new word | say it | it means |

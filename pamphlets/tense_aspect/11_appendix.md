@@ -45,11 +45,11 @@ An unmarked clause is present, its view unchosen. Tense stands first, aspect sec
 | `pelori` | pe · lo · ri | bird |
 | `rihe` | ri · he | rise |
 | `whunei` | whu · ne · i | breathe |
-| `wishe` | wi · she | swim |
+| `whishe` | whi · she | swim |
 | `shonela` | sho · ne · la | learn |
 | `horathe` | ho · ra · the | dawn |
 | `norawhi` | no · ra · whi | dusk |
-| `wirae` | wi · ra · e | spring (season) |
+| `whireme` | whi · re · me | spring (season) |
 
 ## Cross-references
 

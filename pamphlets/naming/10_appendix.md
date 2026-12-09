@@ -57,9 +57,9 @@
 | milura | milk |
 | nemo | grateful |
 | lopha | vessel |
-| wetha | cloth |
-| silawo | village |
-| howela | receive |
+| whetha | cloth |
+| silawho | village |
+| howhela | receive |
 
 ### Cross-references
 

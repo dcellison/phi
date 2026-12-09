@@ -56,7 +56,7 @@ Lexical words have at most three syllables without exception, including module w
 
 Content words use two or three syllables. Two-syllable space is crowded and belongs mainly to frequent daily concepts. Three syllables are normal and provide ample room. Four syllables do not signal semantic breadth and cannot enter vocabulary.
 
-The lexicon IPA is Phi's one pronunciation: penultimate stress, separate adjacent vowels, dental `t` and `n`, unaspirated stops, the four fricative digraphs `/ɸ θ ʃ ʍ/`, and a tap or trill for `r`. No variant is accepted, and `ph` is never [f]. The July 2026 list of accepted conversational and accented variants was withdrawn on 9 December 2026 (D147) as never the maintainer's ruling; do not restore it or describe any substitution as accepted. Pace is free and is not a moral register.
+The lexicon IPA is Phi's one pronunciation: penultimate stress, separate adjacent vowels, dental `t` and `n`, unaspirated stops, the four fricative digraphs `/ɸ θ ʃ ʍ/`, and a tap or trill for `r`. No variant is accepted, and `ph` is never [f]. The July 2026 list of accepted conversational and accented variants was withdrawn on 9 December 2026 (D147) as never the maintainer's ruling; do not restore it or describe any substitution as accepted. Pace is free and is not a moral register. Plain `w` is not a sound of Phi (D154, 9 December 2026): the consonants are `h k l m n p r s t` and the digraphs `ph th sh wh`, and the letter `w` is written only inside `wh`. Never write a Phi word with a bare `w`; the small words that had one are `ri` (two), `re` (Q), `me` (ALSO), `mi` (EXC), `seu` (DAT), `tiu` (TOWARD), and `heu` (FAR).
 
 ## Productive names
 
@@ -106,7 +106,7 @@ Do not coin generic conflict or direct roots centred on violence, fighting, atta
 
 This refusal does not require silence. Phi keeps direct language for danger, harm, injury, coercion, protection, warning, testimony, responsibility, accountability, redress, repair, and refusal. Faithful source material may preserve violent wording outside Phi. A translation can describe the mechanism explicitly. A source refusal may answer its direction only after the source has been heard.
 
-Phi has no general verb for "hit." `kema palo` reports forceful contact. Movement, damage, and bodily injury receive their own claims through `pesa`, `pukeri`, and `kaworu`. The retired `patore` cannot return to vocabulary, though a bearer may choose it as a valid onym.
+Phi has no general verb for "hit." `kema palo` reports forceful contact. Movement, damage, and bodily injury receive their own claims through `pesa`, `pukeri`, and `kawhoru`. The retired `patore` cannot return to vocabulary, though a bearer may choose it as a valid onym.
 
 ## Measurement, time, exchange, and number
 
@@ -124,7 +124,7 @@ The documentation must not claim that people directly perceive three, nine, or t
 
 ## Other settled refusals and compositions
 
-- The seven coined color adjectives are the whole palette. Gray, orange, pink, violet, and other negotiated hues compose from a referent plus `welisha`.
+- The seven coined color adjectives are the whole palette. Gray, orange, pink, violet, and other negotiated hues compose from a referent plus `whelisha`.
 - Anger, hatred, contempt, envy, loneliness, and wonder keep their settled compositions where the parts matter. This does not forbid direct affect roots when they add a useful distinction.
 - `thorea` is the only ceremony word. Specific rites are described rather than standardized as vocabulary.
 - Death is `lumeo` and receives no softened substitute. Gentleness comes through grammar, grief, and care rather than euphemism.

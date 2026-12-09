@@ -1,6 +1,6 @@
 # The door
 
-This book began with a hand going into a pocket for money that was not there. If the chapters have done their work, something is now traveling the other way: you are closing the cover with a word in your pocket. Maybe it is `womu`, for the home you are building rather than buying. Maybe it is the bare `wia.` you will deploy, someday, on someone who asks what a Sunday afternoon was worth. Maybe it is only `kia`, two open syllables at a threshold. Whichever it is, it is yours now. The license was written that way on purpose, and chapter 13 already told you the whole distribution strategy.
+This book began with a hand going into a pocket for money that was not there. If the chapters have done their work, something is now traveling the other way: you are closing the cover with a word in your pocket. Maybe it is `whomu`, for the home you are building rather than buying. Maybe it is the bare `ria.` you will deploy, someday, on someone who asks what a Sunday afternoon was worth. Maybe it is only `kia`, two open syllables at a threshold. Whichever it is, it is yours now. The license was written that way on purpose, and chapter 13 already told you the whole distribution strategy.
 
 So here are the three invitations this book ends on, in ascending order of commitment, the smallest first because the smallest is how languages actually travel.
 

@@ -1,23 +1,23 @@
 {
-  "word": "heloa",
+  "word": "helone",
   "gloss": "remedy",
-  "ipa": "/he̞.ˈlo̞.ä/",
+  "ipa": "/he̞.ˈlo̞.n̪e̞/",
   "syllables": [
     "he",
     "lo",
-    "a"
+    "ne"
   ],
   "pos": "noun",
   "search_terms": [
     "ailment remedy",
     "relieving treatment"
   ],
-  "description": "A 'heloa' is a medicine, treatment, or practical means intended to answer a particular ailment or discomfort. Calling something a remedy relates it to that problem; it does not promise a cure or even benefit. General 'nepha' (medicine) identifies a preparation by medical use, while a remedy can also be an act or another means of relief.",
-  "articulatory_notes": "Let unvoiced breath pass through the open glottis for 'h', then move into true-mid front unrounded 'e'. Touch the tongue tip to the alveolar ridge for voiced lateral 'l', let air pass along its sides, and draw the tongue back into stressed true-mid rounded back 'o'. Keep final open central 'a' in its own syllable across the 'o.a' hiatus.",
+  "description": "A 'helone' is a medicine, treatment, or practical means intended to answer a particular ailment or discomfort. Calling something a remedy relates it to that problem; it does not promise a cure or even benefit. General 'nepha' (medicine) identifies a preparation by medical use, while a remedy can also be an act or another means of relief.",
+  "articulatory_notes": "Let unvoiced breath pass through the open glottis for 'h', then move into true-mid front unrounded 'e'. Touch the tongue tip to the alveolar ridge for voiced lateral 'l', let air pass along its sides, and draw the tongue back into stressed true-mid rounded back 'o'. Place the tongue tip against the backs of the upper teeth for dental 'n' and finish on true-mid front 'e'.",
   "usage_notes": "Context can supply the ailment, or the speaker can state it beside the remedy. Exact ingredients and procedure names stay with their sources, as do the supporting evidence and instructions. The intended fit between means and problem remains open to the affected person's report and later result.",
   "examples": [
     {
-      "phi": "heloa mia theala.",
+      "phi": "helone mia theala.",
       "translation": "The remedy heals me."
     }
   ],

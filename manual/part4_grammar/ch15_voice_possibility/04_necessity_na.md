@@ -4,7 +4,7 @@
 
 **mia na nulae.** — I need to sleep.
 
-**womu ki se na lorima.** — The house must have been built.
+**whomu ki se na lorima.** — The house must have been built.
 
 **lo mia na naphe.** — We must help.
 
@@ -14,7 +14,7 @@ The same particle covers these readings because each presents one course or conc
 
 **na** is a modal, not an evidential. A logical conclusion may also be inferred from specific evidence, in which case both ranks can appear:
 
-**womu ki se ke na lorima.** — From the evidence, I infer that the house must have been built.
+**whomu ki se ke na lorima.** — From the evidence, I infer that the house must have been built.
 
 **ke** identifies inference as the claimed source. **na** states that the conclusion is judged necessary. Neither particle rates the evidence or guarantees the reasoning.
 

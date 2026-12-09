@@ -1,13 +1,13 @@
-# Part 2: The direct question: `wa`
+# Part 2: The direct question: `re`
 
-`wa` is a Slot 0 particle. It comes before the subject and asks whether the complete proposition is true:
+`re` is a Slot 0 particle. It comes before the subject and asks whether the complete proposition is true:
 
 ```
-wa thia towe nai.
+re thia towhe nai.
 Q 2SG well be.
 (Are you well?)
 
-wa thia theo sola sheluo.
+re thia theo sola sheluo.
 Q 2SG read DISJ listen.
 (Do you read or listen?)
 ```
@@ -34,19 +34,19 @@ Phi has seven gap-words:
 |---|---|---|
 | `sua` | who | a person or other participant |
 | `hina` | what; which kind or selection | a thing, kind, or selected noun |
-| `weno` | when | a time |
+| `wheno` | when | a time |
 | `kua` | where | a place |
 | `misa` | why | a reason |
 | `thela` | how | a manner or means |
-| `wia` | how many | a quantity before a noun or classifier |
+| `ria` | how many | a quantity before a noun or classifier |
 
-The gap-word alone marks the question. It never shares its clause with `wa`, because `wa` asks about the whole proposition while the gap-word identifies the missing part. Each content-question clause contains one gap-word. Two missing parts take two coordinated clauses or two sentences.
+The gap-word alone marks the question. It never shares its clause with `re`, because `re` asks about the whole proposition while the gap-word identifies the missing part. Each content-question clause contains one gap-word. Two missing parts take two coordinated clauses or two sentences.
 
 After an explicit subject, `misa` comes before every other adjunct or argument, any complement frame, the Slot 1 stack, and the predicate. Topic-drop can leave it first when the subject is already understood.
 
 ### Questions inside statements
 
-Every embedded question uses `phe ... pho`, not `wa`:
+Every embedded question uses `phe ... pho`, not `re`:
 
 ```
 mia phe sileta sulae nai pho phaelo.
@@ -62,10 +62,10 @@ The first sentence asks whether a proposition holds. In the second, `kua` occupi
 
 ### The stacked marks
 
-English sometimes writes `?!` when a question arrives with feeling attached. Phi keeps the two jobs in two utterances: the interjection reacts, then `wa` asks.
+English sometimes writes `?!` when a question arrives with feeling attached. Phi keeps the two jobs in two utterances: the interjection reacts, then `re` asks.
 
 ```
-wao. wa thia ha nila.
+whao. re thia ha nila.
 wow. Q 2SG PROX see.
 (Wow. Are you seeing this?)
 ```
@@ -74,18 +74,18 @@ Neither word borrows work from the other. The reaction is complete at its period
 
 ### Practice: choose the question form
 
-Turn each statement into a direct yes-or-no question by adding `wa` in its canonical position:
+Turn each statement into a direct yes-or-no question by adding `re` in its canonical position:
 
 ```
 1. thia shalu nuola.
-2. lo shia kau silawo so thalo.
+2. lo shia kau silawho so thalo.
 3. shia loami kolame.
 ```
 
-Then decide whether each English sentence needs direct `wa`, a gap-word, or embedded `phe ... pho` before you render it.
+Then decide whether each English sentence needs direct `re`, a gap-word, or embedded `phe ... pho` before you render it.
 
 4. "Is the water warm?"
 5. "Where is the dog?"
 6. "I wonder whether the child is asleep."
 
-Answers: 1 `wa thia shalu nuola.` 2 `wa lo shia kau silawo so thalo.` 3 `wa shia loami kolame.` 4 `wa phialu sulae nai.` 5 `lohau kua nai.` The gap-word sits where the place answer would stand. 6 `mia phe lopia nulae pho phaelo.` The embedded question is bounded by its own pair, and the feeling predicate remains outside it.
+Answers: 1 `re thia shalu nuola.` 2 `re lo shia kau silawho so thalo.` 3 `re shia loami kolame.` 4 `re phialu sulae nai.` 5 `lohau kua nai.` The gap-word sits where the place answer would stand. 6 `mia phe lopia nulae pho phaelo.` The embedded question is bounded by its own pair, and the feeling predicate remains outside it.

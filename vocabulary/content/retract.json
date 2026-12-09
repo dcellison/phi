@@ -18,7 +18,7 @@
   "usage_notes": "The withdrawn claim or proposal is the object. Ending consent, permission, or a continuing commitment uses the construction appropriate to that relation rather than treating every ending as retraction.",
   "examples": [
     {
-      "phi": "mia sherewa nosheku.",
+      "phi": "mia sherewha nosheku.",
       "translation": "I retract the claim."
     }
   ],

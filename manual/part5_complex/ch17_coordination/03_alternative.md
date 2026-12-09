@@ -20,16 +20,16 @@ Like English "or," **sola** can have an inclusive reading that allows both alter
 
 A plain statement can use **sola** for available choices or recurring alternatives. Questions and conditions are also common homes for it.
 
-With the question particle **wa**, **sola** presents the alternatives inside a yes-or-no question:
+With the question particle **re**, **sola** presents the alternatives inside a yes-or-no question:
 
 ```
-wa thia theo sola sheluo.
+re thia theo sola sheluo.
 Q 2SG read DISJ listen.
 (Do you read or listen?)
 ```
 
 ```
-wa sileta sulae nai sola howeli pelui nai.
+re sileta sulae nai sola howheli pelui nai.
 Q sun warm be DISJ wind cold be.
 (Is the sun warm or the wind cold?)
 ```

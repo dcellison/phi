@@ -4,7 +4,7 @@ A learner does not arrive with an empty mouth. Existing speech habits will follo
 
 ## Turning e and o into glides
 
-English `e` and `o` often move toward a second vowel quality, as in many pronunciations of "day" and "go". Phi holds `e` and `o` on one target. Try stopping the English words before their glides, then carry that shorter vowel into `shea`, `welao`, and `womu`.
+English `e` and `o` often move toward a second vowel quality, as in many pronunciations of "day" and "go". Phi holds `e` and `o` on one target. Try stopping the English words before their glides, then carry that shorter vowel into `shea`, `whelao`, and `whomu`.
 
 The check is easy to run: a Phi vowel sounds the same at its end as at its start.
 
@@ -12,7 +12,7 @@ The check is easy to run: a Phi vowel sounds the same at its end as at its start
 
 English often adds a puff after a stop at the beginning of a stressed syllable. Compare "pin" with "spin" while holding a hand near the mouth. The `p` in "spin" is the Phi one.
 
-Carry that quieter release into `wepu`, `tomi`, and `kati`.
+Carry that quieter release into `whepu`, `tomi`, and `kati`.
 
 ## Placing n and t behind the teeth
 
@@ -32,15 +32,15 @@ Phi **th** /θ/ is voiceless, like English "think", rather than voiced like "thi
 
 The sound is breath from start to finish, and it stays clear of `t`, `s`, and `ph`.
 
-## Merging wh with w
+## Voicing wh
 
-Many English accents pronounce "which" and "witch" alike. Phi keeps **wh** /ʍ/ apart from voiced **w** /w/. Round the lips for both, but leave the vocal folds quiet in `whunei` and let them vibrate in `wepu`.
+Many English accents pronounce "which" and "witch" alike, with a voiced "w" in both. Phi has only **wh** /ʍ/, and it is unvoiced. Round the lips and leave the vocal folds quiet in `whunei` and `whepu` until the vowel begins.
 
-Say the two words one after the other until the first begins in breath and the second in voice.
+A hand on the throat settles it: nothing should move there before the vowel.
 
 ## Merging adjacent vowels
 
-English spelling gives no dependable instruction when two vowels meet. In Phi, each vowel has its own syllable. Lengthen `shea`, `lothea`, and `welao` enough to hear both sides of each boundary, then shorten them without turning either pair into a glide.
+English spelling gives no dependable instruction when two vowels meet. In Phi, each vowel has its own syllable. Lengthen `shea`, `lothea`, and `whelao` enough to hear both sides of each boundary, then shorten them without turning either pair into a glide.
 
 Do not insert a glottal stop or a theatrical pause. Hiatus needs two syllables, not two separate performances.
 
@@ -50,4 +50,4 @@ English lexical stress is irregular, so a familiar-looking letter sequence may i
 
 ## Listening back
 
-A short recording can reveal habits that are hard to hear while speaking. Listen for five distinct vowels, separate hiatus syllables, penultimate stress, and the contrasts `th`/`t` and `wh`/`w`. Compare several attempts. One stray glide is an event, not a diagnosis.
+A short recording can reveal habits that are hard to hear while speaking. Listen for five distinct vowels, separate hiatus syllables, penultimate stress, the contrast `th`/`t`, and an unvoiced `wh`. Compare several attempts. One stray glide is an event, not a diagnosis.

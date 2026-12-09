@@ -5,12 +5,12 @@ With `hi`, a speaker says that their own senses met the event or state. It makes
 ### What `hi` adds
 
 ```
-suliwa mua phitura nai. mia suliwa hi nila.
+suliwha mua phitura nai. mia suliwha hi nila.
 snake LOC well be. 1SG snake DIR see.
 (A snake is at the well. I see it with my own eyes.)
 ```
 
-The same sight can be asserted without an evidential: `mia suliwa nila.` The unmarked form names no source. Adding `hi` puts the speaker on record as a direct perceiver.
+The same sight can be asserted without an evidential: `mia suliwha nila.` The unmarked form names no source. Adding `hi` puts the speaker on record as a direct perceiver.
 
 News and testimony are common places for that distinction, but grammar does not require it there. A speaker may leave provenance unstated. Choosing `hi` makes a source statement that another person can question.
 
@@ -31,7 +31,7 @@ mia sulopa hi thorima.
 Traces call for another particle. Wet ground may support past rain, an empty room may support a departure, and a trail may support a snake's presence. In those conclusions the senses meet a sign and reasoning reaches beyond it, so `ke` names the route more accurately.
 
 ```
-mia suliwa ma nila. mia mua muila ruela nila.
+mia suliwha ma nila. mia mua muila ruela nila.
 1SG snake NEG see. 1SG LOC earth path see.
 (I do not see the snake. I see the trail in the earth.)
 ```
@@ -43,7 +43,7 @@ The elder leaves both perceptions unmarked and later places `ke` on the conclusi
 Tense comes before evidentiality:
 
 ```
-mia suliwa to hi nila.
+mia suliwha to hi nila.
 1SG snake PST DIR see.
 (I saw the snake myself.)
 ```
@@ -61,4 +61,4 @@ For each situation, decide whether `hi` contributes information worth stating. A
 3. You remark that the soup is warm while eating together.
 4. The child reports a snake at the well, and you later see it too.
 
-The first and third can rest naturally as plain assertions: `lohau mua thepalu nai.` and `sulopa sulae nai.` In the second, `ne sulae to hi shua.` makes witnesshood relevant to the disagreement. In the fourth, `mia suliwa hi nila.` records a second direct account. Two `hi` clauses still belong to two speakers; agreement between them is evidence to examine, not automatic verification.
+The first and third can rest naturally as plain assertions: `lohau mua thepalu nai.` and `sulopa sulae nai.` In the second, `ne sulae to hi shua.` makes witnesshood relevant to the disagreement. In the fourth, `mia suliwha hi nila.` records a second direct account. Two `hi` clauses still belong to two speakers; agreement between them is evidence to examine, not automatic verification.

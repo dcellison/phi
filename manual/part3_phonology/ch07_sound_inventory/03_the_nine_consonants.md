@@ -1,6 +1,6 @@
-# The ten single-letter consonants
+# The nine single-letter consonants
 
-Phi writes ten consonants with one roman letter each: **m, n, p, t, k, l, r, s, h, w**. The four consonant digraphs come on the next page. Keeping the groups separate matters for spelling, not for rank; `sh` is as much one consonant sound as `s` is.
+Phi writes nine consonants with one roman letter each: **m, n, p, t, k, l, r, s, h**. The four consonant digraphs come on the next page. Keeping the groups separate matters for spelling, not for rank; `sh` is as much one consonant sound as `s` is.
 
 | Consonant | IPA | Type | Useful approach |
 |-----------|---------------|------|-----------------|
@@ -13,7 +13,6 @@ Phi writes ten consonants with one roman letter each: **m, n, p, t, k, l, r, s, 
 | r | /r/ or /ɾ/ | trill or tap | Spanish *perro* or *pero* |
 | s | /s/ | fricative | English "see" |
 | h | /h/ | fricative | English "hat" |
-| w | /w/ | approximant | English "water" |
 
 ## The stops: p, t, k
 
@@ -21,7 +20,7 @@ A stop briefly closes the vocal tract and then releases it. **P** /p/ closes at 
 
 Phi's stops are unaspirated. Put a hand near the mouth while comparing the `p` in English "pin" with the `p` in "spin"; the second has much less of a following puff, and it is the one Phi uses.
 
-- `wepu` /ˈwe̞.pu/ (go)
+- `whepu` /ˈʍe̞.pu/ (go)
 - `tomi` /ˈt̪o̞.mi/ (pot)
 - `kati` /ˈkä.t̪i/ (cut)
 
@@ -48,10 +47,6 @@ For **s** /s/, direct air along a narrow groove toward the teeth. For **h** /h/,
 - `sileta` /si.ˈle̞.t̪ä/ (sun)
 - `haolu` /hä.ˈo̞.lu/ (speak)
 
-## The approximant: w
+## The letter that is missing
 
-For **w** /w/, round the lips and raise the back of the tongue, then move directly into the vowel. It is voiced, which will matter when the next page sets it beside `wh`.
-
-- `welao` /we̞.ˈlä.o̞/ (good)
-- `womu` /ˈwo̞.mu/ (home)
-- `wepu` /ˈwe̞.pu/ (go)
+English readers will look for `w` on this page. Phi writes it only as half of the digraph `wh`, an unvoiced breath through rounded lips, and the next page teaches it with the other three.

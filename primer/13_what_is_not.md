@@ -5,9 +5,9 @@
 ## I
 
 > **pheralu ma lepa.**
-> **howeli ma shua.**
+> **howheli ma shua.**
 > **lo neparu ma shua.**
-> **waero welao nai.**
+> **whaero whelao nai.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -31,7 +31,7 @@
 ## III
 
 > **sulopa mua tomi ma nai.**
-> **mawha nuore nia wonepa nai.**
+> **mawha nuore nia whonepa nai.**
 > **lopia phao nila.**
 > **phao sulopa pa pharelo.**
 
@@ -44,8 +44,8 @@
 ## IV
 
 > **misheko ma thalo.**
-> **misheko ma wile.**
-> **misheko ma wishe.**
+> **misheko ma whilie.**
+> **misheko ma whishe.**
 > **misheko ma meliho.**
 > **misheko nulae.**
 

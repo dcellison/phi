@@ -13,7 +13,7 @@ The plural particle **lo** stands before a singular pronoun just as it stands be
 
 **lo mia shea lothea.** — We love peace.
 
-**wa lo thia shea nai.** — Are you all at peace?
+**re lo thia shea nai.** — Are you all at peace?
 
 **lo shia to shua.** — They arrived.
 
@@ -29,7 +29,7 @@ The first **lo** belongs to the subject and the second to the object. Position k
 
 **mia nela thia** — you and I
 
-**lo mia wepu. thia ma wepu.** — We go. You do not go.
+**lo mia whepu. thia ma whepu.** — We go. You do not go.
 
 The second example explicitly excludes the addressee from the group meant by **lo mia** in that exchange. The pronoun alone would not.
 

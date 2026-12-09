@@ -30,7 +30,7 @@ class ProductiveNameFormTests(unittest.TestCase):
         self.assertNotIn("samira", self.words)
 
     def test_every_legal_four_syllable_candidate_is_valid(self):
-        for form in ("saweriko", "phelanumi", "tukemaro"):
+        for form in ("sawheriko", "phelanumi", "tukemaro"):
             with self.subTest(form=form):
                 self.assertEqual(name_forms.form_errors(form), [])
                 self.assertNotIn(form, self.words)
@@ -49,7 +49,7 @@ class ProductiveNameFormTests(unittest.TestCase):
 
     def test_form_must_be_content_shaped(self):
         self.assertTrue(name_forms.form_errors("sa"))
-        self.assertTrue(name_forms.form_errors("sawerikona"))
+        self.assertTrue(name_forms.form_errors("sawherikona"))
         self.assertTrue(name_forms.form_errors("amina"))
 
     def test_doubled_vowel_is_prohibited(self):
@@ -86,7 +86,7 @@ class ProductiveNameFormTests(unittest.TestCase):
 
     def test_function_word_cannot_be_a_name(self):
         errors = validate_examples.name_atom_errors(
-            "wa", self.words, self.content_words
+            "re", self.words, self.content_words
         )
         self.assertTrue(any("current function" in error for error in errors))
 
@@ -103,9 +103,9 @@ class ProductiveNameFormTests(unittest.TestCase):
     def test_name_report_is_supported_validation_mechanism(self):
         output = io.StringIO()
         with contextlib.redirect_stdout(output):
-            valid = validate_examples.name_report(self.entries, "saweriko")
+            valid = validate_examples.name_report(self.entries, "sawheriko")
             absent = validate_examples.name_report(self.entries, "sorae")
-            function = validate_examples.name_report(self.entries, "wa")
+            function = validate_examples.name_report(self.entries, "re")
         self.assertEqual(valid, 0)
         self.assertEqual(absent, 0)
         self.assertEqual(function, 1)
@@ -136,7 +136,7 @@ class ProductiveNameFormTests(unittest.TestCase):
         ))
 
     def test_productive_name_renders_in_tengwar(self):
-        for name in ("samira", "saweriko", "sorae"):
+        for name in ("samira", "sawheriko", "sorae"):
             with self.subTest(name=name):
                 line = f"ne {name}."
                 self.assertTrue(tengwar.phi_line(line, self.words))

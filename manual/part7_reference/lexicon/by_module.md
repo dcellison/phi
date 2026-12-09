@@ -16,8 +16,8 @@
 |---|---|---|
 | `hasenu` | recess | noun |
 | `helolu` | redress | verb |
-| `hewasu` | audible | adjective |
-| `hinawu` | accommodate | verb |
+| `hewhasu` | audible | adjective |
+| `hinawhu` | accommodate | verb |
 | `kanuro` | decision | noun |
 | `kelasu` | usable | adjective |
 | `keruma` | illumination | noun |
@@ -31,34 +31,34 @@
 | `naphelu` | assistive | adjective |
 | `noporu` | design | verb |
 | `norathu` | procedure | noun |
-| `nowiso` | interface | noun |
+| `nowhiso` | interface | noun |
 | `palethu` | tactile | adjective |
-| `phelotu` | format | noun |
+| `phelime` | format | noun |
 | `pushali` | overload | verb |
 | `ralemi` | independent | adjective |
 | `ritako` | workload | noun |
 | `runaki` | wayfind | verb |
-| `ruweli` | access | verb |
+| `ruwheli` | access | verb |
 | `samethu` | equivalent | adjective |
-| `sanowu` | predictable | adjective |
+| `sanowhu` | predictable | adjective |
 | `shalori` | represent | verb |
-| `shanewi` | notify | verb |
-| `shaweri` | advocate | verb |
+| `shanewhi` | notify | verb |
+| `shawheri` | advocate | verb |
 | `sirelu` | disclose | verb |
 | `sitheku` | transcribe | verb |
 | `somaki` | test | verb |
 | `sulema` | exclude | verb |
 | `thekasi` | caption | verb |
-| `thewuni` | legible | adjective |
+| `thewhuni` | legible | adjective |
 | `thimelo` | pace | noun |
 | `thimora` | schedule | noun |
 | `thosami` | compatible | adjective |
 | `thunesi` | asynchronous | adjective |
 | `tukiro` | review | verb |
-| `wepanu` | redundant | adjective |
+| `whepanu` | redundant | adjective |
 | `wheparu` | discriminate | verb |
 | `whetuma` | appeal | verb |
-| `wiresu` | postpone | verb |
+| `whiresu` | postpone | verb |
 
 ## Commons and Collective Governance
 
@@ -70,23 +70,23 @@
 | `helaki` | amend | verb |
 | `helolu` | redress | verb |
 | `kanuro` | decision | noun |
-| `kanuwa` | authorize | verb |
+| `kanuwha` | authorize | verb |
 | `karami` | authority | noun |
 | `kasira` | vote | verb |
 | `kathu` | seal | noun |
 | `kirethu` | legitimate | adjective |
-| `kowanu` | governance | noun |
-| `kowela` | council | noun |
+| `kowhanu` | governance | noun |
+| `kowhela` | council | noun |
 | `laenu` | commons | noun |
 | `loatho` | delegate | verb |
 | `lothoni` | accountable | adjective |
 | `makelu` | abstain | verb |
-| `manawi` | compromise | verb |
+| `manawhi` | compromise | verb |
 | `misharo` | consult | verb |
 | `naseru` | obligation | noun |
 | `nashaku` | enforce | verb |
 | `nasholu` | rule | noun |
-| `naweso` | consensus | noun |
+| `nawheso` | consensus | noun |
 | `norathu` | procedure | noun |
 | `norulo` | jurisdiction | noun |
 | `parelu` | deserve | verb |
@@ -96,12 +96,12 @@
 | `pilora` | exploit | verb |
 | `punoki` | institution | noun |
 | `repora` | propose | verb |
-| `rilowa` | assign | verb |
+| `rilowha` | assign | verb |
 | `serathi` | principled | adjective |
 | `shalimo` | alliance | noun |
 | `shalori` | represent | verb |
-| `shanewi` | notify | verb |
-| `shaweri` | advocate | verb |
+| `shanewhi` | notify | verb |
+| `shawheri` | advocate | verb |
 | `sherelo` | right (normative) | noun |
 | `shereni` | entitlement | noun |
 | `shorai` | commune | verb |
@@ -115,12 +115,12 @@
 | `thorae` | facilitator | noun |
 | `thunesi` | asynchronous | adjective |
 | `tukiro` | review | verb |
-| `wemari` | member | noun |
 | `whakeru` | object | verb |
+| `whemari` | member | noun |
 | `wheparu` | discriminate | verb |
 | `whetuma` | appeal | verb |
-| `wiresu` | postpone | verb |
-| `womuri` | household | noun |
+| `whiresu` | postpone | verb |
+| `whomuri` | household | noun |
 
 ## Ecological Systems and Material Life
 
@@ -134,12 +134,12 @@
 | `hosari` | correlation | noun |
 | `hoshemi` | hypothesis | noun |
 | `keruma` | illumination | noun |
-| `koewi` | input | noun |
+| `koewhi` | input | noun |
 | `kuramo` | drought | noun |
 | `likori` | species | noun |
 | `liloni` | population | noun |
 | `litero` | ecosystem | noun |
-| `liweso` | ecological community | noun |
+| `liwheso` | ecological community | noun |
 | `lomathu` | manure | noun |
 | `luphano` | watershed | noun |
 | `lurepa` | nutrient | noun |
@@ -152,14 +152,14 @@
 | `moreke` | mammal | noun |
 | `mothami` | baseline | noun |
 | `munari` | sediment | noun |
-| `napewa` | husk | noun |
+| `napewha` | husk | noun |
 | `nomiki` | concentration | noun |
 | `nunoa` | forager | noun |
 | `pekira` | toxic | adjective |
 | `pemaru` | hazard | noun |
-| `perawi` | expose | verb |
+| `perawhi` | expose | verb |
 | `pesenu` | pollute | verb |
-| `phaluwe` | flood | verb |
+| `phaluwhe` | flood | verb |
 | `pherami` | depend | verb |
 | `philima` | biodiversity | noun |
 | `phisuri` | sample | noun |
@@ -182,9 +182,9 @@
 | `turelo` | feedback | noun |
 | `whemori` | waste | noun |
 | `wheraku` | erode | verb |
-| `wimura` | humidity | noun |
-| `wiralu` | runoff | noun |
-| `wuneri` | variable | noun |
+| `whimura` | humidity | noun |
+| `whiralu` | runoff | noun |
+| `whuneri` | variable | noun |
 
 ## Household and Daily Life
 
@@ -205,7 +205,7 @@
 | `muneki` | latrine | noun |
 | `muphera` | stock | noun |
 | `napako` | bake | verb |
-| `napewa` | husk | noun |
+| `napewha` | husk | noun |
 | `norupe` | spoon | noun |
 | `nurome` | meal | noun |
 | `phareme` | ingredient | noun |
@@ -213,31 +213,31 @@
 | `phemiru` | visit | verb |
 | `pheomu` | leftovers | noun |
 | `phoselu` | power | noun |
-| `phurewa` | sweep | verb |
+| `phurewha` | sweep | verb |
 | `phurilo` | broom | noun |
 | `pumeli` | knead | verb |
-| `rilowa` | assign | verb |
-| `rimawu` | drudgery | noun |
+| `rilowha` | assign | verb |
+| `rimawhu` | drudgery | noun |
 | `riporu` | task | noun |
 | `ritako` | workload | noun |
-| `sawathi` | soap | noun |
+| `sawhathi` | soap | noun |
 | `seluto` | pour | verb |
 | `shireku` | sift | verb |
 | `shorai` | commune | verb |
-| `sitawi` | inventory | noun |
+| `sitawhi` | inventory | noun |
 | `tapulo` | jar | noun |
 | `tapuri` | lid | noun |
 | `thekopa` | recipe | noun |
 | `therapi` | boil | verb |
 | `tholupi` | room | noun |
 | `tukelu` | recycle | verb |
-| `welotu` | mix | verb |
-| `wethaki` | towel | noun |
-| `wethamo` | blanket | noun |
-| `wethate` | laundry | noun |
+| `whelotu` | mix | verb |
 | `whemori` | waste | noun |
+| `whethaki` | towel | noun |
+| `whethamo` | blanket | noun |
+| `whethate` | laundry | noun |
 | `whilaru` | comb | noun |
-| `womuri` | household | noun |
+| `whomuri` | household | noun |
 
 ## Medical and Bodily Care
 
@@ -246,15 +246,15 @@
 | Word | Gloss | Part of speech |
 |---|---|---|
 | `helanu` | recover | verb |
-| `heloa` | remedy | noun |
+| `helone` | remedy | noun |
 | `herani` | trend | noun |
 | `hisaro` | clinical finding | noun |
 | `hisophi` | contaminant | noun |
 | `hosari` | correlation | noun |
 | `katheo` | acute | adjective |
-| `kaworu` | injury | noun |
+| `kawhoru` | injury | noun |
 | `kisome` | assess | verb |
-| `kithawu` | triage | verb |
+| `kithawhu` | triage | verb |
 | `kithero` | diagnose | verb |
 | `lurepa` | nutrient | noun |
 | `mikasu` | dose | noun |
@@ -266,17 +266,17 @@
 | `nathoku` | contraindicated | adjective |
 | `nephoru` | treat | verb |
 | `nomiki` | concentration | noun |
-| `nurawi` | chronic | adjective |
+| `nurawhi` | chronic | adjective |
 | `pekira` | toxic | adjective |
 | `pelaku` | severity | noun |
 | `pemaru` | hazard | noun |
-| `perawi` | expose | verb |
+| `perawhi` | expose | verb |
 | `peshiro` | infection | noun |
 | `phamori` | symptom | noun |
 | `phisuri` | sample | noun |
-| `porewi` | side effect | noun |
+| `porewhi` | side effect | noun |
 | `sethoni` | handoff | verb |
-| `sewaro` | transmit | verb |
+| `sewharo` | transmit | verb |
 | `shorenu` | immune | adjective |
 | `shuneki` | vaccinate | verb |
 | `sirelu` | disclose | verb |
@@ -290,15 +290,15 @@
 | `thekamu` | intervene | verb |
 | `thelai` | balm | noun |
 | `thephaku` | inflammation | noun |
-| `tomewu` | urine | noun |
-| `welathi` | contagious | adjective |
-| `wenu` | tonic | noun |
-| `weshaku` | outbreak | noun |
+| `tomewhu` | urine | noun |
 | `whekaro` | adverse effect | noun |
+| `whelathi` | contagious | adjective |
 | `whemaki` | allergy | noun |
-| `wireki` | prognosis | noun |
-| `wuneri` | variable | noun |
-| `wurashi` | crave | verb |
+| `whenu` | tonic | noun |
+| `wheshaku` | outbreak | noun |
+| `whireki` | prognosis | noun |
+| `whuneri` | variable | noun |
+| `whurashi` | crave | verb |
 
 ## Philosophical Reasoning
 
@@ -313,13 +313,13 @@
 | `kirothe` | define | verb |
 | `kithela` | valid | adjective |
 | `letharo` | consistent | adjective |
-| `manawi` | compromise | verb |
+| `manawhi` | compromise | verb |
 | `mothime` | premise | noun |
 | `natheri` | entail | verb |
 | `norethi` | confident | adjective |
 | `parelu` | deserve | verb |
 | `phiketu` | contradict | verb |
-| `phisuwa` | example | noun |
+| `phisuwha` | example | noun |
 | `phiwheki` | counterexample | noun |
 | `remole` | concept | noun |
 | `remori` | reason (faculty) | noun |
@@ -330,12 +330,12 @@
 | `sherelo` | right (normative) | noun |
 | `soneho` | tradeoff | noun |
 | `taleri` | virtuous | adjective |
-| `thaweno` | reward | noun |
+| `thawheno` | reward | noun |
 | `themone` | argument | noun |
 | `whakeru` | object | verb |
 | `whamoi` | doubt | verb |
 | `whekate` | refute | verb |
-| `wurashi` | crave | verb |
+| `whurashi` | crave | verb |
 
 ## Systems and Shared Infrastructure
 
@@ -352,9 +352,9 @@
 | `keruma` | illumination | noun |
 | `ketora` | control | verb |
 | `kiphira` | fault | noun |
-| `kirowi` | signal | noun |
+| `kirowhi` | signal | noun |
 | `kisholu` | specification | noun |
-| `koewi` | input | noun |
+| `koewhi` | input | noun |
 | `koluri` | reliable | adjective |
 | `loshenu` | clearance | noun |
 | `masuro` | calibrate | verb |
@@ -364,19 +364,19 @@
 | `naropu` | feedforward | noun |
 | `nilaki` | inspect | verb |
 | `noporu` | design | verb |
-| `nowiso` | interface | noun |
+| `nowhiso` | interface | noun |
 | `nurako` | railway | noun |
 | `pemaru` | hazard | noun |
-| `phelotu` | format | noun |
+| `phelime` | format | noun |
 | `pherami` | depend | verb |
 | `phoselu` | power | noun |
 | `poruli` | efficient | adjective |
-| `poweshi` | voltage | noun |
+| `powheshi` | voltage | noun |
 | `pushali` | overload | verb |
 | `reteru` | model | noun |
 | `rishonu` | charge | noun |
 | `samethu` | equivalent | adjective |
-| `sanowu` | predictable | adjective |
+| `sanowhu` | predictable | adjective |
 | `sekaru` | transfer | verb |
 | `seluwhe` | outage | noun |
 | `sephaki` | current | noun |
@@ -389,9 +389,9 @@
 | `thonuki` | fail | verb |
 | `thosami` | compatible | adjective |
 | `turelo` | feedback | noun |
-| `wepanu` | redundant | adjective |
-| `wimura` | humidity | noun |
-| `wuneri` | variable | noun |
+| `whepanu` | redundant | adjective |
+| `whimura` | humidity | noun |
+| `whuneri` | variable | noun |
 
 ## Work, Craft, and Repair
 
@@ -400,7 +400,7 @@
 | Word | Gloss | Part of speech |
 |---|---|---|
 | `hisophi` | contaminant | noun |
-| `kanuwa` | authorize | verb |
+| `kanuwha` | authorize | verb |
 | `katemu` | offcut | noun |
 | `kelitho` | function | verb |
 | `keritha` | workshop | noun |
@@ -431,19 +431,19 @@
 | `nunoa` | forager | noun |
 | `pekira` | toxic | adjective |
 | `pemaru` | hazard | noun |
-| `perawi` | expose | verb |
-| `phaewi` | studio | noun |
+| `perawhi` | expose | verb |
+| `phaewhi` | studio | noun |
 | `phanu` | canvas | noun |
 | `phoselu` | power | noun |
 | `pilora` | exploit | verb |
 | `pirumo` | trader | noun |
 | `pokera` | competent | adjective |
 | `poruli` | efficient | adjective |
-| `poweshi` | voltage | noun |
+| `powheshi` | voltage | noun |
 | `pumeli` | knead | verb |
 | `pushali` | overload | verb |
-| `rilowa` | assign | verb |
-| `rimawu` | drudgery | noun |
+| `rilowha` | assign | verb |
+| `rimawhu` | drudgery | noun |
 | `rinoka` | project | noun |
 | `riporu` | task | noun |
 | `rishonu` | charge | noun |
@@ -453,14 +453,14 @@
 | `sethoni` | handoff | verb |
 | `shireku` | sift | verb |
 | `sikanu` | certify | verb |
-| `sitawi` | inventory | noun |
+| `sitawhi` | inventory | noun |
 | `sithora` | role | noun |
 | `somaki` | test | verb |
 | `someru` | supervise | verb |
 | `telo` | farmer | noun |
 | `temu` | guild | noun |
 | `thapori` | thresh | verb |
-| `thaweno` | reward | noun |
+| `thawheno` | reward | noun |
 | `thesani` | skill | noun |
 | `thimelo` | pace | noun |
 | `thimora` | schedule | noun |
@@ -470,8 +470,8 @@
 | `torali` | tower | noun |
 | `toreku` | arch | noun |
 | `tukelu` | recycle | verb |
-| `weloa` | loom | noun |
-| `wephari` | coordinate | verb |
-| `wepuri` | progress | verb |
+| `wheloa` | loom | noun |
 | `whemori` | waste | noun |
-| `wiresu` | postpone | verb |
+| `whephari` | coordinate | verb |
+| `whepuri` | progress | verb |
+| `whiresu` | postpone | verb |

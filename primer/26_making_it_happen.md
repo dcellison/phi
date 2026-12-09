@@ -6,7 +6,7 @@
 
 > **sileta phialu sulae ka kelu.**
 > **therona sulopa sukaro ka kelu.**
-> **howeli ponu ka phae.**
+> **howheli ponu ka phae.**
 > **pheralu ruela hiso ka kelu.**
 
 | new word | say it | it means |
@@ -19,8 +19,8 @@
 
 > **lopia nulae.**
 > **phao lopia ka nulae.**
-> **lohau wepu.**
-> **lopia lohau ka wepu.**
+> **lohau whepu.**
+> **lopia lohau ka whepu.**
 
 *Read them in pairs. The child sleeps; the parent makes the child sleep. The dog goes; the child makes the dog go. The sleeper and the goer are still the sleeper and the goer, and each sentence has simply grown a person at the front who is responsible for it.*
 

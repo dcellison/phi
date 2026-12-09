@@ -4,9 +4,9 @@
 
 ## I
 
-> **lu pheralu lepa. lo mia mua womu therilu.**
-> **lu sileta kerui loa. lo mia kau luphore wepu.**
-> **lu howeli shua. lo mia mua womu nuore pharelo.**
+> **lu pheralu lepa. lo mia mua whomu therilu.**
+> **lu sileta kerui loa. lo mia kau luphore whepu.**
+> **lu howheli shua. lo mia mua whomu nuore pharelo.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -16,17 +16,17 @@
 
 ## II
 
-> lopia: **lu pheralu ma lepa. wa lo mia kau luphore wepu.**
-> phao: **lia. lu pheralu ma lepa. lo mia wepu.**
+> lopia: **lu pheralu ma lepa. re lo mia kau luphore whepu.**
+> phao: **lia. lu pheralu ma lepa. lo mia whepu.**
 > **kelua shua. pheralu ma lepa.**
-> **lo mia kau luphore wepu.**
+> **lo mia kau luphore whepu.**
 
 *If it does not rain, may we go? If it does not rain, we go. Morning comes; it does not rain; they go. A conditional is a door held open, and sometimes the weather simply walks through it.*
 
 ## III
 
-> **lopia mua luphore wile. lohau wishe.**
-> lopia: **lu he mia pelori nai. mia wapi.**
+> **lopia mua luphore whilie. lohau whishe.**
+> lopia: **lu he mia pelori nai. mia whapi.**
 > lopia: **lu he mia shalu nai. mia mua phialu nulae.**
 
 | new word | say it | it means |
@@ -37,8 +37,8 @@
 
 ## IV
 
-> lopia: **lu he thia pelori nai. wa thia wapi.**
-> phao: **lia. mia wapi. mia kau sileta wapi.**
+> lopia: **lu he thia pelori nai. re thia whapi.**
+> phao: **lia. mia whapi. mia kau sileta whapi.**
 > **lohau lue phialu shua.**
 
 *If you were a bird, would you fly? To the sun itself, says the parent, who has been saving that answer for years. And the dog exits the river and shakes, in the universal language (the only weather anyone did not plan for).*

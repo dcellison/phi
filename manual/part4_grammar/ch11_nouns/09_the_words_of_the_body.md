@@ -31,7 +31,7 @@ The trunk and limbs:
 |-----|-------|
 | *talua* | shoulder |
 | *pelio* | arm |
-| *manuwe* | hand |
+| *manuwhe* | hand |
 | *thumai* | finger |
 | *tipika* | fingernail |
 | *pharoe* | chest |
@@ -52,7 +52,7 @@ The living interior, and the whole:
 | Phi | Gloss |
 |-----|-------|
 | *korua* | heart |
-| *phuwai* | lung |
+| *phuwhai* | lung |
 | *lomura* | liver |
 | *kumoe* | stomach |
 | *nulomi* | guts |
@@ -61,31 +61,31 @@ The living interior, and the whole:
 | *kuroi* | muscle |
 | *mashuri* | flesh |
 | *hisae* | skin |
-| *weloni* | body |
+| *wheloni* | body |
 
 These nouns describe conditions, tissues, or fluids that speakers regularly locate in a body:
 
 | Phi | Gloss |
 |-----|-------|
 | *kipona* | pain |
-| *siwe* | sweat |
+| *siwhe* | sweat |
 | *suhari* | saliva |
-| *nuwesu* | mucus |
+| *nuwhesu* | mucus |
 | *lomeki* | fat |
 | *sunai* | health |
 | *puro* | strength |
 
-When a care report needs to name the substance itself, Medical and Bodily Care has *tomewu* (urine) and *mokathi* (faeces). The Household and Daily Life word *muneki* (latrine) names the ordinary place, so needing or going towards it does not require a clinical description.
+When a care report needs to name the substance itself, Medical and Bodily Care has *tomewhu* (urine) and *mokathi* (faeces). The Household and Daily Life word *muneki* (latrine) names the ordinary place, so needing or going towards it does not require a clinical description.
 
-The registry carries *whalo thumai* (big finger, thumb), *mokura kesho* (belly-middle, navel), *paloi thumai* (foot-finger, toe), *mirae hisae* (eye-skin, eyelid), and *nophae phae* (nose-opening, nostril). Once *kiparu* supplies the joint, three more landmarks settle into place: *pelio kesho kiparu* (arm-middle joint, elbow), *manuwe kiparu* (hand-joint, wrist), and *paloi kiparu* (foot-joint, ankle). The pattern is useful, and the wrist and ankle have the courtesy to remember it together.
+The registry carries *whalo thumai* (big finger, thumb), *mokura kesho* (belly-middle, navel), *paloi thumai* (foot-finger, toe), *mirae hisae* (eye-skin, eyelid), and *nophae phae* (nose-opening, nostril). Once *kiparu* supplies the joint, three more landmarks settle into place: *pelio kesho kiparu* (arm-middle joint, elbow), *manuwhe kiparu* (hand-joint, wrist), and *paloi kiparu* (foot-joint, ankle). The pattern is useful, and the wrist and ankle have the courtesy to remember it together.
 
-The registry also keeps *nolika whila* (animal hair, fur) and *mirae phialu* (eye-water, tears). A breath is *whunei*'s event noun, a cut is *kati*'s, and possession is bare juxtaposition: *lopia weloni* (the child's body), *mia korua* (my heart).
+The registry also keeps *nolika whila* (animal hair, fur) and *mirae phialu* (eye-water, tears). A breath is *whunei*'s event noun, a cut is *kati*'s, and possession is bare juxtaposition: *lopia wheloni* (the child's body), *mia korua* (my heart).
 
 The map stops before named vessels, nerves, glands, and the finer structures of each organ. The Medical module adds words for care and clinical relations; exact biomedical nomenclature keeps its source identity. Sexual and reproductive anatomy has a separate scenario-led vocabulary effort because it must work for self-description, consent, health, and varied bodies rather than treating one body as the unnamed standard.
 
 ## States are worn
 
-Bodily states that are adjectives predicate with *nai*, like any adjective: *kumoli* (hungry), *kishu* (thirsty), *pelui* (cold), *shorui* (weary), *mokela* (sick), *towe* (well).
+Bodily states that are adjectives predicate with *nai*, like any adjective: *kumoli* (hungry), *kishu* (thirsty), *pelui* (cold), *shorui* (weary), *mokela* (sick), *towhe* (well).
 
 ```
 mia kumoli nai.
@@ -94,7 +94,7 @@ mia kumoli nai.
 ```
 
 ```
-wa thia mokela nai.
+re thia mokela nai.
 Q 2SG sick be.
 (Are you sick?)
 ```
@@ -102,7 +102,7 @@ Q 2SG sick be.
 The caring question has a caring answer, and the imperative gives it:
 
 ```
-no wei shia phialu loa.
+no seu shia phialu loa.
 IMP DAT 3SG water give.
 (Give them water.)
 ```
@@ -117,7 +117,7 @@ Sensations and feelings that are nouns are objects of *phaelo* (feel). The same 
 | *sikoru* | itch |
 | *numaro* | numbness |
 | *tiphori* | tingling |
-| *wiloru* | dizziness |
+| *whiloru* | dizziness |
 
 This pattern will also run through the journal practice of chapter 22:
 
@@ -165,7 +165,7 @@ Several ordinary acts need no clinical detour. Two take the person or thing at t
 | *pumari* | suck | drinking or swallowing |
 
 ```
-nolika mia manuwe lisaku.
+nolika mia manuwhe lisaku.
 animal 1SG hand lick.
 (The animal licks my hand.)
 ```
@@ -201,18 +201,18 @@ medicine 1SG heal.
 Recovery ends where it began, in the ordinary words:
 
 ```
-mia weloni therilu.
+mia wheloni therilu.
 1SG body rest.
 (My body rests.)
 ```
 
 ```
-mia towe nai.
+mia towhe nai.
 1SG well be.
 (I am well.)
 ```
 
-*towe* is the state, *sunai* (health) the condition beneath it, *wolumi* (healthy) the description of whatever holds that condition, a person, a forest, a community.
+*towhe* is the state, *sunai* (health) the condition beneath it, *wholumi* (healthy) the description of whatever holds that condition, a person, a forest, a community.
 
 ## Unwell, never bad
 

@@ -15,7 +15,7 @@ The embedded statement follows standard Phi word order (SOV). The main verb come
 **Basic example:**
 
 ```
-mia tha shia to wepu tho shelomu
+mia tha shia to whepu tho shelomu
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE understand
 (I understand that they left.)
 ```
@@ -23,7 +23,7 @@ mia tha shia to wepu tho shelomu
 Breaking this down:
 - `mia`: main clause subject (I)
 - `tha`: opens embedded statement
-- `shia to wepu`, embedded clause: they left
+- `shia to whepu`, embedded clause: they left
 - `tho`: closes embedded statement
 - `shelomu`: main verb (understand)
 
@@ -54,7 +54,7 @@ shia tha pheralu so shua tho nohero
 ```
 
 ```
-lo mia tha nophi shewo nai tho shelomu
+lo mia tha nophi shewho nai tho shelomu
 PL 1SG DECL.COMP story true be DECL.COMP.CLOSE understand
 (We understand that the story is true.)
 ```
@@ -74,13 +74,13 @@ mia tha sileta mioru nai tho nila
 ```
 
 ```
-shia tha lopia nuhewa tho hea
+shia tha lopia nuhewha tho hea
 3SG DECL.COMP child weep DECL.COMP.CLOSE hear
 (They hear that the child is weeping.)
 ```
 
 ```
-mia tha nophi shewo nai tho phaelo
+mia tha nophi shewho nai tho phaelo
 1SG DECL.COMP story true be DECL.COMP.CLOSE feel
 (I feel that the story is true.)
 ```
@@ -88,7 +88,7 @@ mia tha nophi shewo nai tho phaelo
 ### Communication verbs (saying, reporting content)
 
 ```
-shia tha thia to wepu tho to haolu
+shia tha thia to whepu tho to haolu
 3SG DECL.COMP 2SG PST go DECL.COMP.CLOSE PST speak
 (They said that you left.)
 ```
@@ -106,7 +106,7 @@ Note: `tha`/`tho` reports the *content* of what was said, not the *exact words*.
 ### Evaluative verbs (hoping, fearing, being glad)
 
 ```
-mia tha thia towe nai tho kela
+mia tha thia towhe nai tho kela
 1SG DECL.COMP 2SG well be DECL.COMP.CLOSE rejoice
 (I am glad that you are well.)
 ```
@@ -178,7 +178,7 @@ mia tha shelu ki se kealo tho nila
 Negation inside the embedded clause uses `ma`:
 
 ```
-mia tha shia to ma wepu tho shelomu
+mia tha shia to ma whepu tho shelomu
 1SG DECL.COMP 3SG PST NEG go DECL.COMP.CLOSE understand
 (I understand that they did not leave.)
 ```
@@ -192,7 +192,7 @@ shia tha pheralu so ma shua tho nohero
 Negation of the main verb:
 
 ```
-mia tha shia to wepu tho ma shelomu
+mia tha shia to whepu tho ma shelomu
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE NEG understand
 (I do not understand that they left.)
 ```
@@ -200,7 +200,7 @@ mia tha shia to wepu tho ma shelomu
 Both can occur:
 
 ```
-mia tha shia to ma wepu tho ma shelomu
+mia tha shia to ma whepu tho ma shelomu
 1SG DECL.COMP 3SG PST NEG go DECL.COMP.CLOSE NEG understand
 (I do not understand that they did not leave.)
 ```
@@ -220,7 +220,7 @@ mia tha shia po shua tho remo
 ### Necessity (`na`)
 
 ```
-shia tha lo mia na wepu tho to haolu
+shia tha lo mia na whepu tho to haolu
 3SG DECL.COMP PL 1SG NEC go DECL.COMP.CLOSE PST speak
 (They said that we must leave.)
 ```
@@ -246,7 +246,7 @@ shia tha melu thia to naphe tho sano
 ### With ditransitive verbs
 
 ```
-mia tha shia wei melu shelu loa tho nila
+mia tha shia seu melu shelu loa tho nila
 1SG DECL.COMP 3SG DAT friend book give DECL.COMP.CLOSE see
 (I see that they give the friend a book.)
 ```
@@ -254,7 +254,7 @@ mia tha shia wei melu shelu loa tho nila
 ### With adverbials
 
 ```
-mia tha shia to reshi wepu tho phaelo
+mia tha shia to reshi whepu tho phaelo
 1SG DECL.COMP 3SG PST fast go DECL.COMP.CLOSE feel
 (I feel that they left quickly.)
 ```
@@ -262,7 +262,7 @@ mia tha shia to reshi wepu tho phaelo
 ### With prepositional phrases
 
 ```
-shia tha melu mua womu nai tho sano
+shia tha melu mua whomu nai tho sano
 3SG DECL.COMP friend LOC home be DECL.COMP.CLOSE know
 (They know that the friend is at home.)
 ```
@@ -278,13 +278,13 @@ mia tha sileta mioru nai tho nila
 ```
 
 ```
-shia tha nophi shewo nai tho nohero
+shia tha nophi shewho nai tho nohero
 3SG DECL.COMP story true be DECL.COMP.CLOSE believe
 (They believe that the story is true.)
 ```
 
 ```
-lo mia tha melu welao nai tho phaelo
+lo mia tha melu whelao nai tho phaelo
 PL 1SG DECL.COMP friend good be DECL.COMP.CLOSE feel
 (We feel that the friend is good.)
 ```
@@ -298,7 +298,7 @@ The main clause can have various structures while still containing an embedded c
 ### Question about the embedded content
 
 ```
-wa thia tha shia to wepu tho sano
+re thia tha shia to whepu tho sano
 Q 2SG DECL.COMP 3SG PST go DECL.COMP.CLOSE know
 (Do you know that they left?)
 ```
@@ -306,7 +306,7 @@ Q 2SG DECL.COMP 3SG PST go DECL.COMP.CLOSE know
 ### Imperative with embedded content
 
 ```
-no tha shia to wepu tho remo
+no tha shia to whepu tho remo
 IMP DECL.COMP 3SG PST go DECL.COMP.CLOSE think
 (Consider that they left!)
 ```
@@ -317,14 +317,14 @@ When the subject of the main clause is clear from context, it can be dropped:
 
 **Full form:**
 ```
-mia tha shia to wepu tho shelomu
+mia tha shia to whepu tho shelomu
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE understand
 (I understand that they left.)
 ```
 
 **With topic-drop:**
 ```
-tha shia to wepu tho shelomu
+tha shia to whepu tho shelomu
 DECL.COMP 3SG PST go DECL.COMP.CLOSE understand
 ((I) understand that they left.)
 ```
@@ -336,7 +336,7 @@ The embedded clause structure remains intact. Only the main clause subject is dr
 ### A conversation about belief
 
 ```
-wa thia tha pheralu so shua tho nohero
+re thia tha pheralu so shua tho nohero
 Q 2SG DECL.COMP rain FUT come DECL.COMP.CLOSE believe
 (Do you believe that rain will come?)
 ```
@@ -376,7 +376,7 @@ shia tha mia tha mia so turema tho to haolu tho nohero
 ### Nested understanding
 
 ```
-mia tha thia tha shia towe nai tho phaelo tho shelomu
+mia tha thia tha shia towhe nai tho phaelo tho shelomu
 1SG DECL.COMP 2SG DECL.COMP 3SG well be DECL.COMP.CLOSE feel DECL.COMP.CLOSE understand
 (I understand that you feel that they are well.)
 ```
@@ -387,7 +387,7 @@ The distinction matters: `tha`/`tho` reports *content*, while `sha`/`sho` preser
 
 **Content reporting (`tha`/`tho`):**
 ```
-shia tha thia to wepu tho to haolu
+shia tha thia to whepu tho to haolu
 3SG DECL.COMP 2SG PST go DECL.COMP.CLOSE PST speak
 (They said that you left.)
 ```
@@ -396,7 +396,7 @@ Here, "you" refers to whoever the main clause speaker is addressing. The pronoun
 
 **Exact quotation (`sha`/`sho`):**
 ```
-shia sha mia wepu sho to haolu
+shia sha mia whepu sho to haolu
 3SG QUOT.COMP 1SG go QUOT.COMP.CLOSE PST speak
 (They said: "I am leaving.")
 ```

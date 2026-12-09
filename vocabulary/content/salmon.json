@@ -14,7 +14,7 @@
   "usage_notes": "Optional 'lipha' can appear in a count. River, season, life stage, and local population supply the detail; harvest or protection rules keep their exact wording.",
   "examples": [
     {
-      "phi": "shalumi mua luphore wishe.",
+      "phi": "shalumi mua luphore whishe.",
       "translation": "The salmon swims in the river."
     }
   ],

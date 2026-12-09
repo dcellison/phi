@@ -7,19 +7,19 @@ Between a number and its noun, Phi offers a classifier: one small word naming a 
 `[number] [classifier] [noun]`: quantity, then nature, then entity. Layered announcement, modifier-first all the way down:
 
 ```
-wi himo pirumo mua silawo nai.
+ri himo pirumo mua silawho nai.
 two HUM.CLF trader LOC village be.
 (Two traders are at the village.)
 
-ta shao lipha powea.
+ta shao lipha powhea.
 one three-group LIFE.CLF egg.
 (Three eggs.)
 
-ta themo tomi. wi themo norola.
+ta themo tomi. ri themo norola.
 one THING.CLF pot. two THING.CLF bowl.
 (One pot. Two bowls.)
 
-ta nophe philo. wi nophe philo.
+ta nophe philo. ri nophe philo.
 one ABST.CLF day. two ABST.CLF day.
 (One day. Two days.)
 ```
@@ -30,9 +30,9 @@ All four appear in the primer's market chapter, from its hatching eggs to its co
 
 The classifier tracks what the counted thing *is now*: not what it was, resembles, or came from. Canon gives the rule three clauses; the edge cases give it teeth:
 
-**Living parts of living beings take `lipha`.** `wi lipha shonui`: two ears, as flesh of a living listener. But the same shape carved in wood is a made thing *now*: `wi themo shonui`. Same noun, different nature, different classifier, and the classifier is doing exactly what it exists to do.
+**Living parts of living beings take `lipha`.** `ri lipha shonui`: two ears, as flesh of a living listener. But the same shape carved in wood is a made thing *now*: `ri themo shonui`. Same noun, different nature, different classifier, and the classifier is doing exactly what it exists to do.
 
-**Time, events, and the non-physical take `nophe`.** `ta nophe torua` (one year), `wi nophe kurisha` (two storms, counted as *events that happened*), `ta nophe thalo` (one walk, the event-noun rule's own example, classified). The storm is wind and water while it blows; counted afterward, it is an episode, and episodes are `nophe`.
+**Time, events, and the non-physical take `nophe`.** `ta nophe torua` (one year), `ri nophe kurisha` (two storms, counted as *events that happened*), `ta nophe thalo` (one walk, the event-noun rule's own example, classified). The storm is wind and water while it blows; counted afterward, it is an episode, and episodes are `nophe`.
 
 **`themo` covers the detached and the crafted.** A branch on the living tree is the tree's living arm: `lipha` if you count it at all. The same branch on the ground is detached *now*: `themo`. The basket woven from it never looks back: `themo`.
 
@@ -53,4 +53,4 @@ Choose the classifier (or defensibly decline one) and say the full phrase. Reaso
 
 ### Optional, and therefore meaningful
 
-Because classifiers are never required, every use is a choice and may carry tone. `wi melu` and `wi himo melu` both mean two friends; the second explicitly adds the human category, as courtesy or as emphasis, and omission remains fully grammatical. In arithmetic, referent compatibility matters even when every classifier is omitted; Part 6 gives the rules that keep a calculation from forgetting what it counts.
+Because classifiers are never required, every use is a choice and may carry tone. `ri melu` and `ri himo melu` both mean two friends; the second explicitly adds the human category, as courtesy or as emphasis, and omission remains fully grammatical. In arithmetic, referent compatibility matters even when every classifier is omitted; Part 6 gives the rules that keep a calculation from forgetting what it counts.

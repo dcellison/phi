@@ -10,16 +10,16 @@
 > **ha philo.**
 > **phao moru ki shiroka. lo mia therilu.**
 >
-> **wireo philo.**
-> **melu so shua. lo mia mua thepalu so wile.**
+> **whireo philo.**
+> **melu so shua. lo mia mua thepalu so whilie.**
 
 | new word | say it | it means |
 |---|---|---|
 | philo | phi · lo | day |
 | luera | lu · e · ra | the past |
-| wireo | wi · re · o | the future |
+| whireo | whi · re · o | the future |
 
-*Three date-lines, three days.* ha philo *you can almost read unaided: here-day, today.* luera philo, *the past's day, yesterday.* wireo philo, *the future's day, tomorrow. The compounds are relatives of the tense particles, and the entries beneath them use grammar you already have: fell, has-repaired, will-come.*
+*Three date-lines, three days.* ha philo *you can almost read unaided: here-day, today.* luera philo, *the past's day, yesterday.* whireo philo, *the future's day, tomorrow. The compounds are relatives of the tense particles, and the entries beneath them use grammar you already have: fell, has-repaired, will-come.*
 
 ## II
 
@@ -37,15 +37,15 @@
 
 *Wider than days:*
 
-> **wirae shua. lo peloru sheloa.**
-> **keloi shua. waero sulae nai.**
-> **muero shua. lo pelori wepu.**
-> **shila shua. waero pelui nai.**
+> **whireme shua. lo peloru sheloa.**
+> **keloi shua. whaero sulae nai.**
+> **muero shua. lo pelori whepu.**
+> **shila shua. whaero pelui nai.**
 > **torua thalo.**
 
 | new word | say it | it means |
 |---|---|---|
-| wirae | wi · ra · e | spring |
+| whireme | whi · re · me | spring |
 | keloi | ke · lo · i | summer |
 | muero | mu · e · ro | autumn |
 | shila | shi · la | winter |
@@ -58,7 +58,7 @@
 ## IV
 
 > **nosa.**
-> **misheko nulae. lohau mua ponu nulae. womu maeli nai.**
+> **misheko nulae. lohau mua ponu nulae. whomu maeli nai.**
 >
 > **theula thimu.**
 > **misheko nulae.**

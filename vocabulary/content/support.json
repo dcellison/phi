@@ -18,7 +18,7 @@
   "usage_notes": "Whatever receives support is the direct object. The event-noun rule supplies support. Evidence can support a claim without settling whether the claim is true or the inference sound.",
   "examples": [
     {
-      "phi": "ha thesori ha sherewa panoru.",
+      "phi": "ha thesori ha sherewha panoru.",
       "translation": "This evidence supports this claim."
     },
     {

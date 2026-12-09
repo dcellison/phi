@@ -73,7 +73,7 @@ manual/part4_grammar/ch11_nouns/12_the_words_of_the_exchange.md	4	1	1	0	0	0	0	0	
 manual/part4_grammar/ch13_pronouns/01_core_pronouns.md	24	4	7	1	0	6	1	0	3
 manual/part4_grammar/ch13_pronouns/02_forming_plurals.md	7	1	1	0	0	2	0	0	0
 manual/part4_grammar/ch13_pronouns/03_reflexive_miso.md	14	0	0	2	0	6	0	0	0
-manual/part4_grammar/ch13_pronouns/04_reciprocal_wiso.md	11	0	0	1	0	1	0	0	0
+manual/part4_grammar/ch13_pronouns/04_reciprocal_riso.md	11	0	0	1	0	1	0	0	0
 manual/part4_grammar/ch13_pronouns/05_deixis.md	8	3	5	0	0	1	0	0	0
 manual/part4_grammar/ch14_verbs_time/01_introduction.md	2	0	0	2	0	0	0	0	0
 manual/part4_grammar/ch14_verbs_time/02_past_to.md	10	1	1	6	0	3	0	0	0
@@ -97,7 +97,7 @@ manual/part4_grammar/ch16_evidentiality/06_why_evidentiality_matters.md	4	1	1	0	
 manual/part5_complex/ch17_coordination/01_simple_conjunction.md	6	1	3	3	0	0	0	0	0
 manual/part5_complex/ch17_coordination/02_contrast.md	7	1	3	6	0	2	1	0	0
 manual/part5_complex/ch17_coordination/03_alternative.md	6	1	2	3	0	0	0	0	0
-manual/part5_complex/ch17_coordination/04_addition_we.md	8	2	3	0	0	0	0	0	0
+manual/part5_complex/ch17_coordination/04_addition_me.md	8	2	3	0	0	0	0	0	0
 manual/part5_complex/ch18_discourse/01_introduction.md	4	0	0	4	0	0	0	0	0
 manual/part5_complex/ch18_discourse/02_consequence_and_contrast.md	11	0	2	8	0	2	0	0	0
 manual/part5_complex/ch18_discourse/03_addition_and_example.md	11	7	11	0	0	3	0	0	0
@@ -142,7 +142,7 @@ pamphlets/adverbial_clauses/07_the_frame_and_the_main_clause.md	2	1	1	2	0	0	0	0	
 pamphlets/coordination/01_equal_partners_nela.md	6	2	3	3	0	0	0	0	0
 pamphlets/coordination/02_the_contrast_thona.md	4	0	1	3	0	2	1	0	0
 pamphlets/coordination/03_the_fork_sola.md	5	1	1	3	0	0	0	0	0
-pamphlets/coordination/04_adding_alongside_we.md	8	0	1	0	0	2	2	0	0
+pamphlets/coordination/04_adding_alongside_me.md	8	0	1	0	0	2	2	0	0
 pamphlets/evidentiality/01_four_sources_one_stack.md	7	1	1	0	0	2	0	0	0
 pamphlets/evidentiality/02_witness_hi.md	7	6	6	0	0	0	0	0	0
 pamphlets/evidentiality/03_signs_ke.md	9	3	3	0	0	1	0	0	0
@@ -167,7 +167,7 @@ pamphlets/pronouns_topic_drop/01_three_words_one_shape.md	4	0	0	0	0	2	0	0	0
 pamphlets/pronouns_topic_drop/02_case_from_position.md	5	1	2	0	0	0	0	0	0
 pamphlets/pronouns_topic_drop/03_building_we.md	5	1	1	0	0	2	0	0	0
 pamphlets/pronouns_topic_drop/04_back_to_yourself_miso.md	8	0	0	1	0	3	0	0	0
-pamphlets/pronouns_topic_drop/05_between_each_other_wiso.md	8	0	0	1	0	1	0	0	0
+pamphlets/pronouns_topic_drop/05_between_each_other_riso.md	8	0	0	1	0	1	0	0	0
 pamphlets/pronouns_topic_drop/06_pointing_ha_ra.md	5	0	2	0	0	1	0	0	0
 pamphlets/pronouns_topic_drop/07_the_dropped_subject.md	8	2	2	1	0	0	0	0	0
 pamphlets/relative_clauses/03_headed_relatives_examples.md	10	5	5	0	3	2	0	0	0
@@ -181,7 +181,7 @@ pamphlets/source_material/05_translation_and_commitment.md	1	0	1	0	0	0	0	0	0
 pamphlets/source_material/06_voice_page_and_modes.md	1	0	1	0	0	0	0	0	0
 pamphlets/source_material/08_answers.md	2	1	2	0	0	0	0	0	0
 pamphlets/spoken_punctuation/01_one_silent_mark.md	2	0	0	0	0	0	0	0	0
-pamphlets/spoken_punctuation/02_the_question_mark_wa.md	8	2	3	1	0	0	0	0	0
+pamphlets/spoken_punctuation/02_the_question_mark_re.md	8	2	3	1	0	0	0	0	0
 pamphlets/spoken_punctuation/03_the_quotation_marks.md	10	3	3	0	0	1	0	0	0
 pamphlets/spoken_punctuation/04_comma_of_address_capital.md	6	1	1	1	0	0	0	0	0
 pamphlets/spoken_punctuation/05_the_clause_commas.md	6	2	3	4	0	1	0	0	0

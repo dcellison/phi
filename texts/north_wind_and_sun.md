@@ -1,4 +1,4 @@
-# nitho howeli nela sileta — The North Wind and the Sun
+# nitho howheli nela sileta — The North Wind and the Sun
 
 *Aesop's fable of the wind, the sun, and the traveler's cloak is the familiar story used to show how a language sounds and how its sentences move. The 1919 Aesop for Children is the ground truth. Its complete Phi translation keeps the contest intact, from the opening quarrel to the Traveler's flight into shade and Aesop's final verdict.*
 
@@ -13,54 +13,54 @@ The aligned reading carries the wager from proposal through result. Every bodily
 ### The quarrel
 
 ```
-nitho howeli nela sileta phe sua mo kema nai pho to shareo. lo shia to ma nawo.
+nitho howheli nela sileta phe sua mo kema nai pho to shareo. lo shia to ma nawho.
 north wind COORD sun INT.COMP who CMPR strong be INT.COMP.CLOSE PST discuss. PL 3SG PST NEG agree.
 (The north wind and the sun discussed who was stronger. They did not agree.)
 aesop: "The North Wind and the Sun had a quarrel about which of them was the stronger."
 
-whau lo shia roe sheloi korua therona to si shareo nela to si theisa kapura ta whu laniru nela roe wethalu to se lomare miona nia ruela to thalo.
+whau lo shia roe sheloi korua therona to si shareo nela to si theisa kapura ta whu laniru nela roe whethalu to se lomare miona nia ruela to thalo.
 SIMUL PL 3SG INS MANY heart fire PST IPFV discuss COORD PST IPFV loud shout one REL journey COORD INS garment PST PASS embrace person ON path PST walk.
 (While they were discussing with much anger and shouting loudly, one traveler wrapped in a garment walked on the path.)
 aesop: "While they were disputing with much heat and bluster, a Traveler passed along the road wrapped in a cloak."
 ```
 
-**Notes:** The quarrel takes two ordinary acts: the Wind and Sun discuss the question, then fail to agree. The heat is `korua therona`, anger, and the bluster becomes `theisa kapura`, loud shouting. The `whau` frame keeps the traveler's walk inside that ongoing dispute. Within the traveler phrase, one predicate gives the journey and another wraps the person in `wethalu`, the general garment word whose range includes a cloak.
+**Notes:** The quarrel takes two ordinary acts: the Wind and Sun discuss the question, then fail to agree. The heat is `korua therona`, anger, and the bluster becomes `theisa kapura`, loud shouting. The `whau` frame keeps the traveler's walk inside that ongoing dispute. Within the traveler phrase, one predicate gives the journey and another wraps the person in `whethalu`, the general garment word whose range includes a cloak.
 
 ### The wager
 
 ```
-sileta sha su lo mia tha whu ra laniru miona wethalu po leiro miona mo kema nai tho nawo sho to haolu.
+sileta sha su lo mia tha whu ra laniru miona whethalu po leiro miona mo kema nai tho nawho sho to haolu.
 sun QUOT.COMP OPT PL 1SG DECL.COMP REL DIST journey person garment POT release person CMPR strong be DECL.COMP.CLOSE agree QUOT.COMP.CLOSE PST speak.
 (The sun said, "May we agree that whoever can remove that traveler's garment is stronger.")
 aesop: "\"Let us agree,\" said the Sun, \"that he is the stronger who can strip that Traveler of his cloak.\""
 
-nitho howeli sha lia sho roe keloa haoni to haolu nela pheo mu thimu shia kau laniru miona whu kapura pelui kema howeli to sepho.
+nitho howheli sha lia sho roe keloa haoni to haolu nela pheo mu thimu shia kau laniru miona whu kapura pelui kema howheli to sepho.
 north wind QUOT.COMP yes QUOT.COMP.CLOSE INS rough voice PST speak COORD POST zero time 3SG ALL journey person REL shout cold strong wind PST send.
 (The north wind said "Yes" in a rough voice and immediately sent a strong, cold, howling wind to the traveler.)
 aesop: "\"Very well,\" growled the North Wind, and at once sent a cold, howling blast against the Traveler."
 ```
 
-**Notes:** One quote frame carries the Sun's whole proposal, and `tha ... tho` makes the proposition the object of their hoped-for agreement. The relative clause makes the contestant the direct agent of removing `ra laniru miona wethalu`, that traveler's garment. Nothing in the line makes the traveler choose the release. The rough voice is how Phi approaches the growl, while `whu kapura ... howeli` is a wind that shouts. The phrase `pheo mu thimu`, after zero time, becomes immediately in natural English.
+**Notes:** One quote frame carries the Sun's whole proposal, and `tha ... tho` makes the proposition the object of their hoped-for agreement. The relative clause makes the contestant the direct agent of removing `ra laniru miona whethalu`, that traveler's garment. Nothing in the line makes the traveler choose the release. The rough voice is how Phi approaches the growl, while `whu kapura ... howheli` is a wind that shouts. The phrase `pheo mu thimu`, after zero time, becomes immediately in natural English.
 
 ### The wind
 
 ```
-roe nu ta teku kema howeli lo wethalu shuna roa laniru miona weloni to reshi tiripe.
+roe nu ta teku kema howheli lo whethalu shuna roa laniru miona wheloni to reshi tiripe.
 INS ORD one short strong wind PL garment edge AROUND journey person body PST fast quiver.
 (The garment's edges quivered rapidly around the traveler's body in the first short, strong gust.)
 aesop: "With the first gust of wind the ends of the cloak whipped about the Traveler's body."
 
-whekai pheo mu thimu shia wethalu miso to ka noshi lomare.
+whekai pheo mu thimu shia whethalu miso to ka noshi lomare.
 CONTR POST zero time 3SG garment REFL PST CAUS near embrace.
 (But at once, they drew the garment close around themself.)
 aesop: "But he immediately wrapped it closely around him,"
 
-lao howeli to mo kema whesu miona roa miso wethalu to mo noshi phelu.
+lao howheli to mo kema whesu miona roa miso whethalu to mo noshi phelu.
 BECAUSE wind PST CMPR strong blow person AROUND REFL garment PST CMPR near hold.
 (Because the wind blew harder, the person held the garment closer around themself.)
 aesop: "and the harder the Wind blew, the tighter he held it to him."
 
-nitho howeli roe korua therona wethalu to ru kema natu.
+nitho howheli roe korua therona whethalu to ru kema natu.
 north wind INS heart fire garment PST INTS strong pull.
 (In anger, the north wind pulled very hard on the garment.)
 aesop: "The North Wind tore angrily at the cloak,"
@@ -71,7 +71,7 @@ CONTR 3SG UNIV try WITHOUT fruit PST be.
 aesop: "but all his efforts were in vain."
 ```
 
-**Notes:** A gust is `teku kema howeli`, a short, strong wind. Under its first impact, the cloth's edges `reshi tiripe`, flutter rapidly around the body. The quick repeated motion carries Aesop's "whipped" without inventing a thrower. The traveler then makes the garment embrace themself closely. The causal `lao` joins the paired `mo` clauses: the stronger the Wind blows, the closer the traveler holds. "Tore at" describes forceful pulling rather than a completed tear; `ru kema natu` is the action and `korua therona` is the anger. The event noun made from `mesatu` names the attempts, and `whuo lureko` tells what came of them: no fruit.
+**Notes:** A gust is `teku kema howheli`, a short, strong wind. Under its first impact, the cloth's edges `reshi tiripe`, flutter rapidly around the body. The quick repeated motion carries Aesop's "whipped" without inventing a thrower. The traveler then makes the garment embrace themself closely. The causal `lao` joins the paired `mo` clauses: the stronger the Wind blows, the closer the traveler holds. "Tore at" describes forceful pulling rather than a completed tear; `ru kema natu` is the action and `korua therona` is the anger. The event noun made from `mesatu` names the attempts, and `whuo lureko` tells what came of them: no fruit.
 
 ### The sun
 
@@ -81,7 +81,7 @@ sun PST INCH bright give.
 (The sun began to shine.)
 aesop: "Then the Sun began to shine."
 
-mua thorui shia kerui loa moli to nai nela pheo nitho howeli puko pelui to te nai whu laniru miona mua nirelo sulae wethalu to phae nela shia nia miso lo talua wethalu to ka ralu manolu.
+mua thorui shia kerui loa moli to nai nela pheo nitho howheli puko pelui to te nai whu laniru miona mua nirelo sulae whethalu to phae nela shia nia miso lo talua whethalu to ka ralu manolu.
 LOC beginning 3SG bright give gentle PST be COORD POST north wind bitter cold PST CESS be REL journey person LOC pleasant warm garment PST open COORD 3SG ON REFL PL shoulder garment PST CAUS free stay.
 (At first, the sun shone gently, and after the north wind stopped being bitterly cold, the traveler opened the garment in the pleasant warmth and let it hang loose on their shoulders.)
 aesop: "At first his beams were gentle, and in the pleasant warmth after the bitter cold of the North Wind, the Traveler unfastened his cloak and let it hang loosely from his shoulders."
@@ -91,17 +91,17 @@ sun bright give CMPR warm PST become. 3SG CMPR warm PST become.
 (The sun's glow grew warmer. It became warmer still.)
 aesop: "The Sun's rays grew warmer and warmer."
 
-miona miso koma wethalu to leiro. shia miso komeri to hewe.
+miona miso koma whethalu to leiro. shia miso komeri to hewhe.
 person REFL head garment PST release. 3SG REFL forehead PST wipe.
 (The person took off their head covering. They wiped their forehead.)
 aesop: "The man took off his cap and mopped his brow."
 
-pheo laeno shemu shia ru sukaro to kelu. thelao shia lue miso weloni miso wethalu to natu. shia wethalu to leiro.
+pheo laeno shemu shia ru sukaro to kelu. thelao shia lue miso wheloni miso whethalu to natu. shia whethalu to leiro.
 POST long moment 3SG INTS hot PST become. CONS 3SG ABL REFL body REFL garment PST pull. 3SG garment PST release.
 (After a long while, they became very hot. So they pulled their garment off their body and let it go.)
 aesop: "At last he became so heated that he pulled off his cloak,"
 
-sio ruela ta shiro to whano. lila miona lue whu thape sileta kerui phesari miona wea muila muo whu shia whelani shiro shomelu miso to wapho.
+sio ruela ta shiro to whano. lila miona lue whu thape sileta kerui phesari miona tiu muila muo whu shia whelani shiro shomelu miso to whapho.
 BESIDE path one tree PST stand. PURP person ABL REL burn sun bright flee person TOWARD earth INTO REL 3SG welcome tree shadow REFL PST throw.
 (A tree stood beside the path. To flee the burning sunlight, the person threw themself down into the tree's shadow, which they welcomed.)
 aesop: "and, to escape the blazing sunshine, threw himself down in the welcome shade of a tree by the roadside."
@@ -128,15 +128,15 @@ aesop: "where force and bluster fail."
 ## Complete translation
 
 ```
-nitho howeli nela sileta
+nitho howheli nela sileta
 
-nitho howeli nela sileta phe sua mo kema nai pho to shareo. lo shia to ma nawo. whau lo shia roe sheloi korua therona to si shareo nela to si theisa kapura ta whu laniru nela roe wethalu to se lomare miona nia ruela to thalo.
+nitho howheli nela sileta phe sua mo kema nai pho to shareo. lo shia to ma nawho. whau lo shia roe sheloi korua therona to si shareo nela to si theisa kapura ta whu laniru nela roe whethalu to se lomare miona nia ruela to thalo.
 
-sileta sha su lo mia tha whu ra laniru miona wethalu po leiro miona mo kema nai tho nawo sho to haolu. nitho howeli sha lia sho roe keloa haoni to haolu nela pheo mu thimu shia kau laniru miona whu kapura pelui kema howeli to sepho.
+sileta sha su lo mia tha whu ra laniru miona whethalu po leiro miona mo kema nai tho nawho sho to haolu. nitho howheli sha lia sho roe keloa haoni to haolu nela pheo mu thimu shia kau laniru miona whu kapura pelui kema howheli to sepho.
 
-roe nu ta teku kema howeli lo wethalu shuna roa laniru miona weloni to reshi tiripe. whekai pheo mu thimu shia wethalu miso to ka noshi lomare. lao howeli to mo kema whesu miona roa miso wethalu to mo noshi phelu. nitho howeli roe korua therona wethalu to ru kema natu. whekai shia theula mesatu whuo lureko to nai.
+roe nu ta teku kema howheli lo whethalu shuna roa laniru miona wheloni to reshi tiripe. whekai pheo mu thimu shia whethalu miso to ka noshi lomare. lao howheli to mo kema whesu miona roa miso whethalu to mo noshi phelu. nitho howheli roe korua therona whethalu to ru kema natu. whekai shia theula mesatu whuo lureko to nai.
 
-sileta to pa kerui loa. mua thorui shia kerui loa moli to nai nela pheo nitho howeli puko pelui to te nai whu laniru miona mua nirelo sulae wethalu to phae nela shia nia miso lo talua wethalu to ka ralu manolu. sileta kerui loa mo sulae to kelu. shia mo sulae to kelu. miona miso koma wethalu to leiro. shia miso komeri to hewe. pheo laeno shemu shia ru sukaro to kelu. thelao shia lue miso weloni miso wethalu to natu. shia wethalu to leiro. sio ruela ta shiro to whano. lila miona lue whu thape sileta kerui phesari miona wea muila muo whu shia whelani shiro shomelu miso to wapho.
+sileta to pa kerui loa. mua thorui shia kerui loa moli to nai nela pheo nitho howheli puko pelui to te nai whu laniru miona mua nirelo sulae whethalu to phae nela shia nia miso lo talua whethalu to ka ralu manolu. sileta kerui loa mo sulae to kelu. shia mo sulae to kelu. miona miso koma whethalu to leiro. shia miso komeri to hewhe. pheo laeno shemu shia ru sukaro to kelu. thelao shia lue miso wheloni miso whethalu to natu. shia whethalu to leiro. sio ruela ta shiro to whano. lila miona lue whu thape sileta kerui phesari miona tiu muila muo whu shia whelani shiro shomelu miso to whapho.
 
 moli nela phenale sharemi porua korei. whekai kawhera porua ma korei nela theisa kapura porua ma korei.
 ```

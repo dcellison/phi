@@ -16,7 +16,7 @@
   "usage_notes": "The animal and tanning method identify leather's source. Finish and care describe the object in hand.",
   "examples": [
     {
-      "phi": "ha palowe kori nai.",
+      "phi": "ha palowhe kori nai.",
       "translation": "This shoe is leather."
     }
   ],

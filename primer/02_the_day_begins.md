@@ -35,7 +35,7 @@
 
 *Now a thing is acted on, and it stands* between *the doer and the doing:*
 
-> **phao nuore pilewa.**
+> **phao nuore pilewha.**
 > **lopia nuore nuola.**
 > **lohau nuore nuola.**
 > **misheko rihe.**
@@ -44,7 +44,7 @@
 | new word | say it | it means |
 |---|---|---|
 | nuore | nu · o · re | food |
-| pilewa | pi · le · wa | make |
+| pilewha | pi · le · wha | make |
 | nuola | nu · o · la | eat |
 | phialu | phi · a · lu | water |
 | milau | mi · la · u | drink |

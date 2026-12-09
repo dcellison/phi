@@ -15,9 +15,9 @@ One form per person, in every role: subject, object, prepositional object, posse
 | Word | Gloss | Position | Says |
 |---|---|---|---|
 | `miso` | REFL | object | the action returns to each actor |
-| `wiso` | RECP | object | the action passes between the actors |
+| `riso` | RECP | object | the action passes between the actors |
 
-`wiso` requires a plural subject, built with `lo` or `nela` coordination.
+`riso` requires a plural subject, built with `lo` or `nela` coordination.
 
 ## The pointing pair
 

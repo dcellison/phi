@@ -9,10 +9,10 @@
   "pos": "noun",
   "description": "'philo' names either the light part of the daily cycle or one complete light-and-dark cycle, according to context. A count ordinarily selects the complete cycle; contrast with 'shero' (night) selects the hours of daylight.",
   "articulatory_notes": "Bring the lips close without sealing them and pass unvoiced air through the narrow opening for 'ph', then spread into stressed high-front 'i'. Touch the tongue tip to the alveolar ridge for 'l' and draw it back while rounding into middle-height 'o'.",
-  "usage_notes": "Phi forms 'ha philo' (today), 'luera philo' (yesterday), 'wireo philo' (tomorrow), and 'theula philo' (every day). Counted days take a numeral directly, with optional classifier 'nophe'.",
+  "usage_notes": "Phi forms 'ha philo' (today), 'luera philo' (yesterday), 'whireo philo' (tomorrow), and 'theula philo' (every day). Counted days take a numeral directly, with optional classifier 'nophe'.",
   "examples": [
     {
-      "phi": "lopia sui philo to wile.",
+      "phi": "lopia sui philo to whilie.",
       "translation": "The child played during the day."
     }
   ],

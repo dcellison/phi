@@ -62,7 +62,7 @@ from phi_sentence_validator import (
     TEMPORAL_NP_RELATORS,
 )
 
-ADJUNCT_INTERROGATIVES = frozenset({"misa", "weno", "kua", "thela"})
+ADJUNCT_INTERROGATIVES = frozenset({"misa", "wheno", "kua", "thela"})
 # Nouns that stand as bare time adjuncts between subject and object. The
 # parser's own temporal set is every noun with a temporal domain, which
 # includes child, elder, seed, and festival; a bare adjunct needs a narrower
@@ -163,7 +163,7 @@ class ReadingCounter(PhiParser):
         """``openers`` is a what-if: Slot 2 words assumed always to begin a phrase.
 
         Canon lets a possessor stand before a phrase that opens with ``ha`` or
-        ``lo`` (``lo mia lo manuwe``, our hands). Passing those words here
+        ``lo`` (``lo mia lo manuwhe``, our hands). Passing those words here
         counts the readings that would remain if such a word always began a
         new phrase.
         """
@@ -633,7 +633,7 @@ class ReadingCounter(PhiParser):
             or word in lexicon.classifiers
             or word in NUMERAL_DIGITS
             or word in NUMERAL_SCALES
-            or word == "wia"
+            or word == "ria"
             or pos == "numeral"
         ):
             return unit("DET")
@@ -661,7 +661,7 @@ class ReadingCounter(PhiParser):
         else:
             pre = list(units)
             manner_ok = self._word(predicate_index) not in PREDICATIVE_VERBS
-        # we and li on the verb stand at the outer edge of the verb phrase, and
+        # me and li on the verb stand at the outer edge of the verb phrase, and
         # a degree particle or ko directly before the verb belongs to the verb.
         while pre and pre[-1].cls == "S2" and pre[-1].word in SLOT2_OUTER | SLOT2_DEGREE | {"ko"}:
             pre.pop()
@@ -741,7 +741,7 @@ class ReadingCounter(PhiParser):
         self, body: Sequence[Unit], start: int, stop: int, allow_gap: bool, full: bool
     ) -> str | None:
         following = body[stop] if stop < len(body) else None
-        # we, li, and ko may stand at the outer edge of a prepositional phrase.
+        # me, li, and ko may stand at the outer edge of a prepositional phrase.
         while (
             start + 1 < stop
             and body[start].cls == "S2"
@@ -832,7 +832,7 @@ class ReadingCounter(PhiParser):
                     and any(earlier.cls != "S2" for earlier in conjunct[:offset])
                 ):
                     return None
-                # ku, we, li, and a deictic are wider than a deictic, so none
+                # ku, me, li, and a deictic are wider than a deictic, so none
                 # of them can nest under one. Directly after a deictic, with
                 # no noun between, such a word shows the deictic stood alone
                 # and its phrase has ended.

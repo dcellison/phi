@@ -1,21 +1,21 @@
 {
-  "word": "wirae",
+  "word": "whireme",
   "gloss": "spring (season)",
-  "ipa": "/wi.ˈrä.e̞/",
+  "ipa": "/ʍi.ˈre̞.me̞/",
   "syllables": [
-    "wi",
-    "ra",
-    "e"
+    "whi",
+    "re",
+    "me"
   ],
   "pos": "noun",
   "search_terms": [
     "springtime"
   ],
-  "description": "'wirae' covers spring in a temperate cycle, the span between winter and summer. Warming conditions, lengthening days, thaw, and renewed plant growth may mark it; other climates follow other patterns.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then release into high-front unrounded 'i'. Tap or briefly trill the tongue at the alveolar ridge and open into stressed central 'a'. Keep the final middle-height front 'e' separate across the vowel hiatus.",
+  "description": "'whireme' covers spring in a temperate cycle, the span between winter and summer. Warming conditions, lengthening days, thaw, and renewed plant growth may mark it; other climates follow other patterns.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then release into high-front unrounded 'i'. Tap or briefly trill the tongue at the alveolar ridge and open into stressed middle-height front 'e'. Close the lips for 'm' and end on a second 'e'.",
   "examples": [
     {
-      "phi": "lo peloru mua wirae thuroa.",
+      "phi": "lo peloru mua whireme thuroa.",
       "translation": "The flowers grow in spring."
     }
   ],

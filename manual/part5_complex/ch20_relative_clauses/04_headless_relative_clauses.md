@@ -53,7 +53,7 @@ Every canonical headless relative therefore begins with **whu**. The word remain
 ## Asking about identity
 
 ```
-wa whu ha kealo thia nai.
+re whu ha kealo thia nai.
 Q REL PROX create 2SG be.
 (Are you the one who created this?)
 ```

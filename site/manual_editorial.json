@@ -24,7 +24,7 @@
     "part3_phonology": {
       "motif": "spoken_sound",
       "title": "Phonology",
-      "summary": "Nineteen sounds become words through open syllables, vowel hiatus, and penultimate stress. Romanization and Tengwar give them two written forms."
+      "summary": "Eighteen sounds become words through open syllables, vowel hiatus, and penultimate stress. Romanization and Tengwar give them two written forms."
     },
     "part4_grammar": {
       "motif": "ordered_layers",
@@ -203,8 +203,8 @@
       "shape": "h1,2,2,2,2,2;t4x5;f-;q-;u3,3,3;o-;r0",
       "variant": "standard"
     },
-    "manual/part3_phonology/ch07_sound_inventory/03_the_ten_consonants.md": {
-      "shape": "h1,2,2,2,2,2;t4x10;f-;q-;u3,3,3,2,3;o-;r0",
+    "manual/part3_phonology/ch07_sound_inventory/03_the_nine_consonants.md": {
+      "shape": "h1,2,2,2,2,2;t4x9;f-;q-;u3,3,3,2;o-;r0",
       "variant": "standard"
     },
     "manual/part3_phonology/ch07_sound_inventory/04_the_four_fricative_digraphs.md": {
@@ -212,7 +212,7 @@
       "variant": "standard"
     },
     "manual/part3_phonology/ch07_sound_inventory/05_ipa_reference.md": {
-      "shape": "h1,2,2,2,2,2;t2x5,3x10,2x4;f-;q-;u-;o-;r0",
+      "shape": "h1,2,2,2,2,2;t2x5,3x9,2x4;f-;q-;u-;o-;r0",
       "variant": "standard"
     },
     "manual/part3_phonology/ch08_music_of_phi/01_the_golden_rule.md": {
@@ -373,7 +373,7 @@
       "shape": "h1,2,2,2,2;t-;f-;q-;u-;o-;r0",
       "variant": "standard"
     },
-    "manual/part4_grammar/ch13_pronouns/04_reciprocal_wiso.md": {
+    "manual/part4_grammar/ch13_pronouns/04_reciprocal_riso.md": {
       "shape": "h1,2,2,2,2;t-;f-;q-;u-;o-;r0",
       "variant": "standard"
     },
@@ -469,7 +469,7 @@
       "shape": "h1,2,2;t-;f3,3,3,3,3,3;q-;u-;o-;r0",
       "variant": "standard"
     },
-    "manual/part5_complex/ch17_coordination/04_addition_we.md": {
+    "manual/part5_complex/ch17_coordination/04_addition_me.md": {
       "shape": "h1,2,2,2;t-;f-;q-;u-;o-;r0",
       "variant": "standard"
     },

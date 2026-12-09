@@ -6,19 +6,19 @@ Each of these is an English reflex meeting a Phi rule. The rule wins, and every 
 
 **Wrong for the meaning:** `mia lohau nai.` intended as "my dog."
 
-A bare pronoun opening a predicate clause is the subject, so that sentence means "I am a dog." Ownership as its own claim takes `phelu`: `mia lohau phelu.` A possessor inside a larger phrase reads cleanly: `mia lohau welao nai.`, my dog is good. Give the possessive reading structure, and it is unmistakable.
+A bare pronoun opening a predicate clause is the subject, so that sentence means "I am a dog." Ownership as its own claim takes `phelu`: `mia lohau phelu.` A possessor inside a larger phrase reads cleanly: `mia lohau whelao nai.`, my dog is good. Give the possessive reading structure, and it is unmistakable.
 
 ### Error 2: the lonely reciprocal
 
-**Wrong:** `*mia wiso nila.`
+**Wrong:** `*mia riso nila.`
 
-A relation needs at least two, and `wiso` brings no plurality of its own. Build the plural subject first: `lo mia wiso nila.`, we see each other, or coordinate: `mia nela thia wiso lothea.`
+A relation needs at least two, and `riso` brings no plurality of its own. Build the plural subject first: `lo mia riso nila.`, we see each other, or coordinate: `mia nela thia riso lothea.`
 
 ### Error 3: the mirror where the meeting belongs
 
 **Wrong for the meaning:** `lo mia miso nila.` intended as "we see each other."
 
-Grammatical, and it means we see ourselves, each gaze returning to its own face. The meeting of eyes is `wiso`: `lo mia wiso nila.` Ask whether each actor receives their own action or the actions cross.
+Grammatical, and it means we see ourselves, each gaze returning to its own face. The meeting of eyes is `riso`: `lo mia riso nila.` Ask whether each actor receives their own action or the actions cross.
 
 ### Error 4: the cold-open drop
 

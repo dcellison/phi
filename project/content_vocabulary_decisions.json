@@ -1273,7 +1273,7 @@
       "placement": "base expression",
       "summary": "An empty interior says what is hollow without treating every empty vessel or room as a material structure.",
       "expressions": [
-        "whemoa muwi"
+        "whemoa muwhi"
       ],
       "batches": [
         "core-material-qualities"
@@ -1287,7 +1287,7 @@
       "summary": "The verb puts the receiving body in subject position and distinguishes material taken within from liquid merely present on a surface or moving through.",
       "implementation": {
         "words": [
-          "wosanu"
+          "whosanu"
         ],
         "files": [
           "vocabulary/content/absorb.json"
@@ -1357,11 +1357,11 @@
       "concept": "temperature, humidity, and illumination as measured parameters",
       "status": "implemented",
       "placement": "Ecological, Systems, Medical, and Accessibility learning paths according to meaning",
-      "summary": "`sumeri`, `wimura`, and `keruma` identify temperature, humidity, and illumination as conditions that can be compared or monitored. Everyday hot, wet, and bright qualities keep their felt meanings. Exact measurements and instrument records retain their source form.",
+      "summary": "`sumeri`, `whimura`, and `keruma` identify temperature, humidity, and illumination as conditions that can be compared or monitored. Everyday hot, wet, and bright qualities keep their felt meanings. Exact measurements and instrument records retain their source form.",
       "implementation": {
         "words": [
           "sumeri",
-          "wimura",
+          "whimura",
           "keruma"
         ],
         "files": [
@@ -1467,7 +1467,7 @@
           "sikoru",
           "numaro",
           "tiphori",
-          "wiloru"
+          "whiloru"
         ],
         "files": [
           "vocabulary/content/itch.json",
@@ -1491,7 +1491,7 @@
       "summary": "The verb names the addition of visible ornament and keeps design as a separate act.",
       "implementation": {
         "words": [
-          "weshapi"
+          "wheshapi"
         ],
         "files": [
           "vocabulary/content/decorate.json"
@@ -1608,7 +1608,7 @@
       "summary": "The adjective keeps interest apart from curiosity and directed attention.",
       "implementation": {
         "words": [
-          "mewali"
+          "mewhali"
         ],
         "files": [
           "vocabulary/content/interested.json"
@@ -1628,9 +1628,9 @@
       "implementation": {
         "words": [
           "naremu",
-          "weshoru",
+          "wheshoru",
           "kophinu",
-          "rashowe",
+          "rashowhe",
           "meraho",
           "pasharo",
           "moshaki"
@@ -1790,7 +1790,7 @@
       "summary": "The verb reports an unintentionally missing possession or location. Deliberate release, abandonment, contest results, and wider bereavement keep their own accounts.",
       "implementation": {
         "words": [
-          "wesaki"
+          "whesaki"
         ],
         "files": [
           "vocabulary/content/lose.json"
@@ -1878,9 +1878,9 @@
       "concept": "premise, proposition, assumption, and hypothesis",
       "status": "compositional",
       "placement": "base grammar with Philosophical Reasoning vocabulary",
-      "summary": "`sherewa` puts a proposition forward as a claim, `mothime` gives a proposition a starting role inside an argument, evidential `ho` marks assumption as a claimed source, and `hoshemi` names a proposed account under examination. The roles can overlap in one discussion without becoming synonyms.",
+      "summary": "`sherewha` puts a proposition forward as a claim, `mothime` gives a proposition a starting role inside an argument, evidential `ho` marks assumption as a claimed source, and `hoshemi` names a proposed account under examination. The roles can overlap in one discussion without becoming synonyms.",
       "expressions": [
-        "sherewa",
+        "sherewha",
         "mothime",
         "ho",
         "hoshemi"
@@ -1897,7 +1897,7 @@
       "summary": "A sound argument states a `kithela themone` and true premises. Negated validity reports invalidity, `kanelu` identifies an error in the reasoning, and `whekate` records a successful refutation. Exact named fallacies and formal proofs retain the source boundary in `CV-EPIST-02`.",
       "expressions": [
         "kithela themone",
-        "shewo mothime",
+        "shewho mothime",
         "kithela ma",
         "kanelu",
         "whekate"
@@ -1943,7 +1943,7 @@
       "summary": "A speaker can state what an expression `reo`, make a claim about that meaning, draw an inference from it, or use `lilea` when wording admits more than one reading. Competing interpretations become competing meaning claims with their evidence and context left visible.",
       "expressions": [
         "reo",
-        "sherewa",
+        "sherewha",
         "kethira",
         "lilea",
         "solae"
@@ -2090,7 +2090,7 @@
       "summary": "Base `soleha` identifies the unplanned part of an outcome, and a modifier states how it mattered. A coincidence can place events in the same moment or relation without adding a causal claim.",
       "expressions": [
         "soleha",
-        "welao soleha",
+        "whelao soleha",
         "peloma soleha",
         "senao shemu"
       ],
@@ -2139,10 +2139,10 @@
       "placement": "base future, purpose, modality, luck, and claim vocabulary",
       "summary": "A speaker can claim that a future is necessary, that a life or event has a purpose, or that chance shaped an outcome. Keeping those claims separate avoids turning fate into an unexplained mixture of necessity, purpose, and luck.",
       "expressions": [
-        "wireo porua",
+        "whireo porua",
         "na",
         "soleha",
-        "sherewa"
+        "sherewha"
       ],
       "batches": [
         "reason-belief-ritual-and-value"
@@ -2156,7 +2156,7 @@
       "summary": "A vision can be reported as a vision, a prophecy as a future claim, and an omen as a sign under a stated interpretation. The evidential keeps the claimed route visible, while exact inherited categories remain source material.",
       "expressions": [
         "lunale",
-        "wireo sherewa",
+        "whireo sherewha",
         "kiroa",
         "ti"
       ],
@@ -2297,7 +2297,7 @@
       "status": "declined",
       "placement": "retired vocabulary",
       "summary": "A general impact root gathers contact, displacement, damage, and bodily injury under an unmarked verb whose ordinary reach includes interpersonal blows.",
-      "decision": "Retire patore. Forceful contact uses kema palo, while pesa, pukeri, or kaworu states movement or consequence when the event establishes it.",
+      "decision": "Retire patore. Forceful contact uses kema palo, while pesa, pukeri, or kawhoru states movement or consequence when the event establishes it.",
       "batches": [
         "contact-force-and-placement",
         "ritual-play-and-expressive-response"
@@ -2313,7 +2313,7 @@
         "kema palo",
         "pesa",
         "pukeri",
-        "kaworu"
+        "kawhoru"
       ],
       "batches": [
         "contact-force-and-placement",
@@ -2325,9 +2325,9 @@
       "concept": "physical alignment towards a selected point or object",
       "status": "compositional",
       "placement": "base construction usable in Work",
-      "summary": "`wea` (TOWARD) names the selected reference and `rato` (turn) changes an object's facing. The construction covers physical alignment without importing the combat-shaped extensions of aim or target.",
+      "summary": "`tiu` (TOWARD) names the selected reference and `rato` (turn) changes an object's facing. The construction covers physical alignment without importing the combat-shaped extensions of aim or target.",
       "expressions": [
-        "wea sileta rato"
+        "tiu sileta rato"
       ],
       "batches": [
         "contact-force-and-placement",
@@ -2361,7 +2361,7 @@
       "summary": "The verb names dispersion through a medium without treating dissolution as mixing, melting, or disappearance.",
       "implementation": {
         "words": [
-          "wilanu"
+          "whilanu"
         ],
         "files": [
           "vocabulary/content/dissolve.json"
@@ -2507,7 +2507,7 @@
       "summary": "Page and message receive direct nouns. Writing dye supplies ink, writing sign supplies a written character, and writing message supplies a letter without reproducing the English homonym.",
       "implementation": {
         "words": [
-          "penuwa",
+          "penuwha",
           "milaro"
         ],
         "files": [
@@ -2533,8 +2533,8 @@
       "placement": "base expression",
       "summary": "Hands touching each other in rhythm describe the gesture; appreciation, celebration, or encouragement states why the gathering responds.",
       "expressions": [
-        "miona wi manuwe roe telui wiso palo",
-        "woraka",
+        "miona ri manuwhe roe telui riso palo",
+        "whoraka",
         "pharuki",
         "nomela"
       ],
@@ -2550,7 +2550,7 @@
       "summary": "The new verb names the physical overlying act. Existing `phae` (open) removes or moves a cover when view or access returns, while closing and hiding keep their own purposes.",
       "implementation": {
         "words": [
-          "tawemi",
+          "tawhemi",
           "phae"
         ],
         "files": [
@@ -2576,8 +2576,8 @@
           "thenari",
           "maruko",
           "tuleno",
-          "nirowe",
-          "mukowa",
+          "nirowhe",
+          "mukowha",
           "karume"
         ],
         "files": [
@@ -2616,7 +2616,7 @@
           "mirae hisae",
           "nophae phae",
           "pelio kesho kiparu",
-          "manuwe kiparu",
+          "manuwhe kiparu",
           "paloi kiparu"
         ]
       },
@@ -2715,7 +2715,7 @@
       "implementation": {
         "words": [
           "suhari",
-          "tomewu",
+          "tomewhu",
           "mokathi"
         ],
         "files": [
@@ -2737,7 +2737,7 @@
       "summary": "Mucus and fat keep their precise substance nouns. Flesh gathers the body's soft material into an ordinary whole without becoming one tissue or a food category.",
       "implementation": {
         "words": [
-          "nuwesu",
+          "nuwhesu",
           "lomeki",
           "mashuri"
         ],
@@ -2786,7 +2786,7 @@
       "expressions": [
         "ha philo",
         "luera philo",
-        "wireo philo",
+        "whireo philo",
         "theula philo"
       ],
       "batches": [
@@ -2819,12 +2819,12 @@
       "summary": "Near or far time, before or after a reference, and occurrence within one span state the useful relation. Work that is deliberately spread across different times may use module adjective `thunesi` (asynchronous).",
       "expressions": [
         "noshi luera",
-        "noshi wireo",
-        "wuero luera",
-        "wuero wireo",
+        "noshi whireo",
+        "whuero luera",
+        "whuero whireo",
         "phoe",
         "pheo",
-        "nuawe",
+        "nuawhe",
         "thunesi"
       ],
       "batches": [
@@ -2838,9 +2838,9 @@
       "placement": "base expressions",
       "summary": "A person holds counted years; a life has a period; a birth has a day; and a returning observance can name its event, annual cycle, or ceremony. These relations remain clearer than one broad anniversary root.",
       "expressions": [
-        "mia wi phoi ta shao torua phelu",
+        "mia ri phoi ta shao torua phelu",
         "lioru mosha",
-        "thowia philo",
+        "thowhia philo",
         "torua nuri",
         "thorea"
       ],
@@ -2944,7 +2944,7 @@
         "kerithe luphore",
         "phialu lepa",
         "muila phialu",
-        "wirua muila menuro"
+        "whirua muila menuro"
       ],
       "batches": [
         "landscape-waters-sky-and-weather",
@@ -2956,10 +2956,10 @@
       "concept": "planet",
       "status": "implemented",
       "placement": "base",
-      "summary": "Sun, star, moon, and Earth left the ordinary celestial inventory without a word for the class Earth belongs to. `nowari` supplies that class while named planets keep their source identities.",
+      "summary": "Sun, star, moon, and Earth left the ordinary celestial inventory without a word for the class Earth belongs to. `nowhari` supplies that class while named planets keep their source identities.",
       "implementation": {
         "words": [
-          "nowari"
+          "nowhari"
         ],
         "files": [
           "vocabulary/content/planet.json"
@@ -2974,12 +2974,12 @@
       "concept": "horizon, atmosphere, and humidity",
       "status": "compositional",
       "placement": "base roots and expressions, with an Ecological parameter noun",
-      "summary": "The visible sky has an apparent boundary, and ordinary atmosphere remains air around a place or world. `wirua haowu` describes wet air as a felt condition; implemented `wimura` names humidity as a parameter. Exact layers, values, units, and methods remain separately identified.",
+      "summary": "The visible sky has an apparent boundary, and ordinary atmosphere remains air around a place or world. `whirua haowhu` describes wet air as a felt condition; implemented `whimura` names humidity as a parameter. Exact layers, values, units, and methods remain separately identified.",
       "expressions": [
-        "waero norui",
-        "haowu",
-        "wirua haowu",
-        "wimura"
+        "whaero norui",
+        "haowhu",
+        "whirua haowhu",
+        "whimura"
       ],
       "batches": [
         "landscape-waters-sky-and-weather",
@@ -2991,12 +2991,12 @@
       "concept": "hail, sleet, drizzle, wet or melting snow, rainstorm, snowstorm, and thunderstorm",
       "status": "compositional",
       "placement": "base expressions",
-      "summary": "Familiar weather subtypes remain transparent combinations of material, wetness, change, intensity, and event. `wirua phirenu` covers wet snow, and `phirenu larewu kelu` says that snow is becoming liquid, without pretending that every source draws the sleet and slush boundaries alike. Exact thresholds and named warning categories come from the weather source in use.",
+      "summary": "Familiar weather subtypes remain transparent combinations of material, wetness, change, intensity, and event. `whirua phirenu` covers wet snow, and `phirenu larewhu kelu` says that snow is becoming liquid, without pretending that every source draws the sleet and slush boundaries alike. Exact thresholds and named warning categories come from the weather source in use.",
       "expressions": [
         "kerithe pheralu",
         "moli pheralu",
-        "wirua phirenu",
-        "phirenu larewu kelu",
+        "whirua phirenu",
+        "phirenu larewhu kelu",
         "pheralu kurisha",
         "phirenu kurisha",
         "horuma kurisha"
@@ -3049,9 +3049,9 @@
       "summary": "These terms recur wherever plants meet hands or bodies: gardens, paths, care, and ecological writing. They separate growth form from supporting axis, then give thorn, sap, and pollen direct names.",
       "implementation": {
         "words": [
-          "wotami",
-          "pakewu",
-          "kewati",
+          "whotami",
+          "pakewhu",
+          "kewhati",
           "phunelo",
           "nophali"
         ],
@@ -3074,12 +3074,12 @@
       "placement": "base compounds",
       "summary": "Each expression leaves the defining plant or fungus relation in view. The six compounds are short in speech, and their parts help a learner recover the meaning.",
       "expressions": [
-        "shiro pakewu",
-        "peloru lirowa",
+        "shiro pakewhu",
+        "peloru lirowha",
         "tokemi lureko",
-        "wotami sholei",
+        "whotami sholei",
         "lureko shiro koshira",
-        "sorila phireo"
+        "sorila phiene"
       ],
       "batches": [
         "plants-animals-and-living-world",
@@ -3104,13 +3104,13 @@
       "placement": "base compounds",
       "summary": "Animal, body part, material quality, or social relation stays audible in each expression. The same small set of words covers familiar feet, homes, groups, and companion relations without a second list of opaque roots.",
       "expressions": [
-        "wuloe nolika paloi",
+        "whuloe nolika paloi",
         "kethua nolika paloi",
         "kethua pelori phulae",
         "nolika whila",
         "keloe nolika",
-        "pelori womu",
-        "hemoko womu",
+        "pelori whomu",
+        "hemoko whomu",
         "limu nolika",
         "nolika haoni",
         "nolika sholei"
@@ -3139,7 +3139,7 @@
       "implementation": {
         "words": [
           "polenu",
-          "luwaro",
+          "luwharo",
           "teshilo",
           "mueta",
           "kapenu"
@@ -3167,7 +3167,7 @@
         "shumeko muralo",
         "therona muralo",
         "theru pelua",
-        "welotu keluo"
+        "whelotu keluo"
       ],
       "batches": [
         "materials-substances-fibres-and-fire",
@@ -3220,9 +3220,9 @@
       "placement": "base compounds",
       "summary": "Six common building features are short relations among an interior, route, boundary, wall, door, roof, and smoke. The registered compounds fit many building traditions and spare six opaque roots.",
       "expressions": [
-        "muwi toru",
+        "muwhi toru",
         "rihe ruela",
-        "muwi ruela",
+        "muwhi ruela",
         "norui ponu",
         "norui moru",
         "thumiro ruela"
@@ -3337,11 +3337,11 @@
       "concept": "chimes, alarms, and other audible alert devices",
       "status": "compositional",
       "placement": "base words with Systems vocabulary or exact source records where needed",
-      "summary": "`teli` names the resonant bell or chime, while `kirowi` names a detected signal and `pukea` can state danger. A technical alarm account can add the source and sound, then say who should notice it and how they interpret it.",
+      "summary": "`teli` names the resonant bell or chime, while `kirowhi` names a detected signal and `pukea` can state danger. A technical alarm account can add the source and sound, then say who should notice it and how they interpret it.",
       "expressions": [
         "teli",
-        "teli kirowi",
-        "pukea kirowi"
+        "teli kirowhi",
+        "pukea kirowhi"
       ],
       "batches": [
         "tools-travel-and-practical-objects"
@@ -3425,7 +3425,7 @@
       "summary": "English corner covers several shapes. Two joined edges or walls make one kind, a path's turn makes another, and connected paths make a third. Keeping those structures visible is clearer than asking one root to hide all three. Amended on 2026-11-25 by `CV-ORD-43`: the joined edges and joined walls now have the noun `kitenu`, while a path's turn and connected paths stay composed.",
       "expressions": [
         "ruela rato",
-        "wi ruela lorea"
+        "ri ruela lorea"
       ],
       "batches": [
         "space-orientation-boundaries-and-physical-form"
@@ -3462,7 +3462,7 @@
       "expressions": [
         "haluma kire",
         "haluma senalu",
-        "haluma haoni welisha",
+        "haluma haoni whelisha",
         "haluma senami",
         "thekiro senami",
         "shemui"
@@ -3496,7 +3496,7 @@
         "nophi shelu",
         "meliho",
         "rotiku",
-        "wile"
+        "whilie"
       ],
       "batches": [
         "language-story-art-and-representation",
@@ -3596,11 +3596,11 @@
       "concept": "ordinary danger, hazard, exposure, possible harm, and practical safety",
       "status": "compositional",
       "placement": "base safety vocabulary with Medical and Systems relations where needed",
-      "summary": "`pukea` names possible harm in the conditions being discussed, `pemaru` its potential source or condition, `perawi` relevant contact, `peloma` a harmful effect or tendency, and `shurano` a practical safety judgement. Evidence, affected people, and conditions can be added without treating one risk word as the whole account.",
+      "summary": "`pukea` names possible harm in the conditions being discussed, `pemaru` its potential source or condition, `perawhi` relevant contact, `peloma` a harmful effect or tendency, and `shurano` a practical safety judgement. Evidence, affected people, and conditions can be added without treating one risk word as the whole account.",
       "expressions": [
         "pukea",
         "pemaru",
-        "perawi",
+        "perawhi",
         "peloma",
         "shurano",
         "po"
@@ -3626,11 +3626,11 @@
       "id": "CV-ENERGY-01",
       "concept": "electricity, electric charge and current, and related electrical phenomena",
       "status": "implemented",
-      "placement": "base `thewaki`; Systems and Work learning paths for `rishonu` and `sephaki`",
-      "summary": "`thewaki` names electricity broadly, `rishonu` electric charge, and `sephaki` charge in motion. `thewaki kenua` identifies electrical energy, while supply adds a source, state, and available capacity. `thewaki` became base vocabulary on 2026-12-07 under D144.",
+      "placement": "base `thewhaki`; Systems and Work learning paths for `rishonu` and `sephaki`",
+      "summary": "`thewhaki` names electricity broadly, `rishonu` electric charge, and `sephaki` charge in motion. `thewhaki kenua` identifies electrical energy, while supply adds a source, state, and available capacity. `thewhaki` became base vocabulary on 2026-12-07 under D144.",
       "implementation": {
         "words": [
-          "thewaki",
+          "thewhaki",
           "rishonu",
           "sephaki"
         ],
@@ -3754,7 +3754,7 @@
       "concept": "exact counselling, custodial, academic, religious, and traditional role titles",
       "status": "source-bound",
       "placement": "source institution, profession, lineage, or community beside an ordinary Phi role description",
-      "summary": "`menua`, `woru`, `phewo`, and `thonua` name broad roles without importing licence, rank, jurisdiction, lineage, or authority. Phi can describe the person's actual guidance, keeping, inquiry, or practice around the exact title.",
+      "summary": "`menua`, `whoru`, `phewho`, and `thonua` name broad roles without importing licence, rank, jurisdiction, lineage, or authority. Phi can describe the person's actual guidance, keeping, inquiry, or practice around the exact title.",
       "source_rule": "Professional titles, licences, appointments, ranks, credentials, affiliations, lineage roles, traditional honorifics, duties, and jurisdictions retain their source form. An accepted Phi-form onym may accompany a personal name but does not alter the role record.",
       "batches": [
         "roles-places-relations-and-remaining-concrete-nouns",
@@ -3773,7 +3773,7 @@
       "concept": "passwords, access credentials, security classifications, sealed records, and legally protected information",
       "status": "source-bound",
       "placement": "the access, security, legal, or institutional source that gives the information effect",
-      "summary": "`kupela` names deliberately withheld information, `mirewu` a chosen access limit, `kupe` concealment, and `sirelu` disclosure. None of them reproduces a credential or proves the legal and technical effect of a classification.",
+      "summary": "`kupela` names deliberately withheld information, `mirewhu` a chosen access limit, `kupe` concealment, and `sirelu` disclosure. None of them reproduces a credential or proves the legal and technical effect of a classification.",
       "source_rule": "Classification labels, access rules, record identifiers, and legal protections retain their source form. Passwords, keys, tokens, and other secret credentials stay outside Phi prose and examples; Phi can discuss their holder, access boundary, loss, or disclosure without exposing their contents.",
       "batches": [
         "roles-places-relations-and-remaining-concrete-nouns",
@@ -3792,7 +3792,7 @@
         "thena",
         "muralo",
         "shareo",
-        "sherewa",
+        "sherewha",
         "sirami"
       ],
       "batches": [
@@ -3804,12 +3804,12 @@
       "concept": "hamlet, village, town, city, neighbourhood, and settlement",
       "status": "compositional",
       "placement": "base settlement, scale, place, home, and community vocabulary",
-      "summary": "`silawo` names several homes or households gathered in one locality, and `whalo silawo` makes scale explicit when English would say town or city. `sila` centres the community, `womu` a home, and ordinary place relations can describe a neighbourhood. Phi keeps this human-scale view unless an exact civic classification is doing real work.",
+      "summary": "`silawho` names several homes or households gathered in one locality, and `whalo silawho` makes scale explicit when English would say town or city. `sila` centres the community, `whomu` a home, and ordinary place relations can describe a neighbourhood. Phi keeps this human-scale view unless an exact civic classification is doing real work.",
       "expressions": [
-        "silawo",
-        "whalo silawo",
+        "silawho",
+        "whalo silawho",
         "sila",
-        "womu",
+        "whomu",
         "lokue"
       ],
       "batches": [
@@ -3834,10 +3834,10 @@
       "concept": "voltage as an electrical parameter distinct from its exact value",
       "status": "implemented",
       "placement": "Systems and Work learning paths",
-      "summary": "`poweshi` identifies electrical potential difference between two points, so a Phi account can name the parameter while its exact reading stays with the source. Current and power keep their own relations.",
+      "summary": "`powheshi` identifies electrical potential difference between two points, so a Phi account can name the parameter while its exact reading stays with the source. Current and power keep their own relations.",
       "implementation": {
         "words": [
-          "poweshi"
+          "powheshi"
         ],
         "files": [
           "vocabulary/content/voltage.json"
@@ -3871,10 +3871,10 @@
       "concept": "variable as a named feature or quantity that may take different values",
       "status": "implemented",
       "placement": "Systems, Ecological, and Medical learning paths",
-      "summary": "`wuneri` gives a model, test, record, or control process a noun for the selected feature that may vary. Its exact value and symbol stay with the record; method and causal importance remain part of the analysis.",
+      "summary": "`whuneri` gives a model, test, record, or control process a noun for the selected feature that may vary. Its exact value and symbol stay with the record; method and causal importance remain part of the analysis.",
       "implementation": {
         "words": [
-          "wuneri"
+          "whuneri"
         ],
         "files": [
           "vocabulary/content/variable.json"
@@ -3906,7 +3906,7 @@
       "summary": "A selected state, an outside input that changes the process, and the difference between a reference and observed state are three relations. Keeping their participants visible avoids one control label whose scope has to be guessed.",
       "expressions": [
         "kanu mirela",
-        "lerua koewi",
+        "lerua koewhi",
         "mothami nela mirela phirae"
       ],
       "batches": [
@@ -3961,7 +3961,7 @@
       "expressions": [
         "sila panoru terura",
         "panoru kelitho",
-        "thewaki sekaru phaliso"
+        "thewhaki sekaru phaliso"
       ],
       "batches": [
         "systems-shared-infrastructure-module-prose",
@@ -3994,7 +3994,7 @@
       "summary": "Earth-water, wet-land habitat, explicit flow direction, and water entering earth keep location and process visible. Exact aquifer, wetland, recharge, and legal classes remain available beside the Phi account when their source boundary matters.",
       "expressions": [
         "muila phialu",
-        "wirua muila menuro",
+        "whirua muila menuro",
         "phialu selu",
         "sekaru",
         "phialu muo muila koema"
@@ -4039,7 +4039,7 @@
       "expressions": [
         "shaemu muralo",
         "morume muila",
-        "turema koewi"
+        "turema koewhi"
       ],
       "batches": [
         "ecological-systems-material-life-module-prose"
@@ -4068,7 +4068,7 @@
       "summary": "A state marker remains distinct from the condition inferred through it, a future-state inference remains answerable to evidence and a model, and a monitoring period keeps its duration audible.",
       "expressions": [
         "mirela siru",
-        "wireo mirela kethira",
+        "whireo mirela kethira",
         "somethi mosha"
       ],
       "batches": [
@@ -4111,10 +4111,10 @@
       "concept": "governance as a continuing collective arrangement",
       "status": "implemented",
       "placement": "Commons and Collective Governance learning path",
-      "summary": "`kowanu` names the continuing arrangement through which a group makes collective decisions, carries them into practice, and reviews them. It keeps governance available as a subject of discussion without turning one council or institution into the whole arrangement.",
+      "summary": "`kowhanu` names the continuing arrangement through which a group makes collective decisions, carries them into practice, and reviews them. It keeps governance available as a subject of discussion without turning one council or institution into the whole arrangement.",
       "implementation": {
         "words": [
-          "kowanu"
+          "kowhanu"
         ],
         "files": [
           "vocabulary/content/governance.json"
@@ -4152,9 +4152,9 @@
         "ka",
         "peloma",
         "shalori",
-        "wemari",
+        "whemari",
         "kirema",
-        "pawela"
+        "pawhela"
       ],
       "batches": [
         "commons-collective-governance-module-prose"
@@ -4211,11 +4211,11 @@
       "summary": "Disclosure and notice answer different questions, as do records and secrecy. Privacy concerns the people involved; practical access concerns whether they can inspect and use the material. Publication names actual distribution rather than presumed availability. Exact confidentiality and public-record rules retain their source wording.",
       "expressions": [
         "sirelu",
-        "shanewi",
+        "shanewhi",
         "sirami",
         "kupela",
-        "mirewu",
-        "ruweli",
+        "mirewhu",
+        "ruwheli",
         "pharune",
         "sulema"
       ],
@@ -4291,11 +4291,11 @@
       "concept": "household membership, co-residence, roommates, and domestic roles",
       "status": "compositional",
       "placement": "Household and Commons relations",
-      "summary": "`womuri` identifies the domestic unit, and `menui` states who dwells where. Membership and role enter only when people actually claim them. A roommate or co-resident can therefore be described through shared dwelling without turning proximity into kinship, authority, or assigned work.",
+      "summary": "`whomuri` identifies the domestic unit, and `menui` states who dwells where. Membership and role enter only when people actually claim them. A roommate or co-resident can therefore be described through shared dwelling without turning proximity into kinship, authority, or assigned work.",
       "expressions": [
-        "womuri",
+        "whomuri",
         "menui",
-        "wemari",
+        "whemari",
         "sithora",
         "nua"
       ],
@@ -4316,7 +4316,7 @@
         "phemiru",
         "loa",
         "theama",
-        "mirewu"
+        "mirewhu"
       ],
       "batches": [
         "household-daily-life-module-prose"
@@ -4371,7 +4371,7 @@
         "thilonu",
         "napako",
         "therapi",
-        "welotu",
+        "whelotu",
         "seluto",
         "kuremi",
         "kati"
@@ -4389,11 +4389,11 @@
       "summary": "A chore remains a concrete `riporu` task attached to the work itself. Washing and cooking remain distinct from cleaning, repair, or care. Assignment and acceptance stay separate, as do workload and drudgery. Coercion, exploitation, or retaliation can be named when domestic arrangements use power harmfully instead of hiding that relation inside a softer household word.",
       "expressions": [
         "riporu",
-        "rilowa",
+        "rilowha",
         "kelomi",
         "rilano",
         "ritako",
-        "rimawu",
+        "rimawhu",
         "pilora",
         "kawhera",
         "whepelo"
@@ -4444,13 +4444,13 @@
       "placement": "base body and material vocabulary with Medical injury and care",
       "summary": "The useful account says what changed in the body and what care followed. A cut or burn names the event, flowing blood names bleeding, and a broken bone or swollen joint names the affected structure. Cloth can cover an injury without making one culturally specific dressing the universal form of first aid.",
       "expressions": [
-        "kaworu",
+        "kawhoru",
         "kati",
         "thape",
         "lorika selu",
         "tholau pukate",
         "kiparu murase",
-        "wetha tawemi",
+        "whetha tawhemi",
         "theama"
       ],
       "batches": [
@@ -4465,8 +4465,8 @@
       "summary": "A care report can name faeces or urine, describe its form, and say how often release occurs or whether the person can control it. Exact clinical categories use different duration and frequency criteria, so the source classification remains beside the person's more direct report.",
       "expressions": [
         "mokathi",
-        "tomewu",
-        "larewu",
+        "tomewhu",
+        "larewhu",
         "leiro",
         "ro",
         "po",
@@ -4490,7 +4490,7 @@
         "kati",
         "thape",
         "lorika",
-        "nuwesu",
+        "nuwhesu",
         "sikoru",
         "kipona",
         "hisaro"
@@ -4504,7 +4504,7 @@
       "concept": "fainting, seizure, collapse, and other sudden changes in consciousness or control",
       "status": "deferred",
       "placement": "base or Medical according to emergency and lived-experience scenarios",
-      "summary": "Base `waeli` distinguishes conscious experience, and ordinary clauses can report loss of awareness or bodily control. A direct seizure or fainting word may still earn its place because a witness often needs it quickly, but the terms must not collapse distinct events or imply a diagnosis.",
+      "summary": "Base `whaene` distinguishes conscious experience, and ordinary clauses can report loss of awareness or bodily control. A direct seizure or fainting word may still earn its place because a witness often needs it quickly, but the terms must not collapse distinct events or imply a diagnosis.",
       "revisit_when": "emergency, chronic-care, or first-person scenarios repeatedly need a stable event beyond a direct account of awareness, movement, breathing, and recovery",
       "batches": [
         "medical-bodily-care-module-prose"
@@ -4534,7 +4534,7 @@
         "hisaro",
         "somethi",
         "turema",
-        "winora",
+        "whinora",
         "thimora"
       ],
       "batches": [
@@ -4584,8 +4584,8 @@
         "na",
         "phelona",
         "theama",
-        "kithawu",
-        "shanewi",
+        "kithawhu",
+        "shanewhi",
         "shorupo"
       ],
       "batches": [
@@ -4601,8 +4601,8 @@
       "expressions": [
         "shorupo",
         "thekamu",
-        "sewaro",
-        "perawi",
+        "sewharo",
+        "perawhi",
         "somethi",
         "sonari",
         "teshori",
@@ -4618,16 +4618,16 @@
       "concept": "impairment, disability, access need, assistance, capacity, and participation",
       "status": "compositional",
       "placement": "Medical and Accessibility relations with base self-report and consent",
-      "summary": "`murethi` describes a functional difference or limitation, while `sowelu` follows disability in relation to barriers and participation. Reachability, use, assistance, and support answer further questions. Medical classification therefore cannot decide whether someone is disabled or what participation they want.",
+      "summary": "`murethi` describes a functional difference or limitation, while `sowhelu` follows disability in relation to barriers and participation. Reachability, use, assistance, and support answer further questions. Medical classification therefore cannot decide whether someone is disabled or what participation they want.",
       "expressions": [
         "murethi",
-        "sowelu",
+        "sowhelu",
         "lokane",
         "kelasu",
-        "pawela",
+        "pawhela",
         "naphe",
         "panoru",
-        "lesawi"
+        "lesawhi"
       ],
       "batches": [
         "medical-bodily-care-module-prose",
@@ -4647,8 +4647,8 @@
         "thuleni",
         "therilu",
         "helanu",
-        "nurawi",
-        "winora",
+        "nurawhi",
+        "whinora",
         "panoru"
       ],
       "batches": [
@@ -4669,7 +4669,7 @@
         "mureo",
         "phamori",
         "hisaro",
-        "nurawi"
+        "nurawhi"
       ],
       "batches": [
         "medical-bodily-care-module-prose"
@@ -4693,12 +4693,12 @@
       "placement": "Accessibility access, need, request, choice, and accommodation clauses",
       "summary": "An access need belongs to a person in a particular activity and set of conditions. The speaker states what is required, asks for or chooses a change, and then names the accommodation actually made. Keeping those moments separate prevents a request from being reported as consent or a completed result.",
       "expressions": [
-        "ruweli",
+        "ruwheli",
         "lokane",
         "phelona",
-        "hinawu",
+        "hinawhu",
         "kanu",
-        "lesawi",
+        "lesawhi",
         "rilano"
       ],
       "batches": [
@@ -4718,7 +4718,7 @@
         "miona panoru",
         "naphe",
         "ralemi",
-        "lesawi"
+        "lesawhi"
       ],
       "batches": [
         "accessibility-participation-module-prose"
@@ -4751,7 +4751,7 @@
       "concept": "environmental and sensory access conditions",
       "status": "compositional",
       "placement": "base sensory and environmental qualities with Accessibility barrier, access, and overload relations",
-      "summary": "Noise, illumination, temperature, and odour are first described as conditions. Crowding and sensory load receive the same treatment. `kopharu`, `ruweli`, and `pushali` then show what the setting changes for a particular person or activity, instead of treating one tolerance as the room's natural setting.",
+      "summary": "Noise, illumination, temperature, and odour are first described as conditions. Crowding and sensory load receive the same treatment. `kopharu`, `ruwheli`, and `pushali` then show what the setting changes for a particular person or activity, instead of treating one tolerance as the room's natural setting.",
       "expressions": [
         "kohura",
         "keruma",
@@ -4759,7 +4759,7 @@
         "whinu",
         "sheloi",
         "kopharu",
-        "ruweli",
+        "ruwheli",
         "pushali",
         "phelona"
       ],
@@ -4798,7 +4798,7 @@
         "shorela",
         "shelao",
         "lilea",
-        "phelotu",
+        "phelime",
         "samethu",
         "shoraku"
       ],
@@ -4824,7 +4824,7 @@
       "placement": "base and Accessibility notice, reading, thought, rest, schedule, and participation clauses",
       "summary": "Notice can arrive before an event, and reading or thought can take time. A pause may be rest or a recess; an event may move; a contribution may arrive asynchronously. Pace, schedule, deadline, and predictability give participants more useful things to negotiate than a general promise of enough time.",
       "expressions": [
-        "shanewi",
+        "shanewhi",
         "phoe",
         "sirami",
         "theo",
@@ -4832,12 +4832,12 @@
         "hasi",
         "therilu",
         "hasenu",
-        "wiresu",
+        "whiresu",
         "thunesi",
         "thimelo",
         "thimora",
         "lumethi",
-        "sanowu"
+        "sanowhu"
       ],
       "batches": [
         "accessibility-participation-module-prose",
@@ -4875,12 +4875,12 @@
         "shorupo",
         "shoeka",
         "runaki",
-        "shanewi",
-        "winora",
+        "shanewhi",
+        "whinora",
         "naphe",
         "panoru",
         "theama",
-        "lesawi",
+        "lesawhi",
         "rilano",
         "thiru"
       ],
@@ -4895,17 +4895,17 @@
       "placement": "Accessibility and Systems interface, format, device, compatibility, redundancy, reliability, and test relations",
       "summary": "A digital access account can identify the interface and the chosen format or device, then report compatibility, an alternative route, and the observed test result. Exact software, hardware, standards, and test methods remain source material. Accessibility stays a claim about a stated person, purpose, and set of conditions.",
       "expressions": [
-        "nowiso",
-        "phelotu",
+        "nowhiso",
+        "phelime",
         "keli",
         "kelasu",
         "thosami",
-        "thewuni",
-        "hewasu",
+        "thewhuni",
+        "hewhasu",
         "palethu",
-        "wepanu",
+        "whepanu",
         "koluri",
-        "sanowu",
+        "sanowhu",
         "somaki"
       ],
       "batches": [
@@ -4946,10 +4946,10 @@
         "sitheku",
         "naphe",
         "panoru",
-        "shaweri",
+        "shawheri",
         "shalori",
         "loatho",
-        "kanuwa"
+        "kanuwha"
       ],
       "batches": [
         "accessibility-participation-module-prose"
@@ -4970,7 +4970,7 @@
         "kisome",
         "samethu",
         "ralemi",
-        "pawela"
+        "pawhela"
       ],
       "batches": [
         "accessibility-participation-module-prose"
@@ -4992,13 +4992,13 @@
       "concept": "steps, workflow, work sequence, milestones, completion, and work status",
       "status": "compositional",
       "placement": "Work tasks, dependencies, stages, criteria, and status words",
-      "summary": "A workflow is the order among actual tasks and the dependencies joining them. `nuwoe` marks a stage, while progress, pending or blocked status, and completion answer separate questions. A milestone is the selected stage or criterion that matters to the present plan, not another kind of task.",
+      "summary": "A workflow is the order among actual tasks and the dependencies joining them. `nuwhoe` marks a stage, while progress, pending or blocked status, and completion answer separate questions. A milestone is the selected stage or criterion that matters to the present plan, not another kind of task.",
       "expressions": [
         "riporu",
         "pherami",
-        "nuwoe",
+        "nuwhoe",
         "kirema",
-        "wepuri",
+        "whepuri",
         "hasoru",
         "noraku",
         "sholu",
@@ -5015,7 +5015,7 @@
       "placement": "Work making, design, task, attempt, and result clauses",
       "summary": "Phi keeps the thing close to the act that made or changed it. A prototype is a trial making under a design; a deliverable is the stated result attached to a task or commitment; and a workpiece is the thing presently being shaped or repaired. Exact product identities remain with their sources.",
       "expressions": [
-        "pilewa",
+        "pilewha",
         "kealo",
         "noporu",
         "mesatu",
@@ -5037,7 +5037,7 @@
       "expressions": [
         "miona",
         "whu",
-        "pilewa",
+        "pilewha",
         "theko",
         "shiroka",
         "thunaro",
@@ -5055,14 +5055,14 @@
       "concept": "workplace, worksite, office, factory, warehouse, and laboratory",
       "status": "compositional",
       "placement": "base place vocabulary with Work and Systems activity descriptions",
-      "summary": "`keritha` and `phaewi` directly name two stable workspaces. Elsewhere the activity explains the place: writing and coordination can describe an office, making can describe a factory, storage a warehouse, and testing a laboratory. The source keeps any exact institutional or regulated site category.",
+      "summary": "`keritha` and `phaewhi` directly name two stable workspaces. Elsewhere the activity explains the place: writing and coordination can describe an office, making can describe a factory, storage a warehouse, and testing a laboratory. The source keeps any exact institutional or regulated site category.",
       "expressions": [
         "lokue",
         "keritha",
-        "phaewi",
+        "phaewhi",
         "thekiro",
-        "wephari",
-        "pilewa",
+        "whephari",
+        "pilewha",
         "phelure",
         "somaki",
         "punoki"
@@ -5125,7 +5125,7 @@
         "pukea",
         "pemaru",
         "pukeri",
-        "kaworu",
+        "kawhoru",
         "shiroka",
         "somaki",
         "nilaki",
@@ -5147,12 +5147,12 @@
         "riola",
         "riporu",
         "shorema",
-        "molawi",
+        "molawhi",
         "phelamo",
         "kelomi",
         "rilano",
         "ritako",
-        "rimawu"
+        "rimawhu"
       ],
       "batches": [
         "work-craft-repair-module-prose"
@@ -5213,7 +5213,7 @@
         "sephori",
         "sekaru",
         "muphera",
-        "sitawi",
+        "sitawhi",
         "phelure",
         "tukelu",
         "whemori",
@@ -5238,7 +5238,7 @@
         "nilaki",
         "tukiro",
         "sikanu",
-        "kanuwa",
+        "kanuwha",
         "kelomi",
         "shurano"
       ],
@@ -5251,7 +5251,7 @@
       "concept": "spell aloud: walk a written form character by character",
       "status": "deferred",
       "placement": "ordinary base coinage when conversational repair shows the recurring need",
-      "summary": "Asking for a word is already sayable: `pi wa thia phelui po haolu.` asks the speaker to say it, and the exact written form then lives in the surrounding medium, where spelling, script, and notation belong. A dedicated verb would name the act of naming characters in order, and conversation has not yet needed that act inside Phi often enough to justify a root.",
+      "summary": "Asking for a word is already sayable: `pi re thia phelui po haolu.` asks the speaker to say it, and the exact written form then lives in the surrounding medium, where spelling, script, and notation belong. A dedicated verb would name the act of naming characters in order, and conversation has not yet needed that act inside Phi often enough to justify a root.",
       "revisit_when": "original dialogues, teaching, or repair practice repeatedly need an in-Phi request to walk a form character by character rather than presenting the written form separately",
       "batches": [
         "grammar-references-retrofit"
@@ -5279,10 +5279,10 @@
       "concept": "an act or change that can be undone, and its negation for what cannot",
       "status": "implemented",
       "placement": "base",
-      "summary": "The reversibility of an act had no descriptor. 'talome' (restore) names the act of returning something toward a stated condition, but nothing said in advance that such a return remained available, so a class of acts could not be described or quantified over. The adjective supplies that, and ordinary negation supplies the harder half: 'tulawe ma nai' says the way back is closed. The distinction carries weight in repair, consent, ecological decisions, and any choice made under an unverified claim.",
+      "summary": "The reversibility of an act had no descriptor. 'talome' (restore) names the act of returning something toward a stated condition, but nothing said in advance that such a return remained available, so a class of acts could not be described or quantified over. The adjective supplies that, and ordinary negation supplies the harder half: 'tulawhe ma nai' says the way back is closed. The distinction carries weight in repair, consent, ecological decisions, and any choice made under an unverified claim.",
       "implementation": {
         "words": [
-          "tulawe"
+          "tulawhe"
         ],
         "files": [
           "vocabulary/content/reversible.json"
@@ -5334,15 +5334,15 @@
       "concept": "wearing a garment, as against carrying or holding one",
       "status": "implemented",
       "placement": "base",
-      "summary": "'wethalu' (garment) named the thing and nothing put it on a body, so a coat over the arm and a coat on the shoulders were one description. The narrative diagnostic had to state a wet garment and a cold apprentice as two separate facts where the thought was one. Inchoative 'pa wenuha' and cessative 'te wenuha' supply dressing and undressing without further roots.",
+      "summary": "'whethalu' (garment) named the thing and nothing put it on a body, so a coat over the arm and a coat on the shoulders were one description. The narrative diagnostic had to state a wet garment and a cold apprentice as two separate facts where the thought was one. Inchoative 'pa whenuha' and cessative 'te whenuha' supply dressing and undressing without further roots.",
       "expressions": [
-        "wethalu",
+        "whethalu",
         "kolame",
         "phelu"
       ],
       "implementation": {
         "words": [
-          "wenuha"
+          "whenuha"
         ],
         "files": [
           "vocabulary/content/wear.json"
@@ -5412,7 +5412,7 @@
       ],
       "implementation": {
         "words": [
-          "soweri"
+          "sowheri"
         ],
         "files": [
           "vocabulary/content/reach.json"
@@ -5494,7 +5494,7 @@
       "summary": "'noe' (BEHIND) with a motion verb says the apprentice went behind the parent, which is what following looks like from outside. What it leaves unstated is that one path depends on the other. The diagnostic judged the loss small; a root waits for a passage where the dependence carries weight. Amended on 2026-11-25 by `CV-ORD-51`: the verb `soleki` (follow) now states the dependence, and `noe` with a motion verb keeps plain position behind.",
       "expressions": [
         "noe",
-        "wepu",
+        "whepu",
         "thalo",
         "kulo"
       ],
@@ -5533,9 +5533,9 @@
       "concept": "ethical integrity or uprightness shown when conduct remains faithful to stated commitments under pressure",
       "status": "implemented",
       "placement": "Philosophical Reasoning and Commons and Collective Governance",
-      "summary": "The Metta translation used 'wero' (honest) for upright, which preserved freedom from deliberate deception and lost the wider relation between ethical commitment and conduct. 'noemi' (authentic) reaches fidelity to one's own commitments but cannot say whether those commitments are ethically sound. The distinction belongs wherever a person or institution is asked to keep a stated principle when doing so has a cost.",
+      "summary": "The Metta translation used 'whero' (honest) for upright, which preserved freedom from deliberate deception and lost the wider relation between ethical commitment and conduct. 'noemi' (authentic) reaches fidelity to one's own commitments but cannot say whether those commitments are ethically sound. The distinction belongs wherever a person or institution is asked to keep a stated principle when doing so has a cost.",
       "expressions": [
-        "wero",
+        "whero",
         "noemi",
         "letharo",
         "seruni"
@@ -5557,9 +5557,9 @@
       "concept": "virtue as ethical excellence attributed to character or a continuing pattern of conduct",
       "status": "implemented",
       "placement": "Philosophical Reasoning",
-      "summary": "The earlier Metta line rendered virtuous as 'welao phoa' (act well), which changed an attributed ethical disposition into one act. Habitual aspect could repeat the action but still left philosophical discussion without a name for the quality being judged. The new adjective keeps the standard contextual and supplies virtue through the quality-noun rule.",
+      "summary": "The earlier Metta line rendered virtuous as 'whelao phoa' (act well), which changed an attributed ethical disposition into one act. Habitual aspect could repeat the action but still left philosophical discussion without a name for the quality being judged. The new adjective keeps the standard contextual and supplies virtue through the quality-noun rule.",
       "expressions": [
-        "welao",
+        "whelao",
         "serathi",
         "ro",
         "phoa"
@@ -5581,7 +5581,7 @@
       "concept": "pleasure or pleasant experience apart from joy, liking, amusement, and contentment",
       "status": "implemented",
       "placement": "base",
-      "summary": "The Metta line had to turn sensual pleasures into 'weloni siora' (bodily joys). Joy names gladness in a person, not the agreeable quality of an experience, while liking reports preference and contentment reports satisfaction with what is present. Pleasure recurs in food, touch, music, rest, and ordinary self-report, so it belongs in base vocabulary rather than one optional path.",
+      "summary": "The Metta line had to turn sensual pleasures into 'wheloni siora' (bodily joys). Joy names gladness in a person, not the agreeable quality of an experience, while liking reports preference and contentment reports satisfaction with what is present. Pleasure recurs in food, touch, music, rest, and ordinary self-report, so it belongs in base vocabulary rather than one optional path.",
       "expressions": [
         "siora",
         "kaeli",
@@ -5606,15 +5606,15 @@
       "concept": "craving as persistent pressure for satisfaction, distinct from ordinary want and neutral intense longing",
       "status": "implemented",
       "placement": "Philosophical Reasoning and Medical and Bodily Care",
-      "summary": "Base 'rinu' (want) deliberately leaves strength and duration open, while 'wilao' (long for) remains neutral even when the pull is intense or sustained. The Metta translation used both for greediness and therefore changed a difficult-to-set-aside pressure into an ordinary desire. Craving matters in reflective practice and in first-person bodily care, where naming it must not label the person or diagnose a condition.",
+      "summary": "Base 'rinu' (want) deliberately leaves strength and duration open, while 'whilao' (long for) remains neutral even when the pull is intense or sustained. The Metta translation used both for greediness and therefore changed a difficult-to-set-aside pressure into an ordinary desire. Craving matters in reflective practice and in first-person bodily care, where naming it must not label the person or diagnose a condition.",
       "expressions": [
         "rinu",
-        "wilao",
+        "whilao",
         "phelona"
       ],
       "implementation": {
         "words": [
-          "wurashi"
+          "whurashi"
         ],
         "files": [
           "vocabulary/content/crave.json"
@@ -5719,7 +5719,7 @@
       "placement": "base motion and spatial relations",
       "summary": "A motion verb with an ablative source and allative destination states the whole path without turning English 'down' into a context-free direction. In Babel, coming from the sky to the earth supplies the descent; another setting can name its own higher source and lower destination.",
       "expressions": [
-        "lue waero kau muila shua",
+        "lue whaero kau muila shua",
         "lue",
         "kau",
         "shua"
@@ -5736,7 +5736,7 @@
       "summary": "Calling the language unfamiliar described only its relation to a listener's prior experience. Babel instead needs a caused change from one shared language to different languages, followed by the intended inability to understand speech from one another. Existing causative and purpose grammar keeps both the change and its consequence audible.",
       "expressions": [
         "ta haluma lo phirae haluma ka kelu",
-        "lue wiso haolu po ma shelomu"
+        "lue riso haolu po ma shelomu"
       ],
       "batches": [
         "babel-fidelity-repair"
@@ -5764,9 +5764,9 @@
       "concept": "taming as caused habituation to people, distinct from forming a mutual bond",
       "status": "compositional",
       "placement": "base animal, change, causation, and relationship vocabulary",
-      "summary": "An animal can be caused to become 'woenu' (tame), accustomed to human presence or handling. That construction keeps one participant as the cause of the animal's change, and the Little Prince translation uses it for Woods's exact taming relation. Reciprocal 'nolami' (bond) remains a separate mutual connection rather than a substitute for taming.",
+      "summary": "An animal can be caused to become 'whoenu' (tame), accustomed to human presence or handling. That construction keeps one participant as the cause of the animal's change, and the Little Prince translation uses it for Woods's exact taming relation. Reciprocal 'nolami' (bond) remains a separate mutual connection rather than a substitute for taming.",
       "expressions": [
-        "nolika woenu ka kelu",
+        "nolika whoenu ka kelu",
         "nolami"
       ],
       "batches": [
@@ -5796,10 +5796,10 @@
       "concept": "a wearer identified through the object presently worn, without turning that relation into a permanent role",
       "status": "compositional",
       "placement": "base person, clothing, artifact, and relative-clause vocabulary",
-      "summary": "A headed relative of the form 'whu X wenuha miona' names a person who wears X. The relation lasts only as long as the clause claims and needs no wearer or bearer root. In the Ring Verse refusal, a universal quantifier over people wearing different finger-rings identifies the affected group, while 'lo shia' retains it in later lines.",
+      "summary": "A headed relative of the form 'whu X whenuha miona' names a person who wears X. The relation lasts only as long as the clause claims and needs no wearer or bearer root. In the Ring Verse refusal, a universal quantifier over people wearing different finger-rings identifies the affected group, while 'lo shia' retains it in later lines.",
       "expressions": [
-        "whu thumai sorule wenuha miona",
-        "theula whu phirae thumai sorule wenuha miona",
+        "whu thumai sorule whenuha miona",
+        "theula whu phirae thumai sorule whenuha miona",
         "lo shia"
       ],
       "batches": [
@@ -5831,7 +5831,7 @@
       "placement": "base direction, turning, manner, and flight vocabulary",
       "summary": "Schleicher's German offers three descriptions of one motion rather than three successive departures. A turn towards the field followed by quick flight into it preserves the close reading; the alternate rendering keeps the quick flight alone. The separate verbs expose which part each rendering retains.",
       "expressions": [
-        "wea kosha rato",
+        "tiu kosha rato",
         "kau kosha reshi phesari"
       ],
       "batches": [
@@ -5845,11 +5845,11 @@
       "placement": "base quality, harm, fault, and comparison vocabulary",
       "summary": "Phi keeps the property under judgement visible instead of giving every failure one adjective. Harm, danger, error, poor fit, and low wellbeing use their own terms. In Schleicher's fable, reversing the comparison says that the horses fare better than the sheep without adding a generic root for worse.",
       "expressions": [
-        "welao ma",
+        "whelao ma",
         "peloma",
         "phelira",
         "pukea",
-        "towe",
+        "towhe",
         "mo"
       ],
       "batches": [
@@ -5883,7 +5883,7 @@
       "summary": "Reward differs from a gift, which requires no matching act, and from exchange, which names a reciprocal arrangement. The new noun keeps the benefit distinct while its fairness and claimed deservingness remain open.",
       "implementation": {
         "words": [
-          "thaweno"
+          "thawheno"
         ],
         "files": [
           "vocabulary/content/reward.json"
@@ -5980,12 +5980,12 @@
       "concept": "threshing, sifting, husks, kneading, and related small-scale grain preparation",
       "status": "implemented",
       "placement": "Ecological Systems and Material Life, Household and Daily Life, and Work, Craft, and Repair",
-      "summary": "The four direct words preserve the sequence from harvested grain to worked dough: 'thapori' releases grain from the cut plant, 'shireku' separates loose material through a mesh, 'napewa' names the covering removed, and 'pumeli' works one soft mass by repeated pressure and folding.",
+      "summary": "The four direct words preserve the sequence from harvested grain to worked dough: 'thapori' releases grain from the cut plant, 'shireku' separates loose material through a mesh, 'napewha' names the covering removed, and 'pumeli' works one soft mass by repeated pressure and folding.",
       "implementation": {
         "words": [
           "thapori",
           "shireku",
-          "napewa",
+          "napewha",
           "pumeli"
         ],
         "files": [
@@ -6008,7 +6008,7 @@
       "summary": "A prayer can bless, ask, thank, grieve, attend, or address a sacred referent; praise can appreciate, honour, celebrate, or sing. Phi states the act and its addressee instead of giving unlike practices one universal religious label, while a source keeps the inherited category and formula exact.",
       "expressions": [
         "thoreni",
-        "woraka",
+        "whoraka",
         "whaline",
         "keluro",
         "pharuki",
@@ -6058,11 +6058,11 @@
       "concept": "dedicated verbs for urination and defecation",
       "status": "compositional",
       "placement": "base need, release, and motion clauses with Household and Medical nouns",
-      "summary": "Ordinary speech can state a need for `muneki` or motion towards it without naming bodily waste. When care needs the event itself, a person or body releases `tomewu` or `mokathi` with `leiro`. Direct act roots would add a bodily catalogue without preserving a further distinction.",
+      "summary": "Ordinary speech can state a need for `muneki` or motion towards it without naming bodily waste. When care needs the event itself, a person or body releases `tomewhu` or `mokathi` with `leiro`. Direct act roots would add a bodily catalogue without preserving a further distinction.",
       "expressions": [
         "muneki phelona",
-        "wea muneki wepu",
-        "tomewu leiro",
+        "tiu muneki whepu",
+        "tomewhu leiro",
         "mokathi leiro"
       ],
       "batches": [
@@ -6092,7 +6092,7 @@
       "concept": "again, once more, and another in the sense of one more",
       "status": "implemented",
       "placement": "base temporal and quantity vocabulary",
-      "summary": "The texts used `we`, `turema`, ordinals, and `phirae shemu` for again, and source-blind readers recovered again from none of them reliably. Adjective `ture` marks an occurrence as one more: before the verb it is again, and before a noun it is one more of the same kind. `we` returns to also, and `phirae` keeps different.",
+      "summary": "The texts used `me`, `turema`, ordinals, and `phirae shemu` for again, and source-blind readers recovered again from none of them reliably. Adjective `ture` marks an occurrence as one more: before the verb it is again, and before a noun it is one more of the same kind. `me` returns to also, and `phirae` keeps different.",
       "implementation": {
         "words": [
           "ture"
@@ -6126,10 +6126,10 @@
       "concept": "scalar even and not even",
       "status": "implemented",
       "placement": "registered pairing of two Slot 2 particles",
-      "summary": "`we ko` joins addition and focus in their ruled Slot 2 order. Readers took the pair as even where bare `we` read as too. A new particle would reopen the closed inventory for what two existing particles say together.",
+      "summary": "`me ko` joins addition and focus in their ruled Slot 2 order. Readers took the pair as even where bare `me` read as too. A new particle would reopen the closed inventory for what two existing particles say together.",
       "implementation": {
         "compounds": [
-          "we ko"
+          "me ko"
         ]
       },
       "batches": [
@@ -6160,8 +6160,8 @@
       "summary": "Instead is the refused thing negated and then the chosen one, joined by `thona` or `whekai`. Except is `li` on the exception with the predicate turned. The place calque `mua X lokue` read as a location and is not used; `whuo` read as company as often as exception.",
       "expressions": [
         "mia hasumi ma milau thona phialu milau",
-        "li phao kau kowela to ma shua",
-        "li phao kau kowela to shua"
+        "li phao kau kowhela to ma shua",
+        "li phao kau kowhela to shua"
       ],
       "batches": [
         "small-words-and-clause-relations"
@@ -6176,8 +6176,8 @@
       "expressions": [
         "pheo melu to kamo lo mia to nuola",
         "whau melu to kamo lo mia to si nuola",
-        "lu pheralu lepa. lo mia mua womu ro manolu",
-        "tei pheralu to te lepa lo mia mua womu to manolu",
+        "lu pheralu lepa. lo mia mua whomu ro manolu",
+        "tei pheralu to te lepa lo mia mua whomu to manolu",
         "mia lue ra philo tei nosa shia ma nila",
         "shai pheralu po lepa lo mia so thalo",
         "lu pheralu lepa sola ma lepa. lo mia so thalo"
@@ -6191,7 +6191,7 @@
       "concept": "other and else, and another as a different one",
       "status": "implemented",
       "placement": "base quantity vocabulary",
-      "summary": "The texts used `phirae` (different) for other, another, and else, and source-blind readers kept taking `lo phirae tupiwa` as rabbits that differ in kind. Adjective `tasa` picks out what is left of a set already in view. `phirae` keeps different, `ture` keeps one more of a kind, and the pronoun `hia` is the other one where no noun is said.",
+      "summary": "The texts used `phirae` (different) for other, another, and else, and source-blind readers kept taking `lo phirae tupiwha` as rabbits that differ in kind. Adjective `tasa` picks out what is left of a set already in view. `phirae` keeps different, `ture` keeps one more of a kind, and the pronoun `hia` is the other one where no noun is said.",
       "implementation": {
         "words": [
           "tasa"
@@ -6210,7 +6210,7 @@
       "concept": "happen, occur, and take place",
       "status": "implemented",
       "placement": "base temporal vocabulary",
-      "summary": "The texts wrote `nai`, `kelu`, and `phoa` for one meaning. Intransitive `sute` says that an event took place, with the event as subject and `wei` for the one it befalls. `phoa` keeps an agent acting, `nai` what exists or holds, and `kelu` a change into a stated condition.",
+      "summary": "The texts wrote `nai`, `kelu`, and `phoa` for one meaning. Intransitive `sute` says that an event took place, with the event as subject and `seu` for the one it befalls. `phoa` keeps an agent acting, `nai` what exists or holds, and `kelu` a change into a stated condition.",
       "implementation": {
         "words": [
           "sute"
@@ -6228,7 +6228,7 @@
       "concept": "use as a verb",
       "status": "implemented",
       "placement": "base activity vocabulary",
-      "summary": "Base Phi had the instrument preposition `roe` and module `ruweli` and no verb for putting a thing to work. Transitive `pumi` employs a thing as the means of doing something. `roe` still names the means inside a sentence about another action.",
+      "summary": "Base Phi had the instrument preposition `roe` and module `ruwheli` and no verb for putting a thing to work. Transitive `pumi` employs a thing as the means of doing something. `roe` still names the means inside a sentence about another action.",
       "implementation": {
         "words": [
           "pumi"
@@ -6264,7 +6264,7 @@
       "concept": "warn",
       "status": "implemented",
       "placement": "base communication vocabulary",
-      "summary": "The development protocol names warning among the words Phi keeps, and base Phi had only the interjection `teo` and module `shanewi`. Transitive `teoki`, built audibly on `teo`, tells a person of a danger early enough to act and leaves the acting to them.",
+      "summary": "The development protocol names warning among the words Phi keeps, and base Phi had only the interjection `teo` and module `shanewhi`. Transitive `teoki`, built audibly on `teo`, tells a person of a danger early enough to act and leaves the acting to them.",
       "implementation": {
         "words": [
           "teoki"
@@ -6313,13 +6313,13 @@
       "id": "CV-ORD-07",
       "concept": "allow, permit, and forbid",
       "status": "compositional",
-      "placement": "base `lesawi`, `po`, and `na ma`",
-      "summary": "Permission over what affects oneself is `lesawi` (consent), and refusing it is `ma lesawi`. A bare may is `po`, and a rule against something is `na ma`. Granted institutional power is module `kanuwa`. Phi frames permission as consent and does not coin a verb for one person licensing another's conduct.",
+      "placement": "base `lesawhi`, `po`, and `na ma`",
+      "summary": "Permission over what affects oneself is `lesawhi` (consent), and refusing it is `ma lesawhi`. A bare may is `po`, and a rule against something is `na ma`. Granted institutional power is module `kanuwha`. Phi frames permission as consent and does not coin a verb for one person licensing another's conduct.",
       "expressions": [
-        "mia ha palo lesawi",
-        "mia ha palo ma lesawi",
-        "thia po wepu",
-        "thia na ma wepu"
+        "mia ha palo lesawhi",
+        "mia ha palo ma lesawhi",
+        "thia po whepu",
+        "thia na ma whepu"
       ],
       "batches": [
         "ordinary-words-first-set"
@@ -6358,11 +6358,11 @@
       "id": "CV-ORD-10",
       "concept": "lend and borrow",
       "status": "compositional",
-      "placement": "base `phowe` and `pumi` with `tei`",
-      "summary": "Canon refuses debt. Lending without it is sharing with an end in view, `phowe` with a `tei` phrase, and borrowing is asking to use a thing until a stated time. `turema` is the thing coming back.",
+      "placement": "base `phowhe` and `pumi` with `tei`",
+      "summary": "Canon refuses debt. Lending without it is sharing with an end in view, `phowhe` with a `tei` phrase, and borrowing is asking to use a thing until a stated time. `turema` is the thing coming back.",
       "expressions": [
-        "mia tei wireo philo wei thia kiru phowe",
-        "wa mia tei wireo philo thia kiru po pumi"
+        "mia tei whireo philo seu thia kiru phowhe",
+        "re mia tei whireo philo thia kiru po pumi"
       ],
       "batches": [
         "ordinary-words-first-set"
@@ -6376,7 +6376,7 @@
       "summary": "A witness is one who observed, `whu somela miona`, and testifying is telling that account, `shane`; what is offered enters assessment as `thesori`. The evidential `hi` marks what the speaker perceived. No separate verb is coined while these read plainly.",
       "expressions": [
         "whu ha to somela miona",
-        "shia wei sila ha to shane"
+        "shia seu sila ha to shane"
       ],
       "batches": [
         "ordinary-words-first-set"
@@ -6413,7 +6413,7 @@
       "concept": "kind, sort, and type",
       "status": "implemented",
       "placement": "base cognition vocabulary",
-      "summary": "Several text lines press `kire` (shape) into service for kind, and others use `phea`, `soli`, or nothing. Noun `rese` is a set of things alike in a way the speaker is sorting by. It stands before the noun it sorts (`ha rese lureko`) and after it when sorts are counted (`wi lureko rese`). Module `likori` keeps the biological species, and a hedging 'a kind of' stays `phea`.",
+      "summary": "Several text lines press `kire` (shape) into service for kind, and others use `phea`, `soli`, or nothing. Noun `rese` is a set of things alike in a way the speaker is sorting by. It stands before the noun it sorts (`ha rese lureko`) and after it when sorts are counted (`ri lureko rese`). Module `likori` keeps the biological species, and a hedging 'a kind of' stays `phea`.",
       "implementation": {
         "words": [
           "rese"
@@ -6523,7 +6523,7 @@
       "placement": "causative `ka halemu`",
       "summary": "Reminding is causing to remember, which the entry for `halemu` already teaches and two text lines already use. The one reminded stands bare before `ku`. The gap was a missing search term.",
       "expressions": [
-        "ha kire mia ku womu ka halemu",
+        "ha kire mia ku whomu ka halemu",
         "no mia ka halemu"
       ],
       "batches": [
@@ -6550,11 +6550,11 @@
       "concept": "similar, alike, and resemble",
       "status": "compositional",
       "placement": "preposition `phea` and base `senao`",
-      "summary": "Likeness is `phea` with `nai`, and several things are alike with `wiso` as its object. Sameness in one named respect is `senao` before that respect. The texts already render similar with `phea`.",
+      "summary": "Likeness is `phea` with `nai`, and several things are alike with `riso` as its object. Sameness in one named respect is `senao` before that respect. The texts already render similar with `phea`.",
       "expressions": [
-        "ha womu phea ra womu nai",
-        "ha wi womu phea wiso nai",
-        "ha wi womu senao kire phelu"
+        "ha whomu phea ra whomu nai",
+        "ha ri whomu phea riso nai",
+        "ha ri whomu senao kire phelu"
       ],
       "batches": [
         "ordinary-words-second-set"
@@ -6564,11 +6564,11 @@
       "id": "CV-ORD-23",
       "concept": "false and untrue",
       "status": "compositional",
-      "placement": "base `phelira` and negated `shewo`",
-      "summary": "A false statement is a mistaken one, `phelira`, which stands before a noun and so ends the relative-clause chain the Heart Sutra line needed. What is not genuine is `shewo ma nai`. A knowing falsehood is the event noun of `peshu`.",
+      "placement": "base `phelira` and negated `shewho`",
+      "summary": "A false statement is a mistaken one, `phelira`, which stands before a noun and so ends the relative-clause chain the Heart Sutra line needed. What is not genuine is `shewho ma nai`. A knowing falsehood is the event noun of `peshu`.",
       "expressions": [
         "ha phelira haolu nai",
-        "ha shewo ma nai",
+        "ha shewho ma nai",
         "ha peshu nai"
       ],
       "batches": [
@@ -6585,7 +6585,7 @@
         "pheralu phoe theali thimu to shua",
         "melu pheo theali thimu to kamo",
         "kelua thorui",
-        "howai lumae"
+        "howhai lumae"
       ],
       "batches": [
         "ordinary-words-second-set"
@@ -6600,7 +6600,7 @@
       "expressions": [
         "shia so ho shua",
         "mia tha shia so shua tho to remo",
-        "mia wei thia to hasi"
+        "mia seu thia to hasi"
       ],
       "batches": [
         "ordinary-words-second-set"
@@ -6610,11 +6610,11 @@
       "id": "CV-ORD-26",
       "concept": "guess",
       "status": "compositional",
-      "placement": "base `hiru`",
-      "summary": "A guess is a judgement reached without the steps laid out, which is `hiru` (intuit, have a hunch). 'I guess so' is an evidential, `ho` or `ke`, on the verb. Module `kethira` keeps inference from stated premises.",
+      "placement": "base `hirune`",
+      "summary": "A guess is a judgement reached without the steps laid out, which is `hirune` (intuit, have a hunch). 'I guess so' is an evidential, `ho` or `ke`, on the verb. Module `kethira` keeps inference from stated premises.",
       "expressions": [
-        "no hiru",
-        "mia tha shia so shua tho hiru"
+        "no hirune",
+        "mia tha shia so shua tho hirune"
       ],
       "batches": [
         "ordinary-words-second-set"
@@ -6654,7 +6654,7 @@
       "concept": "baby, infant, and newborn",
       "status": "implemented",
       "placement": "base family vocabulary",
-      "summary": "The lexicon had `lopia` (child), `phomila` (offspring), and `limu` (young), and no entry mentioned an infant. Noun `mipi` is a child in the first stretch of life, still carried and fed and not yet walking or talking. It is kept for people; a young animal takes `limu`. `newu mipi` is a newborn.",
+      "summary": "The lexicon had `lopia` (child), `phomila` (offspring), and `limu` (young), and no entry mentioned an infant. Noun `mipi` is a child in the first stretch of life, still carried and fed and not yet walking or talking. It is kept for people; a young animal takes `limu`. `newhu mipi` is a newborn.",
       "implementation": {
         "words": [
           "mipi"
@@ -6671,12 +6671,12 @@
       "id": "CV-ORD-30",
       "concept": "owner and own",
       "status": "compositional",
-      "placement": "base `phelu` and `woru`; module `phenori`",
-      "summary": "Canon's gift economy speaks of holding and keeping, and context supplies a possessor. An owner is whoever has the thing in their keeping, said with a relative clause over `phelu`, and a keeper who claims no ownership is `woru`. The socially defined property relation is module `phenori`, which the Gibran translations already use for possessions.",
+      "placement": "base `phelu` and `whoru`; module `phenori`",
+      "summary": "Canon's gift economy speaks of holding and keeping, and context supplies a possessor. An owner is whoever has the thing in their keeping, said with a relative clause over `phelu`, and a keeper who claims no ownership is `whoru`. The socially defined property relation is module `phenori`, which the Gibran translations already use for possessions.",
       "expressions": [
         "whu ku ha lohau phelu miona",
         "sua ha kiru phelu",
-        "thepalu woru"
+        "thepalu whoru"
       ],
       "batches": [
         "ordinary-words-third-set"
@@ -6714,11 +6714,11 @@
       "id": "CV-ORD-33",
       "concept": "city and town",
       "status": "compositional",
-      "placement": "base `silawo` with `whalo`",
-      "summary": "Already decided under `CV-SETTLE-01`: `whalo silawo` gives scale where English says town or city, and the texts use it for Babel and for the holy city. The gap was a missing search term on `silawo`.",
+      "placement": "base `silawho` with `whalo`",
+      "summary": "Already decided under `CV-SETTLE-01`: `whalo silawho` gives scale where English says town or city, and the texts use it for Babel and for the holy city. The gap was a missing search term on `silawho`.",
       "expressions": [
-        "whalo silawo",
-        "lo shia mua whalo silawo menui"
+        "whalo silawho",
+        "lo shia mua whalo silawho menui"
       ],
       "batches": [
         "ordinary-words-third-set"
@@ -6743,11 +6743,11 @@
       "concept": "world",
       "status": "compositional",
       "placement": "base `muila` with `theula`",
-      "summary": "The entry for `muila` already widens earth to the Earth as a whole, and most of the sixteen source lines with world are rendered with it. The whole world is `theula muila`, the planet as a named body is `ne muila`, and `nowari` stays any planet. The gap was a missing search term.",
+      "summary": "The entry for `muila` already widens earth to the Earth as a whole, and most of the sixteen source lines with world are rendered with it. The whole world is `theula muila`, the planet as a named body is `ne muila`, and `nowhari` stays any planet. The gap was a missing search term.",
       "expressions": [
         "theula muila",
         "shia theula muila nila rinu",
-        "mo welao muila"
+        "mo whelao muila"
       ],
       "batches": [
         "ordinary-words-third-set"
@@ -6773,7 +6773,7 @@
       "concept": "hole, gap, hollow, and pit",
       "status": "implemented",
       "placement": "base physical vocabulary",
-      "summary": "The lexicon had the verbs `tisharu` (puncture) and `muholi` (dig), `nowhu` (cave), and `wira` (window), and no noun for the opening or hollow itself. Noun `hopu` is a place where the stuff of a thing is missing, whether it goes through or only in. The thing that has the hole stands before it.",
+      "summary": "The lexicon had the verbs `tisharu` (puncture) and `muholi` (dig), `nowhu` (cave), and `whinone` (window), and no noun for the opening or hollow itself. Noun `hopu` is a place where the stuff of a thing is missing, whether it goes through or only in. The thing that has the hole stands before it.",
       "implementation": {
         "words": [
           "hopu"
@@ -6863,7 +6863,7 @@
       "concept": "list",
       "status": "implemented",
       "placement": "base communication vocabulary",
-      "summary": "The batch first recorded list as `sirami` (record) in noun position. Nothing in `nomei sirami` says that several items are set down one after another, and readers gave a record of the name as its other reading. By the maintainer's ruling of 2026-11-25 noun `sikuno` is items set out one by one, written or said aloud. `sirami` keeps the account of something that happened and module `sitawi` the record of what a store holds; the three share a first syllable.",
+      "summary": "The batch first recorded list as `sirami` (record) in noun position. Nothing in `nomei sirami` says that several items are set down one after another, and readers gave a record of the name as its other reading. By the maintainer's ruling of 2026-11-25 noun `sikuno` is items set out one by one, written or said aloud. `sirami` keeps the account of something that happened and module `sitawhi` the record of what a store holds; the three share a first syllable.",
       "batches": [
         "ordinary-words-fourth-set"
       ],
@@ -6881,7 +6881,7 @@
       "concept": "corner",
       "status": "implemented",
       "placement": "base spatial vocabulary",
-      "summary": "`CV-SPACE-02` composed corner as two joined edges or two joined walls, and source-blind readers took `wi moru lorea` as the corner of a room at only 70 percent. By the maintainer's instruction of 2026-11-25 noun `kitenu` is the place where two walls or two edges of a thing meet and turn, seen from inside or outside. A bend in a path stays `ruela rato` and crossing paths stay `wi ruela lorea`.",
+      "summary": "`CV-SPACE-02` composed corner as two joined edges or two joined walls, and source-blind readers took `ri moru lorea` as the corner of a room at only 70 percent. By the maintainer's instruction of 2026-11-25 noun `kitenu` is the place where two walls or two edges of a thing meet and turn, seen from inside or outside. A bend in a path stays `ruela rato` and crossing paths stay `ri ruela lorea`.",
       "batches": [
         "ordinary-words-fourth-set"
       ],
@@ -6930,7 +6930,7 @@
       "concept": "bend and curve",
       "status": "implemented",
       "placement": "base physical vocabulary",
-      "summary": "The entry for `luwi` gave `luwi kelu` (become flexible) for bend, and a source-blind reader took `shiro loremi luwi to kelu` as bent at only 60 percent against became flexible. Verb `tumana` works both ways: a thing goes from straight to curved, or someone makes it do so, whether or not it springs back. `luwi` keeps the quality, a path's turn stays `ruela rato`, and bending down is `mulu tumana`.",
+      "summary": "The entry for `luwhi` gave `luwhi kelu` (become flexible) for bend, and a source-blind reader took `shiro loremi luwhi to kelu` as bent at only 60 percent against became flexible. Verb `tumana` works both ways: a thing goes from straight to curved, or someone makes it do so, whether or not it springs back. `luwhi` keeps the quality, a path's turn stays `ruela rato`, and bending down is `mulu tumana`.",
       "implementation": {
         "words": [
           "tumana"
@@ -6984,7 +6984,7 @@
       "concept": "wrap",
       "status": "implemented",
       "placement": "base activity vocabulary",
-      "summary": "The first sorting composed wrap as `tawemi` (cover) with `roe`. Both source-blind readers took `mia roe wetha ku napa to tawemi` as covered the bread with a cloth, and neither offered wrapped. Transitive `supili` puts a soft covering all the way round a thing. `tawemi` keeps laying over the top, and `lomare` keeps a garment drawn round a body, as the texts have it.",
+      "summary": "The first sorting composed wrap as `tawhemi` (cover) with `roe`. Both source-blind readers took `mia roe whetha ku napa to tawhemi` as covered the bread with a cloth, and neither offered wrapped. Transitive `supili` puts a soft covering all the way round a thing. `tawhemi` keeps laying over the top, and `lomare` keeps a garment drawn round a body, as the texts have it.",
       "implementation": {
         "words": [
           "supili"
@@ -7002,7 +7002,7 @@
       "concept": "tight and loose",
       "status": "implemented",
       "placement": "base physical vocabulary",
-      "summary": "The texts wrote `mo noshi phelu` (hold nearer) and `kema` (strong) for tight and `ralu` (free) for loose. Adjective `teneki` is held, stretched, or fitted so closely that nothing gives. Adjective `mohula` is still held but with room to shift, which separates it from `ralu`, held by nothing. The pair were chosen to sound unlike each other. The entries for `luwi` and `ralu` now point to `mohula` for fit and slackness.",
+      "summary": "The texts wrote `mo noshi phelu` (hold nearer) and `kema` (strong) for tight and `ralu` (free) for loose. Adjective `teneki` is held, stretched, or fitted so closely that nothing gives. Adjective `mohula` is still held but with room to shift, which separates it from `ralu`, held by nothing. The pair were chosen to sound unlike each other. The entries for `luwhi` and `ralu` now point to `mohula` for fit and slackness.",
       "implementation": {
         "words": [
           "teneki",
@@ -7040,7 +7040,7 @@
       "concept": "blind and deaf",
       "status": "implemented",
       "placement": "base bodily vocabulary",
-      "summary": "`CV-MED-13` describes function with `murethi` and identity with `sowelu`, and `CV-ACCESS-17` leaves exact identity terms to their source. Source-blind readers took `po ma nila` and `po ma hea` as cannot see and cannot hear, with may not and cannot just now as other readings. By the maintainer's ruling of 2026-11-25 base adjectives `narine` (blind) and `mihonu` (deaf) are plain words a person can use of themself, on the model of `sowelu`. Degree and naming stay with the person, community and legal identity terms stay source-bound, and neither word is used as a figure for not noticing or not listening.",
+      "summary": "`CV-MED-13` describes function with `murethi` and identity with `sowhelu`, and `CV-ACCESS-17` leaves exact identity terms to their source. Source-blind readers took `po ma nila` and `po ma hea` as cannot see and cannot hear, with may not and cannot just now as other readings. By the maintainer's ruling of 2026-11-25 base adjectives `narine` (blind) and `mihonu` (deaf) are plain words a person can use of themself, on the model of `sowhelu`. Degree and naming stay with the person, community and legal identity terms stay source-bound, and neither word is used as a figure for not noticing or not listening.",
       "implementation": {
         "words": [
           "narine",
@@ -7085,10 +7085,10 @@
       "id": "CV-ORD-55",
       "concept": "bury",
       "status": "compositional",
-      "placement": "base `tawemi` with `roe muila`",
-      "summary": "Burying is covering with earth, which the entry for `tawemi` already illustrates with a seed. Readers took `lohau roe muila ku tholau to tawemi` as covered the bone with earth, or buried it, at 95 percent. A burial rite stays under the declined `CV-RITE-01`.",
+      "placement": "base `tawhemi` with `roe muila`",
+      "summary": "Burying is covering with earth, which the entry for `tawhemi` already illustrates with a seed. Readers took `lohau roe muila ku tholau to tawhemi` as covered the bone with earth, or buried it, at 95 percent. A burial rite stays under the declined `CV-RITE-01`.",
       "expressions": [
-        "lohau roe muila ku tholau to tawemi"
+        "lohau roe muila ku tholau to tawhemi"
       ],
       "batches": [
         "ordinary-words-fifth-set"
@@ -7126,7 +7126,7 @@
       "concept": "signing: using a signed language",
       "status": "implemented",
       "placement": "base communication vocabulary",
-      "summary": "Noticed while writing the entry for `mihonu`. `haolu` (speak) is defined by the voice and `thorelu` (converse) as spoken conversation, so neither says signing, and the first repair used the mode-neutral `sheori` with the hands as the means. By the maintainer's instruction of 2026-11-25 transitive `manushi`, built audibly on `manuwe` (hand), is to say something in a signed language, with what is signed as its object. By a second ruling the same day it joins canon's quotative frame verbs, so that exact signed words can be quoted.",
+      "summary": "Noticed while writing the entry for `mihonu`. `haolu` (speak) is defined by the voice and `thorelu` (converse) as spoken conversation, so neither says signing, and the first repair used the mode-neutral `sheori` with the hands as the means. By the maintainer's instruction of 2026-11-25 transitive `manushi`, built audibly on `manuwhe` (hand), is to say something in a signed language, with what is signed as its object. By a second ruling the same day it joins canon's quotative frame verbs, so that exact signed words can be quoted.",
       "batches": [
         "ordinary-words-fifth-set"
       ],
@@ -7144,7 +7144,7 @@
       "concept": "pig",
       "status": "implemented",
       "placement": "base animal vocabulary",
-      "summary": "Cow, goat, and sheep had roots and the pig had none, and nothing composes it. It passes the species test as an animal of the daily round. Noun `pemuki` is the farm animal, and its wild kin is `waeshi pemuki`.",
+      "summary": "Cow, goat, and sheep had roots and the pig had none, and nothing composes it. It passes the species test as an animal of the daily round. Noun `pemuki` is the farm animal, and its wild kin is `whaeshi pemuki`.",
       "implementation": {
         "words": [
           "pemuki"
@@ -7162,7 +7162,7 @@
       "concept": "chicken, hen, and fowl",
       "status": "implemented",
       "placement": "base animal vocabulary",
-      "summary": "The Velveteen Rabbit writes the fowl-house as `pelori womu` (bird house), and source-blind readers took `womu pelori` (home bird) as chickens at only 55 and 60 percent, with pet birds and house sparrows as other readings. It passes the species test as an animal of the daily round. Noun `kokapi` covers hen, rooster, and flock.",
+      "summary": "The Velveteen Rabbit writes the fowl-house as `pelori whomu` (bird house), and source-blind readers took `whomu pelori` (home bird) as chickens at only 55 and 60 percent, with pet birds and house sparrows as other readings. It passes the species test as an animal of the daily round. Noun `kokapi` covers hen, rooster, and flock.",
       "implementation": {
         "words": [
           "kokapi"
@@ -7247,11 +7247,11 @@
       "id": "CV-ORD-65",
       "concept": "vegetable",
       "status": "compositional",
-      "placement": "registered compound `nuore phireo`",
-      "summary": "A vegetable is a plant grown to be eaten. Readers took `nuore phireo` (food plant) as vegetables at 85 percent, with crops in general as the other reading. The kitchen's line between vegetable, fruit, and grain is left to the cook; the deferred `CV-PLANT-03` keeps the finer food categories.",
+      "placement": "registered compound `nuore phiene`",
+      "summary": "A vegetable is a plant grown to be eaten. Readers took `nuore phiene` (food plant) as vegetables at 85 percent, with crops in general as the other reading. The kitchen's line between vegetable, fruit, and grain is left to the cook; the deferred `CV-PLANT-03` keeps the finer food categories.",
       "expressions": [
-        "nuore phireo",
-        "lo mia mua thepalu ku nuore phireo sorila"
+        "nuore phiene",
+        "lo mia mua thepalu ku nuore phiene sorila"
       ],
       "batches": [
         "ordinary-words-sixth-set"
@@ -7318,7 +7318,7 @@
       "concept": "bicycle",
       "status": "implemented",
       "placement": "base travel vocabulary",
-      "summary": "Readers took `wi rolu keli` (two-wheel device) as a bicycle at 85 percent, but a phrase that opens with a numeral cannot be counted: three of them would read as five wheel-devices. `paloi rolu keli` read at 80 and 70, with scooter and skates beside it. By the maintainer's ruling of 2026-12-07 noun `tiliku` is the pedalled cycle. This settles the cycle part of `CV-TRAVEL-03`; the other transport classes stay deferred there.",
+      "summary": "Readers took `ri rolu keli` (two-wheel device) as a bicycle at 85 percent, but a phrase that opens with a numeral cannot be counted: three of them would read as five wheel-devices. `paloi rolu keli` read at 80 and 70, with scooter and skates beside it. By the maintainer's ruling of 2026-12-07 noun `tiliku` is the pedalled cycle. This settles the cycle part of `CV-TRAVEL-03`; the other transport classes stay deferred there.",
       "implementation": {
         "words": [
           "tiliku"
@@ -7336,7 +7336,7 @@
       "concept": "shop",
       "status": "implemented",
       "placement": "base place vocabulary, beside the refusal of buying and selling",
-      "summary": "Readers took `wisola womu` as market at 72 and shop at 62, and `thiku wisola lokue` as shop at 60 and small market at 50. A shop whose goods wait for whoever needs them is also no exchange. By the maintainer's ruling of 2026-12-07 noun `kepuno` is a standing place where goods are kept ready for people to come and get. The word says nothing of a return, market stays `wisola lokue`, and canon's *The economy is a gift* records the line.",
+      "summary": "Readers took `whisola whomu` as market at 72 and shop at 62, and `thiku whisola lokue` as shop at 60 and small market at 50. A shop whose goods wait for whoever needs them is also no exchange. By the maintainer's ruling of 2026-12-07 noun `kepuno` is a standing place where goods are kept ready for people to come and get. The word says nothing of a return, market stays `whisola lokue`, and canon's *The economy is a gift* records the line.",
       "implementation": {
         "words": [
           "kepuno"
@@ -7376,7 +7376,7 @@
       "expressions": [
         "kimopa keli",
         "roke kimopa",
-        "lo lopia mua womu ku roke kimopa nila"
+        "lo lopia mua whomu ku roke kimopa nila"
       ],
       "batches": [
         "ordinary-words-seventh-set"
@@ -7418,11 +7418,11 @@
       "id": "CV-ORD-76",
       "concept": "street",
       "status": "compositional",
-      "placement": "registered compound `silawo ruela`",
-      "summary": "`CV-TRAVEL-01` already gives `ruela` for any traversable line. Readers took `silawo ruela` (village path) as a street at 90 and 85 percent, and `womu ruela` (home path) at 50 and 45, with driveway and the way home beside it. Street becomes a search term on `ruela`.",
+      "placement": "registered compound `silawho ruela`",
+      "summary": "`CV-TRAVEL-01` already gives `ruela` for any traversable line. Readers took `silawho ruela` (village path) as a street at 90 and 85 percent, and `whomu ruela` (home path) at 50 and 45, with driveway and the way home beside it. Street becomes a search term on `ruela`.",
       "expressions": [
-        "silawo ruela",
-        "lo lopia mua silawo ruela wile"
+        "silawho ruela",
+        "lo lopia mua silawho ruela whilie"
       ],
       "batches": [
         "ordinary-words-seventh-set"
@@ -7432,11 +7432,11 @@
       "id": "CV-ORD-77",
       "concept": "news",
       "status": "compositional",
-      "placement": "registered compound `newu shane`",
-      "summary": "News is a new telling. Readers took `newu shane` as news at 90 and 85 percent before registration and at 95 after; `newu sute` (new happening) read at 85 and can be one event.",
+      "placement": "registered compound `newhu shane`",
+      "summary": "News is a new telling. Readers took `newhu shane` as news at 90 and 85 percent before registration and at 95 after; `newhu sute` (new happening) read at 85 and can be one event.",
       "expressions": [
-        "newu shane",
-        "wa thia newu shane ki hea"
+        "newhu shane",
+        "re thia newhu shane ki hea"
       ],
       "batches": [
         "ordinary-words-seventh-set"
@@ -7460,11 +7460,11 @@
       "id": "CV-ORD-79",
       "concept": "battery",
       "status": "compositional",
-      "placement": "registered compound `thewaki molune`, with `thewaki` moved to base",
-      "summary": "Readers took `thewaki molune` (electricity container) as a battery at 88 and 88 percent, `kenua phelure keli` (energy-storing device) at 90 and 85, and `kenua molune` (energy container) at 82 with a fuel tank beside it. The shortest of the three leaned on `thewaki` (electricity), a root of four modules, so the set first registered the long phrase. On 2026-12-07 the maintainer moved `thewaki` to base vocabulary, and `thewaki molune` replaced it. Two confirmation readers then read it as a battery in four passages at 90 to 95 percent.",
+      "placement": "registered compound `thewhaki molune`, with `thewhaki` moved to base",
+      "summary": "Readers took `thewhaki molune` (electricity container) as a battery at 88 and 88 percent, `kenua phelure keli` (energy-storing device) at 90 and 85, and `kenua molune` (energy container) at 82 with a fuel tank beside it. The shortest of the three leaned on `thewhaki` (electricity), a root of four modules, so the set first registered the long phrase. On 2026-12-07 the maintainer moved `thewhaki` to base vocabulary, and `thewhaki molune` replaced it. Two confirmation readers then read it as a battery in four passages at 90 to 95 percent.",
       "expressions": [
-        "thewaki molune",
-        "ha thewaki molune whemoa nai"
+        "thewhaki molune",
+        "ha thewhaki molune whemoa nai"
       ],
       "batches": [
         "ordinary-words-seventh-set"
@@ -7474,11 +7474,11 @@
       "id": "CV-ORD-80",
       "concept": "wind turbine and windmill",
       "status": "compositional",
-      "placement": "registered compound `howeli rolu`",
-      "summary": "The wind turns a wheel. Three readers took `howeli rolu` as a windmill or wind turbine at 85 to 88 percent before registration, and a fourth was sure of the wheel and unsure, at 60, which of the two was meant. Both confirmation readers gave 94. Turbine in general is a technical class and is described by what turns it.",
+      "placement": "registered compound `howheli rolu`",
+      "summary": "The wind turns a wheel. Three readers took `howheli rolu` as a windmill or wind turbine at 85 to 88 percent before registration, and a fourth was sure of the wheel and unsure, at 60, which of the two was meant. Both confirmation readers gave 94. Turbine in general is a technical class and is described by what turns it.",
       "expressions": [
-        "howeli rolu",
-        "lo howeli rolu mua molira ku thewaki pilewa"
+        "howheli rolu",
+        "lo howheli rolu mua molira ku thewhaki pilewha"
       ],
       "batches": [
         "ordinary-words-seventh-set"
@@ -7507,7 +7507,7 @@
       "summary": "`CV-ECO-05` composed compost as `thepalu morume muralo`. All four readers read compost in both phrases; `morume muila` (rotted earth) stood at 80 and 85 percent, and at 92 and 93 once registered and marked with `ku`. Both lean on `morume` (decompose), a root of the ecological module, so by the maintainer's ruling of 2026-12-07 `morume` is base vocabulary and `morume muila` is the phrase.",
       "expressions": [
         "morume muila",
-        "lo mia wei thepalu ku morume muila loa"
+        "lo mia seu thepalu ku morume muila loa"
       ],
       "batches": [
         "ordinary-words-seventh-set"

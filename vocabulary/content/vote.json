@@ -19,7 +19,7 @@
   "usage_notes": "A voter precedes the proposal, candidate, option, or stance selected in the procedure. A nominal 'kasira' is a vote. Exact ballot forms, weights, counting rules, and result categories stay with their source records. 'makelu' (abstain) formally registers no selection.",
   "examples": [
     {
-      "phi": "lo wemari ha repora kasira.",
+      "phi": "lo whemari ha repora kasira.",
       "translation": "The members vote for this proposal."
     }
   ],

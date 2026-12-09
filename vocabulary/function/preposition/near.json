@@ -12,12 +12,12 @@
     "close to",
     "almost"
   ],
-  "description": "A village may be near when the road is easy and far when you are carrying a heavy load. 'pai' places it close to a reference point, with the relevant scale left to context. The relation also works for an approaching time or state, where English may use 'nearly' or 'almost'. 'woe' (FAR) gives the distant side of the pair.",
+  "description": "A village may be near when the road is easy and far when you are carrying a heavy load. 'pai' places it close to a reference point, with the relevant scale left to context. The relation also works for an approaching time or state, where English may use 'nearly' or 'almost'. 'heu' (FAR) gives the distant side of the pair.",
   "articulatory_notes": "Close the lips for unvoiced 'p' and release them into open central 'a'. Keep the vowel break as the tongue rises into high-front unrounded 'i'. Stress 'pa'.",
   "usage_notes": "The reference point follows 'pai'. With a state or boundary as its object, the phrase describes approach without saying that the endpoint has been reached.",
   "examples": [
     {
-      "phi": "shelira pai silawo nai.",
+      "phi": "shelira pai silawho nai.",
       "translation": "The forest is near the village."
     }
   ]

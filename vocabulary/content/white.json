@@ -1,18 +1,19 @@
 {
-  "word": "whilo",
+  "word": "whilume",
   "gloss": "white",
-  "ipa": "/ˈʍi.lo̞/",
+  "ipa": "/ʍi.ˈlu.me̞/",
   "syllables": [
     "whi",
-    "lo"
+    "lu",
+    "me"
   ],
   "pos": "adjective",
-  "description": "Fresh snow and chalk are 'whilo'. A white cloth can be clean or dirty; 'hiso' (clean) makes that separate claim.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue toward the soft palate for voiceless 'wh'. Let air pass without voicing, then move into high-front 'i'. Touch the tongue tip to the alveolar ridge for 'l' before rounded mid-back 'o'. Stress falls on 'whi'.",
-  "usage_notes": "In 'whilo shilu' (pale blue), white lends paleness to the following hue.",
+  "description": "Fresh snow and chalk are 'whilume'. A white cloth can be clean or dirty; 'hiso' (clean) makes that separate claim.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue toward the soft palate for voiceless 'wh'. Let air pass without voicing, then move into high-front 'i'. Touch the tongue tip to the alveolar ridge for 'l' before stressed high-back rounded 'u'. The lips close for 'm' and open again on middle-height front 'e'.",
+  "usage_notes": "In 'whilume shilu' (pale blue), white lends paleness to the following hue.",
   "examples": [
     {
-      "phi": "kerou whilo nai.",
+      "phi": "kerou whilume nai.",
       "translation": "The stone is white."
     }
   ],

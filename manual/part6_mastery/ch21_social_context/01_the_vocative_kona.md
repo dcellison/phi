@@ -19,7 +19,7 @@ The vocative phrase stands outside the sentence it accompanies. It claims no slo
 When calling someone by name, the proper-name particle `ne` follows `kona`, with any honorific between `ne` and the name atom. A role or relation such as friend, teacher, or child is an ordinary noun and takes no `ne`:
 
 ```
-kona ne keruko. wa thia towe nai.
+kona ne keruko. re thia towhe nai.
 VOC NAME keruko. Q 2SG well be.
 (keruko, are you well?)
 

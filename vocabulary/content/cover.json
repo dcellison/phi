@@ -1,10 +1,10 @@
 {
-  "word": "tawemi",
+  "word": "tawhemi",
   "gloss": "cover",
-  "ipa": "/t̪ä.ˈwe̞.mi/",
+  "ipa": "/t̪ä.ˈʍe̞.mi/",
   "syllables": [
     "ta",
-    "we",
+    "whe",
     "mi"
   ],
   "pos": "verb",
@@ -14,12 +14,12 @@
     "overlay",
     "bury"
   ],
-  "description": "'tawemi' means to place or extend one thing over another so that what lies beneath is partly or wholly shielded from view or contact. Cloth can cover a bowl, and soil can cover a seed. 'tapu' (close) brings an opening to a closed state; 'kupe' (hide) centres an observer; 'tawemi' states the physical overlying relation.",
-  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for unvoiced dental 't' and release into 'a'. Round the lips for voiced 'w', then unround into stressed middle-height front 'e'. Close the lips for voiced 'm', keep the airflow through the nose, and finish with high front unrounded 'i'.",
-  "usage_notes": "The covered thing stands before 'tawemi', and the covering material may take 'roe' (INS). Removing or moving the cover so that view or access returns is 'phae' (open). Covering a thing with earth, 'roe muila tawemi', buries it. Going all the way round a thing is 'supili' (wrap).",
+  "description": "'tawhemi' means to place or extend one thing over another so that what lies beneath is partly or wholly shielded from view or contact. Cloth can cover a bowl, and soil can cover a seed. 'tapu' (close) brings an opening to a closed state; 'kupe' (hide) centres an observer; 'tawhemi' states the physical overlying relation.",
+  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for unvoiced dental 't' and release into 'a'. Round the lips for unvoiced 'wh', then unround into stressed middle-height front 'e'. Close the lips for voiced 'm', keep the airflow through the nose, and finish with high front unrounded 'i'.",
+  "usage_notes": "The covered thing stands before 'tawhemi', and the covering material may take 'roe' (INS). Removing or moving the cover so that view or access returns is 'phae' (open). Covering a thing with earth, 'roe muila tawhemi', buries it. Going all the way round a thing is 'supili' (wrap).",
   "examples": [
     {
-      "phi": "mia roe wetha norola tawemi.",
+      "phi": "mia roe whetha norola tawhemi.",
       "translation": "I cover the bowl with cloth."
     }
   ],

@@ -1,6 +1,6 @@
 # Philosophical Reasoning
 
-**Status:** **Established vocabulary module** with 18 module roots coined in its first pass, nine later additions, 30 current memberships, and base-vocabulary `sherewa` claim, `thesori` evidence, `remotha` reason, and `kirema` criterion; ordinary Phi grammar.
+**Status:** **Established vocabulary module** with 18 module roots coined in its first pass, nine later additions, 30 current memberships, and base-vocabulary `sherewha` claim, `thesori` evidence, `remotha` reason, and `kirema` criterion; ordinary Phi grammar.
 
 ## Charter
 
@@ -27,13 +27,13 @@ These existing resources remain available to every Phi speaker and keep their or
 | Area | Existing resources | Continuing role |
 |---|---|---|
 | Meaning and reference | `reo` meaning, `relo` symbol, `shelema` signify, `lilea` clarify, `solae` explain, `thelima` describe, `phelui` word | Support ordinary questions about meaning, expression, and explanation. |
-| Thought and revision | `remo` think, `nohero` believe, `sano` know, `shelomu` understand, `hiru` intuit, `kanelu` err, `helui` change | Preserve distinctions between mental acts and make revision sayable. |
-| Truth and accuracy | `shewo` true, `theloa` truth, `telua` accurate, `phelira` mistaken | Assess correspondence and error independently of argument structure. |
+| Thought and revision | `remo` think, `nohero` believe, `sano` know, `shelomu` understand, `hirune` intuit, `kanelu` err, `helui` change | Preserve distinctions between mental acts and make revision sayable. |
+| Truth and accuracy | `shewho` true, `theloa` truth, `telua` accurate, `phelira` mistaken | Assess correspondence and error independently of argument structure. |
 | Source and modality | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `na` necessity, `ma` negation, `tha ... tho` proposition frame | State source, possibility, necessity, negation, and propositional content with ordinary grammar. |
 | Cause and purpose | `ka` cause, `lao` because, `porua` purpose, `thueli` intend, `thelao` consequence | Keep causal, purposive, motivational, and discourse relations distinct from justification and entailment. |
-| Dialogue and repair | `phisu` example marker, `whekai` contrast, `shorela` rephrase, `shekoi` specify, `shelao` summarize, `nawo` agree, `rilano` refuse, `thekao` acknowledge | Organize collaborative discussion and repair without importing special philosophical syntax. |
+| Dialogue and repair | `phisu` example marker, `whekai` contrast, `shorela` rephrase, `shekoi` specify, `shelao` summarize, `nawho` agree, `rilano` refuse, `thekao` acknowledge | Organize collaborative discussion and repair without importing special philosophical syntax. |
 | Values and agency | `sone` value, `rolia` worth, `noetha` essential, `ralu` free, `kanu` choose, `kelomi` accept, `numike` negotiate, `seruni` commit, `thonai` responsible | Support practical deliberation around values, choices, commitments, and responsibility. |
-| Claims and judgment | `sherewa` claim, `thesori` evidence, `remotha` reason, `kirema` criterion | Give ordinary disagreement and decision-making a public claim, what supports it, why someone accepts it, and the standard being applied. |
+| Claims and judgment | `sherewha` claim, `thesori` evidence, `remotha` reason, `kirema` criterion | Give ordinary disagreement and decision-making a public claim, what supports it, why someone accepts it, and the standard being applied. |
 
 ## First Vocabulary Pass
 
@@ -41,15 +41,15 @@ The first pass admits eighteen optional roots for specialized reasoning and four
 
 | Family | Roots established for this profile | What the pass now distinguishes |
 |---|---|---|
-| Argument structure | `sherewa` claim, `mothime` premise, `remuma` conclusion, `themone` argument, `whakeru` object | Public claim versus belief; premise and conclusion as roles; argument versus quarrel; objection versus refusal or refutation. |
+| Argument structure | `sherewha` claim, `mothime` premise, `remuma` conclusion, `themone` argument, `whakeru` object | Public claim versus belief; premise and conclusion as roles; argument versus quarrel; objection versus refusal or refutation. |
 | Support and inference | `thesori` evidence, `remotha` reason, `kethira` infer, `natheri` entail | Evidence versus evidential source; justificatory reason versus cause or purpose; inference act versus `ke`; entailment versus ordinary support. |
 | Logical assessment | `kithela` valid, `phiketu` contradict, `letharo` consistent | Validity versus truth; contradiction versus difference; consistency versus sameness or truth. |
-| Cases and challenge | `phisuwa` example, `phiwheki` counterexample, `whekate` refute | Example noun versus discourse marker; counterexample versus surprising case; refutation versus disagreement or objection. |
+| Cases and challenge | `phisuwha` example, `phiwheki` counterexample, `whekate` refute | Example noun versus discourse marker; counterexample versus surprising case; refutation versus disagreement or objection. |
 | Definition and abstraction | `kirothe` define, `kirema` criterion, `remole` concept | Definition versus description; criterion versus method or measure; concept versus word, symbol, meaning, definition, or example. |
 | Epistemic stance | `whamoi` doubt, `norethi` confident | Doubt versus denial; confidence versus knowledge, truth, certainty, or authority. |
-| Competing values | `soneho` tradeoff, `manawi` compromise | Tradeoff versus mere choice; compromise versus negotiation, agreement, fairness, or consent. |
+| Competing values | `soneho` tradeoff, `manawhi` compromise | Tradeoff versus mere choice; compromise versus negotiation, agreement, fairness, or consent. |
 
-All 22 roots established in this pass follow the complete vocabulary schema, include explicit semantic contrasts and grammatical examples, pass the lexical validator, and have no character edit-distance-one or flagged phonetic neighbors in the pre-coinage audit. Eighteen carry `philosophical-reasoning`; `sherewa`, `thesori`, `remotha`, and `kirema` carry no module field and remain in base vocabulary.
+All 22 roots established in this pass follow the complete vocabulary schema, include explicit semantic contrasts and grammatical examples, pass the lexical validator, and have no character edit-distance-one or flagged phonetic neighbors in the pre-coinage audit. Eighteen carry `philosophical-reasoning`; `sherewha`, `thesori`, `remotha`, and `kirema` carry no module field and remain in base vocabulary.
 
 ## Hypothesis in the current module
 
@@ -78,7 +78,7 @@ Article 1 of the Universal Declaration of Human Rights brings three further dist
 |---|---|---|
 | `remori` | reason; the faculty for weighing reasons and tracing possible conclusions | `remo` names thinking activity, `remotha` names one offered justification, and `kethira` names one act of inference. The faculty guarantees none of their results. |
 | `sherelo` | right; a normative claim that can bind conduct or institutions | A right can remain under dispute or denial. `shereni` entitlement begins with social recognition and a defined scope. |
-| `sharino` | conscience; moral self-appraisal | Conscience weighs one's own conduct. `waeli` consciousness is the wider fact of subjective awareness. |
+| `sharino` | conscience; moral self-appraisal | Conscience weighs one's own conduct. `whaene` consciousness is the wider fact of subjective awareness. |
 
 All three roots use ordinary nouns and ordinary Phi clauses. The translation of [Article 1](../../texts/human_rights_article_one.md) tests right, reason, and conscience in adjacent claims.
 
@@ -89,21 +89,21 @@ The Metta Sutta's translation needs three distinctions that reach beyond that so
 | Phi | Working sense | Essential contrast |
 |---|---|---|
 | `serathi` | principled; faithful to stated ethical commitments in conduct | Honesty concerns knowing deception. Authenticity follows one's own commitments without judging whether they are ethically sound. |
-| `taleri` | virtuous; ethically good in character, act, or continuing conduct | Broad `welao` can judge one act good. Virtue makes a larger, disputable judgement under a practice or body of reasons. |
-| `wurashi` | crave; feel persistent pressure towards satisfaction | `rinu` leaves force and duration open. `wilao` may be intense or lasting without this pressure to satisfy the desire. |
+| `taleri` | virtuous; ethically good in character, act, or continuing conduct | Broad `whelao` can judge one act good. Virtue makes a larger, disputable judgement under a practice or body of reasons. |
+| `whurashi` | crave; feel persistent pressure towards satisfaction | `rinu` leaves force and duration open. `whilao` may be intense or lasting without this pressure to satisfy the desire. |
 
-All three remain ordinary content words under ordinary Phi grammar. `serathi` is shared with Commons and Collective Governance, where institutions as well as people may be tested against stated commitments. `wurashi` is shared with Medical and Bodily Care so a person can report the pressure without receiving a diagnosis or a moral label.
+All three remain ordinary content words under ordinary Phi grammar. `serathi` is shared with Commons and Collective Governance, where institutions as well as people may be tested against stated commitments. `whurashi` is shared with Medical and Bodily Care so a person can report the pressure without receiving a diagnosis or a moral label.
 
 ## Deservingness and reward
 
-Gibran's On Giving presses two relations that worth and gift cannot cover. `parelu` reports a judgement that a person deserves an outcome under stated grounds; it leaves inherent `rolia` worth and normative `sherelo` rights alone. `thaweno` names a benefit connected to an act, result, or condition, where `loami` gift requires no matching act and `wisola` names the reciprocal arrangement.
+Gibran's On Giving presses two relations that worth and gift cannot cover. `parelu` reports a judgement that a person deserves an outcome under stated grounds; it leaves inherent `rolia` worth and normative `sherelo` rights alone. `thawheno` names a benefit connected to an act, result, or condition, where `loami` gift requires no matching act and `whisola` names the reciprocal arrangement.
 
 | Phi | Working sense | Essential contrast |
 |---|---|---|
 | `parelu` | deserve; be judged fitting for an outcome under stated grounds | Deservingness joins a person to an outcome by an offered reason. It neither creates inherent worth nor proves the judgement true. |
-| `thaweno` | reward; a benefit connected to an act, result, or condition | A reward answers something. A gift need not, and an exchange names the arrangement rather than its benefit. |
+| `thawheno` | reward; a benefit connected to an act, result, or condition | A reward answers something. A gift need not, and an exchange names the arrangement rather than its benefit. |
 
-`parelu` is shared with Commons and Collective Governance, where a claim of desert may shape allocation or redress. `thaweno` is shared with Work, Craft, and Repair, where a promised or later benefit can be examined beside the act it answers.
+`parelu` is shared with Commons and Collective Governance, where a claim of desert may shape allocation or redress. `thawheno` is shared with Work, Craft, and Repair, where a promised or later benefit can be examined beside the act it answers.
 
 ## Concepts Kept Compositional
 
@@ -117,13 +117,13 @@ The pass keeps several expressions compositional because their parts provide a u
 | Necessary and sufficient conditions | Use the direction of `natheri` between membership and a `kirema` | Makes the two relations visible without adding labels that speakers may reverse. |
 | Alternative hypothesis | `phirae hoshemi` | Keeps the ordinary relation of difference visible while the noun states what kind of proposal differs. |
 | Suspension of judgment | `tha ... tho nohero ma kanu`, decline to choose the framed belief | States what the speaker withholds while leaving inquiry open. |
-| Reason for a claim | `sherewa remotha` | Ordinary modifier-first order exposes the justificatory relation. |
+| Reason for a claim | `sherewha remotha` | Ordinary modifier-first order exposes the justificatory relation. |
 
 ## Scenario Connections
 
-- [Water for the garden](../evaluation/philosophical_test_corpus.md#1-water-for-the-garden) can now name its `soneho` tradeoff and any `manawi` compromise without implying that the settlement is just.
+- [Water for the garden](../evaluation/philosophical_test_corpus.md#1-water-for-the-garden) can now name its `soneho` tradeoff and any `manawhi` compromise without implying that the settlement is just.
 - [Rain and the river](../evaluation/philosophical_test_corpus.md#3-rain-and-the-river) can distinguish `thesori` evidence, a proposed `hoshemi` hypothesis, a `mothime` premise, the act `kethira` of inferring, and a revisable `remuma` conclusion.
-- [Definition under pressure](../evaluation/philosophical_test_corpus.md#5-definition-under-pressure) can separate a `remole` concept, the act `kirothe` of defining, a `kirema` criterion, a `phisuwa` example, and a `phiwheki` counterexample.
+- [Definition under pressure](../evaluation/philosophical_test_corpus.md#5-definition-under-pressure) can separate a `remole` concept, the act `kirothe` of defining, a `kirema` criterion, a `phisuwha` example, and a `phiwheki` counterexample.
 - [The water device, the number, and the loop](../evaluation/philosophical_test_corpus.md#6-the-water-device-the-number-and-the-loop) and [The shared energy device](../evaluation/philosophical_test_corpus.md#7-the-shared-energy-device) can now discuss `kithela` validity, `natheri` entailment, and `whekate` refutation directly.
 - [Grain for hunger and seed](../evaluation/philosophical_test_corpus.md#11-grain-for-hunger-and-seed), the ecological cases, and the work-sharing case can use `remotha` reasons, `whamoi` doubt, `norethi` confidence, and `soneho` tradeoffs while preserving their domain-specific vocabulary needs.
 

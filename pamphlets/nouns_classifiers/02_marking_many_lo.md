@@ -16,7 +16,7 @@ Here is the rule that saves every learner a class of errors: a noun phrase takes
 
 | Correct | Never | Meaning |
 |---|---|---|
-| `wi melu` | `*wi lo melu` | two friends |
+| `ri melu` | `*ri lo melu` | two friends |
 | `sheloi melu` | `*sheloi lo melu` | many friends |
 | `phina shiro` | `*phina lo shiro` | few trees |
 | `theula melu` | `*theula lo melu` | all friends |
@@ -44,4 +44,4 @@ Exact numerals, which the next part opens, extend the third row to any count the
 3. Two friends. Then say why `lo` stays away.
 4. All friends, and again no `lo`.
 
-Answers: 1 `mia lo melu nila.` 2 `lo shiro.` 3 `wi melu`; the numeral already carries the quantity, and the phrase admits one quantity claim. 4 `theula melu`; the quantifier is the claim, whole and alone. One marker, chosen once: the rule fits in four words and covers every phrase you will ever build.
+Answers: 1 `mia lo melu nila.` 2 `lo shiro.` 3 `ri melu`; the numeral already carries the quantity, and the phrase admits one quantity claim. 4 `theula melu`; the quantifier is the claim, whole and alone. One marker, chosen once: the rule fits in four words and covers every phrase you will ever build.

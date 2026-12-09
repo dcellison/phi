@@ -1,10 +1,10 @@
 {
-  "word": "luwae",
+  "word": "luwhae",
   "gloss": "graceful",
-  "ipa": "/lu.ˈwä.e̞/",
+  "ipa": "/lu.ˈʍä.e̞/",
   "syllables": [
     "lu",
-    "wa",
+    "wha",
     "e"
   ],
   "pos": "adjective",
@@ -13,22 +13,22 @@
     "poised",
     "flowing"
   ],
-  "description": "A fern uncurling or a hand turning a bowl can be 'luwae' when the movement flows with control and little visible strain. The adjective also fits a curved form that seems ready to move. 'phirole' (elegant) concerns refinement; 'luwae' follows the line or gesture.",
-  "articulatory_notes": "Touch the tongue tip to the alveolar ridge for 'l' and let voice pass along its sides into rounded high-back 'u'. Round the lips for 'w', then open into stressed central 'a'. Keep final true-mid front 'e' in a separate syllable by moving the tongue forward and releasing the lip rounding after the hiatus.",
-  "sound_symbolism": "No stop interrupts the word. Lateral 'l', gliding 'w', and the open 'a.e' ending let the voice travel through three syllables without a hard edge. The mouth feels the same continuity that the adjective notices in motion.",
-  "usage_notes": "'luwae' describes a motion, gesture, or form through its flowing line. As a direct manner modifier it precedes the action, as in 'luwae rotiku' (dance gracefully).",
+  "description": "A fern uncurling or a hand turning a bowl can be 'luwhae' when the movement flows with control and little visible strain. The adjective also fits a curved form that seems ready to move. 'phirole' (elegant) concerns refinement; 'luwhae' follows the line or gesture.",
+  "articulatory_notes": "Touch the tongue tip to the alveolar ridge for 'l' and let voice pass along its sides into rounded high-back 'u'. Round the lips for 'wh', then open into stressed central 'a'. Keep final true-mid front 'e' in a separate syllable by moving the tongue forward and releasing the lip rounding after the hiatus.",
+  "sound_symbolism": "No stop interrupts the word. Lateral 'l', breathed 'wh', and the open 'a.e' ending let the voice travel through three syllables without a hard edge. The mouth feels the same continuity that the adjective notices in motion.",
+  "usage_notes": "'luwhae' describes a motion, gesture, or form through its flowing line. As a direct manner modifier it precedes the action, as in 'luwhae rotiku' (dance gracefully).",
   "examples": [
     {
-      "phi": "pheroni luwae nai.",
+      "phi": "pheroni luwhae nai.",
       "translation": "The fern is graceful."
     },
     {
-      "phi": "shia luwae rotiku.",
+      "phi": "shia luwhae rotiku.",
       "translation": "They dance gracefully."
     }
   ],
   "pillars": {
-    "art-nouveau-aesthetics": "The long plant curve and the moving human figure give Art Nouveau recurring uses for 'luwae'. The word attends to the path of the line rather than treating every natural form as graceful."
+    "art-nouveau-aesthetics": "The long plant curve and the moving human figure give Art Nouveau recurring uses for 'luwhae'. The word attends to the path of the line rather than treating every natural form as graceful."
   },
   "semantic_domains": {
     "aesthetic": "flowing movement or form perceived as graceful",

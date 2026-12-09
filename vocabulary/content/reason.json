@@ -18,7 +18,7 @@
   "usage_notes": "A reason may draw on an observation, value, relation, or further claim, and that content belongs nearby. Philosophical Reasoning 'themone' (argument) organises premises towards a conclusion; one reason need not form a complete argument.",
   "examples": [
     {
-      "phi": "ha remotha ha sherewa panoru.",
+      "phi": "ha remotha ha sherewha panoru.",
       "translation": "This reason supports this claim."
     }
   ],

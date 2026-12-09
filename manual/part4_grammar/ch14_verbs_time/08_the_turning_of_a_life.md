@@ -7,7 +7,7 @@ Time becomes personal in the words for living, growth, birth, death, grief, and 
 **lima** (alive), **liona** (live), and **lioru** (life) share an audible opening. The adjective states a condition, the verb presents living as an activity, and the noun names life as a whole.
 
 ```
-mia mua womu liona.
+mia mua whomu liona.
 1SG LOC home live.
 (I live at home.)
 ```
@@ -24,14 +24,14 @@ fruit mature become.
 (The fruit matures.)
 ```
 
-**wheo** names an older person recognized in the social role of elder; **phewo** names someone regarded as a sage through sustained reflection or experience. Age alone supplies neither role, and either title leaves authority open to question. **tholua** reaches into ancient duration, while **noruwa** names a generation.
+**wheo** names an older person recognized in the social role of elder; **phewho** names someone regarded as a sage through sustained reflection or experience. Age alone supplies neither role, and either title leaves authority open to question. **tholua** reaches into ancient duration, while **noruwha** names a generation.
 
 ## Birth and death
 
-**thowia** means be born and, through the event-noun rule, a birth. **lumeo** means die and death.
+**thowhia** means be born and, through the event-noun rule, a birth. **lumeo** means die and death.
 
 ```
-lopia to thowia.
+lopia to thowhia.
 child PST born.
 (The child was born.)
 ```
@@ -47,17 +47,17 @@ shia to lumeo.
 The person who died is **whu to lumeo**. Death can also be the event noun:
 
 ```
-lumeo wei theula lioru shua.
+lumeo seu theula lioru shua.
 die DAT UNIV life come.
 (Death comes to all life.)
 ```
 
 ## Grief
 
-**nuhe** (sadness) and **holume** (loss) are felt with **phaelo**. **nuhemi** (grieve) introduces the person mourned with **wei**, while **nuhewa** names weeping. The words remain separate because grief can occur without tears, and tears can have another cause.
+**nuhe** (sadness) and **holume** (loss) are felt with **phaelo**. **nuhemi** (grieve) introduces the person mourned with **seu**, while **nuhewha** names weeping. The words remain separate because grief can occur without tears, and tears can have another cause.
 
 ```
-mia wei melu nuhemi.
+mia seu melu nuhemi.
 1SG DAT friend grieve.
 (I grieve for a friend.)
 ```
@@ -65,13 +65,13 @@ mia wei melu nuhemi.
 A named intimate relation can remain audible:
 
 ```
-mia wei ne ni moli nuhemi.
+mia seu ne ni moli nuhemi.
 1SG DAT NAME HON.INTIM moli grieve.
 (I grieve for dear moli.)
 ```
 
 ```
-lo mia holume phowe.
+lo mia holume phowhe.
 PL 1SG loss share.
 (We share the loss.)
 ```
@@ -97,7 +97,7 @@ Phi also has **phiora** (spirit) and **norea** (soul). Spirit concerns an animat
 A death ceremony is **lumeo thorea**:
 
 ```
-sila wei shia thorea kealo.
+sila seu shia thorea kealo.
 community DAT 3SG ceremony create.
 (The community makes a ceremony for them.)
 ```

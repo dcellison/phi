@@ -4,7 +4,7 @@ Every position this pamphlet has taught belongs to one canonical order:
 
 `[Possessor] [Quantifier] [Deictic] [Number or lo] [Classifier] [Descriptors] [Noun]`
 
-No phrase fills every position; the quantity positions are alternatives, and a classifier appears only after a numeral or `wia`. But every phrase you build sits inside this frame, and reading it left to right is reading the reference narrow itself: whose, how judged, where, how many, what kind, what like, and at last what.
+No phrase fills every position; the quantity positions are alternatives, and a classifier appears only after a numeral or `ria`. But every phrase you build sits inside this frame, and reading it left to right is reading the reference narrow itself: whose, how judged, where, how many, what kind, what like, and at last what.
 
 ### The two-books morning, settled
 
@@ -45,4 +45,4 @@ Inside real sentences, the Slot 2 particles ride within this same order, the int
 3. This old book of mine.
 4. All stories, then narrow to the community's stories in a second phrase.
 
-Answers: 1 `sheloi welao melu.` 2 `ta shao mioru thepalu.` The count completes, then the description, then the noun. 3 `mia ha serao shelu.` Possessor, pointer, quality, thing: the canonical order in four words. 4 `theula nophi`, then `sila nophi`; the quantifier claims the whole set, and the possessor phrase carves the community's share of it. Word by word, the field narrows, and the noun arrives exactly where the grammar promised it would.
+Answers: 1 `sheloi whelao melu.` 2 `ta shao mioru thepalu.` The count completes, then the description, then the noun. 3 `mia ha serao shelu.` Possessor, pointer, quality, thing: the canonical order in four words. 4 `theula nophi`, then `sila nophi`; the quantifier claims the whole set, and the possessor phrase carves the community's share of it. Word by word, the field narrows, and the noun arrives exactly where the grammar promised it would.

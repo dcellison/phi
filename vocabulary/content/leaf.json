@@ -1,23 +1,23 @@
 {
-  "word": "lirowa",
+  "word": "lirowha",
   "gloss": "leaf",
-  "ipa": "/li.ˈro̞.wä/",
+  "ipa": "/li.ˈro̞.ʍä/",
   "syllables": [
     "li",
     "ro",
-    "wa"
+    "wha"
   ],
   "pos": "noun",
   "search_terms": [
     "plant leaf",
     "foliage"
   ],
-  "description": "Usually growing from a stem or branch, 'lirowa' is the plant organ that commonly performs photosynthesis and gas exchange. Shape, colour, texture, and duration vary widely. The compound 'peloru lirowa' narrows the leaf-like part to a petal.",
-  "articulatory_notes": "High-front 'i' follows a lateral release at the alveolar ridge. A tap or brief trill begins stressed rounded 'ro'; the lips hold that rounding through 'w' and then open into final 'a'.",
-  "usage_notes": "Attached leaves can take optional living classifier 'lipha'; detached leaves handled as objects can take 'themo'. Collective 'lo lirowa' also works for foliage without an individual count.",
+  "description": "Usually growing from a stem or branch, 'lirowha' is the plant organ that commonly performs photosynthesis and gas exchange. Shape, colour, texture, and duration vary widely. The compound 'peloru lirowha' narrows the leaf-like part to a petal.",
+  "articulatory_notes": "High-front 'i' follows a lateral release at the alveolar ridge. A tap or brief trill begins stressed rounded 'ro'; the lips hold that rounding through 'wh' and then open into final 'a'.",
+  "usage_notes": "Attached leaves can take optional living classifier 'lipha'; detached leaves handled as objects can take 'themo'. Collective 'lo lirowha' also works for foliage without an individual count.",
   "examples": [
     {
-      "phi": "lirowa lue shiro lepa.",
+      "phi": "lirowha lue shiro lepa.",
       "translation": "A leaf falls from the tree."
     }
   ],

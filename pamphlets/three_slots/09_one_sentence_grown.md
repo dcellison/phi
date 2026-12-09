@@ -5,17 +5,17 @@ A garden gives the particle system somewhere ordinary to work. The scene is smal
 ### The question
 
 ```
-wa thia wei thepalu phialu to loa.
+re thia seu thepalu phialu to loa.
 Q 2SG DAT garden water PST give.
 (Did you give water to the garden?)
 ```
 
-`wa` frames a yes/no question. `to` places the giving in the past.
+`re` frames a yes/no question. `to` places the giving in the past.
 
 The polite form is equally exact about its limited addition:
 
 ```
-pi wa thia wei thepalu phialu to loa.
+pi re thia seu thepalu phialu to loa.
 POL Q 2SG DAT garden water PST give.
 (Did you give water to the garden?)
 ```
@@ -25,7 +25,7 @@ POL Q 2SG DAT garden water PST give.
 ### An active answer
 
 ```
-mia wei thepalu phialu to ma loa.
+mia seu thepalu phialu to ma loa.
 1SG DAT garden water PST NEG give.
 (I did not give water to the garden.)
 ```
@@ -55,7 +55,7 @@ Now the source is part of the message. The sentence still does not identify an a
 ### A future pattern
 
 ```
-mia wei thepalu phialu so ro loa.
+mia seu thepalu phialu so ro loa.
 1SG DAT garden water FUT HAB give.
 (I will give water to the garden regularly.)
 ```
@@ -65,7 +65,7 @@ mia wei thepalu phialu so ro loa.
 The same content can enter a condition and a wish:
 
 ```
-lu mia wei thepalu phialu ro loa. thepalu thuroa.
+lu mia seu thepalu phialu ro loa. thepalu thuroa.
 COND 1SG DAT garden water HAB give. garden grow.
 (If I give water to the garden regularly, the garden flourishes.)
 
@@ -83,4 +83,4 @@ The condition precedes its consequence. The wish frames its own clause. Neither 
 3. Answer as an observer who infers only that the water was not given.
 4. Give a sentence that presents your future giving of water as a recurring pattern.
 
-Answers: 1 `pi wa thia wei thepalu phialu to loa.` 2 `mia wei thepalu phialu to ma loa.` 3 `phialu to se ke ma loa.` 4 `mia wei thepalu phialu so ro loa.` Compare the actor, source, and temporal view in each line. That comparison is the useful work of the scene.
+Answers: 1 `pi re thia seu thepalu phialu to loa.` 2 `mia seu thepalu phialu to ma loa.` 3 `phialu to se ke ma loa.` 4 `mia seu thepalu phialu so ro loa.` Compare the actor, source, and temporal view in each line. That comparison is the useful work of the scene.

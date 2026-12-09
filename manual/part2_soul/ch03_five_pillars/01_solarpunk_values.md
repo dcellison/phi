@@ -20,7 +20,7 @@ The "punk" in solarpunk resists arrangements that seal decisions away from the p
 
 ## Beauty beside use
 
-A beautiful rain barrel that leaks is still a leaking rain barrel. Phi keeps `mioru` (beautiful) separate from `welao` (good), so neither quality can borrow the other's evidence. Solarpunk often brings them together in objects that are pleasant to live with and possible to maintain, but the judgment remains open in each case.
+A beautiful rain barrel that leaks is still a leaking rain barrel. Phi keeps `mioru` (beautiful) separate from `whelao` (good), so neither quality can borrow the other's evidence. Solarpunk often brings them together in objects that are pleasant to live with and possible to maintain, but the judgment remains open in each case.
 
 The same care applies to tools and energy. `tenoa` is any object used as an implement for a task; the noun names the use and leaves the arrangements around it to the sentence. `sileta kenua` (solar energy) keeps the sun audible as the source. Ownership, access, and the condition of the equipment belong in the next sentences.
 

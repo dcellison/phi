@@ -28,9 +28,9 @@ That sentence is grammatical and means the cat is sleeping right now, mid-nap. T
 
 ### Error 5: two views stacked
 
-**Wrong:** `*lopia pa si wile.` intended as "the child begins to be playing."
+**Wrong:** `*lopia pa si whilie.` intended as "the child begins to be playing."
 
-The aspect rank seats one particle per clause. Two views take two clauses, each one clean: `lopia pa wile. lopia si wile.` The beginning is one claim, the flow is another, and the sequence of sentences carries what the stack cannot.
+The aspect rank seats one particle per clause. Two views take two clauses, each one clean: `lopia pa whilie. lopia si whilie.` The beginning is one claim, the flow is another, and the sequence of sentences carries what the stack cannot.
 
 ### Error 6: aspect before tense
 

@@ -15,7 +15,7 @@ The embedded question follows standard Phi word order. The main verb comes after
 **Basic example:**
 
 ```
-mia phe shia to wepu pho phaelo
+mia phe shia to whepu pho phaelo
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE feel
 (I wonder whether they left.)
 ```
@@ -23,7 +23,7 @@ mia phe shia to wepu pho phaelo
 Breaking this down:
 - `mia`: main clause subject (I)
 - `phe`: opens embedded question
-- `shia to wepu`, embedded clause: did they leave?
+- `shia to whepu`, embedded clause: did they leave?
 - `pho`: closes embedded question
 - `phaelo`: main verb (wonder/feel)
 
@@ -39,12 +39,12 @@ Breaking this down:
 
 Phi has several question-related words. Understanding their differences is essential:
 
-### `wa`: Direct question particle
+### `re`: Direct question particle
 
-`wa` marks direct questions expecting an answer:
+`re` marks direct questions expecting an answer:
 
 ```
-wa thia wepu
+re thia whepu
 Q 2SG go
 (Are you leaving?)
 ```
@@ -56,7 +56,7 @@ This is a real question, directed at the listener, expecting a response.
 `phe`/`pho` embeds a question as the content of another verb:
 
 ```
-mia phe thia wepu pho phaelo
+mia phe thia whepu pho phaelo
 1SG INT.COMP 2SG go INT.COMP.CLOSE feel
 (I wonder whether you are leaving.)
 ```
@@ -68,7 +68,7 @@ This is not asking the listener to answer. It reports the speaker's state of unc
 The Slot 0 particle `lu` frames conditional sentences (if-then):
 
 ```
-lu thia wepu. mia so ma towe phaelo
+lu thia whepu. mia so ma towhe phaelo
 COND 2SG go. 1SG FUT NEG well feel
 (If you leave, I will not feel well.)
 ```
@@ -79,12 +79,12 @@ This is neither a question nor an embedded question. It is a hypothesis with a c
 
 | Word | Function | Example translation |
 |------|----------|---------------------|
-| `wa` | Direct question | "Are you leaving?" |
+| `re` | Direct question | "Are you leaving?" |
 | `phe`/`pho` | Embedded question | "whether you are leaving" |
 | `lu` | Conditional | "if you leave" |
 
 All three involve possibility, but:
-- `wa` seeks an answer
+- `re` seeks an answer
 - `phe`/`pho` expresses uncertainty as content
 - `lu` posits a hypothesis
 
@@ -101,7 +101,7 @@ mia phe pheralu so shua pho phaelo
 ```
 
 ```
-shia phe nophi shewo nai pho remo
+shia phe nophi shewho nai pho remo
 3SG INT.COMP story true be INT.COMP.CLOSE think
 (They contemplate whether the story is true.)
 ```
@@ -125,7 +125,7 @@ As with `tha`/`tho`, the frame verb carries its own tense after the closer: the 
 ### Knowing and not knowing
 
 ```
-mia phe shia towe nai pho sano
+mia phe shia towhe nai pho sano
 1SG INT.COMP 3SG well be INT.COMP.CLOSE know
 (I know whether they are well.)
 ```
@@ -147,7 +147,7 @@ shia phe melu to kamo pho to nila
 ### Caring about
 
 ```
-wa thia phe mia towe nai pho phaelo
+re thia phe mia towhe nai pho phaelo
 Q 2SG INT.COMP 1SG well be INT.COMP.CLOSE feel
 (Do you care whether I am well?)
 ```
@@ -205,7 +205,7 @@ mia phe shelu ki se kealo pho to nila
 Negation inside the embedded question:
 
 ```
-mia phe shia to ma wepu pho phaelo
+mia phe shia to ma whepu pho phaelo
 1SG INT.COMP 3SG PST NEG go INT.COMP.CLOSE feel
 (I wonder whether they did not leave.)
 ```
@@ -213,7 +213,7 @@ mia phe shia to ma wepu pho phaelo
 Negation of the main verb:
 
 ```
-mia phe shia to wepu pho ma sano
+mia phe shia to whepu pho ma sano
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE NEG know
 (I do not know whether they left.)
 ```
@@ -221,7 +221,7 @@ mia phe shia to wepu pho ma sano
 Both:
 
 ```
-mia phe shia to ma wepu pho ma sano
+mia phe shia to ma whepu pho ma sano
 1SG INT.COMP 3SG PST NEG go INT.COMP.CLOSE NEG know
 (I do not know whether they did not leave.)
 ```
@@ -239,7 +239,7 @@ mia phe shia po shua pho phaelo
 ### Necessity (`na`)
 
 ```
-shia phe lo mia na wepu pho to thilou
+shia phe lo mia na whepu pho to thilou
 3SG INT.COMP PL 1SG NEC go INT.COMP.CLOSE PST inquire
 (They asked whether we must leave.)
 ```
@@ -265,7 +265,7 @@ shia phe melu thia to naphe pho sano
 ### With ditransitive verbs
 
 ```
-mia phe shia wei melu shelu loa pho to nila
+mia phe shia seu melu shelu loa pho to nila
 1SG INT.COMP 3SG DAT friend book give INT.COMP.CLOSE PST see
 (I discovered whether they gave the friend a book.)
 ```
@@ -273,7 +273,7 @@ mia phe shia wei melu shelu loa pho to nila
 ### With prepositional phrases
 
 ```
-shia phe melu mua womu nai pho to thilou
+shia phe melu mua whomu nai pho to thilou
 3SG INT.COMP friend LOC home be INT.COMP.CLOSE PST inquire
 (They asked whether the friend is at home.)
 ```
@@ -283,13 +283,13 @@ shia phe melu mua womu nai pho to thilou
 The main clause can itself be a question:
 
 ```
-wa thia phe shia so turema pho sano
+re thia phe shia so turema pho sano
 Q 2SG INT.COMP 3SG FUT return INT.COMP.CLOSE know
 (Do you know whether they will return?)
 ```
 
 ```
-wa shia phe mia towe nai pho to thilou
+re shia phe mia towhe nai pho to thilou
 Q 3SG INT.COMP 1SG well be INT.COMP.CLOSE PST inquire
 (Did they ask whether I am well?)
 ```
@@ -300,14 +300,14 @@ When the main clause subject is clear from context:
 
 **Full form:**
 ```
-mia phe shia to wepu pho phaelo
+mia phe shia to whepu pho phaelo
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE feel
 (I wonder whether they left.)
 ```
 
 **With topic-drop:**
 ```
-phe shia to wepu pho phaelo
+phe shia to whepu pho phaelo
 INT.COMP 3SG PST go INT.COMP.CLOSE feel
 ((I) wonder whether they left.)
 ```
@@ -318,7 +318,7 @@ Compare carefully:
 
 **Embedded statement (`tha`/`tho`):**
 ```
-mia tha shia to wepu tho sano
+mia tha shia to whepu tho sano
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE know
 (I know that they left.)
 ```
@@ -327,7 +327,7 @@ The speaker asserts knowledge of a fact.
 
 **Embedded question (`phe`/`pho`):**
 ```
-mia phe shia to wepu pho sano
+mia phe shia to whepu pho sano
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE know
 (I know whether they left.)
 ```
@@ -337,7 +337,7 @@ The speaker knows the answer to a question (but doesn't tell us what it is).
 **The difference in "not knowing":**
 
 ```
-mia tha shia to wepu tho ma sano
+mia tha shia to whepu tho ma sano
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE NEG know
 (I don't know that they left.)
 ```
@@ -345,7 +345,7 @@ mia tha shia to wepu tho ma sano
 This could mean: I have no knowledge of their leaving.
 
 ```
-mia phe shia to wepu pho ma sano
+mia phe shia to whepu pho ma sano
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE NEG know
 (I don't know whether they left.)
 ```
@@ -359,7 +359,7 @@ The interrogative embedding explicitly frames the content as a question to be re
 ### A conversation about uncertainty
 
 ```
-wa thia phe pheralu so shua pho sano
+re thia phe pheralu so shua pho sano
 Q 2SG INT.COMP rain FUT come INT.COMP.CLOSE know
 (Do you know whether rain will come?)
 ```
@@ -385,7 +385,7 @@ shia phe thia so turema pho to thilou
 ```
 
 ```
-wa thia phe mia to shua pho to haolu
+re thia phe mia to shua pho to haolu
 Q 2SG INT.COMP 1SG PST come INT.COMP.CLOSE PST speak
 (Did you tell whether I had come?)
 ```
@@ -395,7 +395,7 @@ Q 2SG INT.COMP 1SG PST come INT.COMP.CLOSE PST speak
 ### Nested uncertainty
 
 ```
-mia phe thia phe shia towe nai pho sano pho phaelo
+mia phe thia phe shia towhe nai pho sano pho phaelo
 1SG INT.COMP 2SG INT.COMP 3SG well be INT.COMP.CLOSE know INT.COMP.CLOSE feel
 (I wonder whether you know whether they are well.)
 ```
@@ -435,7 +435,7 @@ The two markings answer different needs. The gap-word identifies the missing rol
 - **Main verb follows:** the verb that takes the question as its content
 
 Distinguished from:
-- `wa` (direct questions seeking answers)
+- `re` (direct questions seeking answers)
 - `lu` (conditional hypotheses with consequences)
 - `tha`/`tho` (embedded statements, not questions)
 

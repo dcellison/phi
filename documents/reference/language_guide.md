@@ -48,9 +48,9 @@ Phi uses a small sound inventory and consistent analytic patterns, but several c
 ### 2.4. Holistic concepts
 Phi's vocabulary is designed to reflect an interconnected worldview. Rather than separating concepts like "house" and "belonging," or "mind" and "spirit," Phi often uses a single, holistic word to encompass a broader meaning.
 
-- **Example: the word `womu`**
+- **Example: the word `whomu`**
   - In English, a "house" (the structure) and a "home" (the belonging) are two different ideas, and a person can have one without the other.
-  - In Phi, `womu` is the dwelling-heart: shelter and belonging in a single word. To say `mia wea womu na turema` ("I must return home") is to name both the place and the bond at once.
+  - In Phi, `whomu` is the dwelling-heart: shelter and belonging in a single word. To say `mia tiu whomu na turema` ("I must return home") is to name both the place and the bond at once.
   - This design choice offers an interconnected analysis of the physical and relational; speakers remain free to accept, question, or refine it.
 
 ### 2.5. Compositional elegance

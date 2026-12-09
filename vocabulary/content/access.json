@@ -1,10 +1,10 @@
 {
-  "word": "ruweli",
+  "word": "ruwheli",
   "gloss": "access",
-  "ipa": "/ru.ˈwe̞.li/",
+  "ipa": "/ru.ˈʍe̞.li/",
   "syllables": [
     "ru",
-    "we",
+    "whe",
     "li"
   ],
   "pos": "verb",
@@ -13,18 +13,18 @@
     "reach and use",
     "practical access"
   ],
-  "description": "To reach or enter a place, or to receive and use something provided, under stated conditions. The object may be information, a service, or an activity. 'ruweli' names a practical relation: an open door may still lead to a route someone cannot use. 'pawela' (participate) begins when the person takes part, which access alone does not promise.",
-  "articulatory_notes": "Begin with a voiced tap or short trill at the alveolar ridge, then raise the back of the tongue into high-back rounded 'u'. Keep the lips rounded for voiced 'w' and glide forward into stressed true-mid front unrounded 'e'. Touch the tongue tip to the alveolar ridge for voiced lateral 'l', let air pass along its sides, and finish with high-front unrounded 'i'.",
-  "sound_symbolism": "The opening roll, middle glide, and final lateral release give 'ruweli' a sense of movement that keeps finding room. This is a phonesthetic association, not a claim that any syllable means path or access.",
-  "usage_notes": "The object is whatever is reached or used. The person, conditions, and intended act complete the relation when context does not already supply them. Noun use gives access as an event or practical relation. Entering remains 'koema', receiving 'howela', and participating 'pawela'.",
+  "description": "To reach or enter a place, or to receive and use something provided, under stated conditions. The object may be information, a service, or an activity. 'ruwheli' names a practical relation: an open door may still lead to a route someone cannot use. 'pawhela' (participate) begins when the person takes part, which access alone does not promise.",
+  "articulatory_notes": "Begin with a voiced tap or short trill at the alveolar ridge, then raise the back of the tongue into high-back rounded 'u'. Keep the lips rounded for unvoiced 'wh' and move forward into stressed true-mid front unrounded 'e'. Touch the tongue tip to the alveolar ridge for voiced lateral 'l', let air pass along its sides, and finish with high-front unrounded 'i'.",
+  "sound_symbolism": "The opening roll, middle breath, and final lateral release give 'ruwheli' a sense of movement that keeps finding room. This is a phonesthetic association, not a claim that any syllable means path or access.",
+  "usage_notes": "The object is whatever is reached or used. The person, conditions, and intended act complete the relation when context does not already supply them. Noun use gives access as an event or practical relation. Entering remains 'koema', receiving 'howhela', and participating 'pawhela'.",
   "examples": [
     {
-      "phi": "mia ha shoeka ruweli.",
+      "phi": "mia ha shoeka ruwheli.",
       "translation": "I access this route."
     }
   ],
   "pillars": {
-    "solarpunk-values": "A shared garden is not available merely because it exists. 'ruweli' asks whether a person can reach and use it under the conditions actually present.",
+    "solarpunk-values": "A shared garden is not available merely because it exists. 'ruwheli' asks whether a person can reach and use it under the conditions actually present.",
     "peace-linguistics-practices": "The verb locates blocked access in a relation among people, places, forms, and time instead of casting the person who meets the barrier as the problem."
   },
   "semantic_domains": {

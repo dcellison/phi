@@ -1,10 +1,10 @@
 {
-  "word": "tawi",
+  "word": "tari",
   "gloss": "count",
-  "ipa": "/ˈt̪ä.wi/",
+  "ipa": "/ˈt̪ä.ri/",
   "syllables": [
     "ta",
-    "wi"
+    "ri"
   ],
   "pos": "verb",
   "valency": "transitive",
@@ -12,13 +12,13 @@
     "enumerate",
     "tally"
   ],
-  "description": "A household counts its jars before winter; a group counts who has arrived. 'tawi' enumerates distinguishable people, things, or events, either exactly or by a contextual approximation. 'masue' (measure) compares a magnitude with a standard instead of saying how many members a set contains.",
-  "articulatory_notes": "Make unvoiced dental 't' by sealing the tongue tip against the backs of the upper incisors, then release into stressed central 'a'. For 'wi', round the lips and lift the tongue back for the voiced glide before moving forward and unrounding into high-front 'i'.",
-  "sound_symbolism": "The word places 'ta' (one) before 'wi' (two), so its two syllables perform the beginning of a count. This is deliberate audible kinship with Phi's first positive numerals.",
-  "usage_notes": "The counted set or its members precede the verb. Exact Phi numerals run from zero through 242; a bare scale or ordinary quantifier gives an approximation. Larger exact values and technically formatted tallies stay in their source form when the notation matters. 'wia' asks how many.",
+  "description": "A household counts its jars before winter; a group counts who has arrived. 'tari' enumerates distinguishable people, things, or events, either exactly or by a contextual approximation. 'masue' (measure) compares a magnitude with a standard instead of saying how many members a set contains.",
+  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for unvoiced dental 't' and release it into stressed open central 'a'. Tap the tip once at the alveolar ridge, or trill it briefly, for 'r', then raise the tongue into high-front unrounded 'i'.",
+  "sound_symbolism": "The word places 'ta' (one) before 'ri' (two), so its two syllables perform the beginning of a count. This is deliberate audible kinship with Phi's first positive numerals.",
+  "usage_notes": "The counted set or its members precede the verb. Exact Phi numerals run from zero through 242; a bare scale or ordinary quantifier gives an approximation. Larger exact values and technically formatted tallies stay in their source form when the notation matters. 'ria' asks how many.",
   "examples": [
     {
-      "phi": "mia lo lopia tawi.",
+      "phi": "mia lo lopia tari.",
       "translation": "I count the children."
     }
   ],

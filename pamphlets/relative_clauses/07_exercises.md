@@ -54,15 +54,15 @@ Translate these sentences into natural English.
 
 5. `whu shea kealo miona phue nai`
 
-6. `whu mua shelira nai womu mioru nai`
+6. `whu mua shelira nai whomu mioru nai`
 
-7. `mia whu shia wei mia to haolu nophi shelomu`
+7. `mia whu shia seu mia to haolu nophi shelomu`
 
-8. `whu naphe naphe howela`
+8. `whu naphe naphe howhela`
 
 9. `whu ma lothea miona sonu nai`
 
-10. `wa whu ha kealo thia nai`
+10. `re whu ha kealo thia nai`
 
 ---
 
@@ -118,7 +118,7 @@ Break each complex sentence into two simpler sentences. Maintain the meaning.
 4. `mia whu whu nophi kealo miona to thumela lopia sano`
    → ?
 
-5. `whu tha shea welao nai tho phaelo miona ha nai`
+5. `whu tha shea whelao nai tho phaelo miona ha nai`
    → ?
 
 ---
@@ -139,13 +139,13 @@ For each relative clause, identify whether the gap is in subject position, objec
 4. `whu mioru nai peloru` (the flower that is beautiful)
    Gap position: ?
 
-5. `whu shia wei to haolu miona` (the person to whom they spoke)
+5. `whu shia seu to haolu miona` (the person to whom they spoke)
    Gap position: ?
 
 6. `whu thuroa shiro` (the tree that grows)
    Gap position: ?
 
-7. `whu mia to nila womu` (the home that I saw)
+7. `whu mia to nila whomu` (the home that I saw)
    Gap position: ?
 
 8. `whu lopia to thumela miona` (the person who taught the child)
@@ -171,7 +171,7 @@ Each sentence contains an error. Find and fix it.
 
 7. `*whu shia nophi kealo phue nai`
 
-8. `*mia wei whu shia to haolu miona sano`
+8. `*mia seu whu shia to haolu miona sano`
 
 ---
 
@@ -228,17 +228,17 @@ Write a 5-sentence story that uses at least 3 relative clauses.
 5. `whu mua shelira nai ruela laeno nai`
 6. `mia whu thia to theo shelu nila`
 7. `whu shia to kealo nophi mioru nai`
-8. `wa thia whu mia lothea miona sano`
+8. `re thia whu mia lothea miona sano`
 9. `shia whu mia to loa peloru lothea`
-10. `whu lo mia to kealo womu ha nai`
+10. `whu lo mia to kealo whomu ha nai`
 11. `whu lopia thumela miona phue nai`
-12. `mia whu thia wei mia to haolu nophi shelomu`
+12. `mia whu thia seu mia to haolu nophi shelomu`
 13. `whu mia to theo serao shelu mioru nai`
-14. `whu shea kealo shea howela`
-15. `whu nia tomora nai womu mioru nai`
+14. `whu shea kealo shea howhela`
+15. `whu nia tomora nai whomu mioru nai`
 16. `mia whu whu nophi kealo miona to thumela lopia sano`
 17. `whu tha mia so shua tho sano miona ha nai`
-18. `wa thia whu mia to kealo nila`
+18. `re thia whu mia to kealo nila`
 19. `whu mia to hea nophi tha shea mua shelira nai tho to haolu`
 20. `whu whu shia hea shelomu phue nai`
 
@@ -263,7 +263,7 @@ Write a 5-sentence story that uses at least 3 relative clauses.
 4. `whu mua thepalu thuroa peloru mioru nai`
 5. `mia whu thia to thumela lopia sano`
 6. `whu shea kealo miona phue nai`
-7. `whu mia to nila womu nia tomora nai`
+7. `whu mia to nila whomu nia tomora nai`
 8. `mia whu shia to haolu shelomu`
 9. `mia nia whu mua shelira nai ruela to thalo`
 10. `whu mia to naphe miona ha nai`
@@ -274,7 +274,7 @@ Write a 5-sentence story that uses at least 3 relative clauses.
 2. `shia nophi to kealo. mia ha nophi lothea.` ("They created a story. I love this story.")
 3. `shiro mua shelira thuroa. ha shiro whalo nai.` ("A tree grows in the forest. This tree is large.")
 4. `miona nophi kealo. mia whu ha miona to thumela lopia sano.` ("A person creates stories. I know the child whom this person taught.")
-5. `miona tha shea welao nai tho phaelo. shia ha nai.` ("A person feels that peace is good. They are here.")
+5. `miona tha shea whelao nai tho phaelo. shia ha nai.` ("A person feels that peace is good. They are here.")
 
 ### Gap identification
 
@@ -282,7 +282,7 @@ Write a 5-sentence story that uses at least 3 relative clauses.
 2. Object (I read the book)
 3. Oblique/locative (I walked in the forest; the `mua` with no object after it marks the gap)
 4. Subject (the flower is beautiful)
-5. Oblique/recipient (they spoke to the person; the `wei` with no object after it marks the gap)
+5. Oblique/recipient (they spoke to the person; the `seu` with no object after it marks the gap)
 6. Subject (the tree grows)
 7. Object (I saw the home)
 8. Subject (the person taught the child)
@@ -296,4 +296,4 @@ Write a 5-sentence story that uses at least 3 relative clauses.
 5. `whu` at end → `mia whu mia to nila miona sano`
 6. The `mia` has no role in the clause; `mioru nai` takes no argument beyond the gap → `whu mioru nai peloru thuroa` ("The flower that is beautiful grows")
 7. No gap: the clause is already complete (`shia` subject, `nophi` object), so a head noun would have no role to fill. Drop the clause-internal subject and the head fills it → `whu nophi kealo miona phue nai` ("The person who creates stories is wise")
-8. The preposition never moves out of the clause; it stays, and its object is gapped → `mia whu shia wei to haolu miona sano` ("I know the person whom they spoke to")
+8. The preposition never moves out of the clause; it stays, and its object is gapped → `mia whu shia seu to haolu miona sano` ("I know the person whom they spoke to")

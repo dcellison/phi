@@ -32,9 +32,9 @@ Make the object an unquantified plural, then locate it near the speaker:
 
 Frame the whole clause as a polite question:
 
-**pi wa mia ha lo melu so po nila.** — Might I please be able to see these friends?
+**pi re mia ha lo melu so po nila.** — Might I please be able to see these friends?
 
-Each addition moves to its grammatical home. **pi wa** applies to the utterance, **ha lo** applies to the object, and **so po** applies to seeing.
+Each addition moves to its grammatical home. **pi re** applies to the utterance, **ha lo** applies to the object, and **so po** applies to seeing.
 
 ## Slot 1 in practice
 
@@ -56,11 +56,11 @@ The longer **mia to si ke po ma nila.** uses five ranks: past, ongoing, inferred
 
 ## Slot 0 with Slot 1
 
-**wa thia to nila.** — Did you see?
+**re thia to nila.** — Did you see?
 
 **pi no mia naphe.** — Please help me.
 
-**lu mia naphe. thia towe so nai.** — If I help, you will be well.
+**lu mia naphe. thia towhe so nai.** — If I help, you will be well.
 
 **su shea so shua.** — May peace come.
 
@@ -68,8 +68,8 @@ The condition and its consequence are separate clauses, so each verb carries its
 
 ## A full noun phrase
 
-**pi wa thia ha lo ru mioru peloru so nila.** — Will you please see these very beautiful flowers?
+**pi re thia ha lo ru mioru peloru so nila.** — Will you please see these very beautiful flowers?
 
-Inside the object, **ha** has wider scope than **lo**, and **ru** touches **mioru** directly. Around it, **pi wa** frames the question and **so** locates the seeing in the future.
+Inside the object, **ha** has wider scope than **lo**, and **ru** touches **mioru** directly. Around it, **pi re** frames the question and **so** locates the seeing in the future.
 
 Particles make distinctions inspectable, but they do not make every crowded sentence kind to the ear. Fixed order helps the listener parse what the speaker chose. Good judgment still decides how much one clause should carry.

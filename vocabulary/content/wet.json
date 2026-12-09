@@ -1,9 +1,9 @@
 {
-  "word": "wirua",
+  "word": "whirua",
   "gloss": "wet",
-  "ipa": "/wi.ˈru.ä/",
+  "ipa": "/ʍi.ˈru.ä/",
   "syllables": [
-    "wi",
+    "whi",
     "ru",
     "a"
   ],
@@ -12,12 +12,12 @@
     "damp",
     "moist"
   ],
-  "description": "A surface or material is 'wirua' when liquid lies on it or has soaked in. The word also covers wet weather and air laden with moisture. Water is the usual liquid, but spilled oil can make cloth wet as well; context and degree words carry the amount.",
-  "articulatory_notes": "Rounded lips and a raised back tongue form 'w' before high-front 'i'. A tap or short trill begins the stressed second syllable and releases into rounded high-back 'u'. Final open central 'a' follows in hiatus as a separate syllable.",
-  "usage_notes": "Wet earth is 'wirua muila', and wet cloth is 'wirua wetha'. The form 'wirua howenu' describes wet weather. The ecological expression 'wirua muila menuro' describes a wet-land habitat without assigning a scientific or legal wetland category.",
+  "description": "A surface or material is 'whirua' when liquid lies on it or has soaked in. The word also covers wet weather and air laden with moisture. Water is the usual liquid, but spilled oil can make cloth wet as well; context and degree words carry the amount.",
+  "articulatory_notes": "Rounded lips and a raised back tongue form 'wh' before high-front 'i'. A tap or short trill begins the stressed second syllable and releases into rounded high-back 'u'. Final open central 'a' follows in hiatus as a separate syllable.",
+  "usage_notes": "Wet earth is 'whirua muila', and wet cloth is 'whirua whetha'. The form 'whirua howhenu' describes wet weather. The ecological expression 'whirua muila menuro' describes a wet-land habitat without assigning a scientific or legal wetland category.",
   "examples": [
     {
-      "phi": "wetha wirua nai.",
+      "phi": "whetha whirua nai.",
       "translation": "The cloth is wet."
     }
   ],

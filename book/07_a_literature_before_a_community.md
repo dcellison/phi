@@ -47,18 +47,18 @@ An original makes a different promise. Phi comes first. English comes afterward 
 The Babel translation follows the King James account of dispersal:
 
 ```
-shia lue ha lokue nia theula muila leko lo miona to thiwera.
+shia lue ha lokue nia theula muila leko lo miona to thiwhera.
 3SG ABL PROX place ON UNIV earth surface PL person PST scatter.
 (The creature scattered the people from this place across the whole surface of the earth.)
 kjv: "So the LORD scattered them abroad from thence upon the face of all the earth:"
 ```
 
-The title LORD remains in the citation. Phi introduces the actor one sentence earlier with `ta limoe karami to phelu`, one creature held authority; here `shia` carries that participant into the scattering. `thiwera` reports what happens without making it welcome or turning punishment into planting.
+The title LORD remains in the citation. Phi introduces the actor one sentence earlier with `ta limoe karami to phelu`, one creature held authority; here `shia` carries that participant into the scattering. `thiwhera` reports what happens without making it welcome or turning punishment into planting.
 
 The Ring Verse refusal makes the other promise. Its first purpose becomes a present accusation:
 
 ```
-ta thumai sorule theula whu phirae thumai sorule wenuha miona kawhera.
+ta thumai sorule theula whu phirae thumai sorule whenuha miona kawhera.
 one finger circle UNIV REL different finger circle wear person coerce.
 (One finger-ring coerces everyone who wears a different finger-ring.)
 ```
@@ -85,7 +85,7 @@ Each pillar changes a text only where the source and Phi actually meet. Article 
 
 The validator checks more than quotations. It knows the whole lexicon. In a fenced Phi example it rejects an unknown token, checks a gloss against the dictionary, and catches several detectable ordering errors. It also checks the reading-shelf catalogue: every short work and every book directory with a README must have one catalogue entry. That check stops at the book's front door. It does not compare the chapter files inside with the book's contents page, although the site builder discovers those files directly. A new chapter can therefore appear on the site without an index link, and an old link can survive after its chapter vanishes.
 
-Its competence has a clean edge. The validator can prove that `tiwa` exists and that its gloss is *tie*. Whether extending that physical tie metaphorically to Tolkien's *bind* makes an honest refusal lies beyond it. The code notices some prepositions with nowhere legal to stand, though it calls that check a net rather than a proof. A quotation missing one letter in a configured shelf citation fails; a complete set of perfectly cited bad judgments could pass.
+Its competence has a clean edge. The validator can prove that `tiwha` exists and that its gloss is *tie*. Whether extending that physical tie metaphorically to Tolkien's *bind* makes an honest refusal lies beyond it. The code notices some prepositions with nowhere legal to stand, though it calls that check a net rather than a proof. A quotation missing one letter in a configured shelf citation fails; a complete set of perfectly cited bad judgments could pass.
 
 Source coverage therefore belongs to review as well as code. The corpus ledger asks whether every proposition and relation survives in a translation, whether each recorded departure in the Morris chapters is deliberate, whether optional vocabulary earns the burden it places on a reader, and whether the English says only what the Phi says. For an original, it asks whether the proposition record matches the dialogue and whether an unresolved question was allowed to remain unresolved. It also records a decision to keep a transparent composition. A direct root is not automatically better merely because the lexicon has one.
 

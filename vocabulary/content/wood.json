@@ -1,9 +1,9 @@
 {
-  "word": "wolea",
+  "word": "wholea",
   "gloss": "wood",
-  "ipa": "/wo̞.ˈle̞.ä/",
+  "ipa": "/ʍo̞.ˈle̞.ä/",
   "syllables": [
-    "wo",
+    "who",
     "le",
     "a"
   ],
@@ -13,12 +13,12 @@
     "lumber",
     "woody material"
   ],
-  "description": "The firm fibrous material in the stems and roots of trees and other woody plants is 'wolea'. The word also covers that material after cutting and drying. 'shiro' (tree) names the living growth form, while wood names the substance a sentence handles as material.",
-  "articulatory_notes": "Rounded lips carry voiced 'w' directly into back 'o'. Lateral 'l' opens onto stressed front 'e', followed by a clear hiatus into final open 'a'.",
+  "description": "The firm fibrous material in the stems and roots of trees and other woody plants is 'wholea'. The word also covers that material after cutting and drying. 'shiro' (tree) names the living growth form, while wood names the substance a sentence handles as material.",
+  "articulatory_notes": "Rounded lips carry unvoiced 'wh' directly into back 'o'. Lateral 'l' opens onto stressed front 'e', followed by a clear hiatus into final open 'a'.",
   "usage_notes": "Species, grain, moisture, and treatment describe the board in hand. Provenance or structural grade can join the account when the work depends on them.",
   "examples": [
     {
-      "phi": "wolea shaemu muralo nai.",
+      "phi": "wholea shaemu muralo nai.",
       "translation": "Wood is organic material."
     }
   ],

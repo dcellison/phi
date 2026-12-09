@@ -1,24 +1,24 @@
 {
-  "word": "palowe",
+  "word": "palowhe",
   "gloss": "shoe",
-  "ipa": "/pä.ˈlo̞.we̞/",
+  "ipa": "/pä.ˈlo̞.ʍe̞/",
   "syllables": [
     "pa",
     "lo",
-    "we"
+    "whe"
   ],
   "pos": "noun",
   "search_terms": [
     "footwear",
     "foot covering"
   ],
-  "description": "The foot meets the ground through 'palowe', a fitted covering or support. The broad word can include shoes, boots, sandals, and similar footwear when the narrower form is irrelevant. A sock or stocking is 'paloi wethalu' (foot-garment) rather than a shoe.",
-  "articulatory_notes": "Close both lips for unvoiced 'p' and release into open 'a'. Touch the alveolar ridge for lateral 'l' and move into stressed rounded mid-back 'o', then carry voiced 'w' into final mid-front 'e'.",
+  "description": "The foot meets the ground through 'palowhe', a fitted covering or support. The broad word can include shoes, boots, sandals, and similar footwear when the narrower form is irrelevant. A sock or stocking is 'paloi whethalu' (foot-garment) rather than a shoe.",
+  "articulatory_notes": "Close both lips for unvoiced 'p' and release into open 'a'. Touch the alveolar ridge for lateral 'l' and move into stressed rounded mid-back 'o', then carry unvoiced 'wh' into final mid-front 'e'.",
   "sound_symbolism": "The opening 'palo' closely recalls 'paloi' (foot). That audible relation places the worn object on the body at once.",
   "usage_notes": "A particular shoe may need its material, closure, sole, or cultural form named. Fit, comfort, access, and protection remain claims about a particular wearer and setting.",
   "examples": [
     {
-      "phi": "lopia wi palowe phelu.",
+      "phi": "lopia ri palowhe phelu.",
       "translation": "The child has two shoes."
     }
   ],

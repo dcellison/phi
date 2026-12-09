@@ -54,7 +54,7 @@ Aspect in a causative clause describes the causing event. When the caused action
 
 ### Practice: the voice set
 
-Use `mia`, `lopia`, and `wile`.
+Use `mia`, `lopia`, and `whilie`.
 
 1. The child plays.
 2. I cause the child to play.
@@ -64,4 +64,4 @@ Use `mia`, `lopia`, and `wile`.
 6. The child is caused to play.
 7. I did not cause the child to play.
 
-Answers: 1 `lopia wile.` 2 `mia lopia ka wile.` 3 `mia lopia to ka wile.` 4 `mia lopia ka na wile.` 5 `mia lopia ka po wile.` 6 `lopia se ka wile.` 7 `mia lopia to ka ma wile.` The final answer leaves the child's playing open; it denies only the causal relation named by `ka`.
+Answers: 1 `lopia whilie.` 2 `mia lopia ka whilie.` 3 `mia lopia to ka whilie.` 4 `mia lopia ka na whilie.` 5 `mia lopia ka po whilie.` 6 `lopia se ka whilie.` 7 `mia lopia to ka ma whilie.` The final answer leaves the child's playing open; it denies only the causal relation named by `ka`.

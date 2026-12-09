@@ -13,7 +13,7 @@ Phi also has four breathed sounds, `ph`, `th`, `sh`, and `wh`, and each is made 
 A child seeing a bird can show the direction. One well-behaved bird is not much of a grammar test, so here is a sentence with a chisel.
 
 ```
-mia roe kiru wolea kati.
+mia roe kiru wholea kati.
 1SG INS chisel wood cut.
 (I cut the wood with the chisel.)
 ```
@@ -56,10 +56,10 @@ By the time the primer introduces habitual `ro`, the cat has already made a pers
 
 ## The question stands where the answer will
 
-A yes-or-no question begins with `wa`, so the listener knows the sentence is a question before its claim arrives:
+A yes-or-no question begins with `re`, so the listener knows the sentence is a question before its claim arrives:
 
 ```
-wa misheko to nulae.
+re misheko to nulae.
 Q cat PST sleep.
 (Did the cat sleep?)
 ```
@@ -79,7 +79,7 @@ dog where be.
 The ordinary question about age shows what this answer-shaped grammar can do:
 
 ```
-thia wia torua phelu.
+thia ria torua phelu.
 2SG how many year hold.
 (How old are you?)
 ```
@@ -88,10 +88,10 @@ The literal form asks, "How many years do you hold?" Age appears as something ca
 
 ## Count in threes
 
-Phi's numerals are ternary. The three digits are `mu ta wi`: zero, one, two. `shao` names a three-group and `phoi` a nine-group; `lau` and `rei` name groups of twenty-seven and eighty-one. Exact numbers compose from the largest group down through 242. A larger exact value stays in source notation outside the Phi passage.
+Phi's numerals are ternary. The three digits are `mu ta ri`: zero, one, two. `shao` names a three-group and `phoi` a nine-group; `lau` and `rei` name groups of twenty-seven and eighty-one. Exact numbers compose from the largest group down through 242. A larger exact value stays in source notation outside the Phi passage.
 
 ```
-mia wi phoi ta shao torua phelu.
+mia ri phoi ta shao torua phelu.
 1SG two nine-group one three-group year hold.
 (I hold twenty-one years.)
 ```
@@ -100,14 +100,14 @@ Two nines and a three make twenty-one. The grouping is audible, but familiarity 
 
 ## The day follows the sky
 
-Phi has no word for *hour*, *minute*, or *o'clock*. Ordinary time follows eight stations of the sun. From first light to afternoon they are `horathe` (dawn), `kelua` (morning), `thaeso` (midday), and `lorui` (afternoon). Then come `howai` (evening), `norawhi` (dusk), `shero` (night), and `phoemu` (midnight). A friend may arrive during the morning rather than at 9:40.
+Phi has no word for *hour*, *minute*, or *o'clock*. Ordinary time follows eight stations of the sun. From first light to afternoon they are `horathe` (dawn), `kelua` (morning), `thaeso` (midday), and `lorui` (afternoon). Then come `howhai` (evening), `norawhi` (dusk), `shero` (night), and `phoemu` (midnight). A friend may arrive during the morning rather than at 9:40.
 
 When clock time matters, a medicine schedule, transport record, or scientific observation retains the exact figure in its surrounding medium. Phi has chosen not to turn that notation into ordinary vocabulary.
 
 The same boundary applies to measurement. Phi has no unit words such as *meter* or *mile*. Everyday extent can rest on comparison or lived reference:
 
 ```
-ruela wi philo thalo nai.
+ruela ri philo thalo nai.
 path two day walk be.
 (The path is a two-day walk.)
 ```
@@ -116,21 +116,21 @@ Technical dimensions retain their source notation. The missing unit word is no r
 
 ## The question with nothing to count
 
-Phi has no words for money, price, or wage, nor verbs meaning pay, buy, or sell. What changes hands can be said through the acts themselves: `loa` (give), `howela` (receive), `phowe` (share), and `wisola` (exchange). A financial source can retain its own terms and figures when speakers need to report, study, or criticise them.
+Phi has no words for money, price, or wage, nor verbs meaning pay, buy, or sell. What changes hands can be said through the acts themselves: `loa` (give), `howhela` (receive), `phowhe` (share), and `whisola` (exchange). A financial source can retain its own terms and figures when speakers need to report, study, or criticise them.
 
 The text shelf puts this refusal to work. In the second chapter of the current Phi *News from Nowhere*, William Morris's time traveler tries to tip his boatman:
 
 ```
-thelao mia muo wethalu manuwe to sepho. mia sha wia. sho to haolu.
+thelao mia muo whethalu manuwhe to sepho. mia sha ria. sho to haolu.
 CONS 1SG INTO garment hand PST send. 1SG QUOT.COMP how many. QUOT.COMP.CLOSE PST speak.
 (So I put my hand into my garment, and said, "How many?")
 ```
 
-Morris wrote "How much?" Phi's `wia.` means "how many", but the sentence supplies nothing to count. The boatman guesses that the stranger means the tide. The current rendering changes Morris's context-laden question, and its chapter records that departure: Morris supplies the moneyless society, Phi's lexical refusal reshapes the question, and the misunderstanding survives.
+Morris wrote "How much?" Phi's `ria.` means "how many", but the sentence supplies nothing to count. The boatman guesses that the stranger means the tide. The current rendering changes Morris's context-laden question, and its chapter records that departure: Morris supplies the moneyless society, Phi's lexical refusal reshapes the question, and the misunderstanding survives.
 
 ## Meanings can stay in view
 
-Phi has seven coined color adjectives. Other hues show their source in registered compounds: `kerou welisha`, stone color, is gray; `horathe welisha`, dawn color, is pink.
+Phi has seven coined color adjectives. Other hues show their source in registered compounds: `kerou whelisha`, stone color, is gray; `horathe whelisha`, dawn color, is pink.
 
 The same method reaches beyond color. East is `sileta thorui`, the sun's beginning, and west is `sileta lumae`, its end. `korua therona`, heart-fire, names anger; `thiku nila`, seeing-small, names contempt. These are canonical expressions made from lexicon words, not extra dictionary entries hiding under the floorboards.
 
@@ -148,7 +148,7 @@ A translation remains answerable to the source's claims and distinctions while u
 
 *The North Wind and the Sun*, Article 1, Babel, the Heart Sutra, the Metta Sutta, and *A Solarpunk Manifesto* are translations. The Ring Verse is something else: Tolkien's words remain visible, and Phi answers them with a refusal that makes no claim to be Tolkien's meaning. *News from Nowhere* keeps its current chapter-by-chapter source account in a separate book section while that rendering awaits review.
 
-***theama weno kawhera kelu*** (*When Care Becomes Coercion*) begins in Phi, and English reads it afterward. Two friends reach a practical boundary without solving the whole argument. The open window contributes less.
+***theama wheno kawhera kelu*** (*When Care Becomes Coercion*) begins in Phi, and English reads it afterward. Two friends reach a practical boundary without solving the whole argument. The open window contributes less.
 
 ## Where the choices come from
 

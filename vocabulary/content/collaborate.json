@@ -1,9 +1,9 @@
 {
-  "word": "wenola",
+  "word": "whenola",
   "gloss": "collaborate",
-  "ipa": "/we̞.ˈn̪o̞.lä/",
+  "ipa": "/ʍe̞.ˈn̪o̞.lä/",
   "syllables": [
-    "we",
+    "whe",
     "no",
     "la"
   ],
@@ -13,12 +13,12 @@
     "work jointly",
     "create together"
   ],
-  "description": "A chair sits between two makers, who revise the design as each sees what the other has built. 'wenola' is joint work on one undertaking or result, with the participants shaping it together. 'molawi' (cooperate) can divide compatible work among people; collaborators alter the same undertaking.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then move forward and unround into middle-height 'e'. Place the tongue tip against the backs of the upper front teeth for voiced dental 'n' and let air pass through the nose into stressed middle-height back rounded 'o'. Touch the tongue tip to the alveolar ridge for voiced 'l' and finish with open central unrounded 'a'.",
-  "usage_notes": "A plural subject may collaborate without an object; a counterpart can take comitative 'nua', and the shared undertaking can be stated directly. The event-noun rule supplies collaboration. Joint authorship or shaping belongs to 'wenola', while technical order among dependent tasks belongs to 'wephari' (coordinate).",
+  "description": "A chair sits between two makers, who revise the design as each sees what the other has built. 'whenola' is joint work on one undertaking or result, with the participants shaping it together. 'molawhi' (cooperate) can divide compatible work among people; collaborators alter the same undertaking.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then move forward and unround into middle-height 'e'. Place the tongue tip against the backs of the upper front teeth for voiced dental 'n' and let air pass through the nose into stressed middle-height back rounded 'o'. Touch the tongue tip to the alveolar ridge for voiced 'l' and finish with open central unrounded 'a'.",
+  "usage_notes": "A plural subject may collaborate without an object; a counterpart can take comitative 'nua', and the shared undertaking can be stated directly. The event-noun rule supplies collaboration. Joint authorship or shaping belongs to 'whenola', while technical order among dependent tasks belongs to 'whephari' (coordinate).",
   "examples": [
     {
-      "phi": "lo mia wenola.",
+      "phi": "lo mia whenola.",
       "translation": "We collaborate."
     }
   ],

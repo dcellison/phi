@@ -31,17 +31,17 @@ Each clause carries the tense appropriate to its own event, counted from the mom
 The same words can stand over a time phrase instead of a clause:
 
 ```
-melu phoe wi philo to kamo.
+melu phoe ri philo to kamo.
 friend ANT two day PST arrive.
 (The friend arrived two days ago.)
 ```
 
-The past **to** belongs to **kamo**. **phoe wi philo** supplies the distance from now rather than acting as a tense marker.
+The past **to** belongs to **kamo**. **phoe ri philo** supplies the distance from now rather than acting as a tense marker.
 
 The phrase need not be counted. **pheo teku shemu** is after a short moment, and **phoe ra thimu** is before that time. What it must have is a time noun at its head. *After that* and *after tea* have none, so each becomes a clause that says what happened first:
 
 ```
-pheo shia hasumi nurome to nuola shia to ro wile.
+pheo shia hasumi nurome to nuola shia to ro whilie.
 POST 3SG tea meal PST eat 3SG PST HAB play.
 (After they had tea, they would play.)
 ```
@@ -51,13 +51,13 @@ POST 3SG tea meal PST eat 3SG PST HAB play.
 **tei** is a preposition, and most of the time it behaves like one. It introduces the noun phrase that marks how long an action or state continues, and the phrase stands with the other adjuncts.
 
 ```
-mia tei howai thole.
+mia tei howhai thole.
 1SG UNTIL evening practice.
 (I practice until evening.)
 ```
 
 ```
-lo lopia tei howai wile.
+lo lopia tei howhai whilie.
 PL child UNTIL evening play.
 (The children play until evening.)
 ```
@@ -65,7 +65,7 @@ PL child UNTIL evening play.
 Evening names the endpoint. When the endpoint is an event instead, with a subject and a tense of its own, **tei** takes the whole clause, and the clause moves to the front as a relator's frame does:
 
 ```
-tei pheralu to te lepa lo mia mua womu to manolu.
+tei pheralu to te lepa lo mia mua whomu to manolu.
 UNTIL rain PST CESS fall PL 1SG LOC home PST stay.
 (Until the rain stopped falling, we stayed at home.)
 ```
@@ -109,7 +109,7 @@ The clause under **whau** may be the briefer of the two events, as it is here. T
 **lao** places a reason before the assertion it explains. It may introduce a complete clause:
 
 ```
-lao pheralu to nai ruela wirua nai.
+lao pheralu to nai ruela whirua nai.
 BECAUSE rain PST be path wet be.
 (Because it rained, the path is wet.)
 ```
@@ -123,7 +123,7 @@ BECAUSE 1SG PST NEG listen 1SG PST NEG understand.
 It may also introduce a noun phrase:
 
 ```
-lao pheralu ruela wirua nai.
+lao pheralu ruela whirua nai.
 BECAUSE rain path wet be.
 (Because of the rain, the path is wet.)
 ```
@@ -151,7 +151,7 @@ The subject of the purpose clause may match the actor in the main clause, as in 
 The freedom construction gives **lila** another established use:
 
 ```
-thia lila wepu ralu nai.
+thia lila whepu ralu nai.
 2SG PURP go free be.
 (You need not go.)
 ```

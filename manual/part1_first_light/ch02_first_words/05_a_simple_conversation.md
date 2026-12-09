@@ -8,15 +8,15 @@ Two friends meet on the road, each with somewhere to be and a moment to spare. T
 
 *Hello.*
 
-**B:** kia. wa thia towe nai.
+**B:** kia. re thia towhe nai.
 
 *Hello. Are you well?*
 
-**A:** mia towe nai. wa thia towe nai.
+**A:** mia towhe nai. re thia towhe nai.
 
 *I am well. Are you well?*
 
-**B:** mia towe nai.
+**B:** mia towhe nai.
 
 *I am well.*
 
@@ -34,9 +34,9 @@ Two friends meet on the road, each with somewhere to be and a moment to spare. T
 
 **kia.** A greeting is complete on its own. It does not need a subject or verb.
 
-**wa thia towe nai.** `wa` announces a yes or no question. `thia` is the person addressed, `towe` is the good present condition, and `nai` completes the predicate.
+**re thia towhe nai.** `re` announces a yes or no question. `thia` is the person addressed, `towhe` is the good present condition, and `nai` completes the predicate.
 
-**mia towe nai.** The answer keeps the same predicate and changes the subject to `mia`: I am well.
+**mia towhe nai.** The answer keeps the same predicate and changes the subject to `mia`: I am well.
 
 **kona melu.** `kona` is the vocative particle. It marks `melu` as the person being addressed rather than a subject or predicate.
 
@@ -52,7 +52,7 @@ Then cover the English and follow the Phi alone. The repeated question and answe
 
 Finally, change one part at a time:
 
-**wa thia mia lothea.**
+**re thia mia lothea.**
 
 Do you love me?
 
@@ -60,7 +60,7 @@ Do you love me?
 
 You love me.
 
-**wa thia shea lothea.**
+**re thia shea lothea.**
 
 Do you love peace?
 

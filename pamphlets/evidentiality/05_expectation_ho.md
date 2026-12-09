@@ -5,7 +5,7 @@
 ### The shape of an assumption
 
 ```
-suliwa ki ho wepu. suliwa lo miona ma lothea.
+suliwha ki ho whepu. suliwha lo miona ma lothea.
 snake PFV ASSUM go. snake PL person NEG love.
 (I assume the snake has gone. Snakes do not love crowds.)
 ```
@@ -17,11 +17,11 @@ The parent's first clause marks the departure as complete with `ki` and its sour
 Specific evidence points to `ke`; a background pattern points to `ho`.
 
 ```
-shia to ke wepu. mia shia wiru ma nila.
+shia to ke whepu. mia shia whiru ma nila.
 3SG PST INFER go. 1SG 3SG basket NEG see.
 (I infer that they left. I do not see their basket.)
 
-shia to ho wepu.
+shia to ho whepu.
 3SG PST ASSUM go.
 (I assume they left.)
 ```
@@ -33,11 +33,11 @@ The missing basket belongs to this occasion, so it supports inference. A usual d
 `ho` names a source. `po` says that the event is possible.
 
 ```
-shia mua womu ho nai.
+shia mua whomu ho nai.
 3SG LOC home ASSUM be.
 (I assume they are home.)
 
-shia mua womu po nai.
+shia mua whomu po nai.
 3SG LOC home POT be.
 (They may be home.)
 ```
@@ -57,7 +57,7 @@ thia shorui ke nai.
 2SG weary INFER be.
 (I infer that you are weary.)
 
-wa thia shea nai.
+re thia shea nai.
 Q 2SG peace be.
 (Are you at peace?)
 ```
@@ -70,7 +70,7 @@ The first names an expectation, and the second names an inference from signs. Th
 |---|---|---|
 | Rain tomorrow; tonight's clouds are heavy | `ke` | `pheralu so ke lepa. lo neparu tumoa nai.` |
 | Rain tomorrow; this is the rain season | `ho` | `pheralu so ho lepa.` |
-| The child is asleep; this house is silent now | `ke` | `lopia ke nulae. womu maeli nai.` |
+| The child is asleep; this house is silent now | `ke` | `lopia ke nulae. whomu maeli nai.` |
 | The child is asleep; it is the usual sleeping time | `ho` | `lopia ho nulae.` |
 | sulae will come; market day is her usual day | `ho` | `ne sulae so ho shua.` |
 

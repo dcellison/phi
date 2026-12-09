@@ -43,7 +43,7 @@ Translate each sentence into Phi. Use the complementizers as indicated.
 
 Translate each Phi sentence into natural English.
 
-21. **mia tha melu towe nai tho sano**
+21. **mia tha melu towhe nai tho sano**
 
 22. **shia phe pheralu so shua pho phaelo**
 
@@ -51,15 +51,15 @@ Translate each Phi sentence into natural English.
 
 24. **lo mia tha shia to naphe tho shelomu**
 
-25. **mia phe nophi shewo nai pho ma sano**
+25. **mia phe nophi shewho nai pho ma sano**
 
-26. **shia tha mia tha thia towe nai tho phaelo tho to haolu**
+26. **shia tha mia tha thia towhe nai tho phaelo tho to haolu**
 
-27. **melu sha wa thia wepu sho to thilou**
+27. **melu sha re thia whepu sho to thilou**
 
 28. **mia tha shia tha pheralu so shua tho nohero tho sano**
 
-29. **wa thia phe shia so turema pho phaelo**
+29. **re thia phe shia so turema pho phaelo**
 
 30. **shia sha mia thia lothea sho to haolu**
 
@@ -69,25 +69,25 @@ Translate each Phi sentence into natural English.
 
 Each sentence contains an error. Find and correct it.
 
-31. *mia tha shia to wepu shelomu
+31. *mia tha shia to whepu shelomu
 
-32. *mia phe shia to wepu phe phaelo
+32. *mia phe shia to whepu phe phaelo
 
-33. *shia sha mia wepu haolu
+33. *shia sha mia whepu haolu
 
 34. *whu nophi kealo tho miona
 
-35. *mia shelomu tha shia to wepu tho
+35. *mia shelomu tha shia to whepu tho
 
-36. *mia tha shia towe tho sano
+36. *mia tha shia towhe tho sano
 
-37. *mia phe wa shia to wepu pho phaelo
+37. *mia phe re shia to whepu pho phaelo
 
-38. *thia tha shia to wepu tho phe mia so turema pho sano tho phaelo
+38. *thia tha shia to whepu tho phe mia so turema pho sano tho phaelo
 
-39. *shia sho mia wepu sha haolu
+39. *shia sho mia whepu sha haolu
 
-40. *mia tha shia wepu tho nohero tho
+40. *mia tha shia whepu tho nohero tho
 
 ---
 
@@ -95,7 +95,7 @@ Each sentence contains an error. Find and correct it.
 
 Complete each sentence with the appropriate complementizer(s).
 
-41. mia _____ shia to wepu _____ shelomu
+41. mia _____ shia to whepu _____ shelomu
     (I understand that they left.)
 
 42. shia _____ mia so turema _____ to haolu
@@ -104,7 +104,7 @@ Complete each sentence with the appropriate complementizer(s).
 43. mia _____ pheralu so shua _____ phaelo
     (I wonder whether rain will come.)
 
-44. thia _____ melu towe nai _____ sano
+44. thia _____ melu towhe nai _____ sano
     (You know that the friend is well.)
 
 45. _____ nophi kealo miona
@@ -113,10 +113,10 @@ Complete each sentence with the appropriate complementizer(s).
 46. lo mia _____ shia _____ melu to naphe _____ sano _____ phaelo
     (We feel that they know that the friend helped.)
 
-47. shia _____ wa thia wepu _____ to thilou
+47. shia _____ re thia whepu _____ to thilou
     (They asked: "Are you leaving?")
 
-48. mia _____ thia _____ shia towe nai _____ phaelo _____ shelomu
+48. mia _____ thia _____ shia towhe nai _____ phaelo _____ shelomu
     (I understand that you feel that they are well.)
 
 ---
@@ -161,7 +161,7 @@ For each sentence, identify which complementizer type is used and what it embeds
 58. **shia phe melu so turema pho phaelo**
     Type: _____ Embeds: _____
 
-59. **thia sha mia towe nai sho haolu**
+59. **thia sha mia towhe nai sho haolu**
     Type: _____ Embeds: _____
 
 60. **whu mia to nila shelu**
@@ -195,25 +195,25 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 2. **shia tha pheralu so shua tho nohero**
    3SG DECL.COMP rain FUT come DECL.COMP.CLOSE believe
 
-3. **thia tha nophi shewo nai tho phaelo**
+3. **thia tha nophi shewho nai tho phaelo**
    2SG DECL.COMP story true be DECL.COMP.CLOSE feel
 
 4. **melu tha mia to naphe tho to haolu**
    friend DECL.COMP 1SG PST help DECL.COMP.CLOSE PST speak
 
-5. **lo mia tha shia to wepu tho shelomu**
+5. **lo mia tha shia to whepu tho shelomu**
    PL 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE understand
 
-6. **shia tha thia towe nai tho remo**
+6. **shia tha thia towhe nai tho remo**
    3SG DECL.COMP 2SG well be DECL.COMP.CLOSE think
 
 7. **mia tha melu to kamo tho ma sano**
    1SG DECL.COMP friend PST arrive DECL.COMP.CLOSE NEG know
 
-8. **shia tha shelu welao nai tho to haolu**
+8. **shia tha shelu whelao nai tho to haolu**
    3SG DECL.COMP book good be DECL.COMP.CLOSE PST speak
 
-9. **mia phe shia towe nai pho phaelo**
+9. **mia phe shia towhe nai pho phaelo**
    1SG INT.COMP 3SG well be INT.COMP.CLOSE feel
 
 10. **shia phe thia to nila pho to thilou**
@@ -225,7 +225,7 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 12. **shia phe melu so turema pho phaelo**
     3SG INT.COMP friend FUT return INT.COMP.CLOSE feel
 
-13. **wa thia phe nophi shewo nai pho sano**
+13. **re thia phe nophi shewho nai pho sano**
     Q 2SG INT.COMP story true be INT.COMP.CLOSE know
 
 14. **lo shia phe mia to naphe pho to thilou**
@@ -234,13 +234,13 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 15. **mia phe nophi mioru nai pho ma phaelo**
     1SG INT.COMP story beautiful be INT.COMP.CLOSE NEG feel
 
-16. **shia sha mia wepu sho to haolu**
+16. **shia sha mia whepu sho to haolu**
     3SG QUOT.COMP 1SG go QUOT.COMP.CLOSE PST speak
 
 17. **melu sha sileta mioru nai sho to haolu**
     friend QUOT.COMP sun beautiful be QUOT.COMP.CLOSE PST speak
 
-18. **shia sha wa thia towe nai sho to thilou**
+18. **shia sha re thia towhe nai sho to thilou**
     3SG QUOT.COMP Q 2SG well be QUOT.COMP.CLOSE PST inquire
 
 19. **mia sha mia so turema sho to haolu**
@@ -273,69 +273,69 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 
 ## Part C: Error Correction
 
-31. **mia tha shia to wepu tho shelomu**
+31. **mia tha shia to whepu tho shelomu**
     (Missing `tho`)
 
-32. **mia phe shia to wepu pho phaelo**
+32. **mia phe shia to whepu pho phaelo**
     (Changed second `phe` to `pho`)
 
-33. **shia sha mia wepu sho haolu**
+33. **shia sha mia whepu sho haolu**
     (Missing `sho`)
 
 34. **whu nophi kealo miona**
     (Removed the borrowed `tho`: `whu` has no closer)
 
-35. **mia tha shia to wepu tho shelomu**
+35. **mia tha shia to whepu tho shelomu**
     (Reordered: embedded clause before main verb)
 
-36. **mia tha shia towe nai tho sano**
+36. **mia tha shia towhe nai tho sano**
     (Added `nai`: copula required)
 
-37. **mia phe shia to wepu pho phaelo**
-    (Removed `wa`: redundant inside `phe`/`pho`)
+37. **mia phe shia to whepu pho phaelo**
+    (Removed `re`: redundant inside `phe`/`pho`)
 
-38. **thia tha shia to wepu tho sano nela mia phe mia so turema pho phaelo**
+38. **thia tha shia to whepu tho sano nela mia phe mia so turema pho phaelo**
     (Simplified: nesting was malformed)
 
-39. **shia sha mia wepu sho haolu**
+39. **shia sha mia whepu sho haolu**
     (Reversed `sha` and `sho` order)
 
-40. **mia tha shia to wepu tho nohero**
+40. **mia tha shia to whepu tho nohero**
     (Removed extra `tho`: only one closer per opener)
 
 ## Part D: Gap Fill
 
-41. mia **tha** shia to wepu **tho** shelomu
+41. mia **tha** shia to whepu **tho** shelomu
 
 42. shia **sha** mia so turema **sho** to haolu
 
 43. mia **phe** pheralu so shua **pho** phaelo
 
-44. thia **tha** melu towe nai **tho** sano
+44. thia **tha** melu towhe nai **tho** sano
 
 45. **whu** nophi kealo miona
 
 46. lo mia **tha** shia **tha** melu to naphe **tho** sano **tho** phaelo
 
-47. shia **sha** wa thia wepu **sho** to thilou
+47. shia **sha** re thia whepu **sho** to thilou
 
-48. mia **tha** thia **tha** shia towe nai **tho** phaelo **tho** shelomu
+48. mia **tha** thia **tha** shia towhe nai **tho** phaelo **tho** shelomu
 
 ## Part E: Transformation
 
 50. **mia phe pheralu so shua pho phaelo**
     I wonder whether rain will come.
 
-51. **shia sha mia wepu sho to haolu**
+51. **shia sha mia whepu sho to haolu**
     They said: "I am leaving."
 
 52. **shia tha melu to naphe tho nohero**
     They believe that the friend helped.
 
-53. **lo mia phe nophi shewo nai pho ma sano**
+53. **lo mia phe nophi shewho nai pho ma sano**
     We don't know whether the story is true.
 
-54. **shia sha wa thia towe nai sho to thilou**
+54. **shia sha re thia towhe nai sho to thilou**
     She asked: "Are you well?"
 
 55. **thia tha shia loshi nai tho phaelo**
@@ -374,6 +374,6 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 64. **mia tha thia tha shia loshi nai tho phaelo tho nohero**
     I believe that you feel that they are happy.
 
-65. **whu tha melu towe nai tho sano miona mioru nai**
+65. **whu tha melu towhe nai tho sano miona mioru nai**
     The person who knows that the friend is well is beautiful.
 

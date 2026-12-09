@@ -23,7 +23,7 @@ Hold the two sentences side by side and the discipline appears: in both, the spe
 The same two words stand over a time phrase instead of a clause, and the pairing with tense is exact. `phoe` with a past verb reaches back:
 
 ```
-melu phoe wi philo to kamo.
+melu phoe ri philo to kamo.
 friend ANT two day PST arrive.
 (The friend arrived two days ago.)
 ```
@@ -31,7 +31,7 @@ friend ANT two day PST arrive.
 `pheo` with a future verb reaches forward:
 
 ```
-melu pheo wi philo so kamo.
+melu pheo ri philo so kamo.
 friend POST two day FUT arrive.
 (The friend arrives in two days.)
 ```
@@ -41,7 +41,7 @@ The past and future marks belong to `kamo`; the time phrase supplies only the di
 The phrase does not have to be counted. `pheo teku shemu` is after a short moment, `pheo laeno thimu` after a long time, and `phoe ra thimu` before that time. What it needs is a time noun at its head. English lets *after* lean on anything: after that, after tea, after the bridge. Phi asks which event came first and gives it a clause of its own:
 
 ```
-pheo shia ha to haolu mia to wepu.
+pheo shia ha to haolu mia to whepu.
 POST 3SG PROX PST speak 1SG PST go.
 (After they said this, I left.)
 ```
@@ -56,4 +56,4 @@ For each item, decide whether the frame takes `pheo` or `phoe`, then build the s
 2. First I prepare; then the guests come. Frame the guests' coming.
 3. Say that the rain fell two days ago.
 
-Answers: 1 `pheo lo phemi shua lo mia pharelo.` The coming is the earlier event, so `pheo` introduces it and the cooking follows. 2 `phoe lo phemi shua mia thilonu.` The same event is now the later reference point, so `phoe` introduces it and the preparing happens before it. The frame names the event it holds, not the order you happen to mention things in English. 3 `pheralu phoe wi philo to lepa.` `phoe` over the counted phrase reaches back, and past `to` belongs to the falling.
+Answers: 1 `pheo lo phemi shua lo mia pharelo.` The coming is the earlier event, so `pheo` introduces it and the cooking follows. 2 `phoe lo phemi shua mia thilonu.` The same event is now the later reference point, so `phoe` introduces it and the preparing happens before it. The frame names the event it holds, not the order you happen to mention things in English. 3 `pheralu phoe ri philo to lepa.` `phoe` over the counted phrase reaches back, and past `to` belongs to the falling.

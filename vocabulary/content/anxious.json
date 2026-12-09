@@ -1,9 +1,9 @@
 {
-  "word": "weshoru",
+  "word": "wheshoru",
   "gloss": "anxious",
-  "ipa": "/we̞.ˈʃo̞.ru/",
+  "ipa": "/ʍe̞.ˈʃo̞.ru/",
   "syllables": [
-    "we",
+    "whe",
     "sho",
     "ru"
   ],
@@ -11,12 +11,12 @@
   "search_terms": [
     "anxiety"
   ],
-  "description": "Unease that stays turned towards what may happen can leave someone 'weshoru' (anxious), particularly when the outcome or their capacity to meet it feels uncertain. 'luroi' (nervous) suits a particular exposed moment; anxiety can last beyond that moment and need not have one clear trigger.",
-  "articulatory_notes": "Round the lips for voiced 'w' and unround into middle-height front 'e'. Raise the front of the tongue towards the postalveolar region for 'sh', pass unvoiced air through the groove, and round into stressed 'o'. Tap or trill 'r' at the alveolar ridge and finish with high back rounded 'u'.",
-  "usage_notes": "With 'nai' (be), 'weshoru' predicates an anxious state. In nominal use, the same form is anxiety, which may be felt with 'phaelo'.",
+  "description": "Unease that stays turned towards what may happen can leave someone 'wheshoru' (anxious), particularly when the outcome or their capacity to meet it feels uncertain. 'luroi' (nervous) suits a particular exposed moment; anxiety can last beyond that moment and need not have one clear trigger.",
+  "articulatory_notes": "Round the lips for unvoiced 'wh' and unround into middle-height front 'e'. Raise the front of the tongue towards the postalveolar region for 'sh', pass unvoiced air through the groove, and round into stressed 'o'. Tap or trill 'r' at the alveolar ridge and finish with high back rounded 'u'.",
+  "usage_notes": "With 'nai' (be), 'wheshoru' predicates an anxious state. In nominal use, the same form is anxiety, which may be felt with 'phaelo'.",
   "examples": [
     {
-      "phi": "mia weshoru nai.",
+      "phi": "mia wheshoru nai.",
       "translation": "I am anxious."
     }
   ],

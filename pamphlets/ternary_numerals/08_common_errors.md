@@ -6,17 +6,17 @@ The numeral system's errors divide in two: forms the grammar forbids, and forms 
 
 **Wrong:**
 ```
-*ta shao ta shao lipha powea.
+*ta shao ta shao lipha powhea.
 ```
 
 **Right:**
 ```
-wi shao lipha powea.
+ri shao lipha powhea.
 two three-group LIFE.CLF egg.
 (Six eggs.)
 ```
 
-If three remain, another group has formed. `ta shao ta shao` (3 + 3) is not a number any more than "twelve-teen" is; the composition always uses the largest unit first and never repeats a unit. Six is two threes: `wi shao`. The same error at the next rung (`*wi phoi wi phoi` for 36) repairs to `ta lau ta phoi` (27 + 9).
+If three remain, another group has formed. `ta shao ta shao` (3 + 3) is not a number any more than "twelve-teen" is; the composition always uses the largest unit first and never repeats a unit. Six is two threes: `ri shao`. The same error at the next rung (`*ri phoi ri phoi` for 36) repairs to `ta lau ta phoi` (27 + 9).
 
 ### Error 2: units out of order
 
@@ -38,45 +38,45 @@ Largest unit first, always: the ladder descends. The wrong form is not ambiguous
 
 **Wrong (for the intended meaning):**
 ```
-*shao lipha powea.
+*shao lipha powhea.
 ```
 
-Intended as exactly three eggs. This form is grammatical, but it is Part 5's *about*: a bare scale unit gives an approximate magnitude around three. Exactly three is counted: `ta shao lipha powea.` The minimal pair matters in trade, recipes, and any context where the difference affects action; mixing them up is how a soup comes out wrong. Digit-then-unit for exact; bare unit for an estimate.
+Intended as exactly three eggs. This form is grammatical, but it is Part 5's *about*: a bare scale unit gives an approximate magnitude around three. Exactly three is counted: `ta shao lipha powhea.` The minimal pair matters in trade, recipes, and any context where the difference affects action; mixing them up is how a soup comes out wrong. Digit-then-unit for exact; bare unit for an estimate.
 
 ### Error 4: the classifier misfiled
 
 **Wrong (for the market's eggs):**
 ```
-wi themo powea.
+ri themo powhea.
 two THING.CLF egg.
 ```
 
-Grammatical, and for some eggs even right: the lexicon licenses `themo` for an egg counted as food or detached material. The market's eggs are meant for hatching, life in waiting, so `themo` misfiles them. Conversely, a branch in the woodpile has left `lipha` behind. The repair is not syntactic; it is the nature-now question from Part 3, asked of these eggs rather than eggs in general: *what is this, now?* When genuinely torn (a seed packet? cut flowers in water?), remember that classifiers are optional, and declining to classify is the honest form of not knowing: `wi powea` is always complete.
+Grammatical, and for some eggs even right: the lexicon licenses `themo` for an egg counted as food or detached material. The market's eggs are meant for hatching, life in waiting, so `themo` misfiles them. Conversely, a branch in the woodpile has left `lipha` behind. The repair is not syntactic; it is the nature-now question from Part 3, asked of these eggs rather than eggs in general: *what is this, now?* When genuinely torn (a seed packet? cut flowers in water?), remember that classifiers are optional, and declining to classify is the honest form of not knowing: `ri powhea` is always complete.
 
 ### Error 5: classifier disagreement across an operation
 
 **Wrong:**
 ```
-*wi himo phemi nela ta shao themo norola sholei.
+*ri himo phemi nela ta shao themo norola sholei.
 ```
 
-You cannot add two guests to three bowls: addition requires commensurable quantities. Count the guests, count the bowls, and relate them with an ordinary sentence (`theli phemi ta norola howela.` — each guest receives a bowl). This same-kind rule applies to addition and subtraction; multiplication uses a counted quantity plus a bare factor, and division may relate a total to differently classified recipients or groups.
+You cannot add two guests to three bowls: addition requires commensurable quantities. Count the guests, count the bowls, and relate them with an ordinary sentence (`theli phemi ta norola howhela.` — each guest receives a bowl). This same-kind rule applies to addition and subtraction; multiplication uses a counted quantity plus a bare factor, and division may relate a total to differently classified recipients or groups.
 
 ### Error 6: no operand boundary
 
 **Wrong (for 3 + 2):**
 ```text
-*ta shao wi sholei. ta shao wi kelai.
+*ta shao ri sholei. ta shao ri kelai.
 ```
 
 **Right:**
 ```text
-ta shao nela wi sholei. ta shao wi kelai.
+ta shao nela ri sholei. ta shao ri kelai.
 one three-group COORD two gather. one three-group two equals.
 (Three plus two results in five.)
 ```
 
-`ta shao wi` is the single numeral five, not an audible pair of operands. Rhythm, pause, and context are not grammatical boundaries. Arithmetic, equality, and magnitude comparison require `nela` between the two quantities.
+`ta shao ri` is the single numeral five, not an audible pair of operands. Rhythm, pause, and context are not grammatical boundaries. Arithmetic, equality, and magnitude comparison require `nela` between the two quantities.
 
 ### Error 7: ordering people
 
@@ -93,7 +93,7 @@ Legal, and sometimes exactly right: someone *is* first in line for soup. The gra
 
 **Grammatical, but unsupported in the stated scene:**
 ```
-ta rei ta lau wi phoi wi silero.
+ta rei ta lau ri phoi ri silero.
 ```
 
 One hundred twenty-eight stars, composed correctly, but the scene says nobody counted them. The problem is not precision itself; it is asserting evidence the speaker does not have. If only a rough scale is known, `rei silero` says so without claiming literal uncountability. Where someone truly counted (a scientific observation, a child's finished tally), the long exact form is the honest one, and its length is the price of knowing.

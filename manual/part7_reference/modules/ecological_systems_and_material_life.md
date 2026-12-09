@@ -13,14 +13,14 @@ The module does not replace what Phi already says about land, water, weather, an
 | Area | Core Phi resources |
 |---|---|
 | Land and water | `muila` earth or soil, `phialu` water, `luphore` river, `phuliro` stream, `thelomi` lake, `moriwhe` sea, `thula` spring, `kosha` field |
-| Sky and immediate conditions | `pheralu` rain, `sileta` sun, `howeli` wind, `neparu` cloud, `kurisha` storm, `howenu` weather, `sukaro` hot, `sulae` warm, `neri` cool, `pelui` cold, `wirua` wet, `kurathi` dry |
-| Living beings and places | `lima` alive, `lioru` life, `limoe` creature, `nolika` animal, `keshoa` reptile, `phireo` plant, `shiro` tree, `shelira` forest, `koshira` grove, `thepalu` garden, `tokemi` fungus |
+| Sky and immediate conditions | `pheralu` rain, `sileta` sun, `howheli` wind, `neparu` cloud, `kurisha` storm, `howhenu` weather, `sukaro` hot, `sulae` warm, `neri` cool, `pelui` cold, `whirua` wet, `kurathi` dry |
+| Living beings and places | `lima` alive, `lioru` life, `limoe` creature, `nolika` animal, `keshoa` reptile, `phiene` plant, `shiro` tree, `shelira` forest, `koshira` grove, `thepalu` garden, `tokemi` fungus |
 | Relations and transformations | `menui` dwell, `nuola` eat, `lumera` nourish, `panoru` support, `lorea` connect, `selu` flow, `kelu` become, `thuroa` grow, `lumeo` die, `morume` decompose, `nuri` cycle, `turema` return |
 | Care and renewal | `theama` care, `shorupo` protect, `thenoki` sustain, `talome` restore, `sunoe` regenerate, `thiranu` maintain, `shiroka` repair |
 | Evidence and decisions | `masue` measure, `somela` observe, `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `na` necessity, `sone` value, `soneho` tradeoff |
 | Matter and use | `muralo` material, `panuri` resource |
 
-Systems lends its own vocabulary for the mechanics underneath: `terura` system, `mirela` state, `pherami` dependency, `koewi` input, `thirulo` output, `sekaru` transfer, `turelo` feedback, `henora` capacity, `pemaru` hazard, `kisholu` specification. Borrowing a technical word does not by itself hand over an ecological conclusion.
+Systems lends its own vocabulary for the mechanics underneath: `terura` system, `mirela` state, `pherami` dependency, `koewhi` input, `thirulo` output, `sekaru` transfer, `turelo` feedback, `henora` capacity, `pemaru` hazard, `kisholu` specification. Borrowing a technical word does not by itself hand over an ecological conclusion.
 
 ## Additional roots in this learning path
 
@@ -30,7 +30,7 @@ Eleven roots widen the path beyond systems, processes, and observation.
 |---|---|---|
 | `moreke` | mammal; an endothermic animal class whose members nurse young with milk | Its definition identifies a class through bodily traits and includes humans without replacing `miona` person. |
 | `telame` | amphibian; an animal class whose life commonly crosses water and land | The class is useful when a habitat or life cycle matters, while frog and salamander names may remain exact source terms. |
-| `shaemu` | organic; living-derived or growth-formed | It describes matter and form through their relation to life; `woeli` natural remains broader. |
+| `shaemu` | organic; living-derived or growth-formed | It describes matter and form through their relation to life; `whoeli` natural remains broader. |
 | `nunoa` | forager; a gatherer of food from uncultivated land | Foraging joins ecological knowledge to practical work. Work, Craft, and Repair teaches the labor side of the same role. |
 | `telo` | farmer; a cultivator of land and food crops | Land, seasons, and living growth shape the role; its sustained labor places it in the Work module as well. |
 | `theluo` | steward; one who tends land, resources, or communities for others and the future | Stewardship crosses ecological care and collective responsibility, which also places the word in Commons. |
@@ -38,11 +38,11 @@ Eleven roots widen the path beyond systems, processes, and observation.
 | `lomathu` | manure; animal dung collected or kept for use on soil | The word follows a bodily material into land care, where storage, runoff, and its actual effects matter. |
 | `thapori` | thresh; release grain or seed from a harvested plant | Threshing stands between harvest and food preparation. Work teaches the repeated skilled action at the same material boundary. |
 | `shireku` | sift; separate loose material through a mesh | Sifting can sort grain, seed, soil, or another loose material without making the retained part waste. Household and Work share the word. |
-| `napewa` | husk; outer covering of a grain, seed, or fruit | The covering belongs to the plant before it becomes stored material, fuel, mulch, or something with no further intended use. |
+| `napewha` | husk; outer covering of a grain, seed, or fruit | The covering belongs to the plant before it becomes stored material, fuel, mulch, or something with no further intended use. |
 
 ## Grain after harvest
 
-A crop does not leap from field to loaf. `thapori` names the repeated work that frees grain from the harvested plant, `shireku` separates loose material through a mesh, and `napewa` names the covering that comes away. Each word keeps the material available for the next question: what was retained, what returned to the soil, and what was called waste.
+A crop does not leap from field to loaf. `thapori` names the repeated work that frees grain from the harvested plant, `shireku` separates loose material through a mesh, and `napewha` names the covering that comes away. Each word keeps the material available for the next question: what was retained, what returned to the soil, and what was called waste.
 
 ```
 lo miona napuro thapori.
@@ -62,20 +62,20 @@ None of these three words belongs to a module. Weather decides whether a trip le
 | `menuro` | noun | habitat; place and conditions supporting an organism | Habitat is a place plus its supporting conditions, and a season can change which is which. |
 | `likori` | noun | species; source-defined biological kind | The word takes no side on which species concept is correct; the exact taxonomic name stays exact. |
 | `liloni` | noun | population; organisms of one kind in a place and time | A population is one species in one place and time, narrower than the species itself. |
-| `liweso` | noun | ecological community; co-occurring populations in relation | Feeding, disease, competition, and mutual support can all belong to an ecological community; it is not `sila`. |
+| `liwheso` | noun | ecological community; co-occurring populations in relation | Feeding, disease, competition, and mutual support can all belong to an ecological community; it is not `sila`. |
 | `philima` | noun | biodiversity; living variation within a selected scope | Biodiversity always names a scope: richness, abundance, and genetic variation are not interchangeable measures. |
 | `luphano` | noun | watershed; land draining toward a shared outlet | A watershed follows drainage, not a political line on a map. |
-| `wiralu` | noun | runoff; water flowing across land or built surface | Runoff is water in motion across a surface, and it carries no verdict about pollution on its own. |
+| `whiralu` | noun | runoff; water flowing across land or built surface | Runoff is water in motion across a surface, and it carries no verdict about pollution on its own. |
 | `wheraku` | verb | erode; detach and transport earth or rock | Erosion is the detaching and carrying; `munari` is what it leaves behind. |
 | `munari` | noun | sediment; transported or deposited particles | Sediment is the particle, not the process that moved it, and not pollution by default. |
 | `meluri` | noun | climate; long-term distribution and pattern of weather | Climate is the pattern across years, never one day's weather standing in for it. |
-| `phaluwe` | verb | flood; water cover or overflow beyond usual bounds | A flood is water beyond its usual bounds; whether it is a disaster is a further claim. |
+| `phaluwhe` | verb | flood; water cover or overflow beyond usual bounds | A flood is water beyond its usual bounds; whether it is a disaster is a further claim. |
 | `kuramo` | noun | drought; prolonged water deficit | Drought is a prolonged deficit, not merely a dry day or a naturally arid place. |
 | `pesenu` | verb | pollute; cause environmental impairment through an agent | Pollution claims actual impairment, stronger than an agent's mere presence. |
 | `hisophi` | noun | contaminant; agent outside a stated expected condition | A contaminant is simply outside the expected condition; `pesenu` makes the stronger claim of actual impairment. |
 | `pekira` | adjective | toxic; capable of biological harm under exposure | Toxic is a capability under exposure, not proof that harm actually occurred. |
 | `nomiki` | noun | concentration; amount of an agent per stated medium | Concentration is always a ratio against a named medium, never a bare total. |
-| `perawi` | verb | expose; come into relevant contact with an agent | Exposure is contact; contact alone supplies neither dose nor harm. |
+| `perawhi` | verb | expose; come into relevant contact with an agent | Exposure is contact; contact alone supplies neither dose nor harm. |
 | `whemori` | noun | waste; material or energy assigned no further intended use | Waste is relational too: the same fallen branch can be waste to one process and habitat to another. |
 | `lurepa` | noun | nutrient; material required or used for biological function | A nutrient is defined by biological function, narrower than food in general. |
 | `tukelu` | verb | recycle; process discarded material into new input or material | Recycling requires real processing, distinct from simple direct reuse. |
@@ -85,19 +85,19 @@ None of these three words belongs to a module. Weather decides whether a trip le
 | `reteru` | noun | model; purpose-bounded representation of a system | A model represents a system for a purpose; it is never the system itself. |
 | `somethi` | verb | monitor; repeatedly observe and record for change or decision | Monitoring is repeated watching for a stated purpose, and it authorizes no watching of people. |
 | `sumeri` | noun | temperature; neutral thermal condition | Temperature identifies what can be compared or monitored; hot, warm, cool, and cold are judgements along that field. |
-| `wimura` | noun | humidity; water vapour in air | Humidity selects an atmospheric parameter; `wirua` can still describe damp air as it feels. |
+| `whimura` | noun | humidity; water vapour in air | Humidity selects an atmospheric parameter; `whirua` can still describe damp air as it feels. |
 | `keruma` | noun | illumination; light received at a place or surface | Illumination concerns received light; brightness and radiance describe the source or visible result. |
 
-The verbs in this table receive their event or result nouns through Phi's ordinary event-noun rule: `wheraku` can name erosion, `phaluwe` a flood, `pesenu` pollution, `perawi` exposure, `tukelu` recycling, and `somethi` monitoring. The adjective `pekira` likewise names toxicity through the quality-noun rule; its entry stays adjective-only, as the lexicon requires.
+The verbs in this table receive their event or result nouns through Phi's ordinary event-noun rule: `wheraku` can name erosion, `phaluwhe` a flood, `pesenu` pollution, `perawhi` exposure, `tukelu` recycling, and `somethi` monitoring. The adjective `pekira` likewise names toxicity through the quality-noun rule; its entry stays adjective-only, as the lexicon requires.
 
 ## Temperature, humidity, and illumination
 
 Hot weather, damp air, and a bright clearing are ordinary experiences, and Phi already describes them. Monitoring asks a different question. It needs to identify the condition that may vary before any speaker decides that the present temperature is hot, the humidity uncomfortable, or the illumination sufficient.
 
-`sumeri` names temperature as that neutral thermal condition. `wimura` selects water vapour in air, while `wirua` remains available for wet matter or air that feels damp. `keruma` follows light received at a place or surface; `kerui` brightness, `pholuo` luminosity, and `horae` radiance describe neighbouring visible qualities.
+`sumeri` names temperature as that neutral thermal condition. `whimura` selects water vapour in air, while `whirua` remains available for wet matter or air that feels damp. `keruma` follows light received at a place or surface; `kerui` brightness, `pholuo` luminosity, and `horae` radiance describe neighbouring visible qualities.
 
 ```
-lo mia ha sumeri nela ha wimura nela ha keruma somethi.
+lo mia ha sumeri nela ha whimura nela ha keruma somethi.
 PL 1SG PROX temperature COORD PROX humidity COORD PROX illumination monitor.
 (We monitor this temperature, this humidity, and this illumination.)
 ```
@@ -140,10 +140,10 @@ PROX population LOC habitat grow.
 (This population grows in the habitat.)
 ```
 
-`liweso` keeps the human-scale `sila` from quietly becoming a scientific category. An ecological community can include feeding, disease, competition, and mutual support, and plenty of its organisms never meet at all.
+`liwheso` keeps the human-scale `sila` from quietly becoming a scientific category. An ecological community can include feeding, disease, competition, and mutual support, and plenty of its organisms never meet at all.
 
 ```
-ha liweso lo liloni lorea.
+ha liwheso lo liloni lorea.
 PROX ecological community PL population connect.
 (This ecological community connects populations.)
 ```
@@ -166,16 +166,16 @@ PROX watershed river support.
 (This watershed supports the river.)
 ```
 
-`wiralu` is water crossing a surface, carrying sediment, nutrients, warmth, or nothing worth noting, and its presence alone proves neither pollution nor its source.
+`whiralu` is water crossing a surface, carrying sediment, nutrients, warmth, or nothing worth noting, and its presence alone proves neither pollution nor its source.
 
 ```
-ha wiralu lue kosha wea luphore selu.
+ha whiralu lue kosha tiu luphore selu.
 PROX runoff ABL field TOWARD river flow.
 (This runoff flows from the field toward the river.)
 ```
 
 ```
-wiralu munari kolame.
+whiralu munari kolame.
 runoff sediment carry.
 (The runoff carries sediment.)
 ```
@@ -192,24 +192,24 @@ Groundwater stays the transparent `muila phialu` (earth-water), its depth and mo
 
 ## Weather, climate, floods, and droughts
 
-`howenu` is the sky right now; `meluri` is the long pattern that today's sky belongs to, over a stated region and period. One day's weather can offer a data point toward a climate claim, but never the claim itself.
+`howhenu` is the sky right now; `meluri` is the long pattern that today's sky belongs to, over a stated region and period. One day's weather can offer a data point toward a climate claim, but never the claim itself.
 
 ```
-ha howenu sulae nai.
+ha howhenu sulae nai.
 PROX weather warm be.
 (This weather is warm.)
 ```
 
 ```
-ha meluri nela ha howenu senao ma nai.
+ha meluri nela ha howhenu senao ma nai.
 PROX climate COORD PROX weather same NEG be.
 (This climate and this weather are not the same.)
 ```
 
-`phaluwe` and `kuramo` name water past its usual bounds and water withheld too long, each measured against what a place normally expects. Neither word decides whether the event counts as a disaster, or who is responsible for it.
+`phaluwhe` and `kuramo` name water past its usual bounds and water withheld too long, each measured against what a place normally expects. Neither word decides whether the event counts as a disaster, or who is responsible for it.
 
 ```
-luphore kosha to phaluwe.
+luphore kosha to phaluwhe.
 river field PST flood.
 (The river flooded the field.)
 ```
@@ -238,7 +238,7 @@ dye stream pollute.
 (The dye pollutes the stream.)
 ```
 
-`pekira` is a capacity for harm under a stated exposure; `perawi` is the simpler fact of contact. A toxic agent may be present without any organism being exposed, and exposure alone determines neither dose nor effect.
+`pekira` is a capacity for harm under a stated exposure; `perawhi` is the simpler fact of contact. A toxic agent may be present without any organism being exposed, and exposure alone determines neither dose nor effect.
 
 ```
 ha hisophi pekira nai.
@@ -247,7 +247,7 @@ PROX contaminant toxic be.
 ```
 
 ```
-lo shalu ha hisophi perawi.
+lo shalu ha hisophi perawhi.
 PL fish PROX contaminant expose.
 (The fish are exposed to this contaminant.)
 ```
@@ -269,7 +269,7 @@ The exact value is preserved without being made to interpret itself. A claim of 
 `muralo` is matter simply under discussion. `panuri` and `whemori` describe its relation to a purpose, not what the material is in itself: the same fallen branch can be habitat in a grove, waste to one maintenance crew, and a resource to another.
 
 ```
-ha wolea shaemu muralo nai.
+ha wholea shaemu muralo nai.
 PROX wood organic material be.
 (Wood is organic material.)
 ```
@@ -301,7 +301,7 @@ PROX manure PROX field support.
 Core `morume` is the breakdown itself, biological or chemical; `lurepa` names a material by the biological function it serves. Decomposition can release nutrients, bind them, or carry them elsewhere, and the two words track different things even when they meet in the same pile of leaves.
 
 ```
-ha wolea si morume.
+ha wholea si morume.
 PROX wood IPFV decompose.
 (The wood is decomposing.)
 ```
@@ -378,21 +378,21 @@ Some ecological expressions remain clearer as combinations because their parts e
 | habitat, function, dependency, and interaction clauses | ecological niche | Keeps the organism and the dimension in question from hiding behind one label. |
 | dwelling clauses plus `norui` | species or population range | Keeps place, time, and life stage explicit rather than assumed. |
 | `muila phialu` | groundwater; earth-water | Claims no particular aquifer, flow path, or legal category. |
-| `wirua muila menuro` | wetland; wet-land habitat | Leaves the exact scientific or legal classification for when it matters. |
+| `whirua muila menuro` | wetland; wet-land habitat | Leaves the exact scientific or legal classification for when it matters. |
 | `phialu muo muila koema` | infiltration; water enters earth | States entry only, not recharge, rate, or destination. |
 | `sharoi sukaro mosha` | heatwave; period of excessive heat | Keeps the place, duration, and threshold available to state. |
 | `leiro thirulo` | emission; released output | Keeps the source, the agent, and the destination part of the sentence. |
 | `pesenu muralo` | pollutant; polluting material | Requires an actual pollution relation, not mere contamination. |
 | `shaemu muralo` | organic matter | Reuses existing vocabulary; exact fractions stay in the source record. |
 | `morume muila` | compost; rotted earth | Comes from base vocabulary; how the heap is managed and how far it has rotted are said beside it. |
-| `turema koewi` | reused material; returned input | Separates direct reuse from recycling through processing. |
+| `turema koewhi` | reused material; returned input | Separates direct reuse from recycling through processing. |
 | `nuola phaliso` | food web; eating network | Keeps organisms and feeding directions available to name. |
 | `litero henora` or `menuro henora` | ecological carrying capacity | Requires the population, function, and conditions to be stated. |
 | `mirela siru` | indicator; state marker | Separates the marker from the condition it is used to infer. |
-| `wireo mirela kethira` | forecast; infer a future state | Keeps a prediction bounded by evidence, not a guaranteed future. |
+| `whireo mirela kethira` | forecast; infer a future state | Keeps a prediction bounded by evidence, not a guaranteed future. |
 | `somethi mosha` | monitoring interval | Names the practice and its period together. |
 
-Infiltration and absorption can meet without becoming the same event. `phialu muo muila koema` follows water crossing into earth; `muila phialu wosanu` makes the earth the receiving subject and says that the water remains within it.
+Infiltration and absorption can meet without becoming the same event. `phialu muo muila koema` follows water crossing into earth; `muila phialu whosanu` makes the earth the receiving subject and says that the water remains within it.
 
 ## Source ecological information
 

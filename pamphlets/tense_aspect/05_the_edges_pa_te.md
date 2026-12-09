@@ -48,4 +48,4 @@ Here is the distinction that repays careful practice: ceasing is its own fact, s
 2. The wind ceases.
 3. I stopped singing. The song was not over. Say only what happened.
 
-Answers: 1 `lopia pa theo.` 2 `howeli te shua.` 3 `mia to te meliho.` Past, then the edge: the singing ceased at a past moment, and nothing in the sentence claims the song was complete. That silence is precision, not absence.
+Answers: 1 `lopia pa theo.` 2 `howheli te shua.` 3 `mia to te meliho.` Past, then the edge: the singing ceased at a past moment, and nothing in the sentence claims the song was complete. That silence is precision, not absence.

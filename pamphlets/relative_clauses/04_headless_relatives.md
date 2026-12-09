@@ -9,7 +9,7 @@ Sometimes the noun being described is obvious from context or intentionally left
 When the previous sentence establishes what you're talking about, repeating the noun can feel redundant:
 
 ```
-mia lo miona to nila. whu wei mia to haolu ha nai.
+mia lo miona to nila. whu seu mia to haolu ha nai.
 1SG PL person PST see. REL DAT 1SG PST speak PROX be.
 (I saw the people. The one who spoke to me is here.)
 ```
@@ -37,7 +37,7 @@ REL love understand wise be
 This isn't about a particular person. It's a general truth about anyone who understands love.
 
 ```
-whu shea kealo shea howela
+whu shea kealo shea howhela
 REL peace create peace receive
 (One who creates peace receives peace.)
 ```
@@ -81,7 +81,7 @@ mia whu thia to haolu shelomu
 ```
 
 ```
-whu naphe naphe howela
+whu naphe naphe howhela
 REL help help receive
 (One who helps receives help.)
 ```
@@ -99,7 +99,7 @@ REL NEG love alone be
 ```
 
 ```
-wa thia whu mia to kealo nila
+re thia whu mia to kealo nila
 Q 2SG REL 1SG PST create see
 (Do you see what I created?)
 ```
@@ -141,7 +141,7 @@ REL love understand wise be
 ```
 
 ```
-whu shea wilao shea nila
+whu shea whilao shea nila
 REL peace long-for peace see
 (One who longs for peace sees peace.)
 ```
@@ -155,7 +155,7 @@ REL NEG understand NEG know
 ### On action and consequence
 
 ```
-whu naphe naphe howela
+whu naphe naphe howhela
 REL help help receive
 (One who helps receives help.)
 ```
@@ -191,19 +191,19 @@ REL grow grow
 Using headless relatives to ask about identity or characteristics:
 
 ```
-wa whu ha kealo thia nai
+re whu ha kealo thia nai
 Q REL PROX create 2SG be
 (Are you the one who created this?)
 ```
 
 ```
-wa thia whu mia to nila sano
+re thia whu mia to nila sano
 Q 2SG REL 1SG PST see know
 (Do you know the one whom I saw?)
 ```
 
 ```
-wa whu shua shia nai
+re whu shua shia nai
 Q REL come 3SG be
 (Is the one who came them?)
 ```
@@ -231,7 +231,7 @@ The speaker has someone specific in mind.
 **Indefinite/Generic**, referring to anyone fitting the description:
 
 ```
-whu naphe naphe howela
+whu naphe naphe howhela
 REL help help receive
 (Anyone who helps receives help.)
 ```
@@ -245,7 +245,7 @@ Context usually makes the distinction clear. If a specific referent has been est
 ### The wise one
 
 ```
-mia phue miona wilao. whu phue nai shelomu.
+mia phue miona whilao. whu phue nai shelomu.
 1SG wise person long-for. REL wise be understand.
 (I long for a wise person. One who is wise understands.)
 
@@ -269,7 +269,7 @@ REL 2SG PST speak complex be. 1SG IPFV understand.
 ### Finding the one
 
 ```
-mia whu shea kealo wilao. wa thia whu mia wilao sano.
+mia whu shea kealo whilao. re thia whu mia whilao sano.
 1SG REL peace create long-for. Q 2SG REL 1SG long-for know.
 (I long for one who creates peace. Do you know the one I long for?)
 

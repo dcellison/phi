@@ -13,7 +13,7 @@
 ### Verse 1: The one seeking good
 
 ```
-[whu [welao thena sheraki] thesani phelu nela noalu ki kelu] miona ha thena na phoa. su shia po phoa. su shia serathi nai.
+[whu [whelao thena sheraki] thesani phelu nela noalu ki kelu] miona ha thena na phoa. su shia po phoa. su shia serathi nai.
 [REL [good thing search] skill hold COORD tranquil PFV become] person PROX thing NEC do. OPT 3SG POT do. OPT 3SG principled be.
 (The person who has skill in seeking what is good and has become tranquil must do this. May they be able to act. May they be principled.)
 fausboll: "1. Whatever is to be done by one who is skilful in seeking (what is) good, having attained that tran- quil state (of Nibbana) :—Let him be able and upright"
@@ -29,7 +29,7 @@ OPT 3SG proud NEG be.
 fausboll: "not proud,"
 ```
 
-**Notes:** The source opens forward, towards the qualities that follow, rather than announcing a universal duty to do everything that requires action. `ha thena`, this, preserves that gesture. In `welao thena sheraki`, a good thing is the object of the search; `thesani` gives the seeker skill in it, and `noalu ki kelu` makes tranquility a completed attainment. The tradition-specific name Nibbana remains in the citation beside the Phi. "Able" is `po` on `phoa`, while `serathi` gives "upright" the ethical integrity that honesty alone could not carry. Conscientiousness remains transparent: the person attends carefully to their own `sharino`, conscience.
+**Notes:** The source opens forward, towards the qualities that follow, rather than announcing a universal duty to do everything that requires action. `ha thena`, this, preserves that gesture. In `whelao thena sheraki`, a good thing is the object of the search; `thesani` gives the seeker skill in it, and `noalu ki kelu` makes tranquility a completed attainment. The tradition-specific name Nibbana remains in the citation beside the Phi. "Able" is `po` on `phoa`, while `serathi` gives "upright" the ethical integrity that honesty alone could not carry. Conscientiousness remains transparent: the person attends carefully to their own `sharino`, conscience.
 
 ### Verse 2: Few burdens
 
@@ -54,18 +54,18 @@ OPT 3SG ABOVE PL different person REFL NEG see.
 (May they not see themselves as above other people.)
 fausboll: "not arrogant,"
 
-su whau shia thoa lo lumani ro thalo shia lue wurashi ma phoa.
+su whau shia thoa lo lumani ro thalo shia lue whurashi ma phoa.
 OPT SIMUL 3SG AMONG PL family HAB walk 3SG ABL crave NEG do.
 (During their regular walks among families, may they not act from craving.)
 fausboll: "without (showing) greediness (when going his round) in families."
 ```
 
-**Notes:** "Easily supported" becomes support requiring little labour, not `henoi sano` (knowing enough). The source's few cares are `phina naseru`, few obligations; `whuo tupeka` then says that the person bears no burden. `phelo` does not appear: it means light in weight, so using it here would depend on an English homonym. The following predicate forces the possessive reading of `shia lo morae`, just as `mia lohau welao nai` means "my dog is good." Arrogance becomes the relation it asserts: the person sees themselves above other people. The outer `su` applies the wish to the whole simultaneous sentence: during regular walks among families, the person is not to act from `wurashi`, craving.
+**Notes:** "Easily supported" becomes support requiring little labour, not `henoi sano` (knowing enough). The source's few cares are `phina naseru`, few obligations; `whuo tupeka` then says that the person bears no burden. `phelo` does not appear: it means light in weight, so using it here would depend on an English homonym. The following predicate forces the possessive reading of `shia lo morae`, just as `mia lohau whelao nai` means "my dog is good." Arrogance becomes the relation it asserts: the person sees themselves above other people. The outer `su` applies the wish to the whole simultaneous sentence: during regular walks among families, the person is not to act from `whurashi`, craving.
 
 ### Verse 3: The wish for every creature
 
 ```
-su shia [whu lo phirae phue miona wei shia tha theali ma nai tho po shane] phoa ma phoa.
+su shia [whu lo phirae phue miona seu shia tha theali ma nai tho po shane] phoa ma phoa.
 OPT 3SG [REL PL different wise person DAT 3SG DECL.COMP fitting NEG be DECL.COMP.CLOSE POT tell] do NEG do.
 (May they not do a deed that other wise people can tell them is not fitting.)
 fausboll: "3. And let him not do anything mean for which others who are wise might reprove (him);"
@@ -96,7 +96,7 @@ UNIV alive person COORD UNIV alive creature.
 (All living people and all living creatures.)
 fausboll: "4. Whatever living beings there are,"
 
-[whu huwa nai] sola [whu kema nai].
+[whu huwha nai] sola [whu kema nai].
 [REL weak be] DISJ [REL strong be].
 (Those who are weak or those who are strong.)
 fausboll: "either feeble or strong,"
@@ -117,7 +117,7 @@ fausboll: "middle-sized, short,"
 fausboll: "small or large,"
 ```
 
-**Notes:** Fausböll's first pair is `huwa`, weak, and `kema`, strong; `welua` would mean easily damaged rather than feeble. The opening fragment names living people and other living creatures before the size list begins. Fausböll then uses both "great" and "large." Phi uses plain `whalo` for both rather than inventing a degree that the source does not state. The neutral noun lets `kesho ponalu` say middle size without calling the being large.
+**Notes:** Fausböll's first pair is `huwha`, weak, and `kema`, strong; `whelua` would mean easily damaged rather than feeble. The opening fragment names living people and other living creatures before the size list begins. Fausböll then uses both "great" and "large." Phi uses plain `whalo` for both rather than inventing a degree that the source does not state. The neutral noun lets `kesho ponalu` say middle size without calling the being large.
 
 ### Verse 5: Seen and unseen
 
@@ -127,12 +127,12 @@ fausboll: "small or large,"
 (Those who are seen or those who are not seen.)
 fausboll: "5. Either seen or which are not seen,"
 
-[whu wuero menui] sola [whu noshi menui].
+[whu whuero menui] sola [whu noshi menui].
 [REL far dwell] DISJ [REL near dwell].
 (Those who dwell far away or those who dwell nearby.)
 fausboll: "and which live far (or) near,"
 
-[whu ki thowia] sola [whu wea thowia shua].
+[whu ki thowhia] sola [whu tiu thowhia shua].
 [REL PFV born] DISJ [REL TOWARD born come].
 (Those who have been born or those who are coming toward birth.)
 fausboll: "either born or seeking birth,"
@@ -143,7 +143,7 @@ OPT UNIV person COORD UNIV creature joy heart hold.
 fausboll: "may al] creatures be happy-minded."
 ```
 
-**Notes:** The passive relatives set the seen and unseen beside each other as equal categories. `wuero menui` and `noshi menui` use the distance adjectives as manner descriptions of dwelling, without placing an adjective after `mua` as though it were a location noun. The perfective `ki` makes birth complete for the first group. `wea thowia shua` means coming toward birth. Birth lies ahead of the second group, but the phrase assigns them no desire or intention.
+**Notes:** The passive relatives set the seen and unseen beside each other as equal categories. `whuero menui` and `noshi menui` use the distance adjectives as manner descriptions of dwelling, without placing an adjective after `mua` as though it were a location noun. The perfective `ki` makes birth complete for the first group. `tiu thowhia shua` means coming toward birth. Birth lies ahead of the second group, but the phrase assigns them no desire or intention.
 
 ### Verse 6: No deception or contempt
 
@@ -158,7 +158,7 @@ OPT NONE person LOC UNIV place different person small see.
 (May no person anywhere regard another person with contempt.)
 fausboll: "let him not despise (another) in any place,"
 
-su mawha miona lue korua therona sola lue laeno thimu korua therona wei phirae miona peloma pula.
+su mawha miona lue korua therona sola lue laeno thimu korua therona seu phirae miona peloma pula.
 OPT NONE person ABL heart fire DISJ ABL long time heart fire DAT different person harmful wish.
 (May no person wish harm on another person, whether from anger or from long-held anger.)
 fausboll: "let him not out of anger or resentment wish harm to another."
@@ -169,23 +169,23 @@ fausboll: "let him not out of anger or resentment wish harm to another."
 ### Verse 7: The unbounded friendly mind
 
 ```
-thowia phao miso lioru mua pukea nai. shia sui ha pukea miso ta lopia shorupo.
+thowhia phao miso lioru mua pukea nai. shia sui ha pukea miso ta lopia shorupo.
 born parent REFL life LOC danger be. 3SG DUR PROX danger REFL one child protect.
 (A birth parent's own life is in danger. During this danger, they protect their one child.)
 fausboll: "7, As a mother at the risk of her life watches over her own child, her only child,"
 
-su theula miona phea ha shorupo wea theula miona nela wea theula limoe [mawha norui lothea korua] sorila.
+su theula miona phea ha shorupo tiu theula miona nela tiu theula limoe [mawha norui lothea korua] sorila.
 OPT UNIV person AS PROX protect TOWARD UNIV person COORD TOWARD UNIV creature [NONE boundary love heart] cultivate.
 (Like this act of protection, may every person cultivate a loving heart without boundary toward every person and every creature.)
 fausboll: "so also let every one cultivate a boundless (friendly) mind towards all beings."
 ```
 
-**Notes:** `thowia phao`, birth parent, describes the source's maternal relation without creating a universal gender class. The parent's own life is in danger; it does not become the instrument of protection. `sui ha pukea` keeps the protection within that danger, while `miso ta lopia` states both "own child" and the exact count of one. Phi does not place restrictive `li` on a quantity, so the count itself does the work of "only child." `phea ha shorupo`, like this protection, attaches the comparison to the instruction instead of leaving the simile as a detached fragment. The main predicate is Fausböll's own verb, `sorila`, cultivate. Its object is `mawha norui lothea korua`, a loving heart with no boundary, and its two `wea` phrases include people as well as other creatures.
+**Notes:** `thowhia phao`, birth parent, describes the source's maternal relation without creating a universal gender class. The parent's own life is in danger; it does not become the instrument of protection. `sui ha pukea` keeps the protection within that danger, while `miso ta lopia` states both "own child" and the exact count of one. Phi does not place restrictive `li` on a quantity, so the count itself does the work of "only child." `phea ha shorupo`, like this protection, attaches the comparison to the instruction instead of leaving the simile as a detached fragment. The main predicate is Fausböll's own verb, `sorila`, cultivate. Its object is `mawha norui lothea korua`, a loving heart with no boundary, and its two `tiu` phrases include people as well as other creatures.
 
 ### Verse 8: Above, below, and across
 
 ```
-su shia wea theula lokue lothea sorila.
+su shia tiu theula lokue lothea sorila.
 OPT 3SG TOWARD UNIV place love cultivate.
 (May they cultivate love toward every place.)
 fausboll: "8. And let him cultivate goodwill towards all the world,"
@@ -216,18 +216,18 @@ fausboll: "without hatred, without enmity."
 ### Verse 9: Devotion while awake
 
 ```
-su shia sui [whano sola thalo sola meilo sola ruemi] sui theula waeli thimu wei ha korua miso menai.
+su shia sui [whano sola thalo sola meilo sola ruemi] sui theula whaene thimu seu ha korua miso menai.
 OPT 3SG DUR [stand DISJ walk DISJ sit DISJ lie down] DUR UNIV conscious time DAT PROX heart REFL dedicate.
 (While standing, walking, sitting, or lying down, throughout all conscious time, may they dedicate themselves to this heart.)
 fausboll: "9. Standing, walking or sitting or lying, as long as he be awake, let him devote himself to this mind ;"
 
-ha liona ruela mua ha muila mo ko welao ti nai.
+ha liona ruela mua ha muila mo ko whelao ti nai.
 PROX live path LOC PROX earth CMPR FOC good REP be.
 (This way of living is said to be the best on this earth.)
 fausboll: "this (way of) living they say is the best in this world."
 ```
 
-**Notes:** The first `sui` places devotion within every listed posture. The second governs `theula waeli thimu`, all conscious time, and says how long without trusting "during consciousness" to imply the whole span. `lu` is not used because the source gives duration, not a condition. The object of devotion is the heart cultivated in the preceding verses, and `wei ha korua miso menai` says that the practitioner dedicates themself to it. `liona ruela` makes the source's "way of living" explicit. The reportative `ti` marks the superlative as something said by others.
+**Notes:** The first `sui` places devotion within every listed posture. The second governs `theula whaene thimu`, all conscious time, and says how long without trusting "during consciousness" to imply the whole span. `lu` is not used because the source gives duration, not a condition. The object of devotion is the heart cultivated in the preceding verses, and `seu ha korua miso menai` says that the practitioner dedicates themself to it. `liona ruela` makes the source's "way of living" explicit. The reportative `ti` marks the superlative as something said by others.
 
 ### Verse 10: Insight and the end of return
 
@@ -242,13 +242,13 @@ shia sholu sorame phelu.
 (They have complete insight.)
 fausboll: "endowed with (perfect) vision,"
 
-pheo shia [lo morae nirelo wurashi] shena ka nai shia mawha thimu muo thowia phao mokura so turema.
+pheo shia [lo morae nirelo whurashi] shena ka nai shia mawha thimu muo thowhia phao mokura so turema.
 POST 3SG [PL sense pleasant crave] calm CAUS be 3SG NONE time INTO born parent belly FUT return.
 (After they calm the craving for sensory pleasures, they will never return into a birth parent's belly.)
 fausboll: "after subduing greediness for sensual pleasures, will never again go to a mother’s womb."
 ```
 
-**Notes:** `remo kire`, thought-shapes, is the registered composition for fixed views; `ma phelu` says that the person does not hold them. `taleri` gives virtue its own quality rather than replacing a disposition with one well-judged act. `sholu sorame` is complete insight; it accounts for perfection and the depth of vision. `lo morae nirelo` names sensory pleasures, and the event noun of `wurashi` names craving for them. Causative `shena ka nai` calms that craving, a Phi rendering of subduing that does not borrow domination as a metaphor for the mind. `mawha thimu` says never, `turema` says return, and future `so` marks the prediction. `thowia phao mokura`, a birth parent's belly, keeps the womb concrete without pre-empting Phi's separate, scenario-led work on reproductive anatomy.
+**Notes:** `remo kire`, thought-shapes, is the registered composition for fixed views; `ma phelu` says that the person does not hold them. `taleri` gives virtue its own quality rather than replacing a disposition with one well-judged act. `sholu sorame` is complete insight; it accounts for perfection and the depth of vision. `lo morae nirelo` names sensory pleasures, and the event noun of `whurashi` names craving for them. Causative `shena ka nai` calms that craving, a Phi rendering of subduing that does not borrow domination as a metaphor for the mind. `mawha thimu` says never, `turema` says return, and future `so` marks the prediction. `thowhia phao mokura`, a birth parent's belly, keeps the womb concrete without pre-empting Phi's separate, scenario-led work on reproductive anatomy.
 
 ---
 
@@ -257,7 +257,7 @@ fausboll: "after subduing greediness for sensual pleasures, will never again go 
 ```
 lothea thole
 
-[whu [welao thena sheraki] thesani phelu nela noalu ki kelu] miona ha thena na phoa.
+[whu [whelao thena sheraki] thesani phelu nela noalu ki kelu] miona ha thena na phoa.
 su shia po phoa. su shia serathi nai.
 su shia miso sharino thesa theonu.
 su shia moli haolu. su shia moli nai. su shia thoruna ma nai.
@@ -266,43 +266,43 @@ su shia nuloe nai. su shia roe phina riola se panoru.
 su shia phina naseru phelu. su shia whuo tupeka nai.
 su shia lo morae shena nai. su shia phue nai.
 su shia leo lo phirae miona miso ma nila.
-su whau shia thoa lo lumani ro thalo shia lue wurashi ma phoa.
+su whau shia thoa lo lumani ro thalo shia lue whurashi ma phoa.
 
-su shia [whu lo phirae phue miona wei shia tha theali ma nai tho po shane] phoa ma phoa.
+su shia [whu lo phirae phue miona seu shia tha theali ma nai tho po shane] phoa ma phoa.
 su theula miona nela theula limoe siora nai.
 su theula miona nela theula limoe shurano nai.
 su theula miona nela theula limoe siora korua phelu.
 
 theula lima miona nela theula lima limoe.
-[whu huwa nai] sola [whu kema nai].
+[whu huwha nai] sola [whu kema nai].
 [whu laeno nai] sola [whu whalo nai].
 [whu kesho ponalu phelu] sola [whu teku nai].
 [whu thiku nai] sola [whu whalo nai].
 
 [whu se nila] sola [whu se ma nila].
-[whu wuero menui] sola [whu noshi menui].
-[whu ki thowia] sola [whu wea thowia shua].
+[whu whuero menui] sola [whu noshi menui].
+[whu ki thowhia] sola [whu tiu thowhia shua].
 su theula miona nela theula limoe siora korua phelu.
 
 su mawha miona roe peshu phirae miona phelira ka nai.
 su mawha miona mua theula lokue phirae miona thiku nila.
-su mawha miona lue korua therona sola lue laeno thimu korua therona wei phirae miona peloma pula.
+su mawha miona lue korua therona sola lue laeno thimu korua therona seu phirae miona peloma pula.
 
-thowia phao miso lioru mua pukea nai. shia sui ha pukea miso ta lopia shorupo.
-su theula miona phea ha shorupo wea theula miona nela wea theula limoe [mawha norui lothea korua] sorila.
+thowhia phao miso lioru mua pukea nai. shia sui ha pukea miso ta lopia shorupo.
+su theula miona phea ha shorupo tiu theula miona nela tiu theula limoe [mawha norui lothea korua] sorila.
 
-su shia wea theula lokue lothea sorila.
+su shia tiu theula lokue lothea sorila.
 su shia [mawha norui lothea korua] sorila.
 su shia leo muila nela phou muila nela thue muila ha korua sorila.
 su ha korua noraku ma nai.
 su ha korua whuo laeno thimu korua therona nai. su ha korua whuo nua lo phirae miona peloma lorea nai.
 
-su shia sui [whano sola thalo sola meilo sola ruemi] sui theula waeli thimu wei ha korua miso menai.
-ha liona ruela mua ha muila mo ko welao ti nai.
+su shia sui [whano sola thalo sola meilo sola ruemi] sui theula whaene thimu seu ha korua miso menai.
+ha liona ruela mua ha muila mo ko whelao ti nai.
 
 [whu lo remo kire ma phelu] miona taleri nai.
 shia sholu sorame phelu.
-pheo shia [lo morae nirelo wurashi] shena ka nai shia mawha thimu muo thowia phao mokura so turema.
+pheo shia [lo morae nirelo whurashi] shena ka nai shia mawha thimu muo thowhia phao mokura so turema.
 ```
 
 ---
@@ -319,22 +319,22 @@ The gap log records each place where Phi composes or narrows Fausböll's wording
 | easily supported | `roe phina riola se panoru` | The support requires little labor. |
 | few cares | `phina naseru phelu` | The cares narrow to obligations; `whuo tupeka` states "unburdened" directly. |
 | not arrogant | `leo lo phirae miona miso ma nila` | The source's negative quality becomes its relation: the person does not see themself above other people. |
-| greediness on the family round | `whau ... ro thalo ... lue wurashi ma phoa` | The habitual walk remains simultaneous with an instruction not to act from craving. |
+| greediness on the family round | `whau ... ro thalo ... lue whurashi ma phoa` | The habitual walk remains simultaneous with an instruction not to act from craving. |
 | mean; reprove | an unfitting deed that other wise people might `shane` to the practitioner | "Unfitting" is milder and more contextual than "mean"; direct telling preserves the social address of reproof without adding a dedicated verb. |
 | all beings | `theula miona nela theula limoe` | Phi names people and other creatures separately because unqualified `limoe` normally points beyond human persons. |
 | great; large | `whalo`; `whalo` | Phi uses the same ordinary size word for both and does not add intensity merely to preserve two English labels. |
-| seeking birth | `wea thowia shua` | The not-yet-born come toward birth without being assigned an intention. |
+| seeking birth | `tiu thowhia shua` | The not-yet-born come toward birth without being assigned an intention. |
 | deceive another | `roe peshu phirae miona phelira ka nai` | Deliberate deception causes the other person to be mistaken. |
 | anger; resentment; hatred; enmity | `korua therona`; `laeno thimu korua therona`; `nua lo phirae miona peloma lorea` | Anger is heart-fire, resentment and hatred add duration, and enmity becomes a harmful connection with other people. |
-| mother | `thowia phao` | Birth parent states the relevant relation without adding a gender class. |
+| mother | `thowhia phao` | Birth parent states the relevant relation without adding a gender class. |
 | only child | `miso ta lopia` | Exact one carries the quantity; Phi does not place restrictive `li` on a number. |
 | world | `theula lokue` | Every place renders the world's extent distributively. |
 | across | `thue muila` | Phi says through the earth; it does not encode the source's transverse reading exactly. |
 | unobstructed | `noraku ma` | Negated "blocked" states the absence of obstruction directly. |
-| as long as awake | `sui theula waeli thimu` | The universal quantity makes the whole span of conscious time explicit. |
+| as long as awake | `sui theula whaene thimu` | The universal quantity makes the whole span of conscious time explicit. |
 | philosophical views | `remo kire` | The registered thought-shapes are fixed views. |
 | virtuous | `taleri` | A Philosophical Reasoning adjective and its quality noun carry the source's ethical disposition. |
 | perfect vision | `sholu sorame` | Complete insight accounts for vision and its perfection. |
-| greed for sensual pleasures | `lo morae nirelo wurashi shena ka nai` | Sensory pleasure stays distinct from craving; causative calm renders subduing without a domination metaphor. |
-| a mother's womb; never again | `thowia phao mokura`; `mawha thimu ... so turema` | A birth parent's belly is the nearest available anatomy; the prediction of no return remains explicit. |
-| optional vocabulary | `thesani`; `naseru`; `sharino`; `serathi`; `taleri`; `wurashi` | The translation uses the full lexicon. Skill and obligation come from their existing paths; conscience, integrity, virtue, and craving use the modules in which their distinctions belong. |
+| greed for sensual pleasures | `lo morae nirelo whurashi shena ka nai` | Sensory pleasure stays distinct from craving; causative calm renders subduing without a domination metaphor. |
+| a mother's womb; never again | `thowhia phao mokura`; `mawha thimu ... so turema` | A birth parent's belly is the nearest available anatomy; the prediction of no return remains explicit. |
+| optional vocabulary | `thesani`; `naseru`; `sharino`; `serathi`; `taleri`; `whurashi` | The translation uses the full lexicon. Skill and obligation come from their existing paths; conscience, integrity, virtue, and craving use the modules in which their distinctions belong. |

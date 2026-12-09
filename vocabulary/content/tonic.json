@@ -1,9 +1,9 @@
 {
-  "word": "wenu",
+  "word": "whenu",
   "gloss": "tonic",
-  "ipa": "/ˈwe̞.n̪u/",
+  "ipa": "/ˈʍe̞.n̪u/",
   "syllables": [
-    "we",
+    "whe",
     "nu"
   ],
   "pos": "noun",
@@ -11,12 +11,12 @@
     "restorative drink",
     "medicinal drink"
   ],
-  "description": "A 'wenu' is a medicinal drink prepared to restore or maintain strength. The word records the drink's intended use, not proof that it works. Compared with 'nepha' (medicine), tonic selects a drink; 'thelai' (balm) is applied to the body instead.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then unround into stressed true-mid front 'e'. Place the tongue tip against the backs of the upper teeth for voiced dental 'n', carry the voice through the nose, and finish with high-back rounded 'u'.",
+  "description": "A 'whenu' is a medicinal drink prepared to restore or maintain strength. The word records the drink's intended use, not proof that it works. Compared with 'nepha' (medicine), tonic selects a drink; 'thelai' (balm) is applied to the body instead.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then unround into stressed true-mid front 'e'. Place the tongue tip against the backs of the upper teeth for voiced dental 'n', carry the voice through the nose, and finish with high-back rounded 'u'.",
   "usage_notes": "One prepared drink is countable; the same noun can refer to tonic as a substance. The source records who made it and how, together with its ingredients, evidence, and instructions.",
   "examples": [
     {
-      "phi": "mia wenu milau.",
+      "phi": "mia whenu milau.",
       "translation": "I drink tonic."
     }
   ],

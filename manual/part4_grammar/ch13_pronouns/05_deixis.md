@@ -16,7 +16,7 @@ With **nai**, it supplies the location predicate *here*:
 
 **ha shiro mioru nai.** — This tree is beautiful.
 
-**wa thia ha womu sano.** — Do you know this home?
+**re thia ha whomu sano.** — Do you know this home?
 
 The open breath and vowel arrive almost together in **ha**. That immediacy can be a modest whole-word mnemonic for the nearer form.
 
@@ -34,7 +34,7 @@ With **nai**, it supplies *there*:
 
 **ra shiro ru whalo nai.** — That tree is very large.
 
-**wa thia ra womu sano.** — Do you know that home?
+**re thia ra whomu sano.** — Do you know that home?
 
 The tap or trill at the beginning gives **ra** a distinct physical gesture. A learner may hear distance in that movement, but the association belongs to the whole-word mnemonic; **r** itself has no distance.
 
@@ -44,7 +44,7 @@ The tap or trill at the beginning gives **ra** a distinct physical gesture. A le
 
 **ha lo melu** — these friends
 
-**ra nu wi shiro** — that second tree
+**ra nu ri shiro** — that second tree
 
 They do not change for number. The surrounding noun phrase supplies singular or plural reference.
 

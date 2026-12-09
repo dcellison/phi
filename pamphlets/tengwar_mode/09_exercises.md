@@ -7,16 +7,16 @@ Answers follow at the end. Parts A through D ask you to work from the table in c
 1. What tengwa carries `k`?
 2. What sound does hyarmen carry?
 3. What tengwa carries `sh`?
-4. What sound does vala carry?
+4. What sound does hwesta carry?
 5. What tengwa carries `n`?
 
 **Part B: Place the tehta.** For each word, say which vowel rides above which consonant, left to right. None of these five have a hiatus.
 
 6. `melu`
-7. `manuwe`
+7. `manuwhe`
 8. `shonela`
 9. `keruko`
-10. `towe`
+10. `towhe`
 
 **Part C: Find the hiatus.** Each word carries exactly one hiatus. Name the tengwa that carries it and which vowel rides above, which below.
 
@@ -48,9 +48,9 @@ Answers follow at the end. Parts A through D ask you to work from the table in c
 
 ## Answer key
 
-**Part A.** 1: calma. 2: h. 3: harma. 4: w. 5: númen.
+**Part A.** 1: calma. 2: h. 3: harma. 4: wh. 5: númen.
 
-**Part B.** 6: `melu`: m carries e, l carries u. 7: `manuwe`: m carries a, n carries u, w carries e. 8: `shonela`: sh carries o, n carries e, l carries a. 9: `keruko`: k carries e, r carries u, k carries o. 10: `towe`: t carries o, w carries e.
+**Part B.** 6: `melu`: m carries e, l carries u. 7: `manuwhe`: m carries a, n carries u, wh carries e. 8: `shonela`: sh carries o, n carries e, l carries a. 9: `keruko`: k carries e, r carries u, k carries o. 10: `towhe`: t carries o, wh carries e.
 
 **Part C.** 11: `nomei`: malta carries the hiatus, e above, i below (númen, first, carries only o). 12: `hurao`: órë carries the hiatus, a above, o below (the r is internal, so órë, not rómen; this item also belongs to Part D). 13: `maeli`: malta carries the hiatus, a above, e below. 14: `phelui`: lambë carries the hiatus, u above, i below. 15: `whunei`: númen carries the hiatus, e above, i below.
 

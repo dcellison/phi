@@ -12,12 +12,12 @@ The module does not replace what Phi already says about community and shared lif
 
 | Area | Core Phi resources |
 |---|---|
-| Community and shared life | `sila` community, `punoa` society, `wema` belong, `miona` person, `lo` plural, `nuawe` together, `wesoma` mutual |
+| Community and shared life | `sila` community, `punoa` society, `whema` belong, `miona` person, `lo` plural, `nuawhe` together, `whesoma` mutual |
 | Deliberation and dialogue | `lona` meeting, `shareo` discuss, `thilou` inquire, `lilea` clarify, `lonae` respond, `numike` negotiate, `whakeru` object |
-| Participation and stance | `pawela` participate, `shorema` contribute, `lesawi` consent, `kanu` choose, `nawo` agree, `rilano` refuse, `kelomi` accept, `thekao` acknowledge, `ralu` free, `nawea` respect |
-| Resources and distribution | `phelu` hold, `phowe` share, `phanoi` portion, `loa` give, `howela` receive, `phelona` require, `henoi` enough, `panuri` resource, `theula` all, `theli` each |
-| Values and reasoning | `thua` fair, `theloma` justice, `kolo` equal, `sone` value, `peloma` harmful, `serathi` principled, `sherewa` claim, `thesori` evidence, `remotha` reason, `kirema` criterion, `soneho` tradeoff, `manawi` compromise |
-| Commitment and response | `seruni` commit, `thonai` responsible, `kanelu` err, `shiroka` repair, `talome` restore, `warosha` reconcile, `tholira` forgive, `ka` cause, `na` necessity, `po` possibility |
+| Participation and stance | `pawhela` participate, `shorema` contribute, `lesawhi` consent, `kanu` choose, `nawho` agree, `rilano` refuse, `kelomi` accept, `thekao` acknowledge, `ralu` free, `nawhea` respect |
+| Resources and distribution | `phelu` hold, `phowhe` share, `phanoi` portion, `loa` give, `howhela` receive, `phelona` require, `henoi` enough, `panuri` resource, `theula` all, `theli` each |
+| Values and reasoning | `thua` fair, `theloma` justice, `kolo` equal, `sone` value, `peloma` harmful, `serathi` principled, `sherewha` claim, `thesori` evidence, `remotha` reason, `kirema` criterion, `soneho` tradeoff, `manawhi` compromise |
+| Commitment and response | `seruni` commit, `thonai` responsible, `kanelu` err, `shiroka` repair, `talome` restore, `wharosha` reconcile, `tholira` forgive, `ka` cause, `na` necessity, `po` possibility |
 | Information and change | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `shane` tell, `thekiro` write, `sirami` record, `siru` marker, `sano` know, `helui` change, and separately preserved source material |
 | Power and safety | `kawhera` coerce, `whepelo` retaliate |
 
@@ -30,7 +30,7 @@ Twelve established words give the path its concrete collective forms, group role
 | Phi | Working sense | Why it belongs here |
 |---|---|---|
 | `kathu` | seal; an authenticating mark or the device that makes it | Official authentication belongs near records, roles, and institutional claims. The same word can still describe closure. |
-| `kowela` | council; a deliberative collective body | A council is more specific than a meeting: it persists as a body and may claim a decision role. |
+| `kowhela` | council; a deliberative collective body | A council is more specific than a meeting: it persists as a body and may claim a decision role. |
 | `laenu` | commons; land, space, or resources held for a community | Shared holding raises membership, allocation, stewardship, and authority questions without answering them. |
 | `shalimo` | alliance; a chosen group organized around a shared cause | The alliance is the continuing bond, not the meeting where its members speak. |
 | `serathi` | principled; faithful to stated ethical commitments in conduct | Integrity matters when a person or institution keeps an announced commitment after doing so becomes inconvenient. |
@@ -50,14 +50,14 @@ Neither word belongs to a module. A person may write down what happened before a
 
 | Phi | Part of speech | Working sense | Essential contrast |
 |---|---|---|---|
-| `wemari` | noun | member; recognized participant under stated criteria | Membership is recognized under a criterion; belonging (`wema`) needs none. |
+| `whemari` | noun | member; recognized participant under stated criteria | Membership is recognized under a criterion; belonging (`whema`) needs none. |
 | `shalori` | verb | represent; act or communicate on behalf of another | Representing someone is not resembling them, and the standing always has a scope. |
 | `punoki` | noun | institution; continuing organized social arrangement | An institution outlives any one meeting; a label does not make it just. |
-| `kowanu` | noun | governance; continuing arrangement for collective decisions and practice | Governance can include several institutions or none; the word grants no legitimacy. |
+| `kowhanu` | noun | governance; continuing arrangement for collective decisions and practice | Governance can include several institutions or none; the word grants no legitimacy. |
 | `sithora` | noun | role; defined institutional or social position | A role is a position, never the person who currently fills it. |
 | `loatho` | verb | delegate; entrust bounded action or authority | Delegation entrusts a bounded task; the accountability stays with whoever entrusted it. |
 | `karami` | noun | authority; claimed or recognized power to decide or act | Authority is claimed power; `kirethu` (legitimate) asks whether the claim holds. |
-| `kanuwa` | verb | authorize; grant bounded permission or power | Authorization grants a scope; it neither proves competence nor asks the affected person. |
+| `kanuwha` | verb | authorize; grant bounded permission or power | Authorization grants a scope; it neither proves competence nor asks the affected person. |
 | `norulo` | noun | jurisdiction; claimed scope of authority | Jurisdiction is the reach an authority claims, not the reach it actually has. |
 | `kirethu` | adjective | legitimate; justified under stated criteria | Legitimacy asks by whose criteria, which is why the question is worth asking aloud. |
 | `nasholu` | noun | rule; normative requirement, permission, or prohibition | A rule says what should happen; whether it does is a separate fact. |
@@ -65,7 +65,7 @@ Neither word belongs to a module. A person may write down what happened before a
 | `repora` | verb | propose; present a possible collective action | A proposal is only ever a possibility on the table. |
 | `norathu` | noun | procedure; specified ordered collective process | A procedure is the steps; following every one proves nothing about the outcome. |
 | `kanuro` | noun | decision; choice given settled or actionable status | A decision can be contested and still be a decision. |
-| `naweso` | noun | consensus; stated collective decision condition | Consensus is a bounded procedural fact, not a feeling of harmony in the room. |
+| `nawheso` | noun | consensus; stated collective decision condition | Consensus is a bounded procedural fact, not a feeling of harmony in the room. |
 | `kasira` | verb | vote; formally register a choice or stance | A vote is one registered stance; `makelu` (abstain) registers none at all. |
 | `makelu` | verb | abstain; formally register no selection | Abstaining is a choice to register nothing, distinct from refusal or absence. |
 | `phanuli` | verb | allocate; assign resources, access, time, or burdens | Allocation assigns; whether the assignment is fair is `thua`'s question, not this word's. |
@@ -75,7 +75,7 @@ Neither word belongs to a module. A person may write down what happened before a
 | `lothoni` | adjective | accountable; required to answer and undergo review | Accountable means owing an answer, not the same as having caused the harm. |
 | `helolu` | verb | redress; act to address institutional or social harm | Redress answers a harm; it need not erase the loss to count. |
 | `nashaku` | verb | enforce; act in relation to compliance with a rule or decision | Enforcement acts on a rule; it proves neither the rule's justice nor its success. |
-| `shanewi` | verb | notify; formally direct information to a recipient | Notifying sends word; whether it was understood is a further question. |
+| `shanewhi` | verb | notify; formally direct information to a recipient | Notifying sends word; whether it was understood is a further question. |
 | `tukiro` | verb | review; systematically reconsider a prior matter | Review reconsiders; it promises neither independence nor a changed outcome. |
 | `whetuma` | verb | appeal; request formal reconsideration | An appeal asks for review; the review itself is a separate act. |
 | `helaki` | verb | amend; formally change part of a continuing matter | Amendment changes part of a continuing rule; the source record preserves what changed. |
@@ -84,10 +84,10 @@ Every verb in the table keeps the same form when Phi's ordinary event-noun rule 
 
 ## Membership, representation, institutions, and roles
 
-`wemari` is membership under a criterion someone can name. A person may `wema` belong to a place without carrying that institutional status, and a single event's participant is not yet a member.
+`whemari` is membership under a criterion someone can name. A person may `whema` belong to a place without carrying that institutional status, and a single event's participant is not yet a member.
 
 ```
-ha sila wemari mua kowela pawela.
+ha sila whemari mua kowhela pawhela.
 PROX community member LOC council participate.
 (This community member participates in the council.)
 ```
@@ -119,17 +119,17 @@ PL 1SG PROX role define.
 `loatho` entrusts a bounded task or a piece of authority to someone else. The one who delegates keeps the accountability; it does not travel with the task.
 
 ```
-mia wei thia ha sithora loatho.
+mia seu thia ha sithora loatho.
 1SG DAT 2SG PROX role delegate.
 (I delegate this role to you.)
 ```
 
 ## Governance, authority, authorization, jurisdiction, legitimacy, and rules
 
-`kowanu` is the continuing arrangement through which a group makes decisions, carries them into practice, and returns to them later. A council can take part in it; so can a neighbourhood assembly, rotating roles, or an informal custom. The noun saves a speaker from reciting the whole arrangement whenever the arrangement itself matters. Legitimacy remains a judgement. Representation and kindness need their own evidence.
+`kowhanu` is the continuing arrangement through which a group makes decisions, carries them into practice, and returns to them later. A council can take part in it; so can a neighbourhood assembly, rotating roles, or an informal custom. The noun saves a speaker from reciting the whole arrangement whenever the arrangement itself matters. Legitimacy remains a judgement. Representation and kindness need their own evidence.
 
 ```
-ha laenu kowanu si helui.
+ha laenu kowhanu si helui.
 PROX commons governance IPFV change.
 (The governance of this commons is changing.)
 ```
@@ -142,10 +142,10 @@ PROX institution authority hold.
 (This institution holds authority.)
 ```
 
-`kanuwa` is the grant itself, a scope handed to a recipient for a stated action. It proves neither the recipient's competence nor the consent of whoever it affects.
+`kanuwha` is the grant itself, a scope handed to a recipient for a stated action. It proves neither the recipient's competence nor the consent of whoever it affects.
 
 ```
-punoki wei wemari terura nilaki kanuwa.
+punoki seu whemari terura nilaki kanuwha.
 institution DAT member system inspect authorize.
 (The institution authorizes the member to inspect the system.)
 ```
@@ -161,7 +161,7 @@ PROX authority jurisdiction watershed include.
 `kirethu` is the question underneath all the others: by what criteria, by whose account, is this authority, this rule, this decision grounded? It is a question to keep asking, not a stamp to settle once.
 
 ```
-wa ha kanuro kirethu nai.
+re ha kanuro kirethu nai.
 Q PROX decision legitimate be.
 (Is this decision legitimate?)
 ```
@@ -179,7 +179,7 @@ PROX rule PROX do require.
 `pashenu` carries a formal request to a person or institution able to answer it. A lone person may petition, or many people may join the request. It remains a request: the recipient still has to decide how to answer. A collective proposal uses `repora`, and an appeal of an earlier decision uses `whetuma`.
 
 ```
-lo wemari wei kowela tukiro pashenu.
+lo whemari seu kowhela tukiro pashenu.
 PL member DAT council review petition.
 (The members petition the council for a review.)
 ```
@@ -203,15 +203,15 @@ PROX procedure PL do hold.
 `kanuro` is a choice that has reached settled or actionable status, and it can be that while still contested, unimplemented, or under appeal.
 
 ```
-kowela ha kanuro to phoa.
+kowhela ha kanuro to phoa.
 council PROX decision PST do.
 (The council made this decision.)
 ```
 
-`naweso` is a bounded procedural condition, not a mood in the room. An honest report of consensus says who counted as a participant, what the blocking rule was, and what reservations remained.
+`nawheso` is a bounded procedural condition, not a mood in the room. An honest report of consensus says who counted as a participant, what the blocking rule was, and what reservations remained.
 
 ```
-ha kanuro naweso phelu.
+ha kanuro nawheso phelu.
 PROX decision consensus hold.
 (This decision has consensus.)
 ```
@@ -219,7 +219,7 @@ PROX decision consensus hold.
 `kasira` registers a stance; `makelu` registers the deliberate choice to register none. Neither word says anything about the ballot's form, its weights, or its threshold, which stay their own questions.
 
 ```
-lo wemari ha repora kasira.
+lo whemari ha repora kasira.
 PL member PROX propose vote.
 (The members vote for this proposal.)
 ```
@@ -235,7 +235,7 @@ mia mua ha kasira makelu.
 `phanuli` assigns resources, time, or burdens under a stated criterion, and it stays neutral on purpose: an allocation can be unequal, coerced, or legitimate by one standard and rejected by another.
 
 ```
-kowela napuro phanuli.
+kowhela napuro phanuli.
 council grain allocate.
 (The council allocates grain.)
 ```
@@ -251,7 +251,7 @@ UNIV person PL equal right hold.
 `shereni` is a recognized claim, scoped to what it actually covers, and it is narrower than many source traditions call rights. Where a source tradition's rights language matters exactly, it belongs in its own analysis rather than folded into this one word.
 
 ```
-ha wemari ha napuro shereni phelu.
+ha whemari ha napuro shereni phelu.
 PROX member PROX grain entitlement hold.
 (This member holds this entitlement to grain.)
 ```
@@ -259,7 +259,7 @@ PROX member PROX grain entitlement hold.
 `phenori` is a bundle of socially defined powers over something, wider than simply holding it. Caring for a thing, using it, or being affected by it does not by itself make it owned.
 
 ```
-ha miona ha muralo phenori sherewa.
+ha miona ha muralo phenori sherewha.
 PROX person PROX material ownership claim.
 (This person claims ownership of this material.)
 ```
@@ -289,7 +289,7 @@ PROX role PROX obligation hold.
 `lothoni` is the duty to answer and to stand review, which is not the same as having caused the harm. A person can be accountable under a procedure without being its cause, or voluntarily `thonai` responsible without holding any office at all.
 
 ```
-ha woru lothoni nai.
+ha whoru lothoni nai.
 PROX keeper accountable be.
 (This keeper is accountable.)
 ```
@@ -314,10 +314,10 @@ Compliance itself can be said plainly: `nasholu heno`, the rule is satisfied. Fa
 
 ## Notification, records, review, appeal, and amendment
 
-`shanewi` is a source formally sending word to a recipient. Whether the message arrived, was understood, or was acted on stays open past the sending.
+`shanewhi` is a source formally sending word to a recipient. Whether the message arrived, was understood, or was acted on stays open past the sending.
 
 ```
-punoki wei lo wemari ha kanuro shanewi.
+punoki seu lo whemari ha kanuro shanewhi.
 institution DAT PL member PROX decision notify.
 (The institution notifies the members of this decision.)
 ```
@@ -333,7 +333,7 @@ PL 1SG PROX decision record.
 `tukiro` reopens a prior matter for structured reconsideration. It may confirm what stood before, reverse it, or leave it unresolved, and the word promises neither independence nor fairness in how that goes.
 
 ```
-kowela ha kanuro tukiro.
+kowhela ha kanuro tukiro.
 council PROX decision review.
 (The council reviews this decision.)
 ```
@@ -341,7 +341,7 @@ council PROX decision review.
 `whetuma` asks a stated recipient to review something again, under a procedure with its own standing, deadline, and grounds. The review that follows is `tukiro`, a second and separate act.
 
 ```
-wemari ha kanuro whetuma.
+whemari ha kanuro whetuma.
 member PROX decision appeal.
 (The member appeals this decision.)
 ```
@@ -349,7 +349,7 @@ member PROX decision appeal.
 `helaki` changes part of something still living: a rule, a decision, an institutional arrangement. The exact old and new wording belongs in a source record beside the Phi, where its history can be preserved.
 
 ```
-kowela ha nasholu helaki.
+kowhela ha nasholu helaki.
 council PROX rule amend.
 (The council amends this rule.)
 ```
@@ -367,7 +367,7 @@ PROX person 2SG coerce.
 `whepelo` names a disadvantage imposed because of something the person did before it: a report, a refusal, a claim. Timing alone never proves it; the triggering act, the harm, and who held the power to impose it all have to be shown.
 
 ```
-sithora miona wemari whepelo.
+sithora miona whemari whepelo.
 role person member retaliate.
 (The role holder retaliates against the member.)
 ```
@@ -381,7 +381,7 @@ Some governance expressions remain clearer as combinations because their parts e
 | Phi expression or strategy | Practical meaning | Why it remains compositional |
 |---|---|---|
 | explicit affected being plus action, exposure, burden, benefit, or change | affected party | Being affected does not wait on an institution's permission to say so. |
-| represented `wemari` members or other named people plus `shalori` scope | constituency | The representative does not get to silently define who they speak for. |
+| represented `whemari` members or other named people plus `shalori` scope | constituency | The representative does not get to silently define who they speak for. |
 | `kirema` criteria for claiming, participating, voting, objecting, or appealing | standing | Ties standing to a forum and a matter rather than an inherent status. |
 | ordered proposals, questions, reports, and decisions recorded for a meeting | agenda | Makes who controls inclusion, order, and amendment explicit. |
 | participation `kirema` plus exact count or proportion | quorum | Preserves the threshold and who counts toward it. |

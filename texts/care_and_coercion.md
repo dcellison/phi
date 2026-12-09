@@ -1,17 +1,17 @@
-# theama weno kawhera kelu: When Care Becomes Coercion
+# theama wheno kawhera kelu: When Care Becomes Coercion
 
-On a hot afternoon, sanuwe brings water to telari's home and finds an argument already waiting. telari feels dizzy, hears the proposal, and refuses to leave. A cool community room is nearby.
+On a hot afternoon, sanuwhe brings water to telari's home and finds an argument already waiting. telari feels dizzy, hears the proposal, and refuses to leave. A cool community room is nearby.
 
-This is an original Phi dialogue. Phi is the source text, and the English lines follow it as close readings. `T` shortens `ne telari`; `S` shortens `ne sanuwe`. They are friends. sanuwe arrives with water, not a title.
+This is an original Phi dialogue. Phi is the source text, and the English lines follow it as close readings. `T` shortens `ne telari`; `S` shortens `ne sanuwhe`. They are friends. sanuwhe arrives with water, not a title.
 
 ## The dialogue
 
 ```
-sui sukaro lorui ne sanuwe mua ne telari womu kamo. ne sanuwe phialu thola.
-DUR hot afternoon NAME sanuwe LOC NAME telari home arrive. NAME sanuwe water bring.
-(During a hot afternoon, sanuwe arrives at telari's home. sanuwe brings water.)
+sui sukaro lorui ne sanuwhe mua ne telari whomu kamo. ne sanuwhe phialu thola.
+DUR hot afternoon NAME sanuwhe LOC NAME telari home arrive. NAME sanuwhe water bring.
+(During a hot afternoon, sanuwhe arrives at telari's home. sanuwhe brings water.)
 
-ne telari mua tholupi meilo. tholupi haowu sukaro nai. siwe mua ne telari menoa nai.
+ne telari mua tholupi meilo. tholupi haowhu sukaro nai. siwhe mua ne telari menoa nai.
 NAME telari LOC room sit. room air hot be. sweat LOC NAME telari face be.
 (telari sits in the room. The room's air is hot. Sweat is on telari's face.)
 
@@ -19,27 +19,27 @@ S: kona ne telari. thia hina phaelo.
 VOC NAME telari. 2SG what feel.
 (telari, what do you feel?)
 
-T: mia wiloru phaelo. mia kishu nai. mia phialu ki milau.
+T: mia whiloru phaelo. mia kishu nai. mia phialu ki milau.
 1SG dizziness feel. 1SG thirsty be. 1SG water PFV drink.
 (I feel dizziness. I am thirsty. I have drunk water.)
 
-S: mia tha thia wiloru phaelo tho thekao. mia thia siwe hi nila. ha sukaro howenu pemaru nai.
+S: mia tha thia whiloru phaelo tho thekao. mia thia siwhe hi nila. ha sukaro howhenu pemaru nai.
 1SG DECL.COMP 2SG dizziness feel DECL.COMP.CLOSE acknowledge. 1SG 2SG sweat DIR see. PROX hot weather hazard be.
 (I acknowledge that you feel dizziness. I directly see your sweat. This hot weather is a hazard.)
 
-S: pi wa thia nua mia kau neri sila tholupi po wepu.
+S: pi re thia nua mia kau neri sila tholupi po whepu.
 POL Q 2SG COM 1SG ALL cool community room POT go.
 (Could you go with me to the cool community room?)
 
-T: mia ha wepu ma lesawi. mia mua womu manolu rinu.
+T: mia ha whepu ma lesawhi. mia mua whomu manolu rinu.
 1SG PROX go NEG consent. 1SG LOC home stay want.
 (I do not consent to this going. I want to stay home.)
 
-S: mia thia rilano thekao. whekai mia tha thia mua ha womu shurano ma nai tho nohero.
+S: mia thia rilano thekao. whekai mia tha thia mua ha whomu shurano ma nai tho nohero.
 1SG 2SG refuse acknowledge. CONTR 1SG DECL.COMP 2SG LOC PROX home safe NEG be DECL.COMP.CLOSE believe.
 (I acknowledge your refusal. However, I believe that you are not safe in this home.)
 
-T: mia thia sherewa shelomu. whekai mia ma nawo. mia ha wepu ma lesawi.
+T: mia thia sherewha shelomu. whekai mia ma nawho. mia ha whepu ma lesawhi.
 1SG 2SG claim understand. CONTR 1SG NEG agree. 1SG PROX go NEG consent.
 (I understand your claim. However, I do not agree. I do not consent to this going.)
 
@@ -47,27 +47,27 @@ S: mia thia theama. lila thia shurano nai mia thia sharemi.
 1SG 2SG care. PURP 2SG safe be 1SG 2SG persuade.
 (I care for you. I try to persuade you so that you are safe.)
 
-T: sharemi rilano shoeka phae. kawhera lo phirae shoeka tapu. wa thia wei mia lo phirae shoeka phae.
+T: sharemi rilano shoeka phae. kawhera lo phirae shoeka tapu. re thia seu mia lo phirae shoeka phae.
 persuade refuse route open. coerce PL different route close. Q 2SG DAT 1SG PL different route open.
 (Persuasion opens a route for refusal. Coercion closes different routes. Do you leave different routes open for me?)
 
-T: theama weno kawhera kelu.
+T: theama wheno kawhera kelu.
 care when coerce become.
 (When does care become coercion?)
 
-S: mia ma sano. thia lila wepu ralu nai. pi wa mia wira po phae.
+S: mia ma sano. thia lila whepu ralu nai. pi re mia whinone po phae.
 1SG NEG know. 2SG PURP go free be. POL Q 1SG window POT open.
 (I do not know. You need not go. May I open the window?)
 
-T: mia tha thia wira phae tho lesawi.
+T: mia tha thia whinone phae tho lesawhi.
 1SG DECL.COMP 2SG window open DECL.COMP.CLOSE consent.
 (I consent to your opening the window.)
 
-ne sanuwe wira phae. sihewa ma shua.
-NAME sanuwe window open. breeze NEG come.
-(sanuwe opens the window. No breeze comes.)
+ne sanuwhe whinone phae. sihewha ma shua.
+NAME sanuwhe window open. breeze NEG come.
+(sanuwhe opens the window. No breeze comes.)
 
-S: sihewa phirae shoeka ho kanu.
+S: sihewha phirae shoeka ho kanu.
 breeze different route ASSUM choose.
 (The breeze has apparently chosen another route.)
 
@@ -75,27 +75,27 @@ ne telari hola.
 NAME telari laugh.
 (telari laughs.)
 
-T: mia phialu milau kanu. ha lesawi wei ta phoa nai. mia ha wepu ma lesawi.
+T: mia phialu milau kanu. ha lesawhi seu ta phoa nai. mia ha whepu ma lesawhi.
 1SG water drink choose. PROX consent DAT one do be. 1SG PROX go NEG consent.
 (I choose to drink water. This consent is for one action. I do not consent to this going.)
 
-T: pi no wei mia thia remotha solae.
+T: pi no seu mia thia remotha solae.
 POL IMP DAT 1SG 2SG reason explain.
 (Please explain your reason to me.)
 
-S: mia thia siwe hi nila. mia tha thia wiloru phaelo tho hea. ha wi thesori mia sherewa panoru.
+S: mia thia siwhe hi nila. mia tha thia whiloru phaelo tho hea. ha ri thesori mia sherewha panoru.
 1SG 2SG sweat DIR see. 1SG DECL.COMP 2SG dizziness feel DECL.COMP.CLOSE hear. PROX two evidence 1SG claim support.
 (I directly see your sweat. I hear that you feel dizziness. These two pieces of evidence support my claim.)
 
-T: mia ha wi thesori kelomi. whekai mia thia remuma whamoi. thia sherewa tha mia na wepu tho ma natheri.
+T: mia ha ri thesori kelomi. whekai mia thia remuma whamoi. thia sherewha tha mia na whepu tho ma natheri.
 1SG PROX two evidence accept. CONTR 1SG 2SG conclusion doubt. 2SG claim DECL.COMP 1SG NEC go DECL.COMP.CLOSE NEG entail.
 (I accept these two pieces of evidence. However, I doubt your conclusion. Your claim does not entail that I must go.)
 
-S: mia to kanelu. mia ha remuma nosheku. mia tha thia theama phelona tho sherewa. ha wi sherewa senao ma nai.
+S: mia to kanelu. mia ha remuma nosheku. mia tha thia theama phelona tho sherewha. ha ri sherewha senao ma nai.
 1SG PST err. 1SG PROX conclusion retract. 1SG DECL.COMP 2SG care require DECL.COMP.CLOSE claim. PROX two claim same NEG be.
 (I erred. I retract this conclusion. I claim that you require care. These two claims are not the same.)
 
-T: mia thia lilea woraka. theama karami ma nai. shorupo karami ma nai.
+T: mia thia lilea whoraka. theama karami ma nai. shorupo karami ma nai.
 1SG 2SG clarify appreciate. care authority NEG be. protect authority NEG be.
 (I appreciate your clarification. Care is not authority. Protection is not authority.)
 
@@ -103,11 +103,11 @@ T: sua mia theama kanu.
 who 1SG care choose.
 (Who chooses my care?)
 
-S: thia waeli nai. thia mia lo remotha shelomu. thia po lonae. thelao thia ha kanu phelu.
+S: thia whaene nai. thia mia lo remotha shelomu. thia po lonae. thelao thia ha kanu phelu.
 2SG conscious be. 2SG 1SG PL reason understand. 2SG POT respond. CONS 2SG PROX choose hold.
 (You are conscious. You understand my reasons. You can respond. Therefore, you hold this choice.)
 
-T: lu mia waeli ma nai. sua ha kanu phelu.
+T: lu mia whaene ma nai. sua ha kanu phelu.
 COND 1SG conscious NEG be. who PROX choose hold.
 (If I am not conscious, who holds this choice?)
 
@@ -119,7 +119,7 @@ T: thia rinu remotha nai. whekai ha karami ma nai.
 2SG want reason be. CONTR PROX authority NEG be.
 (Your desire is a reason. However, it is not authority.)
 
-S: mia nawo. mia tha mia karami phelu tho ma sherewa. whekai lo mia shurano nela ralu sone. ha kanu soneho phelu.
+S: mia nawho. mia tha mia karami phelu tho ma sherewha. whekai lo mia shurano nela ralu sone. ha kanu soneho phelu.
 1SG agree. 1SG DECL.COMP 1SG authority hold DECL.COMP.CLOSE NEG claim. CONTR PL 1SG safe COORD free value. PROX choose tradeoff hold.
 (I agree. I do not claim that I hold authority. However, we value safety and freedom. This choice has a tradeoff.)
 
@@ -127,27 +127,27 @@ T: soneho karami ma loa.
 tradeoff authority NEG give.
 (A tradeoff does not grant authority.)
 
-S: pi no thia ha lesawi norui solae.
+S: pi no thia ha lesawhi norui solae.
 POL IMP 2SG PROX consent boundary explain.
 (Please explain the boundary of your consent.)
 
-T: lu mia waeli ma nai. mia tha thia kau neri sila tholupi mia po kolame tho lesawi.
+T: lu mia whaene ma nai. mia tha thia kau neri sila tholupi mia po kolame tho lesawhi.
 COND 1SG conscious NEG be. 1SG DECL.COMP 2SG ALL cool community room 1SG POT carry DECL.COMP.CLOSE consent.
 (If I am not conscious, I consent that you may carry me to the cool community room.)
 
-S: mia ha lesawi lilea. lu thia waeli ma nai. mia kau neri sila tholupi thia po kolame. lu thia waeli nai nela thia po lonae. mia phe thia ha kolame lesawi pho thilou. wa ha norui telua nai.
+S: mia ha lesawhi lilea. lu thia whaene ma nai. mia kau neri sila tholupi thia po kolame. lu thia whaene nai nela thia po lonae. mia phe thia ha kolame lesawhi pho thilou. re ha norui telua nai.
 1SG PROX consent clarify. COND 2SG conscious NEG be. 1SG ALL cool community room 2SG POT carry. COND 2SG conscious be COORD 2SG POT respond. 1SG INT.COMP 2SG PROX carry consent INT.COMP.CLOSE inquire. Q PROX boundary accurate be.
 (I clarify this consent. If you are not conscious, I may carry you to the cool community room. If you are conscious and can respond, I ask whether you consent to this carrying. Is this boundary accurate?)
 
-T: ha norui telua nai. mia ha kolame te po lesawi. thia tha mia ha kolame te lesawi tho na thekao.
+T: ha norui telua nai. mia ha kolame te po lesawhi. thia tha mia ha kolame te lesawhi tho na thekao.
 PROX boundary accurate be. 1SG PROX carry CESS POT consent. 2SG DECL.COMP 1SG PROX carry CESS consent DECL.COMP.CLOSE NEC acknowledge.
 (This boundary is accurate. I can withdraw my consent to this carrying. You must acknowledge that withdrawal.)
 
-S: mia nawo. mia ha winora seruni. pi wa mia mua ha womu nua thia po manolu.
+S: mia nawho. mia ha whinora seruni. pi re mia mua ha whomu nua thia po manolu.
 1SG agree. 1SG PROX plan commit. POL Q 1SG LOC PROX home COM 2SG POT stay.
 (I agree. I commit to this plan. May I stay with you in this home?)
 
-T: mia tha thia mua ha womu nua mia manolu tho lesawi. mia phialu rinu.
+T: mia tha thia mua ha whomu nua mia manolu tho lesawhi. mia phialu rinu.
 1SG DECL.COMP 2SG LOC PROX home COM 1SG stay DECL.COMP.CLOSE consent. 1SG water want.
 (I consent to your staying with me in this home. I want water.)
 
@@ -159,31 +159,31 @@ T: henoi. pi no phialu noshi thola. themone tholupi neri ka ma kelu.
 ENOUGH. POL IMP water near bring. argument room cool CAUS NEG become.
 (Enough. Please bring the water nearer. An argument does not make a room cool.)
 
-ne sanuwe phialu noshi thola nela hola.
-NAME sanuwe water near bring COORD laugh.
-(sanuwe brings the water nearer and laughs.)
+ne sanuwhe phialu noshi thola nela hola.
+NAME sanuwhe water near bring COORD laugh.
+(sanuwhe brings the water nearer and laughs.)
 ```
 
 ## Proposition record
 
 | Move | Proposition or distinction | State at the close |
 |---|---|---|
-| Bodily report | telari reports dizziness and thirst. sanuwe directly observes sweat. | Both speakers accept these as relevant evidence. |
-| Initial claim | sanuwe claims that telari is not safe in the hot home. | telari understands the claim without agreeing to the proposed departure. |
-| Inference challenge | The observed signs support sanuwe's safety concern but do not entail that telari must leave. | sanuwe names the error, retracts the conclusion, and separates required care from required departure. |
+| Bodily report | telari reports dizziness and thirst. sanuwhe directly observes sweat. | Both speakers accept these as relevant evidence. |
+| Initial claim | sanuwhe claims that telari is not safe in the hot home. | telari understands the claim without agreeing to the proposed departure. |
+| Inference challenge | The observed signs support sanuwhe's safety concern but do not entail that telari must leave. | sanuwhe names the error, retracts the conclusion, and separates required care from required departure. |
 | Coercion boundary | Persuasion leaves refusal practically available. Coercion closes alternatives through power or threat. | Both speakers use the distinction, but neither treats courteous wording as proof that a choice remains free. |
-| Authority | Care can offer reasons, as can protection, desire, or a tradeoff. Authority still needs its own ground. | sanuwe accepts the distinction. |
+| Authority | Care can offer reasons, as can protection, desire, or a tradeoff. Authority still needs its own ground. | sanuwhe accepts the distinction. |
 | Present choice | telari is conscious, understands the reasons, and can answer. | The present choice remains telari's. |
-| Conditional consent | telari consents to being carried to the cool community room only if consciousness is absent, and reserves withdrawal while an answer remains possible. | sanuwe repeats the boundary and commits to it. |
+| Conditional consent | telari consents to being carried to the cool community room only if consciousness is absent, and reserves withdrawal while an answer remains possible. | sanuwhe repeats the boundary and commits to it. |
 | Unresolved case | The hard case is a person who cannot answer and has left no prior consent. | The friends settle this afternoon; the general question survives it. |
 
 ## Vocabulary under pressure
 
 | Question | Phi treatment | Result |
 |---|---|---|
-| Does interpersonal control need a root? | The dialogue separates `karami` authority, `kawhera` coercion, `lesawi` consent, and `rilano` refusal. Technical `ketora` control never enters the scene. | The dialogue needs no new root. The English umbrella word hides distinctions Phi can state directly. |
-| How should present decision-making ability be described? | Three ordinary observations carry the point: telari is `waeli`, understands the reasons with `shelomu`, and can `lonae`. Technical `henora` stays with systems. | The composition keeps the observed abilities visible. |
-| Can advance consent be expressed? | A `lu` condition precedes a complete act framed by `tha ... tho` as the object of `lesawi`. Cessative `te` ends that consent without turning withdrawal into refusal. | The grammar handles both. The sequence is long, but every boundary stays visible. |
+| Does interpersonal control need a root? | The dialogue separates `karami` authority, `kawhera` coercion, `lesawhi` consent, and `rilano` refusal. Technical `ketora` control never enters the scene. | The dialogue needs no new root. The English umbrella word hides distinctions Phi can state directly. |
+| How should present decision-making ability be described? | Three ordinary observations carry the point: telari is `whaene`, understands the reasons with `shelomu`, and can `lonae`. Technical `henora` stays with systems. | The composition keeps the observed abilities visible. |
+| Can advance consent be expressed? | A `lu` condition precedes a complete act framed by `tha ... tho` as the object of `lesawhi`. Cessative `te` ends that consent without turning withdrawal into refusal. | The grammar handles both. The sequence is long, but every boundary stays visible. |
 | Do persuasion and coercion remain distinct in use? | `sharemi` leaves the route of refusal open; `kawhera` closes practical alternatives. | The pair carries the argument in ordinary use. |
 | Does danger itself decide what follows? | `pemaru`, `thesori`, `panoru`, and `natheri` separate hazard, evidence, support, and entailment. | The language can acknowledge danger without letting one observation choose the response. |
 

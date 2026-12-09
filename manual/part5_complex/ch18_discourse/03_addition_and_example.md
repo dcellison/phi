@@ -37,7 +37,7 @@ mia lo shiro lothea. phisu mia ha whalo shiro lothea.
 ```
 
 ```
-shia welao thumela. phisu shia lo lopia sheluo.
+shia whelao thumela. phisu shia lo lopia sheluo.
 3SG good teach. EXMP 3SG PL child listen.
 (They teach well. For example they listen to the children.)
 ```
@@ -46,7 +46,7 @@ An example gives the listener something specific to inspect. It can show how the
 
 ## The difference between `sheno` and `phisu`
 
-After **shia welao thumela**, the same following clause changes its discourse role according to the marker:
+After **shia whelao thumela**, the same following clause changes its discourse role according to the marker:
 
 | Phi | English | Relation |
 |---|---|---|

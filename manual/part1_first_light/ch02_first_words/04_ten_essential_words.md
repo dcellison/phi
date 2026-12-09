@@ -10,7 +10,7 @@ These ten words are a first handful, and a warm one on purpose: with them you ca
 
 ## Clause tools
 
-**wa** (yes or no question), */ˈwä/*, *wa*. Put it at the beginning of a complete proposition. The rest of the clause keeps its ordinary order.
+**re** (yes or no question), */ˈre̞/*, *re*. Put it at the beginning of a complete proposition. The rest of the clause keeps its ordinary order.
 
 **nai** (be), */ˈn̪ä.i/*, *na-i* with stress on the first syllable. It links a subject to a description, identity, or place. The predicate comes before `nai`.
 
@@ -18,7 +18,7 @@ These ten words are a first handful, and a warm one on purpose: with them you ca
 
 **lothea** (love), */lo̞.ˈθe̞.ä/*, *lo-the-a* with stress on the middle syllable. Deep affection or active care towards a person, place, living thing, or way of life.
 
-**towe** (well), */ˈt̪o̞.we̞/*, *to-we* with stress on the first syllable. An overall good state in the frame that matters. It can answer an ordinary question about how someone is doing now.
+**towhe** (well), */ˈt̪o̞.ʍe̞/*, *to-whe* with stress on the first syllable. An overall good state in the frame that matters. It can answer an ordinary question about how someone is doing now.
 
 **shea** (peace), */ˈʃe̞.ä/*, *she-a* with stress on the first syllable. Inward peace may be felt; social peace is freedom from violence and workable accord. Peace does not require the absence of disagreement.
 
@@ -38,11 +38,11 @@ With these words, you can already form useful utterances:
 
 Hello.
 
-**wa thia towe nai.**
+**re thia towhe nai.**
 
 Are you well?
 
-**mia towe nai.**
+**mia towhe nai.**
 
 I am well.
 

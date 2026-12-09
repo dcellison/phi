@@ -26,7 +26,7 @@ Phi's candidates for escape are chosen with that lesson already applied, because
 
 ## The candidates
 
-`womu` is home: the dwelling and the belonging fused in one noun, what the protocol calls the dwelling-heart. English "home" has spent decades in listing copy, where it means a house priced for sale. A person moving between rented rooms, trying to build the thing rather than buy it, has a use for a word in which the belonging is not an upgrade but the meaning.
+`whomu` is home: the dwelling and the belonging fused in one noun, what the protocol calls the dwelling-heart. English "home" has spent decades in listing copy, where it means a house priced for sale. A person moving between rented rooms, trying to build the thing rather than buy it, has a use for a word in which the belonging is not an upgrade but the meaning.
 
 `korua therona` is anger, literally heart-fire. The compound registry states its design in one line: the image "places anger in inward heat without assigning moral character to the person who feels it." English struggles here; its anger words arrive pre-loaded with verdicts. A word that lets a person say the fire is lit without confessing to arson is useful in any household, in either language.
 
@@ -34,13 +34,13 @@ Phi's candidates for escape are chosen with that lesson already applied, because
 
 The eight stations of the sun are a set, and sets escape together. A community that wants to un-clock a gathering can already say it meets at `norawhi`, dusk, and let the sky hold the appointment; the full round from `horathe` to `phoemu` gives a day its stations without one glance at a minute. Chapter 2 taught the design; the escape would just be the design in other people's calendars.
 
-And `wia.`, the word this book opened on. The boatman was asked how many, with no custom of payment behind the question, and the bare word sat there refusing to mean a price. As an escaped saying it would do the same work in English: the answer to what an unpriceable thing costs. What was the afternoon with your daughter worth? `wia.` The question mark and its refusal, in one word.
+And `ria.`, the word this book opened on. The boatman was asked how many, with no custom of payment behind the question, and the bare word sat there refusing to mean a price. As an escaped saying it would do the same work in English: the answer to what an unpriceable thing costs. What was the afternoon with your daughter worth? `ria.` The question mark and its refusal, in one word.
 
 The greeting is already gone, of course. Chapter 12 sent `kia` ahead as the word a stranger can use correctly on the first day. Every list of emigrants starts with the one who left first.
 
 ## Seeds
 
-Chapter 12 ended in the garden, with the caretakers and the gardeners at their work, and this chapter has only added the garden's second act. A garden succeeds inside its fence by tending, and beyond its fence by seeding, and no gardener runs after the seeds to supervise the landing. A Phi word in an English sentence is a seed across the fence: complete, self-carrying, indifferent to whether its parent language ever gains another fluent speaker. If Phi never numbers its speakers beyond one household and a shelf of books, but `womu` turns up in a stranger's wedding toast and `wia.` in a stranger's answer to an appraiser, the language will have succeeded the way gardens do.
+Chapter 12 ended in the garden, with the caretakers and the gardeners at their work, and this chapter has only added the garden's second act. A garden succeeds inside its fence by tending, and beyond its fence by seeding, and no gardener runs after the seeds to supervise the landing. A Phi word in an English sentence is a seed across the fence: complete, self-carrying, indifferent to whether its parent language ever gains another fluent speaker. If Phi never numbers its speakers beyond one household and a shelf of books, but `whomu` turns up in a stranger's wedding toast and `ria.` in a stranger's answer to an appraiser, the language will have succeeded the way gardens do.
 
 ```
 su lo phelui thalo.
@@ -66,4 +66,4 @@ Rowland, Alexandra. 2017. Tumblr post, July. https://ariaste.tumblr.com/post/163
 
 ### Phi sources
 
-The escape candidates are lexicon entries and registry rows: `womu`, `wia`, and `kia` in the lexicon, with the dwelling-heart epithet in the development protocol; `korua therona` and `thiku nila` in `manual/part7_reference/compounds.md`, whose design notes are quoted verbatim. The sun stations are canon's natural-clock ruling, taught in chapter 2. The boatman's `wia.` scene is the book's cold open, from `texts/news_from_nowhere/chapter_02.md`. The auxiliary-language refusal is the development protocol's own overview sentence. The closing blessing follows the optative pattern of `su` taught in the manual's practice chapters and passes `python3 scripts/validate_examples.py`.
+The escape candidates are lexicon entries and registry rows: `whomu`, `ria`, and `kia` in the lexicon, with the dwelling-heart epithet in the development protocol; `korua therona` and `thiku nila` in `manual/part7_reference/compounds.md`, whose design notes are quoted verbatim. The sun stations are canon's natural-clock ruling, taught in chapter 2. The boatman's `ria.` scene is the book's cold open, from `texts/news_from_nowhere/chapter_02.md`. The auxiliary-language refusal is the development protocol's own overview sentence. The closing blessing follows the optative pattern of `su` taught in the manual's practice chapters and passes `python3 scripts/validate_examples.py`.

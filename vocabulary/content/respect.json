@@ -1,10 +1,10 @@
 {
-  "word": "nawea",
+  "word": "nawhea",
   "gloss": "respect",
-  "ipa": "/n̪ä.ˈwe̞.ä/",
+  "ipa": "/n̪ä.ˈʍe̞.ä/",
   "syllables": [
     "na",
-    "we",
+    "whe",
     "a"
   ],
   "pos": "verb",
@@ -14,12 +14,12 @@
     "honour dignity"
   ],
   "description": "Recognise another person's worth, standing, agency, or stated boundary and let that recognition shape one's conduct. Respect can remain present through disagreement. 'keluro' (honor) gives marked or formal recognition, while 'nelu' (revere) adds deep regard and awe.",
-  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for voiced dental 'n', carry the voice through the nose, and open into central 'a'. Round the lips and raise the back of the tongue for stressed voiced 'w', then move into middle-height front unrounded 'e'. Keep final open central 'a' separate across the 'e.a' hiatus.",
-  "sound_symbolism": "The nasal opening gives way to a rounded glide, then the final hiatus leaves the word open. Its unbroken voicing can help a learner hear respect as a continuing relation rather than a ceremonial flourish.",
-  "usage_notes": "A person, boundary, decision, or standing may receive 'nawea' directly. Politeness particle 'pi' frames an utterance respectfully from the speaker's perspective; 'nawea' names the wider relation or conduct and still leaves its effect open to report.",
+  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for voiced dental 'n', carry the voice through the nose, and open into central 'a'. Round the lips and raise the back of the tongue for stressed unvoiced 'wh', then move into middle-height front unrounded 'e'. Keep final open central 'a' separate across the 'e.a' hiatus.",
+  "sound_symbolism": "The nasal opening gives way to a rounded breath, then the final hiatus leaves the word open. Its unbroken airflow can help a learner hear respect as a continuing relation rather than a ceremonial flourish.",
+  "usage_notes": "A person, boundary, decision, or standing may receive 'nawhea' directly. Politeness particle 'pi' frames an utterance respectfully from the speaker's perspective; 'nawhea' names the wider relation or conduct and still leaves its effect open to report.",
   "examples": [
     {
-      "phi": "mia lo wheo nawea.",
+      "phi": "mia lo wheo nawhea.",
       "translation": "I respect the elders."
     }
   ],

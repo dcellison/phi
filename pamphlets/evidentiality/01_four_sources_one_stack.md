@@ -32,7 +32,7 @@ The rain does not change. The first line presents the falling as directly percei
 Evidentiality occupies one rank in Slot 1. The complete order is Tense > Aspect > Voice > Evidentiality > Modality > Negation. A source particle therefore follows tense, aspect, and voice, and precedes modality and negation.
 
 ```
-shia to hi wepu.
+shia to hi whepu.
 3SG PST DIR go.
 (They left; I witnessed it.)
 
@@ -40,7 +40,7 @@ pheralu so ho lepa.
 rain FUT ASSUM fall.
 (I assume rain will fall.)
 
-shia to ke ma wepu.
+shia to ke ma whepu.
 3SG PST INFER NEG go.
 (I infer that they did not leave.)
 ```
@@ -54,7 +54,7 @@ A Phi clause may carry no source particle. `mia thia sano.` asserts that I know 
 The particles become useful when provenance belongs in the message: a witness account, a conclusion from a trail, news passed through another person, or an expectation that might need correction. The primer gathers all four around one snake because the story is about those different routes.
 
 ```
-suliwa mua phitura nai. mia suliwa hi nila.
+suliwha mua phitura nai. mia suliwha hi nila.
 snake LOC well be. 1SG snake DIR see.
 (A snake is at the well. I see the snake directly.)
 ```
@@ -67,7 +67,7 @@ For each line, name every Slot 1 rank before the verb.
 1. mia to hi nila.
 2. lo mia so ho kamo.
 3. shia to si ke thalo.
-4. thia to ti ma wepu.
+4. thia to ti ma whepu.
 ```
 
 The answers are: 1, past and direct; 2, future and assumptive; 3, past, imperfective, and inferential; 4, past, reportative, and negative. Read the lines again until the order is audible without making the source particles mean more than they say.

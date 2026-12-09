@@ -4,9 +4,9 @@ The phrase has few rules, so its errors are few, repeated, and easy to name. The
 
 ### Error 1: two quantity markers
 
-**Wrong:** `*wi lo melu` intended as "the two friends."
+**Wrong:** `*ri lo melu` intended as "the two friends."
 
-One phrase, one quantity claim. The numeral carries it: `wi melu.` The same repair serves every pairing: `*sheloi lo melu` becomes `sheloi melu`, `*theula lo melu` becomes `theula melu`. English layers its quantity words; Phi elects one.
+One phrase, one quantity claim. The numeral carries it: `ri melu.` The same repair serves every pairing: `*sheloi lo melu` becomes `sheloi melu`, `*theula lo melu` becomes `theula melu`. English layers its quantity words; Phi elects one.
 
 ### Error 2: a classifier on a quantifier
 
@@ -40,6 +40,6 @@ Bare `shao` claims a scale, roughly a three-group. The tally licenses the exact 
 
 ### Error 7: `themo` for everything physical
 
-**Wrong for the category:** `*wi themo luphore` intended as "two rivers."
+**Wrong for the category:** `*ri themo luphore` intended as "two rivers."
 
-`themo` covers detached and crafted objects: stones, baskets, books, tools. A river, a cloud, or the rain is physical without being that kind of thing, and the counting pamphlet's nature-now drills settle each case. When the category is unclear or beside the point, the best classifier is none: `wi luphore` counts the rivers perfectly.
+`themo` covers detached and crafted objects: stones, baskets, books, tools. A river, a cloud, or the rain is physical without being that kind of thing, and the counting pamphlet's nature-now drills settle each case. When the category is unclear or beside the point, the best classifier is none: `ri luphore` counts the rivers perfectly.

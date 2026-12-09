@@ -5,7 +5,7 @@
 ### The plain relay
 
 ```
-suliwa ti nai. ne siora mia shane.
+suliwha ti nai. ne siora mia shane.
 snake REP be. NAME siora 1SG tell.
 (There is a snake, according to a report. siora told me.)
 ```
@@ -17,15 +17,15 @@ The first clause marks the proposition as received information. The second names
 Phi keeps a reportative particle, an indirect-speech frame, and a quotation frame distinct.
 
 ```
-shia to ti wepu.
+shia to ti whepu.
 3SG PST REP go.
 (They left, according to a report.)
 
-ne sulae tha shia to wepu tho to haolu.
+ne sulae tha shia to whepu tho to haolu.
 NAME sulae DECL.COMP 3SG PST go DECL.COMP.CLOSE PST speak.
 (sulae said that they left.)
 
-ne sulae sha shia to wepu sho to haolu.
+ne sulae sha shia to whepu sho to haolu.
 NAME sulae QUOT.COMP 3SG PST go QUOT.COMP.CLOSE PST speak.
 (sulae said, "They left.")
 ```
@@ -37,7 +37,7 @@ The first is the present speaker's assertion about the departure, with a report 
 An indirect-speech frame comes before the matrix predicate, and `ti` takes its ordinary Slot 1 place immediately before that predicate:
 
 ```
-shia tha ne sulae so wepu tho to ti shemui.
+shia tha ne sulae so whepu tho to ti shemui.
 3SG DECL.COMP NAME sulae FUT go DECL.COMP.CLOSE PST REP utter.
 (They reportedly said that sulae would go.)
 ```
@@ -47,15 +47,15 @@ The speaker gives a report as the source for the saying. The particle does not c
 ### A report moving through the household
 
 ```
-mia suliwa hi nila.
+mia suliwha hi nila.
 1SG snake DIR see.
 (I see the snake directly.)
 
-suliwa ti nai. lopia mia shane.
+suliwha ti nai. lopia mia shane.
 snake REP be. child 1SG tell.
 (There is a snake, according to a report. The child told me.)
 
-ne sulae tha suliwa mua phitura nai tho to ti haolu.
+ne sulae tha suliwha mua phitura nai tho to ti haolu.
 NAME sulae DECL.COMP snake LOC well be DECL.COMP.CLOSE PST REP speak.
 (sulae reportedly said that a snake was at the well.)
 ```

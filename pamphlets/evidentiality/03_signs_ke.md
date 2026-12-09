@@ -7,7 +7,7 @@
 The elder at the well gives the inference and the observations separate clauses:
 
 ```
-suliwa ke nai. mia suliwa ma nila. mia mua muila ruela nila.
+suliwha ke nai. mia suliwha ma nila. mia mua muila ruela nila.
 snake INFER be. 1SG snake NEG see. 1SG LOC earth path see.
 (There is a snake; I infer it. I do not see the snake. I see the trail in the earth.)
 ```
@@ -19,7 +19,7 @@ The first clause carries `ke`. The two observations stay unmarked because their 
 An observed absence can support an inference when the missing thing would ordinarily be present.
 
 ```
-melu to ke wepu. mia shia wiru ma nila.
+melu to ke whepu. mia shia whiru ma nila.
 friend PST INFER go. 1SG 3SG basket NEG see.
 (I infer that the friend left. I do not see their basket.)
 ```
@@ -50,7 +50,7 @@ thia shorui ke nai.
 (I infer that you are weary.)
 ```
 
-Here a face, posture, or voice may be the evidence, but `ke` supplies no privileged access to the person's experience. The person may correct the inference. When their answer is available, `wa thia shorui nai.` asks instead of concluding.
+Here a face, posture, or voice may be the evidence, but `ke` supplies no privileged access to the person's experience. The person may correct the inference. When their answer is available, `re thia shorui nai.` asks instead of concluding.
 
 ### Drill: mark the conclusion
 

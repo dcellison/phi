@@ -10,7 +10,7 @@ Phi uses two related constructions. Inside a noun phrase, the associated person 
 |---|---|---|
 | **phao shelu** | parent book | the parent's book |
 | **melu thepalu** | friend garden | the friend's garden |
-| **shiro lirowa** | tree leaf | the tree's leaf |
+| **shiro lirowha** | tree leaf | the tree's leaf |
 | **sila kerou** | community stone | a stone associated with the community |
 
 Adjacency does not specify the legal or social relation. It can express ownership, kinship, part-whole structure, authorship, custody, use, or another association that context makes available. When that distinction matters, another clause names it.
@@ -44,12 +44,12 @@ mia lohau phelu.
 ```
 
 ```
-mia wi themo wiru phelu.
+mia ri themo whiru phelu.
 1SG two THING.CLF basket hold.
 (I have two baskets.)
 ```
 
-A bare clause-initial pronoun remains the subject. **mia lohau nai.** can only mean "I am a dog." In **mia lohau welao nai.**, noun-phrase structure makes **mia lohau** the possessed subject, so the clause means "My dog is good." "I am a good dog" keeps the descriptor with the predicate noun: **mia welao lohau nai.** A descriptor can settle this because it never follows its noun inside a phrase. A second noun can, so **mia phao weru nai.** leaves the listener to choose, and **ku** chooses for them: **mia phao ku weru nai.** is "My parent is a poet."
+A bare clause-initial pronoun remains the subject. **mia lohau nai.** can only mean "I am a dog." In **mia lohau whelao nai.**, noun-phrase structure makes **mia lohau** the possessed subject, so the clause means "My dog is good." "I am a good dog" keeps the descriptor with the predicate noun: **mia whelao lohau nai.** A descriptor can settle this because it never follows its noun inside a phrase. A second noun can, so **mia phao wheru nai.** leaves the listener to choose, and **ku** chooses for them: **mia phao ku wheru nai.** is "My parent is a poet."
 
 **phelu** names present grasp, control, or possession. A wider institutional ownership claim needs its own account. General Phi can describe who holds, uses, tends, made, or received a thing; an exact property status belongs to the source record that establishes it.
 

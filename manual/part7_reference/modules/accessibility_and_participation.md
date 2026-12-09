@@ -12,22 +12,22 @@ The module begins with the words already in the room: a new access term does not
 
 | Area | Core Phi resources |
 |---|---|
-| Agency | `kanu` choose, `lesawi` consent, `rilano` refuse, `nawo` agree, `kelomi` accept, `thekao` acknowledge, `ralu` free, `phelona` require, `kawhera` coerce, `whepelo` retaliate |
-| Participation | `pawela` participate, `shorema` contribute, `pharune` include, `nuawe` together, `panoru` support, `naphe` help |
+| Agency | `kanu` choose, `lesawhi` consent, `rilano` refuse, `nawho` agree, `kelomi` accept, `thekao` acknowledge, `ralu` free, `phelona` require, `kawhera` coerce, `whepelo` retaliate |
+| Participation | `pawhela` participate, `shorema` contribute, `pharune` include, `nuawhe` together, `panoru` support, `naphe` help |
 | Communication | `sheori` communicate, `haolu` speak, `hea` hear, `thekiro` write, `theo` read, `shelomu` understand, `lilea` clarify, `shorela` rephrase, `shoraku` interpret, `shelao` summarize |
-| Time | `thimu` time, `phoe` before, `pheo` after, `hasi` wait, `therilu` rest, `thilonu` prepare, `sheramu` slow, `winora` plan, `hasoru` pending |
-| Movement and place | `ponu` door, `ruela` path, `shoeka` route, `lokue` place, `koema` enter, `wepu` go, `losha` wide, `hieru` narrow |
-| Safety and evidence | `shurano` safe, `pukea` danger, `masue` measure, `siru` marker, `sirami` record, `sherewa` claim, `thesori` evidence, `remotha` reason, `kirema` criterion, `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption |
-| Material conditions | `howenu` weather, `muralo` material, `panuri` resource |
+| Time | `thimu` time, `phoe` before, `pheo` after, `hasi` wait, `therilu` rest, `thilonu` prepare, `sheramu` slow, `whinora` plan, `hasoru` pending |
+| Movement and place | `ponu` door, `ruela` path, `shoeka` route, `lokue` place, `koema` enter, `whepu` go, `losha` wide, `hieru` narrow |
+| Safety and evidence | `shurano` safe, `pukea` danger, `masue` measure, `siru` marker, `sirami` record, `sherewha` claim, `thesori` evidence, `remotha` reason, `kirema` criterion, `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption |
+| Material conditions | `howhenu` weather, `muralo` material, `panuri` resource |
 
 Commons and Collective Governance supplies representation, roles, authority, authorization, procedure, decisions, notice, and review. Work, Craft, and Repair supplies schedules, deadlines, design, specifications, testing, capacity, and workload. Systems and Shared Infrastructure supplies interfaces, reliability, redundancy, and technical state. Ecological Systems and Material Life supplies `keruma` illumination when received light itself must be compared; legibility, wayfinding, comfort, and access still require the person and activity. Medical and Bodily Care supplies health vocabulary when health is actually the subject. The base table already holds ordinary planning, records, material conditions, and abuses of power.
 
 ## Disabled belongs to shared core
 
-**sowelu** names disabled identity or a lived relation between personal characteristics and barriers. It is base vocabulary rather than an optional module word because a person should not need specialist study to name themselves.
+**sowhelu** names disabled identity or a lived relation between personal characteristics and barriers. It is base vocabulary rather than an optional module word because a person should not need specialist study to name themselves.
 
 ```
-mia sowelu nai.
+mia sowhelu nai.
 1SG disabled be.
 (I am disabled.)
 ```
@@ -38,10 +38,10 @@ The word leaves the choice of identity with the person. It can sit beside a more
 
 | Phi | Part of speech | Working sense | Essential contrast |
 |---|---|---|---|
-| `ruweli` | verb | access a place, resource, communication, service, or activity | `pawela` begins with taking part; `ruweli` may end at reaching or using. |
+| `ruwheli` | verb | access a place, resource, communication, service, or activity | `pawhela` begins with taking part; `ruwheli` may end at reaching or using. |
 | `lokane` | adjective | accessible for a stated person and activity | The claim is relational, so a route can work for one journey and fail another. |
 | `kopharu` | noun | barrier that blocks or burdens access | `norui` marks a boundary; `kopharu` gets in the way of an action. |
-| `hinawu` | verb | accommodate a stated access requirement | `hinolu` is adaptation in general; `hinawu` answers a person's access relation. |
+| `hinawhu` | verb | accommodate a stated access requirement | `hinolu` is adaptation in general; `hinawhu` answers a person's access relation. |
 | `murethi` | noun | impairment as a stated functional difference or limitation | An impairment may matter to access without settling disability or diagnosis. |
 | `ralemi` | adjective | independent under one's own direction | Independence can include chosen tools and support; `sonu` only says someone is alone. |
 | `naphelu` | adjective | assistive for a chosen function or access requirement | `naphe` is an act of help; `naphelu` describes the role of a tool or practice. |
@@ -49,33 +49,33 @@ The word leaves the choice of identity with the person. It can sit beside a more
 | `thosami` | adjective | compatible across a stated interface and purpose | Compatibility is a pairing, not a promise of access or reliability. |
 | `loshenu` | noun | clearance available for passage or operation | `tholu` is open space; clearance belongs to a particular movement and object. |
 | `runaki` | verb | wayfind through a physical or informational place | `kulo` guides someone; `runaki` keeps the traveler as the one finding the way. |
-| `phelotu` | noun | format in which content is presented and received | The format can change while wording, language, and practical effect remain open questions. |
+| `phelime` | noun | format in which content is presented and received | The format can change while wording, language, and practical effect remain open questions. |
 | `thekasi` | verb | caption speech and meaningful sound in time with an event | `sitheku` can preserve language in writing without following the event's timing. |
 | `sitheku` | verb | transcribe language into stable text | A transcription can stand after the speech; captions travel beside it. |
 | `palethu` | adjective | tactile enough for touch to do the relevant perceptual work | `palo` names contact; `palethu` names information available through that contact. |
 | `samethu` | adjective | equivalent in a selected meaning, function, or effect | Equivalent forms can remain different; `senao` makes a broader sameness claim. |
-| `thewuni` | adjective | legible to a stated reader under stated conditions | Reading is the act; legibility belongs to what meets the reader. |
-| `hewasu` | adjective | audible to a stated listener under stated conditions | Loudness is one condition among others; audibility names the result for the listener. |
+| `thewhuni` | adjective | legible to a stated reader under stated conditions | Reading is the act; legibility belongs to what meets the reader. |
+| `hewhasu` | adjective | audible to a stated listener under stated conditions | Loudness is one condition among others; audibility names the result for the listener. |
 | `thimelo` | noun | pace of an activity or exchange | A schedule places events; pace describes how one of them moves through time. |
 | `hasenu` | noun | recess within an activity that is expected to resume | `therilu` is rest; a recess belongs to the structure of the larger event. |
-| `wiresu` | verb | postpone an activity or decision to a later time | Waiting can occur inside an unchanged plan; postponement changes the plan. |
+| `whiresu` | verb | postpone an activity or decision to a later time | Waiting can occur inside an unchanged plan; postponement changes the plan. |
 | `thunesi` | adjective | asynchronous across contributions made at different times | Different timing does not make the contribution partial or secondary. |
-| `sanowu` | adjective | predictable from information available beforehand | Reliability concerns repeated function; predictability concerns what can be known ahead. |
+| `sanowhu` | adjective | predictable from information available beforehand | Reliability concerns repeated function; predictability concerns what can be known ahead. |
 | `pushali` | verb | overload a person or system beyond current capacity | `ritako` names expected work; overload names the point where input becomes too much to carry through. |
 | `misharo` | verb | consult someone before acting | Consultation gives an answer practical weight without assigning final authority. |
 | `sulema` | verb | exclude from a group, place, resource, activity, or process | It is the outward-moving counterpart of `pharune` include. |
 | `wheparu` | verb | discriminate through an actual, assigned, or perceived category | Exclusion names one effect; discrimination identifies the category-shaped disadvantage. |
 | `sirelu` | verb | disclose information beyond its previous boundary | `shane` tells an account; disclosure changes who may know it. |
-| `shaweri` | verb | advocate for a person, cause, change, or stated position | `shalori` represents under a claimed mandate; advocacy needs no such authority. |
+| `shawheri` | verb | advocate for a person, cause, change, or stated position | `shalori` represents under a claimed mandate; advocacy needs no such authority. |
 
 The ordinary event-noun rule supplies access, accommodation, captioning, transcription, interpretation, postponement, overload, consultation, exclusion, discrimination, disclosure, and advocacy as events or results. The quality-noun rule supplies accessibility, disability, independence, compatibility, tactility, equivalence, legibility, audibility, asynchrony, and predictability.
 
 ## Access is a relation
 
-`ruweli` takes the thing reached or used as its object. A speaker can access a route, a tool, a document, a service, or a meeting. The verb does not pretend those acts are identical; the surrounding sentence says what access amounts to here.
+`ruwheli` takes the thing reached or used as its object. A speaker can access a route, a tool, a document, a service, or a meeting. The verb does not pretend those acts are identical; the surrounding sentence says what access amounts to here.
 
 ```
-mia ha shoeka ruweli.
+mia ha shoeka ruwheli.
 1SG PROX route access.
 (I access this route.)
 ```
@@ -96,15 +96,15 @@ PROX door barrier be.
 (This door is a barrier.)
 ```
 
-An accommodation is one response to that relation. `hinawu` names the actual change, not a ceremonial offer of help.
+An accommodation is one response to that relation. `hinawhu` names the actual change, not a ceremonial offer of help.
 
 ```
-lo mia ha phelona hinawu.
+lo mia ha phelona hinawhu.
 PL 1SG PROX require accommodate.
 (We accommodate this requirement.)
 ```
 
-The exact legal category *reasonable accommodation* remains source material when legal force matters. Phi's `hinawu` is the ordinary action: change this route, timing, format, or practice for this access requirement.
+The exact legal category *reasonable accommodation* remains source material when legal force matters. Phi's `hinawhu` is the ordinary action: change this route, timing, format, or practice for this access requirement.
 
 ## Disability, impairment, and direction
 
@@ -162,10 +162,10 @@ mia roe lo siru runaki.
 
 ## Communication has a form
 
-`phelotu` names the form in which content arrives. A format can be spoken, written, tactile, captioned, signed, recorded, or built from several modes. The name of a signed language, Braille system, file type, or technical protocol stays outside the Phi passage when its exact identity matters.
+`phelime` names the form in which content arrives. A format can be spoken, written, tactile, captioned, signed, recorded, or built from several modes. The name of a signed language, Braille system, file type, or technical protocol stays outside the Phi passage when its exact identity matters.
 
 ```
-mia ha palethu phelotu kanu.
+mia ha palethu phelime kanu.
 1SG PROX tactile format choose.
 (I choose this tactile format.)
 ```
@@ -194,16 +194,16 @@ shia ha lo phelui shoraku.
 
 ## What can be perceived
 
-`palethu`, `thewuni`, and `hewasu` do not name kinds of people. They name what a format or signal makes available through touch, reading, or hearing under stated conditions.
+`palethu`, `thewhuni`, and `hewhasu` do not name kinds of people. They name what a format or signal makes available through touch, reading, or hearing under stated conditions.
 
 ```
-ha thekiro thewuni nai.
+ha thekiro thewhuni nai.
 PROX write legible be.
 (This writing is legible.)
 ```
 
 ```
-ha haolu hewasu nai.
+ha haolu hewhasu nai.
 PROX speak audible be.
 (This speech is audible.)
 ```
@@ -211,7 +211,7 @@ PROX speak audible be.
 Two versions may be `samethu` equivalent for a selected purpose without matching everywhere. A summary and full transcript may both answer one question while only one preserves every hesitation or speaker change.
 
 ```
-lo phelotu samethu nai.
+lo phelime samethu nai.
 PL format equivalent be.
 (The formats are equivalent.)
 ```
@@ -236,15 +236,15 @@ meeting recess hold.
 (The meeting has a recess.)
 ```
 
-`wiresu` moves the event itself. It can protect participation or become another form of exclusion, depending on who bears the changed time and whether a new plan exists.
+`whiresu` moves the event itself. It can protect participation or become another form of exclusion, depending on who bears the changed time and whether a new plan exists.
 
 ```
-lo mia ha lona wiresu.
+lo mia ha lona whiresu.
 PL 1SG PROX meeting postpone.
 (We postpone this meeting.)
 ```
 
-`thunesi` lets contributions arrive at different times. `sanowu` gives participants something stable enough to prepare around. Together they describe a process that need not demand simultaneous presence or surprise.
+`thunesi` lets contributions arrive at different times. `sanowhu` gives participants something stable enough to prepare around. Together they describe a process that need not demand simultaneous presence or surprise.
 
 ```
 ha shorema thunesi nai.
@@ -253,7 +253,7 @@ PROX contribute asynchronous be.
 ```
 
 ```
-ha thimora sanowu nai.
+ha thimora sanowhu nai.
 PROX schedule predictable be.
 (This schedule is predictable.)
 ```
@@ -300,10 +300,10 @@ mia ha sirami sirelu.
 (I disclose this record.)
 ```
 
-`shaweri` can be first person. It can also describe another person adding support to an expressed position. The word keeps advocacy apart from `shalori` representation, which claims a mandate to act or communicate on someone's behalf.
+`shawheri` can be first person. It can also describe another person adding support to an expressed position. The word keeps advocacy apart from `shalori` representation, which claims a mandate to act or communicate on someone's behalf.
 
 ```
-mia wei thia shaweri.
+mia seu thia shawheri.
 1SG DAT 2SG advocate.
 (I advocate for you.)
 ```
@@ -314,20 +314,20 @@ Some access ideas read better with their parts showing.
 
 | Concept | Phi strategy | What remains visible |
 |---|---|---|
-| Access requirement | `ruweli` or `lokane` with `phelona` and the exact activity | The person, action, conditions, and requested change stay available. |
-| Advance notice | Commons `shanewi` notify with an explicit clause placing it before the event | The actual interval matters more than the label. |
+| Access requirement | `ruwheli` or `lokane` with `phelona` and the exact activity | The person, action, conditions, and requested change stay available. |
+| Advance notice | Commons `shanewhi` notify with an explicit clause placing it before the event | The actual interval matters more than the label. |
 | Processing or thinking time | `remo`, `theo`, `hasi`, and `thimu` in separate clauses | Reading, thought, waiting, and the later decision do not collapse into one capacity claim. |
 | Decision support | `panoru` support with Commons `kanuro` decision and the chosen action | Support remains separate from representation, authorization, and final choice. |
-| Proxy action | `shalori`, `loatho`, `kanuwa`, and `lesawi` where each relation fits | Speaking for, delegated action, authority, and consent keep their own sources and limits. |
+| Proxy action | `shalori`, `loatho`, `kanuwha`, and `lesawhi` where each relation fits | Speaking for, delegated action, authority, and consent keep their own sources and limits. |
 | Assistive device | `naphelu keli` | The device's supporting role remains connected to a chosen function. |
 | Accessible design | `lokane` with Work `noporu` design and the people and activities considered | A universal claim does not hide whose use was tested. |
 | Spoken description | `haolu` with `thelima` describe | The content, speaker, timing, and intended listener remain ordinary clauses. |
-| Communication preference | `phelotu` with `kaeli` like or `kanu` choose | Preference and actual access remain different claims. |
+| Communication preference | `phelime` with `kaeli` like or `kanu` choose | Preference and actual access remain different claims. |
 
 ## Source material keeps its own name
 
 Names of signed languages, Braille systems, devices, standards, software, file formats, legal duties, access plans, identity terms, and exact measurements remain outside the Phi passage when their source form matters. Phi can point to the source item and say that a format is tactile, a route has clearance, a device is compatible, or an accommodation was requested.
 
-The broad word `sowelu` does not replace a person's chosen identity term. `hinawu` does not reproduce the legal test carried by a source phrase such as *reasonable accommodation*. `thekasi` does not claim conformance with a captioning standard. The Phi words describe practical relations; the source material keeps its own authority and precision.
+The broad word `sowhelu` does not replace a person's chosen identity term. `hinawhu` does not reproduce the legal test carried by a source phrase such as *reasonable accommodation*. `thekasi` does not claim conformance with a captioning standard. The Phi words describe practical relations; the source material keeps its own authority and precision.
 
-The document arrives the day before, and the doorway has room for the device to turn. Nobody is carried without being asked. Only then does `pawela` stop being a promise and become what someone can do.
+The document arrives the day before, and the doorway has room for the device to turn. Nobody is carried without being asked. Only then does `pawhela` stop being a promise and become what someone can do.

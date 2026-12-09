@@ -40,7 +40,7 @@ mia napa to ki pharelo.
 ```
 
 ```
-lopia to te wile.
+lopia to te whilie.
 child PST CESS play.
 (The child stopped playing.)
 ```

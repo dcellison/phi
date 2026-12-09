@@ -114,12 +114,12 @@ When a pronoun immediately follows `whu`, treat it as the subject of the descrip
 Long relative clauses can overload working memory:
 
 ```
-whu mia mua serao shelira nia mioru ruela kau to thalo womu
+whu mia mua serao shelira nia mioru ruela kau to thalo whomu
 REL 1SG LOC old forest ON beautiful path ALL PST walk home
 (the home that I walked to on a beautiful path in the old forest)
 ```
 
-By the time you reach `womu`, you may have forgotten what role it plays.
+By the time you reach `whomu`, you may have forgotten what role it plays.
 
 **Strategies:**
 

@@ -9,7 +9,7 @@ one three-group HUM.CLF friend
 ```
 
 ```
-wi nophe torua
+ri nophe torua
 two ABST.CLF year
 (two years, explicitly classified as time units)
 ```
@@ -22,7 +22,7 @@ The classifier stands after the complete number, exact or approximate, and befor
 
 | Without | With | Claim |
 |---|---|---|
-| `wi shiro` | `wi lipha shiro` | exactly two trees |
+| `ri shiro` | `ri lipha shiro` | exactly two trees |
 | `ta shao kerou` | `ta shao themo kerou` | exactly three stones |
 | `shao kerou` | `shao themo kerou` | approximately a three-group of stones |
 
@@ -34,7 +34,7 @@ Every phrase in this part is equally grammatical without its classifier, and the
 
 ### Who takes one
 
-Classifiers ride on numerals and on the question `wia`, which asks for the kind of answer a numeral gives. The ordinary quantifiers make a different kind of claim and never take one: `sheloi melu`, never `*sheloi himo melu`. The dividing line is exactness: where a count could stand, a classifier may stand with it.
+Classifiers ride on numerals and on the question `ria`, which asks for the kind of answer a numeral gives. The ordinary quantifiers make a different kind of claim and never take one: `sheloi melu`, never `*sheloi himo melu`. The dividing line is exactness: where a count could stand, a classifier may stand with it.
 
 ### Practice: place it, or leave it out
 
@@ -43,4 +43,4 @@ Classifiers ride on numerals and on the question `wia`, which asks for the kind 
 3. Many friends, and say why no classifier joins the phrase.
 4. Exactly one story, classified.
 
-Answers: 1 `wi lipha shiro.` 2 `shao themo kerou.` The approximate number finishes, then the category. 3 `sheloi melu`; a quantifier judges rather than counts, and classifiers ride only on counts. 4 `ta nophe nophi.` One story, held as the abstraction it is, and the phrase would be just as correct with the classifier gone: `ta nophi.`
+Answers: 1 `ri lipha shiro.` 2 `shao themo kerou.` The approximate number finishes, then the category. 3 `sheloi melu`; a quantifier judges rather than counts, and classifiers ride only on counts. 4 `ta nophe nophi.` One story, held as the abstraction it is, and the phrase would be just as correct with the classifier gone: `ta nophi.`

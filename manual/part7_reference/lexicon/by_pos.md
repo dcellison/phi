@@ -16,13 +16,13 @@
 | `hatura` | urgent |
 | `heloi` | generous |
 | `helu` | smooth |
-| `hewasu` | audible |
+| `hewhasu` | audible |
 | `hieru` | narrow |
 | `hiso` | clean |
 | `horae` | radiant |
 | `hurao` | patient |
 | `hureki` | dirty |
-| `huwa` | weak |
+| `huwha` | weak |
 | `kaelo` | sweet |
 | `kaeshu` | bold |
 | `kasuno` | selfish |
@@ -44,7 +44,7 @@
 | `koluri` | reliable |
 | `koru` | harmonious |
 | `kuelo` | curious |
-| `kuewa` | strange |
+| `kuewha` | strange |
 | `kumoli` | hungry |
 | `kurathi` | dry |
 | `laeno` | long |
@@ -63,15 +63,15 @@
 | `loshi` | joyful |
 | `lothoni` | accountable |
 | `luroi` | nervous |
-| `luwae` | graceful |
-| `luwi` | flexible |
+| `luwhae` | graceful |
+| `luwhi` | flexible |
 | `maeli` | quiet |
 | `mehalu` | busy |
 | `meraho` | relieved |
-| `mewali` | interested |
+| `mewhali` | interested |
 | `mihonu` | deaf |
 | `mioru` | beautiful |
-| `mirewu` | private |
+| `mirewhu` | private |
 | `moesha` | still |
 | `mohula` | loose |
 | `mokela` | sick |
@@ -92,8 +92,8 @@
 | `nathoku` | contraindicated |
 | `nemo` | grateful |
 | `neri` | cool |
-| `newai` | fresh |
-| `newu` | new |
+| `newhai` | fresh |
+| `newhu` | new |
 | `nilua` | shy |
 | `nirelo` | pleasant |
 | `noalu` | tranquil |
@@ -104,14 +104,14 @@
 | `noraku` | blocked |
 | `norethi` | confident |
 | `noshi` | near (adj) |
-| `nuawe` | together |
+| `nuawhe` | together |
 | `nuelo` | dark |
 | `nukesa` | expert |
 | `nuko` | black |
 | `nulo` | deep |
 | `nuloe` | content |
-| `nurawi` | chronic |
-| `nuwi` | clear |
+| `nurawhi` | chronic |
+| `nuwhi` | clear |
 | `pakiro` | sudden |
 | `palethu` | tactile |
 | `pasharo` | frustrated |
@@ -137,7 +137,7 @@
 | `raelu` | tall |
 | `ralemi` | independent |
 | `ralu` | free |
-| `rashowe` | excited |
+| `rashowhe` | excited |
 | `ratenu` | steep |
 | `reshi` | fast |
 | `ruesha` | compassionate |
@@ -145,9 +145,9 @@
 | `rulo` | red |
 | `salenu` | unclothed |
 | `samethu` | equivalent |
-| `sanowu` | predictable |
+| `sanowhu` | predictable |
 | `saphei` | shallow |
-| `selawi` | slippery |
+| `selawhi` | slippery |
 | `seloi` | insightful |
 | `selua` | aware |
 | `seme` | easy |
@@ -160,7 +160,7 @@
 | `sheli` | impatient |
 | `shena` | calm |
 | `sheramu` | slow |
-| `shewo` | true |
+| `shewho` | true |
 | `shiloa` | pure |
 | `shilu` | blue |
 | `sholu` | complete |
@@ -174,12 +174,12 @@
 | `siora` | joy |
 | `sonu` | alone |
 | `soriu` | yellow |
-| `sowelu` | disabled |
+| `sowhelu` | disabled |
 | `sukaro` | hot |
 | `sulae` | warm |
 | `taleri` | virtuous |
 | `tasa` | other |
-| `tawimo` | foolish |
+| `tawhimo` | foolish |
 | `tekari` | straight |
 | `teku` | short |
 | `telua` | accurate |
@@ -195,7 +195,7 @@
 | `therua` | eager |
 | `thesa` | careful |
 | `thesua` | mindful |
-| `thewuni` | legible |
+| `thewhuni` | legible |
 | `thiku` | small |
 | `thiro` | serene |
 | `thoepa` | sacred |
@@ -211,36 +211,36 @@
 | `thuroi` | resilient |
 | `tinako` | rigid |
 | `tiso` | sharp |
-| `towe` | well |
+| `towhe` | well |
 | `tukoni` | sour |
-| `tulawe` | reversible |
+| `tulawhe` | reversible |
 | `tumoa` | heavy |
 | `ture` | again |
-| `waeli` | conscious |
-| `waeshi` | wild |
-| `waora` | wondrous |
-| `weilo` | balanced |
-| `welao` | good |
-| `welathi` | contagious |
-| `welua` | fragile |
-| `wepanu` | redundant |
-| `wero` | honest |
-| `wesha` | lazy |
-| `weshoru` | anxious |
-| `wesoma` | mutual |
+| `whaene` | conscious |
+| `whaeshi` | wild |
 | `whalo` | large |
+| `whaora` | wondrous |
+| `wheilo` | balanced |
+| `whelao` | good |
+| `whelathi` | contagious |
+| `whelua` | fragile |
 | `whemoa` | empty |
-| `whilo` | white |
-| `whoa` | whole |
-| `wiame` | imaginative |
-| `wipha` | restless |
-| `wirona` | hopeful |
-| `wirua` | wet |
-| `woeli` | natural |
-| `woenu` | tame |
-| `wolumi` | healthy |
-| `wuero` | far (adj) |
-| `wuloe` | soft |
+| `whepanu` | redundant |
+| `whero` | honest |
+| `whesha` | lazy |
+| `wheshoru` | anxious |
+| `whesoma` | mutual |
+| `whiame` | imaginative |
+| `whilume` | white |
+| `whipha` | restless |
+| `whirona` | hopeful |
+| `whirua` | wet |
+| `whoane` | whole |
+| `whoeli` | natural |
+| `whoenu` | tame |
+| `wholumi` | healthy |
+| `whuero` | far (adj) |
+| `whuloe` | soft |
 
 ## classifier (4)
 
@@ -312,7 +312,7 @@
 | `soa` | sorry |
 | `teo` | watch out |
 | `tua` | no |
-| `wao` | wow |
+| `whao` | wow |
 
 ## interrogative (7)
 
@@ -321,10 +321,10 @@
 | `hina` | what |
 | `kua` | where |
 | `misa` | why |
+| `ria` | how many |
 | `sua` | who |
 | `thela` | how |
-| `weno` | when |
-| `wia` | how many |
+| `wheno` | when |
 
 ## noun (599)
 
@@ -332,21 +332,21 @@
 |---|---|
 | `haluma` | language |
 | `haoni` | voice |
-| `haowu` | air |
+| `haowhu` | air |
 | `harisu` | desert |
 | `harusi` | emergence |
 | `hasenu` | recess |
 | `hasumi` | tea |
 | `helia` | youth |
-| `heloa` | remedy |
+| `helone` | remedy |
 | `hemilo` | honey |
 | `hemoko` | bee |
 | `henora` | capacity |
 | `herani` | trend |
 | `heruna` | herb |
-| `heshowa` | gas |
+| `heshowha` | gas |
 | `hesura` | ash |
-| `hirawo` | distance |
+| `hirawho` | distance |
 | `hisae` | skin |
 | `hisaro` | clinical finding |
 | `hisophi` | contaminant |
@@ -357,9 +357,9 @@
 | `horuma` | thunder |
 | `hosari` | correlation |
 | `hoshemi` | hypothesis |
-| `howai` | evening |
-| `howeli` | wind |
-| `howenu` | weather |
+| `howhai` | evening |
+| `howheli` | wind |
+| `howhenu` | weather |
 | `kaena` | phase |
 | `kalora` | horse |
 | `kanomi` | pelvis |
@@ -371,7 +371,7 @@
 | `kathoru` | jaw |
 | `kathu` | seal |
 | `katiru` | knife |
-| `kaworu` | injury |
+| `kawhoru` | injury |
 | `keiro` | way |
 | `keli` | device |
 | `kelo` | frame |
@@ -391,7 +391,7 @@
 | `keruma` | illumination |
 | `kesho` | middle |
 | `keshoa` | reptile |
-| `kewati` | thorn |
+| `kewhati` | thorn |
 | `kima` | scribe |
 | `kiparu` | joint |
 | `kiphira` | fault |
@@ -402,12 +402,12 @@
 | `kirema` | criterion |
 | `kirero` | quality |
 | `kiroa` | sign |
-| `kirowi` | signal |
+| `kirowhi` | signal |
 | `kiru` | chisel |
 | `kirua` | sand |
 | `kisholu` | specification |
 | `kitenu` | corner |
-| `koewi` | input |
+| `koewhi` | input |
 | `kohura` | noise |
 | `kokapi` | chicken |
 | `kolai` | pigment |
@@ -423,8 +423,8 @@
 | `kosha` | field |
 | `koshira` | grove |
 | `kothe` | problem |
-| `kowanu` | governance |
-| `kowela` | council |
+| `kowhanu` | governance |
+| `kowhela` | council |
 | `kulai` | tooth |
 | `kuma` | drum |
 | `kumoe` | stomach |
@@ -437,25 +437,25 @@
 | `kurona` | horn |
 | `laenu` | commons |
 | `lakari` | map |
-| `larewu` | liquid |
+| `larewhu` | liquid |
 | `lathoe` | tongue |
 | `lau` | twenty-seven-group |
-| `lawe` | left |
+| `lawhe` | left |
 | `leko` | surface |
 | `leru` | beach |
 | `lerua` | exterior |
-| `lewonu` | valley |
+| `lewhonu` | valley |
 | `likori` | species |
 | `liloni` | population |
 | `limoe` | creature |
 | `lina` | string (instrument) |
 | `linua` | fiber |
 | `lioru` | life |
-| `lirowa` | leaf |
+| `lirowha` | leaf |
 | `liru` | fabric |
 | `lirupa` | bag |
 | `litero` | ecosystem |
-| `liweso` | ecological community |
+| `liwheso` | ecological community |
 | `loami` | gift |
 | `loesi` | oil |
 | `lohau` | dog |
@@ -476,7 +476,7 @@
 | `loriphi` | rainbow |
 | `lorui` | afternoon |
 | `loshenu` | clearance |
-| `lowi` | vine |
+| `lowhi` | vine |
 | `luera` | past |
 | `luma` | lamp |
 | `lumae` | end |
@@ -496,9 +496,9 @@
 | `lurepa` | nutrient |
 | `luseri` | provenance |
 | `lushe` | hip |
-| `luwaro` | rubber |
-| `maewo` | threshold |
-| `manuwe` | hand |
+| `luwharo` | rubber |
+| `maewho` | threshold |
+| `manuwhe` | hand |
 | `maruko` | bear |
 | `mashuri` | flesh |
 | `meipa` | seat |
@@ -553,25 +553,25 @@
 | `mueta` | ceramic |
 | `muhena` | dust |
 | `muila` | earth |
-| `mukowa` | cow |
+| `mukowha` | cow |
 | `munari` | sediment |
 | `muneki` | latrine |
 | `muphera` | stock |
 | `muphia` | mud |
 | `muralo` | material |
 | `murethi` | impairment |
-| `muriwe` | worm |
+| `muriwhe` | worm |
 | `muthari` | nausea |
-| `muwi` | interior |
+| `muwhi` | interior |
 | `napa` | bread |
 | `napari` | rice |
-| `napewa` | husk |
+| `napewha` | husk |
 | `napuro` | grain |
 | `naremu` | guilt |
 | `naropu` | feedforward |
 | `naseru` | obligation |
 | `nasholu` | rule |
-| `naweso` | consensus |
+| `nawheso` | consensus |
 | `nekuma` | meat |
 | `neparu` | cloud |
 | `nepha` | medicine |
@@ -579,7 +579,7 @@
 | `nirame` | cord |
 | `nireku` | insect |
 | `niro` | web |
-| `nirowe` | spider |
+| `nirowhe` | spider |
 | `nitho` | north |
 | `noa` | position |
 | `nolika` | animal |
@@ -599,11 +599,11 @@
 | `norui` | boundary |
 | `norulo` | jurisdiction |
 | `norupe` | spoon |
-| `noruwa` | generation |
+| `noruwha` | generation |
 | `nosa` | now |
-| `nowari` | planet |
+| `nowhari` | planet |
+| `nowhiso` | interface |
 | `nowhu` | cave |
-| `nowiso` | interface |
 | `nuhe` | sadness |
 | `nulomi` | guts |
 | `numaro` | numbness |
@@ -616,12 +616,12 @@
 | `nuroa` | kitchen |
 | `nurome` | meal |
 | `nusho` | depth |
-| `nuwera` | bed |
-| `nuwesu` | mucus |
-| `nuwoe` | stage |
-| `pakewu` | stem |
+| `nuwhera` | bed |
+| `nuwhesu` | mucus |
+| `nuwhoe` | stage |
+| `pakewhu` | stem |
 | `paloi` | foot |
-| `palowe` | shoe |
+| `palowhe` | shoe |
 | `palu` | plate |
 | `pamolu` | weight |
 | `panuri` | resource |
@@ -631,16 +631,16 @@
 | `pelio` | arm |
 | `pelori` | bird |
 | `peloru` | flower |
-| `pelowa` | meadow |
+| `pelowha` | meadow |
 | `pelua` | paper |
 | `pemaru` | hazard |
 | `pemuki` | pig |
-| `penuwa` | page |
+| `penuwha` | page |
 | `perola` | rose |
 | `peshiro` | infection |
 | `peshuma` | buttocks |
 | `phaeno` | week |
-| `phaewi` | studio |
+| `phaewhi` | studio |
 | `phaliso` | network |
 | `phamori` | symptom |
 | `phaneo` | transit |
@@ -651,7 +651,7 @@
 | `phari` | pen |
 | `pharoe` | chest |
 | `phelasi` | shelf |
-| `phelotu` | format |
+| `phelime` | format |
 | `phelui` | word |
 | `pheluka` | lightning |
 | `phemi` | guest |
@@ -660,10 +660,11 @@
 | `pheomu` | leftovers |
 | `pheralu` | rain |
 | `pheroni` | fern |
-| `phewani` | neighbor |
-| `phewo` | sage |
+| `phewhani` | neighbor |
+| `phewho` | sage |
 | `phialu` | water |
 | `phielo` | glass |
+| `phiene` | plant |
 | `philea` | feather |
 | `philima` | biodiversity |
 | `philo` | day |
@@ -672,11 +673,10 @@
 | `phiora` | spirit |
 | `phirali` | blossom |
 | `phirenu` | snow |
-| `phireo` | plant |
 | `phisuri` | sample |
-| `phisuwa` | example |
+| `phisuwha` | example |
 | `phitura` | well (water) |
-| `phiwapi` | butterfly |
+| `phiwhapi` | butterfly |
 | `phiwheki` | counterexample |
 | `phoemu` | midnight |
 | `phoi` | nine-group |
@@ -691,17 +691,17 @@
 | `phunelo` | sap |
 | `phuri` | brush |
 | `phurilo` | broom |
-| `phuwai` | lung |
+| `phuwhai` | lung |
 | `piloe` | spot |
 | `pilomu` | sycamore |
 | `pirumo` | trader |
 | `polenu` | plastic |
 | `ponalu` | size |
 | `ponu` | door |
-| `porewi` | side effect |
+| `porewhi` | side effect |
 | `porua` | purpose |
-| `powea` | egg |
-| `poweshi` | voltage |
+| `powhea` | egg |
+| `powheshi` | voltage |
 | `pukea` | danger |
 | `punoa` | society |
 | `punoki` | institution |
@@ -717,8 +717,8 @@
 | `repha` | bridge |
 | `rese` | sort |
 | `reteru` | model |
-| `rewa` | oar |
-| `rimawu` | drudgery |
+| `rewhame` | oar |
+| `rimawhu` | drudgery |
 | `rinoka` | project |
 | `ripati` | ladder |
 | `riporu` | task |
@@ -736,7 +736,7 @@
 | `ruela` | path |
 | `rulami` | adventure |
 | `runae` | resin |
-| `sawathi` | soap |
+| `sawhathi` | soap |
 | `seluwhe` | outage |
 | `senalu` | style |
 | `senami` | pattern |
@@ -761,25 +761,25 @@
 | `shoeka` | route |
 | `shomelu` | shadow |
 | `shonui` | ear |
-| `shonuwa` | sound |
+| `shonuwha` | sound |
 | `shumu` | moss |
 | `shuna` | edge |
 | `shupi` | plateau |
 | `shuroa` | shelter |
-| `sihewa` | breeze |
+| `sihewha` | breeze |
 | `sikoru` | itch |
 | `sikuno` | list |
 | `sila` | community |
-| `silawo` | village |
+| `silawho` | village |
 | `sileo` | silk |
 | `silero` | star |
 | `sileta` | sun |
 | `sima` | thread |
 | `sinaro` | internet |
 | `siru` | marker |
-| `sitawi` | inventory |
+| `sitawhi` | inventory |
 | `sithora` | role |
-| `siwe` | sweat |
+| `siwhe` | sweat |
 | `soeli` | cup |
 | `solai` | gold |
 | `soleha` | luck |
@@ -791,7 +791,7 @@
 | `suilo` | dew |
 | `sukima` | fear |
 | `sulai` | musician |
-| `suliwa` | snake |
+| `suliwha` | snake |
 | `sulopa` | soup |
 | `suloru` | fever |
 | `sumeri` | temperature |
@@ -812,12 +812,12 @@
 | `terura` | system |
 | `teshilo` | steel |
 | `tesu` | iron |
-| `tewema` | partner |
+| `tewhema` | partner |
 | `thaeso` | midday |
 | `thalume` | ancestor |
 | `thaluni` | kin |
 | `thaluro` | ocean |
-| `thaweno` | reward |
+| `thawheno` | reward |
 | `thekopa` | recipe |
 | `thelai` | balm |
 | `theloa` | truth |
@@ -839,7 +839,7 @@
 | `therona` | fire |
 | `thesani` | skill |
 | `thesori` | evidence |
-| `thewaki` | electricity |
+| `thewhaki` | electricity |
 | `thimelo` | pace |
 | `thimora` | schedule |
 | `thimu` | time |
@@ -872,7 +872,7 @@
 | `tolena` | staff |
 | `toloi` | messenger |
 | `tomae` | floor |
-| `tomewu` | urine |
+| `tomewhu` | urine |
 | `tomi` | pot |
 | `tomora` | mountain |
 | `torali` | tower |
@@ -883,60 +883,60 @@
 | `tulira` | tail |
 | `tumeki` | root |
 | `tupeka` | burden |
-| `tupiwa` | rabbit |
+| `tupiwha` | rabbit |
 | `turelo` | feedback |
-| `waero` | sky |
-| `waleru` | length |
-| `wapile` | wing |
-| `welamu` | elm |
-| `welisha` | color |
-| `weloa` | loom |
-| `weloni` | body |
-| `wemari` | member |
-| `wemi` | ally |
-| `wemo` | plain |
-| `wenu` | tonic |
-| `weoli` | reed |
-| `weru` | poet |
-| `weshaku` | outbreak |
-| `wetha` | cloth |
-| `wethaki` | towel |
-| `wethalu` | garment |
-| `wethamo` | blanket |
-| `wethate` | laundry |
+| `whaero` | sky |
+| `whaleru` | length |
+| `whapile` | wing |
 | `wheiru` | mist |
 | `whekaro` | adverse effect |
 | `whekelu` | magic |
+| `whelamu` | elm |
 | `whelina` | grass |
+| `whelisha` | color |
+| `wheloa` | loom |
+| `wheloni` | body |
 | `whemaki` | allergy |
+| `whemari` | member |
+| `whemie` | ally |
+| `whemo` | plain |
 | `whemori` | waste |
+| `whenu` | tonic |
 | `wheo` | elder |
+| `wheoli` | reed |
+| `wheru` | poet |
+| `wheshaku` | outbreak |
+| `whetha` | cloth |
+| `whethaki` | towel |
+| `whethalu` | garment |
+| `whethamo` | blanket |
+| `whethate` | laundry |
 | `whila` | hair |
 | `whilaru` | comb |
-| `wilemo` | toy |
-| `wiloru` | dizziness |
-| `wimura` | humidity |
-| `wira` | window |
-| `wirae` | spring (season) |
-| `wiralu` | runoff |
-| `wireki` | prognosis |
-| `wireo` | future |
-| `wiru` | basket |
-| `wolea` | wood |
-| `womu` | home |
-| `womuri` | household |
-| `wonepa` | table |
-| `woru` | keeper |
-| `wotami` | shrub |
-| `wuneri` | variable |
+| `whilemo` | toy |
+| `whiloru` | dizziness |
+| `whimura` | humidity |
+| `whinone` | window |
+| `whiralu` | runoff |
+| `whireki` | prognosis |
+| `whireme` | spring (season) |
+| `whireo` | future |
+| `whiru` | basket |
+| `wholea` | wood |
+| `whomu` | home |
+| `whomuri` | household |
+| `whonepa` | table |
+| `whoru` | keeper |
+| `whotami` | shrub |
+| `whuneri` | variable |
 
 ## numeral (3)
 
 | Word | Gloss |
 |---|---|
 | `mu` | zero |
+| `ri` | two |
 | `ta` | one |
-| `wi` | two |
 
 ## particle (39)
 
@@ -957,6 +957,8 @@
 | `lo` | PL |
 | `lu` | COND |
 | `ma` | NEG |
+| `me` | ALSO |
+| `mi` | EXC |
 | `mo` | CMPR |
 | `na` | NEC |
 | `ne` | NAME |
@@ -968,6 +970,7 @@
 | `pi` | POL |
 | `po` | POT |
 | `ra` | DIST |
+| `re` | Q |
 | `ro` | HAB |
 | `ru` | INTS |
 | `sa` | HON.RESPECT |
@@ -978,14 +981,12 @@
 | `te` | CESS |
 | `ti` | REP |
 | `to` | PST |
-| `wa` | Q |
-| `we` | ALSO |
-| `wo` | EXC |
 
 ## preposition (27)
 
 | Word | Gloss |
 |---|---|
+| `heu` | FAR |
 | `kau` | ALL |
 | `leo` | ABOVE |
 | `lue` | ABL |
@@ -1002,6 +1003,7 @@
 | `phou` | BELOW |
 | `roa` | AROUND |
 | `roe` | INS |
+| `seu` | DAT |
 | `sheo` | THAN |
 | `sio` | BESIDE |
 | `sui` | DUR |
@@ -1009,10 +1011,8 @@
 | `tei` | UNTIL |
 | `thoa` | AMONG |
 | `thue` | THROUGH |
-| `wea` | TOWARD |
-| `wei` | DAT |
+| `tiu` | TOWARD |
 | `whuo` | WITHOUT |
-| `woe` | FAR |
 
 ## pronoun (6)
 
@@ -1021,9 +1021,9 @@
 | `hia` | 3ALT |
 | `mia` | 1SG |
 | `miso` | REFL |
+| `riso` | RECP |
 | `shia` | 3SG |
 | `thia` | 2SG |
-| `wiso` | RECP |
 
 ## quantifier (9)
 
@@ -1051,28 +1051,28 @@
 | `haromi` | meet | a subject and an object |
 | `hasi` | wait | a subject |
 | `hea` | hear | a subject and an object |
-| `hekawi` | find | a subject and an object |
+| `hekawhi` | find | a subject and an object |
 | `helaki` | amend | a subject and an object |
 | `helanu` | recover | a subject |
 | `helolu` | redress | a subject and an object |
 | `helui` | change | either way |
 | `heno` | satisfy | a subject and an object |
-| `hewe` | wipe | a subject and an object |
-| `hinawu` | accommodate | a subject and an object |
+| `hewhe` | wipe | a subject and an object |
+| `hinawhu` | accommodate | a subject and an object |
 | `hinolu` | adapt | either way |
-| `hiru` | intuit | a subject and an object |
+| `hirune` | intuit | a subject and an object |
 | `hola` | laugh | a subject |
-| `howela` | receive | a subject and an object |
+| `howhela` | receive | a subject and an object |
 | `kaeli` | like | a subject and an object |
 | `kalei` | climb | a subject and an object |
 | `kamo` | arrive | a subject |
 | `kanelu` | err | a subject |
 | `kanu` | choose | a subject and an object |
-| `kanuwa` | authorize | a subject and an object |
+| `kanuwha` | authorize | a subject and an object |
 | `kapura` | shout | a subject and an object |
 | `kasira` | vote | a subject and an object |
 | `kati` | cut | a subject and an object |
-| `kawepa` | catch | a subject and an object |
+| `kawhepa` | catch | a subject and an object |
 | `kawhera` | coerce | a subject and an object |
 | `kealo` | create | a subject and an object |
 | `kehota` | cough | a subject |
@@ -1090,9 +1090,9 @@
 | `kire` | shape | a subject and an object |
 | `kirothe` | define | a subject and an object |
 | `kisome` | assess | a subject and an object |
-| `kithawu` | triage | a subject and an object |
+| `kithawhu` | triage | a subject and an object |
 | `kithero` | diagnose | a subject and an object |
-| `kiwate` | bite | a subject and an object |
+| `kiwhate` | bite | a subject and an object |
 | `koema` | enter | a subject |
 | `kolame` | carry | a subject and an object |
 | `koluma` | unite | either way |
@@ -1106,7 +1106,7 @@
 | `leini` | harmony | a subject |
 | `leiro` | release | a subject and an object |
 | `lepa` | fall | a subject |
-| `lesawi` | consent | a subject and an object |
+| `lesawhi` | consent | a subject and an object |
 | `lilea` | clarify | a subject and an object |
 | `liona` | live | a subject |
 | `lisaku` | lick | a subject and an object |
@@ -1123,7 +1123,7 @@
 | `lupho` | float | a subject |
 | `makelu` | abstain | a subject |
 | `malomi` | balance | a subject and an object |
-| `manawi` | compromise | a subject |
+| `manawhi` | compromise | a subject |
 | `manolu` | stay | a subject |
 | `manushi` | sign (language) | a subject and an object |
 | `masue` | measure | a subject and an object |
@@ -1139,7 +1139,7 @@
 | `miratu` | recognize | a subject and an object |
 | `misharo` | consult | a subject and an object |
 | `mishoa` | express | a subject and an object |
-| `molawi` | cooperate | a subject |
+| `molawhi` | cooperate | a subject |
 | `molei` | evolve | a subject |
 | `moluki` | transform | either way |
 | `mophiku` | shear | a subject and an object |
@@ -1159,8 +1159,8 @@
 | `nathelo` | lean | a subject |
 | `natheri` | entail | a subject and an object |
 | `natu` | pull | a subject and an object |
-| `nawea` | respect | a subject and an object |
-| `nawo` | agree | a subject and an object |
+| `nawhea` | respect | a subject and an object |
+| `nawho` | agree | a subject and an object |
 | `nelore` | preserve | a subject and an object |
 | `nelu` | revere | a subject and an object |
 | `nephoru` | treat | a subject and an object |
@@ -1175,9 +1175,9 @@
 | `noporu` | design | a subject and an object |
 | `norelu` | form | a subject and an object |
 | `nosheku` | retract | a subject and an object |
-| `nowae` | awaken | a subject |
+| `nowhane` | awaken | a subject |
 | `nuhemi` | grieve | a subject |
-| `nuhewa` | weep | a subject |
+| `nuhewha` | weep | a subject |
 | `nulae` | sleep | a subject |
 | `numea` | nestle | a subject |
 | `numelo` | nurture | a subject and an object |
@@ -1188,15 +1188,15 @@
 | `panoru` | support | a subject and an object |
 | `parelu` | deserve | a subject and an object |
 | `pashenu` | petition | a subject and an object |
-| `pawela` | participate | a subject |
+| `pawhela` | participate | a subject |
 | `peki` | squeeze | a subject and an object |
-| `perawi` | expose | a subject and an object |
+| `perawhi` | expose | a subject and an object |
 | `pesa` | push | a subject and an object |
 | `pesenu` | pollute | a subject and an object |
 | `peshu` | lie | a subject |
 | `phae` | open | either way |
 | `phaelo` | feel | a subject and an object |
-| `phaluwe` | flood | a subject and an object |
+| `phaluwhe` | flood | a subject and an object |
 | `phamo` | console | a subject |
 | `phanoi` | portion | a subject and an object |
 | `phanuli` | allocate | a subject and an object |
@@ -1218,10 +1218,10 @@
 | `phirena` | meditate | a subject |
 | `phoa` | do | a subject and an object |
 | `pholeni` | depart | a subject |
-| `phowe` | share | a subject and an object |
-| `phurewa` | sweep | a subject and an object |
+| `phowhe` | share | a subject and an object |
+| `phurewha` | sweep | a subject and an object |
 | `phuro` | renew | a subject and an object |
-| `pilewa` | make | a subject and an object |
+| `pilewha` | make | a subject and an object |
 | `pilora` | exploit | a subject and an object |
 | `pilu` | take | a subject and an object |
 | `pina` | sew | a subject and an object |
@@ -1244,7 +1244,7 @@
 | `rihe` | rise | a subject |
 | `rikina` | twist | either way |
 | `rilano` | refuse | a subject and an object |
-| `rilowa` | assign | a subject and an object |
+| `rilowha` | assign | a subject and an object |
 | `rinu` | want | a subject and an object |
 | `riola` | labor | a subject and an object |
 | `rohemi` | wear down | a subject |
@@ -1256,10 +1256,10 @@
 | `ruloi` | flourish | a subject |
 | `rumeka` | belch | a subject |
 | `runaki` | wayfind | a subject |
-| `ruweli` | access | a subject and an object |
+| `ruwheli` | access | a subject and an object |
 | `sahu` | forget | a subject and an object |
 | `sano` | know | a subject and an object |
-| `sawa` | wash | a subject and an object |
+| `sawha` | wash | a subject and an object |
 | `sekaru` | transfer | a subject and an object |
 | `sekuna` | accuse | a subject and an object |
 | `selomi` | weave | a subject and an object |
@@ -1270,14 +1270,14 @@
 | `sephori` | supply | a subject and an object |
 | `seruni` | commit | a subject and an object |
 | `sethoni` | handoff | a subject and an object |
-| `sewaro` | transmit | either way |
+| `sewharo` | transmit | either way |
 | `shalori` | represent | a subject and an object |
 | `shane` | tell | a subject and an object |
-| `shanewi` | notify | a subject and an object |
+| `shanewhi` | notify | a subject and an object |
 | `sharemi` | persuade | a subject and an object |
 | `shareo` | discuss | a subject and an object |
 | `sharoi` | exceed | a subject |
-| `shaweri` | advocate | a subject and an object |
+| `shawheri` | advocate | a subject and an object |
 | `shelema` | signify | a subject and an object |
 | `sheloa` | bloom | a subject |
 | `shelomu` | understand | a subject and an object |
@@ -1286,11 +1286,11 @@
 | `shemui` | utter | a subject and an object |
 | `sheori` | communicate | a subject and an object |
 | `sheraki` | search | a subject and an object |
-| `sherewa` | claim | a subject and an object |
+| `sherewha` | claim | a subject and an object |
 | `shimalo` | discipline | a subject and an object |
 | `shireku` | sift | a subject and an object |
 | `shiroka` | repair | a subject and an object |
-| `shiwolu` | integrate | a subject and an object |
+| `shiwholu` | integrate | a subject and an object |
 | `sholei` | gather | either way |
 | `shonela` | learn | a subject and an object |
 | `shorai` | commune | a subject and an object |
@@ -1317,15 +1317,15 @@
 | `soranu` | screen | a subject and an object |
 | `sorila` | cultivate | a subject and an object |
 | `sotira` | hang | either way |
-| `soweri` | reach | a subject |
+| `sowheri` | reach | a subject |
 | `sulema` | exclude | a subject and an object |
 | `sunoe` | regenerate | either way |
 | `supili` | wrap | a subject and an object |
 | `sute` | happen | a subject |
 | `talome` | restore | a subject and an object |
 | `tapu` | close | a subject and an object |
-| `tawemi` | cover | a subject and an object |
-| `tawi` | count | a subject and an object |
+| `tari` | count | a subject and an object |
+| `tawhemi` | cover | a subject and an object |
 | `temoe` | tend | a subject and an object |
 | `teoki` | warn | a subject and an object |
 | `teru` | process | a subject and an object |
@@ -1356,7 +1356,7 @@
 | `thinu` | put | a subject and an object |
 | `thiranu` | maintain | a subject and an object |
 | `thiru` | exit | a subject |
-| `thiwera` | scatter | either way |
+| `thiwhera` | scatter | either way |
 | `thola` | bring | a subject and an object |
 | `thole` | practice | a subject and an object |
 | `tholira` | forgive | a subject and an object |
@@ -1365,7 +1365,7 @@
 | `thorelu` | converse | a subject |
 | `thoreni` | bless | a subject and an object |
 | `thorima` | taste | a subject and an object |
-| `thowia` | born | a subject |
+| `thowhia` | born | a subject |
 | `thueli` | intend | a subject and an object |
 | `thuleni` | comfort | a subject and an object |
 | `thumela` | teach | a subject and an object |
@@ -1375,56 +1375,56 @@
 | `thusemi` | point | a subject |
 | `tiripe` | quiver | a subject |
 | `tisharu` | puncture | a subject and an object |
-| `tiwa` | tie | a subject and an object |
+| `tiwha` | tie | a subject and an object |
 | `tukelu` | recycle | a subject and an object |
 | `tukiro` | review | a subject and an object |
 | `tumana` | bend | either way |
 | `tupi` | jump | a subject |
 | `turema` | return | a subject |
-| `wakomi` | surprise | a subject and an object |
-| `wapho` | throw | a subject and an object |
-| `wapi` | fly | a subject |
-| `warosha` | reconcile | a subject and an object |
-| `welira` | thrive | a subject |
-| `welotu` | mix | a subject and an object |
-| `welura` | spread | either way |
-| `wema` | belong | a subject |
-| `weni` | imagine | a subject and an object |
-| `wenola` | collaborate | a subject and an object |
-| `wenuha` | wear | a subject and an object |
-| `wephari` | coordinate | a subject and an object |
-| `wepu` | go | a subject |
-| `wepuri` | progress | a subject |
-| `wesaki` | lose | a subject and an object |
-| `weshapi` | decorate | a subject and an object |
-| `wesho` | locate | a subject and an object |
 | `whakeru` | object | a subject and an object |
+| `whakomi` | surprise | a subject and an object |
 | `whaline` | thank | a subject and an object |
 | `whamoi` | doubt | a subject and an object |
 | `whano` | stand | a subject |
+| `whapho` | throw | a subject and an object |
+| `whapi` | fly | a subject |
+| `wharosha` | reconcile | a subject and an object |
 | `whekate` | refute | a subject and an object |
 | `whelani` | welcome | a subject and an object |
+| `whelotu` | mix | a subject and an object |
+| `whelura` | spread | either way |
+| `whema` | belong | a subject |
 | `whemura` | dream | a subject and an object |
+| `whenae` | thrive | a subject |
+| `wheni` | imagine | a subject and an object |
+| `whenola` | collaborate | a subject and an object |
+| `whenuha` | wear | a subject and an object |
 | `wheparu` | discriminate | a subject and an object |
 | `whepelo` | retaliate | a subject and an object |
+| `whephari` | coordinate | a subject and an object |
+| `whepu` | go | a subject |
+| `whepuri` | progress | a subject |
 | `wheraku` | erode | a subject and an object |
+| `whesaki` | lose | a subject and an object |
+| `wheshapi` | decorate | a subject and an object |
+| `whesho` | locate | a subject and an object |
 | `whesu` | blow | a subject |
 | `whetuma` | appeal | a subject and an object |
+| `whilanu` | dissolve | a subject |
+| `whilao` | long-for | a subject and an object |
+| `whilie` | play | a subject |
+| `whinora` | plan | a subject and an object |
 | `whinu` | smell | a subject and an object |
+| `whiresu` | postpone | a subject and an object |
+| `whishe` | swim | a subject |
 | `whishela` | whisper | a subject and an object |
+| `whisola` | exchange | a subject and an object |
 | `wholeo` | invite | a subject and an object |
+| `whoraka` | appreciate | a subject and an object |
 | `whori` | mend | a subject and an object |
+| `whosanu` | absorb | a subject and an object |
 | `whunei` | breathe | a subject |
-| `wilanu` | dissolve | a subject |
-| `wilao` | long-for | a subject and an object |
-| `wile` | play | a subject |
-| `winora` | plan | a subject and an object |
-| `wiresu` | postpone | a subject and an object |
-| `wishe` | swim | a subject |
-| `wisola` | exchange | a subject and an object |
-| `woraka` | appreciate | a subject and an object |
-| `wosanu` | absorb | a subject and an object |
-| `wurashi` | crave | a subject and an object |
+| `whurashi` | crave | a subject and an object |
 
 ## vocative (1)
 

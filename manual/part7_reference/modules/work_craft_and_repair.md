@@ -4,7 +4,7 @@ A chair comes back from the workshop with one leg pale and new. Whoever sits in 
 
 Like every module, its specialized vocabulary is optional and uses ordinary Phi grammar. A speaker who has not learned it can always ask for a core paraphrase. Learning the words gives no skill or authority over another person's labor; they describe work without handing it out.
 
-The chapter table below introduces 28 module roots. Current classifications and later source-led additions bring the optional learning list to 76 words; base `winora` plan and `hasoru` pending are taught alongside it. The complete list is under [Work, Craft, and Repair in the module lexicon](../lexicon/by_module.md#work-craft-and-repair).
+The chapter table below introduces 28 module roots. Current classifications and later source-led additions bring the optional learning list to 76 words; base `whinora` plan and `hasoru` pending are taught alongside it. The complete list is under [Work, Craft, and Repair in the module lexicon](../lexicon/by_module.md#work-craft-and-repair).
 
 ## Core vocabulary used by the module
 
@@ -12,14 +12,14 @@ The module does not replace what Phi already says about making and mending. It a
 
 | Area | Core Phi resources |
 |---|---|
-| Work and making | `riola` purposeful labor, `theko` craft, `pilewa` make, `kealo` create, `lorima` build, `phoa` do, `porua` purpose |
-| Repair and continuity | `shiroka` repair, `whori` mend, `talome` restore, `thiranu` maintain, `thenoki` sustain, `whoa` whole, `pukate` break, `helui` change |
-| Tools and materials | `tenoa` tool, `keli` device, `toka` hammer, `katiru` knife, `tisu` needle, `rolu` wheel, `wolea` wood, `kerou` stone, `mueri` clay, `keluo` metal |
+| Work and making | `riola` purposeful labor, `theko` craft, `pilewha` make, `kealo` create, `lorima` build, `phoa` do, `porua` purpose |
+| Repair and continuity | `shiroka` repair, `whori` mend, `talome` restore, `thiranu` maintain, `thenoki` sustain, `whoane` whole, `pukate` break, `helui` change |
+| Tools and materials | `tenoa` tool, `keli` device, `toka` hammer, `katiru` knife, `tisu` needle, `rolu` wheel, `wholea` wood, `kerou` stone, `mueri` clay, `keluo` metal |
 | Learning and knowledge | `norae` method, `thole` practice, `thumela` teach, `shonela` learn, `thunai` student, `solae` explain, `somela` observe, `shelomu` understand, `sano` know |
-| Choice and responsibility | `lesawi` consent, `kanu` choose, `nawo` agree, `rilano` refuse, `kelomi` accept, `thekao` acknowledge, `seruni` commit, `thonai` willingly responsible, `ralu` free |
-| Shared activity | `shorema` contribute, `wenola` collaborate, `molawi` cooperate, `naphe` help, `panoru` support, `phowe` share, `phelamo` serve |
+| Choice and responsibility | `lesawhi` consent, `kanu` choose, `nawho` agree, `rilano` refuse, `kelomi` accept, `thekao` acknowledge, `seruni` commit, `thonai` willingly responsible, `ralu` free |
+| Shared activity | `shorema` contribute, `whenola` collaborate, `molawhi` cooperate, `naphe` help, `panoru` support, `phowhe` share, `phelamo` serve |
 | Evidence and conditions | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `masue` measure, `somela` observe, `siru` marker, `kiro` precise, `lu` condition, `po` possibility, `na` necessity, `ma` negation |
-| Planning and open status | `winora` plan, `hasoru` pending |
+| Planning and open status | `whinora` plan, `hasoru` pending |
 
 The sibling modules lend their own tools when work touches their ground: Systems for the technical object under repair, Commons for authority and its limits, Ecological for materials and what becomes of them, Philosophical Reasoning for the argument about whether the work is good.
 
@@ -30,9 +30,9 @@ Nineteen roots place the module's task and evaluation vocabulary among workshops
 | Phi | Working sense | Why it belongs here |
 |---|---|---|
 | `keritha` | workshop; a place arranged for making or repair | The room is defined by the practical work done there. |
-| `phaewi` | studio; a place arranged for artistic work | A studio gathers tools and material around a creative practice; light often shapes the room. |
+| `phaewhi` | studio; a place arranged for artistic work | A studio gathers tools and material around a creative practice; light often shapes the room. |
 | `kiru` | chisel; an edged tool for shaping wood, stone, or metal | Its work is narrower than cutting in general and often depends on learned handling. |
-| `weloa` | loom; a frame or machine that holds threads for weaving | The loom is a dedicated textile device, while thread and weaving remain available in base Phi. |
+| `wheloa` | loom; a frame or machine that holds threads for weaving | The loom is a dedicated textile device, while thread and weaving remain available in base Phi. |
 | `mophiku` | shear; remove an animal's fleece by cutting | Shearing is learned work that brings animal fibre into textile practice. Ecological Systems teaches the same act through its animal and material relations. |
 | `kolai` | pigment; material that supplies color | Pigment is the substance before a maker turns it into paint or dye. |
 | `phanu` | canvas; strong cloth used as a painting surface | Canvas names a particular material in a particular artistic use. |
@@ -44,7 +44,7 @@ Nineteen roots place the module's task and evaluation vocabulary among workshops
 | `temu` | guild; a craft or professional association | A guild connects practical learning with collective organization, which gives it a second home in Commons. |
 | `torali` | tower; a built structure whose height is central to its form | A tower is more than a tall wall: it may stand alone or rise from another building, carry something aloft, or open a view. |
 | `toreku` | arch; a built span over an opening | An arch carries its own weight towards supports on either side. Its curve may recall a rainbow, but the structure has its own noun. |
-| `thaweno` | reward; a benefit connected to an act, result, or condition | Work can be followed by a reward, but the word does not turn the work into an exchange or prove the reward fair. |
+| `thawheno` | reward; a benefit connected to an act, result, or condition | Work can be followed by a reward, but the word does not turn the work into an exchange or prove the reward fair. |
 | `thapori` | thresh; release grain or seed from a harvested plant | Repeated contact and judgement make threshing practical work as well as a stage in ecological material life. |
 | `shireku` | sift; separate loose material through a mesh | Grain, pigment, earth, and workshop material may all need the same controlled separation. Household and Ecological Systems share it. |
 | `pumeli` | knead; repeatedly press and fold a soft mass | Dough and clay answer the same practiced motion without becoming the same material. Household teaches the food-preparation side. |
@@ -83,12 +83,12 @@ Neither word belongs to a module. Someone can plan tomorrow's meal or a journey;
 |---|---|---|---|
 | `riporu` | noun | task; bounded unit of intended activity | A task is one bounded piece of work; `riola` is the labor that fills it. |
 | `rinoka` | noun | project; bounded coordinated undertaking | A project gathers tasks toward one result; it is not yet anyone's promise. |
-| `wepuri` | verb | progress; move toward a stated work criterion | Progress is movement toward a named stage, not mere change. |
+| `whepuri` | verb | progress; move toward a stated work criterion | Progress is movement toward a named stage, not mere change. |
 | `noraku` | adjective | blocked; currently unable to proceed because of an obstacle | Blocked names an obstacle and invites the question of what it is. |
 | `lumethi` | noun | deadline; claimed latest time for an action or result | A deadline is a claimed time, and someone claimed it. |
 | `thimora` | noun | schedule; planned arrangement across time | A schedule arranges the work across days; a deadline is one point on it. |
-| `rilowa` | verb | assign; designate an expected performer for a task | Assignment names an expected performer; acceptance stays the performer's own act. |
-| `wephari` | verb | coordinate; arrange relations among dependent activities | Coordination holds the threads, not the people. |
+| `rilowha` | verb | assign; designate an expected performer for a task | Assignment names an expected performer; acceptance stays the performer's own act. |
+| `whephari` | verb | coordinate; arrange relations among dependent activities | Coordination holds the threads, not the people. |
 | `someru` | verb | supervise; attend to work under claimed responsibility | Supervision watches under a claimed responsibility; `somela` just watches. |
 | `sethoni` | verb | handoff; transfer the next stage of work | A handoff passes the next stage to other hands; accountability does not vanish with it. |
 | `thesani` | noun | skill; learned repeatable practical capacity | A skill stays a person's own between uses; `pokera` is meeting today's criterion. |
@@ -98,19 +98,19 @@ Neither word belongs to a module. Someone can plan tomorrow's meal or a journey;
 | `thunaro` | verb | train; guide structured practice toward a skill | Training builds a skill through practice; `thumela` explains. |
 | `kisome` | verb | assess; evaluate evidence against a stated criterion | Assessment reads the evidence; `somaki` gathers it. |
 | `sikanu` | verb | certify; issue a formal claim that criteria were met | Certification is a claim with an issuer's name on it, not a truth. |
-| `noporu` | verb | design; specify intended form, relations, and function | Design says what the thing should be; `pilewa` makes it. |
+| `noporu` | verb | design; specify intended form, relations, and function | Design says what the thing should be; `pilewha` makes it. |
 | `somaki` | verb | test; apply a defined procedure to gather evidence | A test runs the procedure; judging the result is `kisome`. |
 | `kirero` | noun | quality; character or degree relative to stated criteria | Quality is character against a purpose, never a person's worth. |
 | `ritako` | noun | workload; work expected or undertaken over an interval | Workload is the whole weight of an interval, more than a count of tasks. |
-| `rimawu` | noun | drudgery; work experienced or structured as depleting and denied meaning | Drudgery drains the meaning from work; `riola` carries it. |
+| `rimawhu` | noun | drudgery; work experienced or structured as depleting and denied meaning | Drudgery drains the meaning from work; `riola` carries it. |
 | `pilora` | verb | exploit; secure disproportionate benefit through power or vulnerability | Exploitation is an analytical claim about power, not a complaint about effort. |
-| `muphera` | noun | stock; materials or items held for future use | Stock is what the shelf holds; `sitawi` is what the ledger says. |
-| `sitawi` | noun | inventory; time-bounded record of held items and status | An inventory records the stock; the shelf keeps its own truth. |
+| `muphera` | noun | stock; materials or items held for future use | Stock is what the shelf holds; `sitawhi` is what the ledger says. |
+| `sitawhi` | noun | inventory; time-bounded record of held items and status | An inventory records the stock; the shelf keeps its own truth. |
 | `sephori` | verb | supply; make a resource available for a stated use | Supplying makes something available; `loa` gives it away. |
 | `katemu` | noun | offcut; material separated outside the intended main form | An offcut is what the cut set aside; whether it is waste is a later question. |
 | `luseri` | noun | provenance; claimed source and custody or transformation history | Provenance is the story a material carries, told with its gaps. |
 
-The verbs used in this chapter receive event or result nouns through Phi's ordinary event-noun rule: `winora` can name a plan, `wepuri` progress, `rilowa` an assignment, `wephari` coordination, `someru` supervision, `sethoni` a handoff, `thunaro` training, `kisome` an assessment, `sikanu` certification, `noporu` a design, `somaki` a test, `pilora` exploitation, and `sephori` supply as an activity. The adjectives `hasoru`, `noraku`, `pokera`, `nukesa`, and `kiranu` likewise name their states through the quality-noun rule.
+The verbs used in this chapter receive event or result nouns through Phi's ordinary event-noun rule: `whinora` can name a plan, `whepuri` progress, `rilowha` an assignment, `whephari` coordination, `someru` supervision, `sethoni` a handoff, `thunaro` training, `kisome` an assessment, `sikanu` certification, `noporu` a design, `somaki` a test, `pilora` exploitation, and `sephori` supply as an activity. The adjectives `hasoru`, `noraku`, `pokera`, `nukesa`, and `kiranu` likewise name their states through the quality-noun rule.
 
 ## Tasks, projects, plans, and status
 
@@ -122,18 +122,18 @@ mia ha riporu kelomi.
 (I accept this task.)
 ```
 
-`rinoka` gathers tasks, people, materials, and an intended result into one undertaking. `winora` arranges the intentions; the plan it produces may change, split into two, or wait for a season, and none of that is failure.
+`rinoka` gathers tasks, people, materials, and an intended result into one undertaking. `whinora` arranges the intentions; the plan it produces may change, split into two, or wait for a season, and none of that is failure.
 
 ```
-lo mia ha rinoka winora.
+lo mia ha rinoka whinora.
 PL 1SG PROX project plan.
 (We plan this project.)
 ```
 
-`wepuri` is movement toward a named stage. A project can progress and still be late, and change alone is not progress. That narrowness is the word's whole discipline.
+`whepuri` is movement toward a named stage. A project can progress and still be late, and change alone is not progress. That narrowness is the word's whole discipline.
 
 ```
-ha rinoka wepuri.
+ha rinoka whepuri.
 PROX project progress.
 (This project progresses.)
 ```
@@ -155,7 +155,7 @@ BECAUSE material PST NEG come PROX task blocked be.
 `lumethi` and `thimora` hold time the way Phi holds it, without the clock. A deadline is a claimed latest time, and someone claimed it; a schedule arranges the work across days. Both leave room to ask who set them and who agreed.
 
 ```
-ha riporu lumethi pheo wi philo so nai.
+ha riporu lumethi pheo ri philo so nai.
 PROX task deadline POST two day FUT be.
 (This task's deadline is in two days.)
 ```
@@ -168,10 +168,10 @@ PL 1SG PROX schedule review.
 
 ## Assignment, coordination, supervision, and handoff
 
-`rilowa` reports that someone named an expected performer, and it stops exactly there. Whether the assigner had the standing to assign, whether the person accepts, and whether the conditions are fair are all separate sentences, and Phi likes them separate.
+`rilowha` reports that someone named an expected performer, and it stops exactly there. Whether the assigner had the standing to assign, whether the person accepts, and whether the conditions are fair are all separate sentences, and Phi likes them separate.
 
 ```
-kowela wei mia ha riporu rilowa.
+kowhela seu mia ha riporu rilowha.
 council DAT 1SG PROX task assign.
 (The council assigns this task to me.)
 ```
@@ -184,10 +184,10 @@ mia ha riporu rilano.
 (I refuse this task.)
 ```
 
-`wephari` arranges order, timing, and dependencies among activities; the coordinator holds threads, not people. `someru` is nearer: attention to another's work under a claimed responsibility. Supervision can be requested and kind, or imposed and contested; the word carries the claim, not its legitimacy.
+`whephari` arranges order, timing, and dependencies among activities; the coordinator holds threads, not people. `someru` is nearer: attention to another's work under a claimed responsibility. Supervision can be requested and kind, or imposed and contested; the word carries the claim, not its legitimacy.
 
 ```
-mia lo riporu wephari.
+mia lo riporu whephari.
 1SG PL task coordinate.
 (I coordinate the tasks.)
 ```
@@ -201,7 +201,7 @@ shia shiroka someru.
 `sethoni` passes the next stage to other hands. What actually moved is worth saying aloud, because the verb does not promise that the piece, the information, and the responsibility all traveled together.
 
 ```
-mia wei thia riporu sethoni.
+mia seu thia riporu sethoni.
 1SG DAT 2SG task handoff.
 (I hand the task off to you.)
 ```
@@ -236,7 +236,7 @@ shia kiranu nai.
 (They are qualified.)
 ```
 
-Certification and authorization stand apart from all four. `sikanu` is a formal claim that criteria were met, made by someone with a name; commons `kanuwa` is a grant of bounded power. Six relations, six words, and none of them ever does another's work.
+Certification and authorization stand apart from all four. `sikanu` is a formal claim that criteria were met, made by someone with a name; commons `kanuwha` is a grant of bounded power. Six relations, six words, and none of them ever does another's work.
 
 ## Training, assessment, and certification
 
@@ -302,10 +302,10 @@ mia ha ritako ma kelomi.
 (I do not accept the workload.)
 ```
 
-`rimawu` is work that drains and means nothing to the one doing it. It is a report from inside the work, and it deserves the standing of any testimony: whose experience, under what conditions. It is not a verdict on all repetition; a potter's hundredth bowl may be practice or drudgery, and the potter's account is central to that distinction. Phi's warm word for labor, `riola`, must never be laid over that report to silence it.
+`rimawhu` is work that drains and means nothing to the one doing it. It is a report from inside the work, and it deserves the standing of any testimony: whose experience, under what conditions. It is not a verdict on all repetition; a potter's hundredth bowl may be practice or drudgery, and the potter's account is central to that distinction. Phi's warm word for labor, `riola`, must never be laid over that report to silence it.
 
 ```
-mia ha rimawu rilano.
+mia ha rimawhu rilano.
 1SG PROX drudgery refuse.
 (I refuse the drudgery.)
 ```
@@ -322,17 +322,17 @@ Drudgery does not prove exploitation, and exploitation does not need every worke
 
 ## Reward beside gift and exchange
 
-A bowl offered after a repair might be a gift, a reward, or part of an exchange. `thaweno` says that the benefit answers an act, result, or condition. `loami` leaves that matching act unnecessary, while `wisola` names a reciprocal arrangement. The worker's consent and the fairness of the arrangement keep their own sentences.
+A bowl offered after a repair might be a gift, a reward, or part of an exchange. `thawheno` says that the benefit answers an act, result, or condition. `loami` leaves that matching act unnecessary, while `whisola` names a reciprocal arrangement. The worker's consent and the fairness of the arrangement keep their own sentences.
 
 ```
-ha siora shia thaweno nai.
+ha siora shia thawheno nai.
 PROX joy 3SG reward be.
 (This joy is their reward.)
 ```
 
 ## Stock, inventory, supply, offcuts, and provenance
 
-`muphera` is what the shelf actually holds; `sitawi` is what the ledger says it holds. A workshop can have stock and no inventory, or an inventory that outlived the stock it described. Inventory work may begin by reconciling the two.
+`muphera` is what the shelf actually holds; `sitawhi` is what the ledger says it holds. A workshop can have stock and no inventory, or an inventory that outlived the stock it described. Inventory work may begin by reconciling the two.
 
 ```
 keritha henoi muphera phelu.
@@ -341,7 +341,7 @@ workshop ENOUGH stock hold.
 ```
 
 ```
-mia sitawi tukiro.
+mia sitawhi tukiro.
 1SG inventory review.
 (I review the inventory.)
 ```
@@ -349,7 +349,7 @@ mia sitawi tukiro.
 `sephori` makes material available for a stated use. Whether it arrives in good condition, whether it is enough, and whose it remains are each their own sentence.
 
 ```
-shia wei keritha muralo sephori.
+shia seu keritha muralo sephori.
 3SG DAT workshop material supply.
 (They supply material to the workshop.)
 ```
@@ -379,7 +379,7 @@ material provenance PASS record.
 | task or project plus existing `sholu` and a stated `kirema` criterion | completion under a criterion | Done under a criterion is not yet good, safe, or accepted, and the composition keeps them apart. |
 | `sithora` role plus tasks, skill, authority, and work relations | job, occupation, or profession analysis | One Phi word would erase the institutional weight an exact job title carries. |
 | `moloi` apprentice, `thunai` student, or explicit practice and skill statements | novice or learner status | Limited experience is scoped to a craft, not turned into a fixed identity. |
-| exact source credential plus `kiranu`, `sikanu`, and `kanuwa` where each fits | license or professional credential analysis | The exact credential keeps its issuer and scope; Phi keeps qualification, certification, and authorization distinct. |
+| exact source credential plus `kiranu`, `sikanu`, and `kanuwha` where each fits | license or professional credential analysis | The exact credential keeps its issuer and scope; Phi keeps qualification, certification, and authorization distinct. |
 | exact drawing, dimension, tolerance, or revision plus `noporu` and Systems `kisholu` | technical design or specification | The notation carries the exact artifact; Phi carries its meaning. |
 | bodily self-report, refusal, requested change, Medical or Accessibility terms, and Commons authority terms | fatigue, accommodation, ergonomic limit, or stop-work relation | A body's limit outranks a schedule, and the grammar keeps it able to say so. |
 | exact wage, rate, contract, employment category, warranty, liability term, or collective agreement | economic or legal work relation | The exact terms remain operative in their own document; Phi analyzes what they do to people. |

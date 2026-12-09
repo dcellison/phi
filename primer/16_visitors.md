@@ -5,22 +5,22 @@
 ## I
 
 > **melu shua. melu nomei ne sulae nai.**
-> **we thiku miona shua.**
+> **me thiku miona shua.**
 > **thiku miona nomei ne siora nai.**
 
 | new word | say it | it means |
 |---|---|---|
 | ne | ne | (announces a name) |
 | nomei | no · me · i | name |
-| we | we | also (before the added thing) |
+| me | me | also (before the added thing) |
 
-*The friend's name is sulae; a small person also arrives, and the small person's name is siora. Two grammar gifts in one scene:* ne *before every name, and* we*, also, standing before the thing it adds, exactly where you would now expect Phi to put it. (Chapter eighteen makes it official.)*
+*The friend's name is sulae; a small person also arrives, and the small person's name is siora. Two grammar gifts in one scene:* ne *before every name, and* me*, also, standing before the thing it adds, exactly where you would now expect Phi to put it. (Chapter eighteen makes it official.)*
 
 ## II
 
 > phao: **kona ne sulae. whelani.**
 > sulae: **mea. kona lopia. kia.**
-> lopia: **kia. kona ne siora. wa thia wile.**
+> lopia: **kia. kona ne siora. re thia whilie.**
 > siora: **lia.**
 
 | new word | say it | it means |
@@ -45,10 +45,10 @@
 
 ## III
 
-> sulae: **pi wa lo mia mua thepalu meilo.**
+> sulae: **pi re lo mia mua thepalu meilo.**
 > phao: **lia. pi no shua.**
 > **lo shia mua thepalu meilo.**
-> **lo lopia mua thepalu wile. we lohau wile.**
+> **lo lopia mua thepalu whilie. me lohau whilie.**
 
 | new word | say it | it means |
 |---|---|---|

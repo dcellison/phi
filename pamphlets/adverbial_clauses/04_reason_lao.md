@@ -3,7 +3,7 @@
 A reason in Phi arrives before the assertion it explains, and `lao` opens it. The frame can hold a complete clause:
 
 ```
-lao pheralu to nai ruela wirua nai.
+lao pheralu to nai ruela whirua nai.
 BECAUSE rain PST be path wet be.
 (Because it rained, the path is wet.)
 ```
@@ -11,7 +11,7 @@ BECAUSE rain PST be path wet be.
 Or a bare noun phrase, when the cause needs no verb of its own:
 
 ```
-lao pheralu ruela wirua nai.
+lao pheralu ruela whirua nai.
 BECAUSE rain path wet be.
 (Because of the rain, the path is wet.)
 ```
@@ -36,4 +36,4 @@ English "because" and "therefore" divide one job by direction; Phi divides it by
 2. Say the same pair as two sentences, conclusion drawn across the boundary.
 3. Because of the wind, we sit at home. Build it with a noun-phrase cause.
 
-Answers: 1 `lao phialu sulae nai lopia wile.` The reason clause completes at `nai` and the playing follows in the same sentence. 2 `phialu sulae nai. thelao lopia wile.` The evidence stands alone, and the marker opens the conclusion. Neither version outranks the other; they scope differently. 3 `lao howeli lo mia mua womu meilo.` The bare noun phrase names the cause, and the main clause keeps its ordinary shape, the place phrase before the verb.
+Answers: 1 `lao phialu sulae nai lopia whilie.` The reason clause completes at `nai` and the playing follows in the same sentence. 2 `phialu sulae nai. thelao lopia whilie.` The evidence stands alone, and the marker opens the conclusion. Neither version outranks the other; they scope differently. 3 `lao howheli lo mia mua whomu meilo.` The bare noun phrase names the cause, and the main clause keeps its ordinary shape, the place phrase before the verb.

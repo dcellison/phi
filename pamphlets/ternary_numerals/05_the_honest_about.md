@@ -27,11 +27,11 @@ All four rows are scale estimates without fixed rounding intervals, and each ste
 The system never forbids precision; it prices it, in breath. The judgment drill is to hear the price and answer honestly, remembering that length does not decide truth: an exact count can be owed, and an estimate can erase something someone needs. Three questions sort most cases: *Do I know the exact value? Would the difference change what anyone does? Is it mine to give?*
 
 ```
-ta shao wi lipha powea.
+ta shao ri lipha powhea.
 one three-group two LIFE.CLF egg.
 (Five eggs — exact, because the recipe requires five.)
 
-shao lipha powea.
+shao lipha powhea.
 three-group LIFE.CLF egg.
 (About a three-group of eggs — an estimate when the precise count is not known or needed.)
 ```
@@ -52,10 +52,10 @@ No count of bowls, no census of appetites: the one quantity that mattered, asser
 
 ### Asking how many, and how much to ask
 
-`wia` (HOW MANY) before a classifier or noun asks the quantity question:
+`ria` (HOW MANY) before a classifier or noun asks the quantity question:
 
 ```
-wia himo miona so shua.
+ria himo miona so shua.
 how many HUM.CLF person FUT come.
 (How many people will come?)
 ```

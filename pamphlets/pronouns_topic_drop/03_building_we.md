@@ -45,7 +45,7 @@ mia nela thia
 ```
 
 ```
-lo mia wepu. thia ma wepu.
+lo mia whepu. thia ma whepu.
 PL 1SG go. 2SG NEG go.
 (We go. You do not go.)
 ```
@@ -59,4 +59,4 @@ The coordination builds the exact group; the contrast clause fences one member o
 3. I thank you all.
 4. We see them. Keep both plurals in their seats.
 
-Answers: 1 `lo mia shea lothea.` 2 `wa lo thia shea nai.` 3 `mia lo thia whaline.` 4 `lo mia lo shia nila.` The first `lo` gathers the seers, the second the seen, and the verb closes over both.
+Answers: 1 `lo mia shea lothea.` 2 `re lo thia shea nai.` 3 `mia lo thia whaline.` 4 `lo mia lo shia nila.` The first `lo` gathers the seers, the second the seen, and the verb closes over both.

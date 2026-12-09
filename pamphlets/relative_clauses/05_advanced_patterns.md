@@ -98,7 +98,7 @@ Structure:
 Another example:
 
 ```
-mia whu tha shea welao nai tho haolu nophi theo
+mia whu tha shea whelao nai tho haolu nophi theo
 1SG REL DECL.COMP peace good be DECL.COMP.CLOSE speak story read
 (I read the story that says that peace is good.)
 ```
@@ -158,7 +158,7 @@ mia serao miona to nila. whu nophi kealo miona phue nai.
 1SG old person PST see. REL story create person wise be.
 (I saw an old person. The person who creates stories is wise.)
 
-shia wei mia nophi to haolu. whu mia to hea nophi mioru nai.
+shia seu mia nophi to haolu. whu mia to hea nophi mioru nai.
 3SG DAT 1SG story PST speak. REL 1SG PST hear story beautiful be.
 (They told me a story. The story that I heard is beautiful.)
 
@@ -218,15 +218,15 @@ Here the possessed phrase `shia peloru` ("their flower") is the object, and the 
 Let's build a paragraph using multiple relative clauses, complementizers, and topic-drop:
 
 ```
-mia mua whu mua shelira nai womu to kamo. mioru nai.
+mia mua whu mua shelira nai whomu to kamo. mioru nai.
 1SG LOC REL LOC forest be home PST arrive. beautiful be.
 (I arrived at the home that is in the forest. [It] is beautiful.)
 
-whu mua ha womu nai miona phue nai.
+whu mua ha whomu nai miona phue nai.
 REL LOC PROX home be person wise be.
 (The person who is in this home is wise.)
 
-shia wei mia nophi to haolu. whu mia to hea nophi tha shea mua shelira nai tho to haolu.
+shia seu mia nophi to haolu. whu mia to hea nophi tha shea mua shelira nai tho to haolu.
 3SG DAT 1SG story PST speak. REL 1SG PST hear story DECL.COMP peace LOC forest be DECL.COMP.CLOSE PST speak.
 (They told me a story. The story that I heard said that peace is in the forest.)
 
@@ -236,8 +236,8 @@ mia whu shia to haolu shelomu. shea mua mia nai.
 ```
 
 This passage uses:
-- Locative relative clause (`whu mua shelira nai womu`)
-- Subject-gap relative clause (`whu mua ha womu nai miona`)
+- Locative relative clause (`whu mua shelira nai whomu`)
+- Subject-gap relative clause (`whu mua ha whomu nai miona`)
 - Object-gap relative clause (`whu mia to hea nophi`)
 - Embedded `tha`/`tho` inside a relative clause
 - Headless relative clause (`whu shia to haolu`)

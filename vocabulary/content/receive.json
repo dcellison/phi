@@ -1,10 +1,10 @@
 {
-  "word": "howela",
+  "word": "howhela",
   "gloss": "receive",
-  "ipa": "/ho̞.ˈwe̞.lä/",
+  "ipa": "/ho̞.ˈʍe̞.lä/",
   "syllables": [
     "ho",
-    "we",
+    "whe",
     "la"
   ],
   "pos": "verb",
@@ -13,12 +13,12 @@
     "get",
     "be given"
   ],
-  "description": "The letter reaches the household before anyone has decided what to do with it. 'howela' reports that a person, place, or process receives something. 'pilu' (take) views an active taking, while 'kelomi' (accept) adds willing uptake. Reception may happen before either.",
-  "articulatory_notes": "Keep the mouth open and pass unvoiced breath through the glottis for 'h', then round the lips for middle-height back 'o'. Raise the back of the tongue and round the lips for voiced 'w', then move forward and unround into stressed middle-height 'e'. Touch the tongue tip to the alveolar ridge for voiced 'l', let air pass along its sides, and finish with open central 'a'.",
-  "usage_notes": "Whatever is received is the direct object, and its source can take ablative 'lue'. The event-noun rule supplies reception or an act of receiving. 'whelani' (welcome) receives an arrival as wanted, while 'howela' makes no claim about the recipient's response.",
+  "description": "The letter reaches the household before anyone has decided what to do with it. 'howhela' reports that a person, place, or process receives something. 'pilu' (take) views an active taking, while 'kelomi' (accept) adds willing uptake. Reception may happen before either.",
+  "articulatory_notes": "Keep the mouth open and pass unvoiced breath through the glottis for 'h', then round the lips for middle-height back 'o'. Raise the back of the tongue and round the lips for unvoiced 'wh', then move forward and unround into stressed middle-height 'e'. Touch the tongue tip to the alveolar ridge for voiced 'l', let air pass along its sides, and finish with open central 'a'.",
+  "usage_notes": "Whatever is received is the direct object, and its source can take ablative 'lue'. The event-noun rule supplies reception or an act of receiving. 'whelani' (welcome) receives an arrival as wanted, while 'howhela' makes no claim about the recipient's response.",
   "examples": [
     {
-      "phi": "mia lue thia nophi howela.",
+      "phi": "mia lue thia nophi howhela.",
       "translation": "I receive a story from you."
     }
   ],

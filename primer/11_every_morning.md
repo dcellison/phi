@@ -7,7 +7,7 @@
 > **kelua shua.**
 > **sileta pa rihe.**
 > **lo pelori pa meliho.**
-> **womu maeli nai.**
+> **whomu maeli nai.**
 
 | new word | say it | it means |
 |---|---|---|

@@ -1,11 +1,11 @@
 {
-  "word": "pilewa",
+  "word": "pilewha",
   "gloss": "make",
-  "ipa": "/pi.ˈle̞.wä/",
+  "ipa": "/pi.ˈle̞.ʍä/",
   "syllables": [
     "pi",
     "le",
-    "wa"
+    "wha"
   ],
   "pos": "verb",
   "valency": "transitive",
@@ -13,17 +13,17 @@
     "produce",
     "bring about"
   ],
-  "description": "Someone makes a bowl from clay, soup from ingredients, or peace through what people do together. 'pilewa' brings about a result through work with the material or conditions at hand. 'phoa' (do) names an action without requiring a produced result, while 'kealo' (create) centres something new coming into existence.",
-  "articulatory_notes": "Close the lips for unvoiced 'p' and release into high-front unrounded 'i'. Touch the tongue tip to the alveolar ridge for 'l' and let air pass along its sides into stressed middle-height front 'e', then round the lips and raise the back of the tongue for 'w' before opening into central 'a'.",
-  "sound_symbolism": "One stop opens into a lateral and then a glide; after the first release, the word keeps moving. Its vowels widen towards final 'a', giving the finish an open-handed ease.",
-  "usage_notes": "The result made is the direct object. Material, instrument, recipient, and purpose take their ordinary phrases. The event noun can name the making or its result when context makes the reading clear. What is brought about can be a whole clause inside 'tha ... tho', which is how a causing is said when 'ka' (CAUS) would leave its participants running together: 'mia tha lopia nulae tho pilewa' (I bring it about that the child sleeps).",
+  "description": "Someone makes a bowl from clay, soup from ingredients, or peace through what people do together. 'pilewha' brings about a result through work with the material or conditions at hand. 'phoa' (do) names an action without requiring a produced result, while 'kealo' (create) centres something new coming into existence.",
+  "articulatory_notes": "Close the lips for unvoiced 'p' and release into high-front unrounded 'i'. Touch the tongue tip to the alveolar ridge for 'l' and let air pass along its sides into stressed middle-height front 'e', then round the lips and raise the back of the tongue for 'wh' before opening into central 'a'.",
+  "sound_symbolism": "One stop opens into a lateral and then a rounded breath; after the first release, the word keeps moving. Its vowels widen towards final 'a', giving the finish an open-handed ease.",
+  "usage_notes": "The result made is the direct object. Material, instrument, recipient, and purpose take their ordinary phrases. The event noun can name the making or its result when context makes the reading clear. What is brought about can be a whole clause inside 'tha ... tho', which is how a causing is said when 'ka' (CAUS) would leave its participants running together: 'mia tha lopia nulae tho pilewha' (I bring it about that the child sleeps).",
   "examples": [
     {
-      "phi": "mia norola pilewa.",
+      "phi": "mia norola pilewha.",
       "translation": "I make a bowl."
     },
     {
-      "phi": "phao tha lopia melu ku shelu theo tho pilewa.",
+      "phi": "phao tha lopia melu ku shelu theo tho pilewha.",
       "translation": "The parent has the child's friend read the book."
     }
   ],

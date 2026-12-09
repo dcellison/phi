@@ -25,12 +25,12 @@ An or can allow both paths or permit only one, and `sola` itself does not decide
 With the question particle, `sola` builds the choice question:
 
 ```
-wa thia theo sola sheluo.
+re thia theo sola sheluo.
 Q 2SG read DISJ listen.
 (Do you read or listen?)
 ```
 
-`wa` opens, the alternatives stand inside, and the listener may take a path or refuse the fork entirely; the grammar has asked, not cornered.
+`re` opens, the alternatives stand inside, and the listener may take a path or refuse the fork entirely; the grammar has asked, not cornered.
 
 ### Clause against clause
 
@@ -54,4 +54,4 @@ The second example is the machinery meeting itself: two full clauses, each with 
 2. Do you read or listen? Ask it.
 3. I will read, or I will walk.
 
-Answers: 1 `mia theo sola sheluo.` 2 `wa thia theo sola sheluo.` The question particle opens and the fork stands inside it. 3 `mia so theo sola mia so thalo.` Both futures stay live, and the evening will pick one without the sentence having promised it.
+Answers: 1 `mia theo sola sheluo.` 2 `re thia theo sola sheluo.` The question particle opens and the fork stands inside it. 3 `mia so theo sola mia so thalo.` Both futures stay live, and the evening will pick one without the sentence having promised it.

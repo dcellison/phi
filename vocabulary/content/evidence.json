@@ -19,7 +19,7 @@
   "usage_notes": "In context, evidence may form a body of material or appear as one distinct item. 'hi', 'ke', 'ti', and 'ho' mark the claimed source of a verb; they do not certify the quality of evidence named in the sentence. Method, provenance, uncertainty, and limits belong nearby when they affect the claim.",
   "examples": [
     {
-      "phi": "ha thesori ha sherewa panoru.",
+      "phi": "ha thesori ha sherewha panoru.",
       "translation": "This evidence supports this claim."
     }
   ],

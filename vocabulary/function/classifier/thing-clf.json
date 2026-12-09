@@ -15,14 +15,14 @@
   "description": "Optional 'themo' classifies bounded physical objects that are detached or crafted. A book or a fallen branch can take it. Water and clouds are physical, but they are neither detached nor crafted objects. Under the nature-now rule, an attached living branch takes 'lipha' (LIFE.CLF) and the same branch on the woodpile takes 'themo'.",
   "articulatory_notes": "'th' starts with the tip resting lightly between the upper and lower teeth. Carry the breath straight into unrounded 'e' by drawing the tongue inward and holding the jaw half open. Seal the lips and voice nasal 'm', then reopen them with rounding for 'o'. Accent 'the'.",
   "sound_symbolism": "The word begins in narrow interdental airflow; the lips then close for 'm' and round into 'o'. That turn from open breath to firm contact offers a tactile echo of loose material becoming a bounded thing.",
-  "usage_notes": "In a numeral phrase, optional 'themo' comes after the full number expression. A quantity question may put 'wia' in that position. Quantifiers take the noun without a classifier, and neither pattern adds 'lo' (PL).",
+  "usage_notes": "In a numeral phrase, optional 'themo' comes after the full number expression. A quantity question may put 'ria' in that position. Quantifiers take the noun without a classifier, and neither pattern adds 'lo' (PL).",
   "examples": [
     {
       "phi": "mia ta shao themo shelu phelu.",
       "translation": "I have three books."
     },
     {
-      "phi": "thia wia themo norola phelu.",
+      "phi": "thia ria themo norola phelu.",
       "translation": "How many bowls do you have?"
     }
   ]

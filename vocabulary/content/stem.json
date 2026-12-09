@@ -1,11 +1,11 @@
 {
-  "word": "pakewu",
+  "word": "pakewhu",
   "gloss": "stem",
-  "ipa": "/pä.ˈke̞.wu/",
+  "ipa": "/pä.ˈke̞.ʍu/",
   "syllables": [
     "pa",
     "ke",
-    "wu"
+    "whu"
   ],
   "pos": "noun",
   "search_terms": [
@@ -13,11 +13,11 @@
     "stalk",
     "trunk"
   ],
-  "description": "A supporting axis of a plant is its 'pakewu'. It bears leaves, flowers, fruit, or branches and carries material between them. Its form can be soft or woody, upright or trailing; some stems run underground. 'shiro pakewu' names a tree trunk, while 'loremi' (branch) grows from a stem or another branch.",
-  "articulatory_notes": "The lips meet briefly for unvoiced 'p' and release into open 'a'. A closure at the soft palate begins stressed 'ke'; rounded 'w' then carries voice into high-back 'u'.",
+  "description": "A supporting axis of a plant is its 'pakewhu'. It bears leaves, flowers, fruit, or branches and carries material between them. Its form can be soft or woody, upright or trailing; some stems run underground. 'shiro pakewhu' names a tree trunk, while 'loremi' (branch) grows from a stem or another branch.",
+  "articulatory_notes": "The lips meet briefly for unvoiced 'p' and release into open 'a'. A closure at the soft palate begins stressed 'ke'; rounded 'wh' then passes unvoiced breath before high-back 'u'.",
   "examples": [
     {
-      "phi": "phireo pakewu lirowa phelu.",
+      "phi": "phiene pakewhu lirowha phelu.",
       "translation": "The plant's stem bears leaves."
     }
   ],

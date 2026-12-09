@@ -4,7 +4,7 @@
 
 **thia shorui ho nai.** — I assume you are weary.
 
-**shia mua womu ho nai.** — I assume they are home.
+**shia mua whomu ho nai.** — I assume they are home.
 
 **pheralu so ho lepa.** — I assume rain will fall.
 
@@ -14,9 +14,9 @@ The particle does not encode a numerical probability or a particular level of co
 
 **ke** starts from signs in this case. **ho** starts from a general expectation:
 
-**shia to ke wepu.** — I infer they left because their coat and basket are gone.
+**shia to ke whepu.** — I infer they left because their coat and basket are gone.
 
-**shia to ho wepu.** — I assume they left because they usually leave by now.
+**shia to ho whepu.** — I assume they left because they usually leave by now.
 
 Both clauses assert a past departure and may be wrong. The evidence available for the first and the expectation behind the second are different things to examine.
 

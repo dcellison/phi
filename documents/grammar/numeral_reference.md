@@ -14,7 +14,7 @@ Numeral learning is divided into four practical layers:
 
 | Layer | Range or skill | Expected use |
 |---|---|---|
-| Foundation | 0-8 | Learn `mu`, `ta`, `wi`, and compositions with `shao`; recognize and produce them without decimal calculation where possible. |
+| Foundation | 0-8 | Learn `mu`, `ta`, `ri`, and compositions with `shao`; recognize and produce them without decimal calculation where possible. |
 | Working range | 0-26 | Add `phoi`; sufficient for many ordinary counts and dates. |
 | Extended exact range | 27-242 | Add `lau` and `rei`; use when an exact internal Phi count matters. |
 | Calculation | arithmetic and comparison | Learn the mandatory `nela` operand boundary and the operation-specific referent rules. |
@@ -29,7 +29,7 @@ Phi has three digit words:
 |---|---:|---|
 | `mu` | 0 | /ˈmu/ |
 | `ta` | 1 | /ˈt̪ä/ |
-| `wi` | 2 | /ˈwi/ |
+| `ri` | 2 | /ˈri/ |
 
 `mu` is the complete numeral for zero. Inside a compound numeral, zero coefficients are omitted rather than pronounced.
 
@@ -38,7 +38,7 @@ ta melu
 one friend
 (one friend)
 
-wi melu
+ri melu
 two friend
 (two friends)
 
@@ -64,15 +64,15 @@ These forms behave as group nouns in numeral composition. A digit precedes the g
 
 An exact positive numeral follows this pattern:
 
-`[ta|wi rei] [ta|wi lau] [ta|wi phoi] [ta|wi shao] [ta|wi]`
+`[ta|ri rei] [ta|ri lau] [ta|ri phoi] [ta|ri shao] [ta|ri]`
 
 Use only the places the value needs. The rules are:
 
 1. Each scale may appear at most once.
 2. Scales appear in descending order: `rei`, `lau`, `phoi`, `shao`.
-3. Only `ta` or `wi` may count a scale.
+3. Only `ta` or `ri` may count a scale.
 4. A zero coefficient is omitted; `mu` does not fill an internal place.
-5. A final `ta` or `wi` expresses units.
+5. A final `ta` or `ri` expresses units.
 6. No conjunction appears inside a numeral.
 7. Scale units are not recursively counted. `rei` is the highest exact place.
 
@@ -80,23 +80,23 @@ Use only the places the value needs. The rules are:
 |---:|---|---|
 | 3 | `ta shao` | 1×3 |
 | 4 | `ta shao ta` | 1×3 + 1 |
-| 5 | `ta shao wi` | 1×3 + 2 |
-| 6 | `wi shao` | 2×3 |
-| 8 | `wi shao wi` | 2×3 + 2 |
+| 5 | `ta shao ri` | 1×3 + 2 |
+| 6 | `ri shao` | 2×3 |
+| 8 | `ri shao ri` | 2×3 + 2 |
 | 9 | `ta phoi` | 1×9 |
 | 12 | `ta phoi ta shao` | 1×9 + 1×3 |
-| 14 | `ta phoi ta shao wi` | 1×9 + 1×3 + 2 |
-| 22 | `wi phoi ta shao ta` | 2×9 + 1×3 + 1 |
+| 14 | `ta phoi ta shao ri` | 1×9 + 1×3 + 2 |
+| 22 | `ri phoi ta shao ta` | 2×9 + 1×3 + 1 |
 | 27 | `ta lau` | 1×27 |
 | 82 | `ta rei ta` | 1×81 + 1 |
 | 121 | `ta rei ta lau ta phoi ta shao ta` | 1×81 + 1×27 + 1×9 + 1×3 + 1 |
-| 242 | `wi rei wi lau wi phoi wi shao wi` | 2×81 + 2×27 + 2×9 + 2×3 + 2 |
+| 242 | `ri rei ri lau ri phoi ri shao ri` | 2×81 + 2×27 + 2×9 + 2×3 + 2 |
 
 Canonical exact Phi numerals therefore cover 0 through 242. Values of 243 and above have no internal Phi numeral. When their exact identity matters, keep the figures, notation, units, or record outside the Phi passage in the surrounding medium. When only magnitude matters, use an approximate scale or quantifier.
 
 ## Approximate scale forms
 
-A scale unit without `ta` or `wi` before it denotes an approximate quantity around that scale. Phi defines no numerical rounding interval for these forms; context supplies the useful degree of precision.
+A scale unit without `ta` or `ri` before it denotes an approximate quantity around that scale. Phi defines no numerical rounding interval for these forms; context supplies the useful degree of precision.
 
 ```text
 shao philo
@@ -135,11 +135,11 @@ Quantifiers precede what they quantify:
 | `wheli` | any |
 | `mawha` | none |
 | `henoi` | enough |
-| `wia` | how many |
+| `ria` | how many |
 
 `henoi` expresses sufficiency, not a numerical result: `henoi sulopa nai.` means "There is enough soup." What counts as enough depends on the people, purpose, and conditions; the word does not settle that judgment.
 
-`wia` asks for quantity: `wia himo miona so shua.` means "How many people will come?" An answer may be exact, approximate, or quantified, according to what the speaker knows and what the context needs.
+`ria` asks for quantity: `ria himo miona so shua.` means "How many people will come?" An answer may be exact, approximate, or quantified, according to what the speaker knows and what the context needs.
 
 ## Nature classifiers
 
@@ -152,10 +152,10 @@ Phi has four optional classifiers:
 | `themo` | THING.CLF | detached or crafted physical objects |
 | `nophe` | ABST.CLF | concepts, time, events, and non-physical countables |
 
-The order is `[number] [classifier] [noun]`. The classifier is also available after `wia` in a quantity question, but ordinary quantifiers such as `soli`, `sheloi`, and `henoi` modify the noun directly without a classifier:
+The order is `[number] [classifier] [noun]`. The classifier is also available after `ria` in a quantity question, but ordinary quantifiers such as `soli`, `sheloi`, and `henoi` modify the noun directly without a classifier:
 
 ```text
-wi himo melu
+ri himo melu
 two HUM.CLF friend
 (two friends, classified as people)
 
@@ -164,7 +164,7 @@ one three-group LIFE.CLF tree
 (three trees, classified as living beings)
 ```
 
-The nature-now rule governs the classifier chosen. A living ear takes `lipha`; a carved wooden ear takes `themo`. A storm counted as an event takes `nophe`. Classifiers remain optional in every context: `wi melu` and `wi himo melu` are both complete. Choosing a classifier foregrounds a category and may carry a tone of acknowledgment, but it does not prove that the speaker is mindful or respectful.
+The nature-now rule governs the classifier chosen. A living ear takes `lipha`; a carved wooden ear takes `themo`. A storm counted as an event takes `nophe`. Classifiers remain optional in every context: `ri melu` and `ri himo melu` are both complete. Choosing a classifier foregrounds a category and may carry a tone of acknowledgment, but it does not prove that the speaker is mindful or respectful.
 
 ## Ordinals
 
@@ -180,7 +180,7 @@ ORD one three-group day
 (the third day)
 ```
 
-When position itself is the topic, use the noun `noa`: `lopia mua wi noa nai.` means "The child is in the second position." All exact ordinal numerals share the cardinal range of 1 through 242; preserve a larger exact position in source material.
+When position itself is the topic, use the noun `noa`: `lopia mua ri noa nai.` means "The child is in the second position." All exact ordinal numerals share the cardinal range of 1 through 242; preserve a larger exact position in source material.
 
 ## Numerals and plural marking
 
@@ -207,7 +207,7 @@ Phi narrates integer arithmetic with four operation verbs and one result or equa
 |---|---|---|
 | addition | `sholei` | gather |
 | subtraction | `leiro` | release |
-| multiplication | `welura` | spread |
+| multiplication | `whelura` | spread |
 | division | `phanoi` | portion |
 | result or equality | `kelai` | result; equal |
 
@@ -215,18 +215,18 @@ The coordinating conjunction `nela` is the mandatory audible and written boundar
 
 `[operand 1] nela [operand 2] [operation]. [result] kelai.`
 
-Without `nela`, adjacent operands can be indistinguishable from one compound numeral. For example, `ta shao wi` is the single numeral five, so it cannot also unambiguously mean the operands three and two. `nela` never occurs inside an exact numeral.
+Without `nela`, adjacent operands can be indistinguishable from one compound numeral. For example, `ta shao ri` is the single numeral five, so it cannot also unambiguously mean the operands three and two. `nela` never occurs inside an exact numeral.
 
 ```text
-wi nela ta shao sholei. ta shao wi kelai.
+ri nela ta shao sholei. ta shao ri kelai.
 two COORD one three-group gather. one three-group two equals.
 (Two plus three results in five.)
 
-ta phoi nela ta shao leiro. wi shao kelai.
+ta phoi nela ta shao leiro. ri shao kelai.
 one nine-group COORD one three-group release. two three-group equals.
 (Nine minus three results in six.)
 
-ta shao nela wi welura. wi shao kelai.
+ta shao nela ri whelura. ri shao kelai.
 one three-group COORD two spread. two three-group equals.
 (Three multiplied by two results in six.)
 
@@ -235,7 +235,7 @@ one nine-group COORD one three-group portion. one three-group equals.
 (Nine divided by three results in three.)
 ```
 
-A plain equality uses the same boundary: `ta shao ta nela ta shao ta kelai.` means "Four equals four." To ask for a result, use `hina kelai`: `ta shao nela wi sholei. hina kelai.` means "Three plus two; what results?"
+A plain equality uses the same boundary: `ta shao ta nela ta shao ta kelai.` means "Four equals four." To ask for a result, use `hina kelai`: `ta shao nela ri sholei. hina kelai.` means "Three plus two; what results?"
 
 ### Referents in arithmetic
 
@@ -246,18 +246,18 @@ The classifier is always optional, but the referents and dimensions of an operat
 - In division, the first operand names the total being portioned, the second may name recipients or groups, and the quotient inherits the total's kind. State any remainder separately.
 
 ```text
-wi lipha powea nela ta shao lipha powea sholei. ta shao wi lipha powea kelai.
+ri lipha powhea nela ta shao lipha powhea sholei. ta shao ri lipha powhea kelai.
 two LIFE.CLF egg COORD one three-group LIFE.CLF egg gather. one three-group two LIFE.CLF egg equals.
 (Two eggs plus three eggs results in five eggs.)
 
-ta shao themo norola nela wi welura. wi shao themo norola kelai.
+ta shao themo norola nela ri whelura. ri shao themo norola kelai.
 one three-group THING.CLF bowl COORD two spread. two three-group THING.CLF bowl equals.
 (Three bowls multiplied by two results in six bowls.)
 ```
 
 Phi currently defines no negative numeral or fractional numeral syntax. Subtraction stated entirely in Phi therefore assumes a nonnegative result, and non-even division uses an integer quotient plus a separately stated remainder. Preserve a negative, fractional, higher-precision, or out-of-range calculation in source material when its exact form matters. The everyday noun `mepe` (half) is a content word for one of two equal parts, as in `napa mepe` (half the bread); it is not a numeral and takes no part in the arithmetic described here.
 
-The operation words supply metaphors, not guarantees. `sholei` does not make gathering cooperative, `leiro` does not make loss generous, `welura` does not make growth beneficial, and `phanoi` does not make equal portions just or sufficient. A speaker must state or examine those claims separately.
+The operation words supply metaphors, not guarantees. `sholei` does not make gathering cooperative, `leiro` does not make loss generous, `whelura` does not make growth beneficial, and `phanoi` does not make equal portions just or sufficient. A speaker must state or examine those claims separately.
 
 ## Magnitude comparison
 
@@ -274,7 +274,7 @@ ta shao nela ta phoi thenoi.
 one three-group COORD one nine-group falls-short.
 (Three falls short of nine; 3 < 9.)
 
-wa ta shao nela wi shao sharoi.
+re ta shao nela ri shao sharoi.
 Q one three-group COORD two three-group exceed.
 (Does three exceed six?)
 ```
@@ -293,10 +293,10 @@ The numeral system can make some exact counts longer and some approximate or suf
 
 ## Quick reference
 
-- Digits: `mu` 0, `ta` 1, `wi` 2.
+- Digits: `mu` 0, `ta` 1, `ri` 2.
 - Scales: `shao` 3, `phoi` 9, `lau` 27, `rei` 81.
-- Exact range: 0-242; maximum `wi rei wi lau wi phoi wi shao wi`.
-- Exact form: descending scales, `ta` or `wi` before each scale, no repeated scale, omitted zero positions, optional final units.
+- Exact range: 0-242; maximum `ri rei ri lau ri phoi ri shao ri`.
+- Exact form: descending scales, `ta` or `ri` before each scale, no repeated scale, omitted zero positions, optional final units.
 - Approximate form: bare scale, with no fixed rounding interval.
 - Classifiers: `himo` people, `lipha` living, `themo` detached or crafted objects, `nophe` abstract, time, or events; always optional.
 - Ordinal: `nu [cardinal]`; position as a noun: `[cardinal] noa`.

@@ -32,5 +32,5 @@ OPT 2SG grow. OPT community grow. OPT love grow.
 
 The manual ends. The practice was never in the manual.
 
-`su thia towe nai.`
+`su thia towhe nai.`
 (May you be well.)

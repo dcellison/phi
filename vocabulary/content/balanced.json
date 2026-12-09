@@ -1,9 +1,9 @@
 {
-  "word": "weilo",
+  "word": "wheilo",
   "gloss": "balanced",
-  "ipa": "/we̞.ˈi.lo̞/",
+  "ipa": "/ʍe̞.ˈi.lo̞/",
   "syllables": [
-    "we",
+    "whe",
     "i",
     "lo"
   ],
@@ -13,12 +13,12 @@
     "evenly distributed",
     "well-proportioned"
   ],
-  "description": "A tool that sits evenly in the hand is 'weilo'. A plan can be 'weilo' when it gives competing needs workable weight. The word covers physical equilibrium and workable proportion. 'mureo' (stable) concerns endurance under disturbance, while 'koru' (harmonious) concerns how parts fit together.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then unround into true-mid front 'e'. Keep the following high-front 'i' as a separate stressed syllable. The tongue tip touches the alveolar ridge for lateral 'l' before rounded mid-back 'o'.",
-  "usage_notes": "A balanced tool is 'weilo tenoa'; a balanced life is 'weilo lioru'. Balance may use unequal parts when their effects counter one another; 'kolo' (equal) states equality instead.",
+  "description": "A tool that sits evenly in the hand is 'wheilo'. A plan can be 'wheilo' when it gives competing needs workable weight. The word covers physical equilibrium and workable proportion. 'mureo' (stable) concerns endurance under disturbance, while 'koru' (harmonious) concerns how parts fit together.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then unround into true-mid front 'e'. Keep the following high-front 'i' as a separate stressed syllable. The tongue tip touches the alveolar ridge for lateral 'l' before rounded mid-back 'o'.",
+  "usage_notes": "A balanced tool is 'wheilo tenoa'; a balanced life is 'wheilo lioru'. Balance may use unequal parts when their effects counter one another; 'kolo' (equal) states equality instead.",
   "examples": [
     {
-      "phi": "tenoa weilo nai.",
+      "phi": "tenoa wheilo nai.",
       "translation": "The tool is balanced."
     }
   ],

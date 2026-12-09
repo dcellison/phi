@@ -1,9 +1,9 @@
 {
-  "word": "wethamo",
+  "word": "whethamo",
   "gloss": "blanket",
-  "ipa": "/we̞.ˈθä.mo̞/",
+  "ipa": "/ʍe̞.ˈθä.mo̞/",
   "syllables": [
-    "we",
+    "whe",
     "tha",
     "mo"
   ],
@@ -12,13 +12,13 @@
     "bed covering",
     "warm covering"
   ],
-  "description": "A 'wethamo' is a large cloth covering used to hold warmth around a resting person or sleeping place. It may be woven, felted, quilted, or layered from another material. 'wethalu' (garment) moves with the dressed body; a blanket lies over a person or bed.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then move into true-mid front 'e'. Place the tongue tip lightly against the upper teeth for unvoiced 'th' and open into stressed central 'a'. Close the lips for voiced 'm', keep air moving through the nose, and finish on true-mid rounded 'o'.",
-  "sound_symbolism": "'wetha' (cloth) is present in full before final 'mo' closes the lips around a low nasal hum and rounded vowel. The word settles more deeply at its end, like a covering laid over a resting body.",
+  "description": "A 'whethamo' is a large cloth covering used to hold warmth around a resting person or sleeping place. It may be woven, felted, quilted, or layered from another material. 'whethalu' (garment) moves with the dressed body; a blanket lies over a person or bed.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then move into true-mid front 'e'. Place the tongue tip lightly against the upper teeth for unvoiced 'th' and open into stressed central 'a'. Close the lips for voiced 'm', keep air moving through the nose, and finish on true-mid rounded 'o'.",
+  "sound_symbolism": "'whetha' (cloth) is present in full before final 'mo' closes the lips around a low nasal hum and rounded vowel. The word settles more deeply at its end, like a covering laid over a resting body.",
   "usage_notes": "A blanket takes ordinary number marking, with material and owner available as modifiers. Warmth is stated with 'sulae' or 'sukaro' rather than assumed from the noun, since a blanket may be damp or cold.",
   "examples": [
     {
-      "phi": "ha wethamo sulae nai.",
+      "phi": "ha whethamo sulae nai.",
       "translation": "This blanket is warm."
     }
   ],

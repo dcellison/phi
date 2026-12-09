@@ -19,7 +19,7 @@
   "usage_notes": "The structure being built is the direct object. Components, materials, tools, location, and collaborators take their ordinary phrases. Building can proceed horizontally or within an abstract system; the verb does not require upward construction.",
   "examples": [
     {
-      "phi": "lo miona womu lorima.",
+      "phi": "lo miona whomu lorima.",
       "translation": "The people build a home."
     }
   ],

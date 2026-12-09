@@ -73,25 +73,25 @@ OPT 3SG gentle speak.
 And ordinary sentences keep their ordinary readings:
 
 ```
-shia sulae wetha to phelu.
+shia sulae whetha to phelu.
 3SG warm cloth PST hold.
 (They held a warm cloth.)
 
-tupiwa siora to phaelo.
+tupiwha siora to phaelo.
 rabbit joy PST feel.
 (The rabbit felt joy.)
 ```
 
-A cloth did not become sulae's because she exists. Across the shelf the cast's syllables keep working unannounced: the North Wind's traveler wraps their warm `wethalu` (garment) tighter, the velveteen rabbit's hind legs have a `siora` of their own, and the sutta keeps its gentle speech. The lexicon serves both masters without strain, because `ne`, and only `ne`, says which master is speaking. The same announcement serves any proper name the language needs to carry, a village as readily as a person; the mechanism does not care what kind of someone follows.
+A cloth did not become sulae's because she exists. Across the shelf the cast's syllables keep working unannounced: the North Wind's traveler wraps their warm `whethalu` (garment) tighter, the velveteen rabbit's hind legs have a `siora` of their own, and the sutta keeps its gentle speech. The lexicon serves both masters without strain, because `ne`, and only `ne`, says which master is speaking. The same announcement serves any proper name the language needs to carry, a village as readily as a person; the mechanism does not care what kind of someone follows.
 
 ### Describing the named
 
 A name takes a describer the way any noun does, in front. The describer stands before `ne`, and `ne` stays against the name:
 
 ```
-thiku ne tupiwa to nulae.
-small NAME tupiwa PST sleep.
-(Little tupiwa slept.)
+thiku ne tupiwha to nulae.
+small NAME tupiwha PST sleep.
+(Little tupiwha slept.)
 ```
 
 ### Drill: the width of one particle

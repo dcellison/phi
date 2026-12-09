@@ -3,13 +3,13 @@
 Voice is the sentence's stagecraft: it decides who stands in the light. An active clause puts the actor there. **se** turns the light onto the patient instead and allows the actor to leave the stage.
 
 ```
-mia womu lorima.
+mia whomu lorima.
 1SG home build.
 (I build the house.)
 ```
 
 ```
-womu se lorima.
+whomu se lorima.
 home PASS build.
 (The house is built.)
 ```
@@ -34,10 +34,10 @@ Voice follows tense and aspect:
 
 | Phi | English |
 |---|---|
-| **womu to se lorima.** | The house was built. |
-| **womu so se lorima.** | The house will be built. |
-| **womu to si se lorima.** | The house was being built. |
-| **womu so ki se lorima.** | The house will have been built. |
+| **whomu to se lorima.** | The house was built. |
+| **whomu so se lorima.** | The house will be built. |
+| **whomu to si se lorima.** | The house was being built. |
+| **whomu so ki se lorima.** | The house will have been built. |
 
 The one permitted voice pair is **se ka**, the passive of a causative:
 

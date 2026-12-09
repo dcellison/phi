@@ -6,7 +6,7 @@
 
 > **moru to se shiroka.**
 > **ponu to se phae.**
-> **napa to se pilewa.**
+> **napa to se pilewha.**
 > **sulopa to se pharelo.**
 
 | new word | say it | it means |
@@ -19,16 +19,16 @@
 
 > **wheo moru to shiroka.**
 > **moru to se shiroka.**
-> **phao napa to pilewa.**
-> **napa to se pilewa.**
+> **phao napa to pilewha.**
+> **napa to se pilewha.**
 
 *The same two mornings, said twice each. First the elder and the parent do the work; then the work is simply done. Nothing is hidden in the second version, and nothing is added: the doer has stepped out of the sentence, and the thing done has stepped into the place they left.*
 
 ## III
 
-> **lo powea to se pilu.**
+> **lo powhea to se pilu.**
 > **nuore to se kolame.**
-> **wonepa hiso to se ka kelu.**
+> **whonepa hiso to se ka kelu.**
 > **mawha miona ha to nila.**
 
 | new word | say it | it means |

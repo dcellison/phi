@@ -56,7 +56,7 @@ No quota shaped these totals. Philosophical Reasoning and Accessibility and Part
 
 | Roots | Also classified in | Placement reason |
 |---|---|---|
-| `kowela` council, `laenu` commons, `shalimo` alliance | None | Each word names a continuing collective form or shared-resource relation rather than community life in general. |
+| `kowhela` council, `laenu` commons, `shalimo` alliance | None | Each word names a continuing collective form or shared-resource relation rather than community life in general. |
 | `kathu` seal | None | Its authenticating mark and official use give governance learners a direct reason to find it, while the existing closure sense remains unchanged. |
 | `thereo` mediator, `thorae` facilitator | None | These are defined group-process roles, not general acts of helping or conversation. |
 | `shorai` commune | Household and Daily Life | Shared living belongs both to collective organization and to the repeated domestic relations of a household. |
@@ -67,8 +67,8 @@ No quota shaped these totals. Philosophical Reasoning and Accessibility and Part
 
 | Roots | Also classified in | Placement reason |
 |---|---|---|
-| `keritha` workshop, `phaewi` studio | None | Both are dedicated work spaces, one for practical craft and one for artistic practice. |
-| `kiru` chisel, `weloa` loom | None | These are craft-specific tools that a work learner may need but a base paraphrase can describe. |
+| `keritha` workshop, `phaewhi` studio | None | Both are dedicated work spaces, one for practical craft and one for artistic practice. |
+| `kiru` chisel, `wheloa` loom | None | These are craft-specific tools that a work learner may need but a base paraphrase can describe. |
 | `kolai` pigment, `phanu` canvas | None | Their definitions locate them inside material artistic practice rather than color and cloth in general. |
 | `moloi` apprentice | None | Apprenticeship is a bounded craft-learning role. Base Phi still has student, learning, practice, and person. |
 | `kima` scribe, `pirumo` trader | None | These are work roles built around writing records or exchanging goods. The underlying actions remain base vocabulary. |
@@ -80,7 +80,7 @@ No quota shaped these totals. Philosophical Reasoning and Accessibility and Part
 | Roots | Also classified in | Placement reason |
 |---|---|---|
 | `keshoa` reptile, `moreke` mammal, `telame` amphibian | None | The entries define broad biological classes through explicit criteria. Familiar creature words such as bird, fish, insect, and fungus remain available in base nature vocabulary. |
-| `shaemu` organic | None | Its living-derived and growth-formed senses belong directly to ecological material discussion, while `woeli` natural remains the broad base adjective. |
+| `shaemu` organic | None | Its living-derived and growth-formed senses belong directly to ecological material discussion, while `whoeli` natural remains the broad base adjective. |
 | `nunoa` forager, `telo` farmer | Work, Craft, and Repair | Gathering and cultivation place these roles in material relations with land, food, and living systems. |
 | `theluo` steward | Commons and Collective Governance | Stewardship in the existing definition concerns land, resources, communities, and future use together. |
 
@@ -96,7 +96,7 @@ Broader `keli` device, `kenua` energy, and `phaliso` network stay in base vocabu
 
 | Roots | Also classified in | Placement reason |
 |---|---|---|
-| `heloa` remedy, `thelai` balm, `wenu` tonic | None | These name particular curative or soothing preparations. Base `nepha` medicine, `theala` heal, `theama` care, and bodily self-report preserve the ordinary care layer. |
+| `helone` remedy, `thelai` balm, `whenu` tonic | None | These name particular curative or soothing preparations. Base `nepha` medicine, `theala` heal, `theama` care, and bodily self-report preserve the ordinary care layer. |
 
 Pain and sickness stay in base vocabulary, as do coughing and vomiting. Broad care words also stay: health, medicine, breath, and rest. The body itself is not specialist vocabulary. A speaker can report a problem and ask for care without first choosing the medical module.
 
@@ -119,8 +119,8 @@ The ordinary dwelling remains in base vocabulary: its kitchen and bed, its doors
 | `muraki` harvest, `thophe` sow, `sorila` cultivate, `muroa` fertile | The concrete actions and condition stay base even though farmer and forager move. A speaker can grow or gather food without taking an occupational role. |
 | `nireku` insect, `tokemi` fungus, `pelori` bird, `shalu` fish | These already work as familiar beings in nature writing and stories. The ecological module supplies the analytical relations around them. |
 | `phoka` lens, `tolena` staff, `heruna` herb, `phaneo` transit | Each crosses several ordinary settings or carries more than one established sense. One module label would make the base filter hide useful unrelated readings. |
-| `kipona` pain, `mokela` sick, `nepha` medicine, `lesawi` consent, `sowelu` disabled, `mirewu` private | Bodily self-report, safety, identity, autonomy, and personal boundaries remain available before optional study. |
-| `sherewa` claim, `thesori` evidence, `remotha` reason, `kirema` criterion, `sirami` record, `kawhera` coerce, `whepelo` retaliate | These words support ordinary judgment, testimony, and protection across every domain. Their profile origins do not make them specialist terms. |
+| `kipona` pain, `mokela` sick, `nepha` medicine, `lesawhi` consent, `sowhelu` disabled, `mirewhu` private | Bodily self-report, safety, identity, autonomy, and personal boundaries remain available before optional study. |
+| `sherewha` claim, `thesori` evidence, `remotha` reason, `kirema` criterion, `sirami` record, `kawhera` coerce, `whepelo` retaliate | These words support ordinary judgment, testimony, and protection across every domain. Their profile origins do not make them specialist terms. |
 
 Words for art, music, ritual, spiritual practice, and cultural life were not pushed into a current module merely to shorten the base list. A later profile may give some of them a genuine learning home. Until then, an inaccurate label would be tidier metadata and worse guidance.
 

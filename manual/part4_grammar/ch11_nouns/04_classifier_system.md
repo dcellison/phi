@@ -2,11 +2,11 @@
 
 ## Optional category foregrounding
 
-Phi offers four optional classifiers that can stand between a numeral and its noun. A classifier explicitly assigns the counted referent to one of Phi's broad categories. The numeral phrase remains grammatical without it. The interrogative `wia` can also precede a classifier; ordinary quantifiers such as `soli` and `sheloi` modify their noun directly.
+Phi offers four optional classifiers that can stand between a numeral and its noun. A classifier explicitly assigns the counted referent to one of Phi's broad categories. The numeral phrase remains grammatical without it. The interrogative `ria` can also precede a classifier; ordinary quantifiers such as `soli` and `sheloi` modify their noun directly.
 
 `[numeral] ([classifier]) [noun]`
 
-`wia ([classifier]) [noun]`
+`ria ([classifier]) [noun]`
 
 A classifier foregrounds the category Phi assigns to the counted referent in this situation. The choice remains an analysis: a speaker may omit it, another person may dispute it, and ethical use still depends on what the count is doing.
 
@@ -32,7 +32,7 @@ one HUM.CLF friend
 ### *lipha*: living beings
 
 ```text
-wi lipha shiro
+ri lipha shiro
 two LIFE.CLF tree
 (two trees, explicitly classified as living beings)
 ```
@@ -56,7 +56,7 @@ ta nophe nophi
 one ABST.CLF story
 (one story, explicitly classified as an abstraction)
 
-wi nophe torua
+ri nophe torua
 two ABST.CLF year
 (two years, explicitly classified as time units)
 ```
@@ -81,7 +81,7 @@ The classifier follows the entire number expression:
 | Without classifier | With classifier | Claim |
 |---|---|---|
 | `ta melu` | `ta himo melu` | exactly one friend |
-| `wi shiro` | `wi lipha shiro` | exactly two trees |
+| `ri shiro` | `ri lipha shiro` | exactly two trees |
 | `ta shao kerou` | `ta shao themo kerou` | exactly three stones |
 | `shao kerou` | `shao themo kerou` | approximately a three-group of stones |
 

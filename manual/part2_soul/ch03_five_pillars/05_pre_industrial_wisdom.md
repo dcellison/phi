@@ -16,7 +16,7 @@ This is a practical classification system, not a universal theory of animacy. It
 
 Morning light reaches the wall again, but never on quite the same day. `nuri` (cycle) names a course that returns to a comparable condition without claiming perfect repetition. Many societies have organised attention around seasonal, lunar, agricultural, and generational cycles. Specific Indigenous knowledge traditions carry meanings that cannot be collapsed into one circular account of time.
 
-Phi still has past and future. `luera philo` is the past day, `wireo philo` the future day, and `ha philo` this day. Its ordinary times of day follow the sun's stations from dawn through night rather than dividing the sky into hours. Exact schedules remain in their source form when coordination, care, testimony, or safety depends on them.
+Phi still has past and future. `luera philo` is the past day, `whireo philo` the future day, and `ha philo` this day. Its ordinary times of day follow the sun's stations from dawn through night rather than dividing the sky into hours. Exact schedules remain in their source form when coordination, care, testimony, or safety depends on them.
 
 ## Measure in proportion
 
@@ -26,6 +26,6 @@ When an exact dose, dimension, scientific value, or legal record matters, the so
 
 ## Colours near at hand
 
-Phi has seven atomic colour words and composes other hues from things that visibly carry them. `kerou welisha` is stone colour, grey; `horathe welisha` is dawn colour, pink. The seven-word palette is a design boundary, not a claim about one division shared by every eye and culture.
+Phi has seven atomic colour words and composes other hues from things that visibly carry them. `kerou whelisha` is stone colour, grey; `horathe whelisha` is dawn colour, pink. The seven-word palette is a design boundary, not a claim about one division shared by every eye and culture.
 
 This pillar asks Phi to keep knowledge close to materials, work that returns with the season, and local observation. It gives no language permission to borrow another community's authority. The arm beside the cloth is useful because someone can see whose arm it is.

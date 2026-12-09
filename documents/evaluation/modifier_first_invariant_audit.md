@@ -35,7 +35,7 @@ Several literary passages treated `sha ... sho` as freestanding written quotatio
 
 The remaining conditionals in two *News from Nowhere* chapters had often followed English punctuation: condition and result shared one sentence, an "unless" clause came after its result, or a quote ended before giving the condition any consequence. The repaired passages finish the `lu` sentence first. Where the source deliberately breaks off after "unless," the Phi rendering states the consequence the interrupted speaker was about to imply.
 
-A smaller set put Slot 0 behind a discourse marker or a dependent clause. Questions now use `wa whekai`, directives use `no thelao` or `no whekai`, and wishes use `su whekai`. Purpose, reason, and temporal frames follow the utterance frame but still precede the main clause. These repairs occur in the philosophical test corpus and four literary works, including the same two novel chapters.
+A smaller set put Slot 0 behind a discourse marker or a dependent clause. Questions now use `re whekai`, directives use `no thelao` or `no whekai`, and wishes use `su whekai`. Purpose, reason, and temporal frames follow the utterance frame but still precede the main clause. These repairs occur in the philosophical test corpus and four literary works, including the same two novel chapters.
 
 ## Enforcement
 

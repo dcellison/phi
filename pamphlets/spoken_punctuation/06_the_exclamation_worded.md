@@ -28,13 +28,13 @@ These interjections are complete utterances, but none is a general emotional mar
 |---|---|
 | `kia` | hello |
 | `mea` | thanks |
-| `wao` | wow |
+| `whao` | wow |
 | `lua` | lovely |
 | `sai` | ouch |
 | `teo` | watch out |
 
 ```
-teo. suliwa.
+teo. suliwha.
 watch out. snake.
 (Watch out! A snake!)
 ```
@@ -48,7 +48,7 @@ These six are the interjections English most often hides behind an exclamation m
 ### Wishes begin with `su`
 
 ```
-su theula towe nai.
+su theula towhe nai.
 OPT UNIV well be.
 (May all be well.)
 ```
@@ -67,4 +67,4 @@ Render each line by deciding what the exclamation mark contributes in English. D
 4. "Welcome!"
 5. "May peace come to you!"
 
-Answers: 1 `teo.` 2 `no mia naphe.` This is an explicit directive; `pi no` is available when the speaker chooses the polite form. 3 `sileta sukaro nai.` Direct `sukaro` says hot without borrowing intensity from `ru`. 4 `whelani.` The ordinary welcome verb has understood participants here. 5 `su shea wei thia shua.` The optative marks the wish, while the voice remains the speaker's own.
+Answers: 1 `teo.` 2 `no mia naphe.` This is an explicit directive; `pi no` is available when the speaker chooses the polite form. 3 `sileta sukaro nai.` Direct `sukaro` says hot without borrowing intensity from `ru`. 4 `whelani.` The ordinary welcome verb has understood participants here. 5 `su shea seu thia shua.` The optative marks the wish, while the voice remains the speaker's own.

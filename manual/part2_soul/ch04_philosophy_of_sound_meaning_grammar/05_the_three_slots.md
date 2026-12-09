@@ -6,7 +6,7 @@ The slots are a map of scope, not a moral checklist. They help a listener tell w
 
 ## Slot 0: the clause frame
 
-Slot 0 comes at the beginning of the clause. `wa` marks a binary question, `no` a directive, `su` a wish, and `lu` a condition. `pi` adds politeness and comes first when it combines with another frame, as in `pi wa` or `pi no`.
+Slot 0 comes at the beginning of the clause. `re` marks a binary question, `no` a directive, `su` a wish, and `lu` a condition. `pi` adds politeness and comes first when it combines with another frame, as in `pi re` or `pi no`.
 
 These particles make clause force audible early. They do not reveal the speaker's whole intention. `no` covers both a request and a command, and courtesy does not erase a difference in power. The frame tells the listener what grammar is coming; the relationship tells them what the utterance asks of them.
 

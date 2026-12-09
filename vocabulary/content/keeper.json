@@ -1,9 +1,9 @@
 {
-  "word": "woru",
+  "word": "whoru",
   "gloss": "keeper",
-  "ipa": "/ˈwo̞.ru/",
+  "ipa": "/ˈʍo̞.ru/",
   "syllables": [
-    "wo",
+    "who",
     "ru"
   ],
   "pos": "noun",
@@ -12,12 +12,12 @@
     "custodian",
     "maintainer"
   ],
-  "description": "A seed store does not keep itself. Its 'woru' is the person or role that keeps, maintains, watches over, or preserves it; the same word works for a place, object, or record. The noun grants neither ownership nor broad authority. A 'thema' (guardian) has continuing protective responsibility, while a 'theluo' (steward) cares for shared resources or community life under an entrusted and accountable scope.",
-  "articulatory_notes": "Round the lips for voiced 'w' and continue into stressed true-mid back rounded 'o'. Tap or briefly trill the tongue tip at the alveolar ridge for 'r', then raise the back of the tongue and keep the lips rounded for high-back 'u'.",
-  "usage_notes": "A preceding noun can identify what the keeper attends, as in 'thepalu woru' (garden keeper). The work still takes its own verb, such as 'temoe' (tend), 'phelure' (store), or 'nelore' (preserve). Legal, institutional, or occupational duties remain with their defining source.",
+  "description": "A seed store does not keep itself. Its 'whoru' is the person or role that keeps, maintains, watches over, or preserves it; the same word works for a place, object, or record. The noun grants neither ownership nor broad authority. A 'thema' (guardian) has continuing protective responsibility, while a 'theluo' (steward) cares for shared resources or community life under an entrusted and accountable scope.",
+  "articulatory_notes": "Round the lips for unvoiced 'wh' and continue into stressed true-mid back rounded 'o'. Tap or briefly trill the tongue tip at the alveolar ridge for 'r', then raise the back of the tongue and keep the lips rounded for high-back 'u'.",
+  "usage_notes": "A preceding noun can identify what the keeper attends, as in 'thepalu whoru' (garden keeper). The work still takes its own verb, such as 'temoe' (tend), 'phelure' (store), or 'nelore' (preserve). Legal, institutional, or occupational duties remain with their defining source.",
   "examples": [
     {
-      "phi": "mia ha sirami woru nai.",
+      "phi": "mia ha sirami whoru nai.",
       "translation": "I am the keeper of this record."
     }
   ],

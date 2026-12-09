@@ -1,18 +1,18 @@
 {
-  "word": "lewonu",
+  "word": "lewhonu",
   "gloss": "valley",
-  "ipa": "/le̞.ˈwo̞.n̪u/",
+  "ipa": "/le̞.ˈʍo̞.n̪u/",
   "syllables": [
     "le",
-    "wo",
+    "who",
     "nu"
   ],
   "pos": "noun",
-  "description": "Between hills, mountains, or other higher ground, an elongated lower area is a 'lewonu'. Water often follows its lowest course, but a valley need not contain a river. Canyon and gorge describe especially narrow, deep, or steep-sided cases when that distinction matters.",
-  "articulatory_notes": "Begin with the tongue tip at the alveolar ridge for lateral 'l' and let voice pass around its sides into middle-height front 'e'. Round the lips and raise the back of the tongue for the 'w' glide into stressed middle-height rounded 'o'. Place the tongue tip against the backs of the upper teeth for voiced dental 'n' and finish with high-back rounded 'u'.",
+  "description": "Between hills, mountains, or other higher ground, an elongated lower area is a 'lewhonu'. Water often follows its lowest course, but a valley need not contain a river. Canyon and gorge describe especially narrow, deep, or steep-sided cases when that distinction matters.",
+  "articulatory_notes": "Begin with the tongue tip at the alveolar ridge for lateral 'l' and let voice pass around its sides into middle-height front 'e'. Round the lips and raise the back of the tongue for unvoiced 'wh' into stressed middle-height rounded 'o'. Place the tongue tip against the backs of the upper teeth for voiced dental 'n' and finish with high-back rounded 'u'.",
   "examples": [
     {
-      "phi": "luphore mua lewonu selu.",
+      "phi": "luphore mua lewhonu selu.",
       "translation": "A river flows in the valley."
     }
   ],

@@ -1,10 +1,10 @@
 {
-  "word": "tawimo",
+  "word": "tawhimo",
   "gloss": "foolish",
-  "ipa": "/t̪ä.ˈwi.mo̞/",
+  "ipa": "/t̪ä.ˈʍi.mo̞/",
   "syllables": [
     "ta",
-    "wi",
+    "whi",
     "mo"
   ],
   "pos": "adjective",
@@ -13,22 +13,22 @@
     "ill-judged",
     "imprudent"
   ],
-  "description": "Call a choice, action, or remark 'tawimo' when it went ahead without the attention or judgement its consequences called for. In a particular moment the word can describe a person too, especially in self-appraisal, but it names no permanent kind of person. 'phelira' (mistaken) concerns error; 'phue' (wise) concerns sound judgement grounded in understanding and experience.",
-  "articulatory_notes": "Place the tongue tip against the upper teeth for unvoiced dental 't' and release into unrounded open 'a'. Round the lips for 'w' and move into unrounded high-front 'i' in the stressed middle syllable. Close the lips for voiced 'm', then finish with rounded true-mid back 'o'.",
-  "sound_symbolism": "The dental stop gives way to the quick, bright movement of stressed 'wi', before the lips close again for 'm' and round into the final vowel. The compact turn can recall an act completed before a needed pause arrived.",
-  "usage_notes": "Prefer 'tawimo' for an identifiable decision, statement, or lapse. When it describes a person, keep the relevant act and time visible; the word is unsuitable as a contemptuous label for someone's worth or ability.",
+  "description": "Call a choice, action, or remark 'tawhimo' when it went ahead without the attention or judgement its consequences called for. In a particular moment the word can describe a person too, especially in self-appraisal, but it names no permanent kind of person. 'phelira' (mistaken) concerns error; 'phue' (wise) concerns sound judgement grounded in understanding and experience.",
+  "articulatory_notes": "Place the tongue tip against the upper teeth for unvoiced dental 't' and release into unrounded open 'a'. Round the lips for 'wh' and move into unrounded high-front 'i' in the stressed middle syllable. Close the lips for voiced 'm', then finish with rounded true-mid back 'o'.",
+  "sound_symbolism": "The dental stop gives way to the quick, bright movement of stressed 'whi', before the lips close again for 'm' and round into the final vowel. The compact turn can recall an act completed before a needed pause arrived.",
+  "usage_notes": "Prefer 'tawhimo' for an identifiable decision, statement, or lapse. When it describes a person, keep the relevant act and time visible; the word is unsuitable as a contemptuous label for someone's worth or ability.",
   "examples": [
     {
-      "phi": "ha kanu tawimo nai.",
+      "phi": "ha kanu tawhimo nai.",
       "translation": "This choice is foolish."
     },
     {
-      "phi": "mia tawimo to nai.",
+      "phi": "mia tawhimo to nai.",
       "translation": "I was foolish."
     }
   ],
   "pillars": {
-    "secular-buddhist-philosophy": "Mindful reflection notices when haste, attachment, or inattention shaped an act. 'tawimo' can name that lapse without turning it into an unchanging identity.",
+    "secular-buddhist-philosophy": "Mindful reflection notices when haste, attachment, or inattention shaped an act. 'tawhimo' can name that lapse without turning it into an unchanging identity.",
     "peace-linguistics-practices": "Criticism stays less violent when it identifies the ill-judged act and its effects instead of declaring that a person belongs to an inferior class."
   },
   "semantic_domains": {

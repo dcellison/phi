@@ -17,7 +17,7 @@
   "usage_notes": "'themo' may classify one glass object; glass as a substance needs no classifier. Composition and treatment distinguish window glass from vessel, optical, or safety material.",
   "examples": [
     {
-      "phi": "wira phielo nai.",
+      "phi": "whinone phielo nai.",
       "translation": "The window is glass."
     }
   ],

@@ -114,7 +114,7 @@ Headless never means markerless: without `whu`, the words are a statement, not a
 | shiro | tree | tree |
 | shelira | forest | forest |
 | thepalu | garden | garden |
-| womu | home | home |
+| whomu | home | home |
 | ruela | path | path |
 | lopia | child | child |
 | kealo | create | create |
@@ -128,7 +128,7 @@ Headless never means markerless: without `whu`, the words are a statement, not a
 | shelomu | understand | understand |
 | thuroa | grow | grow |
 | naphe | help | help |
-| howela | receive | receive |
+| howhela | receive | receive |
 | shua | come | come |
 | kamo | arrive | arrive (at a place, with `mua`) |
 | thalo | walk | walk |
@@ -140,9 +140,9 @@ Headless never means markerless: without `whu`, the words are a statement, not a
 | shea | peace | peace |
 | mua | LOC | in, at |
 | nia | on | on |
-| wei | DAT | to, for (recipient) |
+| seu | DAT | to, for (recipient) |
 | kau | ALL | to (goal of motion) |
-| wea | TOWARD | toward (without arrival) |
+| tiu | TOWARD | toward (without arrival) |
 | to | PST | past tense |
 | so | FUT | future tense |
 | ma | NEG | negation |

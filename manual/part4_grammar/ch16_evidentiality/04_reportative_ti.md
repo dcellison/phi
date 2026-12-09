@@ -2,7 +2,7 @@
 
 **ti** marks information received from another source, whether heard or read.
 
-**shia to ti wepu.** — They reportedly left.
+**shia to ti whepu.** — They reportedly left.
 
 **lo miona to ti naphe.** — People helped, according to a report I received.
 
@@ -15,12 +15,12 @@ The particle states provenance without preserving exact words and without rating
 **ti** marks the source of a proposition. The frame **sha ... sho** encloses exact Phi wording:
 
 ```
-melu sha mia wepu sho to haolu.
+melu sha mia whepu sho to haolu.
 friend QUOT.COMP 1SG go QUOT.COMP.CLOSE PST speak.
 (The friend said, "I am leaving.")
 ```
 
-**shia to ti wepu.** reports that they left without claiming the source's wording. A **tha ... tho** clause can report fuller content when the proposition itself needs to be stated.
+**shia to ti whepu.** reports that they left without claiming the source's wording. A **tha ... tho** clause can report fuller content when the proposition itself needs to be stated.
 
 ## Transmission and responsibility
 

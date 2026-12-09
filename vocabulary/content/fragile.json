@@ -1,9 +1,9 @@
 {
-  "word": "welua",
+  "word": "whelua",
   "gloss": "fragile",
-  "ipa": "/we̞.ˈlu.ä/",
+  "ipa": "/ʍe̞.ˈlu.ä/",
   "syllables": [
-    "we",
+    "whe",
     "lu",
     "a"
   ],
@@ -12,12 +12,12 @@
     "delicate",
     "easily damaged"
   ],
-  "description": "A thin glass cup is 'welua' if a small impact could crack it. A young plant can be 'welua' when even ordinary pressure may damage it. Fragility and strength can coexist when the forces or conditions differ.",
-  "articulatory_notes": "For voiced 'w', round the lips and lift the back of the tongue before unrounding into true-mid front 'e'. Set the tongue tip against the alveolar ridge for 'l', then move into stressed rounded high-back 'u'. Keep final central 'a' separate in hiatus.",
-  "usage_notes": "'welua lopha' is a fragile vessel. A thing may be 'kethua' (hard) and still 'welua'; glass is the familiar case.",
+  "description": "A thin glass cup is 'whelua' if a small impact could crack it. A young plant can be 'whelua' when even ordinary pressure may damage it. Fragility and strength can coexist when the forces or conditions differ.",
+  "articulatory_notes": "For unvoiced 'wh', round the lips and lift the back of the tongue before unrounding into true-mid front 'e'. Set the tongue tip against the alveolar ridge for 'l', then move into stressed rounded high-back 'u'. Keep final central 'a' separate in hiatus.",
+  "usage_notes": "'whelua lopha' is a fragile vessel. A thing may be 'kethua' (hard) and still 'whelua'; glass is the familiar case.",
   "examples": [
     {
-      "phi": "lopha welua nai.",
+      "phi": "lopha whelua nai.",
       "translation": "The vessel is fragile."
     }
   ],

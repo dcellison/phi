@@ -6,7 +6,7 @@
 
 ## I
 
-> lopia: **whu sulopa ro pilewa miona.**
+> lopia: **whu sulopa ro pilewha miona.**
 > siora: **phao.**
 > lopia: **lia.**
 
@@ -14,11 +14,11 @@
 |---|---|---|
 | whu | whu | (opens a who/which clause) |
 
-*The person who habitually makes soup? The parent. Correct. Look at the shape:* whu sulopa ro pilewa *is a whole little sentence missing its doer, and* miona *steps in at the end to be that doer. Clause first, noun after: chapter three's* thiku pelori, *grown up.*
+*The person who habitually makes soup? The parent. Correct. Look at the shape:* whu sulopa ro pilewha *is a whole little sentence missing its doer, and* miona *steps in at the end to be that doer. Clause first, noun after: chapter three's* thiku pelori, *grown up.*
 
 ## II
 
-> siora: **whu mua luphore ro wishe nolika.**
+> siora: **whu mua luphore ro whishe nolika.**
 > lopia: **lohau.**
 > siora: **whu theula thimu nulae nolika.**
 > lopia: **misheko. misheko. misheko.**
@@ -29,7 +29,7 @@
 
 > lopia: **whu lo nophi shane miona.**
 > siora: **wheo.**
-> siora: **whu wei muila thinoe to loa miona.**
+> siora: **whu seu muila thinoe to loa miona.**
 > lopia: **ne thinoe.**
 > **wheo sheluo. wheo siora phaelo.**
 

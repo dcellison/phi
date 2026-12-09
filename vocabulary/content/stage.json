@@ -1,10 +1,10 @@
 {
-  "word": "nuwoe",
+  "word": "nuwhoe",
   "gloss": "stage",
-  "ipa": "/n̪u.ˈwo̞.e̞/",
+  "ipa": "/n̪u.ˈʍo̞.e̞/",
   "syllables": [
     "nu",
-    "wo",
+    "who",
     "e"
   ],
   "pos": "noun",
@@ -12,11 +12,11 @@
     "step in development",
     "point in progression"
   ],
-  "description": "'nuwoe' is a position or bounded portion in a process understood as moving towards a later condition. It suits learning, growth, repair, and other developments. 'kaena' (phase) belongs within a cycle or changing process, while a stage makes the direction of progression more prominent.",
-  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for voiced dental 'n' and carry nasal airflow into high-back rounded 'u'. Keep the lips rounded for voiced 'w' and release into stressed middle-height back 'o'. Unround and bring the tongue forward for the separate final middle-height 'e'.",
+  "description": "'nuwhoe' is a position or bounded portion in a process understood as moving towards a later condition. It suits learning, growth, repair, and other developments. 'kaena' (phase) belongs within a cycle or changing process, while a stage makes the direction of progression more prominent.",
+  "articulatory_notes": "Place the tongue tip against the backs of the upper teeth for voiced dental 'n' and carry nasal airflow into high-back rounded 'u'. Keep the lips rounded for unvoiced 'wh' and release into stressed middle-height back 'o'. Unround and bring the tongue forward for the separate final middle-height 'e'.",
   "examples": [
     {
-      "phi": "ha nuwoe lumae phelu.",
+      "phi": "ha nuwhoe lumae phelu.",
       "translation": "This stage has an end."
     }
   ],

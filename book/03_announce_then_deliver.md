@@ -3,19 +3,19 @@
 Here is the sentence the language's own twenty-minute introduction leads with. It is about as plain as carpentry gets.
 
 ```
-mia roe kiru wolea kati.
+mia roe kiru wholea kati.
 1SG INS chisel wood cut.
 (I cut the wood with the chisel.)
 ```
 
-Take it one word at a time. `mia` is the speaker. `roe` is a function word with a single job: it promises that the next thing named will be an instrument. `kiru` keeps the promise: the chisel. `wolea` is the wood, the thing the sentence is about to act on. Then, last of all, `kati`: cut. The verb is the final word, and it lands in a scene with nothing missing from it. Who would cut, with what, into what: all of it stood settled before the cutting was said.
+Take it one word at a time. `mia` is the speaker. `roe` is a function word with a single job: it promises that the next thing named will be an instrument. `kiru` keeps the promise: the chisel. `wholea` is the wood, the thing the sentence is about to act on. Then, last of all, `kati`: cut. The verb is the final word, and it lands in a scene with nothing missing from it. Who would cut, with what, into what: all of it stood settled before the cutting was said.
 
-That ordering is the language's one structural rule, and the language states it in a single sentence: whatever modifies, specifies, or relates comes before what it affects. The rest of the grammar is that sentence having consequences. The quality comes before its bearer: `welao shelu`, good book. The owner comes before the owned: `mia shelu`, my book. A preposition stands before its noun, so the relation is named before the thing being related. An asking word takes the very position in the sentence that its answer will fill. And a dependent clause comes before the clause that depends on it: the reason before the result, the if before the then.
+That ordering is the language's one structural rule, and the language states it in a single sentence: whatever modifies, specifies, or relates comes before what it affects. The rest of the grammar is that sentence having consequences. The quality comes before its bearer: `whelao shelu`, good book. The owner comes before the owned: `mia shelu`, my book. A preposition stands before its noun, so the relation is named before the thing being related. An asking word takes the very position in the sentence that its answer will fill. And a dependent clause comes before the clause that depends on it: the reason before the result, the if before the then.
 
 The if before the then is worth hearing at full gentleness, and the language's shelf provides it, in a rendering of Kahlil Gibran's teaching on giving:
 
 ```
-lu thia miso loa. thia shewo loa.
+lu thia miso loa. thia shewho loa.
 COND 2SG REFL give. 2SG true give.
 (When you give yourself, you truly give.)
 ```

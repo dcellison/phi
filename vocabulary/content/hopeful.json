@@ -1,9 +1,9 @@
 {
-  "word": "wirona",
+  "word": "whirona",
   "gloss": "hopeful",
-  "ipa": "/wi.ˈro̞.n̪ä/",
+  "ipa": "/ʍi.ˈro̞.n̪ä/",
   "syllables": [
-    "wi",
+    "whi",
     "ro",
     "na"
   ],
@@ -12,17 +12,17 @@
     "optimistic",
     "optimism"
   ],
-  "description": "Someone is 'wirona' when they see a desired outcome as possible. The expectation may be tentative. 'soliru' (hope) names hoping as an act or sustained orientation; 'pula' (wish) can desire an outcome without expecting it.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then move forward and unround into high-front 'i'. Make a tap or short trill for 'r' and draw the tongue back into stressed true-mid rounded 'o'. Bring the tongue tip to the upper teeth for voiced dental 'n', then unround the lips and open the jaw for central 'a'.",
-  "usage_notes": "The adjective predicates with 'nai' (be). A clause with 'soliru' (hope) can name the hoped-for outcome; 'wirona' itself gives the person's present quality.",
+  "description": "Someone is 'whirona' when they see a desired outcome as possible. The expectation may be tentative. 'soliru' (hope) names hoping as an act or sustained orientation; 'pula' (wish) can desire an outcome without expecting it.",
+  "articulatory_notes": "Round the lips and raise the back of the tongue for unvoiced 'wh', then move forward and unround into high-front 'i'. Make a tap or short trill for 'r' and draw the tongue back into stressed true-mid rounded 'o'. Bring the tongue tip to the upper teeth for voiced dental 'n', then unround the lips and open the jaw for central 'a'.",
+  "usage_notes": "The adjective predicates with 'nai' (be). A clause with 'soliru' (hope) can name the hoped-for outcome; 'whirona' itself gives the person's present quality.",
   "examples": [
     {
-      "phi": "lo mia wirona nai.",
+      "phi": "lo mia whirona nai.",
       "translation": "We are hopeful."
     }
   ],
   "pillars": {
-    "solarpunk-values": "A solarpunk project needs people who can see changed conditions as possible before the work is finished. 'wirona' names that anticipation."
+    "solarpunk-values": "A solarpunk project needs people who can see changed conditions as possible before the work is finished. 'whirona' names that anticipation."
   },
   "semantic_domains": {
     "emotion": "felt expectation that a desired outcome remains possible",

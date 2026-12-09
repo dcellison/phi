@@ -1,23 +1,23 @@
 {
-  "word": "sawathi",
+  "word": "sawhathi",
   "gloss": "soap",
-  "ipa": "/sä.ˈwä.θi/",
+  "ipa": "/sä.ˈʍä.θi/",
   "syllables": [
     "sa",
-    "wa",
+    "wha",
     "thi"
   ],
   "pos": "noun",
   "search_terms": [
     "cleansing material"
   ],
-  "description": "'sawathi' is a cleansing material used with water to lift oil and dirt from bodies, cloth, or objects. It may be hard, soft, or liquid according to its making. 'sawa' (wash) is the action; soap is the material added to the water and rubbing.",
-  "articulatory_notes": "Bring the tongue close to the alveolar ridge for unvoiced 's' and release the narrow airflow into central 'a'. Round the lips and raise the back of the tongue for voiced 'w', then open into stressed central 'a'. Place the tongue tip lightly against the upper teeth for unvoiced 'th' and finish on high-front 'i'.",
-  "sound_symbolism": "'sawa' (wash) occupies the word until final 'thi' narrows the breath at the teeth and rises into a bright finish. Fine 'sa' has already opened through rounded stressed 'wa'. The broad washing action gathers into one small piece of material.",
+  "description": "'sawhathi' is a cleansing material used with water to lift oil and dirt from bodies, cloth, or objects. It may be hard, soft, or liquid according to its making. 'sawha' (wash) is the action; soap is the material added to the water and rubbing.",
+  "articulatory_notes": "Bring the tongue close to the alveolar ridge for unvoiced 's' and release the narrow airflow into central 'a'. Round the lips and raise the back of the tongue for unvoiced 'wh', then open into stressed central 'a'. Place the tongue tip lightly against the upper teeth for unvoiced 'th' and finish on high-front 'i'.",
+  "sound_symbolism": "'sawha' (wash) occupies the word until final 'thi' narrows the breath at the teeth and rises into a bright finish. Fine 'sa' has already opened through rounded stressed 'wha'. The broad washing action gathers into one small piece of material.",
   "usage_notes": "Soap is mass-like in general and countable when its prepared forms matter. Instrumental 'roe' introduces it in a washing clause. Ingredients, intended use, and ecological effect belong to the particular soap.",
   "examples": [
     {
-      "phi": "mia roe sawathi lo soeli sawa.",
+      "phi": "mia roe sawhathi lo soeli sawha.",
       "translation": "I wash the cups with soap."
     }
   ],

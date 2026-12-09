@@ -1,10 +1,10 @@
 {
-  "word": "wea",
+  "word": "tiu",
   "gloss": "TOWARD",
-  "ipa": "/ˈwe̞.ä/",
+  "ipa": "/ˈt̪i.u/",
   "syllables": [
-    "we",
-    "a"
+    "ti",
+    "u"
   ],
   "pos": "preposition",
   "search_terms": [
@@ -12,16 +12,16 @@
     "in the direction of",
     "approaching"
   ],
-  "description": "A walker can head toward the east without claiming to reach it. 'wea' marks that direction or orientation and leaves the outcome open. It works with physical landmarks and extends to times or abstract aims. 'kau' (ALL) instead makes the landmark the promised destination.",
-  "articulatory_notes": "Round the lips and raise the back of the tongue for voiced 'w', then unround into middle-height front 'e'. Hold the syllable break while lowering the jaw into open central 'a'. Stress 'we'.",
-  "usage_notes": "The phrase begins with 'wea' and then names the landmark. The verb or later context can say whether the movement eventually reaches it.",
+  "description": "A walker can head toward the east without claiming to reach it. 'tiu' marks that direction or orientation and leaves the outcome open. It works with physical landmarks and extends to times or abstract aims. 'kau' (ALL) instead makes the landmark the promised destination.",
+  "articulatory_notes": "Place the tongue tip against the backs of the upper front teeth for unvoiced dental 't' and release it into high-front 'i'. Hold the syllable break while the lips round and the tongue draws back into high-back 'u'. Stress 'ti'.",
+  "usage_notes": "The phrase begins with 'tiu' and then names the landmark. The verb or later context can say whether the movement eventually reaches it.",
   "examples": [
     {
-      "phi": "mia wea sileta thorui thalo.",
+      "phi": "mia tiu sileta thorui thalo.",
       "translation": "I walk toward the east."
     }
   ],
   "pillars": {
-    "secular-buddhist-philosophy": "A path toward awakening is still a direction rather than an achieved state; 'wea' keeps those claims distinct."
+    "secular-buddhist-philosophy": "A path toward awakening is still a direction rather than an achieved state; 'tiu' keeps those claims distinct."
   }
 }

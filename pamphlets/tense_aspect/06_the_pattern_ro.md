@@ -15,13 +15,13 @@ cat HAB sleep.
 `si` and `ro` divide territory that English often leaves to context, so the boundary deserves its own drill. `si` looks inside one occasion while it unfolds. `ro` looks across occasions and reports a pattern. The claims are different enough to picture:
 
 ```
-lopia si wile.
+lopia si whilie.
 child IPFV play.
 (The child is playing.)
 ```
 
 ```
-lopia ro wile.
+lopia ro whilie.
 child HAB play.
 (The child plays regularly.)
 ```
@@ -52,4 +52,4 @@ The first is the custom of an earlier span of life. The second is an arrangement
 2. The dog was swimming. One occasion, mid-flow.
 3. Every generation in one clause: the elder sang regularly in those days.
 
-Answers: 1 `wheo ro rihe.` 2 `lohau to si wishe.` Past and in progress: the swim was underway at the story's moment. 3 `wheo to ro meliho.` The pattern itself is placed in the past, and the sentence mourns nothing; it remembers precisely.
+Answers: 1 `wheo ro rihe.` 2 `lohau to si whishe.` Past and in progress: the swim was underway at the story's moment. 3 `wheo to ro meliho.` The pattern itself is placed in the past, and the sentence mourns nothing; it remembers precisely.

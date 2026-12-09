@@ -21,7 +21,7 @@ mia lohau phelu.
 ```
 
 ```
-mia wi themo wiru phelu.
+mia ri themo whiru phelu.
 1SG two THING.CLF basket hold.
 (I have two baskets.)
 ```
@@ -47,4 +47,4 @@ mia melu shelu
 3. I have two baskets, counted and classified.
 4. Say "I have a dog," and say what the near-miss sentence would claim instead.
 
-Answers: 1 `thia thepalu.` 2 `mia melu shelu`, the inner phrase possessing the outer noun. 3 `mia wi themo wiru phelu.` 4 `mia lohau phelu.`; the near miss, `mia lohau nai.`, would make you the dog, which is why the having verb earns its keep.
+Answers: 1 `thia thepalu.` 2 `mia melu shelu`, the inner phrase possessing the outer noun. 3 `mia ri themo whiru phelu.` 4 `mia lohau phelu.`; the near miss, `mia lohau nai.`, would make you the dog, which is why the having verb earns its keep.

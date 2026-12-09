@@ -66,7 +66,7 @@ The same composition gives `to si` for an event that was in progress, `so si` fo
 
 ### Practice: choose the time and view
 
-Translate with subject `lopia` and verb `wile`.
+Translate with subject `lopia` and verb `whilie`.
 
 1. The child is playing right now, in mid-game.
 2. The child plays regularly.
@@ -75,4 +75,4 @@ Translate with subject `lopia` and verb `wile`.
 5. The child will have played.
 6. The child stopped playing.
 
-Answers: 1 `lopia si wile.` 2 `lopia ro wile.` 3 `lopia to pa wile.` 4 `lopia to ki wile.` 5 `lopia so ki wile.` 6 `lopia to te wile.` For 1 and 2, ask whether the sentence looks inside one occasion or across a pattern of occasions.
+Answers: 1 `lopia si whilie.` 2 `lopia ro whilie.` 3 `lopia to pa whilie.` 4 `lopia to ki whilie.` 5 `lopia so ki whilie.` 6 `lopia to te whilie.` For 1 and 2, ask whether the sentence looks inside one occasion or across a pattern of occasions.

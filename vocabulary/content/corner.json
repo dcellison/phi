@@ -14,18 +14,18 @@
   ],
   "description": "Sweep a room and the dust ends up in a 'kitenu'. That is where two walls or two edges of a thing meet and turn, and the word works from inside and from outside alike: a table has four, and the wind comes round the 'kitenu' of the house. A bend in a path is 'ruela rato' (path turn).",
   "articulatory_notes": "The back of the tongue stops the air at the soft palate for 'k' and opens on high front 'i'. For 't' the tip closes against the upper teeth, releases into stressed mid front 'e', and returns to the teeth for voiced 'n'. Final high back 'u' has the lips rounded.",
-  "usage_notes": "'womu kitenu' is the corner of the house and 'wonepa kitenu' the corner of the table. Something in a corner takes 'mua' (LOC), and going round one takes 'roa' (AROUND).",
+  "usage_notes": "'whomu kitenu' is the corner of the house and 'whonepa kitenu' the corner of the table. Something in a corner takes 'mua' (LOC), and going round one takes 'roa' (AROUND).",
   "examples": [
     {
       "phi": "misuki mua kitenu nulae.",
       "translation": "The mouse is asleep in the corner."
     },
     {
-      "phi": "no mua kitenu ku wiru thinu.",
+      "phi": "no mua kitenu ku whiru thinu.",
       "translation": "Put the basket in the corner."
     },
     {
-      "phi": "lopia roa womu kitenu to rashelo.",
+      "phi": "lopia roa whomu kitenu to rashelo.",
       "translation": "The child ran around the corner of the house."
     }
   ],

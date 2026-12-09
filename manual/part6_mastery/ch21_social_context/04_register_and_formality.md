@@ -24,14 +24,14 @@ Evidentials are optional. `hi` claims direct perception, `ti` marks received inf
 
 ### Classifier explicitness
 
-Counting people as `wi himo miona` rather than bare `wi miona` makes the selected human category audible. A record may choose that categorisation when it matters, while either form is grammatical in every register. Inclusion does not make a record respectful, and omission does not make ordinary speech careless.
+Counting people as `ri himo miona` rather than bare `ri miona` makes the selected human category audible. A record may choose that categorisation when it matters, while either form is grammatical in every register. Inclusion does not make a record respectful, and omission does not make ordinary speech careless.
 
 ### Sentence frames and address
 
-A full vocative identifies the addressee, an honorific states a relationship, and `pi wa` marks a polite question. Combining them makes each piece explicit; it does not create a grammatical ladder of formality:
+A full vocative identifies the addressee, an honorific states a relationship, and `pi re` marks a polite question. Combining them makes each piece explicit; it does not create a grammatical ladder of formality:
 
 ```
-kona ne sa sulae. pi wa thia wei lo mia po thumela.
+kona ne sa sulae. pi re thia seu lo mia po thumela.
 VOC NAME HON.RESPECT sulae. POL Q 2SG DAT PL 1SG POT teach.
 (Honored sulae, could you teach us?)
 ```

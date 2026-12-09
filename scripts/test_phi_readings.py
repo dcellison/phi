@@ -26,9 +26,9 @@ class ReadingCounterTests(unittest.TestCase):
         for text in (
             "mia thia nila.",
             "melu to kamo.",
-            "lopia tei norawhi wile.",
+            "lopia tei norawhi whilie.",
             "shia to pakiro whano.",
-            "mia thia ru woraka.",
+            "mia thia ru whoraka.",
         ):
             with self.subTest(text=text):
                 self.assertEqual((1, 1), self.counts(text))
@@ -46,16 +46,16 @@ class ReadingCounterTests(unittest.TestCase):
         self.assertEqual((4, 4), self.counts("phao lopia shelu ka theo."))
 
     def test_a_pronoun_begins_its_phrase(self):
-        self.assertEqual((1, 1), self.counts("mia shia wiru ma nila."))
+        self.assertEqual((1, 1), self.counts("mia shia whiru ma nila."))
 
     def test_canon_settles_the_pronoun_before_nai(self):
         self.assertEqual((1, 1), self.counts("mia lohau nai."))
-        self.assertEqual(1, self.counts("mia lohau welao nai.")[0])
+        self.assertEqual(1, self.counts("mia lohau whelao nai.")[0])
 
     def test_manner_or_object_without_a_slot_one_stack(self):
-        result = self.counter.analyse("shia welao thumela.")
+        result = self.counter.analyse("shia whelao thumela.")
         self.assertEqual((2, 3), (result.conservative, result.full))
-        self.assertEqual(["[shia] <welao>", "[shia] [welao]"], result.clauses[0].divisions)
+        self.assertEqual(["[shia] <whelao>", "[shia] [whelao]"], result.clauses[0].divisions)
         self.assertEqual(["manner or object"], result.clauses[0].seams)
 
     def test_an_event_noun_with_a_possessor_is_a_full_count_reading(self):
@@ -67,14 +67,14 @@ class ReadingCounterTests(unittest.TestCase):
         self.assertEqual(["time word"], result.clauses[0].seams)
 
     def test_a_prepositional_phrase_has_no_marked_end(self):
-        result = self.counter.analyse("mia mua womu shelu theo.")
+        result = self.counter.analyse("mia mua whomu shelu theo.")
         self.assertEqual(
-            ["[mia] [mua womu] [shelu]", "[mia] [mua womu shelu]"],
+            ["[mia] [mua whomu] [shelu]", "[mia] [mua whomu shelu]"],
             result.clauses[0].divisions,
         )
 
     def test_dependent_material_may_end_in_more_than_one_place(self):
-        result = self.counter.analyse("lao pheralu ruela wirua nai.")
+        result = self.counter.analyse("lao pheralu ruela whirua nai.")
         self.assertEqual(2, result.conservative)
         self.assertEqual([("adverbial", 2)], [(j.kind, j.alternatives) for j in result.joins])
         result = self.counter.analyse("tei thia shua mia so hasi.")
@@ -98,8 +98,8 @@ class ReadingCounterTests(unittest.TestCase):
         for text in (
             "phao ku lopia shelu theo.",
             "phao lopia ku shelu theo.",
-            "shia ku welao thumela.",
-            "mia mua womu ku shelu theo.",
+            "shia ku whelao thumela.",
+            "mia mua whomu ku shelu theo.",
             "mia ku nohero to helui.",
         ):
             with self.subTest(text=text):
@@ -110,13 +110,13 @@ class ReadingCounterTests(unittest.TestCase):
             "ha ra to nila.",
             "ha ra lopia to nila.",
             "ha ku lopia to nila.",
-            "ra we lopia to nila.",
+            "ra me lopia to nila.",
         ):
             with self.subTest(text=text):
                 self.assertEqual((1, 1), self.counts(text))
 
     def test_the_other_pronoun_begins_its_phrase_as_shia_does(self):
-        self.assertEqual((1, 1), self.counts("mia hia wiru ma nila."))
+        self.assertEqual((1, 1), self.counts("mia hia whiru ma nila."))
         self.assertEqual((1, 1), self.counts("shia roa hia to pa rato."))
 
     def test_a_causee_before_a_marked_object_may_still_join_the_subject(self):

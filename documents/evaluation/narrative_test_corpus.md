@@ -11,7 +11,7 @@ pheralu si lepa. norawhi to shua. phao nela moloi mua keritha to nai.
 rain IPFV fall. dusk PST come. parent COORD apprentice LOC workshop PST be.
 (Rain is falling. Dusk came. The parent and the apprentice were in the workshop.)
 
-moloi wethalu wirua nai. moloi pelui nai.
+moloi whethalu whirua nai. moloi pelui nai.
 apprentice garment wet be. apprentice cold be.
 (The apprentice's garment is wet. The apprentice is cold.)
 
@@ -23,7 +23,7 @@ phelasi mulu nai. moloi nia tomae kunoa thinu.
 shelf low be. apprentice ON floor knee put.
 (The shelf is low. The apprentice puts a knee on the floor.)
 
-moloi kau phelasi pelio roke. moloi tenoa ma hekawi.
+moloi kau phelasi pelio roke. moloi tenoa ma hekawhi.
 apprentice ALL shelf arm move. apprentice tool NEG find.
 (The apprentice moves an arm toward the shelf. The apprentice does not find the tool.)
 
@@ -31,7 +31,7 @@ phao nia ponu manolu. phao sheramu haolu.
 parent ON door stay. parent slow speak.
 (The parent stays against the door. The parent speaks slowly.)
 
-phao tha tenoa nia raelu phelasi nai tho sherewa.
+phao tha tenoa nia raelu phelasi nai tho sherewha.
 parent DECL.COMP tool ON tall shelf be DECL.COMP.CLOSE claim.
 (The parent claims that the tool is on the high shelf.)
 
@@ -47,7 +47,7 @@ keritha nuelo to kelu. lumoi te pholuo nai.
 workshop dark PST become. lantern CESS luminous be.
 (The workshop became dark. The lantern stopped being luminous.)
 
-phao kau womu to wepu. moloi noe phao to wepu.
+phao kau whomu to whepu. moloi noe phao to whepu.
 parent ALL home PST go. apprentice BEHIND parent PST go.
 (The parent went to the house. The apprentice went behind the parent.)
 
@@ -62,23 +62,23 @@ The passage holds together and none of it is ungrammatical, which is the first u
 
 - **Simultaneity works, and it costs a nominalization.** `sui phao lumoi phelu` puts one event inside another's span, and it is the only device available: the clause relators cover before, after, reason, concession, and purpose, with no relator for while. The price is that the simultaneous clause becomes an event noun and its subject becomes a possessor, so `phao` stops being an agent and starts being an owner of holding. In a passage with several simultaneous actions this would repeat, and each repetition demotes another actor. The construction is attested once in the corpus, in the Schleicher fable, and no taught pattern indexes it.
 - **The causative is doing more work than its documentation suggests.** `ka rihe` supplies lifting and `ka nila` supplies pointing, both without a root. Neither is a workaround in the pejorative sense: making a box rise is a fair description of lifting it, and making someone see a thing is close to what pointing is for. Whether Phi should keep paying two words for these, or coin them, is a judgment about frequency rather than about expressiveness.
-- **Wearing cannot be said at all.** `wethalu` names the garment and `wirua` calls it wet, but no verb puts it on a body. The passage states that the apprentice's garment is wet and separately that the apprentice is cold, which is two facts where the original thought was one. Possession is doing a job it was not built for, since a garment someone is carrying and a garment someone has on are not distinguishable.
+- **Wearing cannot be said at all.** `whethalu` names the garment and `whirua` calls it wet, but no verb puts it on a body. The passage states that the apprentice's garment is wet and separately that the apprentice is cold, which is two facts where the original thought was one. Possession is doing a job it was not built for, since a garment someone is carrying and a garment someone has on are not distinguishable.
 - **Kneeling is composed from the knee and the floor.** `nia tomae kunoa thinu` is legal and reads as deliberate placement rather than posture. It says what a kneeling person's knee does without saying that the person knelt. Leaning is worse: `nia ponu manolu` reports only that the parent stays against the door, and the whole sense of resting weight on something is absent.
 - **Reaching is a moved arm.** `kau phelasi pelio roke` describes the arm's motion accurately and loses the purpose that makes it reaching, which is the attempt to touch or take something not yet within grasp.
-- **Following is adequate as it stands.** `noe phao to wepu` says the apprentice went behind the parent, which is what following looks like from outside. It leaves the dependence of one path on the other unstated, so a dedicated root would add little.
+- **Following is adequate as it stands.** `noe phao to whepu` says the apprentice went behind the parent, which is what following looks like from outside. It leaves the dependence of one path on the other unstated, so a dedicated root would add little.
 - **Abruptness has no expression.** The lantern going out is the passage's one sudden event and it is written as an ordinary change of state, `nuelo to kelu`, indistinguishable from the light fading over an hour. `te` marks that a state ceased and leaves its speed open. This is the gap that most affects narrative, because a story turns on its surprises and interruptions, and Phi currently narrates them at the same pace as everything else.
 - **Manner and nesting behaved.** `maeli thalo` and `sheramu haolu` sat where P24 says they sit. One `tha` clause reported a claim without difficulty. Neither is a limitation, and an earlier impression that both were weak points is not supported here.
 
 ## 2. The same room, after the coinage
 
-The passage above stays as first written so the before-state remains examinable. This is the same scene with six roots the log asked for: `wenuha` (wear), `nathelo` (lean), `kuneshi` (kneel), `soweri` (reach), `pakiro` (sudden), and `thusemi` (point). Nothing else changed, and the simultaneity construction is deliberately left alone.
+The passage above stays as first written so the before-state remains examinable. This is the same scene with six roots the log asked for: `whenuha` (wear), `nathelo` (lean), `kuneshi` (kneel), `sowheri` (reach), `pakiro` (sudden), and `thusemi` (point). Nothing else changed, and the simultaneity construction is deliberately left alone.
 
 ```
 pheralu si lepa. norawhi to shua. phao nela moloi mua keritha to nai.
 rain IPFV fall. dusk PST come. parent COORD apprentice LOC workshop PST be.
 (Rain is falling. Dusk came. The parent and the apprentice were in the workshop.)
 
-moloi wirua wethalu wenuha. moloi pelui nai.
+moloi whirua whethalu whenuha. moloi pelui nai.
 apprentice wet garment wear. apprentice cold be.
 (The apprentice wears a wet garment. The apprentice is cold.)
 
@@ -90,7 +90,7 @@ phelasi mulu nai. moloi kuneshi.
 shelf low be. apprentice kneel.
 (The shelf is low. The apprentice kneels.)
 
-moloi kau phelasi soweri. moloi tenoa ma hekawi.
+moloi kau phelasi sowheri. moloi tenoa ma hekawhi.
 apprentice ALL shelf reach. apprentice tool NEG find.
 (The apprentice reaches toward the shelf. The apprentice does not find the tool.)
 
@@ -110,7 +110,7 @@ pakiro nuelo to shua.
 sudden dark PST come.
 (A sudden darkness came.)
 
-phao kau womu to wepu. moloi noe phao to wepu.
+phao kau whomu to whepu. moloi noe phao to whepu.
 parent ALL home PST go. apprentice BEHIND parent PST go.
 (The parent went to the house. The apprentice went behind the parent.)
 
@@ -119,9 +119,9 @@ PL 3SG PST quiet walk. rain IPFV fall.
 (They walked quietly. The rain is falling.)
 ```
 
-The scene lost three clauses and gained precision in all six places. Kneeling is now one word instead of a knee placed on a floor, reaching keeps the purpose that the moved arm had lost, and the darkness arrives instead of merely occurring. `wenuha` also removed the split where a wet garment and a cold apprentice had to be stated as two separate facts.
+The scene lost three clauses and gained precision in all six places. Kneeling is now one word instead of a knee placed on a floor, reaching keeps the purpose that the moved arm had lost, and the darkness arrives instead of merely occurring. `whenuha` also removed the split where a wet garment and a cold apprentice had to be stated as two separate facts.
 
-Two things stayed as they were on purpose. `ka rihe` still lifts the box, because the log judged the causative honest there rather than a workaround, and `noe phao to wepu` still follows, for the same reason. The simultaneity clause is untouched and remains the one construction in the passage that costs an actor its agency.
+Two things stayed as they were on purpose. `ka rihe` still lifts the box, because the log judged the causative honest there rather than a workaround, and `noe phao to whepu` still follows, for the same reason. The simultaneity clause is untouched and remains the one construction in the passage that costs an actor its agency.
 
 ## 3. The simultaneity clause, after the relator
 
@@ -146,11 +146,11 @@ What the relator does not do is give Phi a way to say that two events merely hap
 Argument and narrative both let a speaker finish. Ordinary talk does not. This passage mishears, interrupts, backtracks, and repairs, which is where the interjection class and the repair vocabulary have to carry the weight.
 
 ```
-melu nela mia mua womu shareo.
+melu nela mia mua whomu shareo.
 friend COORD 1SG LOC home discuss.
 (The friend and I are discussing at home.)
 
-melu sha lo mia so wepu sho haolu.
+melu sha lo mia so whepu sho haolu.
 friend QUOT.COMP PL 1SG FUT go QUOT.COMP.CLOSE speak.
 (The friend says: "We will go.")
 
@@ -158,7 +158,7 @@ hao. mia ha ma hea.
 pardon. 1SG PROX NEG hear.
 (Pardon? I did not hear that.)
 
-melu ki nosheku. shorela melu sha lo mia so ma wepu sho haolu.
+melu ki nosheku. shorela melu sha lo mia so ma whepu sho haolu.
 friend PFV retract. REPH friend QUOT.COMP PL 1SG FUT NEG go QUOT.COMP.CLOSE speak.
 (The friend took it back. In other words, the friend says: "We will not go.")
 
@@ -182,7 +182,7 @@ melu solae. mio.
 friend explain. mmhm.
 (The friend explains. Mm-hm.)
 
-nea. mia ki shelomu. mia nawo.
+nea. mia ki shelomu. mia nawho.
 aha. 1SG PFV understand. 1SG agree.
 (Aha. I understand now. I agree.)
 
@@ -209,7 +209,7 @@ no nu ta phialu muo molune seluto.
 IMP ORD one water INTO container pour.
 (First, pour water into the pot.)
 
-no nu wi phina hasumi thinu.
+no nu ri phina hasumi thinu.
 IMP ORD two FEW tea put.
 (Second, put in a little tea.)
 
@@ -217,7 +217,7 @@ lu phialu therapi. no molune phae.
 COND water boil. IMP container open.
 (If the water boils, uncover the pot.)
 
-no whau phialu therapi welotu.
+no whau phialu therapi whelotu.
 IMP SIMUL water boil mix.
 (While the water boils, stir.)
 
@@ -225,28 +225,28 @@ no tei phialu pe neri nai hasi.
 IMP UNTIL water SUFF cool be wait.
 (Wait until the water is cool enough.)
 
-no thorima. lu hasumi henoi ma nai. no phina hasumi we thinu.
+no thorima. lu hasumi henoi ma nai. no phina hasumi me thinu.
 IMP taste. COND tea ENOUGH NEG be. IMP FEW tea ALSO put.
 (Taste it. If the tea is not enough, put in a little more tea.)
 
-lu phialu wo sukaro nai. no hasi.
+lu phialu mi sukaro nai. no hasi.
 COND water EXC hot be. IMP wait.
 (If the water is too hot, wait.)
 
-no moli welotu. no ma reshi welotu.
+no moli whelotu. no ma reshi whelotu.
 IMP gentle mix. IMP NEG fast mix.
 (Stir gently. Do not stir fast.)
 ```
 
-The bones are all here. `no` gives the directive, `nu` with a numeral orders the steps, `lu` carries the conditions in their own sentences, `tei` reaches the endpoint, and `whau` holds one action open while another happens inside it. `pe neri` and `wo sukaro` are the two conditions the cook is watching for. The refusal of units costs nothing a cook would miss, because `phina`, `henoi`, and a taste settle the amounts the way a person actually settles them.
+The bones are all here. `no` gives the directive, `nu` with a numeral orders the steps, `lu` carries the conditions in their own sentences, `tei` reaches the endpoint, and `whau` holds one action open while another happens inside it. `pe neri` and `mi sukaro` are the two conditions the cook is watching for. The refusal of units costs nothing a cook would miss, because `phina`, `henoi`, and a taste settle the amounts the way a person actually settles them.
 
 ### Gap log
 
-- **The degree position moves in both directions.** `wo sukaro` says the water is hotter than the tea can take, which is the condition a cook waits out. `la` covers a warmth wanted only in small measure, though nothing in this passage asks for one. Stirring gently is a manner question rather than a degree one: `moli welotu` puts the descriptor where P24 puts it.
+- **The degree position moves in both directions.** `mi sukaro` says the water is hotter than the tea can take, which is the condition a cook waits out. `la` covers a warmth wanted only in small measure, though nothing in this passage asks for one. Stirring gently is a manner question rather than a degree one: `moli whelotu` puts the descriptor where P24 puts it.
 - **Sufficiency reaches the heat as well as the tea.** `henoi` quantifies a thing, so `hasumi henoi ma nai` says the tea is not enough. Degrees belong to `pe`, which measures against the purpose at hand: `pe neri` waits until the water is cool enough, without naming a temperature the language has no units for.
-- **Stirring is mixing.** `welotu` covers combining substances and had to serve for the repeated motion in one pot. The two are different acts and one word carries both.
-- **An imperative will not take a frame in front of it.** `whau phialu therapi no welotu` is rejected, because Slot 0 opens its sentence and nothing may stand before it. The frame has to move inside, after `no`, which reads correctly and is worth teaching explicitly, since every other frame in the corpus opens its sentence and a learner will build this one the same way.
-- **Ordering steps works without a word for step.** `nu ta` and `nu wi` number the instructions directly, so no noun for step or stage was wanted.
+- **Stirring is mixing.** `whelotu` covers combining substances and had to serve for the repeated motion in one pot. The two are different acts and one word carries both.
+- **An imperative will not take a frame in front of it.** `whau phialu therapi no whelotu` is rejected, because Slot 0 opens its sentence and nothing may stand before it. The frame has to move inside, after `no`, which reads correctly and is worth teaching explicitly, since every other frame in the corpus opens its sentence and a learner will build this one the same way.
+- **Ordering steps works without a word for step.** `nu ta` and `nu ri` number the instructions directly, so no noun for step or stage was wanted.
 - **Heating has no verb and did not need one.** The passage states the water's condition and waits, which is what the cook does anyway. `pharelo` covers cooking as an activity.
 
 ## 6. Saying where things are
@@ -258,40 +258,40 @@ mia mua ponu whano. mia kau keritha menoa.
 1SG LOC door stand. 1SG ALL workshop face.
 (I stand at the door. I face the workshop.)
 
-wonepa mua keritha kesho nai. sheloi tenoa nia wonepa leko nai.
+whonepa mua keritha kesho nai. sheloi tenoa nia whonepa leko nai.
 table LOC workshop middle be. MANY tool ON table surface be.
 (The table is in the middle of the workshop. Many tools are on the table's surface.)
 
-mia lawe mua wonepa phelasi nai. mia kuri mua wonepa wira nai.
+mia lawhe mua whonepa phelasi nai. mia kuri mua whonepa whinone nai.
 1SG left LOC table shelf be. 1SG right LOC table window be.
 (To my left is a shelf beside the table. To my right is a window beside the table.)
 
-lumoi leo wonepa nai. molupa phou wonepa nai.
+lumoi leo whonepa nai. molupa phou whonepa nai.
 lantern ABOVE table be. box BELOW table be.
 (The lantern is above the table. The box is below the table.)
 
-ruela thue thepalu wepu. ruela tae moru nela luphore nai.
+ruela thue thepalu whepu. ruela tae moru nela luphore nai.
 path THROUGH garden go. path BETWEEN wall COORD river be.
 (A path goes through the garden. The path is between the wall and the river.)
 
-mia roa wonepa thalo. mia noe wonepa whano.
+mia roa whonepa thalo. mia noe whonepa whano.
 1SG AROUND table walk. 1SG BEHIND table stand.
 (I walk around the table. I stand behind the table.)
 
-nosa ponu neo mia nai. keritha shuna woe mia nai.
+nosa ponu neo mia nai. keritha shuna heu mia nai.
 now door FRONT 1SG be. workshop edge FAR 1SG be.
 (Now the door is in front of me. The workshop's edge is far from me.)
 
-shiro pai wira nai. shiro wonepa sheo raelu nai.
+shiro pai whinone nai. shiro whonepa sheo raelu nai.
 tree NEAR window be. tree table THAN tall be.
 (A tree is near the window. The tree is taller than the table.)
 ```
 
-Nothing in this passage strained. The prepositions carried every relation asked of them, `lawe` and `kuri` gave the speaker's own sides, `menoa` fixed the vantage, and the comparative handled relative size without a unit anywhere. Moving the vantage mid-passage and re-describing the same room from behind the table cost nothing, which is the harder test.
+Nothing in this passage strained. The prepositions carried every relation asked of them, `lawhe` and `kuri` gave the speaker's own sides, `menoa` fixed the vantage, and the comparative handled relative size without a unit anywhere. Moving the vantage mid-passage and re-describing the same room from behind the table cost nothing, which is the harder test.
 
 ### Gap log
 
-- **Small adjustments go on the verb.** Left is a side, not a scale, so the attenuator attaches to the motion rather than to `lawe`: `wea lawe la roke` moves a little toward the left. Directions are mostly small adjustments, which makes this the register that leans on `la` hardest.
+- **Small adjustments go on the verb.** Left is a side, not a scale, so the attenuator attaches to the motion rather than to `lawhe`: `tiu lawhe la roke` moves a little toward the left. Directions are mostly small adjustments, which makes this the register that leans on `la` hardest.
 - **A corner has no name.** Rooms, gardens, and pages all have them, and `shuna` (edge) is the nearest word while naming something else. The passage routed around it.
 - **A row or line of things has no name either.** Tools laid out along a bench, trees along a path, and people waiting all want it, and neither `sorule` (circle) nor `ruela` (path) reaches it.
 - **Facing is well served.** `menoa` fixes a vantage and the deictic pair `ha` and `ra` moved with the speaker without ambiguity, which is what made the second half of the passage possible.

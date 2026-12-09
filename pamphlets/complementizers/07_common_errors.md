@@ -8,18 +8,18 @@ Learners coming from English face predictable challenges with Phi's complementiz
 
 **Wrong:**
 ```
-*mia tha shia to wepu shelomu
+*mia tha shia to whepu shelomu
 1SG DECL.COMP 3SG PST go understand
 ```
 
 **Right:**
 ```
-mia tha shia to wepu tho shelomu
+mia tha shia to whepu tho shelomu
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE understand
 (I understand that they left.)
 ```
 
-**Why it matters:** Without `tho`, the listener cannot know where the embedded clause ends. Is `wepu shelomu` a compound verb? Does `shelomu` belong to the embedded clause or the main clause?
+**Why it matters:** Without `tho`, the listener cannot know where the embedded clause ends. Is `whepu shelomu` a compound verb? Does `shelomu` belong to the embedded clause or the main clause?
 
 **How to avoid:**
 - Always pair `tha` with `tho`, `phe` with `pho`, `sha` with `sho`
@@ -32,13 +32,13 @@ mia tha shia to wepu tho shelomu
 
 **Wrong:**
 ```
-*mia tha shia to wepu shelomu tho
+*mia tha shia to whepu shelomu tho
 1SG DECL.COMP 3SG PST go understand DECL.COMP.CLOSE
 ```
 
 **Right:**
 ```
-mia tha shia to wepu tho shelomu
+mia tha shia to whepu tho shelomu
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE understand
 (I understand that they left.)
 ```
@@ -80,13 +80,13 @@ REL story create person
 
 **Wrong:**
 ```
-*mia shelomu tha shia to wepu tho
+*mia shelomu tha shia to whepu tho
 1SG understand DECL.COMP 3SG PST go DECL.COMP.CLOSE
 ```
 
 **Right:**
 ```
-mia tha shia to wepu tho shelomu
+mia tha shia to whepu tho shelomu
 1SG DECL.COMP 3SG PST go DECL.COMP.CLOSE understand
 (I understand that they left.)
 ```
@@ -104,7 +104,7 @@ mia tha shia to wepu tho shelomu
 
 **Says something else (quotation instead of content):**
 ```
-shia sha thia wepu sho to haolu
+shia sha thia whepu sho to haolu
 3SG QUOT.COMP 2SG go QUOT.COMP.CLOSE PST speak
 (They said: "You are leaving.")
 ```
@@ -113,7 +113,7 @@ This is grammatical, but it claims those were the exact words spoken.
 
 When you meant:
 ```
-shia tha thia wepu tho to haolu
+shia tha thia whepu tho to haolu
 3SG DECL.COMP 2SG go DECL.COMP.CLOSE PST speak
 (They said that you are leaving.)
 ```
@@ -125,40 +125,40 @@ shia tha thia wepu tho to haolu
 - Ask: Am I conveying meaning? Use `tha`/`tho`.
 - Check pronouns: Should they stay as originally spoken, or shift?
 
-## Error 6: Confusing `phe`/`pho` with `wa`
+## Error 6: Confusing `phe`/`pho` with `re`
 
 **The problem:** Both involve questions, but they serve different functions.
 
 **Wrong (using embedded question for direct question):**
 ```
-*phe thia wepu pho
+*phe thia whepu pho
 INT.COMP 2SG go INT.COMP.CLOSE
 (incomplete, no main verb)
 ```
 
 When you meant:
 ```
-wa thia wepu
+re thia whepu
 Q 2SG go
 (Are you leaving?)
 ```
 
 **Wrong (using direct question for embedded question):**
 ```
-*mia wa shia wepu phaelo
+*mia re shia whepu phaelo
 1SG Q 3SG go feel
 (grammatically confused)
 ```
 
 When you meant:
 ```
-mia phe shia to wepu pho phaelo
+mia phe shia to whepu pho phaelo
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE feel
 (I wonder whether they left.)
 ```
 
 **How to avoid:**
-- `wa` is for direct questions expecting an answer
+- `re` is for direct questions expecting an answer
 - `phe`/`pho` embeds questions inside larger sentences
 - Ask: Is this a question to someone, or a question in my mind?
 
@@ -168,14 +168,14 @@ mia phe shia to wepu pho phaelo
 
 **Grammatical, but not a conditional:**
 ```
-mia phe thia wepu pho ma towe phaelo
+mia phe thia whepu pho ma towhe phaelo
 1SG INT.COMP 2SG go INT.COMP.CLOSE NEG well feel
 (I do not feel well about whether you leave.)
 ```
 
 When you meant:
 ```
-lu thia wepu. mia so ma towe phaelo
+lu thia whepu. mia so ma towhe phaelo
 COND 2SG go. 1SG FUT NEG well feel
 (If you leave, I will not feel well.)
 ```
@@ -194,13 +194,13 @@ COND 2SG go. 1SG FUT NEG well feel
 
 **Wrong:**
 ```
-*mia tha thia phe shia wepu tho pho shelomu
+*mia tha thia phe shia whepu tho pho shelomu
 (closers in wrong order)
 ```
 
 **Right:**
 ```
-mia tha thia phe shia to wepu pho phaelo tho shelomu
+mia tha thia phe shia to whepu pho phaelo tho shelomu
 1SG DECL.COMP 2SG INT.COMP 3SG PST go INT.COMP.CLOSE feel DECL.COMP.CLOSE understand
 (I understand that you wonder whether they left.)
 ```
@@ -216,13 +216,13 @@ mia tha thia phe shia to wepu pho phaelo tho shelomu
 
 **Wrong:**
 ```
-*mia tha shia towe tho sano
+*mia tha shia towhe tho sano
 1SG DECL.COMP 3SG well DECL.COMP.CLOSE know
 ```
 
 **Right:**
 ```
-mia tha shia towe nai tho sano
+mia tha shia towhe nai tho sano
 1SG DECL.COMP 3SG well be DECL.COMP.CLOSE know
 (I know that they are well.)
 ```
@@ -231,31 +231,31 @@ mia tha shia towe nai tho sano
 
 **How to avoid:**
 - Check: Does my embedded clause have a verb?
-- Remember: `towe nai` (is well), not just `towe` (well)
+- Remember: `towhe nai` (is well), not just `towhe` (well)
 
 ## Error 10: Double-marking questions
 
-**The problem:** Using both `wa` and `phe`/`pho` for the same question.
+**The problem:** Using both `re` and `phe`/`pho` for the same question.
 
 **Wrong:**
 ```
-*mia phe wa shia wepu pho phaelo
+*mia phe re shia whepu pho phaelo
 1SG INT.COMP Q 3SG go INT.COMP.CLOSE feel
 ```
 
 **Right:**
 ```
-mia phe shia to wepu pho phaelo
+mia phe shia to whepu pho phaelo
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE feel
 (I wonder whether they left.)
 ```
 
-**Why it matters:** `phe`/`pho` already marks the clause as a question. Adding `wa` is redundant and confusing.
+**Why it matters:** `phe`/`pho` already marks the clause as a question. Adding `re` is redundant and confusing.
 
 **How to avoid:**
 - `phe`/`pho` contains the question-marking function
-- Do not add `wa` inside `phe`/`pho` clauses
-- Exception: When quoting a direct question with `sha`/`sho`, the `wa` is part of the quoted material
+- Do not add `re` inside `phe`/`pho` clauses
+- Exception: When quoting a direct question with `sha`/`sho`, the `re` is part of the quoted material
 
 ## Error 11: Leaving an embedded content question unframed
 
@@ -287,14 +287,14 @@ mia phe sua to shua pho sano
 
 **Says something else (present saying instead of past):**
 ```
-shia tha thia to wepu tho haolu
+shia tha thia to whepu tho haolu
 3SG DECL.COMP 2SG PST go DECL.COMP.CLOSE speak
 (They say that you left.)
 ```
 
 When you meant:
 ```
-shia tha thia to wepu tho to haolu
+shia tha thia to whepu tho to haolu
 3SG DECL.COMP 2SG PST go DECL.COMP.CLOSE PST speak
 (They said that you left.)
 ```
@@ -335,19 +335,19 @@ When you make an error mid-sentence:
 
 **Option 1: Restart**
 ```
-*mia tha shia to wepu... mia tha shia to wepu tho shelomu
+*mia tha shia to whepu... mia tha shia to whepu tho shelomu
 (abandon the false start, then say the whole sentence correctly)
 ```
 
 **Option 2: Rephrase**
 ```
-*mia tha shia to wepu shelomu... shorela mia tha shia to wepu tho shelomu
+*mia tha shia to whepu shelomu... shorela mia tha shia to whepu tho shelomu
 (catch the missing closer, then offer the repaired sentence with REPH: "in other words...")
 ```
 
 **Option 3: Simplify**
 ```
-*mia tha shia to wepu... shia to wepu. mia shelomu
+*mia tha shia to whepu... shia to whepu. mia shelomu
 (break into simpler sentences: "They left. I understand.")
 ```
 

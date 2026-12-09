@@ -19,10 +19,10 @@
 ## II
 
 > **thia ponu po phae.**
-> **lopia mua thepalu po wile.**
-> **lohau mua thepalu po wile.**
+> **lopia mua thepalu po whilie.**
+> **lohau mua thepalu po whilie.**
 > **lopia na nulae.**
-> **lohau mua womu na nulae.**
+> **lohau mua whomu na nulae.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -33,11 +33,11 @@
 
 ## III
 
-> **misheko nia wonepa po thalo.**
-> phao: **no nia wonepa ma thalo.**
+> **misheko nia whonepa po thalo.**
+> phao: **no nia whonepa ma thalo.**
 > **lohau nekuma po pilu.**
 > phao: **no nekuma ma pilu.**
-> **lopia mua luphore na ma sonu wishe.**
+> **lopia mua luphore na ma sonu whishe.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -49,12 +49,12 @@
 
 ## IV
 
-> lopia: **pi wa mia mua luphore po wishe.** *That first little word is politeness itself; chapter sixteen makes it formal. The child is already using it, because the child wants something.*
-> phao: **lia. lo mia kau luphore wepu. thia po wishe.**
+> lopia: **pi re mia mua luphore po whishe.** *That first little word is politeness itself; chapter sixteen makes it formal. The child is already using it, because the child wants something.*
+> phao: **lia. lo mia kau luphore whepu. thia po whishe.**
 > lopia: **mea.**
-> **lo mia kau luphore wepu.**
-> **lopia wishe. lohau wishe.**
-> **misheko mua womu nulae. misheko theula ruela sano.** *The cat knows every rule. That is different from following them.*
+> **lo mia kau luphore whepu.**
+> **lopia whishe. lohau whishe.**
+> **misheko mua whomu nulae. misheko theula ruela sano.** *The cat knows every rule. That is different from following them.*
 
 | new word | say it | it means |
 |---|---|---|

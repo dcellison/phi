@@ -6,7 +6,7 @@
 
 > **pelori meliho.**
 > **lo pelori meliho.**
-> **lo pelori wapi.**
+> **lo pelori whapi.**
 > **lopia lo pelori nila.**
 
 | new word | say it | it means |
@@ -14,7 +14,7 @@
 | pelori | pe · lo · ri | bird |
 | meliho | me · li · ho | sing |
 | lo | lo | (makes many) |
-| wapi | wa · pi | fly |
+| whapi | wha · pi | fly |
 
 *One bird sings; the birds sing; the birds fly; the child watches them go. One small word, and the garden fills with wings.*
 
@@ -22,8 +22,8 @@
 
 > **thiku pelori meliho.**
 > **whalo lohau nulae.**
-> **welao phao nuore pilewa.**
-> **lo thiku pelori wapi.**
+> **whelao phao nuore pilewha.**
+> **lo thiku pelori whapi.**
 
 *No new words. Look instead at where the old ones stand. Before a noun:* thiku pelori, *a small bird. The describer announces; the noun delivers. You have been reading this order since chapter one without being told.*
 
@@ -31,8 +31,8 @@
 
 > **lo shiro whalo nai.**
 > **lo peloru thiku nai.**
-> **lo peloru welao nai.**
-> **thepalu welao nai.**
+> **lo peloru whelao nai.**
+> **thepalu whelao nai.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -48,12 +48,12 @@
 > **lopia lo peloru nila.**
 > **wheo lo shiro nila.**
 > **lohau lo pelori nila.**
-> **lo pelori wapi.**
-> **waero whalo nai.**
+> **lo pelori whapi.**
+> **whaero whalo nai.**
 
 | new word | say it | it means |
 |---|---|---|
-| waero | wa · e · ro | sky |
+| whaero | wha · e · ro | sky |
 
 *Everyone looks at what suits them: the child at flowers, the elder at trees, the dog at birds (who decline to be looked at). Above all of it, the sky is large.*
 

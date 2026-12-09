@@ -7,7 +7,7 @@ Two discourse markers turn the next sentence in opposite directions. **thelao** 
 **thelao** presents the next sentence as a consequence or conclusion. English usually renders it as "therefore" or "consequently."
 
 ```
-pheralu to nai. thelao ruela wirua nai.
+pheralu to nai. thelao ruela whirua nai.
 rain PST be. CONS path wet be.
 (It rained. Therefore the path is wet.)
 ```
@@ -49,7 +49,7 @@ Where **thona** contrasts equals inside one sentence, **whekai** begins a contra
 The two markers can make a short line of reasoning easy to inspect:
 
 ```
-pheralu to nai. thelao ruela wirua nai. whekai ruela selawi ma nai.
+pheralu to nai. thelao ruela whirua nai. whekai ruela selawhi ma nai.
 rain PST be. CONS path wet be. CONTR path slippery NEG be.
 (It rained. Therefore the path is wet. However the path is not slippery.)
 ```

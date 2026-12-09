@@ -26,11 +26,11 @@ The technical vocabulary used in this manual, in plain language, with the Phi fe
 
 **hiatus**: Two adjacent vowels pronounced as separate syllables, with no glide or merger between them. Phi's foundational sound rule: `au` is always /ä.u/, never a diphthong.
 
-**minimal pair**: Two words differing by a single sound (`hea`/`shea`). Phi's coining policy forbids new minimal pairs within a word class, and requires natural opposites to be maximally dissimilar (`lawe`/`kuri`, left/right).
+**minimal pair**: Two words differing by a single sound (`hea`/`shea`). Phi's coining policy forbids new minimal pairs within a word class, and requires natural opposites to be maximally dissimilar (`lawhe`/`kuri`, left/right).
 
 **modifier-first**: Phi's single organizing principle. Every element that modifies, specifies, or relates comes *before* what it affects: objects before verbs, adjectives before nouns, prepositions before their objects, clauses before their heads. "Announce, then deliver."
 
-**mood**: The speech-act flavor of a sentence. Phi marks mood with Slot 0 particles: question `wa`, imperative `no`, conditional `lu`, optative `su` (wishes), politeness `pi`.
+**mood**: The speech-act flavor of a sentence. Phi marks mood with Slot 0 particles: question `re`, imperative `no`, conditional `lu`, optative `su` (wishes), politeness `pi`.
 
 **optative**: The mood of wishes and blessings ("may all beings be well"). Phi's `su`, the workhorse of the Metta Sutta.
 
@@ -46,7 +46,7 @@ The technical vocabulary used in this manual, in plain language, with the Phi fe
 
 **quotative**: Marking for directly quoted speech. Phi's `sha…sho` frame preserves the speaker's exact words, including their original tense and pronouns.
 
-**reflexive / reciprocal**: Action on oneself (`miso`: I see *myself*) versus on each other (`wiso`: we love *each other*).
+**reflexive / reciprocal**: Action on oneself (`miso`: I see *myself*) versus on each other (`riso`: we love *each other*).
 
 **SOV**: Subject-Object-Verb order, Phi's sentence shape: context established, action delivered last.
 
@@ -65,13 +65,13 @@ Click or hover on a row for a longer explanation of that gloss.
 | Abbr. | Phi | Meaning | Explanation |
 |---|---|---|---|
 | 1SG/2SG/3SG | mia, thia, shia | I / you / they-one | `mia` (I), `thia` (you), and `shia` (they, singular, no gender) are the pronouns of the three persons. None changes with grammatical role; the same form serves as subject, object, or the object of a preposition. |
-| 1PL | lo mia | we | The plural marker `lo` before `mia`: we. The same pattern gives `lo thia` (you all) and `lo shia` (they, plural). |
-| 3ALT | hia | the other one | A second third-person pronoun for the one who is not the subject at hand: `wheo wei lopia to haolu. hia to hola.` is the elder spoke to the child, and the child laughed. Optional: `shia` remains the everyday pronoun. |
+| 1PL | lo mia | me | The plural marker `lo` before `mia`: we. The same pattern gives `lo thia` (you all) and `lo shia` (they, plural). |
+| 3ALT | hia | the other one | A second third-person pronoun for the one who is not the subject at hand: `wheo seu lopia to haolu. hia to hola.` is the elder spoke to the child, and the child laughed. Optional: `shia` remains the everyday pronoun. |
 | ABL | lue | from | From, a source: `melu lue nitho shua` is the friend comes from the north. |
 | ABST.CLF | nophe | abstraction classifier | The optional classifier for concepts, time units, events, and other non-physical countables; it marks a category without settling the referent's ontological status. |
 | ADVRS | thona | but (mild) | The adversative conjunction: contrast or exception between two joined elements, without negating what came before. Where `whekai` turns a whole sentence against the last one, `thona` joins two phrases of equal weight that pull in different directions. |
-| ALL | kau | to (allative) | To, the goal of motion, with arrival promised. Its counterpart `wea` (toward) makes no such promise. |
-| ANT | phoe | before | The clause or span it introduces sets a boundary the main event precedes: before. Over a counted span it points backward: `phoe wi philo` is two days ago. |
+| ALL | kau | to (allative) | To, the goal of motion, with arrival promised. Its counterpart `tiu` (toward) makes no such promise. |
+| ANT | phoe | before | The clause or span it introduces sets a boundary the main event precedes: before. Over a counted span it points backward: `phoe ri philo` is two days ago. |
 | ASSUM | ho | assumed | Marks that the speaker is assuming or supposing something rather than knowing it, one of Phi's four evidentials alongside `hi` (witnessed), `ke` (inferred), and `ti` (told). |
 | ATTEN | la | attenuator | The attenuator: slightly, a little. `la sulae` is slightly warm. Denying the quality outright is `ma`. |
 | CAUS | ka | causative | The causative: the one who causes an action becomes the subject, and the original subject becomes the object. `lopia nulae` (the child sleeps) becomes `mia lopia ka nulae` (I make the child sleep). |
@@ -83,13 +83,13 @@ Click or hover on a row for a longer explanation of that gloss.
 | CONS | thelao | therefore | The discourse marker of consequence: what follows is presented as the result or conclusion of what came before. Discourse markers stand after any Slot 0 particle, before the subject. |
 | CONTR | whekai | however | The discourse marker of contrast: the sentence it opens turns against the one before. Like all discourse markers it begins with a fricative, the breath a speaker takes before redirecting the conversation. |
 | COORD | nela | and | And, the basic coordinating conjunction, joining words, phrases, or clauses of equal weight. |
-| DAT | wei | to, for (recipient) | To, for, marking the recipient or beneficiary of an action: `mia wei thia loami loa` is I give you a gift. |
+| DAT | seu | to, for (recipient) | To, for, marking the recipient or beneficiary of an action: `mia seu thia loami loa` is I give you a gift. |
 | DECL.COMP | tha | that-clause (opener) | Opens an embedded clause that reports the content of a statement rather than its exact words. It always closes with `tho`. |
 | DECL.COMP.CLOSE | tho | that-clause (closer) | Closes a `tha` clause. Phi's verb-final order needs the closer; without it, the embedded verb and the main verb would sit side by side with no way to tell them apart. |
 | DIR | hi | witnessed | Marks that the speaker witnessed the event directly, through their own senses. |
 | DISJ | sola | or | Or, the coordinating conjunction for alternatives. |
 | DUR | sui | during | Temporal containment: the event happens within a span, not at a point. `sui kelua` is during the morning. |
-| EXC | wo | excessive | Says a degree has passed what the purpose allows. `wo sukaro` is too hot, where `ru sukaro` is only very hot. |
+| EXC | mi | excessive | Says a degree has passed what the purpose allows. `mi sukaro` is too hot, where `ru sukaro` is only very hot. |
 | EXMP | phisu | for example | The discourse marker that steps from the general to a concrete case: what follows illustrates what was just said. |
 | FOC | ko | focus | Marks emphatic focus on one element of the sentence: `mia ko lothea shelomu` singles out love, not other things, as what is understood. |
 | FUT | so | future | The future tense particle. Present tense carries no particle at all. |
@@ -99,10 +99,10 @@ Click or hover on a row for a longer explanation of that gloss.
 | IMP | no | imperative | The imperative marker, announcing a command or request. |
 | INCH | pa | inchoative | The aspect for an action's beginning: `mia pa shelomu` is I begin to understand. |
 | INFER | ke | inferred | Marks that the speaker reached the claim by inference from evidence, not by direct witness or report. |
-| INS | roe | with (tool) | The instrumental: the tool, means, or method an action uses. `mia roe kiru wolea kati` is I cut the wood with the chisel; company takes `nua` instead. |
+| INS | roe | with (tool) | The instrumental: the tool, means, or method an action uses. `mia roe kiru wholea kati` is I cut the wood with the chisel; company takes `nua` instead. |
 | INT.COMP | phe | embedded question (opener) | Opens any embedded question, whether yes/no or content. It always closes with `pho`. |
 | INT.COMP.CLOSE | pho | embedded question (closer) | Closes a `phe` clause, marking where the embedded question ends so the main verb can follow without ambiguity. |
-| INTS | ru | intensifier | The intensifier: very, truly. `ru welao` is very good. |
+| INTS | ru | intensifier | The intensifier: very, truly. `ru whelao` is very good. |
 | IPFV | si | imperfective | The aspect for action in progress, mid-flow, right now, distinct from `ro` (habitual). |
 | IRR | he | irrealis | Paired with `lu` as `lu he`, an unreal or counterfactual conditional, for a condition that did not or cannot hold. |
 | LIFE.CLF | lipha | living-thing classifier | The optional classifier for non-human living beings, living parts, and forms treated as life in waiting. |
@@ -111,21 +111,21 @@ Click or hover on a row for a longer explanation of that gloss.
 | NEC | na | necessity | Marks that an action is necessary or obligatory: `mia na naphe` is I must help. |
 | NEG | ma | negation | Negation. It always comes last in a stack of Slot 1 particles, after tense, aspect, voice, evidentiality, and modality. |
 | OBJ | ku | object opener | Opens the direct object phrase. Optional where a subject is said, and needed when an object stands alone: `phao lopia ku shelu theo` is the parent's child reads the book, and `phao ku lopia shelu theo` is the parent reads the child's book. |
-| OPT | su | optative | Announces a wish, hope, or prayer: `su sila towe nai` is may the community be well. |
+| OPT | su | optative | Announces a wish, hope, or prayer: `su sila towhe nai` is may the community be well. |
 | ORD | nu | ordinal | Marks that the numeral before a noun gives its position, not its quantity: `nu ta lopia` is the first child, not one child. |
 | PASS | se | passive | The passive voice, promoting the object of an action to subject: `mia nophi kealo` (I create the story) becomes `nophi se kealo` (the story is created). |
 | PFV | ki | perfective | The aspect for completion at whatever point the tense sets as its reference: `ki` alone is have done, `to ki` is had done, `so ki` is will have done. |
 | PL | lo | plural | The plural marker for an unquantified noun. A numeral or quantifier already implies plurality, so `lo` never combines with one. |
 | POL | pi | politeness | Marks that the whole utterance is polite or respectful, and can combine with other Slot 0 particles: `pi no lumani naphe` is please help the family. |
-| POST | pheo | after | The clause or span it introduces names what came first, and the main clause follows it: after. `pheo teku shemu` is after a short moment; over a counted span it points forward, so `pheo wi philo` is in two days. |
+| POST | pheo | after | The clause or span it introduces names what came first, and the main clause follows it: after. `pheo teku shemu` is after a short moment; over a counted span it points forward, so `pheo ri philo` is in two days. |
 | POT | po | possibility (can/may) | Marks possibility or ability: `mia po shelomu` is I can understand, or I am able to understand. |
 | PROX/DIST | ha, ra | this/that | `ha` (this, near) and `ra` (that, far), Phi's two demonstratives, marking distance from the speaker rather than gender or class. |
 | PST | to | past | The past tense particle. |
 | PURP | lila | so that (purpose) | Introduces a purpose clause, the intention announced before the act: `lila hea` is in order to hear. Purpose, unlike cause, looks forward. |
-| Q | wa | question | Opens a sentence to announce a yes/no question, always sentence-initial. |
+| Q | re | question | Opens a sentence to announce a yes/no question, always sentence-initial. |
 | QUOT.COMP | sha | quotation (opener) | Opens a direct quotation, preserving the speaker's exact words rather than their content. It always closes with `sho`. |
 | QUOT.COMP.CLOSE | sho | quotation (closer) | Closes a `sha` quotation, marking where the quoted words end so the verb of speaking or hearing can follow. |
-| RECP/REFL | wiso, miso | each other / oneself | `wiso` marks mutual action between plural subjects (we help each other); `miso` turns an action back on its own subject (I wash myself). The designed -so pair extending the pronoun set. |
+| RECP/REFL | riso, miso | each other / oneself | `riso` marks mutual action between plural subjects (we help each other); `miso` turns an action back on its own subject (I wash myself). The designed -so pair extending the pronoun set. |
 | REL | whu | relativizer | Introduces a relative clause, which stands before the noun it describes: `[whu mia to nila] shelu` is the book that I saw. |
 | REP | ti | reported | Marks that the speaker received the information from someone else, rather than witnessing, inferring, or assuming it. |
 | REPH | shorela | in other words | The discourse marker of restatement: what follows says the previous thought again in a different form, another road offered to the same place. |
