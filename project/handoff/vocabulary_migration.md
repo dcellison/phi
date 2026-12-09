@@ -173,7 +173,7 @@ Definitions must respect the entry's single lexical class. A noun can be used be
 
 ### Articulatory notes
 
-Follow the whole word through the mouth. Describe onset contact or constriction, voicing and airflow, vowel height and backness, lip rounding, dental `t` and `n`, stress, and every hiatus boundary that matters. Do not assign semantic labels to syllables. Compare a target entry with the same sounds, then verify the mechanics rather than copying its sentence shape.
+Do not write this field. Run `python3 scripts/generate_articulatory_notes.py --write` after the entry has its `syllables`; the script produces the note from the spelling with one fixed description of each sound (D164), and `--check` runs in continuous integration.
 
 ### Sound symbolism
 
@@ -201,7 +201,6 @@ After Humanizer, audit the reader-facing batch against `documents/reference/voic
 - scan explicitly for em and en dashes, curly quotes, banned inflation vocabulary, and the rejected hyphenated carrying-suffix construction;
 - compare opening sentence shapes, closers, and repeated phrases across all entries;
 - count pet verbs such as "names," "carries," and "remains";
-- read articulatory notes together so repeated anatomy does not become identical prose;
 - keep approved boilerplate identical, but vary everything that is meant to be an observation about one word.
 
 A prior 18-entry batch initially opened 13 descriptions with the same `A 'word' is ...` frame. Another repeated `instrument heard for` and `role through which` across neighbouring entries. Both passed per-file reading and failed the batch count. Measure the collection.
@@ -230,6 +229,7 @@ Run the generators after prose and decision edits:
 
 ```bash
 python3 scripts/content_vocabulary_decisions.py --write
+python3 scripts/generate_articulatory_notes.py --write
 python3 scripts/vocabulary_prose_coverage.py
 python3 scripts/generate_reference.py
 ```
@@ -282,7 +282,7 @@ Changing an English lexicon definition is not a reason to rewrite a Phi text. A 
 - Do not convert exact clock time, units, prices, or technical identifiers into ordinary Phi roots.
 - Do not use source separation to sanitize, stigmatize, or evade exact testimony.
 - Do not write sound symbolism as semantic etymology.
-- Do not write articulatory notes as mood or metaphor.
+- Do not write articulatory notes by hand; they are generated.
 - Do not apply one prose template to a batch.
 - Do not trust generated references over canonical JSON.
 - Do not trust the validator alone to judge semantic quality, peace-linguistic fit, source fidelity, or voice.

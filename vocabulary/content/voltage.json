@@ -13,7 +13,7 @@
     "electrical potential"
   ],
   "description": "A 'powheshi' is the electrical potential difference between two stated points. That difference can help drive current, but voltage is neither current nor charge. A source record may say '48 V'; 'powheshi' lets the Phi account identify what kind of relation the record measures.",
-  "articulatory_notes": "Close the lips for unvoiced 'p' and release into true-mid rounded back 'o'. Round the lips and raise the back of the tongue for unvoiced 'wh', then unround into stressed true-mid front 'e'. Raise the tongue blade behind the alveolar ridge for unvoiced 'sh' and finish with high-front unrounded 'i'.",
+  "articulatory_notes": "The lips close for unvoiced 'p', and the syllable opens into true-mid back rounded 'o'. Unvoiced breath passes through rounded lips, with the back of the tongue raised, for 'wh', and the syllable opens into stressed true-mid front unrounded 'e'. Unvoiced air passes over the tongue blade just behind the alveolar ridge for 'sh', and the syllable opens into high front unrounded 'i'.",
   "usage_notes": "The noun may name the parameter or a particular voltage under discussion. The two points and conditions belong in the Phi account, while method, exact value, unit, and source remain with the record. Circuit function and safety require further evidence.",
   "examples": [
     {
