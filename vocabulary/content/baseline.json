@@ -22,8 +22,7 @@
     }
   ],
   "pillars": {
-    "solarpunk-values": "Baselines make restoration and monitoring claims answerable to a stated reference. Because the reference is chosen, it cannot quietly pass as nature's preferred state.",
-    "secular-buddhist-philosophy": "The word keeps the reference selected, conditioned, and open to revision. It is a place for comparison, not an eternal original state."
+    "solarpunk-values": "Baselines make restoration and monitoring claims answerable to a stated reference. Because the reference is chosen, it cannot quietly pass as nature's preferred state."
   },
   "semantic_domains": {
     "cognition": "a selected reference condition used for comparison",

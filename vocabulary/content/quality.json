@@ -22,10 +22,6 @@
       "translation": "I assess the quality."
     }
   ],
-  "pillars": {
-    "art-nouveau-aesthetics": "Quality can keep a made thing's form and material distinct from its usefulness, repairability, or beauty.",
-    "peace-linguistics-practices": "Stated quality criteria keep evaluation on the work and prevent its score from quietly becoming the maker's worth."
-  },
   "semantic_domains": {
     "aesthetic": "a route to the visual or formal character selected for evaluation",
     "cognition": "the assessed character or degree of something against criteria",

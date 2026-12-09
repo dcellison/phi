@@ -23,10 +23,6 @@
       "translation": "We plan this project."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "A community project can gather repair or ecological work under one purpose while its plan and boundaries remain open to revision.",
-    "peace-linguistics-practices": "Keeping the undertaking separate from commitment and authority prevents a shared project from becoming blanket consent."
-  },
   "semantic_domains": {
     "activity": "a bounded undertaking made from related tasks",
     "community": "a frame within which people may coordinate their participation",

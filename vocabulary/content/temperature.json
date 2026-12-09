@@ -22,9 +22,6 @@
       "translation": "We monitor this temperature."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Temperature can be followed as one environmental condition among many. Comfort, ecological effect, energy use, and technical response remain separate parts of the discussion."
-  },
   "semantic_domains": {
     "nature": "a thermal condition of living beings and inhabited places or their surrounding air, water, and soil",
     "physical": "a parameter by which bodies, materials, and systems are compared from cooler to warmer"

@@ -22,9 +22,6 @@
       "translation": "This injury is acute."
     }
   ],
-  "pillars": {
-    "peace-linguistics-practices": "Time course and severity stay separate, so a quick onset cannot masquerade as evidence of danger or urgency."
-  },
   "semantic_domains": {
     "physical": "recent onset, rapid development, or short duration in a bodily condition",
     "temporal": "onset, development, and expected duration within a clinical course"

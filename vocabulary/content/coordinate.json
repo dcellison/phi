@@ -24,8 +24,7 @@
     }
   ],
   "pillars": {
-    "solarpunk-values": "Shared repair and infrastructure work can coordinate dependencies while knowledge and decision power remain distributed.",
-    "peace-linguistics-practices": "Separating coordination from supervision and control keeps useful organisation from becoming an unspoken claim over participants."
+    "solarpunk-values": "Shared repair and infrastructure work can coordinate dependencies while knowledge and decision power remain distributed."
   },
   "semantic_domains": {
     "activity": "arranging relations among dependent activities",

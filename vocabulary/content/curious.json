@@ -25,9 +25,6 @@
       "translation": "A curious person inquires."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Curiosity supports shared experiment, practical learning, and the willingness to ask how a familiar system might work differently. It does not predetermine the answer."
-  },
   "semantic_domains": {
     "cognition": "interest directed towards learning or examining what is not yet known"
   }

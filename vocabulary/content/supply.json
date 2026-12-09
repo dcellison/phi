@@ -23,10 +23,6 @@
       "translation": "They supply material to the workshop."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Visible supply relations let shared repair and production ask where resources came from and what remains after use.",
-    "peace-linguistics-practices": "Keeping supply apart from receipt and acceptance prevents an offered resource from becoming an unspoken claim over the recipient's choices."
-  },
   "semantic_domains": {
     "activity": "making a resource available for a stated practical use",
     "community": "provision from one participant or place to another",

@@ -21,9 +21,6 @@
       "translation": "This medicine is contraindicated."
     }
   ],
-  "pillars": {
-    "peace-linguistics-practices": "Clinical advice stays apart from refusal and authorization. The person's answer remains audible even when a source advises against an intervention."
-  },
   "semantic_domains": {
     "cognition": "a sourced clinical judgement about a proposed intervention",
     "physical": "advice based on the relation between an intervention and bodily conditions"

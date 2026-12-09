@@ -22,10 +22,6 @@
       "translation": "This system depends on that component."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Visible dependencies help communities understand shared infrastructure, hidden resource needs, and points where care or alternatives are required.",
-    "peace-linguistics-practices": "Technical dependency belongs between system elements. It says nothing about a participant's worth or obedience."
-  },
   "semantic_domains": {
     "activity": "a function or process conditioned by another element",
     "cognition": "an analyzed requirement relation between system elements"

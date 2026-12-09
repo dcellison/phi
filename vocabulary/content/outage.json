@@ -22,10 +22,6 @@
       "translation": "The outage period is short."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Shared infrastructure must be discussable when it is absent as well as when it works, including unequal consequences and restoration priorities.",
-    "peace-linguistics-practices": "The word permits a neutral report of service loss while leaving notice, accountability, access, and harm open to explicit discussion."
-  },
   "semantic_domains": {
     "activity": "cessation or inadequate provision of a technical function",
     "community": "loss of a stated shared or infrastructure service for affected participants",

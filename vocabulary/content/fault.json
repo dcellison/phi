@@ -22,10 +22,6 @@
       "translation": "This component has a fault."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Specific fault language supports diagnosis, repair, and transparent maintenance of shared infrastructure.",
-    "peace-linguistics-practices": "A technical fault can be named without smuggling in blame for a person, allowing evidence and responsibility to be examined separately."
-  },
   "semantic_domains": {
     "cognition": "a fault claim remains distinct from its evidence and proposed cause",
     "creation": "a condition relevant to diagnosis, repair, and maintained function",

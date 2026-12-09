@@ -32,6 +32,14 @@ D145 has since let `ku` open the complement of `nai` or `kelu`, which settles th
 
 What brings this back: the maintainer's ruling, or evidence from the phrase-reading ledger once `ku` is in use.
 
+### Pillar rationales that are specific but weakly linked
+
+Status: Open, awaiting the maintainer's ruling (found under D163 on 2026-12-09).
+
+D163 removed the pillar rationales that fail the paste test. Six reviewers had also flagged 452 others that pass it: each says something true only of its word, but the reviewer judged the link to the pillar decorative (an everyday object under pre-industrial wisdom, a clinical term under peace linguistics), generic, or a restatement of the definition. They are listed with each reason in `archive/pillar_rationales_pruned_2026_12.md`.
+
+What would settle it: the maintainer's verdict on a sample from that list, which would set the bar for the rest.
+
 ### Adjacent repeated words
 
 Status: Open design question, raised by the maintainer on 2026-11-24 and deliberately left for a later discussion.

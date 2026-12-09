@@ -23,8 +23,7 @@
     }
   ],
   "pillars": {
-    "solarpunk-values": "Tracing transfers shows where materials and energy go, and who receives the useful output or unwanted consequence.",
-    "pre-industrial-wisdom": "Practical systems are understood by following substances and work from source through handoff to recipient."
+    "solarpunk-values": "Tracing transfers shows where materials and energy go, and who receives the useful output or unwanted consequence."
   },
   "semantic_domains": {
     "activity": "directed movement from a source to a recipient",

@@ -22,10 +22,6 @@
       "translation": "This claim contradicts that claim."
     }
   ],
-  "pillars": {
-    "secular-buddhist-philosophy": "The explicit context requirement discourages treating statements made under changing conditions as timelessly opposed.",
-    "peace-linguistics-practices": "Contradiction belongs to claims, not people. Speakers can examine incompatible propositions while remaining in relationship."
-  },
   "semantic_domains": {
     "cognition": "logical incompatibility between claims under shared conditions",
     "communication": "a precise conflict that clarification may confirm or dissolve"

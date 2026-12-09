@@ -22,10 +22,6 @@
       "translation": "The water is an input to this system."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Naming inputs makes a system's dependence on energy, materials, information, and labor more visible instead of treating operation as self-sustaining.",
-    "pre-industrial-wisdom": "Material practice begins by knowing what enters a process, where it came from, and what condition it carries."
-  },
   "semantic_domains": {
     "activity": "something entering and participating in a process",
     "cognition": "information or influence classified relative to an analytical boundary",

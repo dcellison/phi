@@ -23,8 +23,7 @@
     }
   ],
   "pillars": {
-    "solarpunk-values": "A repair board that names the missing hinge gives a community something it can find or make instead of a vague report of no progress.",
-    "peace-linguistics-practices": "The status attaches the stoppage to an obstacle rather than treating the worker as the problem."
+    "solarpunk-values": "A repair board that names the missing hinge gives a community something it can find or make instead of a vague report of no progress."
   },
   "semantic_domains": {
     "activity": "a work state stopped by an obstacle",

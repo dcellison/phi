@@ -21,10 +21,6 @@
       "translation": "This system's state is stable."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Tracking system states supports transparent maintenance and adaptation while exposing which conditions a design chooses to notice.",
-    "secular-buddhist-philosophy": "A state is presented as a conditioned description at a time, not as a permanent essence."
-  },
   "semantic_domains": {
     "cognition": "a selected description used to analyze change",
     "physical": "the term can describe measurable material and operational conditions",

@@ -22,9 +22,6 @@
       "translation": "The infection may transmit through water."
     }
   ],
-  "pillars": {
-    "peace-linguistics-practices": "Tracing the agent and its pathway supports prevention without treating an infected person as impure or blameworthy."
-  },
   "semantic_domains": {
     "nature": "movement of an infectious agent through a biological pathway",
     "physical": "passage between hosts, reservoirs, or environments"

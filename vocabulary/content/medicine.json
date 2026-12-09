@@ -20,9 +20,6 @@
       "translation": "I need medicine."
     }
   ],
-  "pillars": {
-    "peace-linguistics-practices": "Separating the medicine from its offer, expected effect, and the person's answer keeps care from being mistaken for consent."
-  },
   "semantic_domains": {
     "creation": "a prepared substance made or selected for medical use",
     "physical": "a substance used to prevent, relieve, or treat a health condition"

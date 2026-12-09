@@ -21,9 +21,6 @@
       "translation": "The medicine has a side effect."
     }
   ],
-  "pillars": {
-    "peace-linguistics-practices": "A neutral additional-effect term lets benefit and burden be reported without presuming either harmlessness or cause."
-  },
   "semantic_domains": {
     "cognition": "an attributed additional effect with stated uncertainty",
     "physical": "an effect beyond an intervention's stated target"

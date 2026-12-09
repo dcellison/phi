@@ -21,10 +21,6 @@
       "translation": "This water flow is a hazard."
     }
   ],
-  "pillars": {
-    "solarpunk-values": "Hazard language supports prevention and transparent design while keeping exposure, unequal vulnerability, and proposed protections visible.",
-    "peace-linguistics-practices": "Naming a potential source of harm does not automatically blame a person or authorize coercive action."
-  },
   "semantic_domains": {
     "cognition": "a potential-harm classification kept distinct from likelihood and outcome",
     "community": "a condition whose exposure and consequences may be shared or unequal",
