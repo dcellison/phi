@@ -6,7 +6,7 @@ This document covers complementizers and the vocative marker—function words th
 
 ## Complementizers
 
-Complementizers are one-syllable function words that introduce subordinate clauses, and they hold the bracketing shape of the function-word charter: a fricative digraph and a vowel, a shape nothing else in the language takes. They announce the relationship between the main clause and the embedded clause that follows, and the three opener and closer pairs share a sound pattern: each pair keeps its consonant and contrasts only the vowel, `-a` to open a frame and `-o` to close it.
+Complementizers are one-syllable function words that introduce subordinate clauses, and they hold the bracketing shape of the function-word charter: a fricative digraph and a vowel, a shape nothing else in the language takes. They announce the relationship between the main clause and the embedded clause that follows, and the three opener and closer pairs share a sound pattern: each pair keeps its consonant and contrasts only the vowel. `-o` closes every frame, `-a` opens the declarative and quotative frames, and the interrogative opener is `phe`, whose vowel keeps it two sounds from `tha`.
 
 ### `whu` - Relativizer (REL)
 
@@ -117,30 +117,30 @@ Negation stays in the inner stack and possibility in the outer one, so neither p
 
 ---
 
-### `pha` / `pho` - Interrogative Complementizer (INT.COMP / INT.COMP.CLOSE)
+### `phe` / `pho` - Interrogative Complementizer (INT.COMP / INT.COMP.CLOSE)
 
 **Function**: Introduces and closes embedded questions
-**IPA**: /ˈɸä/ and /ˈɸo̞/
-**Position**: `pha` opens the embedded question; `pho` closes it. The main verb follows `pho`.
-**Structure**: `[Subject] pha [Embedded question] pho [Main verb]`
+**IPA**: /ˈɸe̞/ and /ˈɸo̞/
+**Position**: `phe` opens the embedded question; `pho` closes it. The main verb follows `pho`.
+**Structure**: `[Subject] phe [Embedded question] pho [Main verb]`
 
 **`pho` is required.** Like `tha`/`tho` and `sha`/`sho`, the closer marks where the embedded clause ends so the main verb can follow without ambiguity.
 
 **Examples**:
 ```
-mia pha shia to wepu pho phaelo.
+mia phe shia to wepu pho phaelo.
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE feel.
 (I wonder whether they left.)
 
-shia pha mia to nila pho to thilou.
+shia phe mia to nila pho to thilou.
 3SG INT.COMP 1SG PST see INT.COMP.CLOSE PST inquire.
 (They asked whether I had seen.)
 
-lo mia pha sileta mioru nai pho ma shelomu.
+lo mia phe sileta mioru nai pho ma shelomu.
 PL 1SG INT.COMP sun beautiful be INT.COMP.CLOSE NEG understand.
 (We don't know whether the sun is beautiful.)
 
-mia pha ne sulae kua nai pho ma sano.
+mia phe ne sulae kua nai pho ma sano.
 1SG INT.COMP NAME sulae where be INT.COMP.CLOSE NEG know.
 (I do not know where sulae is.)
 ```
@@ -151,14 +151,14 @@ An embedded content question contains one gap-word. A second unknown takes a coo
 - `wa` (question particle): Marks direct yes/no questions expecting a response
 - a bare gap-word: Marks a direct content question
 - `lu` (Slot 0 conditional particle): Marks hypothetical conditions with consequences
-- `pha`/`pho` (interrogative complementizer pair): Embeds every kind of question as content
+- `phe`/`pho` (interrogative complementizer pair): Embeds every kind of question as content
 
 **Comparison**:
 - `wa thia wepu` = Are you going? (direct question)
 - `thia kua wepu` = Where are you going? (direct content question)
 - `lu thia wepu. mia so ma towe phaelo` = If you go, I won't feel well. (conditional)
-- `mia pha thia wepu pho phaelo` = I wonder whether you're going. (embedded question)
-- `mia pha thia kua wepu pho ma sano` = I do not know where you are going. (embedded content question)
+- `mia phe thia wepu pho phaelo` = I wonder whether you're going. (embedded question)
+- `mia phe thia kua wepu pho ma sano` = I do not know where you are going. (embedded content question)
 
 ---
 
@@ -209,7 +209,7 @@ VOC NAME HON.INTIM moli. 1SG 2SG love.
 | `sho` | QUOT.COMP.CLOSE | Closes direct quotation | — |
 | `tha` | DECL.COMP | Opens embedded statements (reported content) | `tho` (required) |
 | `tho` | DECL.COMP.CLOSE | Closes embedded statements | — |
-| `pha` | INT.COMP | Opens embedded questions | `pho` (required) |
+| `phe` | INT.COMP | Opens embedded questions | `pho` (required) |
 | `pho` | INT.COMP.CLOSE | Closes embedded questions | — |
 | `kona` | VOC | Marks direct address | none (extra-clausal) |
 

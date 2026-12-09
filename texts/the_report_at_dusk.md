@@ -23,7 +23,7 @@ shane sherewa shewo ka ma kelu. ha shane mawha remuma loa.
 tell claim true CAUS NEG become. PROX tell NONE conclusion give.
 (A telling does not make a claim true. This telling supplies no conclusion.)
 
-ha nomi thilou sholu ma nai. mia pha ha shane phoa kirema heno pho thilou.
+ha nomi thilou sholu ma nai. mia phe ha shane phoa kirema heno pho thilou.
 PROX present inquire complete NEG be. 1SG INT.COMP PROX tell do criterion satisfy INT.COMP.CLOSE inquire.
 (This present question is incomplete. I ask whether this report satisfies the criterion for acting.)
 

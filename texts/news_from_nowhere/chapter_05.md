@@ -29,7 +29,7 @@ POST long moment PL 1SG different exchange place COORD society meeting place PST
 (After a long while, we came to another exchange-place and a community hall, as we might call it.)
 morris: "and awhile after came to another market and town-hall, as we should call it."
 
-shai mua roa shia mawha thena wei mia miratu to nai mia pha lo mia kua nai pho to towe sano.
+shai mua roa shia mawha thena wei mia miratu to nai mia phe lo mia kua nai pho to towe sano.
 CONC LOC AROUND 3SG NONE thing DAT 1SG recognize PST be 1SG INT.COMP PL 1SG where be INT.COMP.CLOSE PST well know.
 (Although nothing around it was familiar to me, I knew fairly well where we were.)
 morris: "Although there was nothing familiar to me in its surroundings, I knew pretty well where we were,"
@@ -124,7 +124,7 @@ PROX REL PL 1SG TOWARD go forest portion garden name hold.
 (The part of the forest we are approaching has a garden name.)
 morris: "This part we are just coming to is called Kensington Gardens;"
 
-whekai mia pha ha shelira phanoi misa thepalu nomei phelu pho ma sano.
+whekai mia phe ha shelira phanoi misa thepalu nomei phelu pho ma sano.
 CONTR 1SG INT.COMP PROX forest portion why garden name hold INT.COMP.CLOSE NEG know.
 (But I do not know why this part of the forest has a garden name.)
 morris: "though why 'gardens' I don't know.\""
@@ -461,7 +461,7 @@ shia sha lia. ha phelui wei thia hina reo phelu sho to haolu.
 (They said, "Yes. What does that word mean to you?")
 morris: "\"yes, what do you mean by that word?"
 
-mia pha shia lo lopia wei thela phiremo pho ma nila.
+mia phe shia lo lopia wei thela phiremo pho ma nila.
 1SG INT.COMP 3SG PL child DAT how relate INT.COMP.CLOSE NEG see.
 (I do not see how it relates to children.)
 morris: "I don't see how it can have anything to do with children."
@@ -587,7 +587,7 @@ DIST one now be.
 (There is one now.)
 morris: "one of them now!"
 
-theula shia pha thela pharelo pho sano.
+theula shia phe thela pharelo pho sano.
 UNIV 3SG INT.COMP how cook INT.COMP.CLOSE know.
 (They all know how to cook.)
 morris: "They all of them know how to cook;"
@@ -607,7 +607,7 @@ PL 3SG SOME wood task ALSO POT do.
 (They can also do some work with wood.)
 morris: "and do odd jobs at carpentering;"
 
-lo phirae lopia pha wisola lokue thela thiranu pho sano.
+lo phirae lopia phe wisola lokue thela thiranu pho sano.
 PL different child INT.COMP exchange place how maintain INT.COMP.CLOSE know.
 (Other children know how to keep an exchange-place.)
 morris: "or they know how to keep shop."
@@ -848,7 +848,7 @@ NAME kulo QUOT.COMP COND person POT read. 3SG PL REL like book HAB read QUOT.COM
 (Guide said, "When a person can read, they usually read the books they like.")
 morris: "\"Well,\" said he, \"when a person can read, of course he reads what he likes to;"
 
-shia phirae miona wei pha roa ha remole lo mo ko welao shelu nai pho po reshi thilou.
+shia phirae miona wei phe roa ha remole lo mo ko welao shelu nai pho po reshi thilou.
 3SG different person DAT INT.COMP AROUND PROX concept PL CMPR FOC good book be INT.COMP.CLOSE POT fast inquire.
 (They can quickly ask another person which books are best for a particular subject.)
 morris: "and he can easily get someone to tell him what are the best books to read on such or such a subject,"
@@ -903,7 +903,7 @@ shia sha lo mia nosa phea ra ma nai sho to haolu.
 (They said, "We are not like that now.")
 morris: "\"we are not like that now."
 
-sheloi miona pha lo thena thela se lorima pho ro somela.
+sheloi miona phe lo thena thela se lorima pho ro somela.
 MANY person INT.COMP PL thing how PASS build INT.COMP.CLOSE HAB observe.
 (Many people study how things are made.)
 morris: "No; many people study facts about the make of things"
@@ -918,7 +918,7 @@ CONS PL 1SG know HAB grow.
 (So our knowledge grows.)
 morris: "so that knowledge increases on us,"
 
-mia pha ha welao nai pho ma sano.
+mia phe ha welao nai pho ma sano.
 1SG INT.COMP PROX good be INT.COMP.CLOSE NEG know.
 (I do not know whether that is good.)
 morris: "if that be good;"
@@ -1039,12 +1039,12 @@ SIMUL old horse slow PST go 1SG PST imagine.
 (As the old horse went slowly, I wondered.)
 morris: "wondering as the old horse jogged on,"
 
-mia pha mia muo whalo punoa lokue kesho weno so kamo pho to weni.
+mia phe mia muo whalo punoa lokue kesho weno so kamo pho to weni.
 1SG INT.COMP 1SG INTO large society place middle when FUT arrive INT.COMP.CLOSE PST imagine.
 (I wondered when I would reach the middle of the great city.)
 morris: "when I should come into London proper,"
 
-mia pha shia nosa thela nai pho we to weni.
+mia phe shia nosa thela nai pho we to weni.
 1SG INT.COMP 3SG now how be INT.COMP.CLOSE ALSO PST imagine.
 (I also wondered what it would be like now.)
 morris: "and what it would be like now."
@@ -1230,7 +1230,7 @@ shia sha kona phewani. mia thia shelomu sho to haolu.
 (They said, "Neighbour, I understand you.")
 morris: "\"I take you, neighbour;"
 
-thia pha misa lo mia lo shia thiranu pho po waora phaelo.
+thia phe misa lo mia lo shia thiranu pho po waora phaelo.
 2SG INT.COMP why PL 1SG PL 3SG maintain INT.COMP.CLOSE POT wondrous feel.
 (You may wonder why we maintain them.)
 morris: "you may well wonder at our keeping them standing,"
@@ -1350,7 +1350,7 @@ BECAUSE PL 1SG LOC different place UNIV time POT build PL 1SG PURP DECL.COMP FEW
 (Because we can always build elsewhere, we need not object to a few unlovely buildings standing.)
 morris: "And you see, in this matter we need not grudge a few poorish buildings standing, because we can always build elsewhere;"
 
-lo mia lila pha mua ha lo remole nirelo lorima riola so thuroa pho weshoru phaelo ralu nai.
+lo mia lila phe mua ha lo remole nirelo lorima riola so thuroa pho weshoru phaelo ralu nai.
 PL 1SG PURP INT.COMP LOC PROX PL concept pleasant build labor FUT grow INT.COMP.CLOSE anxious feel free be.
 (We need not be anxious about whether pleasant building-work will grow in such matters.)
 morris: "nor need we be anxious as to the breeding of pleasant work in such matters,"

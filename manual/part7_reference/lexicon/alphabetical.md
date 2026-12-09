@@ -635,7 +635,6 @@
 | `peshiro` | infection | /pe̞.ˈʃi.ro̞/ | noun |
 | `peshu` | lie | /ˈpe̞.ʃu/ | verb |
 | `peshuma` | buttocks | /pe̞.ˈʃu.mä/ | noun |
-| `pha` | INT.COMP | /ˈɸä/ | complementizer |
 | `phae` | open | /ˈɸä.e̞/ | verb |
 | `phaeli` | tender | /ɸä.ˈe̞.li/ | adjective |
 | `phaelo` | feel | /ɸä.ˈe̞.lo̞/ | verb |
@@ -658,6 +657,7 @@
 | `pharoe` | chest | /ɸä.ˈro̞.e̞/ | noun |
 | `pharuki` | celebrate | /ɸä.ˈru.ki/ | verb |
 | `pharune` | include | /ɸä.ˈru.n̪e̞/ | verb |
+| `phe` | INT.COMP | /ˈɸe̞/ | complementizer |
 | `phea` | AS | /ˈɸe̞.ä/ | preposition |
 | `phei` | AWAY | /ˈɸe̞.i/ | preposition |
 | `phelamo` | serve | /ɸe̞.ˈlä.mo̞/ | verb |

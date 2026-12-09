@@ -36,7 +36,7 @@ REL LOC forest be path beautiful be.
 
 ## Why there is no closer
 
-The complement frames **tha ... tho**, **pha ... pho**, and **sha ... sho** need an explicit closing word before the matrix predicate. A headed **whu** clause ends at its head noun. In **whu mia to theo shelu**, the relative predicate **theo** completes before **shelu** arrives as the book that was read.
+The complement frames **tha ... tho**, **phe ... pho**, and **sha ... sho** need an explicit closing word before the matrix predicate. A headed **whu** clause ends at its head noun. In **whu mia to theo shelu**, the relative predicate **theo** completes before **shelu** arrives as the book that was read.
 
 Headless relatives still keep **whu**, but context supplies the missing head. Their noun-phrase position marks where the construction ends; Chapter 20 closes with that pattern.
 

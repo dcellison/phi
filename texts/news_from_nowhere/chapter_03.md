@@ -344,7 +344,7 @@ boat person THAN weave person CMPR good custom PST hold. CONTR PROX different sm
 (The boat worker had better manners than the weaver, though only a little better. Soon the weaver spoke to me rather roughly.)
 morris: "Presently the weaver, who was scarcely so well mannered a man as the ferryman, said to me rather awkwardly:"
 
-kona phemi. lo mia pha lo mia thia hina shemui pho ma sano. wa thia nomei thilou soli keno pukate nai.
+kona phemi. lo mia phe lo mia thia hina shemui pho ma sano. wa thia nomei thilou soli keno pukate nai.
 VOC guest. PL 1SG INT.COMP PL 1SG 2SG what utter INT.COMP.CLOSE NEG know. Q 2SG name inquire SOME custom break be.
 ("Guest, we do not know what to call you. Would it break some custom if we asked your name?")
 morris: "\"Guest, we don't know what to call you: is there any indiscretion in asking you your name?\""
@@ -435,7 +435,7 @@ PROX inquire 1SG old time life know portion PST catch.
 (This question caught hold of the part of me that knew about life in the old days.)
 morris: "This was catching me on my archaeological natural-history side,"
 
-mia pha mia kua nai pho nela pha mia weno nai pho to ma remo. mia muo mera to lepa. thelao mia to pa haolu.
+mia phe mia kua nai pho nela phe mia weno nai pho to ma remo. mia muo mera to lepa. thelao mia to pa haolu.
 1SG INT.COMP 1SG where be INT.COMP.CLOSE COORD INT.COMP 1SG when be INT.COMP.CLOSE PST NEG think. 1SG INTO net PST fall. CONS 1SG PST INCH speak.
 (I gave no thought to where or when I was. I fell into the net and began to speak.)
 morris: "and I fell into the trap without any thought of where and when I was; so I began on it,"
@@ -576,7 +576,7 @@ thia whu serao punoa loa nela pilu shane lo tawimo serao shelu we to ki muholi. 
 (You have also dug into foolish old books about the old society's giving and taking. Hehe!)
 morris: "and with grubbing into those idiotic old books about political economy (he he!),"
 
-thelao thia pha thela phoa pho la sano.
+thelao thia phe thela phoa pho la sano.
 CONS 2SG INT.COMP how do INT.COMP.CLOSE ATTEN know.
 (So you hardly know how to act.)
 morris: "that you scarcely know how to behave."
@@ -696,7 +696,7 @@ ADD PL person DECL.COMP PROX earth south portion DAT person beautiful stay good 
 (People also say that the southern part of this land is a good place for a person's beauty to remain.)
 morris: "Also they say that southern England is a good place for keeping good looks.\""
 
-shia menoa rulo to kelu. shia sha thia pha mia wia torua phelu pho remo. sho to haolu.
+shia menoa rulo to kelu. shia sha thia phe mia wia torua phelu pho remo. sho to haolu.
 3SG face red PST become. 3SG QUOT.COMP 2SG INT.COMP 1SG how many year hold INT.COMP.CLOSE think. QUOT.COMP.CLOSE PST speak.
 (Their face reddened. They said, "How old do you think I am?")
 morris: "She blushed and said: \"How old am I, do you think?\""

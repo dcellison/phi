@@ -19,7 +19,7 @@ Translate each sentence into Phi. Use the complementizers as indicated.
 7. I do not know that the friend arrived.
 8. They said that the book is good.
 
-### Interrogative (`pha`/`pho`)
+### Interrogative (`phe`/`pho`)
 
 9. I wonder whether they are well.
 10. She asked whether you saw.
@@ -45,13 +45,13 @@ Translate each Phi sentence into natural English.
 
 21. **mia tha melu towe nai tho sano**
 
-22. **shia pha pheralu so shua pho phaelo**
+22. **shia phe pheralu so shua pho phaelo**
 
 23. **thia sha mia so turema sho to haolu**
 
 24. **lo mia tha shia to naphe tho shelomu**
 
-25. **mia pha nophi shewo nai pho ma sano**
+25. **mia phe nophi shewo nai pho ma sano**
 
 26. **shia tha mia tha thia towe nai tho phaelo tho to haolu**
 
@@ -59,7 +59,7 @@ Translate each Phi sentence into natural English.
 
 28. **mia tha shia tha pheralu so shua tho nohero tho sano**
 
-29. **wa thia pha shia so turema pho phaelo**
+29. **wa thia phe shia so turema pho phaelo**
 
 30. **shia sha mia thia lothea sho to haolu**
 
@@ -71,7 +71,7 @@ Each sentence contains an error. Find and correct it.
 
 31. *mia tha shia to wepu shelomu
 
-32. *mia pha shia to wepu pha phaelo
+32. *mia phe shia to wepu phe phaelo
 
 33. *shia sha mia wepu haolu
 
@@ -81,9 +81,9 @@ Each sentence contains an error. Find and correct it.
 
 36. *mia tha shia towe tho sano
 
-37. *mia pha wa shia to wepu pho phaelo
+37. *mia phe wa shia to wepu pho phaelo
 
-38. *thia tha shia to wepu tho pha mia so turema pho sano tho phaelo
+38. *thia tha shia to wepu tho phe mia so turema pho sano tho phaelo
 
 39. *shia sho mia wepu sha haolu
 
@@ -158,7 +158,7 @@ For each sentence, identify which complementizer type is used and what it embeds
 57. **mia tha sileta mioru nai tho nila**
     Type: _____ Embeds: _____
 
-58. **shia pha melu so turema pho phaelo**
+58. **shia phe melu so turema pho phaelo**
     Type: _____ Embeds: _____
 
 59. **thia sha mia towe nai sho haolu**
@@ -213,25 +213,25 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 8. **shia tha shelu welao nai tho to haolu**
    3SG DECL.COMP book good be DECL.COMP.CLOSE PST speak
 
-9. **mia pha shia towe nai pho phaelo**
+9. **mia phe shia towe nai pho phaelo**
    1SG INT.COMP 3SG well be INT.COMP.CLOSE feel
 
-10. **shia pha thia to nila pho to thilou**
+10. **shia phe thia to nila pho to thilou**
     3SG INT.COMP 2SG PST see INT.COMP.CLOSE PST inquire
 
-11. **lo mia pha pheralu so shua pho ma sano**
+11. **lo mia phe pheralu so shua pho ma sano**
     PL 1SG INT.COMP rain FUT come INT.COMP.CLOSE NEG know
 
-12. **shia pha melu so turema pho phaelo**
+12. **shia phe melu so turema pho phaelo**
     3SG INT.COMP friend FUT return INT.COMP.CLOSE feel
 
-13. **wa thia pha nophi shewo nai pho sano**
+13. **wa thia phe nophi shewo nai pho sano**
     Q 2SG INT.COMP story true be INT.COMP.CLOSE know
 
-14. **lo shia pha mia to naphe pho to thilou**
+14. **lo shia phe mia to naphe pho to thilou**
     PL 3SG INT.COMP 1SG PST help INT.COMP.CLOSE PST inquire
 
-15. **mia pha nophi mioru nai pho ma phaelo**
+15. **mia phe nophi mioru nai pho ma phaelo**
     1SG INT.COMP story beautiful be INT.COMP.CLOSE NEG feel
 
 16. **shia sha mia wepu sho to haolu**
@@ -276,8 +276,8 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 31. **mia tha shia to wepu tho shelomu**
     (Missing `tho`)
 
-32. **mia pha shia to wepu pho phaelo**
-    (Changed second `pha` to `pho`)
+32. **mia phe shia to wepu pho phaelo**
+    (Changed second `phe` to `pho`)
 
 33. **shia sha mia wepu sho haolu**
     (Missing `sho`)
@@ -291,10 +291,10 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 36. **mia tha shia towe nai tho sano**
     (Added `nai`: copula required)
 
-37. **mia pha shia to wepu pho phaelo**
-    (Removed `wa`: redundant inside `pha`/`pho`)
+37. **mia phe shia to wepu pho phaelo**
+    (Removed `wa`: redundant inside `phe`/`pho`)
 
-38. **thia tha shia to wepu tho sano nela mia pha mia so turema pho phaelo**
+38. **thia tha shia to wepu tho sano nela mia phe mia so turema pho phaelo**
     (Simplified: nesting was malformed)
 
 39. **shia sha mia wepu sho haolu**
@@ -309,7 +309,7 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 
 42. shia **sha** mia so turema **sho** to haolu
 
-43. mia **pha** pheralu so shua **pho** phaelo
+43. mia **phe** pheralu so shua **pho** phaelo
 
 44. thia **tha** melu towe nai **tho** sano
 
@@ -323,7 +323,7 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 
 ## Part E: Transformation
 
-50. **mia pha pheralu so shua pho phaelo**
+50. **mia phe pheralu so shua pho phaelo**
     I wonder whether rain will come.
 
 51. **shia sha mia wepu sho to haolu**
@@ -332,7 +332,7 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 52. **shia tha melu to naphe tho nohero**
     They believe that the friend helped.
 
-53. **lo mia pha nophi shewo nai pho ma sano**
+53. **lo mia phe nophi shewo nai pho ma sano**
     We don't know whether the story is true.
 
 54. **shia sha wa thia towe nai sho to thilou**
@@ -341,7 +341,7 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 55. **thia tha shia loshi nai tho phaelo**
     You feel that they are happy.
 
-56. **mia tha thia pha shia so turema pho phaelo tho sano**
+56. **mia tha thia phe shia so turema pho phaelo tho sano**
     I know that you wonder whether they will return.
 
 ## Part F: Identify the Type
@@ -349,7 +349,7 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 57. Type: **Declarative (`tha`/`tho`)** 
     Embeds: **a statement (that the sun is beautiful)**
 
-58. Type: **Interrogative (`pha`/`pho`)**
+58. Type: **Interrogative (`phe`/`pho`)**
     Embeds: **a question (whether the friend will return)**
 
 59. Type: **Quotative (`sha`/`sho`)**
@@ -365,7 +365,7 @@ Write Phi sentences for each prompt. Use appropriate complementizers.
 61. **mia tha sileta ro shua tho sano**
     I know that the sun regularly comes.
 
-62. **mia pha melu so shua pho phaelo**
+62. **mia phe melu so shua pho phaelo**
     I wonder whether the friend will come.
 
 63. **melu sha mia thia nila sho to haolu**

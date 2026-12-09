@@ -10,7 +10,7 @@ The technical vocabulary used in this manual, in plain language, with the Phi fe
 
 **classifier**: An optional word that assigns what is counted to one of Phi's broad categories: `himo` (people), `lipha` (non-human living things), `themo` (detached or crafted objects), and `nophe` (abstractions, time, and events). It can foreground a category but does not guarantee regard or settle a disputed classification.
 
-**complementizer**: A framing function word, one syllable long and always opening on a fricative digraph, which is how the ear tells one from a particle. The clause frames are `tha…tho` (that-clauses), `pha…pho` (embedded questions), `sha…sho` (Phi quotations), and `whu`, which opens a relative clause and lets the head noun close it.
+**complementizer**: A framing function word, one syllable long and always opening on a fricative digraph, which is how the ear tells one from a particle. The clause frames are `tha…tho` (that-clauses), `phe…pho` (embedded questions), `sha…sho` (Phi quotations), and `whu`, which opens a relative clause and lets the head noun close it.
 
 **source material**: Foreign wording, source-script names, exact records, formulas, identifiers, quotations, and other unassimilated artifacts preserved outside a Phi passage in the surrounding medium. Phi may point to, translate, or analyze that material without treating its tokens as Phi syntax.
 
@@ -100,8 +100,8 @@ Click or hover on a row for a longer explanation of that gloss.
 | INCH | pa | inchoative | The aspect for an action's beginning: `mia pa shelomu` is I begin to understand. |
 | INFER | ke | inferred | Marks that the speaker reached the claim by inference from evidence, not by direct witness or report. |
 | INS | roe | with (tool) | The instrumental: the tool, means, or method an action uses. `mia roe kiru wolea kati` is I cut the wood with the chisel; company takes `nua` instead. |
-| INT.COMP | pha | embedded question (opener) | Opens any embedded question, whether yes/no or content. It always closes with `pho`. |
-| INT.COMP.CLOSE | pho | embedded question (closer) | Closes a `pha` clause, marking where the embedded question ends so the main verb can follow without ambiguity. |
+| INT.COMP | phe | embedded question (opener) | Opens any embedded question, whether yes/no or content. It always closes with `pho`. |
+| INT.COMP.CLOSE | pho | embedded question (closer) | Closes a `phe` clause, marking where the embedded question ends so the main verb can follow without ambiguity. |
 | INTS | ru | intensifier | The intensifier: very, truly. `ru welao` is very good. |
 | IPFV | si | imperfective | The aspect for action in progress, mid-flow, right now, distinct from `ro` (habitual). |
 | IRR | he | irrealis | Paired with `lu` as `lu he`, an unreal or counterfactual conditional, for a condition that did not or cannot hold. |

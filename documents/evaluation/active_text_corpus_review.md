@@ -446,7 +446,7 @@ D083 rereads all 427 aligned stanzas against Williams rather than limiting revie
 | Pain and careful keeping | Use `kelomi` for accepting pain and retain only `thesa` in carefully kept | `pheruli` changed "don't mind being hurt" into endurance under pressure, while added `moli` supplied gentleness that Williams did not state. The revision keeps the source's difficult claim without enlarging it. |
 | Notice, discomfort, and fuss | Use `theonu`, little `thuleni`, and `wipha phoa` | Seeing is weaker than taking notice, negated contentment is not bodily discomfort, and `theko` is skilled craft rather than fuss. Existing vocabulary carries all three distinctions. |
 | Splendid rabbits and games | Use `ru mioru` for the rabbits and `ru welao` for the games | `horae` means light or delight reaching outward. Williams's general praise does not make either toy or game radiant. |
-| Thought before action | Restore `pha miso hina phoa pho` under `remo` | The earlier phrase said only "before thought." The framed content question preserves "before he thought what he was doing" and remains unambiguous under the question-complement rule. |
+| Thought before action | Restore `phe miso hina phoa pho` under `remo` | The earlier phrase said only "before thought." The framed content question preserves "before he thought what he was doing" and remains unambiguous under the question-complement rule. |
 | Vocabulary boundary | Add no root, module membership, registered compound, or grammar | Every correction uses the completed lexicon. The source-bound treatment of military service, Government, hatred, brigandage, exact time, named products, gems, and Fairy remains unchanged. |
 
 ### Isolated process certification

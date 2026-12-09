@@ -22,7 +22,7 @@ mia tha shia to wepu tho shelomu
 **Why it matters:** Without `tho`, the listener cannot know where the embedded clause ends. Is `wepu shelomu` a compound verb? Does `shelomu` belong to the embedded clause or the main clause?
 
 **How to avoid:**
-- Always pair `tha` with `tho`, `pha` with `pho`, `sha` with `sho`
+- Always pair `tha` with `tho`, `phe` with `pho`, `sha` with `sho`
 - When you say an opener, mentally commit to its closer
 - Practice: count your openers, count your closers, they must match
 
@@ -125,13 +125,13 @@ shia tha thia wepu tho to haolu
 - Ask: Am I conveying meaning? Use `tha`/`tho`.
 - Check pronouns: Should they stay as originally spoken, or shift?
 
-## Error 6: Confusing `pha`/`pho` with `wa`
+## Error 6: Confusing `phe`/`pho` with `wa`
 
 **The problem:** Both involve questions, but they serve different functions.
 
 **Wrong (using embedded question for direct question):**
 ```
-*pha thia wepu pho
+*phe thia wepu pho
 INT.COMP 2SG go INT.COMP.CLOSE
 (incomplete, no main verb)
 ```
@@ -152,23 +152,23 @@ Q 2SG go
 
 When you meant:
 ```
-mia pha shia to wepu pho phaelo
+mia phe shia to wepu pho phaelo
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE feel
 (I wonder whether they left.)
 ```
 
 **How to avoid:**
 - `wa` is for direct questions expecting an answer
-- `pha`/`pho` embeds questions inside larger sentences
+- `phe`/`pho` embeds questions inside larger sentences
 - Ask: Is this a question to someone, or a question in my mind?
 
-## Error 7: Confusing `pha`/`pho` with `lu`
+## Error 7: Confusing `phe`/`pho` with `lu`
 
 **The problem:** Both involve conditionality or possibility, but differently.
 
 **Grammatical, but not a conditional:**
 ```
-mia pha thia wepu pho ma towe phaelo
+mia phe thia wepu pho ma towe phaelo
 1SG INT.COMP 2SG go INT.COMP.CLOSE NEG well feel
 (I do not feel well about whether you leave.)
 ```
@@ -181,12 +181,12 @@ COND 2SG go. 1SG FUT NEG well feel
 ```
 
 **The difference:**
-- `pha`/`pho` embeds a question: "I wonder whether X"
+- `phe`/`pho` embeds a question: "I wonder whether X"
 - `lu` frames a condition: "If X, then Y"
 
 **How to avoid:**
 - Is there a consequence? Use `lu`.
-- Is there uncertainty being considered? Use `pha`/`pho`.
+- Is there uncertainty being considered? Use `phe`/`pho`.
 
 ## Error 8: Mismatched nesting
 
@@ -194,13 +194,13 @@ COND 2SG go. 1SG FUT NEG well feel
 
 **Wrong:**
 ```
-*mia tha thia pha shia wepu tho pho shelomu
+*mia tha thia phe shia wepu tho pho shelomu
 (closers in wrong order)
 ```
 
 **Right:**
 ```
-mia tha thia pha shia to wepu pho phaelo tho shelomu
+mia tha thia phe shia to wepu pho phaelo tho shelomu
 1SG DECL.COMP 2SG INT.COMP 3SG PST go INT.COMP.CLOSE feel DECL.COMP.CLOSE understand
 (I understand that you wonder whether they left.)
 ```
@@ -208,7 +208,7 @@ mia tha thia pha shia to wepu pho phaelo tho shelomu
 **How to avoid:**
 - Think of openers and closers like parentheses: ( [ ] ) not ( [ ) ]
 - The most recently opened clause is closed first
-- Each type closes its own type: `pha` with `pho`, `tha` with `tho`
+- Each type closes its own type: `phe` with `pho`, `tha` with `tho`
 
 ## Error 9: Forgetting the embedded clause's verb
 
@@ -235,26 +235,26 @@ mia tha shia towe nai tho sano
 
 ## Error 10: Double-marking questions
 
-**The problem:** Using both `wa` and `pha`/`pho` for the same question.
+**The problem:** Using both `wa` and `phe`/`pho` for the same question.
 
 **Wrong:**
 ```
-*mia pha wa shia wepu pho phaelo
+*mia phe wa shia wepu pho phaelo
 1SG INT.COMP Q 3SG go INT.COMP.CLOSE feel
 ```
 
 **Right:**
 ```
-mia pha shia to wepu pho phaelo
+mia phe shia to wepu pho phaelo
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE feel
 (I wonder whether they left.)
 ```
 
-**Why it matters:** `pha`/`pho` already marks the clause as a question. Adding `wa` is redundant and confusing.
+**Why it matters:** `phe`/`pho` already marks the clause as a question. Adding `wa` is redundant and confusing.
 
 **How to avoid:**
-- `pha`/`pho` contains the question-marking function
-- Do not add `wa` inside `pha`/`pho` clauses
+- `phe`/`pho` contains the question-marking function
+- Do not add `wa` inside `phe`/`pho` clauses
 - Exception: When quoting a direct question with `sha`/`sho`, the `wa` is part of the quoted material
 
 ## Error 11: Leaving an embedded content question unframed
@@ -269,15 +269,15 @@ mia pha shia to wepu pho phaelo
 
 **Right:**
 ```
-mia pha sua to shua pho sano
+mia phe sua to shua pho sano
 1SG INT.COMP who PST come INT.COMP.CLOSE know
 (I know who came.)
 ```
 
-**Why it matters:** `sua` keeps the unknown person's place, while `pha` and `pho` tell the listener that `sua to shua` is the complete question known by the speaker. Neither marking repeats the other.
+**Why it matters:** `sua` keeps the unknown person's place, while `phe` and `pho` tell the listener that `sua to shua` is the complete question known by the speaker. Neither marking repeats the other.
 
 **How to avoid:**
-- Use `pha`/`pho` around every embedded question
+- Use `phe`/`pho` around every embedded question
 - Keep `sua`, `hina`, `kua`, or another gap-word in the answer's position inside the frame
 - Give each content-question clause one gap-word; put a second unknown in another coordinated clause or sentence
 
@@ -309,7 +309,7 @@ shia tha thia to wepu tho to haolu
 
 When you produce an embedded clause, verify:
 
-1. **Opener present?** Did I begin with `tha`, `pha`, or `sha`?
+1. **Opener present?** Did I begin with `tha`, `phe`, or `sha`?
 
 2. **Closer present?** Did I add `tho`, `pho`, or `sho`?
 
@@ -325,7 +325,7 @@ When you produce an embedded clause, verify:
 
 8. **Right complementizer type?** Am I using the appropriate one for my meaning?
 
-9. **Embedded question?** Give it `pha` and `pho`, and keep any gap-word in place inside them.
+9. **Embedded question?** Give it `phe` and `pho`, and keep any gap-word in place inside them.
 
 10. **Frame verb timed?** Did the main verb get its own tense after the closer?
 
@@ -363,11 +363,11 @@ Most errors come from English interference:
 With practice, the Phi system becomes intuitive. The regularity helps: once you learn the pattern, it applies consistently.
 
 **Core rules to internalize:**
-1. Every `tha` needs `tho`; every `pha` needs `pho`; every `sha` needs `sho`
+1. Every `tha` needs `tho`; every `phe` needs `pho`; every `sha` needs `sho`
 2. `whu` needs no closer
 3. Closer comes after embedded verb, before main verb
 4. Closers match openers in reverse nesting order
-5. Every embedded question takes `pha ... pho`; a content question keeps its gap-word inside
+5. Every embedded question takes `phe ... pho`; a content question keeps its gap-word inside
 6. Each clause carries its own tense, the frame verb included
 
 None of these errors survives the habit of counting: openers on one hand, closers on the other, until the hands match.

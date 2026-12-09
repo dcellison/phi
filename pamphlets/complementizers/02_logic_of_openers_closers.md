@@ -50,7 +50,7 @@ The listener knows exactly what belongs to what.
 
 ## Why the pattern extends
 
-Once you have one complementizer pair, the logic demands pairs for all embeddings that face the same structural challenge. The declarative pair `tha`/`tho` embeds statements; the interrogative pair `pha`/`pho` embeds questions; the quotative pair `sha`/`sho` embeds exact words. In each case the embedded material ends just before the main verb.
+Once you have one complementizer pair, the logic demands pairs for all embeddings that face the same structural challenge. The declarative pair `tha`/`tho` embeds statements; the interrogative pair `phe`/`pho` embeds questions; the quotative pair `sha`/`sho` embeds exact words. In each case the embedded material ends just before the main verb.
 
 All three face identical structural pressure: the embedded material ends with a verb (or verb-like element), and the main verb follows. Without explicit closure, verb-verb ambiguity arises.
 
@@ -98,7 +98,7 @@ The principle: closers are required when the embedded clause ends in a verb-like
 
 This is why:
 - `tha`/`tho` requires closer (embedded-verb followed by main-verb)
-- `pha`/`pho` requires closer (embedded-verb followed by main-verb)
+- `phe`/`pho` requires closer (embedded-verb followed by main-verb)
 - `sha`/`sho` requires closer (quoted material followed by main-verb)
 - `whu` requires no closer (relative clause followed by head noun)
 
@@ -109,14 +109,16 @@ Each pair shares its onset and differs only in the final vowel:
 | Opener | Closer |
 |--------|--------|
 | th**a** | th**o** |
-| ph**a** | ph**o** |
+| ph**e** | ph**o** |
 | sh**a** | sh**o** |
 
 The shared onset tells you which pair you are in; the vowel tells you which end of it. And the vowel does its telling with the mouth itself. `a` drops the jaw to the openest posture Phi has, while `o` rounds the lips toward closure. An opener ends open; a closer ends closed. Each frame word performs the boundary it marks.
 
-The pattern is learnable after a single example. Once you know that `tha` opens and `tho` closes, you can trust every `-a` to open and every `-o` to close, including in a pair you have never met.
+The question opener keeps the gesture and changes the vowel: `phe` leaves the jaw half lowered on `e`. `ph` and `th` are the two nearest breaths in Phi, and *I know that* and *I know whether* stand under the same verb with nothing else to tell them apart. So the question frame is marked twice at its opening, once in the consonant and once in the vowel, and a listener who half hears the breath still has the vowel to go on.
 
-`whu` is a bracket too, and it ends in neither vowel, because nothing it opens is ever closed by a word: the head noun does that. So the rule holds in both directions at once. **-a means a frame is opening; -o means one just closed; and the relativizer's odd vowel says that no closer is coming.** Had it been given an `-a`, every learner would sooner or later reach for the `-o` that goes with it, and there is none to reach for. The manual's shape rule (ch8 §2) sorts Phi words by size and by opening sound, and the frame words own one whole shape in that system: a single syllable that begins on a fricative, twinned by vowel wherever it pairs.
+The pattern is learnable after a single example. Once you know that `tha` opens and `tho` closes, you can trust every `-o` to close and `sha` to open as `tha` does. `phe` is the one opener to learn by itself.
+
+`whu` is a bracket too, and it ends in neither vowel, because nothing it opens is ever closed by a word: the head noun does that. So the rule holds in both directions at once. **-o means a frame just closed; -a, or the `e` of `phe`, means one is opening; and the relativizer's odd vowel says that no closer is coming.** Had it been given an `-a`, every learner would sooner or later reach for the `-o` that goes with it, and there is none to reach for. The manual's shape rule (ch8 §2) sorts Phi words by size and by opening sound, and the frame words own one whole shape in that system: a single syllable that begins on a fricative, twinned by vowel wherever it pairs.
 
 Why a breath, when the slot particles get a plain consonant? Because these are the words a listener can least afford to miss, and the onset is where Phi spends to protect them. Every particle opens on a closure somewhere in the mouth: lips meeting, a tongue tap, a nasal. A frame word opens on air moving through a narrow gap and holds it as long as the speaker likes, and it is the only one-syllable word in the language that does. The difference arrives before the vowel, which matters most at a closer, since a closer lands mid-sentence between two verbs, exactly where a missed boundary garden-paths the whole parse. Nothing here is padded for safety: the words are as short as Phi allows, and the fricative and the position carry the signal between them. Say this chapter's first example aloud again and listen past the words for the two soft breaths in the middle of it. They are the walls of the small room the sentence builds inside itself.
 
@@ -159,14 +161,14 @@ The vocative is **extra-clausal**. It stands outside the sentence structure enti
 | Complementizer | Closer | Why? |
 |----------------|--------|------|
 | `tha` (DECL.COMP) | `tho` required | Pre-verbal position, verb-verb boundary |
-| `pha` (INT.COMP) | `pho` required | Pre-verbal position, verb-verb boundary |
+| `phe` (INT.COMP) | `pho` required | Pre-verbal position, verb-verb boundary |
 | `sha` (QUOT.COMP) | `sho` required | Pre-verbal position, verb-verb boundary |
 | `whu` (REL) | none needed | Pre-nominal position, noun provides closure |
 | `kona` (VOC) | none needed | Extra-clausal, not embedded |
 
 ## Implications for learning
 
-Understanding *why* the system works this way helps you use it correctly. Always pair openers with closers for `tha`, `pha`, and `sha`; there are no exceptions. Never add a closer after `whu`: the head noun closes the relative clause on its own. Listen for the vowel shift, because when `-a` becomes `-o`, something has closed. And nest fearlessly. Closers match openers one to one, so the structure never loses track, however deep the thought goes.
+Understanding *why* the system works this way helps you use it correctly. Always pair openers with closers for `tha`, `phe`, and `sha`; there are no exceptions. Never add a closer after `whu`: the head noun closes the relative clause on its own. Listen for the vowel shift, because when the vowel turns to `-o`, something has closed. And nest fearlessly. Closers match openers one to one, so the structure never loses track, however deep the thought goes.
 
 Learn the pairs and trust the boundaries. The most tangled sentence in this pamphlet opens quietly to a reader who counts its closers.
 

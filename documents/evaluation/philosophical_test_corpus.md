@@ -780,7 +780,7 @@ A: lo mia ma sano. pheo ha keli se shiroka lo mia mua kowela ha teru so shareo.
 PL 1SG NEG know. POST PROX device PASS repair PL 1SG LOC council PROX process FUT discuss.
 (We do not know. After this device is repaired, we will discuss this process in the council.)
 
-C: lo mia pha theula miona thonai nai pho ma sano.
+C: lo mia phe theula miona thonai nai pho ma sano.
 PL 1SG INT.COMP UNIV person responsible be INT.COMP.CLOSE NEG know.
 (We do not know whether every person is responsible.)
 ```
@@ -892,7 +892,7 @@ B: mue kosha phialu ha masue thena po phelu.
 OUT.OF field water PROX measure thing POT hold.
 (Water from the field may contain this measured thing.)
 
-C: mia pha hina lo shalu to ka lumeo pho ma sano.
+C: mia phe hina lo shalu to ka lumeo pho ma sano.
 1SG INT.COMP what PL fish PST CAUS die INT.COMP.CLOSE NEG know.
 (I do not know what caused the fish to die.)
 
@@ -916,7 +916,7 @@ C: lo mia pheo ta philo mua ne meliko luphore phialu so masue.
 PL 1SG POST one day LOC NAME meliko river water FUT measure.
 (In one day, we will measure river water at meliko.)
 
-A: mia nawo. whekai lo mia pha sua thonai nai pho ma sano.
+A: mia nawo. whekai lo mia phe sua thonai nai pho ma sano.
 1SG agree. CONTR PL 1SG INT.COMP who responsible be INT.COMP.CLOSE NEG know.
 (I agree. However, we do not know who is responsible.)
 ```
@@ -1000,7 +1000,7 @@ B: ha teru roe ha phelui se thelima.
 PROX process INS PROX word PASS describe.
 (This process is described with this source term.)
 
-A: mia lo phelui shelomu. whekai mia pha ha teru thela turema pho ma shelomu.
+A: mia lo phelui shelomu. whekai mia phe ha teru thela turema pho ma shelomu.
 1SG PL word understand. CONTR 1SG INT.COMP PROX process how return INT.COMP.CLOSE NEG understand.
 (I understand the words. However, I do not understand how this process returns.)
 

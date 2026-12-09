@@ -46,19 +46,19 @@ After an explicit subject, `misa` comes before every other adjunct or argument, 
 
 ### Questions inside statements
 
-Every embedded question uses `pha ... pho`, not `wa`:
+Every embedded question uses `phe ... pho`, not `wa`:
 
 ```
-mia pha sileta sulae nai pho phaelo.
+mia phe sileta sulae nai pho phaelo.
 1SG INT.COMP sun warm be INT.COMP.CLOSE feel.
 (I wonder whether the sun is warm.)
 
-mia pha ne sulae kua nai pho ma sano.
+mia phe ne sulae kua nai pho ma sano.
 1SG INT.COMP NAME sulae where be INT.COMP.CLOSE NEG know.
 (I do not know where sulae is.)
 ```
 
-The first sentence asks whether a proposition holds. In the second, `kua` occupies the unknown place inside the frame. The gap-word tells us what is missing, while `pha` and `pho` keep the whole inner question apart from the final `ma sano`. The complementizers pamphlet drills both forms at full depth.
+The first sentence asks whether a proposition holds. In the second, `kua` occupies the unknown place inside the frame. The gap-word tells us what is missing, while `phe` and `pho` keep the whole inner question apart from the final `ma sano`. The complementizers pamphlet drills both forms at full depth.
 
 ### The stacked marks
 
@@ -82,10 +82,10 @@ Turn each statement into a direct yes-or-no question by adding `wa` in its canon
 3. shia loami kolame.
 ```
 
-Then decide whether each English sentence needs direct `wa`, a gap-word, or embedded `pha ... pho` before you render it.
+Then decide whether each English sentence needs direct `wa`, a gap-word, or embedded `phe ... pho` before you render it.
 
 4. "Is the water warm?"
 5. "Where is the dog?"
 6. "I wonder whether the child is asleep."
 
-Answers: 1 `wa thia shalu nuola.` 2 `wa lo shia kau silawo so thalo.` 3 `wa shia loami kolame.` 4 `wa phialu sulae nai.` 5 `lohau kua nai.` The gap-word sits where the place answer would stand. 6 `mia pha lopia nulae pho phaelo.` The embedded question is bounded by its own pair, and the feeling predicate remains outside it.
+Answers: 1 `wa thia shalu nuola.` 2 `wa lo shia kau silawo so thalo.` 3 `wa shia loami kolame.` 4 `wa phialu sulae nai.` 5 `lohau kua nai.` The gap-word sits where the place answer would stand. 6 `mia phe lopia nulae pho phaelo.` The embedded question is bounded by its own pair, and the feeling predicate remains outside it.

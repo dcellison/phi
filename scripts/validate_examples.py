@@ -126,7 +126,7 @@ PHI_LETTERS = CONSONANTS | VOWELS
 
 COMPLEMENT_PAIRS = {
     "tha": "tho",
-    "pha": "pho",
+    "phe": "pho",
     "sha": "sho",
 }
 COMPLEMENT_CLOSERS = {
@@ -247,7 +247,7 @@ PURPOSE_FRAME_PREFIXES = {
     "phisu", "shekoi", "shelao", "sheno", "shorela", "thelao", "whekai",
     "pheo", "phoe", "lao", "shai", "whu",
 }
-FRAME_OPENERS = {"tha", "pha", "sha"}
+FRAME_OPENERS = {"tha", "phe", "sha"}
 FRAME_CLOSERS = {"tho", "pho", "sho"}
 COORDINATING_CONJUNCTIONS = {"nela", "thona", "sola"}
 
@@ -1072,7 +1072,7 @@ def purpose_frame_misplacements(tokens):
 
     A purpose frame begins at the front of its local clause, after only
     sentence-level framing words. Matrix material before a complementizer
-    belongs to the outer clause, so an open `tha`, `pha`, or `sha` frame
+    belongs to the outer clause, so an open `tha`, `phe`, or `sha` frame
     establishes a fresh local boundary. Coordinating conjunctions do the same
     for the next coordinate. The freedom construction is distinct: when
     `ralu nai` closes the local clause, `lila V` already precedes the predicate

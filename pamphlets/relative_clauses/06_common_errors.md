@@ -89,7 +89,7 @@ REL 1SG PST read book
 
 The noun itself closes the clause.
 
-Only `whu` lacks a closer among complementizers; `tha`/`tho`, `sha`/`sho`, and `pha`/`pho` all have closers. For relative clauses, when you reach the noun, the clause is done.
+Only `whu` lacks a closer among complementizers; `tha`/`tho`, `sha`/`sho`, and `phe`/`pho` all have closers. For relative clauses, when you reach the noun, the clause is done.
 
 ### Error 5: Assuming English roles inside the clause
 

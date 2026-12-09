@@ -13,7 +13,7 @@ The aligned reading carries the wager from proposal through result. Every bodily
 ### The quarrel
 
 ```
-nitho howeli nela sileta pha sua mo kema nai pho to shareo. lo shia to ma nawo.
+nitho howeli nela sileta phe sua mo kema nai pho to shareo. lo shia to ma nawo.
 north wind COORD sun INT.COMP who CMPR strong be INT.COMP.CLOSE PST discuss. PL 3SG PST NEG agree.
 (The north wind and the sun discussed who was stronger. They did not agree.)
 aesop: "The North Wind and the Sun had a quarrel about which of them was the stronger."
@@ -130,7 +130,7 @@ aesop: "where force and bluster fail."
 ```
 nitho howeli nela sileta
 
-nitho howeli nela sileta pha sua mo kema nai pho to shareo. lo shia to ma nawo. whau lo shia roe sheloi korua therona to si shareo nela to si theisa kapura ta whu laniru nela roe wethalu to se lomare miona nia ruela to thalo.
+nitho howeli nela sileta phe sua mo kema nai pho to shareo. lo shia to ma nawo. whau lo shia roe sheloi korua therona to si shareo nela to si theisa kapura ta whu laniru nela roe wethalu to se lomare miona nia ruela to thalo.
 
 sileta sha su lo mia tha whu ra laniru miona wethalu po leiro miona mo kema nai tho nawo sho to haolu. nitho howeli sha lia sho roe keloa haoni to haolu nela pheo mu thimu shia kau laniru miona whu kapura pelui kema howeli to sepho.
 

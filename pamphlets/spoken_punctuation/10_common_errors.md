@@ -18,7 +18,7 @@ A rising tone may express uncertainty, invitation, or a speaker's familiar style
 
 **Wrong:** `mia tha shia to wepu sano.`
 
-The declarative complement opens at `tha` and requires `tho` before the matrix predicate: `mia tha shia to wepu tho sano.` The same rule pairs `pha` with `pho` and `sha` with `sho`. A pause cannot substitute for any closer.
+The declarative complement opens at `tha` and requires `tho` before the matrix predicate: `mia tha shia to wepu tho sano.` The same rule pairs `phe` with `pho` and `sha` with `sho`. A pause cannot substitute for any closer.
 
 ### Error 4: writing an expressive pause
 

@@ -846,7 +846,7 @@ shia phenale miona ke nai. thelao mia wei shia soli mo thena loa to rinu.
 (They seemed kind, so I wanted to give them something more.)
 morris: "He seems such a nice fellow that I'm sure I don't grudge him a little over-payment."
 
-lao shia korua ru tiso nai mia pha lu mia wei shia lo thiku keluo thena loa. shia sui ta sola wi philo mia kulo po kelomi pho to remo.
+lao shia korua ru tiso nai mia phe lu mia wei shia lo thiku keluo thena loa. shia sui ta sola wi philo mia kulo po kelomi pho to remo.
 BECAUSE 3SG heart INTS sharp be 1SG INT.COMP COND 1SG DAT 3SG PL small metal thing give. 3SG DUR one DISJ two day 1SG guide POT accept INT.COMP.CLOSE PST think.
 (Because their mind was so sharp, I wondered whether, if I gave them the little metal pieces, they might agree to guide me for one or two days.)
 morris: "I wonder, by the way, whether I couldn't hire him as a guide for a day or two, since he is so intelligent."
@@ -876,7 +876,7 @@ mia ha keno lo haolu to hea.
 (I have heard talk of this kind of custom.)
 morris: "I have heard of this kind of thing;"
 
-pi ha keno wei lo mia kethua nela phea tiwa ruela keno ke nai. lo mia pha lo mia ha thela phoa pho ma sano.
+pi ha keno wei lo mia kethua nela phea tiwa ruela keno ke nai. lo mia phe lo mia ha thela phoa pho ma sano.
 POL PROX custom DAT PL 1SG hard COORD AS tie path custom INFER be. PL 1SG INT.COMP PL 1SG PROX how do INT.COMP.CLOSE NEG know.
 (Please understand that this custom seems difficult to us, like a tangled path. We do not know how to follow it.)
 morris: "but pardon me for saying, that it seems to us a troublesome and roundabout custom; and we don't know how to manage it."
@@ -896,7 +896,7 @@ COND ADD one person DAT 1SG thing give. two person FUT POT give. PL CMPR person 
 (Besides, if one person gives me something, two people will be able to give. More people will be able to give.)
 morris: "Besides, if one person gave me something, then another might, and another, and so on;"
 
-mia pha mia kua sheloi melu halemu thena po phelu pho so ma sano. su thia tha mia keloa nai tho ma remo.
+mia phe mia kua sheloi melu halemu thena po phelu pho so ma sano. su thia tha mia keloa nai tho ma remo.
 1SG INT.COMP 1SG where MANY friend remember thing POT hold INT.COMP.CLOSE FUT NEG know. OPT 2SG DECL.COMP 1SG rough be DECL.COMP.CLOSE NEG think.
 (I will not know where I can keep many mementos of friends. I hope you do not think that I am rough.)
 morris: "and I hope you won't think me rude if I say that I shouldn't know where to stow away so many mementos of friendship.\""
