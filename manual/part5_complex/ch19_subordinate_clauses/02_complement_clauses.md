@@ -38,48 +38,48 @@ mia tha thia tha shia to wepu tho to haolu tho sano.
 
 The first **tho** completes "that they left." The past **haolu** then completes "you said that they left," and the second **tho** returns the sentence to **mia ... sano**. Nesting is regular, though a second sentence may be kinder to working memory when the frames begin to breed.
 
-## Embedded questions: `pha ... pho`
+## Embedded questions: `phe ... pho`
 
-**pha** turns a question into the object of a larger clause. **pho** closes the question before the main predicate. A question with no gap-word asks whether its proposition holds:
+**phe** turns a question into the object of a larger clause. **pho** closes the question before the main predicate. A question with no gap-word asks whether its proposition holds:
 
 ```
-mia pha shia to wepu pho phaelo.
+mia phe shia to wepu pho phaelo.
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE feel.
 (I wonder whether they left.)
 ```
 
 ```
-shia pha mia so kamo pho ma sano.
+shia phe mia so kamo pho ma sano.
 3SG INT.COMP 1SG FUT arrive INT.COMP.CLOSE NEG know.
 (They do not know whether I will arrive.)
 ```
 
 ```
-shia pha mia to nila pho to thilou.
+shia phe mia to nila pho to thilou.
 3SG INT.COMP 1SG PST see INT.COMP.CLOSE PST inquire.
 (They asked whether I had seen.)
 ```
 
-An embedded question never takes **wa**. **wa** announces a direct yes-or-no question addressed to someone; **pha ... pho** announces a question held inside another clause.
+An embedded question never takes **wa**. **wa** announces a direct yes-or-no question addressed to someone; **phe ... pho** announces a question held inside another clause.
 
 ## Embedded content questions
 
-A content question keeps the gap-word that identifies what is unknown. The interrogative stands where its answer would stand, inside the same **pha ... pho** boundary used by every embedded question. The gap-word and the frame are not doing the same work: one names the missing role, while the other tells the listener exactly where the inner question begins and ends.
+A content question keeps the gap-word that identifies what is unknown. The interrogative stands where its answer would stand, inside the same **phe ... pho** boundary used by every embedded question. The gap-word and the frame are not doing the same work: one names the missing role, while the other tells the listener exactly where the inner question begins and ends.
 
 ```
-mia pha sua to wepu pho sano.
+mia phe sua to wepu pho sano.
 1SG INT.COMP who PST go INT.COMP.CLOSE know.
 (I know who left.)
 ```
 
 ```
-mia pha ne sulae kua nai pho ma sano.
+mia phe ne sulae kua nai pho ma sano.
 1SG INT.COMP NAME sulae where be INT.COMP.CLOSE NEG know.
 (I do not know where sulae is.)
 ```
 
 ```
-shia pha thela peloru thuroa pho shelomu.
+shia phe thela peloru thuroa pho shelomu.
 3SG INT.COMP how flower grow INT.COMP.CLOSE understand.
 (They understand how the flowers grow.)
 ```

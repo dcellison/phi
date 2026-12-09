@@ -52,7 +52,7 @@ The default command parses every structured sentence under `vocabulary/` and eve
 | Slot 1 | Tense, aspect, voice, evidentiality, modality, and negation keep their fixed order and one-per-rank limit, with `se ka` as the single paired voice |
 | Object particle | `ku` stands once in a clause, at the outer edge of the object phrase, or of the complement of `nai` or `kelu`, and before the Slot 1 stack; an adjunct after it, or a preposition before it, is an error (`PHS118`); it has no place in a passive clause (`PHS119`) |
 | Slot 2 | Wider scope comes first, a noun phrase uses one quantity strategy, `lo` cannot double, `mo ko` keeps its fixed order, `lo ha` or `lo ra` is licensed only as a bare plural pronoun, and a deictic standing alone is a whole phrase, so `ku`, `we`, `li`, or a second deictic after it opens the next one (`ha ku lopia nila`, `ha ra nila`); `we` and `li` on a verb stand before the Slot 1 stack, never between it and the verb (`PHS106`) |
-| Complements | `tha ... tho`, `pha ... pho`, and `sha ... sho` balance and nest; every embedded question takes `pha ... pho`; `wa` stays out of that frame; quotations close on one of the four canonical speech or hearing verbs |
+| Complements | `tha ... tho`, `phe ... pho`, and `sha ... sho` balance and nest; every embedded question takes `phe ... pho`; `wa` stays out of that frame; quotations close on one of the four canonical speech or hearing verbs |
 | Dependent material | Relative, adverbial, purpose, and conditional material precedes what it modifies; a `lu` condition is a complete sentence before its consequence; `pheo` and `phoe` stand over a clause or a time phrase and over no other noun or bare `ha` or `ra` (`PHS062`); the preposition `tei` may open a clause before the main clause, and after a subject it takes a noun phrase only |
 | Being and becoming | The predicative complement precedes the Slot 1 stack and `nai` or `kelu`; manner remains immediately before the final verb |
 | Relations and number | Prepositions receive an object before the predicate stack, exact numerals descend through each scale once, and classifiers appear only where the numeral system licenses them |
@@ -61,7 +61,7 @@ Diagnostic codes begin with `PHS`. They are stable enough for regression tests a
 
 `PHS062` reads a time phrase narrowly: a time noun at the head, with nothing before it except counts, quantifiers, adjectives, Slot 2 particles, or a relative clause. Inside a clause the check stops at the first time noun it reaches, so `phoe kelua nurome` (before the morning meal) passes as `phoe kelua`; that shape still needs a reader.
 
-`PHS085` catches the clearest missing question frame: a top-level gap-word is followed by a visibly finite inner predicate and then a matrix predicate. The diagnostic points back to `pha ... pho` without pretending that every unmarked verb has a known valency.
+`PHS085` catches the clearest missing question frame: a top-level gap-word is followed by a visibly finite inner predicate and then a matrix predicate. The diagnostic points back to `phe ... pho` without pretending that every unmarked verb has a known valency.
 
 ## Order advisories
 
@@ -145,7 +145,7 @@ The figures are for watching a trend, text by text. A row usually changes only w
 
 The parser knows grammar, not the English translation beside it. It cannot decide whether an evidential claim is warranted, whether an honorific tells the truth about a relationship, or whether a source sentence has been translated faithfully.
 
-Some attachment remains ambiguous on the Phi surface. A clause-initial pronoun can head a possessive phrase when later structure forces that reading, while event nouns and quality nouns retain their verb or adjective spelling. Embedded questions no longer add another uncertain boundary: `pha` opens the complete question and `pho` returns the listener to the surrounding clause. The parser accepts any legal surface parse instead of inventing semantic valency. It can enforce `misa` against a visible preposition, complement frame, or Slot 1 stack, but a bare noun chain may admit more than one legal subject-object reading. A sentence whose intended object order depends only on the English translation still needs a human reading; the order advisories above collect the two commonest cases for that reading. The machine catches determinate modifier-first failures and leaves genuine lexical ambiguity visible.
+Some attachment remains ambiguous on the Phi surface. A clause-initial pronoun can head a possessive phrase when later structure forces that reading, while event nouns and quality nouns retain their verb or adjective spelling. Embedded questions no longer add another uncertain boundary: `phe` opens the complete question and `pho` returns the listener to the surrounding clause. The parser accepts any legal surface parse instead of inventing semantic valency. It can enforce `misa` against a visible preposition, complement frame, or Slot 1 stack, but a bare noun chain may admit more than one legal subject-object reading. A sentence whose intended object order depends only on the English translation still needs a human reading; the order advisories above collect the two commonest cases for that reading. The machine catches determinate modifier-first failures and leaves genuine lexical ambiguity visible.
 
 ## Corpus adoption
 

@@ -46,12 +46,12 @@ Both express the same meaning; the second is easier to follow.
 Wondering about wondering:
 
 ```
-mia pha thia pha shia so turema pho phaelo pho remo
+mia phe thia phe shia so turema pho phaelo pho remo
 1SG INT.COMP 2SG INT.COMP 3SG FUT return INT.COMP.CLOSE feel INT.COMP.CLOSE think
 (I'm thinking about whether you wonder whether they will return.)
 ```
 
-Each `pha` pairs with its own `pho`.
+Each `phe` pairs with its own `pho`.
 
 ## Mixing complementizer types
 
@@ -60,24 +60,24 @@ Different complementizer types can nest within each other:
 ### Declarative inside interrogative
 
 ```
-mia pha thia tha shia to wepu tho sano pho phaelo
+mia phe thia tha shia to wepu tho sano pho phaelo
 1SG INT.COMP 2SG DECL.COMP 3SG PST go DECL.COMP.CLOSE know INT.COMP.CLOSE feel
 (I wonder whether you know that they left.)
 ```
 
 Structure:
 ```
-mia pha [thia tha [shia to wepu] tho sano] pho phaelo
+mia phe [thia tha [shia to wepu] tho sano] pho phaelo
     └───────────────────────────────────────────────┘
               └──────────────────────┘
 ```
 
-The `tha`/`tho` pair is inside the `pha`/`pho` pair.
+The `tha`/`tho` pair is inside the `phe`/`pho` pair.
 
 ### Interrogative inside declarative
 
 ```
-mia tha thia pha shia to wepu pho phaelo tho sano
+mia tha thia phe shia to wepu pho phaelo tho sano
 1SG DECL.COMP 2SG INT.COMP 3SG PST go INT.COMP.CLOSE feel DECL.COMP.CLOSE know
 (I know that you wonder whether they left.)
 ```
@@ -117,10 +117,10 @@ Here, the relative clause contains an embedded declarative. The structure:
 
 The head noun `miona` closes the relative clause and supplies the missing subject inside the embedded statement: the gap a relative clause leaves may sit inside a complement frame, as it does here. The `tha`/`tho` pair is fully contained within the relative clause.
 
-### Relative clause with `pha`/`pho`
+### Relative clause with `phe`/`pho`
 
 ```
-whu pha melu so turema pho thilou miona
+whu phe melu so turema pho thilou miona
 REL INT.COMP friend FUT return INT.COMP.CLOSE inquire person
 (the person who asks whether the friend will return)
 ```
@@ -154,10 +154,10 @@ mia tha [[whu nophi kealo] miona to wepu] tho sano
 
 The relative clause `whu nophi kealo` modifies `miona`, and the whole noun phrase is subject of the embedded clause.
 
-### `pha`/`pho` containing relative clause
+### `phe`/`pho` containing relative clause
 
 ```
-mia pha whu mia to nila shelu shewo nai pho phaelo
+mia phe whu mia to nila shelu shewo nai pho phaelo
 1SG INT.COMP REL 1SG PST see book true be INT.COMP.CLOSE feel
 (I wonder whether the book that I saw is true.)
 ```
@@ -185,7 +185,7 @@ mia tha shia towe nai tho sano nela mia tha shia so turema tho nohero
 ### Different embedding types in sequence
 
 ```
-mia tha shia towe nai tho sano thona mia pha shia so turema pho ma sano
+mia tha shia towe nai tho sano thona mia phe shia so turema pho ma sano
 1SG DECL.COMP 3SG well be DECL.COMP.CLOSE know ADVRS 1SG INT.COMP 3SG FUT return INT.COMP.CLOSE NEG know
 (I know that they are well, but I don't know whether they will return.)
 ```
@@ -198,7 +198,7 @@ When encountering or producing complex nested structures:
 
 ### For comprehension
 
-Track the openers: each time you hear `tha`, `pha`, or `sha`, note that a clause has opened. Each `tho`, `pho`, or `sho` closes the most recent unmatched opener of the same type. The verb after the outermost closer is the main verb. Then build meaning from the inside out: understand the innermost clause first, and see how it functions in the next level out.
+Track the openers: each time you hear `tha`, `phe`, or `sha`, note that a clause has opened. Each `tho`, `pho`, or `sho` closes the most recent unmatched opener of the same type. The verb after the outermost closer is the main verb. Then build meaning from the inside out: understand the innermost clause first, and see how it functions in the next level out.
 
 ### For production
 
@@ -221,7 +221,7 @@ For the ambitious learner, here are grammatically correct but demanding examples
 ### Three-level mixed nesting
 
 ```
-mia tha thia pha shia tha melu so turema tho sano pho phaelo tho shelomu
+mia tha thia phe shia tha melu so turema tho sano pho phaelo tho shelomu
 1SG DECL.COMP 2SG INT.COMP 3SG DECL.COMP friend FUT return DECL.COMP.CLOSE know INT.COMP.CLOSE feel DECL.COMP.CLOSE understand
 (I understand that you wonder whether they know that the friend will return.)
 ```

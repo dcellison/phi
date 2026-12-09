@@ -118,7 +118,7 @@ PHL002	melu	texts/news_from_nowhere/chapter_02.md	1	mia newu melu mua ra shemu r
 PHL002	mia	texts/news_from_nowhere/chapter_03.md	1	lu thia mia tawi remo ka ma sano nela thia mia muo thia newu mioru sano ka ma wepu.
 PHL002	mia	texts/news_from_nowhere/chapter_03.md	1	mia tha shia mia phea la shelu riola miona nila tho sano.
 PHL002	mia	texts/news_from_nowhere/chapter_03.md	1	shia mia phea whu wi lau wi phoi wi shao wi torua phelu miona to ki nila.
-PHL002	miona	texts/news_from_nowhere/chapter_05.md	1	shia phirae miona wei pha roa ha remole lo mo ko welao shelu nai pho po reshi thilou.
+PHL002	miona	texts/news_from_nowhere/chapter_05.md	1	shia phirae miona wei phe roa ha remole lo mo ko welao shelu nai pho po reshi thilou.
 PHL002	miona	texts/news_from_nowhere/chapter_05.md	1	whekai mia lumani miona wei thia ha so mo solae.
 PHL002	mioru	texts/solarpunk_manifesto.md	1	shia kerui welisha mioru nela phea muila patoku muralo mioru shemoli.
 PHL002	mirae	texts/news_from_nowhere/chapter_04.md	1	shai mia lo mirae lue shia to rato mia shia to hea.
@@ -172,7 +172,7 @@ PHL003	phoa	texts/news_from_nowhere/chapter_03.md	1	wa mia ha ho phoa.
 PHL003	phoa	texts/news_from_nowhere/chapter_03.md	1	wei lo mia we ha phoa.
 PHL003	remo	texts/news_from_nowhere/chapter_03.md	1	mia ha ke remo.
 PHL003	remo	texts/news_from_nowhere/chapter_03.md	1	ne kulo sha thia ha shewo remo.
-PHL003	remo	texts/news_from_nowhere/chapter_03.md	1	shia sha thia pha mia wia torua phelu pho remo.
+PHL003	remo	texts/news_from_nowhere/chapter_03.md	1	shia sha thia phe mia wia torua phelu pho remo.
 PHL003	rinu	texts/news_from_nowhere/chapter_02.md	1	mia tha mia roa mia teku nila tho rinu.
 PHL003	sano	texts/news_from_nowhere/chapter_03.md	1	mia sha mia we ha nomei nuwi ma sano.
 PHL003	whano	texts/news_from_nowhere/chapter_02.md	1	mia sha repha wia torua to ki whano.

@@ -19,12 +19,12 @@ POST short moment PL 1SG LOC REL THROUGH PROX place go large path PST go.
 (Soon we were on the great road that went through this place.)
 morris: "and were soon in the main road that runs through Hammersmith."
 
-lu he mia lue sio luphore lokue ma shua. mia pha mia kua nai pho po ma kethira.
+lu he mia lue sio luphore lokue ma shua. mia phe mia kua nai pho po ma kethira.
 COND IRR 1SG ABL BESIDE river place NEG come. 1SG INT.COMP 1SG where be INT.COMP.CLOSE POT NEG infer.
 (Had I not come from the riverside, I could not have inferred where I was.)
 morris: "But I should have had no guess as to where I was, if I had not started from the waterside;"
 
-lao serao ruela to te nai mia pha mia kua nai pho po ma kethira.
+lao serao ruela to te nai mia phe mia kua nai pho po ma kethira.
 BECAUSE old path PST CESS be 1SG INT.COMP 1SG where be INT.COMP.CLOSE POT NEG infer.
 (Because the old road had ceased to exist, I could not infer where I was.)
 morris: "for King Street was gone,"
@@ -297,7 +297,7 @@ morris: "as they were full of very tempting-looking country produce."
 ## shela wile lokue ponu — The theatre doors
 
 ```
-mia sha lao mia ha nuwi nila mia lila pha ha wisola lokue nai pho thilou ralu nai sho to haolu.
+mia sha lao mia ha nuwi nila mia lila phe ha wisola lokue nai pho thilou ralu nai sho to haolu.
 1SG QUOT.COMP BECAUSE 1SG PROX clear see 1SG PURP INT.COMP PROX exchange place be INT.COMP.CLOSE inquire free be QUOT.COMP.CLOSE PST speak.
 (I said, "Since I see this clearly, I need not ask whether this is an exchange-place.")
 morris: "I said, \"I need not ask if this is a market, for I see clearly that it is;"
@@ -443,12 +443,12 @@ morris: "\"I ask because I do not see any of the country-looking people I should
 ## lewonu phewani — The valley neighbours
 
 ```
-ne kulo sha mia pha thia hina kire miona po nila pho ma shelomu sho to haolu.
+ne kulo sha mia phe thia hina kire miona po nila pho ma shelomu sho to haolu.
 NAME kulo QUOT.COMP 1SG INT.COMP 2SG what shape person POT see INT.COMP.CLOSE NEG understand QUOT.COMP.CLOSE PST speak.
 (Guide said, "I do not understand what sort of people you might see.")
 morris: "\"I don't understand,\" said he, \"what kind of people you would expect to see;"
 
-mia pha thia kosha miona phelui hina reo pho we ma shelomu.
+mia phe thia kosha miona phelui hina reo pho we ma shelomu.
 1SG INT.COMP 2SG field person word what meaning INT.COMP.CLOSE ALSO NEG understand.
 (I also do not understand what the words "field people" mean to you.)
 morris: "nor quite what you mean by 'country' people."

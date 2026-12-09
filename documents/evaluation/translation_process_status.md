@@ -76,34 +76,34 @@ fa7b83570ddbcfcd79fabb88b57af2ed86e5ed8228bbcb67374305bfeec2f5ce
 
 ### sileta kenua wireo moenu lo sherewa: A Solarpunk Manifesto
 
-D106 certified this document in [PR #694](https://github.com/dcellison/phi/pull/694) on 2026-08-02. The freeze contains 38 aligned Phi units, and its `solarpunk` citations reconstruct 4,538 normalized source characters exactly. Anonymous derivation audits exposed source-side faults; every affected unit was repaired before the final freeze and derived again, with further source-blind passes replacing grouping and naturalness failures. D146 on 2026-12-07 renamed 10 word forms that occur in this text (`keru` to `kerui`, `kolua` to `kolame`, `lunai` to `lunale`, `naweri` to `rilano`, `pharomu` to `sulema`, `phenui` to `phenima`, `phiro` to `phirole`, `sena` to `senami`, `sheru` to `sheramu`, `wiroa` to `wirona`). The change is a rename only: both digests were frozen again over the renamed Phi, and the glosses and English, which give meanings and not forms, stand as derived. D148 on 2026-12-09 renamed 2 more word forms that occur in this text (`phena` to `phenale`, `thei` to `tae`), again a rename only, and both digests were frozen again on the same terms.
+D106 certified this document in [PR #694](https://github.com/dcellison/phi/pull/694) on 2026-08-02. The freeze contains 38 aligned Phi units, and its `solarpunk` citations reconstruct 4,538 normalized source characters exactly. Anonymous derivation audits exposed source-side faults; every affected unit was repaired before the final freeze and derived again, with further source-blind passes replacing grouping and naturalness failures. D146 on 2026-12-07 renamed 10 word forms that occur in this text (`keru` to `kerui`, `kolua` to `kolame`, `lunai` to `lunale`, `naweri` to `rilano`, `pharomu` to `sulema`, `phenui` to `phenima`, `phiro` to `phirole`, `sena` to `senami`, `sheru` to `sheramu`, `wiroa` to `wirona`). The change is a rename only: both digests were frozen again over the renamed Phi, and the glosses and English, which give meanings and not forms, stand as derived. D148 on 2026-12-09 renamed 2 more word forms that occur in this text (`phena` to `phenale`, `thei` to `tae`), again a rename only, and both digests were frozen again on the same terms. D152 on 2026-12-09 moved the question opener from `pha` to `phe`, which occurs in this text. The change is again a rename only, and both digests were frozen again on the same terms.
 
 Frozen Phi SHA-256:
 
 ```text
-74bbafe87cf20b44a204b78e0600bda8ced4b4eefbc327e64b4f637cc883ead8
+c3039fa84b466aa93086a4ac3dc1024b32297140a916d40d93d61bb774c2d824
 ```
 
 Published aligned-layer SHA-256:
 
 ```text
-aa9ceedd2d33ae45229532ca44f4cad65babd6afc54526fbb3402dd62dd2293e
+ddffcaf6bb61fce3bc7ee45b34d54ccbc845d20ef0308bd7499c7955c58fb2a6
 ```
 
 ### nitho howeli nela sileta — The North Wind and the Sun
 
-D127 certified this document in [PR #725](https://github.com/dcellison/phi/pull/725) on 2026-11-24. The freeze contains 17 aligned Phi units, and its `aesop` citations reconstruct 1,172 normalized source characters exactly. Two lines rejected during assembly were derived again from anonymous Phi units in a second source-blind context. D103 first certified this text in PR #691 on 2026-08-02. The present record follows one unit, in which `pheo` over a bare `ha` gave way to plain narrative order; a fresh anonymous context derived that unit again and a second one checked it. The other sixteen units are unchanged. D146 on 2026-12-07 renamed 2 word forms that occur in this text (`keru` to `kerui`, `thero` to `therona`). The change is a rename only: both digests were frozen again over the renamed Phi, and the glosses and English, which give meanings and not forms, stand as derived. D148 on 2026-12-09 renamed 1 more word form that occurs in this text (`phena` to `phenale`), again a rename only, and both digests were frozen again on the same terms.
+D127 certified this document in [PR #725](https://github.com/dcellison/phi/pull/725) on 2026-11-24. The freeze contains 17 aligned Phi units, and its `aesop` citations reconstruct 1,172 normalized source characters exactly. Two lines rejected during assembly were derived again from anonymous Phi units in a second source-blind context. D103 first certified this text in PR #691 on 2026-08-02. The present record follows one unit, in which `pheo` over a bare `ha` gave way to plain narrative order; a fresh anonymous context derived that unit again and a second one checked it. The other sixteen units are unchanged. D146 on 2026-12-07 renamed 2 word forms that occur in this text (`keru` to `kerui`, `thero` to `therona`). The change is a rename only: both digests were frozen again over the renamed Phi, and the glosses and English, which give meanings and not forms, stand as derived. D148 on 2026-12-09 renamed 1 more word form that occurs in this text (`phena` to `phenale`), again a rename only, and both digests were frozen again on the same terms. D152 on 2026-12-09 moved the question opener from `pha` to `phe`, which occurs in this text. The change is again a rename only, and both digests were frozen again on the same terms.
 
 Frozen Phi SHA-256:
 
 ```text
-f0a98c18bb6158d1680cf9080f1b89a4509bb8d4e4e7a49597008880f97e3087
+b7ac71a950a863b0c35d9b64d13ea1536f37e0ba800b46502d434874ccb19bcc
 ```
 
 Published aligned-layer SHA-256:
 
 ```text
-b9d4bfb45176ac7907664fe234e847c72f0a2ead5854c6cfa351f62866c65e5e
+a013528a088a2728ad4bd3b456617393ac61e52cb95a08d5587a610620d93a7b
 ```
 
 ### theula miona — Article 1 of the Universal Declaration of Human Rights
@@ -172,18 +172,18 @@ Published aligned-layer SHA-256:
 
 ### wuloe wetha tupiwa — The Velveteen Rabbit
 
-D127 certified this document in [PR #725](https://github.com/dcellison/phi/pull/725) on 2026-11-24. The freeze contains 426 aligned Phi units, and its `williams` citations reconstruct 20,296 normalized source characters exactly. D111 first certified this text in PR #700 on 2026-08-03 from a complete fresh derivation with targeted repairs, and D124 recertified it in PR #723 after a five-unit repair of `pheo` over the bare noun `thena`. The present record follows six further units: `pheo` over a meal noun and `phoe` over a bare demonstrative become clauses, and four neighbouring units that source-blind readers had doubted are repaired. The affected glosses and English were discarded, fresh anonymous contexts derived and independently checked every repaired unit, and one unit took a second repair and a second fresh derivation. The other 415 units are unchanged since D111. D146 on 2026-12-07 renamed 10 word forms that occur in this text (`keru` to `kerui`, `kolua` to `kolame`, `molu` to `molune`, `nuora` to `nuore`, `phero` to `pheroni`, `seru` to `seruni`, `sheru` to `sheramu`, `sorui` to `sorule`, `thero` to `therona`, `thoru` to `thoruna`). The change is a rename only: both digests were frozen again over the renamed Phi, and the glosses and English, which give meanings and not forms, stand as derived. D148 on 2026-12-09 renamed 2 more word forms that occur in this text (`phena` to `phenale`, `thei` to `tae`), again a rename only, and both digests were frozen again on the same terms.
+D127 certified this document in [PR #725](https://github.com/dcellison/phi/pull/725) on 2026-11-24. The freeze contains 426 aligned Phi units, and its `williams` citations reconstruct 20,296 normalized source characters exactly. D111 first certified this text in PR #700 on 2026-08-03 from a complete fresh derivation with targeted repairs, and D124 recertified it in PR #723 after a five-unit repair of `pheo` over the bare noun `thena`. The present record follows six further units: `pheo` over a meal noun and `phoe` over a bare demonstrative become clauses, and four neighbouring units that source-blind readers had doubted are repaired. The affected glosses and English were discarded, fresh anonymous contexts derived and independently checked every repaired unit, and one unit took a second repair and a second fresh derivation. The other 415 units are unchanged since D111. D146 on 2026-12-07 renamed 10 word forms that occur in this text (`keru` to `kerui`, `kolua` to `kolame`, `molu` to `molune`, `nuora` to `nuore`, `phero` to `pheroni`, `seru` to `seruni`, `sheru` to `sheramu`, `sorui` to `sorule`, `thero` to `therona`, `thoru` to `thoruna`). The change is a rename only: both digests were frozen again over the renamed Phi, and the glosses and English, which give meanings and not forms, stand as derived. D148 on 2026-12-09 renamed 2 more word forms that occur in this text (`phena` to `phenale`, `thei` to `tae`), again a rename only, and both digests were frozen again on the same terms. D152 on 2026-12-09 moved the question opener from `pha` to `phe`, which occurs in this text. The change is again a rename only, and both digests were frozen again on the same terms.
 
 Frozen Phi SHA-256:
 
 ```text
-f0192ac4a2b37154b4b7dcba0b453a80fa72db873deacbb109a94c94d9b5dd26
+0701d07cdb9c61eb8184e244e8158b32dbde3b9d5b5495c01ba782bcf40ee179
 ```
 
 Published aligned-layer SHA-256:
 
 ```text
-2fb5ae27558cc82f4bb9c035c3fefb5e56eaee04705a64492f78762c0d6962a1
+c590391d6e47cfd5db4e28ec332ca5f2d5ba48e7a171a500653bb42c5ccdf849
 ```
 
 ### lothea — On Love
@@ -220,18 +220,18 @@ c86788c141c938f8353bb5feda9a3f996f0b07d0649af36b73b38b0ca2a8d4c6
 
 ### loa — On Giving
 
-D119 certified this document in [PR #714](https://github.com/dcellison/phi/pull/714) on 2026-08-06. The freeze contains 32 aligned Phi units, and its `gibran` citations reconstruct 2,746 normalized source characters exactly. A complete anonymous derivation and independent risk audit exposed participant, possession, relative-role, and attachment faults. Every affected English layer was discarded before its Phi unit changed; fresh unit-scoped contexts then derived and checked each repair while unchanged unit hashes retained their settled readings. D146 on 2026-12-07 renamed 3 word forms that occur in this text (`molu` to `molune`, `naweri` to `rilano`, `thoru` to `thoruna`). The change is a rename only: both digests were frozen again over the renamed Phi, and the glosses and English, which give meanings and not forms, stand as derived.
+D119 certified this document in [PR #714](https://github.com/dcellison/phi/pull/714) on 2026-08-06. The freeze contains 32 aligned Phi units, and its `gibran` citations reconstruct 2,746 normalized source characters exactly. A complete anonymous derivation and independent risk audit exposed participant, possession, relative-role, and attachment faults. Every affected English layer was discarded before its Phi unit changed; fresh unit-scoped contexts then derived and checked each repair while unchanged unit hashes retained their settled readings. D146 on 2026-12-07 renamed 3 word forms that occur in this text (`molu` to `molune`, `naweri` to `rilano`, `thoru` to `thoruna`). The change is a rename only: both digests were frozen again over the renamed Phi, and the glosses and English, which give meanings and not forms, stand as derived. D152 on 2026-12-09 moved the question opener from `pha` to `phe`, which occurs in this text. The change is again a rename only, and both digests were frozen again on the same terms.
 
 Frozen Phi SHA-256:
 
 ```text
-42870e0dab2bf84776bd339b923cc69eaff8370e4b4f0ef97d96772f2d69a9ad
+62667a8e28dc4b79a605db9dd519547f8f9a9e71891a625ad1eb2e4095ea5e20
 ```
 
 Published aligned-layer SHA-256:
 
 ```text
-4baa255d16a6dd51f59933a50279afad21ae1fda44ebddab37ca23157b5906e9
+5cba06ec2d97a239bc2eaf8853888b8a5c4506dd2ec8d170a89126f6e66eb57a
 ```
 
 ### nophi lue mawha lokue — News from Nowhere, ch. 1: Discussion and Bed

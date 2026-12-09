@@ -5,7 +5,7 @@
 | Type | Opener | Closer | Gloss | Function |
 |------|--------|--------|-------|----------|
 | Declarative | `tha` | `tho` | DECL.COMP / DECL.COMP.CLOSE | Embeds statements (that...) |
-| Interrogative | `pha` | `pho` | INT.COMP / INT.COMP.CLOSE | Embeds questions (whether...) |
+| Interrogative | `phe` | `pho` | INT.COMP / INT.COMP.CLOSE | Embeds questions (whether...) |
 | Quotative | `sha` | `sho` | QUOT.COMP / QUOT.COMP.CLOSE | Preserves exact words ("...") |
 
 ## The relativizer
@@ -39,11 +39,11 @@ mia tha shia to wepu tho shelomu
 ### Interrogative embedding
 
 ```
-[Subject] pha [Embedded question] pho [Main verb]
+[Subject] phe [Embedded question] pho [Main verb]
 ```
 
 ```
-mia pha shia to wepu pho phaelo
+mia phe shia to wepu pho phaelo
 1SG INT.COMP 3SG PST go INT.COMP.CLOSE feel
 (I wonder whether they left.)
 ```
@@ -88,12 +88,12 @@ REL story create person
 - `shia tha shia wepu tho to haolu` = They said that they were leaving.
 - `shia sha mia wepu sho to haolu` = They said: "I am leaving."
 
-### `pha`/`pho` vs. `wa` vs. `lu`
+### `phe`/`pho` vs. `wa` vs. `lu`
 
 | Word | Function | Example |
 |------|----------|---------|
 | `wa` | Direct question (expects answer) | `wa thia wepu` = Are you leaving? |
-| `pha`/`pho` | Embedded question (content of wondering) | `mia pha thia wepu pho phaelo` = I wonder whether you're leaving. |
+| `phe`/`pho` | Embedded question (content of wondering) | `mia phe thia wepu pho phaelo` = I wonder whether you're leaving. |
 | `lu` | Conditional (if-then) | `lu thia wepu. mia so ma towe phaelo` = If you leave, I won't feel well. |
 
 ---
@@ -102,7 +102,7 @@ REL story create person
 
 1. **Each opener requires its own closer**
    - Every `tha` needs one `tho`
-   - Every `pha` needs one `pho`
+   - Every `phe` needs one `pho`
    - Every `sha` needs one `sho`
 
 2. **Closers match in reverse order**
@@ -114,7 +114,7 @@ REL story create person
 
 **Nested example:**
 ```
-mia tha thia pha shia wepu pho phaelo tho shelomu
+mia tha thia phe shia wepu pho phaelo tho shelomu
     └─────────────────────────────────────────┘
               └───────────────────┘
 ```
@@ -136,7 +136,7 @@ mia tha thia pha shia wepu pho phaelo tho shelomu
 | `hea` | hear | I hear that... |
 | `haolu` | speak | They said that... |
 
-### With `pha`/`pho` (questions)
+### With `phe`/`pho` (questions)
 
 | Verb | Meaning | Example translation |
 |------|---------|---------------------|
@@ -154,14 +154,15 @@ mia tha thia pha shia wepu pho phaelo tho shelomu
 
 ---
 
-## The `-a`/`-o` pattern
+## The vowel pattern
 
 Phi uses a consistent vowel pattern:
 
-- **`-a` endings open** (men**a**, wel**a**, shol**a**, ren**a**)
-- **`-o` endings close** (men**o**, wel**o**, shol**o**)
+- **`-o` endings close** (th**o**, ph**o**, sh**o**)
+- **`-a` endings open** (th**a**, sh**a**)
+- **`phe` opens a question**, on a vowel of its own so that it is never taken for `tha`
 
-**Learn once, apply everywhere.**
+`whu` takes none of these vowels, because no word closes it.
 
 ---
 
@@ -169,7 +170,7 @@ Phi uses a consistent vowel pattern:
 
 Before finalizing an embedded clause:
 
-- [ ] Opener present (`tha`, `pha`, `sha`, or `whu`)
+- [ ] Opener present (`tha`, `phe`, `sha`, or `whu`)
 - [ ] Closer present if required (`tho`, `pho`, `sho`)
 - [ ] Closer positioned correctly (after embedded verb, before main verb)
 - [ ] No closer after `whu` (noun closes it)
@@ -185,7 +186,7 @@ Before finalizing an embedded clause:
 |------|-----|------------------|
 | `tha` | /ˈθä/ | teeth and breath, then a wide open jaw |
 | `tho` | /ˈθo̞/ | the same breath, rounded shut |
-| `pha` | /ˈɸä/ | air between the lips, deciding nothing |
+| `phe` | /ˈɸe̞/ | air between the lips, deciding nothing |
 | `pho` | /ˈɸo̞/ | the lips closing back toward where they began |
 | `sha` | /ˈʃä/ | a hiss like speech through a wall |
 | `sho` | /ˈʃo̞/ | the borrowed words handed back |
@@ -213,7 +214,7 @@ The right column is a mnemonic, one speaker's way of hearing the family. The sou
 
 **Nesting**: Placing one embedded clause inside another.
 
-**Opener**: The first element of a complementizer pair that marks where embedded content begins. (`tha`, `pha`, `sha`)
+**Opener**: The first element of a complementizer pair that marks where embedded content begins. (`tha`, `phe`, `sha`)
 
 **Quotative**: Exact quotation; preserving someone's words verbatim. Uses `sha`/`sho`.
 

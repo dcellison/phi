@@ -111,7 +111,7 @@
     },
     "pamphlets/complementizers/01_understanding_embedded_clauses.md": {
       "section_level": 2,
-      "shape": "h1,2,2,2,2,2,2,2,2;t4x3;f3,2,3,3;q-;u3,2,2,1,2;o-;r0;s-",
+      "shape": "h1,2,2,2,2,2,2,2,2;t4x3;f3,2,3,3;q-;u3,2,2,1,3;o-;r0;s-",
       "variant": "lesson"
     },
     "pamphlets/complementizers/02_logic_of_openers_closers.md": {
@@ -124,7 +124,7 @@
       "shape": "h1,2,2,2,3,3,3,3,2,3,3,3,3,2,2,3,3,2,3,3,3,3,2,2,3,3,2,2,3,3,3,2,2;t-;f1,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3;q-;u3;o-;r0;s-",
       "variant": "lesson"
     },
-    "pamphlets/complementizers/04_interrogative_pha_pho.md": {
+    "pamphlets/complementizers/04_interrogative_phe_pho.md": {
       "section_level": 2,
       "shape": "h1,2,2,2,3,3,3,3,2,3,3,3,3,3,2,3,3,3,3,2,2,3,3,2,3,3,3,2,2,2,2,3,3,3,2,2;t3x3;f1,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3;q-;u3;o-;r0;s-",
       "variant": "lesson"
@@ -150,7 +150,7 @@
     },
     "pamphlets/complementizers/09_appendix.md": {
       "section_level": 2,
-      "shape": "h1,2,2,2,2,3,3,3,3,2,3,3,2,2,3,3,3,2,2,2,2,2;t5x3,4x1,4x1,3x3,3x3,3x8,3x4,3x2,3x7;f1,3,1,3,1,3,1,3,3;q-;u2,7,5;o1,1,1;r9;s1,2,3",
+      "shape": "h1,2,2,2,2,3,3,3,3,2,3,3,2,2,3,3,3,2,2,2,2,2;t5x3,4x1,4x1,3x3,3x3,3x8,3x4,3x2,3x7;f1,3,1,3,1,3,1,3,3;q-;u3,7,5;o1,1,1;r9;s1,2,3",
       "variant": "appendix"
     },
     "pamphlets/coordination/00_title.md": {

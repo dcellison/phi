@@ -135,7 +135,7 @@ T: lu mia waeli ma nai. mia tha thia kau neri sila tholupi mia po kolame tho les
 COND 1SG conscious NEG be. 1SG DECL.COMP 2SG ALL cool community room 1SG POT carry DECL.COMP.CLOSE consent.
 (If I am not conscious, I consent that you may carry me to the cool community room.)
 
-S: mia ha lesawi lilea. lu thia waeli ma nai. mia kau neri sila tholupi thia po kolame. lu thia waeli nai nela thia po lonae. mia pha thia ha kolame lesawi pho thilou. wa ha norui telua nai.
+S: mia ha lesawi lilea. lu thia waeli ma nai. mia kau neri sila tholupi thia po kolame. lu thia waeli nai nela thia po lonae. mia phe thia ha kolame lesawi pho thilou. wa ha norui telua nai.
 1SG PROX consent clarify. COND 2SG conscious NEG be. 1SG ALL cool community room 2SG POT carry. COND 2SG conscious be COORD 2SG POT respond. 1SG INT.COMP 2SG PROX carry consent INT.COMP.CLOSE inquire. Q PROX boundary accurate be.
 (I clarify this consent. If you are not conscious, I may carry you to the cool community room. If you are conscious and can respond, I ask whether you consent to this carrying. Is this boundary accurate?)
 

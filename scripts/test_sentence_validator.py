@@ -68,7 +68,7 @@ class SentenceParserTest(unittest.TestCase):
             "pi wa thia po naphe.",
             "pi no ponu tapu.",
             "wa whekai thia ma sano.",
-            "wa mia pha sua to wepu pho sano.",
+            "wa mia phe sua to wepu pho sano.",
             "thia hina nila.",
         ):
             with self.subTest(text=text):
@@ -118,16 +118,16 @@ class SentenceParserTest(unittest.TestCase):
     def test_complement_frames(self):
         for text in (
             "siora tha ne sulae so shua tho shane.",
-            "lopia pha pheralu so lepa pho ma sano.",
+            "lopia phe pheralu so lepa pho ma sano.",
             "mia sha muila theula howela sho ro haolu.",
             "mia sha kia. thia nosa hina phaelo sho to thilou.",
-            "mia tha shia pha pheralu lepa pho sano tho remo.",
+            "mia tha shia phe pheralu lepa pho sano tho remo.",
             "mia tha mia sha wa ha nai sho haolu tho to thueli.",
-            "mia pha sua to wepu pho sano.",
-            "tupiwa pha keli mue kua whano pho to laeno nila.",
-            "pha lo mia thela kau ha wireo kamo pho we shia reo nai.",
-            "mia tha shia pha sua to wepu pho sano tho remo.",
-            "mia pha shia pha sua to wepu pho sano pho phaelo.",
+            "mia phe sua to wepu pho sano.",
+            "tupiwa phe keli mue kua whano pho to laeno nila.",
+            "phe lo mia thela kau ha wireo kamo pho we shia reo nai.",
+            "mia tha shia phe sua to wepu pho sano tho remo.",
+            "mia phe shia phe sua to wepu pho sano pho phaelo.",
             "mia sha wa shia to wepu sho to haolu.",
         ):
             with self.subTest(text=text):
@@ -269,8 +269,8 @@ class SentenceParserTest(unittest.TestCase):
     def test_complement_errors(self):
         self.assertInvalid("mia tha shia wepu sano.", "PHS022")
         self.assertInvalid("mia tha shia wepu pho sano.", "PHS021")
-        self.assertValid("mia pha shia hina rinu pho sano.")
-        self.assertInvalid("mia pha wa shia rinu pho sano.", "PHS082")
+        self.assertValid("mia phe shia hina rinu pho sano.")
+        self.assertInvalid("mia phe wa shia rinu pho sano.", "PHS082")
         self.assertInvalid("mia tha wa shia to wepu tho sano.", "PHS083")
         self.assertInvalid("mia tha sua to shua tho sano.", "PHS084")
         result = self.assertInvalid("mia sua to shua sano.", "PHS085")
@@ -312,9 +312,9 @@ class SentenceParserTest(unittest.TestCase):
 
     def test_one_gap_per_content_question(self):
         self.assertInvalid("mia sua hina nila.", "PHS056")
-        self.assertInvalid("mia pha sua hina to nila pho sano.", "PHS056")
+        self.assertInvalid("mia phe sua hina to nila pho sano.", "PHS056")
         self.assertValid("sua shua nela shia hina phelu.")
-        self.assertValid("mia hina pha shia sua to nila pho remo.")
+        self.assertValid("mia hina phe shia sua to nila pho remo.")
 
     def test_every_structured_lexicon_example_parses(self):
         failures = []

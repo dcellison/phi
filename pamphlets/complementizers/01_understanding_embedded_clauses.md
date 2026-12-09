@@ -54,7 +54,7 @@ Phi makes all boundaries explicit. Every embedded clause gets both an opener and
 | Type | Opener | Closer | Function |
 |------|--------|--------|----------|
 | Declarative | `tha` | `tho` | Embeds statements (that...) |
-| Interrogative | `pha` | `pho` | Embeds questions (whether...) |
+| Interrogative | `phe` | `pho` | Embeds questions (whether...) |
 | Quotative | `sha` | `sho` | Preserves exact words ("...") |
 
 The opener announces what kind of content follows. The closer marks exactly where that content ends. The main verb then follows the closer, unambiguously.
@@ -109,10 +109,11 @@ Three verbs in sequence: `wepu`, `phaelo`, `shelomu`. Without the closers, parsi
 
 Phi uses a consistent phonetic pattern for complementizer pairs:
 
-- **Openers end in `-a`**: tha, pha, sha
 - **Closers end in `-o`**: tho, pho, sho
+- **Two openers end in `-a`**: tha, sha
+- **The question opener is `phe`**
 
-The vowel shift is not arbitrary decoration. `a` is the openest sound the mouth makes; `o` rounds the lips toward closure. Every time a frame opens or closes, the mouth acts out the boundary: jaw dropped at the opening, lips drawn round and nearly shut at the close. When you hear a complementizer ending in `-a`, something is opening. When you hear the same root ending in `-o`, it just closed.
+The vowel shift is not arbitrary decoration. `a` is the openest sound the mouth makes; `o` rounds the lips toward closure. Every time a frame opens or closes, the mouth acts out the boundary: jaw dropped at the opening, lips drawn round and nearly shut at the close. The question opener is the exception: `phe` opens on `e`, with the jaw half lowered, for a reason the next chapter gives. When you hear `tha`, `sha`, or `phe`, something is opening. When you hear the same breath ending in `-o`, it just closed.
 
 ## Cross-linguistic perspective
 

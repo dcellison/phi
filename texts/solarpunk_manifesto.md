@@ -13,7 +13,7 @@
 ### A movement and a question
 
 ```
-ha sileta kenua wireo moenu lo wireo weni nophi nela shela nela wetha senalu nela shaweri sila rinoka nai. shia pha lo whu miso thenoki punoa phea hina nai pho solae mesatu. shia pha lo mia thela mua ha wireo po kamo pho solae mesatu. shia ha keiro liona mesatu.
+ha sileta kenua wireo moenu lo wireo weni nophi nela shela nela wetha senalu nela shaweri sila rinoka nai. shia phe lo whu miso thenoki punoa phea hina nai pho solae mesatu. shia phe lo mia thela mua ha wireo po kamo pho solae mesatu. shia ha keiro liona mesatu.
 PROX sun energy future culture PL future imagine story COORD art COORD cloth style COORD advocate community project be. 3SG INT.COMP PL REL REFL sustain society AS what be INT.COMP.CLOSE explain try. 3SG INT.COMP PL 1SG how LOC PROX future POT arrive INT.COMP.CLOSE explain try. 3SG PROX way live try.
 (This solar-energy culture of the future takes shape in stories that imagine the future, art, textile style, and a community advocacy project. It tries to explain what societies that sustain themselves are like. It tries to explain how we can arrive in this future. It tries to live this way.)
 solarpunk: "Solarpunk is a movement in speculative fiction, art, fashion, and activism that seeks to answer and embody the question “what does a sustainable civilization look like, and how can we get there?”"
@@ -116,7 +116,7 @@ solarpunk: "The “punk” in Solarpunk is about rebellion, counterculture, post
 ### 5. Stories and movement
 
 ```
-ha moenu lo nophi moenu nela sila rinoka kolo nai. shia li lo nophi ma reo. shia reo pha lo mia thela kau ha wireo po kamo pho we pharune.
+ha moenu lo nophi moenu nela sila rinoka kolo nai. shia li lo nophi ma reo. shia reo phe lo mia thela kau ha wireo po kamo pho we pharune.
 PROX culture PL story culture COORD community project equal be. 3SG RESTR PL story NEG meaning. 3SG meaning INT.COMP PL 1SG how ALL PROX future POT arrive INT.COMP.CLOSE ALSO include.
 (This culture is equally a culture of stories and a community project. It does not mean stories alone. Its meaning also includes how we can arrive at this future.)
 solarpunk: "Solarpunk is a movement as much as it is a genre: it is not just about the stories, it is also about how we can get there."
@@ -395,7 +395,7 @@ solarpunk: "can happen. Now."
 ```
 sileta kenua wireo moenu lo sherewa.
 
-ha sileta kenua wireo moenu lo wireo weni nophi nela shela nela wetha senalu nela shaweri sila rinoka nai. shia pha lo whu miso thenoki punoa phea hina nai pho solae mesatu. shia pha lo mia thela mua ha wireo po kamo pho solae mesatu. shia ha keiro liona mesatu.
+ha sileta kenua wireo moenu lo wireo weni nophi nela shela nela wetha senalu nela shaweri sila rinoka nai. shia phe lo whu miso thenoki punoa phea hina nai pho solae mesatu. shia phe lo mia thela mua ha wireo po kamo pho solae mesatu. shia ha keiro liona mesatu.
 
 ha moenu senalu towe kelitho nela mioru shemoli. shia towe noporu nela liro pheno thuroa shemoli. shia kerui welisha mioru nela phea muila patoku muralo mioru shemoli.
 
@@ -413,7 +413,7 @@ ha moenu korua wireo lunale nai. shia mo ko welao whu theula miona po phoa thena
 
 ha moenu phiora lo punoki karami rilano. shia lue whu phenori wei miona pilora karami loa punoa wepu. shia lue whu lo wuero punoki mua karami phelu punoa wepu. shia rashowe nela kesu nai. shia wea phirae ruela wepu. shelami miona ruela wea whu lo miona mo sukima ka phaelo keiro si helui.
 
-ha moenu lo nophi moenu nela sila rinoka kolo nai. shia li lo nophi ma reo. shia reo pha lo mia thela kau ha wireo po kamo pho we pharune.
+ha moenu lo nophi moenu nela sila rinoka kolo nai. shia li lo nophi ma reo. shia reo phe lo mia thela kau ha wireo po kamo pho we pharune.
 
 ha moenu lo phirae norae kelomi. li ta theali keiro ma nai. lo phirae sila mua theula muila ha nomei nela lo remole pilu. lila punoa ru helui lo shia lo miso thenoki thiku womu lorima.
 

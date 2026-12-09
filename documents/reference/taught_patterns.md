@@ -272,10 +272,10 @@ siora DECL.COMP NAME sulae FUT come DECL.COMP.CLOSE tell.
 (siora tells that sulae will come.)
 ```
 
-**P32 · The embedded question.** `pha [sentence] pho` — whether, held without asking; precise about which question one cannot answer. Taught in ch. 20.
+**P32 · The embedded question.** `phe [sentence] pho` — whether, held without asking; precise about which question one cannot answer. Taught in ch. 20.
 
 ```
-lopia pha pheralu so lepa pho ma sano.
+lopia phe pheralu so lepa pho ma sano.
 child INT.COMP rain FUT fall INT.COMP.CLOSE NEG know.
 (The child does not know whether it will rain.)
 ```
@@ -398,4 +398,4 @@ cat RESTR food want.
 
 ## Coverage notes
 
-The primer also teaches, without needing patterns of their own: the pronouns `mia`, `thia`, and the many-I `lo mia` (we); nested announcements (`mua mia nuwera` — whose-grammar inside where-grammar, ch. 5); embedded `sola` choices inside `pha … pho` (ch. 20); and the stacking of everything above, since every pattern composes with every other by the one law — announce, then deliver. Source fidelity is likewise not a grammatical pattern. It is a judgement tested against each source, and no inventory can make it automatic.
+The primer also teaches, without needing patterns of their own: the pronouns `mia`, `thia`, and the many-I `lo mia` (we); nested announcements (`mua mia nuwera` — whose-grammar inside where-grammar, ch. 5); embedded `sola` choices inside `phe … pho` (ch. 20); and the stacking of everything above, since every pattern composes with every other by the one law — announce, then deliver. Source fidelity is likewise not a grammatical pattern. It is a judgement tested against each source, and no inventory can make it automatic.

@@ -80,7 +80,7 @@ person PROX be. PROX person story create. 1SG REL PROX person PST create story l
 
 ## Relative clauses with complementizers
 
-Relative clauses can contain embedded statements (`tha`/`tho`), quotations (`sha`/`sho`), or embedded questions (`pha`/`pho`).
+Relative clauses can contain embedded statements (`tha`/`tho`), quotations (`sha`/`sho`), or embedded questions (`phe`/`pho`).
 
 ### Containing `tha`/`tho`
 
@@ -115,15 +115,15 @@ REL QUOT.COMP 1SG FUT come QUOT.COMP.CLOSE PST speak person 1SG friend be
 
 The quotation sits inside the relative clause. The quoted words are preserved exactly.
 
-### Containing `pha`/`pho`
+### Containing `phe`/`pho`
 
 ```
-whu pha shia so shua pho ma sano miona si remo
+whu phe shia so shua pho ma sano miona si remo
 REL INT.COMP 3SG FUT come INT.COMP.CLOSE NEG know person IPFV think
 (The person who doesn't know whether they will come is still thinking.)
 ```
 
-The embedded question `pha shia so shua pho` is the object of `sano` inside the relative clause.
+The embedded question `phe shia so shua pho` is the object of `sano` inside the relative clause.
 
 ## Interaction with topic-drop
 

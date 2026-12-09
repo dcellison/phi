@@ -49,7 +49,7 @@ That threshold rhythm is a cultural and ceremonial style, not the grammar that l
 A reader does not share the room or all of its active referents. Writing intended to travel therefore keeps `ne`:
 
 ```
-mia pha ne sulae kua nai pho ma sano.
+mia phe ne sulae kua nai pho ma sano.
 1SG INT.COMP NAME sulae where be INT.COMP.CLOSE NEG know.
 (I do not know where sulae is.)
 ```

@@ -84,7 +84,6 @@
 0.50	1	hia	3ALT	function	shia	3SG	function	2202
 0.50	1	tha	DECL.COMP	function	ha	PROX	function	1957
 0.50	1	sha	QUOT.COMP	function	ha	PROX	function	1772
-0.50	1	pha	INT.COMP	function	ha	PROX	function	1518
 0.50	1	sa	HON.RESPECT	function	ha	PROX	function	1364
 0.50	1	thia	2SG	function	hia	3ALT	function	1042
 0.50	1	tho	DECL.COMP.CLOSE	function	so	FUT	function	1035
@@ -94,18 +93,17 @@
 0.50	1	nua	COM	function	mua	LOC	function	854
 0.50	1	sho	QUOT.COMP.CLOSE	function	so	FUT	function	851
 0.50	1	tho	DECL.COMP.CLOSE	function	pho	INT.COMP.CLOSE	function	776
-0.50	1	tha	DECL.COMP	function	pha	INT.COMP	function	775
 0.50	1	ta	one	content	ka	CAUS	function	705
 0.50	1	whu	REL	function	su	OPT	function	672
 0.50	1	tho	DECL.COMP.CLOSE	function	ho	ASSUM	function	663
 0.50	1	tha	DECL.COMP	function	sa	HON.RESPECT	function	621
 0.50	1	pho	INT.COMP.CLOSE	function	so	FUT	function	597
 0.50	1	pho	INT.COMP.CLOSE	function	sho	QUOT.COMP.CLOSE	function	592
-0.50	1	pha	INT.COMP	function	sha	QUOT.COMP	function	590
 0.50	1	ko	FOC	function	po	POT	function	545
 0.50	1	ta	one	content	pa	INCH	function	536
 0.50	1	ho	ASSUM	function	so	FUT	function	484
 0.50	1	sho	QUOT.COMP.CLOSE	function	ho	ASSUM	function	479
+0.50	1	phe	INT.COMP	function	se	PASS	function	440
 0.50	1	sha	QUOT.COMP	function	sa	HON.RESPECT	function	436
 0.50	1	mo	CMPR	function	no	IMP	function	371
 0.50	1	ka	CAUS	function	pa	INCH	function	349
@@ -119,11 +117,11 @@
 0.50	1	theo	read	content	sheo	THAN	function	232
 0.50	1	pho	INT.COMP.CLOSE	function	ho	ASSUM	function	225
 0.50	1	hi	DIR	function	si	IPFV	function	222
+0.50	1	phe	INT.COMP	function	he	IRR	function	194
 0.50	1	te	CESS	function	ke	INFER	function	190
 0.50	1	wheo	elder	content	pheo	POST	function	186
 0.50	1	phoa	do	content	thoa	AMONG	function	185
 0.50	1	pheo	POST	function	sheo	THAN	function	184
-0.50	1	pha	INT.COMP	function	sa	HON.RESPECT	function	182
 0.50	1	thelao	CONS	function	shelao	SUMM	function	160
 0.50	1	pi	POL	function	ti	REP	function	156
 0.50	1	mu	zero	content	nu	ORD	function	151
@@ -250,3 +248,5 @@
 0.59	1	roa	AROUND	function	roe	INS	function	272
 0.59	1	lue	ABL	function	lua	lovely	interjection	248
 0.59	1	phoa	do	content	phoe	ANT	function	186
+0.59	1	shao	three-group	content	sheo	THAN	function	178
+0.59	1	lao	BECAUSE	function	leo	ABOVE	function	150

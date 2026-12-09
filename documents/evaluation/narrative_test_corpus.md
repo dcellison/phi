@@ -162,7 +162,7 @@ melu ki nosheku. shorela melu sha lo mia so ma wepu sho haolu.
 friend PFV retract. REPH friend QUOT.COMP PL 1SG FUT NEG go QUOT.COMP.CLOSE speak.
 (The friend took it back. In other words, the friend says: "We will not go.")
 
-mia pha melu hina reo pho thilou.
+mia phe melu hina reo pho thilou.
 1SG INT.COMP friend what meaning INT.COMP.CLOSE inquire.
 (I ask what the friend means.)
 
@@ -198,7 +198,7 @@ Repair turns out to be the best-supported thing in this corpus. `hao` asks for a
 - **Interruption cannot be said as one act.** The passage has to write it as two facts: I speak, and the friend does not finish speaking. Stacking will not help, because Slot 1 puts aspect before voice, so `te ka haolu` makes the causing cease rather than the speaking. A verb for cutting into another's turn would be a real addition, and it is the one thing this passage genuinely could not say.
 - **Repeating has no verb.** `hao` asks for a repetition and nothing performs one. Saying it again, doing it again, and going over a step again all reach for the same missing word, and it is wanted in teaching and procedure as much as in talk.
 - **The quotative frame is doing well under pressure.** Two nested speech reports, one of them corrected mid-passage, stayed legible because `sha` and `sho` close explicitly. Nothing here argues for a change.
-- **Asking and answering are covered.** `thilou` takes a `pha` frame with an in-situ question word, and `lonae` responds. Neither needed a workaround.
+- **Asking and answering are covered.** `thilou` takes a `phe` frame with an in-situ question word, and `lonae` responds. Neither needed a workaround.
 
 ## 5. Following instructions
 

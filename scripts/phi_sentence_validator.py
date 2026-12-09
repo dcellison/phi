@@ -35,7 +35,7 @@ NOMINAL_POS = frozenset(
     {"noun", "verb", "adjective", "pronoun", "interrogative"}
 )
 
-COMPLEMENT_PAIRS = {"tha": "tho", "pha": "pho", "sha": "sho"}
+COMPLEMENT_PAIRS = {"tha": "tho", "phe": "pho", "sha": "sho"}
 COMPLEMENT_CLOSERS = {closer: opener for opener, closer in COMPLEMENT_PAIRS.items()}
 QUOTE_MATRIX_VERBS = frozenset({"haolu", "shemui", "thilou", "hea", "manushi"})
 
@@ -916,7 +916,7 @@ class PhiParser:
             self._error(
                 "PHS085",
                 "a finite content question before a matrix predicate needs "
-                "its own pha ... pho frame",
+                "its own phe ... pho frame",
                 gap,
                 inner_predicate,
             )
@@ -1034,12 +1034,12 @@ class PhiParser:
             inner = self._parse_sequence(
                 opener + 1, closer, allow_fragments=(kind == "sha")
             )
-            if kind == "pha":
+            if kind == "phe":
                 inner_words = self._direct_frame_words(opener, closer)
                 if "wa" in inner_words:
                     self._error(
                         "PHS082",
-                        "pha ... pho embeds a question; wa is reserved for direct "
+                        "phe ... pho embeds a question; wa is reserved for direct "
                         "yes-or-no questions",
                         opener,
                     )
@@ -1055,7 +1055,7 @@ class PhiParser:
                     self._error(
                         "PHS084",
                         "tha ... tho embeds a statement; an embedded content "
-                        "question requires pha ... pho",
+                        "question requires phe ... pho",
                         opener,
                     )
             if len(self.diagnostics) > checkpoint and inner is None:

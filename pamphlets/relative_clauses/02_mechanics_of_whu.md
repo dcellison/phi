@@ -6,7 +6,7 @@ The relativizer `whu` announces that what follows is a descriptive clause. It's 
 
 ### Sound symbolism
 
-Say it aloud: breath through rounded lips, then a vowel that keeps exactly the same rounding, gone almost before it starts. The mouth never changes shape from one end of the word to the other, which is a fair sound for a word that opens something and then waits. `whu` is the only bracket in Phi that never closes, and its vowel is the announcement: the three pairs end in `-a` or `-o`, and this one ends in neither, so no closer is coming. What `whu` opens is held open by grammar rather than by sound, until the head noun arrives to close it.
+Say it aloud: breath through rounded lips, then a vowel that keeps exactly the same rounding, gone almost before it starts. The mouth never changes shape from one end of the word to the other, which is a fair sound for a word that opens something and then waits. `whu` is the only bracket in Phi that never closes, and its vowel is the announcement: each of the three pairs closes on `-o`, and this word's vowel belongs to no pair, so no closer is coming. What `whu` opens is held open by grammar rather than by sound, until the head noun arrives to close it.
 
 ### Gloss and category
 
@@ -14,7 +14,7 @@ In linguistic glosses, `whu` is abbreviated as **REL** (relativizer). It belongs
 
 - `tha`/`tho` (DECL.COMP/DECL.COMP.CLOSE): introduces embedded statements
 - `sha`/`sho` (QUOT.COMP/QUOT.COMP.CLOSE): introduces direct quotation
-- `pha`/`pho` (INT.COMP/INT.COMP.CLOSE): introduces embedded questions
+- `phe`/`pho` (INT.COMP/INT.COMP.CLOSE): introduces embedded questions
 
 All complementizers announce what kind of clause is coming. `whu` specifically announces: "a descriptive clause follows; wait for the noun to learn what it describes."
 
@@ -64,7 +64,7 @@ The noun can then serve any role in the main clause: subject, object, or part of
 Phi's other clause-embedding complementizers require closers:
 
 - `tha` ... `tho` (DECL.COMP ... DECL.COMP.CLOSE): required pair for embedded statements
-- `pha` ... `pho` (INT.COMP ... INT.COMP.CLOSE): required pair for embedded questions
+- `phe` ... `pho` (INT.COMP ... INT.COMP.CLOSE): required pair for embedded questions
 - `sha` ... `sho` (QUOT.COMP ... QUOT.COMP.CLOSE): required pair for quotations
 
 These closers exist because the embedded clause is followed by more material (the main verb), and without a boundary marker, the listener wouldn't know where the embedded clause ends.

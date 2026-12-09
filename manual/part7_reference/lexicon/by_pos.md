@@ -255,7 +255,7 @@
 
 | Word | Gloss |
 |---|---|
-| `pha` | INT.COMP |
+| `phe` | INT.COMP |
 | `pho` | INT.COMP.CLOSE |
 | `sha` | QUOT.COMP |
 | `sho` | QUOT.COMP.CLOSE |

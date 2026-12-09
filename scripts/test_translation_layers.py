@@ -63,7 +63,7 @@ LEXICON = {
         entry("to", "PST", "particle", slot=1, slot1_rank="tense"),
         entry("po", "POT", "particle", slot=1, slot1_rank="modality"),
         entry("ma", "NEG", "particle", slot=1, slot1_rank="negation"),
-        entry("pha", "INT.COMP", "complementizer"),
+        entry("phe", "INT.COMP", "complementizer"),
         entry("pho", "INT.COMP.CLOSE", "complementizer"),
         entry("whu", "REL", "complementizer"),
         entry("lo", "PL", "particle", slot=2),
@@ -167,7 +167,7 @@ class TranslationLayersTest(unittest.TestCase):
 
     def test_risk_assessment_marks_structural_sources_of_disagreement(self):
         phi = (
-            "shia pha lo whu miona lothea nai pho to po ma sano. "
+            "shia phe lo whu miona lothea nai pho to po ma sano. "
             "shia miona nela miona sola miona lothea."
         )
         flags = set(assess_unit_risk(4, phi, LEXICON, COMPOUNDS).flags)

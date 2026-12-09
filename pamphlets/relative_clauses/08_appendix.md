@@ -81,7 +81,7 @@ Headless never means markerless: without `whu`, the words are a statement, not a
 
 ## Glossary
 
-**Complementizer:** A function word that introduces a subordinate clause. In Phi: `whu`, `tha`/`tho`, `sha`/`sho`, `pha`/`pho`.
+**Complementizer:** A function word that introduces a subordinate clause. In Phi: `whu`, `tha`/`tho`, `sha`/`sho`, `phe`/`pho`.
 
 **Gap:** The empty position inside a relative clause where the head noun would appear if it were a normal sentence.
 
@@ -156,7 +156,7 @@ This pamphlet expands on **chapter 20, Relative clauses**, in the Phi manual.
 Related chapters:
 - **Chapter 9**, the particle system: how particles work in relative clauses
 - **Chapter 13**, pronouns: topic-drop and when subjects can be omitted
-- **Chapter 19**, subordinate clauses: the complementizers `tha`/`tho`, `sha`/`sho`, `pha`/`pho`
+- **Chapter 19**, subordinate clauses: the complementizers `tha`/`tho`, `sha`/`sho`, `phe`/`pho`
 
 Related grammar documents:
 - `complementizer_reference.md`, full reference for all complementizers including `whu`

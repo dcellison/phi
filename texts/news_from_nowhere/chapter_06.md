@@ -49,7 +49,7 @@ mia tha therema ru laeno manolu tho to nila. mia te po ma seniku.
 (I saw that the tradition had endured for a very long time. I could not stop smiling.)
 morris: "I couldn't help smiling to see how long a tradition would last."
 
-luera whalo lokue phiora tha shia lokue kesho nai tho to mishoa. mia pha shia remo nela shonela kesho po nai pho to ma sano.
+luera whalo lokue phiora tha shia lokue kesho nai tho to mishoa. mia phe shia remo nela shonela kesho po nai pho to ma sano.
 past large place spirit DECL.COMP 3SG place middle be DECL.COMP.CLOSE PST express. 1SG INT.COMP 3SG think COORD learn middle POT be INT.COMP.CLOSE PST NEG know.
 (The spirit of the former great place expressed itself as the place's centre. I did not know whether it might be a centre of thought and learning.)
 morris: "Here was the ghost of London still asserting itself as a centre,--an intellectual centre, for aught I knew."
@@ -120,7 +120,7 @@ mia sha mia wethalu. wa mia lo newu po pilu sho to thilou.
 (I asked, "My clothes. Could I take new ones?")
 morris: "\"My clothes--Couldn't I?"
 
-thia nila. thia pha lo shia hina se po phoa pho remo.
+thia nila. thia phe lo shia hina se po phoa pho remo.
 2SG see. 2SG INT.COMP PL 3SG what PASS POT do INT.COMP.CLOSE think.
 (You see. What do you think could be done about them?)
 morris: "You see--What do think could be done about them?\""
@@ -292,7 +292,7 @@ child AS REL exchange home serve adult PST play. 3SG INTS dignified face shape P
 (The child played at being an adult who served an exchange-house and wore a very dignified expression. They asked, "Neighbour, what kind of dried smoke-leaf do you want?")
 morris: "\"Dear neighbour,\" said the girl, with the most solemn countenance of a child playing at keeping shop, \"what tobacco is it you would like?\""
 
-mia whu rinu kire nomei to haolu. mia tha mia nua lopia wile tho to phaelo. mia pha mia shewo thena po pilu pho to weni.
+mia whu rinu kire nomei to haolu. mia tha mia nua lopia wile tho to phaelo. mia phe mia shewo thena po pilu pho to weni.
 1SG REL want shape name PST speak. 1SG DECL.COMP 1SG COM child play DECL.COMP.CLOSE PST feel. 1SG INT.COMP 1SG true thing POT take INT.COMP.CLOSE PST imagine.
 (I spoke the name of the kind I wanted. I felt as if I were playing with a child and wondered whether I would receive anything real.)
 morris: "\"Latakia,\" quoth I, feeling as if I were assisting at a child's game, and wondering whether I should get anything but make-believe."
@@ -438,7 +438,7 @@ child ON table large plate PST put. 3SG INTO two long bowl dry grass color fruit
 (The child put the large tray on the table and carefully poured a dry-grass-coloured fruit drink into two long bowls.)
 morris: "Therewith the boy put the tray on the counter and solemnly poured out a straw-coloured wine into the long bowls."
 
-mia milau to kelomi. lao sukaro philo mia kishu to ka kelu mia to milau. mia tha mia thoa lioru muila ki manolu tho to remo. mia tha ra lureko thorima to te ma nai tho to remo. mia tha mia mua ha kelua ru welao lureko milau to ki milau tho to remo. mia tha mia wei ne kulo pha lo miona ha milau thela pilewa pho so thilou tho to kanu. mia tha lo riola miona miso ru welao milau to pilewa tho to remo. lo riola miona tha lo shia mukesi milau na milau tho to se kawhera. ha keno to te nai.
+mia milau to kelomi. lao sukaro philo mia kishu to ka kelu mia to milau. mia tha mia thoa lioru muila ki manolu tho to remo. mia tha ra lureko thorima to te ma nai tho to remo. mia tha mia mua ha kelua ru welao lureko milau to ki milau tho to remo. mia tha mia wei ne kulo phe lo miona ha milau thela pilewa pho so thilou tho to kanu. mia tha lo riola miona miso ru welao milau to pilewa tho to remo. lo riola miona tha lo shia mukesi milau na milau tho to se kawhera. ha keno to te nai.
 1SG drink PST accept. BECAUSE hot day 1SG thirsty PST CAUS become 1SG PST drink. 1SG DECL.COMP 1SG AMONG life earth PFV stay DECL.COMP.CLOSE PST think. 1SG DECL.COMP DIST fruit taste PST CESS NEG be DECL.COMP.CLOSE PST think. 1SG DECL.COMP 1SG LOC PROX morning INTS good fruit drink PST PFV drink DECL.COMP.CLOSE PST think. 1SG DECL.COMP 1SG DAT NAME kulo INT.COMP PL person PROX drink how make INT.COMP.CLOSE FUT inquire DECL.COMP.CLOSE PST choose. 1SG DECL.COMP PL labor person REFL INTS good drink PST make DECL.COMP.CLOSE PST think. PL labor person DECL.COMP PL 3SG spoil drink NEC drink DECL.COMP.CLOSE PST PASS coerce. PROX custom PST CESS be.
 (I accepted the drink willingly. I drank because the hot day had made me thirsty. I thought that I still remained in the world of the living and that the fruit's taste had not ended. I thought that I had drunk a very good fruit drink this morning. I decided that I would ask Guide how people made it. I thought that the workers themselves made very good drink. They were coerced to drink spoiled drink. That custom had ended.)
 morris: "Nothing loth, I drank, for I was thirsty with the hot day; and thinks I, I am yet in the world, and the grapes of the Rhine have not yet lost their flavour; for if ever I drank good Steinberg, I drank it that morning; and I made a mental note to ask Dick how they managed to make fine wine when there were no longer labourers compelled to drink rot-gut instead of the fine wine which they themselves made."
@@ -499,7 +499,7 @@ old person QUOT.COMP COND PL 2SG alone be NEG want. 1SG COM PL 2SG FUT come QUOT
 (The elder said, "If you two do not want to be alone, I will come with you.")
 morris: "\"If you two don't want to be alone, I'll come with you,\" said the old man."
 
-ne kulo sha welao. thia wei mia pha weno lue rolutha wepu rinu pho shane. mia rolutha so te ka kelu. no lo mia wepu sho to haolu.
+ne kulo sha welao. thia wei mia phe weno lue rolutha wepu rinu pho shane. mia rolutha so te ka kelu. no lo mia wepu sho to haolu.
 NAME kulo QUOT.COMP good. 2SG DAT 1SG INT.COMP when ABL wagon go want INT.COMP.CLOSE tell. 1SG wagon FUT CESS CAUS become. IMP PL 1SG go QUOT.COMP.CLOSE PST speak.
 (Guide said, "Good. Tell me when you want to leave the wagon, and I will make it stop. Let us go.")
 morris: "\"All right,\" said Dick, \"tell me when you want to get down and I'll stop for you. Let's get on.\""
@@ -520,7 +520,7 @@ NAME kulo QUOT.COMP COND PL thing heavy PST NEG be. PL child MANY moment PROX HA
 (Guide said, "If the things were not heavy, children often do this. However, they do not do it all the time.")
 morris: "\"Often enough,\" said he, \"when it isn't a matter of dealing with heavy weights, but by no means always."
 
-lo lopia ha riola kaeli. lao lo shia roe manuwe sheloi phirae thena ro palo nela lo shia pha lo thena thela se pilewa nela luseri hina nai pho ro shonela ha wei lo shia monelu nela welao nai.
+lo lopia ha riola kaeli. lao lo shia roe manuwe sheloi phirae thena ro palo nela lo shia phe lo thena thela se pilewa nela luseri hina nai pho ro shonela ha wei lo shia monelu nela welao nai.
 PL child PROX labor like. BECAUSE PL 3SG INS hand MANY different thing HAB touch COORD PL 3SG INT.COMP PL thing how PASS make COORD provenance what be INT.COMP.CLOSE HAB learn PROX DAT PL 3SG amused COORD good be.
 (The children like this work. Because they handle many different things and regularly learn how those things are made and what their provenance is, they find the work amusing and good.)
 morris: "The children like to amuse themselves with it, and it is good for them, because they handle a lot of diverse wares and get to learn about them, how they are made, and where they come from, and so on."

@@ -191,15 +191,15 @@ shia sha thia hina nila sho to thilou
 (They asked: "What do you see?")
 ```
 
-Compare with embedded questions using `pha`/`pho`:
+Compare with embedded questions using `phe`/`pho`:
 
 ```
-shia pha thia wepu pho to thilou
+shia phe thia wepu pho to thilou
 3SG INT.COMP 2SG go INT.COMP.CLOSE PST inquire
 (They asked whether you were leaving.)
 ```
 
-The `pha`/`pho` version reports the question's content. The `sha`/`sho` version preserves the exact words.
+The `phe`/`pho` version reports the question's content. The `sha`/`sho` version preserves the exact words.
 
 ## Extended quotations
 
