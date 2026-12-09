@@ -8,7 +8,7 @@
 *Content words appear under their listed lexical class. A rule-supplied event or quality noun does not add another class to the entry. Function words are grouped by grammatical class.*
 
 
-## adjective (229)
+## adjective (235)
 
 | Word | Gloss |
 |---|---|
@@ -20,6 +20,7 @@
 | `hieru` | narrow |
 | `hiso` | clean |
 | `horae` | radiant |
+| `hosala` | encompassing |
 | `hurao` | patient |
 | `hureki` | dirty |
 | `huwha` | weak |
@@ -153,6 +154,7 @@
 | `senao` | same |
 | `serao` | old |
 | `serathi` | principled |
+| `seroha` | flattering |
 | `seroli` | mature |
 | `shaelo` | brave |
 | `shaemu` | organic |
@@ -177,6 +179,7 @@
 | `sukaro` | hot |
 | `sulae` | warm |
 | `taleri` | virtuous |
+| `tamosu` | burdensome |
 | `tasa` | other |
 | `tawhimo` | foolish |
 | `tekari` | straight |
@@ -198,6 +201,7 @@
 | `thiku` | small |
 | `thiro` | serene |
 | `thoepa` | sacred |
+| `tholime` | profound |
 | `tholua` | ancient |
 | `thonai` | responsible |
 | `thoruna` | proud |
@@ -208,11 +212,13 @@
 | `thurai` | vibrant |
 | `thuroi` | resilient |
 | `tiale` | able |
+| `tilari` | keen |
 | `tinako` | rigid |
 | `tiso` | sharp |
 | `towhe` | well |
 | `tukoni` | sour |
 | `tulawhe` | reversible |
+| `tumaru` | difficult |
 | `tumoa` | heavy |
 | `ture` | again |
 | `tusoe` | bitter |
@@ -326,7 +332,7 @@
 | `thela` | how |
 | `wheno` | when |
 
-## noun (597)
+## noun (599)
 
 | Word | Gloss |
 |---|---|
@@ -863,6 +869,7 @@
 | `tiphori` | tingling |
 | `tipika` | fingernail |
 | `tiroe` | instant |
+| `tiroha` | daytime |
 | `tisu` | needle |
 | `toka` | hammer |
 | `tokemi` | fungus |
@@ -880,6 +887,7 @@
 | `tuleno` | frog |
 | `tulira` | tail |
 | `tumeki` | root |
+| `tunule` | stopper |
 | `tupeka` | burden |
 | `tupiwha` | rabbit |
 | `turelo` | feedback |

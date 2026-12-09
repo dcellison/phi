@@ -1,0 +1,33 @@
+{
+  "word": "tumaru",
+  "gloss": "difficult",
+  "ipa": "/t̪u.ˈmä.ru/",
+  "syllables": [
+    "tu",
+    "ma",
+    "ru"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "hard",
+    "demanding",
+    "tough"
+  ],
+  "description": "A knot that will not come loose and a question nobody can answer are both 'tumaru': each asks more effort or skill than the person has ready. 'seme' (easy) is its opposite. Stone that resists the chisel is 'kethua' (hard), a quality of the material.",
+  "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into high back rounded 'u'. The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into stressed open central unrounded 'a'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into high back rounded 'u'.",
+  "usage_notes": "The adjective predicates with 'nai' or stands before its noun: 'tumaru riporu' is a difficult task. In noun position it is difficulty.",
+  "examples": [
+    {
+      "phi": "ha riporu tumaru nai.",
+      "translation": "This task is difficult."
+    },
+    {
+      "phi": "mia tumaru thena to shonela.",
+      "translation": "I learned a difficult thing."
+    }
+  ],
+  "semantic_domains": {
+    "activity": "a task or condition that asks much effort or skill",
+    "cognition": "a question or idea that resists understanding"
+  }
+}

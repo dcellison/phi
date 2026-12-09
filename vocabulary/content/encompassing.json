@@ -1,0 +1,35 @@
+{
+  "word": "hosala",
+  "gloss": "encompassing",
+  "ipa": "/ho̞.ˈsä.lä/",
+  "syllables": [
+    "ho",
+    "sa",
+    "la"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "all-embracing",
+    "boundless",
+    "far-reaching"
+  ],
+  "description": "Care that stops at one's own household is real care; care that takes in the stranger and the animal as well is 'hosala'. The adjective measures how far an attitude reaches, and it suits compassion, welcome, and attention. The span across a river or a road is 'losha' (wide).",
+  "articulatory_notes": "Unvoiced breath passes through the open glottis for 'h', and the syllable opens into true-mid back rounded 'o'. Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into stressed open central unrounded 'a'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into open central unrounded 'a'.",
+  "examples": [
+    {
+      "phi": "shia ruesha hosala nai.",
+      "translation": "Their compassion is encompassing."
+    },
+    {
+      "phi": "wheo hosala theama loa.",
+      "translation": "The elder gives encompassing care."
+    }
+  ],
+  "pillars": {
+    "secular-buddhist-philosophy": "The Metta Sutta asks for goodwill toward every being without exception. 'hosala' says how far a care reaches, which is the measure that teaching sets."
+  },
+  "semantic_domains": {
+    "community": "an attitude that takes in people beyond one's own circle",
+    "emotion": "compassion or care considered by how many it reaches"
+  }
+}

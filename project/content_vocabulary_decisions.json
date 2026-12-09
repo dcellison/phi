@@ -1285,6 +1285,22 @@
         "CV-ORD-86",
         "CV-ORD-87"
       ]
+    },
+    {
+      "id": "metaphor-splits",
+      "heading": "Metaphor splits",
+      "migration_status": "complete",
+      "decision_status": "closed",
+      "candidate_ids": [
+        "CV-ORD-88",
+        "CV-ORD-89",
+        "CV-ORD-90",
+        "CV-ORD-91",
+        "CV-ORD-92",
+        "CV-ORD-93",
+        "CV-ORD-94",
+        "CV-ORD-95"
+      ]
     }
   ],
   "candidates": [
@@ -7615,6 +7631,150 @@
       ],
       "batches": [
         "one-root-or-two"
+      ]
+    },
+    {
+      "id": "CV-ORD-88",
+      "concept": "difficult",
+      "status": "implemented",
+      "placement": "base effort vocabulary, opposite `seme`",
+      "summary": "`kethua` (hard) carried difficulty as an English extension of hardness, while easy had its own word. `tumaru` takes difficult, and `kethua` keeps the material sense. By the maintainer's ruling of 2026-12-09, who chose the form.",
+      "implementation": {
+        "words": [
+          "tumaru"
+        ],
+        "files": [
+          "vocabulary/content/difficult.json"
+        ]
+      },
+      "batches": [
+        "metaphor-splits"
+      ]
+    },
+    {
+      "id": "CV-ORD-89",
+      "concept": "burdensome",
+      "status": "implemented",
+      "placement": "base feeling and work vocabulary",
+      "summary": "`tumoa` (heavy) carried the weight of an obligation as an English extension. `tamosu` takes burdensome; `tumoa` keeps weight and `tupeka` stays the burden carried. By the maintainer's ruling of 2026-12-09, who chose the form.",
+      "implementation": {
+        "words": [
+          "tamosu"
+        ],
+        "files": [
+          "vocabulary/content/burdensome.json"
+        ]
+      },
+      "batches": [
+        "metaphor-splits"
+      ]
+    },
+    {
+      "id": "CV-ORD-90",
+      "concept": "keen perception or thought",
+      "status": "implemented",
+      "placement": "base cognition vocabulary",
+      "summary": "`tiso` (sharp) carried sharp thought and a sharp eye as an English extension. `tilari` takes keen, and `tiso` keeps the edge or point. By the maintainer's ruling of 2026-12-09, who chose the form.",
+      "implementation": {
+        "words": [
+          "tilari"
+        ],
+        "files": [
+          "vocabulary/content/keen.json"
+        ]
+      },
+      "batches": [
+        "metaphor-splits"
+      ]
+    },
+    {
+      "id": "CV-ORD-91",
+      "concept": "flattering speech",
+      "status": "implemented",
+      "placement": "base communication vocabulary",
+      "summary": "`kaelo` (sweet) carried sweet speech as an English extension. Plain pleasing speech is `nirelo haolu`; `seroha` takes speech sweetened to please or win someone over, and `kaelo` keeps taste and scent. By the maintainer's ruling of 2026-12-09, who chose the form.",
+      "implementation": {
+        "words": [
+          "seroha"
+        ],
+        "files": [
+          "vocabulary/content/flattering.json"
+        ]
+      },
+      "batches": [
+        "metaphor-splits"
+      ]
+    },
+    {
+      "id": "CV-ORD-92",
+      "concept": "an attitude that takes in many",
+      "status": "implemented",
+      "placement": "base feeling vocabulary",
+      "summary": "`losha` (wide) carried wide compassion as an English extension. `hosala` takes the reach of an attitude, and `losha` keeps the span across a thing. By the maintainer's ruling of 2026-12-09, who chose the form.",
+      "implementation": {
+        "words": [
+          "hosala"
+        ],
+        "files": [
+          "vocabulary/content/encompassing.json"
+        ]
+      },
+      "batches": [
+        "metaphor-splits"
+      ]
+    },
+    {
+      "id": "CV-ORD-93",
+      "concept": "profound understanding",
+      "status": "implemented",
+      "placement": "base cognition vocabulary",
+      "summary": "`nulo` (deep) carried deep knowing as an English extension. `tholime` takes depth of understanding, the registered composition for wisdom becomes `tholime sano`, and `nulo` keeps distance inward or downward. By the maintainer's ruling of 2026-12-09, who chose the form.",
+      "implementation": {
+        "words": [
+          "tholime"
+        ],
+        "files": [
+          "vocabulary/content/profound.json"
+        ]
+      },
+      "batches": [
+        "metaphor-splits"
+      ]
+    },
+    {
+      "id": "CV-ORD-94",
+      "concept": "daytime",
+      "status": "implemented",
+      "placement": "base time vocabulary",
+      "summary": "`philo` (day) meant both the light part of the day and the whole counted cycle. `tiroha` takes the light part, set against `shero` (night), and `philo` keeps the whole cycle. By the maintainer's ruling of 2026-12-09, who chose the form.",
+      "implementation": {
+        "words": [
+          "tiroha"
+        ],
+        "files": [
+          "vocabulary/content/daytime.json"
+        ]
+      },
+      "batches": [
+        "metaphor-splits"
+      ]
+    },
+    {
+      "id": "CV-ORD-95",
+      "concept": "stopper",
+      "status": "implemented",
+      "placement": "base household vocabulary",
+      "summary": "`kathu` (seal) meant both an authenticating mark and a piece that closes a vessel. `tunule` takes the closing piece, and `kathu` keeps the mark. By the maintainer's ruling of 2026-12-09, who chose the form.",
+      "implementation": {
+        "words": [
+          "tunule"
+        ],
+        "files": [
+          "vocabulary/content/stopper.json"
+        ]
+      },
+      "batches": [
+        "metaphor-splits"
       ]
     }
   ],

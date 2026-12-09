@@ -8,7 +8,7 @@
 *Content words grouped by semantic domain. Words in several domains appear under each one.*
 
 
-## activity (339)
+## activity (341)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -255,6 +255,7 @@
 | `supili` | wrap | enclosing a thing in cloth, leaf, or paper to carry or keep it |
 | `takori` | load | required work or throughput relative to a technical function |
 | `talome` | restore | work directed towards a stated earlier or reference condition |
+| `tamosu` | burdensome | work or duty considered as it weighs on the one who does it |
 | `tapu` | close | the act that brings an opening or access point into a closed state |
 | `tari` | count | enumerating the members of a set for a practical purpose |
 | `tawhemi` | cover | placing or extending material over another thing |
@@ -313,6 +314,7 @@
 | `tukiro` | review | systematically reconsidering an earlier decision, record, or action |
 | `tulawhe` | reversible | acts and changes that admit a way back to the earlier condition |
 | `tumana` | bend | curving the body or a material on purpose |
+| `tumaru` | difficult | a task or condition that asks much effort or skill |
 | `tumoa` | heavy | work or obligation experienced as burdensome through metaphorical weight |
 | `tupeka` | burden | a difficult demand borne through action or responsibility |
 | `tupi` | jump | a jump treated as one bounded bodily act |
@@ -430,7 +432,7 @@
 | `whilume` | white | achromatic color at high perceived lightness |
 | `whoraka` | appreciate | positive recognition of a sensory or artistic quality |
 
-## cognition (249)
+## cognition (252)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -648,6 +650,7 @@
 | `thilonu` | prepare | forethought applied to the conditions an activity will need |
 | `thilou` | inquire | seeking information where knowledge is incomplete |
 | `thirulo` | output | information or effect classified relative to an analytical boundary |
+| `tholime` | profound | understanding that reaches the grounds of a matter |
 | `thonua` | scholar | a person engaged in sustained study or inquiry |
 | `thonuki` | fail | a classification that requires a stated function and conditions |
 | `thorima` | taste | flavour becoming a conscious perception |
@@ -656,8 +659,10 @@
 | `thunai` | student | directed attention towards acquiring understanding or skill |
 | `thunaro` | train | learning organised through demonstration and feedback |
 | `thuroa` | grow | understanding or a learned capacity developing over time |
+| `tilari` | keen | perception or thought that catches fine distinctions |
 | `tiso` | sharp | keen attention or thought that detects fine distinctions |
 | `tukiro` | review | reassessment conducted under stated evidence or criteria |
+| `tumaru` | difficult | a question or idea that resists understanding |
 | `turelo` | feedback | a relation used to explain changing system behavior |
 | `whaene` | conscious | the presence of subjective experience or wakefulness |
 | `whakeru` | object | identifying a specific problem in reasoning |
@@ -684,7 +689,7 @@
 | `whuneri` | variable | a selected feature used in models, records, tests, and comparisons |
 | `whurashi` | crave | attention repeatedly pulled towards satisfying a persistent desire |
 
-## communication (148)
+## communication (149)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -773,6 +778,7 @@
 | `selomi` | weave | the established extension from interlaced thread to a story woven from events |
 | `seniku` | smile | a visible facial expression interpreted within an interaction |
 | `sepho` | send | sending a message, letter, or other communicative object |
+| `seroha` | flattering | speech sweetened to please or to win someone over |
 | `shalori` | represent | speaking on behalf of another party within a stated matter |
 | `shane` | tell | an account directed to a listener |
 | `shanewhi` | notify | information formally directed from a source to a recipient |
@@ -837,7 +843,7 @@
 | `whisola` | exchange | exchanging stories, knowledge, or other communicative material |
 | `wholeo` | invite | communicating an opening to enter or take part |
 
-## community (280)
+## community (281)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -851,6 +857,7 @@
 | `hinawhu` | accommodate | a particular response to an access requirement |
 | `hinoma` | forbid | a limit one party sets on another's conduct |
 | `holia` | festival | a gathering or occasion organised for shared celebration |
+| `hosala` | encompassing | an attitude that takes in people beyond one's own circle |
 | `howhela` | receive | receiving something from another participant in a social relation |
 | `kalora` | horse | a horse in a stated relation with people or shared work |
 | `kanuro` | decision | a decision made within a group or institutional process |
@@ -1306,7 +1313,7 @@
 | `wholea` | wood | plant material worked into structures and objects or remade as fuel and paper |
 | `whori` | mend | material work that returns an object to use |
 
-## emotion (85)
+## emotion (87)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -1315,6 +1322,7 @@
 | `holia` | festival | an outward setting for collective or personal joy |
 | `holume` | loss | absence that may be felt after a valued relation or possibility ends |
 | `horae` | radiant | delight made visible in a face or manner |
+| `hosala` | encompassing | compassion or care considered by how many it reaches |
 | `hurao` | patient | willing endurance without being driven by agitation |
 | `kaeli` | like | ordinary liking or affinity towards a person, activity, thing, or quality |
 | `kaeshu` | bold | felt daring before the outcome is known |
@@ -1371,6 +1379,7 @@
 | `siora` | glad | joy experienced as present gladness or delight |
 | `soliru` | hope | felt orientation towards an outcome one would welcome |
 | `sukima` | fear | alarm felt in response to perceived danger |
+| `tamosu` | burdensome | the felt weight of an obligation or condition |
 | `thaemo` | precious | someone or something held dear by a stated person |
 | `thamei` | sincere | genuine feeling made present in words or gesture |
 | `theala` | heal | recovery from a stated emotional hurt |
@@ -1396,7 +1405,7 @@
 | `whoraka` | appreciate | the favourable response that accompanies recognised value |
 | `whurashi` | crave | desire experienced as pressure that is hard to set aside |
 
-## ethics (43)
+## ethics (44)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -1425,6 +1434,7 @@
 | `ruesha` | compassionate | a response that treats suffering as a reason for concern and possible care |
 | `sekuna` | accuse | holding someone to answer for what was done |
 | `serathi` | principled | fidelity between ethical commitment and conduct when the commitment is tested |
+| `seroha` | flattering | praise used to move a person, apart from whether it is true |
 | `sharino` | conscience | moral self-appraisal of intended or completed conduct |
 | `sherelo` | right (normative) | a claim that can place a duty or limit on conduct |
 | `soaru` | apologize | taking responsibility before the person who was harmed |
@@ -1444,7 +1454,7 @@
 | `whepelo` | retaliate | a harmful reprisal directed at someone for an earlier act |
 | `whero` | honest | a person's choice not to deceive in speech or conduct |
 
-## nature (252)
+## nature (253)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -1666,6 +1676,7 @@
 | `thuroa` | grow | increase and development in organisms or populations |
 | `tinemu` | ant | a familiar social insect encountered in soil, plants, nests, and foraging trails |
 | `tiripe` | quiver | small repeated movement in leaves, flame, wings, or an animal's body |
+| `tiroha` | daytime | the hours of daylight between dawn and dusk |
 | `tokemi` | fungus | the fungal category across mushrooms, moulds, yeasts, and less visible forms |
 | `tomora` | mountain | a major natural elevation within a landscape |
 | `torua` | year | one complete recurrence of annual environmental change |
@@ -1701,7 +1712,7 @@
 | `whotami` | shrub | a usually low woody plant with several stems near the ground |
 | `whunei` | breathe | respiration among living organisms in their surrounding medium |
 
-## physical (533)
+## physical (534)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -2184,6 +2195,7 @@
 | `tumana` | bend | a straight thing taking a curve under force |
 | `tumeki` | root | a branching structure often extending through soil or another medium |
 | `tumoa` | heavy | weight that requires substantial force to move or support |
+| `tunule` | stopper | a piece that fits an opening and closes it tight |
 | `tupeka` | burden | a weight supported by a living body |
 | `tupi` | jump | the body's push away from a supporting surface |
 | `tusoe` | bitter | a bitter gustatory quality distinct from acidity |
@@ -2518,7 +2530,7 @@
 | `whotami` | shrub | a woody growth form occupying the layer below or beside trees |
 | `whuero` | far (adj) | substantial separation from a contextual place or object |
 
-## temporal (160)
+## temporal (161)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -2667,6 +2679,7 @@
 | `thunesi` | asynchronous | participation distributed across different moments |
 | `thuroa` | grow | development traced across time |
 | `tiroe` | instant | a temporal point considered without duration |
+| `tiroha` | daytime | the light part of the daily cycle |
 | `torua` | year | an annual cycle or conventional calendar year |
 | `ture` | again | an event that comes round a further time after an earlier one |
 | `turelo` | feedback | a later state or output affects a continuing or subsequent process |
@@ -2683,7 +2696,7 @@
 | `whirona` | hopeful | anticipation directed towards a future condition |
 | `whuero` | far (adj) | a time well removed from the present or another stated moment |
 
-## wisdom (46)
+## wisdom (47)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -2730,6 +2743,7 @@
 | `themone` | argument | a form through which beliefs can be tested and revised |
 | `thesani` | skill | practical understanding refined across repeated experience |
 | `thesori` | evidence | support whose source, relevance, and limits remain open to examination |
+| `tholime` | profound | the depth that separates knowing why from knowing that |
 | `whamoi` | doubt | recognition that judgment may remain open while inquiry continues |
 | `whelao` | good | a contextual favourable judgement whose grounds remain open to examination |
 | `wheloni` | body | the whole body as an object of sustained contemplative attention |

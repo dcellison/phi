@@ -15,7 +15,7 @@ This registry is machine-checked and machine-published: `python3 scripts/validat
 | `thiku nila` | see (as) small | to despise, contempt | Contempt appears as a manner of seeing rather than a property of the person seen. |
 | `remo kire` | thought-shape | a fixed view, an opinion held rigidly | The image treats a rigid view as a shape formed and held in thought. |
 | `phelu pula` | holding-wish | envy, jealousy | The wish is directed towards what another holds. When that possession relation does not fit, direct `rinu` states wanting without adding it. |
-| `nulo sano` | deep knowing | wisdom | Wisdom is presented as knowing with depth. A source tradition may give that depth a more exact account of its own. |
+| `tholime sano` | profound knowing | wisdom | Wisdom is presented as knowing that reaches the grounds of a matter. A source tradition may give that depth a more exact account of its own. |
 | `remo tiwha` | thought-tying | puzzlement, confusion | The compound pictures thoughts caught together when a person cannot yet find a clear path through them. |
 | `tari remo` | counting-thought | mathematics | This is Phi's broad ordinary label for mathematical thought. An exact field, method, or notation remains in its source form. |
 

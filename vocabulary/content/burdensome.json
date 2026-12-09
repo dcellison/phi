@@ -1,0 +1,33 @@
+{
+  "word": "tamosu",
+  "gloss": "burdensome",
+  "ipa": "/t̪ä.ˈmo̞.su/",
+  "syllables": [
+    "ta",
+    "mo",
+    "su"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "onerous",
+    "weighing",
+    "oppressive"
+  ],
+  "description": "A promise made lightly can be 'tamosu' by the third week of keeping it. Work, a duty, or a condition is burdensome as it weighs on the one who carries it, so the same task may be burdensome to one person and light to another. 'tumoa' (heavy) is weight in the hand, and 'tupeka' (burden) is the thing carried.",
+  "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into open central unrounded 'a'. The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into stressed true-mid back rounded 'o'. Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into high back rounded 'u'.",
+  "usage_notes": "A 'seu' phrase gives the one who feels the weight. The load itself is 'tupeka'.",
+  "examples": [
+    {
+      "phi": "ha riola seu mia tamosu nai.",
+      "translation": "This work is burdensome to me."
+    },
+    {
+      "phi": "wheo tamosu riporu to kelomi.",
+      "translation": "The elder accepted a burdensome task."
+    }
+  ],
+  "semantic_domains": {
+    "activity": "work or duty considered as it weighs on the one who does it",
+    "emotion": "the felt weight of an obligation or condition"
+  }
+}

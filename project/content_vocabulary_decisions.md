@@ -112,6 +112,7 @@ The register is a memory aid, not proof that Phi has no other gaps. An unnoticed
 | [Ordinary words, seventh set](#ordinary-words-seventh-set) | complete | closed | 13 |
 | [Everyday modal words](#everyday-modal-words) | complete | closed | 3 |
 | [One root or two](#one-root-or-two) | complete | closed | 3 |
+| [Metaphor splits](#metaphor-splits) | complete | closed | 8 |
 
 ## Core material qualities
 
@@ -1121,6 +1122,19 @@ No lexical question from this batch remains outside an explicit coverage decisio
 | `CV-ORD-85` | health beside healthy | Compositional | base `wholumi` in noun position | `thia wholumi`, `mia ku thia wholumi pula`. The lexicon held noun `sunai` (health) beside adjective `wholumi` (healthy), and the two entries defined the same condition. Canon gives every adjective its quality noun, so by the maintainer's ruling of 2026-12-09 `sunai` is retired and health is `wholumi` in noun position. |
 | `CV-ORD-86` | strength beside strong | Compositional | base `kema` in noun position | `roe kema`, `ha miona kema`. The lexicon held noun `puro` (strength) beside adjective `kema` (strong). By the maintainer's ruling of 2026-12-09 `puro` is retired and strength is `kema` in noun position; where the noun stands directly before a verb, `ku` keeps it from reading as manner. |
 | `CV-ORD-87` | intuitive beside intuit | Compositional | base `hirune` as event noun and modifier | `hirune remo`. The lexicon held adjective `thuni` (intuitive) beside verb `hirune` (intuit), and the adjective's own entry gave intuition as its noun. Neither word had been used outside its entry. By the maintainer's ruling of 2026-12-09 `thuni` is retired: an intuition is the event noun of `hirune`, and before another noun it says that a judgement came that way. |
+
+## Metaphor splits
+
+| ID | Concept | Status | Placement | Decision or return condition |
+|---|---|---|---|---|
+| `CV-ORD-88` | difficult | Implemented | base effort vocabulary, opposite `seme` | Words: `tumaru`. `kethua` (hard) carried difficulty as an English extension of hardness, while easy had its own word. `tumaru` takes difficult, and `kethua` keeps the material sense. By the maintainer's ruling of 2026-12-09, who chose the form. |
+| `CV-ORD-89` | burdensome | Implemented | base feeling and work vocabulary | Words: `tamosu`. `tumoa` (heavy) carried the weight of an obligation as an English extension. `tamosu` takes burdensome; `tumoa` keeps weight and `tupeka` stays the burden carried. By the maintainer's ruling of 2026-12-09, who chose the form. |
+| `CV-ORD-90` | keen perception or thought | Implemented | base cognition vocabulary | Words: `tilari`. `tiso` (sharp) carried sharp thought and a sharp eye as an English extension. `tilari` takes keen, and `tiso` keeps the edge or point. By the maintainer's ruling of 2026-12-09, who chose the form. |
+| `CV-ORD-91` | flattering speech | Implemented | base communication vocabulary | Words: `seroha`. `kaelo` (sweet) carried sweet speech as an English extension. Plain pleasing speech is `nirelo haolu`; `seroha` takes speech sweetened to please or win someone over, and `kaelo` keeps taste and scent. By the maintainer's ruling of 2026-12-09, who chose the form. |
+| `CV-ORD-92` | an attitude that takes in many | Implemented | base feeling vocabulary | Words: `hosala`. `losha` (wide) carried wide compassion as an English extension. `hosala` takes the reach of an attitude, and `losha` keeps the span across a thing. By the maintainer's ruling of 2026-12-09, who chose the form. |
+| `CV-ORD-93` | profound understanding | Implemented | base cognition vocabulary | Words: `tholime`. `nulo` (deep) carried deep knowing as an English extension. `tholime` takes depth of understanding, the registered composition for wisdom becomes `tholime sano`, and `nulo` keeps distance inward or downward. By the maintainer's ruling of 2026-12-09, who chose the form. |
+| `CV-ORD-94` | daytime | Implemented | base time vocabulary | Words: `tiroha`. `philo` (day) meant both the light part of the day and the whole counted cycle. `tiroha` takes the light part, set against `shero` (night), and `philo` keeps the whole cycle. By the maintainer's ruling of 2026-12-09, who chose the form. |
+| `CV-ORD-95` | stopper | Implemented | base household vocabulary | Words: `tunule`. `kathu` (seal) meant both an authenticating mark and a piece that closes a vessel. `tunule` takes the closing piece, and `kathu` keeps the mark. By the maintainer's ruling of 2026-12-09, who chose the form. |
 
 ## Prompt sources
 

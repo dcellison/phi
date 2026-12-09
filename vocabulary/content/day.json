@@ -7,13 +7,13 @@
     "lo"
   ],
   "pos": "noun",
-  "description": "'philo' names either the light part of the daily cycle or one complete light-and-dark cycle, according to context. A count ordinarily selects the complete cycle; contrast with 'shero' (night) selects the hours of daylight.",
+  "description": "'philo' is one complete cycle of light and dark, the day that is counted. Its light part is 'tiroha' (daytime), set against 'shero' (night).",
   "articulatory_notes": "Unvoiced breath passes between the two lips for 'ph', with the teeth clear of the lip, and the syllable opens into stressed high front unrounded 'i'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into true-mid back rounded 'o'.",
   "usage_notes": "Phi forms 'ha philo' (today), 'luera philo' (yesterday), 'whireo philo' (tomorrow), and 'theula philo' (every day). Counted days take a numeral directly, with optional classifier 'nophe'.",
   "examples": [
     {
-      "phi": "lopia sui philo to whilie.",
-      "translation": "The child played during the day."
+      "phi": "mia ri philo to hasi.",
+      "translation": "I waited two days."
     }
   ],
   "pillars": {
