@@ -38,7 +38,7 @@ documents/evaluation/philosophical_capability_matrix.md	19	8	16	1	0	0	0	0	0
 documents/evaluation/philosophical_test_corpus.md	279	125	207	21	0	6	0	0	0
 documents/grammar/complementizer_reference.md	21	1	4	1	0	7	0	0	0
 documents/grammar/numeral_reference.md	14	0	0	0	0	0	0	0	0
-documents/grammar/particle_reference.md	60	8	17	22	0	5	0	0	0
+documents/grammar/particle_reference.md	63	8	17	22	0	6	0	0	0
 documents/grammar/philosophical_conversation.md	14	2	2	7	0	0	0	0	0
 documents/modules/household_and_daily_life.md	5	2	3	0	0	0	0	0	0
 documents/modules/work_craft_and_repair.md	2	2	2	0	0	0	0	0	0

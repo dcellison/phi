@@ -232,6 +232,38 @@ thia ho shelomu.
 (You understand [I assume].)
 ```
 
+#### Whose source
+
+An evidential gives the source for the clause whose verb it stands before. In a statement that source is the present speaker's. Two positions shift it.
+
+In a question the source is the hearer's. The asker claims none and asks for an answer from the one named:
+
+```
+re shia to hi whepu.
+Q 3SG PST DIR go.
+(Did they leave, as far as you saw?)
+```
+
+The answer may carry a different particle, or none.
+
+Inside a `tha … tho` frame the source belongs to the person whose speech or thought the frame gives. Before the main verb it is the present speaker's again, a source for the saying or knowing itself:
+
+```
+ne sulae tha lopia to ke whepu tho to haolu.
+NAME sulae DECL.COMP child PST INFER go DECL.COMP.CLOSE PST speak.
+(sulae said that the child had left, which sulae inferred.)
+
+ne sulae tha lopia to whepu tho to ti haolu.
+NAME sulae DECL.COMP child PST go DECL.COMP.CLOSE PST REP speak.
+(sulae reportedly said that the child had left.)
+```
+
+When the subject is the speaker, the two are one person: `mia tha pheralu to lepa tho ke sano.` says that the speaker knows of the rain by inference.
+
+A future event has not yet been witnessed, so `hi` has no source to claim beside `so`. A prediction from present signs takes `ke`, a forecast received from someone takes `ti`, and an expectation from the usual pattern takes `ho`: `pheralu so ho lepa.` (Rain will fall, I expect.)
+
+A speaker's own feeling is ordinarily unmarked: `mia siora phaelo.` (I feel joy.) `ke` or `ti` fits when the speaker reasons from bodily signs or repeats what someone else said about them. `hi` is possible and claims only that the feeling is felt at first hand, which the unmarked sentence seldom needs to add.
+
 ### Modality Particles
 
 #### `po` - Possibility/Ability Modal (POT)
@@ -283,9 +315,57 @@ When multiple Slot 1 particles combine, they follow strict ordering:
 ```
 mia to si ke po ma shelomu.
 1SG PST IPFV INFER POT NEG understand.
-(I was not being able to understand [I infer].)
+(I was not able to be understanding [I infer].)
 ```
 Order: Tense (`to`) > Aspect (`si`) > Voice (`se`) > Evidentiality (`hi`/`ke`/`ti`/`ho`) > Modality (`po`) > Negation (`ma`)
+
+### Scope inside Slot 1
+
+The order of Slot 1 is fixed, and it is not a map of scope. Scope runs in three layers. The evidential gives the source for the whole tensed clause, wherever it stands. Tense, aspect, and voice shape the event in the order they stand. Modality and negation stand last and apply to the event as aspect and voice have shaped it, inside tense.
+
+| Pair | Example | Reading | Wider |
+|---|---|---|---|
+| tense, aspect | `mia to ki theo.` | I had read. | tense |
+| tense, voice | `shelu to se theo.` | The book was read. | tense |
+| tense, evidential | `shia to ke whepu.` | They left, I infer. | evidential |
+| tense, modal | `mia to po naphe.` | I was able to help. | tense |
+| tense, negation | `mia to ma theo.` | I did not read. | tense |
+| aspect, voice | `mia ku lopia ro ka nulae.` | I regularly put the child to sleep. | aspect |
+| aspect, evidential | `shia to si ke whepu.` | They were leaving, I infer. | evidential |
+| aspect, modal | `thia te po hola.` | You can stop laughing. | modal |
+| aspect, negation | `mia ki ma theo.` | I have not read. | negation |
+| voice, evidential | `shelu to se ti theo.` | The book was read, by report. | evidential |
+| voice, modal | `mia ku lopia ka na nulae.` | I must put the child to sleep. | modal |
+| voice, negation | `mia ku lopia ka ma nulae.` | I do not make the child sleep. | negation |
+| evidential, modal | `thia ho po naphe.` | You can help, I assume. | evidential |
+| evidential, negation | `shia to hi ma whepu.` | They did not leave, and I saw as much. | evidential |
+| modal, negation | `mia po ma thalo.` `thia na ma whepu.` | I cannot walk. You must not go. | negation over `po`, `na` over negation |
+
+`ma` denies the event as the aspect before it has shaped it. That holds for all five aspects:
+
+| Form | Reading |
+|---|---|
+| `ki ma V` | has not done |
+| `si ma V` | is not doing |
+| `pa ma V` | does not begin to |
+| `te ma V` | does not stop |
+| `ro ma V` | it is not the habit to |
+
+Some meanings want a scope the stack does not give. Each has a settled way of being said:
+
+| Meaning | How it is said |
+|---|---|
+| need not | the freedom periphrasis: `thia lila whepu ralu nai.` (You need not go.) |
+| may not, not necessarily | the possibility frame: `tha shia so ma shua tho po nai.` (They may not come.) |
+| may have | the same frame over a past clause: `tha shia to whepu tho po nai.` (They may have left.) |
+| make someone not do | a verb of its own, or two clauses |
+| a habit that belongs to the ones made to act | the aspect goes into a clause of its own (canon, *Aspect under `ka` describes the causing*) |
+| never or seldom, as a habit of not doing | a quantifier over time with the plain verb: `mia mawha thimu ha shane.` (I never tell this.) |
+| begin not to | `te`, since beginning not to do is stopping |
+| stop not doing | `pa`, since that is beginning |
+| not yet | `tei nosa` with `ma`: `melu tei nosa ma kamo.` (The friend has not yet arrived.) |
+| no longer | `to te`: `lopia mua ha whomu to te menui.` (The child no longer lives in this house.) |
+| a source denied | a clause of its own with a verb of perceiving: `mia ha to ma nila.` (I did not see this.) |
 
 ---
 
