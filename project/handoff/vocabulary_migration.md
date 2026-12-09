@@ -157,7 +157,7 @@ pos
 search_terms, when useful
 description
 articulatory_notes
-sound_symbolism, when honest
+sound_symbolism, when the word has kin
 usage_notes, when needed
 examples
 pillars, when direct
@@ -177,7 +177,7 @@ Follow the whole word through the mouth. Describe onset contact or constriction,
 
 ### Sound symbolism
 
-Omit the field when the form offers no honest Phi-specific association. When it does fit, describe a felt contour, audible family resemblance, or physical mnemonic as an interpretation. It may be poetic, but it may not claim that a phoneme universally means an abstract idea. Semantic boundaries belong in `description`; speaking instructions belong in `articulatory_notes`.
+Use the field only for an audible kinship or a designed contrast with another Phi word, and name that word. Omit it otherwise. A felt contour or a physical mnemonic for the meaning is not recorded (D162). The note may not claim that a phoneme means an abstract idea or that the shared sounds are a root. Semantic boundaries belong in `description`; speaking instructions belong in `articulatory_notes`.
 
 ### Examples
 

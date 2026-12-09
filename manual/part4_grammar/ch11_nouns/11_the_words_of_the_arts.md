@@ -26,7 +26,7 @@ music glad give.
 
 ## The instruments
 
-The three complete instruments are *kuma* (drum), *phui* (flute), and *teli* (bell). *lina* names the tensioned string of an instrument. The optional sound symbolism in *kuma* can recall a stroke opening into resonance, while *phui* begins on audible breath; these are whole-word mnemonics, not meanings hidden in their syllables. Playing an instrument uses ordinary *whilie* (play):
+The three complete instruments are *kuma* (drum), *phui* (flute), and *teli* (bell). *lina* names the tensioned string of an instrument. A speaker may hear a stroke opening into resonance in *kuma*, and *phui* begins on audible breath; these are whole-word mnemonics, not meanings hidden in their syllables. Playing an instrument uses ordinary *whilie* (play):
 
 ```
 sulai kuma whilie.
