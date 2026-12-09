@@ -33,7 +33,6 @@
 0.47	1	philu	candle	content	phelu	hold	content	394
 0.47	1	kelu	become	content	kelo	frame	content	240
 0.47	1	loa	give	content	lua	lovely	interjection	238
-0.47	1	phaelo	feel	content	phaelu	peaceful	content	210
 0.47	1	shilu	blue	content	shelu	book	content	180
 0.47	1	whelao	good	content	whilao	long-for	content	177
 0.47	1	shero	night	content	shiro	tree	content	168
@@ -170,7 +169,7 @@
 0.50	1	selu	flow	content	phelu	hold	content	422
 0.50	1	sano	know	content	whano	stand	content	405
 0.50	1	phelu	hold	content	helu	smooth	content	396
-0.50	1	shena	calm	content	thena	thing	content	295
+0.50	1	shena	calm	content	thena	thing	content	298
 0.50	1	thema	guardian	content	thena	thing	content	284
 0.50	1	shua	come	content	thua	fair	content	280
 0.50	1	phao	parent	content	shao	three-group	content	275
@@ -250,3 +249,4 @@
 0.50	1	sunai	health	content	thunai	student	content	6
 0.50	1	motha	foundation	content	mosha	period	content	5
 0.50	1	whesaki	lose	content	whethaki	towel	content	5
+0.50	1	phuro	renew	content	suro	rope	content	4

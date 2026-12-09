@@ -21,7 +21,7 @@ The last two rows belong to chapter 18 and were drilled beside their relators in
 
 ### Two facts, one sentence or two
 
-Even `nela` competes with the period. `sileta sulae nai nela howheli phaelu nai.` holds the warm sun and the peaceful wind in one sentence, one composed scene; the same facts as two sentences arrive as separate observations. Neither is more correct. The single sentence claims the pairing; the pair of sentences lets each fact stand alone. Coordination is a gift of composition, and like every gift in this grammar, it is offered, never demanded.
+Even `nela` competes with the period. `sileta sulae nai nela howheli shena nai.` holds the warm sun and the calm wind in one sentence, one composed scene; the same facts as two sentences arrive as separate observations. Neither is more correct. The single sentence claims the pairing; the pair of sentences lets each fact stand alone. Coordination is a gift of composition, and like every gift in this grammar, it is offered, never demanded.
 
 ### Practice: name the relation first
 
