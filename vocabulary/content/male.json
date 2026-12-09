@@ -1,0 +1,36 @@
+{
+  "word": "somo",
+  "gloss": "male",
+  "ipa": "/ˈso̞.mo̞/",
+  "syllables": [
+    "so",
+    "mo"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "man",
+    "boy",
+    "he"
+  ],
+  "description": "In a tale of a father and his son, the father is 'somo phao' and the boy 'somo lopia'. The adjective says that a person calls himself a man, or that a source calls a character one, and nothing about his body follows from it. 'hune' (female) and 'lahi' (nonbinary) are the other two words for a stated gender.",
+  "articulatory_notes": "Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into stressed true-mid back rounded 'o'. The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into true-mid back rounded 'o'.",
+  "sound_symbolism": "'somo' is set apart by design from 'hune' and 'lahi': each of its four sounds is one that neither of them has in that place.",
+  "usage_notes": "'somo lomea' is a brother and 'somo phomila' a son. 'mia somo nai' states the speaker's own gender.",
+  "examples": [
+    {
+      "phi": "somo lopia to hola.",
+      "translation": "The boy laughed."
+    },
+    {
+      "phi": "mia somo lomea phelu.",
+      "translation": "I have a brother."
+    },
+    {
+      "phi": "ha miona somo nai.",
+      "translation": "This person is a man."
+    }
+  ],
+  "semantic_domains": {
+    "community": "a stated gender that makes the kin words father, brother, and son"
+  }
+}

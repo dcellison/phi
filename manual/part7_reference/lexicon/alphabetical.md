@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1355 words.*
+*1358 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -82,6 +82,7 @@
 | `howhela` | receive | /ho̞.ˈʍe̞.lä/ | verb |
 | `howheli` | wind | /ho̞.ˈʍe̞.li/ | noun |
 | `howhenu` | weather | /ho̞.ˈʍe̞.n̪u/ | noun |
+| `hune` | female | /ˈhu.n̪e̞/ | adjective |
 | `hurao` | patient | /hu.ˈrä.o̞/ | adjective |
 | `hureki` | dirty | /hu.ˈre̞.ki/ | adjective |
 | `huwha` | weak | /ˈhu.ʍä/ | adjective |
@@ -235,6 +236,7 @@
 | `la` | ATTEN | /ˈlä/ | particle |
 | `laeno` | long | /lä.ˈe̞.n̪o̞/ | adjective |
 | `laenu` | commons | /lä.ˈe̞.n̪u/ | noun |
+| `lahi` | nonbinary | /ˈlä.hi/ | adjective |
 | `lakari` | map | /lä.ˈkä.ri/ | noun |
 | `laniru` | journey | /lä.ˈn̪i.ru/ | verb |
 | `lao` | BECAUSE | /ˈlä.o̞/ | conjunction |
@@ -999,6 +1001,7 @@
 | `somela` | observe | /so̞.ˈme̞.lä/ | verb |
 | `someru` | supervise | /so̞.ˈme̞.ru/ | verb |
 | `somethi` | monitor | /so̞.ˈme̞.θi/ | verb |
+| `somo` | male | /ˈso̞.mo̞/ | adjective |
 | `sonari` | isolate | /so̞.ˈn̪ä.ri/ | verb |
 | `sone` | value | /ˈso̞.n̪e̞/ | verb |
 | `soneho` | tradeoff | /so̞.ˈn̪e̞.ho̞/ | noun |

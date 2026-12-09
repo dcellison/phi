@@ -8,7 +8,7 @@
 *Content words appear under their listed lexical class. A rule-supplied event or quality noun does not add another class to the entry. Function words are grouped by grammatical class.*
 
 
-## adjective (235)
+## adjective (238)
 
 | Word | Gloss |
 |---|---|
@@ -21,6 +21,7 @@
 | `hiso` | clean |
 | `horae` | radiant |
 | `hosala` | encompassing |
+| `hune` | female |
 | `hurao` | patient |
 | `hureki` | dirty |
 | `huwha` | weak |
@@ -49,6 +50,7 @@
 | `kumoli` | hungry |
 | `kurathi` | dry |
 | `laeno` | long |
+| `lahi` | nonbinary |
 | `lemi` | thin |
 | `lerasu` | cruel |
 | `letharo` | consistent |
@@ -173,6 +175,7 @@
 | `siloma` | simple |
 | `simoe` | rich |
 | `siora` | glad |
+| `somo` | male |
 | `sonu` | alone |
 | `soriu` | yellow |
 | `sowhelu` | disabled |

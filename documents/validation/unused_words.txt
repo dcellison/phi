@@ -7,7 +7,7 @@
 # entry's example. Its own entry's examples do not count.
 # The ledger is a measurement. It blocks no coinage.
 #
-# content words: 1219
+# content words: 1222
 # never used: 164 (base 152, module 12)
 #
 # Columns: word, gloss, part of speech, modules (or base).
