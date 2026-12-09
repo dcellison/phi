@@ -32,13 +32,6 @@ D145 has since let `ku` open the complement of `nai` or `kelu`, which settles th
 
 What brings this back: the maintainer's ruling, or evidence from the phrase-reading ledger once `ku` is in use.
 
-### Pillar rationales that are specific but weakly linked
-
-Status: Open, awaiting the maintainer's ruling (found under D163 on 2026-12-09).
-
-D163 removed the pillar rationales that fail the paste test. Six reviewers had also flagged 452 others that pass it: each says something true only of its word, but the reviewer judged the link to the pillar decorative (an everyday object under pre-industrial wisdom, a clinical term under peace linguistics), generic, or a restatement of the definition. They are listed with each reason in `archive/pillar_rationales_pruned_2026_12.md`.
-
-What would settle it: the maintainer's verdict on a sample from that list, which would set the bar for the rest.
 
 ### Adjacent repeated words
 
@@ -214,9 +207,9 @@ D148 on 2026-12-09 removed one of them with `thelui`. None of the rest has been 
 
 Status: Un-parked for one purpose by the maintainer's ruling of 2026-12-09 (D165); the rest stays parked.
 
-`lexical_relations` is now an optional field with one relation, `kin`: an audible kinship that is meant, where one content word is heard whole inside another. Sixty-three pairs are recorded, each in both entries, on the evidence of an entry that already stated the kinship. The validator refuses a new containment that is not recorded, and 193 older pairs with no stated kinship are grandfathered in `documents/validation/contained_words_baseline.txt`.
+`lexical_relations` is now an optional field with one relation, `kin`: an audible kinship that is meant, where one content word is heard whole inside another. Seventy pairs are recorded, each in both entries: 63 on the evidence of an entry that already stated the kinship and seven by the maintainer's word. The validator refuses a new containment that is not recorded, and 186 older pairs with no stated kinship are grandfathered in `documents/validation/contained_words_baseline.txt`.
 
-Twelve of those grandfathered pairs look related in meaning, but no entry says so, and they wait for the maintainer's word: `liro` (green) and `lirowha` (leaf); `lori` (vital) and `lorika` (blood); `lupho` (float) and `luphore` (river); `napa` (bread) and `napari` (rice); `remo` (think) and `remotha` (reason); `sepho` (send) and `sephori` (supply); `theko` (craft) and `thekopa` (recipe); `thesa` (careful) and `thesani` (skill); `thiru` (exit) and `thirulo` (output); `ture` (again) and `turelo` (feedback); `whema` (belong) and `tewhema` (partner); `whemo` (plain) and `whemoa` (empty). A pair he confirms is recorded as kin and leaves the baseline.
+Twelve of the grandfathered pairs looked related in meaning with no entry saying so. On 2026-12-09 the maintainer confirmed seven as meant (D167), and they are recorded: `liro` and `lirowha`, `lori` and `lorika`, `lupho` and `luphore`, `remo` and `remotha`, `ture` and `turelo`, `thiru` and `thirulo`, `sepho` and `sephori`. The other five stay in the baseline as chance: `theko` and `thekopa`, `thesa` and `thesani`, `whema` and `tewhema`, `napa` and `napari`, `whemo` and `whemoa`.
 
 Still parked: other kinds of relation (a contrast, a broader term), kinship that is not a containment (`sileta` and `silero` share an opening and neither contains the other), and related-word navigation in the lexicon explorer. Revisit them when the explorer needs that navigation or the project chooses to keep a fuller lexical graph.
 

@@ -26,5 +26,11 @@
   "semantic_domains": {
     "nature": "conditions and relations on which living systems depend",
     "physical": "vigorous energy expressed by a living body"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "lorika",
+      "relation": "kin"
+    }
+  ]
 }

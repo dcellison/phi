@@ -25,5 +25,11 @@
     "communication": "sending a message, letter, or other communicative object",
     "physical": "dispatching a material object for transport",
     "spatial": "caused movement from the sender towards a recipient or place"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "sephori",
+      "relation": "kin"
+    }
+  ]
 }

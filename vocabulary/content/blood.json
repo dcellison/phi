@@ -19,5 +19,11 @@
   ],
   "semantic_domains": {
     "physical": "the fluid circulating through a living body"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "lori",
+      "relation": "kin"
+    }
+  ]
 }
