@@ -23,5 +23,11 @@
   ],
   "semantic_domains": {
     "physical": "surfaces, objects, or materials free of unwanted matter for their present use"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "hisophi",
+      "relation": "kin"
+    }
+  ]
 }

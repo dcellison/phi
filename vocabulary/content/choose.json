@@ -32,5 +32,15 @@
   "semantic_domains": {
     "activity": "selecting one action or course from alternatives",
     "cognition": "settling on one alternative from those considered or available"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "kanuro",
+      "relation": "kin"
+    },
+    {
+      "word": "kanuwha",
+      "relation": "kin"
+    }
+  ]
 }

@@ -480,6 +480,51 @@ class VocabularySchemaTests(unittest.TestCase):
         self.assertFalse(present("fall-short", "falls-short"))
         self.assertFalse(present("born", "be-born"))
 
+    def test_contained_words_are_found_at_syllable_boundaries(self):
+        pairs = validate_examples.contained_word_pairs({
+            "kanu": ["ka", "nu"],
+            "kanuro": ["ka", "nu", "ro"],
+            "mokanu": ["mo", "ka", "nu"],
+            "nu": ["nu"],
+            "kanuwha": ["ka", "nu", "wha"],
+            "thanu": ["tha", "nu"],
+        })
+        self.assertEqual(
+            pairs,
+            {("kanu", "kanuro"), ("kanu", "mokanu"), ("kanu", "kanuwha")},
+        )
+
+    def test_lexical_relations_are_reciprocal_and_cover_new_containments(self):
+        from pathlib import Path
+
+        def entry(word, syllables, relations=None):
+            data = {"word": word, "syllables": syllables}
+            if relations:
+                data["lexical_relations"] = [
+                    {"word": target, "relation": "kin"} for target in relations
+                ]
+            return (Path("vocabulary/content") / f"{word}.json", data)
+
+        errors, _ = validate_examples.lexical_relation_errors([
+            entry("zaka", ["za", "ka"], ["zakalu"]),
+            entry("zakalu", ["za", "ka", "lu"], ["zaka"]),
+        ])
+        self.assertEqual(errors, [])
+        errors, _ = validate_examples.lexical_relation_errors([
+            entry("zaka", ["za", "ka"], ["zakalu"]),
+            entry("zakalu", ["za", "ka", "lu"]),
+        ])
+        self.assertTrue(any("does not list" in error for error in errors))
+        errors, _ = validate_examples.lexical_relation_errors([
+            entry("zaka", ["za", "ka"]),
+            entry("zakalu", ["za", "ka", "lu"]),
+        ])
+        self.assertTrue(any("heard whole inside" in error for error in errors))
+        errors, _ = validate_examples.lexical_relation_errors([
+            entry("zaka", ["za", "ka"], ["zomu"]),
+        ])
+        self.assertTrue(any("not a content word" in error for error in errors))
+
     def test_search_terms_are_nonempty_and_unique(self):
         entry = self.target_entry()
         entry["search_terms"] = ["day star", "day star"]

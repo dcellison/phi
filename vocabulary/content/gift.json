@@ -27,5 +27,11 @@
   },
   "semantic_domains": {
     "community": "something given within a relationship without a required counterpart"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "loa",
+      "relation": "kin"
+    }
+  ]
 }

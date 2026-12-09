@@ -25,5 +25,11 @@
     "activity": "a jump treated as one bounded bodily act",
     "physical": "the body's push away from a supporting surface",
     "spatial": "a brief airborne path between positions"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "tupiwha",
+      "relation": "kin"
+    }
+  ]
 }

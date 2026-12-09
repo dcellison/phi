@@ -26,5 +26,15 @@
   },
   "semantic_domains": {
     "cognition": "considering, remembering, imagining, and following ideas"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "remole",
+      "relation": "kin"
+    },
+    {
+      "word": "remori",
+      "relation": "kin"
+    }
+  ]
 }

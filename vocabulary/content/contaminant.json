@@ -31,5 +31,11 @@
     "ecological-systems-and-material-life",
     "medical-and-bodily-care",
     "work-craft-and-repair"
+  ],
+  "lexical_relations": [
+    {
+      "word": "hiso",
+      "relation": "kin"
+    }
   ]
 }

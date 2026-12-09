@@ -28,5 +28,19 @@
   "semantic_domains": {
     "activity": "entry into a stated role, form, or condition",
     "temporal": "a transition with a named resulting state"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "makelu",
+      "relation": "kin"
+    },
+    {
+      "word": "tukelu",
+      "relation": "kin"
+    },
+    {
+      "word": "whekelu",
+      "relation": "kin"
+    }
+  ]
 }

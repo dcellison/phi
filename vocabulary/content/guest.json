@@ -22,5 +22,15 @@
   "semantic_domains": {
     "community": "a person temporarily received through hospitality",
     "spatial": "a visitor accepted into another person's place or gathering"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "phemila",
+      "relation": "kin"
+    },
+    {
+      "word": "phemiru",
+      "relation": "kin"
+    }
+  ]
 }

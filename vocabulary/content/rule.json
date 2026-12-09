@@ -32,5 +32,11 @@
   },
   "modules": [
     "commons-and-collective-governance"
+  ],
+  "lexical_relations": [
+    {
+      "word": "sholu",
+      "relation": "kin"
+    }
   ]
 }

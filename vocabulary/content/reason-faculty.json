@@ -32,5 +32,11 @@
   },
   "modules": [
     "philosophical-reasoning"
+  ],
+  "lexical_relations": [
+    {
+      "word": "remo",
+      "relation": "kin"
+    }
   ]
 }

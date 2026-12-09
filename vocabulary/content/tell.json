@@ -30,5 +30,11 @@
   "semantic_domains": {
     "communication": "an account directed to a listener",
     "community": "news and stories passed from person to person"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "shanewhi",
+      "relation": "kin"
+    }
+  ]
 }

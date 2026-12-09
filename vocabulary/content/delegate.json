@@ -33,5 +33,11 @@
   "modules": [
     "commons-and-collective-governance",
     "work-craft-and-repair"
+  ],
+  "lexical_relations": [
+    {
+      "word": "loa",
+      "relation": "kin"
+    }
   ]
 }

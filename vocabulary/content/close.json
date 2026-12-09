@@ -28,5 +28,15 @@
     "activity": "the act that brings an opening or access point into a closed state",
     "physical": "a door, lid, or container moved into closure",
     "spatial": "passage or access ended at a boundary"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "tapulo",
+      "relation": "kin"
+    },
+    {
+      "word": "tapuri",
+      "relation": "kin"
+    }
+  ]
 }

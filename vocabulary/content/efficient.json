@@ -34,5 +34,11 @@
     "ecological-systems-and-material-life",
     "systems-and-shared-infrastructure",
     "work-craft-and-repair"
+  ],
+  "lexical_relations": [
+    {
+      "word": "poru",
+      "relation": "kin"
+    }
   ]
 }

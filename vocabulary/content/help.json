@@ -28,5 +28,11 @@
   "semantic_domains": {
     "activity": "adding effort or action that makes something easier to carry through",
     "community": "help directed towards another person or shared undertaking"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "naphelu",
+      "relation": "kin"
+    }
+  ]
 }

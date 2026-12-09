@@ -23,5 +23,11 @@
   },
   "semantic_domains": {
     "nature": "fish species conventionally grouped as salmon across varied life cycles"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "shalu",
+      "relation": "kin"
+    }
+  ]
 }

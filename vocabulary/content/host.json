@@ -25,5 +25,11 @@
     "activity": "a person taking responsibility for receiving a guest",
     "community": "one side of a temporary hospitality relation",
     "spatial": "the receiving role within a place or gathering"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "phemi",
+      "relation": "kin"
+    }
+  ]
 }

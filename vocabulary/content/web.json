@@ -28,5 +28,11 @@
     "nature": "an interconnected strand structure made by a spider or found in a living setting",
     "physical": "a web-like structure whose joined strands carry tension or movement",
     "spatial": "strands arranged through a connected open structure"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "nirowhe",
+      "relation": "kin"
+    }
+  ]
 }

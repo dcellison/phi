@@ -25,5 +25,11 @@
     "activity": "the continuing condition of being borne up",
     "physical": "buoyant support within a fluid",
     "spatial": "a supported level within or upon a fluid"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "luphonu",
+      "relation": "kin"
+    }
+  ]
 }

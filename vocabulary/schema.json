@@ -213,6 +213,27 @@
       "maxItems": 8,
       "uniqueItems": true,
       "description": "Optional learning paths in which a content word belongs. Several paths may share the same word."
+    },
+    "lexical_relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "word": {
+            "type": "string",
+            "pattern": "^[a-z]+$"
+          },
+          "relation": {
+            "type": "string",
+            "enum": ["kin"]
+          }
+        },
+        "required": ["word", "relation"],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Optional intended relations to other content words. `kin` records an audible kinship that is meant, as when one word is heard whole inside another. Every relation is reciprocal."
     }
   },
   "required": [

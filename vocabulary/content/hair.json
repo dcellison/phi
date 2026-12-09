@@ -18,5 +18,11 @@
   ],
   "semantic_domains": {
     "physical": "fine strands growing from human or animal skin"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "whilaru",
+      "relation": "kin"
+    }
+  ]
 }

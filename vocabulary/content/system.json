@@ -29,5 +29,11 @@
   "modules": [
     "ecological-systems-and-material-life",
     "systems-and-shared-infrastructure"
+  ],
+  "lexical_relations": [
+    {
+      "word": "teru",
+      "relation": "kin"
+    }
   ]
 }

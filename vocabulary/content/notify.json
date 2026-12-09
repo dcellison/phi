@@ -34,5 +34,11 @@
   "modules": [
     "accessibility-and-participation",
     "commons-and-collective-governance"
+  ],
+  "lexical_relations": [
+    {
+      "word": "shane",
+      "relation": "kin"
+    }
   ]
 }

@@ -24,5 +24,11 @@
   "semantic_domains": {
     "activity": "deliberately placing a person or thing beyond an observer's perception",
     "spatial": "concealment produced through position, cover, or enclosure"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "kupela",
+      "relation": "kin"
+    }
+  ]
 }

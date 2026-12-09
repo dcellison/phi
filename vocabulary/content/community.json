@@ -21,5 +21,11 @@
   },
   "semantic_domains": {
     "community": "a continuing group joined by shared life, purpose, or place"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "silawho",
+      "relation": "kin"
+    }
+  ]
 }

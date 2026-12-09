@@ -23,5 +23,11 @@
   "semantic_domains": {
     "physical": "extent available to bodies, objects, and movement",
     "spatial": "open or occupied room in which an arrangement can exist"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "tholupi",
+      "relation": "kin"
+    }
+  ]
 }

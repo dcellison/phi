@@ -28,5 +28,15 @@
     "activity": "directing something towards a recipient through an act of giving",
     "community": "giving objects, help, or other resources to another person or group",
     "physical": "passing a material object into another person's use or keeping"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "loami",
+      "relation": "kin"
+    },
+    {
+      "word": "loatho",
+      "relation": "kin"
+    }
+  ]
 }

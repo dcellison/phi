@@ -26,5 +26,11 @@
   "semantic_domains": {
     "nature": "aquatic animal life in fresh, brackish, or salt water",
     "physical": "an animal body typically shaped for movement through water"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "shalumi",
+      "relation": "kin"
+    }
+  ]
 }

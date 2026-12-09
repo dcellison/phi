@@ -21,5 +21,11 @@
   "semantic_domains": {
     "community": "sheep living in a stated flock, household, or husbandry relation",
     "nature": "a domesticated grazing mammal commonly bearing fleece"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "mophi",
+      "relation": "kin"
+    }
+  ]
 }

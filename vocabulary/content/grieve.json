@@ -30,5 +30,11 @@
   "semantic_domains": {
     "emotion": "the continuing process of grief after a loss",
     "ritual": "mourning carried through a funeral, memorial, or repeated observance"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "nuhe",
+      "relation": "kin"
+    }
+  ]
 }

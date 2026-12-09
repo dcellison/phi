@@ -30,5 +30,11 @@
   },
   "modules": [
     "commons-and-collective-governance"
+  ],
+  "lexical_relations": [
+    {
+      "word": "whema",
+      "relation": "kin"
+    }
   ]
 }

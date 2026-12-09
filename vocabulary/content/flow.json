@@ -30,5 +30,15 @@
     "nature": "water and other environmental material moving in currents",
     "physical": "fluid or loose matter passing continuously",
     "spatial": "a current following a channel or pathway"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "seluto",
+      "relation": "kin"
+    },
+    {
+      "word": "seluwhe",
+      "relation": "kin"
+    }
+  ]
 }

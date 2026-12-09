@@ -28,5 +28,11 @@
   "semantic_domains": {
     "creation": "a hand-held edge used to cut or shape ordinary material",
     "physical": "a handled cutting implement for kitchens and workshops"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "kati",
+      "relation": "kin"
+    }
+  ]
 }

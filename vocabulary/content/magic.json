@@ -30,5 +30,11 @@
     "aesthetic": "magic as a frame within story, performance, or imaginative art",
     "cognition": "an event or working understood through a magical account",
     "ritual": "magic described within a personal or inherited practice"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "kelu",
+      "relation": "kin"
+    }
+  ]
 }

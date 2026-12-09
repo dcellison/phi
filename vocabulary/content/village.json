@@ -30,5 +30,11 @@
   "semantic_domains": {
     "community": "several homes or households gathered in one settlement",
     "spatial": "a shared locality containing a village settlement"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "sila",
+      "relation": "kin"
+    }
+  ]
 }

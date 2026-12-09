@@ -32,5 +32,11 @@
     "ecological-systems-and-material-life",
     "medical-and-bodily-care",
     "systems-and-shared-infrastructure"
+  ],
+  "lexical_relations": [
+    {
+      "word": "motha",
+      "relation": "kin"
+    }
   ]
 }

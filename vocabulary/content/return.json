@@ -29,5 +29,11 @@
     "activity": "coming or going back towards an earlier place, state, relation, or use",
     "spatial": "movement back towards a previous location",
     "temporal": "an earlier relation providing the reference for what comes back later"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "ture",
+      "relation": "kin"
+    }
+  ]
 }

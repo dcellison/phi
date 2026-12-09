@@ -32,5 +32,11 @@
   },
   "modules": [
     "systems-and-shared-infrastructure"
+  ],
+  "lexical_relations": [
+    {
+      "word": "kiro",
+      "relation": "kin"
+    }
   ]
 }

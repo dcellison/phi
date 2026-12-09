@@ -96,6 +96,9 @@ import vocabulary_prose_coverage
 
 PROJECT_ROOT = Path(__file__).parent.parent
 MINIMAL_PAIRS_FILE = PROJECT_ROOT / "documents" / "validation" / "minimal_pairs_baseline.txt"
+CONTAINED_WORDS_FILE = (
+    PROJECT_ROOT / "documents" / "validation" / "contained_words_baseline.txt"
+)
 FOUR_SYLLABLE_MIGRATION_FILE = (
     PROJECT_ROOT / "documents" / "validation" / "four_syllable_migration.tsv"
 )
@@ -301,6 +304,8 @@ def canonical_dump(data):
             value = {k: value[k] for k in sorted(value)}
         elif key == "modules":
             value = sorted(value)
+        elif key == "lexical_relations":
+            value = sorted(value, key=lambda item: item.get("word", ""))
         ordered[key] = value
     return json.dumps(ordered, indent=2, ensure_ascii=False) + "\n"
 
@@ -512,6 +517,89 @@ def load_lexicon():
     return entries, errors
 
 
+def contained_word_pairs(syllables_by_word):
+    """Pairs (shorter, longer) of words where the shorter, of two or more
+    syllables, is heard whole at the start or the end of the longer."""
+    pairs = set()
+    words = sorted(syllables_by_word)
+    for short in words:
+        part = syllables_by_word[short]
+        if len(part) < 2:
+            continue
+        for long in words:
+            whole = syllables_by_word[long]
+            if len(whole) <= len(part):
+                continue
+            if whole[:len(part)] == part or whole[-len(part):] == part:
+                pairs.add((short, long))
+    return pairs
+
+
+def lexical_relation_errors(entries):
+    """Check `lexical_relations` and the contained-word ratchet.
+
+    A relation names an existing content word other than the entry itself
+    and is reciprocal. One content word heard whole inside another must be
+    recorded as `kin` in both entries or stand in the committed baseline
+    of unrelated pairs (canon, *Resemblance is recorded*). The baseline may
+    only shrink."""
+    errors, warnings = [], []
+    content = {
+        d["word"]: d for rel, d in entries
+        if len(rel.parts) > 1 and rel.parts[1] == "content" and "word" in d
+    }
+    kin = set()
+    for rel, data in entries:
+        relations = data.get("lexical_relations")
+        if not relations:
+            continue
+        word = data.get("word", "")
+        if word not in content:
+            errors.append(f"{rel}: lexical_relations belongs to content words")
+            continue
+        for item in relations:
+            target = item.get("word", "")
+            if target == word:
+                errors.append(f"{rel}: lexical_relations names the entry itself")
+            elif target not in content:
+                errors.append(
+                    f"{rel}: lexical_relations names '{target}', which is "
+                    "not a content word"
+                )
+            elif item.get("relation") == "kin":
+                kin.add((word, target))
+    for word, target in sorted(kin):
+        if (target, word) not in kin:
+            errors.append(
+                f"lexical relation: '{word}' lists '{target}' as kin but "
+                f"'{target}' does not list '{word}'"
+            )
+    baseline = set()
+    if CONTAINED_WORDS_FILE.exists():
+        for line in CONTAINED_WORDS_FILE.read_text().splitlines():
+            line = line.strip()
+            if line and not line.startswith("#"):
+                baseline.add(tuple(line.split()))
+    live = contained_word_pairs(
+        {word: data.get("syllables", []) for word, data in content.items()}
+    )
+    recorded = {pair for pair in live if pair in kin and pair[::-1] in kin}
+    for short, long in sorted(live - recorded - baseline):
+        errors.append(
+            f"contained word: '{short}' is heard whole inside '{long}' and "
+            "the two are neither recorded as kin in lexical_relations nor in "
+            "documents/validation/contained_words_baseline.txt; record the "
+            "kinship in both entries or choose another form"
+        )
+    for short, long in sorted(baseline - (live - recorded)):
+        warnings.append(
+            f"stale baseline line: '{short} {long}' is no longer an "
+            "unrecorded contained pair; prune it from "
+            "documents/validation/contained_words_baseline.txt"
+        )
+    return errors, warnings
+
+
 def cited_gloss_present(gloss, paren):
     """True when a parenthetical cites the gloss as whole words. A
     substring test would accept (meaning) for the gloss 'mean'."""
@@ -617,6 +705,10 @@ def check_lexicon(entries):
             f"stale baseline line: '{pair[0]} {pair[1]}' is no longer a "
             f"minimal pair; prune it from documents/validation/minimal_pairs_baseline.txt"
         )
+
+    relation_errors, relation_warnings = lexical_relation_errors(entries)
+    errors.extend(relation_errors)
+    warnings.extend(relation_warnings)
 
     # Phi examples quoted inside JSON prose fields must use real words
     # in canon Slot 1 order, and single-word citations "'word' (gloss)"
@@ -1968,6 +2060,22 @@ def neighbors_report(entries, candidate):
         w = data.get("word", "")
         if one_step_apart(candidate, w):
             hits.append((w, data.get("gloss", ""), data.get("pos", ""), rel))
+    content = {
+        data["word"]: data.get("syllables", []) for rel, data in entries
+        if len(rel.parts) > 1 and rel.parts[1] == "content" and "word" in data
+    }
+    content[candidate] = syllabify(candidate) or []
+    echoes = sorted(
+        other
+        for pair in contained_word_pairs(content) if candidate in pair
+        for other in pair if other != candidate
+    )
+    if echoes:
+        print(
+            f"'{candidate}' contains or is contained in: {', '.join(echoes)}. "
+            "If the kinship is meant, record it in lexical_relations in both "
+            "entries; otherwise choose another form."
+        )
     if not hits:
         print(f"'{candidate}' is legal and has no neighbor one sound or one letter away. Clear to coin.")
         return 0

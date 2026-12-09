@@ -25,5 +25,11 @@
     "activity": "work carried through connected operations",
     "cognition": "ordered handling of information",
     "physical": "material passing through a set of operations"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "terura",
+      "relation": "kin"
+    }
+  ]
 }

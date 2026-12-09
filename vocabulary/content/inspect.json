@@ -31,5 +31,11 @@
   "modules": [
     "systems-and-shared-infrastructure",
     "work-craft-and-repair"
+  ],
+  "lexical_relations": [
+    {
+      "word": "nila",
+      "relation": "kin"
+    }
   ]
 }

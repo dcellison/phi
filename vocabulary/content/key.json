@@ -23,5 +23,11 @@
   "semantic_domains": {
     "cognition": "an established extension for a specific means of making a problem accessible",
     "physical": "an object that operates a matching lock"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "kirato",
+      "relation": "kin"
+    }
+  ]
 }

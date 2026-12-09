@@ -34,5 +34,11 @@
   "modules": [
     "accessibility-and-participation",
     "systems-and-shared-infrastructure"
+  ],
+  "lexical_relations": [
+    {
+      "word": "sano",
+      "relation": "kin"
+    }
   ]
 }

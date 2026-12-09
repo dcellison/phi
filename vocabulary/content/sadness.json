@@ -26,5 +26,15 @@
   },
   "semantic_domains": {
     "emotion": "the felt heaviness of sorrow or unhappiness"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "nuhemi",
+      "relation": "kin"
+    },
+    {
+      "word": "nuhewha",
+      "relation": "kin"
+    }
+  ]
 }

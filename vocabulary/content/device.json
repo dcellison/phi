@@ -26,5 +26,11 @@
   "semantic_domains": {
     "creation": "a made arrangement of parts with a particular function",
     "physical": "a functional object or assembly"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "kelitho",
+      "relation": "kin"
+    }
+  ]
 }

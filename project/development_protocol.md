@@ -103,6 +103,7 @@ The protocol is a quality checklist, not a burden-of-proof process. Phi is a per
   - The designed opener/closer paradigms are the sole same-class exception in the current inventory: each grammatical clause pair shares its onset and contrasts its vowel (`tha tho`, `sha sho`, `phe pho`)
   - A content-word candidate may stand one step from a function word where position disambiguates; add a useful warning to `usage_notes` when running speech could still invite confusion
   - Plain `w` is not a sound of Phi (canon, *Plain `w` is not a sound of Phi*): a candidate carries the letter only inside `wh`. The other three digraphs may stand beside their plain consonants, judged by ear. Phi specifies how a word should sound and expects care in the saying, rather than reshaping its vocabulary to survive every accent's substitutions; canon's ruling *One pronunciation* is the working policy
+  - The same command names every content word the candidate contains or is contained in. An echo that is not meant is a collision: choose another form. One that is meant is recorded as `kin` in both entries
   - For natural opposites (left/right, give/take), prefer maximal phonetic dissimilarity, never a minimal pair
   - Prefer three syllables unless the concept truly belongs to the daily round: the two-syllable space is the most collision-congested (about forty-four hundred legal forms, heavily grandfathered), while three syllables offer more than 290,000 legal forms and remain the absolute lexical maximum
 
@@ -116,7 +117,7 @@ The protocol is a quality checklist, not a burden-of-proof process. Phi is a per
 - Decide whether the word has an audible kinship or a designed contrast with another Phi word; record it in `sound_symbolism` and name the other word, or omit the field
 - Record only direct pillar connections, with a rationale specific to this word
 - Add `usage_notes` only when the entry needs guidance beyond its definition and examples
-- **Identify semantic family**: What roots does this share? What words does it illuminate?
+- **Identify semantic family**: What roots does this share? What words does it illuminate? Where the word is meant to be heard inside another, or another inside it, record `kin` in `lexical_relations` in both entries (canon, *Resemblance is recorded*)
 - **Check translation reach**: Does this let Phi carry a source distinction faithfully rather than merely renaming it?
 
 ### Step 5: Compositional Testing
