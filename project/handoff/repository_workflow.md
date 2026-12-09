@@ -144,6 +144,8 @@ Edit `project/content_vocabulary_decisions.json`, never the generated Markdown v
 
 `scripts/generate_articulatory_notes.py` writes every entry's `articulatory_notes` from its spelling, with one fixed description of each sound; `--write` rewrites the notes and `--check` fails when one differs or when an entry's IPA does not follow from its spelling (D164). Run `--write` after adding or respelling a word.
 
+`scripts/audit_attestation.py` writes `documents/validation/unused_words.txt`, the ledger of content words that no sentence has used outside their own entry (D168). `--output` rewrites it and `--check` runs in continuous integration; it is a measurement and blocks no coinage.
+
 `scripts/generate_reference.py` rebuilds:
 
 - `manual/part7_reference/lexicon/alphabetical.md`;
