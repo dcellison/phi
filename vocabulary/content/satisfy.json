@@ -19,6 +19,10 @@
     {
       "phi": "nuore mia heno.",
       "translation": "The food satisfies me."
+    },
+    {
+      "phi": "nuore shia ke heno.",
+      "translation": "The food satisfies them, I infer."
     }
   ],
   "pillars": {

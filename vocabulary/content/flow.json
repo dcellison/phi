@@ -19,6 +19,10 @@
     {
       "phi": "phialu lue tomora tiu luphore selu.",
       "translation": "Water flows from the mountain towards the river."
+    },
+    {
+      "phi": "phialu tiu luphore hi selu.",
+      "translation": "Water flows towards the river; I see it."
     }
   ],
   "pillars": {

@@ -24,6 +24,10 @@
     {
       "phi": "mia thia panoru.",
       "translation": "I support you."
+    },
+    {
+      "phi": "ha thesori ha sherewha ke panoru.",
+      "translation": "This evidence supports this claim, I infer."
     }
   ],
   "pillars": {

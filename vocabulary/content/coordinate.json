@@ -21,6 +21,10 @@
     {
       "phi": "mia lo riporu whephari.",
       "translation": "I coordinate the tasks."
+    },
+    {
+      "phi": "shia lo riporu ti whephari.",
+      "translation": "They reportedly coordinate the tasks."
     }
   ],
   "pillars": {

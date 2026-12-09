@@ -21,6 +21,10 @@
     {
       "phi": "mia tha ha mothime shewho ma nai tho whakeru.",
       "translation": "I object that this premise is not true."
+    },
+    {
+      "phi": "shia tha ha mothime shewho ma nai tho to hi whakeru.",
+      "translation": "They objected that this premise is not true; I heard it."
     }
   ],
   "pillars": {

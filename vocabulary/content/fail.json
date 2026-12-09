@@ -20,6 +20,10 @@
     {
       "phi": "ha monaki to thonuki.",
       "translation": "This component failed."
+    },
+    {
+      "phi": "ha monaki to ke thonuki.",
+      "translation": "This component failed, I infer."
     }
   ],
   "semantic_domains": {

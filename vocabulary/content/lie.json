@@ -19,6 +19,10 @@
     {
       "phi": "shia to peshu.",
       "translation": "They lied."
+    },
+    {
+      "phi": "shia to ke peshu.",
+      "translation": "They lied, I infer."
     }
   ],
   "pillars": {

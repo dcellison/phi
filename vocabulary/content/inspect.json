@@ -21,6 +21,10 @@
     {
       "phi": "mia ha terura nilaki.",
       "translation": "I inspect this system."
+    },
+    {
+      "phi": "shia ha terura to ti nilaki.",
+      "translation": "They reportedly inspected this system."
     }
   ],
   "semantic_domains": {

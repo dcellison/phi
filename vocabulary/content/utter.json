@@ -20,6 +20,10 @@
     {
       "phi": "thia tha mia towhe nai tho to shemui.",
       "translation": "You said that I am well."
+    },
+    {
+      "phi": "shia tha mia towhe nai tho to hi shemui.",
+      "translation": "They said that I am well; I heard it."
     }
   ],
   "semantic_domains": {

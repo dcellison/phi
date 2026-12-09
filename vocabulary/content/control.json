@@ -20,6 +20,10 @@
     {
       "phi": "ha monaki phialu selu ketora.",
       "translation": "This component controls the water flow."
+    },
+    {
+      "phi": "ha monaki phialu selu ke ketora.",
+      "translation": "This component controls the water flow, I infer."
     }
   ],
   "pillars": {

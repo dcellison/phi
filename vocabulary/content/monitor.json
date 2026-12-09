@@ -21,6 +21,10 @@
     {
       "phi": "lo mia luphore somethi.",
       "translation": "We monitor the river."
+    },
+    {
+      "phi": "lo shia luphore ti somethi.",
+      "translation": "They reportedly monitor the river."
     }
   ],
   "pillars": {

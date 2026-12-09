@@ -23,6 +23,10 @@
     {
       "phi": "mia tha shia to whepu tho sano.",
       "translation": "I know that they left."
+    },
+    {
+      "phi": "shia thia ho sano.",
+      "translation": "They know you, I assume."
     }
   ],
   "pillars": {

@@ -19,6 +19,10 @@
     {
       "phi": "mia tha shia to whepu tho remo.",
       "translation": "I think that they left."
+    },
+    {
+      "phi": "shia tha mia to whepu tho ho remo.",
+      "translation": "They think, I assume, that I left."
     }
   ],
   "pillars": {

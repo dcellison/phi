@@ -21,6 +21,10 @@
     {
       "phi": "mia thia thunaro.",
       "translation": "I train you."
+    },
+    {
+      "phi": "shia thia ti thunaro.",
+      "translation": "They reportedly train you."
     }
   ],
   "pillars": {

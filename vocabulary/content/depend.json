@@ -20,6 +20,10 @@
     {
       "phi": "ha terura ra monaki pherami.",
       "translation": "This system depends on that component."
+    },
+    {
+      "phi": "ha terura ra monaki ke pherami.",
+      "translation": "This system depends on that component, I infer."
     }
   ],
   "semantic_domains": {

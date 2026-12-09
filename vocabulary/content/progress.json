@@ -22,6 +22,10 @@
     {
       "phi": "ha rinoka whepuri.",
       "translation": "This project progresses."
+    },
+    {
+      "phi": "ha rinoka ti whepuri.",
+      "translation": "This project progresses, by report."
     }
   ],
   "pillars": {

@@ -19,6 +19,10 @@
     {
       "phi": "mia nomei to sahu.",
       "translation": "I forgot the name."
+    },
+    {
+      "phi": "shia nomei to ke sahu.",
+      "translation": "They forgot the name, I infer."
     }
   ],
   "pillars": {

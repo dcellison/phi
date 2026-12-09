@@ -21,6 +21,10 @@
     {
       "phi": "mia thia sharemi.",
       "translation": "I try to persuade you."
+    },
+    {
+      "phi": "shia thia to ke sharemi.",
+      "translation": "They tried to persuade you, I infer."
     }
   ],
   "pillars": {

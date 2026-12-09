@@ -22,6 +22,10 @@
     {
       "phi": "mia ha nuore rinu. whekai mia shia ma whurashi.",
       "translation": "I want this food. However, I do not crave it."
+    },
+    {
+      "phi": "shia ha nuore ke whurashi.",
+      "translation": "They crave this food, I infer."
     }
   ],
   "pillars": {

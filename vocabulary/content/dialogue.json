@@ -20,6 +20,10 @@
     {
       "phi": "mia nua melu thelane.",
       "translation": "I dialogue with a friend."
+    },
+    {
+      "phi": "shia nua melu to hi thelane.",
+      "translation": "They dialogued with a friend; I witnessed it."
     }
   ],
   "pillars": {

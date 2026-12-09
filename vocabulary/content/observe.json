@@ -21,6 +21,10 @@
     {
       "phi": "mia pelori somela.",
       "translation": "I observe a bird."
+    },
+    {
+      "phi": "lopia pelori hi somela.",
+      "translation": "The child observes a bird; I see it."
     }
   ],
   "pillars": {

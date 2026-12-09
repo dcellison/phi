@@ -20,6 +20,10 @@
     {
       "phi": "shia tha mia ha mokanu phelu tho kithero.",
       "translation": "They diagnose that I have this disease."
+    },
+    {
+      "phi": "shia tha lopia ha mokanu phelu tho to ti kithero.",
+      "translation": "They reportedly diagnosed that the child has this disease."
     }
   ],
   "semantic_domains": {

@@ -20,6 +20,10 @@
     {
       "phi": "mia reo lilea.",
       "translation": "I clarify the meaning."
+    },
+    {
+      "phi": "shia reo to ke lilea.",
+      "translation": "They clarified the meaning, I infer."
     }
   ],
   "pillars": {

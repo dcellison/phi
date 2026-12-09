@@ -20,6 +20,10 @@
     {
       "phi": "mia kira to hekawhi.",
       "translation": "I found the key."
+    },
+    {
+      "phi": "shia kira to ti hekawhi.",
+      "translation": "They reportedly found the key."
     }
   ],
   "pillars": {

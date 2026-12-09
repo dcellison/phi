@@ -21,6 +21,10 @@
     {
       "phi": "mia tha ha themone kithela nai tho whamoi.",
       "translation": "I doubt that this argument is valid."
+    },
+    {
+      "phi": "shia tha ha themone kithela nai tho ke whamoi.",
+      "translation": "They doubt, I infer, that this argument is valid."
     }
   ],
   "pillars": {

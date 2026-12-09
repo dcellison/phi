@@ -23,6 +23,10 @@
     {
       "phi": "sulopa morisa thorima phelu.",
       "translation": "The soup has a salty taste."
+    },
+    {
+      "phi": "mia sulopa hi thorima.",
+      "translation": "I taste the soup directly."
     }
   ],
   "semantic_domains": {

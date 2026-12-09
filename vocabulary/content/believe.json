@@ -20,6 +20,10 @@
     {
       "phi": "mia tha thia so shua tho nohero.",
       "translation": "I believe that you will come."
+    },
+    {
+      "phi": "shia tha thia so shua tho ke nohero.",
+      "translation": "They believe, I infer, that you will come."
     }
   ],
   "pillars": {

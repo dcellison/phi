@@ -20,6 +20,10 @@
     {
       "phi": "lo mia ha whisola numike.",
       "translation": "We negotiate this exchange."
+    },
+    {
+      "phi": "lo shia ha whisola to ti numike.",
+      "translation": "They reportedly negotiated this exchange."
     }
   ],
   "pillars": {

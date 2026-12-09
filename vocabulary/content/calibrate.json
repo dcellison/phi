@@ -20,6 +20,10 @@
     {
       "phi": "mia ha keli masuro.",
       "translation": "I calibrate this device."
+    },
+    {
+      "phi": "shia ha keli to ti masuro.",
+      "translation": "They reportedly calibrated this device."
     }
   ],
   "pillars": {

@@ -24,6 +24,10 @@
     {
       "phi": "thia kelua sola howhai kanu.",
       "translation": "You choose morning or evening."
+    },
+    {
+      "phi": "shia ha ruela to hi kanu.",
+      "translation": "They chose this path; I witnessed it."
     }
   ],
   "pillars": {

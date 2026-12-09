@@ -21,6 +21,10 @@
     {
       "phi": "mia ha loami rilano.",
       "translation": "I refuse this gift."
+    },
+    {
+      "phi": "shia ha loami to hi rilano.",
+      "translation": "They refused this gift; I witnessed it."
     }
   ],
   "pillars": {

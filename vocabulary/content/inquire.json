@@ -20,6 +20,10 @@
     {
       "phi": "mia phe thia towhe nai pho thilou.",
       "translation": "I inquire whether you are well."
+    },
+    {
+      "phi": "shia phe thia towhe nai pho to hi thilou.",
+      "translation": "They inquired whether you are well; I heard it."
     }
   ],
   "pillars": {

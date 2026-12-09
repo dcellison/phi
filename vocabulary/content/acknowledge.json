@@ -19,6 +19,10 @@
     {
       "phi": "mia thia rilano thekao.",
       "translation": "I acknowledge your refusal."
+    },
+    {
+      "phi": "shia mia rilano to hi thekao.",
+      "translation": "They acknowledged my refusal; I witnessed it."
     }
   ],
   "pillars": {

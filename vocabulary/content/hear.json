@@ -15,6 +15,10 @@
     {
       "phi": "mia teli hea.",
       "translation": "I hear a bell."
+    },
+    {
+      "phi": "mia teli hi hea.",
+      "translation": "I hear a bell directly."
     }
   ],
   "semantic_domains": {

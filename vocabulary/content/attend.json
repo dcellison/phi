@@ -20,6 +20,10 @@
     {
       "phi": "mia melira theonu.",
       "translation": "I attend to the song."
+    },
+    {
+      "phi": "lopia melira hi theonu.",
+      "translation": "The child attends to the song; I see it."
     }
   ],
   "pillars": {

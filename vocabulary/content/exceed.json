@@ -21,6 +21,10 @@
     {
       "phi": "ta phoi nela ta shao sharoi.",
       "translation": "Nine exceeds three."
+    },
+    {
+      "phi": "ta phoi nela ta shao ke sharoi.",
+      "translation": "Nine exceeds three, I infer."
     }
   ],
   "semantic_domains": {

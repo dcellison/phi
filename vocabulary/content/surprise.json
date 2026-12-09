@@ -22,6 +22,10 @@
     {
       "phi": "thena mia whakomi.",
       "translation": "The thing surprises me."
+    },
+    {
+      "phi": "thena shia to ke whakomi.",
+      "translation": "The thing surprised them, I infer."
     }
   ],
   "pillars": {

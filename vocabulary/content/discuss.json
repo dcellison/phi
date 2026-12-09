@@ -20,6 +20,10 @@
     {
       "phi": "lo mia nophi shareo.",
       "translation": "We discuss the story."
+    },
+    {
+      "phi": "lo shia nophi to hi shareo.",
+      "translation": "They discussed the story; I witnessed it."
     }
   ],
   "pillars": {

@@ -24,6 +24,10 @@
     {
       "phi": "mia ri themo whiru phelu.",
       "translation": "I have two baskets."
+    },
+    {
+      "phi": "lopia tomi hi phelu.",
+      "translation": "The child holds the pot; I see it."
     }
   ],
   "pillars": {

@@ -20,6 +20,10 @@
     {
       "phi": "mia thia theomi.",
       "translation": "I trust you."
+    },
+    {
+      "phi": "shia thia ke theomi.",
+      "translation": "They trust you, I infer."
     }
   ],
   "pillars": {

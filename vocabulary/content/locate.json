@@ -19,6 +19,10 @@
     {
       "phi": "mia ruela whesho.",
       "translation": "I locate the path."
+    },
+    {
+      "phi": "shia ruela to ti whesho.",
+      "translation": "They reportedly located the path."
     }
   ],
   "pillars": {

@@ -20,6 +20,10 @@
     {
       "phi": "ha sherewha ra sherewha phiketu.",
       "translation": "This claim contradicts that claim."
+    },
+    {
+      "phi": "ha sherewha ra sherewha ke phiketu.",
+      "translation": "This claim contradicts that claim, I infer."
     }
   ],
   "semantic_domains": {

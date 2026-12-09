@@ -20,6 +20,10 @@
     {
       "phi": "mia tha ha ruela whelao nai tho sherewha.",
       "translation": "I claim that this path is good."
+    },
+    {
+      "phi": "shia tha ha ruela whelao nai tho to ti sherewha.",
+      "translation": "They reportedly claimed that this path is good."
     }
   ],
   "pillars": {

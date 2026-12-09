@@ -22,6 +22,10 @@
     {
       "phi": "ta shao ta nela ta shao ta kelai.",
       "translation": "Four equals four."
+    },
+    {
+      "phi": "ri nela ta shao sholei. ta shao ri ke kelai.",
+      "translation": "Two and three gather. Five results, I infer."
     }
   ],
   "semantic_domains": {

@@ -20,6 +20,10 @@
     {
       "phi": "mia haolu.",
       "translation": "I speak."
+    },
+    {
+      "phi": "shia to ti haolu.",
+      "translation": "They reportedly spoke."
     }
   ],
   "pillars": {
