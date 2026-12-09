@@ -232,6 +232,38 @@ thia ho shelomu.
 (You understand [I assume].)
 ```
 
+#### Whose source
+
+An evidential gives the source for the clause whose verb it stands before. In a statement that source is the present speaker's. Two positions shift it.
+
+In a question the source is the hearer's. The asker claims none and asks for an answer from the one named:
+
+```
+re shia to hi whepu.
+Q 3SG PST DIR go.
+(Did they leave, as far as you saw?)
+```
+
+The answer may carry a different particle, or none.
+
+Inside a `tha … tho` frame the source belongs to the person whose speech or thought the frame gives. Before the main verb it is the present speaker's again, a source for the saying or knowing itself:
+
+```
+ne sulae tha lopia to ke whepu tho to haolu.
+NAME sulae DECL.COMP child PST INFER go DECL.COMP.CLOSE PST speak.
+(sulae said that the child had left, which sulae inferred.)
+
+ne sulae tha lopia to whepu tho to ti haolu.
+NAME sulae DECL.COMP child PST go DECL.COMP.CLOSE PST REP speak.
+(sulae reportedly said that the child had left.)
+```
+
+When the subject is the speaker, the two are one person: `mia tha pheralu to lepa tho ke sano.` says that the speaker knows of the rain by inference.
+
+A future event has not yet been witnessed, so `hi` has no source to claim beside `so`. A prediction from present signs takes `ke`, a forecast received from someone takes `ti`, and an expectation from the usual pattern takes `ho`: `pheralu so ho lepa.` (Rain will fall, I expect.)
+
+A speaker's own feeling is ordinarily unmarked: `mia siora phaelo.` (I feel joy.) `ke` or `ti` fits when the speaker reasons from bodily signs or repeats what someone else said about them. `hi` is possible and claims only that the feeling is felt at first hand, which the unmarked sentence seldom needs to add.
+
 ### Modality Particles
 
 #### `po` - Possibility/Ability Modal (POT)
