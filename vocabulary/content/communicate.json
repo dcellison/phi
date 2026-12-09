@@ -20,6 +20,10 @@
     {
       "phi": "mia nua thia sheori.",
       "translation": "I communicate with you."
+    },
+    {
+      "phi": "shia nua thia ho sheori.",
+      "translation": "They communicate with you, I assume."
     }
   ],
   "pillars": {

@@ -19,6 +19,10 @@
     {
       "phi": "mia phialu rinu.",
       "translation": "I want water."
+    },
+    {
+      "phi": "lopia phialu ke rinu.",
+      "translation": "The child wants water, I infer."
     }
   ],
   "pillars": {

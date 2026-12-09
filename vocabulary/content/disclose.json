@@ -20,6 +20,10 @@
     {
       "phi": "mia ha sirami sirelu.",
       "translation": "I disclose this record."
+    },
+    {
+      "phi": "shia ha sirami to ti sirelu.",
+      "translation": "They reportedly disclosed this record."
     }
   ],
   "pillars": {

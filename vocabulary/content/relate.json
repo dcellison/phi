@@ -21,6 +21,10 @@
     {
       "phi": "ha thena ra thena phiremo.",
       "translation": "This thing relates to that thing."
+    },
+    {
+      "phi": "ha thena ra thena ke phiremo.",
+      "translation": "This thing relates to that thing, I infer."
     }
   ],
   "pillars": {

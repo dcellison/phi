@@ -21,6 +21,10 @@
     {
       "phi": "punoki shia sikanu.",
       "translation": "The institution certifies them."
+    },
+    {
+      "phi": "punoki shia to ti sikanu.",
+      "translation": "The institution reportedly certified them."
     }
   ],
   "semantic_domains": {

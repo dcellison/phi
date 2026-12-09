@@ -22,6 +22,10 @@
     {
       "phi": "mia lue lo mothime ha remuma kethira.",
       "translation": "I infer this conclusion from the premises."
+    },
+    {
+      "phi": "shia lue lo mothime ha remuma to ti kethira.",
+      "translation": "They reportedly inferred this conclusion from the premises."
     }
   ],
   "pillars": {

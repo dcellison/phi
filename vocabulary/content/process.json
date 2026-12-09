@@ -19,6 +19,10 @@
     {
       "phi": "kumoe nuore teru.",
       "translation": "The stomach processes food."
+    },
+    {
+      "phi": "kumoe nuore ke teru.",
+      "translation": "The stomach processes food, I infer."
     }
   ],
   "semantic_domains": {

@@ -32,6 +32,10 @@
     {
       "phi": "mia phao ku wheru nai.",
       "translation": "My parent is a poet."
+    },
+    {
+      "phi": "shelira mioru ti nai.",
+      "translation": "The forest is beautiful, by report."
     }
   ],
   "semantic_domains": {

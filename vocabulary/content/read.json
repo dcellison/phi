@@ -20,6 +20,10 @@
     {
       "phi": "mia shelu theo.",
       "translation": "I read a book."
+    },
+    {
+      "phi": "lopia shelu hi theo.",
+      "translation": "The child reads a book; I see it."
     }
   ],
   "pillars": {

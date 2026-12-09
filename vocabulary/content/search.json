@@ -20,6 +20,10 @@
     {
       "phi": "mia kira sheraki.",
       "translation": "I search for the key."
+    },
+    {
+      "phi": "shia kira hi sheraki.",
+      "translation": "They search for the key; I see it."
     }
   ],
   "semantic_domains": {

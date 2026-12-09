@@ -20,6 +20,10 @@
     {
       "phi": "ha terura lo phirae keli shiwholu.",
       "translation": "This system integrates the different devices."
+    },
+    {
+      "phi": "ha terura lo phirae keli ke shiwholu.",
+      "translation": "This system integrates the different devices, I infer."
     }
   ],
   "semantic_domains": {

@@ -20,6 +20,10 @@
     {
       "phi": "mia thena shelomu.",
       "translation": "I understand the thing."
+    },
+    {
+      "phi": "shia thena ke shelomu.",
+      "translation": "They understand the thing, I infer."
     }
   ],
   "pillars": {

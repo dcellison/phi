@@ -20,6 +20,10 @@
     {
       "phi": "misheko si nulae.",
       "translation": "The cat is sleeping."
+    },
+    {
+      "phi": "misheko si ke nulae.",
+      "translation": "The cat is sleeping, I infer."
     }
   ],
   "semantic_domains": {

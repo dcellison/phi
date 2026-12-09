@@ -21,6 +21,10 @@
     {
       "phi": "kowhela ha kanuro tukiro.",
       "translation": "The council reviews this decision."
+    },
+    {
+      "phi": "kowhela ha kanuro to ti tukiro.",
+      "translation": "The council reportedly reviewed this decision."
     }
   ],
   "pillars": {

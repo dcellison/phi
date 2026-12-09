@@ -18,6 +18,10 @@
     {
       "phi": "mia sileta nila.",
       "translation": "I see the sun."
+    },
+    {
+      "phi": "mia sileta hi nila.",
+      "translation": "I see the sun directly."
     }
   ],
   "semantic_domains": {

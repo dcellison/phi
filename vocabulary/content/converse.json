@@ -20,6 +20,10 @@
     {
       "phi": "lo mia thorelu.",
       "translation": "We converse."
+    },
+    {
+      "phi": "lo shia to hi thorelu.",
+      "translation": "They conversed; I witnessed it."
     }
   ],
   "pillars": {

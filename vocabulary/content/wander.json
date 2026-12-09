@@ -20,6 +20,10 @@
     {
       "phi": "suliwha mua kirua nurima.",
       "translation": "The snake wanders in the sand."
+    },
+    {
+      "phi": "suliwha mua kirua hi nurima.",
+      "translation": "The snake wanders in the sand; I see it."
     }
   ],
   "semantic_domains": {

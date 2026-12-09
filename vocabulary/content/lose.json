@@ -19,6 +19,10 @@
     {
       "phi": "mia kira to whesaki.",
       "translation": "I lost the key."
+    },
+    {
+      "phi": "shia kira to ke whesaki.",
+      "translation": "They lost the key, I infer."
     }
   ],
   "semantic_domains": {

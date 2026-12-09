@@ -20,6 +20,10 @@
     {
       "phi": "melu mia nomela.",
       "translation": "The friend encourages me."
+    },
+    {
+      "phi": "melu shia to hi nomela.",
+      "translation": "The friend encouraged them; I witnessed it."
     }
   ],
   "pillars": {

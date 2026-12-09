@@ -20,6 +20,10 @@
     {
       "phi": "mia ha loami kelomi.",
       "translation": "I accept this gift."
+    },
+    {
+      "phi": "shia ha loami to ti kelomi.",
+      "translation": "They reportedly accepted this gift."
     }
   ],
   "pillars": {

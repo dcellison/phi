@@ -20,6 +20,10 @@
     {
       "phi": "lo mia ha haolu thekasi.",
       "translation": "We caption this speech."
+    },
+    {
+      "phi": "lo shia ha haolu to ke thekasi.",
+      "translation": "They captioned this speech, I infer."
     }
   ],
   "pillars": {

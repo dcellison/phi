@@ -22,6 +22,10 @@
     {
       "phi": "ta shao nela ta phoi thenoi.",
       "translation": "Three falls short of nine."
+    },
+    {
+      "phi": "ta shao nela ta phoi ke thenoi.",
+      "translation": "Three falls short of nine, I infer."
     }
   ],
   "semantic_domains": {

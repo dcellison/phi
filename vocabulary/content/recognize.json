@@ -20,6 +20,10 @@
     {
       "phi": "mia thia miratu.",
       "translation": "I recognize you."
+    },
+    {
+      "phi": "shia thia to ke miratu.",
+      "translation": "They recognized you, I infer."
     }
   ],
   "pillars": {

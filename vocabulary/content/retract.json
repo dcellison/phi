@@ -20,6 +20,10 @@
     {
       "phi": "mia sherewha nosheku.",
       "translation": "I retract the claim."
+    },
+    {
+      "phi": "shia sherewha to ti nosheku.",
+      "translation": "They reportedly retracted the claim."
     }
   ],
   "pillars": {

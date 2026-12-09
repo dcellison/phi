@@ -24,6 +24,10 @@
     {
       "phi": "mia nohero to helui.",
       "translation": "I changed my belief."
+    },
+    {
+      "phi": "ha muralo mirela to ke helui.",
+      "translation": "This material's state changed, I infer."
     }
   ],
   "pillars": {

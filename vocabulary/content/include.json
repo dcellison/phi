@@ -20,6 +20,10 @@
     {
       "phi": "ha terura lo monaki pharune.",
       "translation": "This system includes the components."
+    },
+    {
+      "phi": "ha terura lo monaki ti pharune.",
+      "translation": "This system includes the components, by report."
     }
   ],
   "pillars": {

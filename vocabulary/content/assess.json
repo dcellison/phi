@@ -20,6 +20,10 @@
     {
       "phi": "shia theko kisome.",
       "translation": "They assess the craft."
+    },
+    {
+      "phi": "shia theko to ti kisome.",
+      "translation": "They reportedly assessed the craft."
     }
   ],
   "semantic_domains": {

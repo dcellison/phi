@@ -24,6 +24,10 @@
     {
       "phi": "mia roe hisae sulae morae.",
       "translation": "I sense warmth through my skin."
+    },
+    {
+      "phi": "mia howheli hi morae.",
+      "translation": "I sense the wind directly."
     }
   ],
   "semantic_domains": {

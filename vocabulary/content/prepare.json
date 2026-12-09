@@ -20,6 +20,10 @@
     {
       "phi": "mia nuore thilonu.",
       "translation": "I prepare food."
+    },
+    {
+      "phi": "shia nuore ho thilonu.",
+      "translation": "They prepare food, I assume."
     }
   ],
   "pillars": {

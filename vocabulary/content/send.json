@@ -18,6 +18,10 @@
     {
       "phi": "mia seu melu shelu sepho.",
       "translation": "I send a book to a friend."
+    },
+    {
+      "phi": "shia seu melu shelu to ti sepho.",
+      "translation": "They reportedly sent a book to a friend."
     }
   ],
   "semantic_domains": {

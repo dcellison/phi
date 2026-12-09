@@ -22,6 +22,10 @@
     {
       "phi": "mia phelui shonela.",
       "translation": "I learn words."
+    },
+    {
+      "phi": "lopia phelui ke shonela.",
+      "translation": "The child learns words, I infer."
     }
   ],
   "pillars": {

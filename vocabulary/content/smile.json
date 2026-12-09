@@ -20,6 +20,10 @@
     {
       "phi": "phao seniku.",
       "translation": "The parent smiles."
+    },
+    {
+      "phi": "phao hi seniku.",
+      "translation": "The parent smiles; I see it."
     }
   ],
   "semantic_domains": {

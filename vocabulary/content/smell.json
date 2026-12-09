@@ -23,6 +23,10 @@
     {
       "phi": "peloru kaelo whinu phelu.",
       "translation": "The flower has a sweet scent."
+    },
+    {
+      "phi": "mia peloru hi whinu.",
+      "translation": "I smell the flower directly."
     }
   ],
   "pillars": {

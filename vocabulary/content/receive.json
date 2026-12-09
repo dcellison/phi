@@ -20,6 +20,10 @@
     {
       "phi": "mia lue thia nophi howhela.",
       "translation": "I receive a story from you."
+    },
+    {
+      "phi": "shia lue thia nophi to ti howhela.",
+      "translation": "They reportedly received a story from you."
     }
   ],
   "pillars": {

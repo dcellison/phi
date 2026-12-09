@@ -20,6 +20,10 @@
     {
       "phi": "shia lo miona soranu.",
       "translation": "They screen people."
+    },
+    {
+      "phi": "shia lo miona ti soranu.",
+      "translation": "They reportedly screen people."
     }
   ],
   "semantic_domains": {

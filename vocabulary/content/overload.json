@@ -20,6 +20,10 @@
     {
       "phi": "lo phelui mia pushali.",
       "translation": "The words overload me."
+    },
+    {
+      "phi": "lo phelui shia ke pushali.",
+      "translation": "The words overload them, I infer."
     }
   ],
   "pillars": {

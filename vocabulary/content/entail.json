@@ -21,6 +21,10 @@
     {
       "phi": "ha mothime ha remuma natheri.",
       "translation": "This premise entails this conclusion."
+    },
+    {
+      "phi": "ha mothime ha remuma ke natheri.",
+      "translation": "This premise entails this conclusion, I infer."
     }
   ],
   "pillars": {
