@@ -1,9 +1,9 @@
 # The Phi Development Protocol
 
 ## Overview
-Phi is a philosophical constructed language for practising mindful and compassionate speech, reflective writing, and discussion. It is not intended as a universal auxiliary language. Its phonology, grammar, lexicon, and teaching practices invite attention to the present utterance, evidential care, and cooperative communication; these are design intentions to test in use, not guarantees about what the language does to a speaker.
+Phi is a philosophical constructed language for practising mindful and compassionate speech, reflective writing, and discussion. It is not intended as a universal auxiliary language. Its phonology, grammar, lexicon, and teaching practices invite attention to the present utterance, evidential care, and cooperative communication.
 
-This protocol binds the maintainer and anyone contributing to the language: coining words, maintaining its closed grammar, or writing its documents. The authority order for every claim is `/canon.md`. While Phi has one maintainer, significant choices are recorded in `project/development_log.md`; a public RFC process is deferred until recurring users make one useful.
+This protocol binds the maintainer and anyone contributing to the language: coining words, maintaining its closed grammar, or writing its documents. The authority order for every claim is `/canon.md`. Significant choices are recorded in `project/development_log.md`.
 
 ## The Organizing Principle: Modifier-First
 
@@ -20,7 +20,7 @@ This "announce then deliver" principle creates transparent communication where a
 - Quantifiers before nouns
 - Dependent clauses before main clauses
 
-**This is syntax used as philosophical practice.** Every sentence can rehearse announcing a relation or intention before its content, but grammar alone does not guarantee reflection or peaceful conduct.
+**This is syntax used as philosophical practice.** Every sentence can rehearse announcing a relation or intention before its content.
 
 ## Core Constraints Checklist
 
@@ -185,7 +185,7 @@ A grammar amendment may be considered only when connected Phi use demonstrates a
 
 ### Philosophical Test
 - Does this support cooperative communication in the motivating scenario?
-- Does it invite reflection without claiming to cause it?
+- Does it invite reflection?
 - Does it reflect interconnection/interdependence?
 - Does it resist hierarchical/violent framing?
 - Can it report or criticize a disfavored framing faithfully when needed?
@@ -195,8 +195,7 @@ A grammar amendment may be considered only when connected Phi use demonstrates a
 - If sound symbolism is claimed, is it useful without being presented as universal?
 - Can the concept be understood compositionally?
 - Does it follow all established patterns?
-- Is it distinguishable from nearby high-frequency words in recorded self-review?
-- Which learnability questions still require evidence from other speakers?
+- Is it distinguishable by ear from nearby high-frequency words?
 
 ## Red Flags to Avoid
 - Creating silent exceptions to core phonological rules
@@ -210,7 +209,7 @@ A grammar amendment may be considered only when connected Phi use demonstrates a
 - Changing the function-word inventory without an explicit reopening decision and complete slot, interaction, migration, and validation work
 
 ## Core Philosophy Reminder
-Every addition to Phi should make the following practices available without claiming that grammar compels them:
+Every addition to Phi should make the following practices available:
 - Present, attentive speech at the pace the occasion permits
 - Truthful, compassionate, and nonviolent speech understood as a practice rather than a grammatical achievement
 - Explicit reflection on word choice and evidential stance
@@ -220,7 +219,7 @@ Every addition to Phi should make the following practices available without clai
 - Source fidelity rather than automatic word substitution
 - Faithful separate source presentation when Phi is not the right carrier
 
-**The constraints are part of the teaching. Their difficulty must earn its place in use.**
+**The constraints are part of the teaching.**
 
 ## Technical Implementation Notes
 
@@ -266,4 +265,4 @@ For detailed information, consult:
 - **Design rationale**: `documents/design/`
 
 ## Final Reminder
-Phi is both a language and a proposed practice of conscious communication. Every design decision should support philosophical expression, compassion, ecological relationship, and honest disagreement while remaining open to correction by actual use. The language offers the practice; speakers do the work.
+Phi is both a language and a proposed practice of conscious communication. Every design decision should support philosophical expression, compassion, ecological relationship, and honest disagreement. The language offers the practice; speakers do the work.
