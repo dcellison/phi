@@ -96,7 +96,7 @@ The protocol is a quality checklist, not a burden-of-proof process. Phi is a per
 
 ### Step 2: Sound Selection
 - Choose a legal, speakable form whose rhythm and phonetic character suit its intended use
-- Keep Phi liquid and airy (canon, *Phi's sound is liquid and airy*): do not put a stop inside a word to make it distinct. When an interior needs a soft consonant, reach for `n` or `m` before another `l` or `r`, and prefer an ending other than the fullest ones (`-elu`, `-elo`, `-oru`, `-ira`, `-eli`)
+- Keep Phi liquid and airy (canon, *Phi's sound is liquid and airy*): do not put a stop inside a word to make it distinct. When an interior needs a soft consonant, reach for `n` or `m` before another `l` or `r`; `h` is a breath and may stand inside a word too. At the front of a word, `t` and `h` have the most room, and `e` is the least used final vowel: lean toward them where the word's sound allows. Prefer an ending other than the fullest ones (`-elu`, `-elo`, `-oru`, `-ira`, `-eli`)
 - Ensure phonological rules are met
 - **Run the collision check**: `python3 scripts/validate_examples.py neighbors <candidate>`
   - REJECT any content-word candidate one sound or one letter from an existing content word. A fricative digraph counts as the one sound it is, so `th` against `m` is a single step. Existing function words are exempt from this content-word rule: particles, prepositions, and the rest are identified by slot and position as well as by shape, and the closed particle inventory contains inherited minimal pairs by necessity in a fifty-form space
