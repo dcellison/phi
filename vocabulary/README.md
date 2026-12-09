@@ -18,7 +18,7 @@ Module membership does not create a second lexicon. A content entry may name sev
 
 An entry's filename comes from its English gloss, and the JSON keeps the field order declared in [`schema.json`](schema.json). The `pos` field holds one lexical class. Every content entry maps at least one `semantic_domains` identifier to a reason that belongs to that word.
 
-The target prose contract requires a definition in `description`, a physical account of pronunciation in `articulatory_notes`, and worked `examples` stored as Phi and English pairs. `search_terms` and `usage_notes` are optional aids. `sound_symbolism` is also optional: it records an honest Phi-specific phonesthetic association when one exists, not a universal claim about sounds or a hidden analysis of the word. `pillars` records only direct, specific relationships, so an entry may have none.
+The target prose contract requires a definition in `description`, a physical account of pronunciation in `articulatory_notes`, and worked `examples` stored as Phi and English pairs. `search_terms` and `usage_notes` are optional aids. `sound_symbolism` is also optional: it records an audible kinship or a designed contrast with another Phi word, named in the note, and nothing else. `pillars` records only direct, specific relationships, so an entry may have none.
 
 Every entry requires `description`, `articulatory_notes`, and structured `examples`. The schema rejects the retired `concept` and `grammatical_notes` properties, so an older entry shape cannot return unnoticed.
 

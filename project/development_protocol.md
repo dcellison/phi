@@ -49,7 +49,7 @@ The full function-word shape charter is a canon ruling (see `/canon.md`); the ch
 - [ ] **Complete spoken path**: `articulatory_notes` follows the word from its opening airflow through contact and release, vowel shape, stress, and any hiatus
 - [ ] **Physical accuracy**: The note describes sounds the word contains and keeps semantic interpretation out of the mechanics
 - [ ] **Ease and distinction**: The whole form remains comfortable enough for its intended frequency and distinct from crowded neighbours
-- [ ] **Optional sound symbolism**: Record a phonesthetic association only when it feels genuine in Phi, and state it as an interpretation rather than a universal sound law or hidden morphology
+- [ ] **Optional sound symbolism**: Record only an audible kinship or a designed contrast with another Phi word, and name that word; state it as a resemblance between words rather than hidden morphology, and do not describe the mouth's movement as a picture of the meaning
 - [ ] **Word length**: Every lexical word has at most three syllables. Two syllables remain premium space for the everyday and high-frequency; three syllables are the normal content-word range. Semantic weight never licenses a fourth syllable.
 
 ## Philosophical Consistency
@@ -113,7 +113,7 @@ The protocol is a quality checklist, not a burden-of-proof process. Phi is a per
 
 ### Step 4: Prose and Relational Alignment
 - Write an accurate `articulatory_notes` account of the complete word
-- Decide whether an honest `sound_symbolism` association exists; omit the field when it does not
+- Decide whether the word has an audible kinship or a designed contrast with another Phi word; record it in `sound_symbolism` and name the other word, or omit the field
 - Record only direct pillar connections, with a rationale specific to this word
 - Add `usage_notes` only when the entry needs guidance beyond its definition and examples
 - **Identify semantic family**: What roots does this share? What words does it illuminate?
@@ -191,7 +191,7 @@ A grammar amendment may be considered only when connected Phi use demonstrates a
 
 ### Learnability Test
 - Does the articulatory note make the spoken form teachable and accurate?
-- If sound symbolism is claimed, is it useful without being presented as universal?
+- If a sound kinship is recorded, does the note name the other word and stop short of claiming morphology?
 - Can the concept be understood compositionally?
 - Does it follow all established patterns?
 - Is it distinguishable by ear from nearby high-frequency words?

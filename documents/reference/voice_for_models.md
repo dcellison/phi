@@ -88,7 +88,7 @@ Vocabulary entries are reference entries with their own discipline. The schema s
 
 **articulatory_notes**: a physical account of the complete word. Follow the air and the speaking organs through each syllable. Name the contacts and releases, then attend to vowel shape, stress, or hiatus where they matter. Accuracy comes before atmosphere. The note tells a speaker how the form moves through the mouth; it does not assign meanings to its parts or finish the definition by metaphor.
 
-**sound_symbolism**: optional embodied phonesthetics. Use it when the sound offers a genuine mnemonic, felt contour, or audible kinship within Phi. Present that connection as an interpretation, never as a universal property of a phoneme or a dictionary meaning hidden in a syllable. It need not account for every segment merely to justify the field. Semantic boundaries belong in `description`; physical pronunciation belongs in `articulatory_notes`.
+**sound_symbolism**: optional, and for one purpose. Use it when the word has an audible kinship or a designed contrast with another Phi word, and name that word. Present the connection as a resemblance between two words, never as a root hidden in a syllable or a universal property of a phoneme. A felt contour or a mnemonic picture of the meaning is not recorded here. Semantic boundaries belong in `description`; physical pronunciation belongs in `articulatory_notes`.
 
 **usage_notes**: optional working reference. Use it for syntax, collocations, contrasts, or a related-word distinction that the definition and examples do not make plain. It is not a second description, commentary, or a philosophy paragraph.
 
