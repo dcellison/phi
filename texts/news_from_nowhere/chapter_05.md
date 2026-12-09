@@ -1270,7 +1270,7 @@ BECAUSE PL 3SG BESIDE water stand PROX purpose DAT fitting be.
 (Their place beside the water suits that purpose.)
 morris: "and they are handy for that, being on the waterside."
 
-mia tha mua lo mia punoa thorui lo miona shia theula pukate to thueli tho nohero.
+mia tha mua lo mia punoa thorui lo miona shia theula hamure to thueli tho nohero.
 1SG DECL.COMP LOC PL 1SG society beginning PL person 3SG UNIV break PST intend DECL.COMP.CLOSE believe.
 (I believe people intended to demolish the whole place at the beginning of our society.)
 morris: "I believe it was intended to pull them down quite at the beginning of our days;"
@@ -1285,12 +1285,12 @@ LOC past 3SG FEW serve PST do.
 (In earlier times, it had done some service.)
 morris: "which had done some service in past times,"
 
-shia ra lo lorima pukate to reshi whakeru.
+shia ra lo lorima hamure to reshi whakeru.
 3SG DIST PL build break PST fast object.
 (It immediately objected to the buildings' destruction.)
 morris: "and which straightway set up its pipe against their destruction,"
 
-shia sheloi phirae lorima pukate me ro whakeru.
+shia sheloi phirae lorima hamure me ro whakeru.
 3SG MANY different build break ALSO HAB object.
 (It also regularly objected to the destruction of many other buildings.)
 morris: "as it has done with many other buildings,"

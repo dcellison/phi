@@ -153,7 +153,7 @@ The account keeps the oil and the attempted grasp, then shows the movement and f
 | `phelu` (hold) and `huwha` (weak) | A maintained grasp and limited force | They locate success or failure in the holder's action or capacity, not in the contact between hand and object. |
 | `mureo` (stable) | A state or position that survives disturbance | Stability reports the larger result; it does not identify why one contacting surface moves across another. |
 | `shumeko` (sticky) | Resistance to easy separation after contact | Adhesion concerns surfaces staying attached; traction concerns resistance to sideways sliding while contact remains. |
-| `pukea` (danger) and `shurano` (safe) | A practical judgement about possible harm | A warning can guide action without naming the physical condition that prompted it. |
+| `tanure` (danger) and `shurano` (safe) | A practical judgement about possible harm | A warning can guide action without naming the physical condition that prompted it. |
 
 ### Decision
 
@@ -161,7 +161,7 @@ The shared fact is low resistance to sideways motion where two surfaces meet. A 
 
 An adjective covers the useful range. It can modify either surface or the object in contact, while the quality-noun rule supplies slipperiness or low traction. Context supplies the expected contact: a floor offers traction to a foot, and a tool to a hand. A dedicated verb would duplicate `roke` (move) and describe the event after the warning was needed.
 
-Phi uses `selawhi` (slippery), with `low traction`, `slick`, and `easy to slide on` as search terms rather than separate roots. `helu` continues to describe an even surface, `whirua` the presence of liquid, and `pukea` the resulting danger when harm is possible.
+Phi uses `selawhi` (slippery), with `low traction`, `slick`, and `easy to slide on` as search terms rather than separate roots. `helu` continues to describe an even surface, `whirua` the presence of liquid, and `tanure` the resulting danger when harm is possible.
 
 ```
 tomae selawhi nai.

@@ -33,11 +33,11 @@ Every flagged entry then received a manual semantic reading. Git history supplie
 | Class | Current examples | Assessment |
 |---|---|---|
 | Direct violence, war, and enmity | No current glosses for conflict, attack, fight, battle, war, weapon, kill, murder, enemy, defence, combat, hunt, slaughter, violence, aggression, conquest, victory, warrior, capture, or captivity | Correctly absent. The refusal now covers generic conflict and direct roots centred on violent acts, weapons, enemies, and war. |
-| Harm, condition, and consequence | `pukea` danger, `peloma` harmful, `pukeri` damage, `kawhoru` injury, `kipona` pain, `lumeo` die | Keep. These words let a speaker warn, seek care, describe an event, and discuss responsibility without creating a verb for killing or attack. |
+| Harm, condition, and consequence | `tanure` danger, `peloma` harmful, `harue` damage, `kawhoru` injury, `kipona` pain, `lumeo` die | Keep. These words let a speaker warn, seek care, describe an event, and discuss responsibility without creating a verb for killing or attack. |
 | Harmful conduct and power | `kawhera` coerce, `whepelo` retaliate, `lerasu` cruel, `pilora` exploit, `sulema` exclude, `wheparu` discriminate | Keep. Their definitions expose actors, effects, power relations, and evidence. They make testimony and accountability possible instead of supplying attractive or euphemistic language for the conduct. |
 | Institutional claims | `karami` authority, `nasholu` rule, `nashaku` enforce, `norulo` jurisdiction, `phenori` ownership | Keep in their modules. Each word separates a claimed power from legitimacy, consent, justice, or care. They permit examination of institutions without granting those institutions moral standing. |
 | Technical control | `ketora` control | Keep. Its definition is confined to technical processes and explicitly excludes control over people. |
-| Ordinary tools and material acts | `kati` cut, `katiru` knife, `tisharu` puncture, `whapho` throw, `pesa` push, `natu` pull, `pukate` break, `thape` burn, `toka` hammer, `kirato` lock | Keep. Their ordinary centres are cooking, craft, movement, fire, repair, and household boundaries. A harmful use of a tool does not turn its ordinary tool name into weapon vocabulary. |
+| Ordinary tools and material acts | `kati` cut, `katiru` knife, `tisharu` puncture, `whapho` throw, `pesa` push, `natu` pull, `hamure` break, `thape` burn, `toka` hammer, `kirato` lock | Keep. Their ordinary centres are cooking, craft, movement, fire, repair, and household boundaries. A harmful use of a tool does not turn its ordinary tool name into weapon vocabulary. |
 | Negative judgement and difficult feeling | `peshu` lie, `tawhimo` foolish, `nupira` shame | Keep with their present boundaries. `peshu` requires known falsehood and intent to mislead. `tawhimo` belongs first to an act or choice and rejects use as a contemptuous class label. `nupira` names the person's felt experience rather than endorsing humiliation. |
 | Peace-promoting practice | `lesawhi` consent, `rilano` refuse, `molawhi` cooperate, `shorupo` protect, `shiroka` repair, `helolu` redress, `wharosha` reconcile, `ruesha` compassionate | Keep and continue teaching prominently. Peace linguistics needs more than the absence of weapons. Phi already has a substantial constructive vocabulary for agency, care, and response after harm. |
 
@@ -70,7 +70,7 @@ stone floor strong touch.
 (The stone touches the floor forcefully.)
 ```
 
-If the contact drives something away, `pesa` (push) states that movement. If it worsens an object's condition, `pukeri` (damage) states the result; bodily injury is `kawhoru`. When the stone fell before contact, `lepa` names that movement. Each choice tells the listener more than a general impact verb did.
+If the contact drives something away, `pesa` (push) states that movement. If it worsens an object's condition, `harue` (damage) states the result; bodily injury is `kawhoru`. When the stone fell before contact, `lepa` names that movement. Each choice tells the listener more than a general impact verb did.
 
 Applause also composes without that root:
 

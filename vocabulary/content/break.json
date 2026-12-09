@@ -1,11 +1,11 @@
 {
-  "word": "pukate",
+  "word": "hamure",
   "gloss": "break",
-  "ipa": "/pu.ˈkä.t̪e̞/",
+  "ipa": "/hä.ˈmu.re̞/",
   "syllables": [
-    "pu",
-    "ka",
-    "te"
+    "ha",
+    "mu",
+    "re"
   ],
   "pos": "verb",
   "valency": "intransitive",
@@ -13,17 +13,17 @@
     "come apart",
     "snap"
   ],
-  "description": "A dropped cup comes apart, or a spring loses the wholeness that let it work. 'pukate' names that complete break. 'pukeri' (damage) covers a worsening condition or function when the thing may still remain whole.",
-  "articulatory_notes": "The lips close for unvoiced 'p', and the syllable opens into high back rounded 'u'. The back of the tongue closes against the soft palate for 'k', and the syllable opens into stressed open central unrounded 'a'. The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into true-mid front unrounded 'e'.",
+  "description": "A dropped cup comes apart, or a spring loses the wholeness that let it work. 'hamure' names that complete break. 'harue' (damage) covers a worsening condition or function when the thing may still remain whole.",
+  "articulatory_notes": "Unvoiced breath passes through the open glottis for 'h', and the syllable opens into open central unrounded 'a'. The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into stressed high back rounded 'u'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into true-mid front unrounded 'e'.",
   "usage_notes": "The thing that breaks is the subject at base. Causative 'ka' adds the person or force that breaks it, and the event-noun rule supplies a break.",
   "examples": [
     {
-      "phi": "soeli to pukate.",
+      "phi": "soeli to hamure.",
       "translation": "The cup broke."
     }
   ],
   "pillars": {
-    "pre-industrial-wisdom": "Repair begins by noticing whether a thing is worn, damaged, or fully broken. 'pukate' keeps the last condition available without treating disposal as its necessary result."
+    "pre-industrial-wisdom": "Repair begins by noticing whether a thing is worn, damaged, or fully broken. 'hamure' keeps the last condition available without treating disposal as its necessary result."
   },
   "semantic_domains": {
     "activity": "an event in which a whole loses the structure or continuity that held it together",

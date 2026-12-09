@@ -107,7 +107,7 @@ D097 established the one-frame convention across chapters 1 through 6. Later cha
 | A source personal name looks pronounceable enough to insert | Put an unaccepted source token directly into Phi or improvise a new adaptation at each mention | Use the settled onym table for recurring people. Keep the exact source name in Morris's line. |
 | A familiar place recurs | Treat a convenient description as though it were a fixed proper name | Keep the source name outside Phi and use accurate deixis or relation. Establish a place onym only through an explicit later decision. |
 | English supplies a useful pun or homonym | Make one Phi form carry both English senses | Translate the two propositions separately. The poor/poorly and school passages keep their English wordplay in Morris. |
-| A source idiom contains a physical metaphor | Translate the metaphor's literal action even when the source asserts a discourse act | Translate the asserted act. Conversational entry uses `koema`-shaped entry, not `pukate` breakage. |
+| A source idiom contains a physical metaphor | Translate the metaphor's literal action even when the source asserts a discourse act | Translate the asserted act. Conversational entry uses `koema`-shaped entry, not `hamure` breakage. |
 | A stone span resembles a rainbow | Use `loriphi` as arch | Use `toreku`; reserve `loriphi` for a rainbow or an explicit comparison. |
 | Dung is intended for soil | Use bodily `mokathi` | Use Ecological `lomathu`. Keep `mokathi` within bodily-care reference. |
 | A market scene resembles commerce familiar to Guest | Let `whisola` imply price, purchase, sale, profit, or fairness | State exchange and each material or institutional relation the source supplies. Keep source-era labels beside Phi. |

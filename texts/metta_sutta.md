@@ -169,7 +169,7 @@ fausboll: "let him not out of anger or resentment wish harm to another."
 ### Verse 7: The unbounded friendly mind
 
 ```
-thowhia phao miso lioru mua pukea nai. shia sui ha pukea miso ta lopia shorupo.
+thowhia phao miso lioru mua tanure nai. shia sui ha tanure miso ta lopia shorupo.
 be-born parent REFL life LOC danger be. 3SG DUR PROX danger REFL one child protect.
 (A birth parent's own life is in danger. During this danger, they protect their one child.)
 fausboll: "7, As a mother at the risk of her life watches over her own child, her only child,"
@@ -180,7 +180,7 @@ OPT UNIV person AS PROX protect TOWARD UNIV person COORD TOWARD UNIV creature [N
 fausboll: "so also let every one cultivate a boundless (friendly) mind towards all beings."
 ```
 
-**Notes:** `thowhia phao`, birth parent, describes the source's maternal relation without creating a universal gender class. The parent's own life is in danger; it does not become the instrument of protection. `sui ha pukea` keeps the protection within that danger, while `miso ta lopia` states both "own child" and the exact count of one. Phi does not place restrictive `li` on a quantity, so the count itself does the work of "only child." `phea ha shorupo`, like this protection, attaches the comparison to the instruction instead of leaving the simile as a detached fragment. The main predicate is Fausböll's own verb, `sorila`, cultivate. Its object is `mawha norui lothea korua`, a loving heart with no boundary, and its two `tiu` phrases include people as well as other creatures.
+**Notes:** `thowhia phao`, birth parent, describes the source's maternal relation without creating a universal gender class. The parent's own life is in danger; it does not become the instrument of protection. `sui ha tanure` keeps the protection within that danger, while `miso ta lopia` states both "own child" and the exact count of one. Phi does not place restrictive `li` on a quantity, so the count itself does the work of "only child." `phea ha shorupo`, like this protection, attaches the comparison to the instruction instead of leaving the simile as a detached fragment. The main predicate is Fausböll's own verb, `sorila`, cultivate. Its object is `mawha norui lothea korua`, a loving heart with no boundary, and its two `tiu` phrases include people as well as other creatures.
 
 ### Verse 8: Above, below, and across
 
@@ -288,7 +288,7 @@ su mawha miona roe peshu phirae miona phelira ka nai.
 su mawha miona mua theula lokue phirae miona thiku nila.
 su mawha miona lue korua therona sola lue laeno thimu korua therona seu phirae miona peloma pula.
 
-thowhia phao miso lioru mua pukea nai. shia sui ha pukea miso ta lopia shorupo.
+thowhia phao miso lioru mua tanure nai. shia sui ha tanure miso ta lopia shorupo.
 su theula miona phea ha shorupo tiu theula miona nela tiu theula limoe [mawha norui lothea korua] sorila.
 
 su shia tiu theula lokue lothea sorila.

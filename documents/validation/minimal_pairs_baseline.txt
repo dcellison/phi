@@ -270,7 +270,6 @@ muero muro
 muero whuero
 muko muro
 muko nuko
-muko puko
 mureo muro
 muro muroa
 muro suro
@@ -298,7 +297,6 @@ nophi noshi
 nuelo nulo
 nuelo numelo
 nuko nulo
-nuko puko
 nulae nuloe
 nulae sulae
 nulo nuloe

@@ -31,7 +31,7 @@ phialu kau limu shiro to ma kamo. muila mua shiro tumeki kurathi to nai.
 water ALL young tree PST NEG arrive. earth LOC tree root dry PST be.
 (The water did not reach the young trees. The earth around their roots was dry.)
 
-shoeka mua koshira muhena to phelu. muila pai pukate whirua to pa kelu.
+shoeka mua koshira muhena to phelu. muila pai hamure whirua to pa kelu.
 route LOC grove dust PST hold. earth NEAR break wet PST INCH become.
 (The channel through the grove held dust. Near the break, the earth had begun to grow wet.)
 
@@ -39,7 +39,7 @@ ne samira lue koshira tiu thula shoeka to thalo. shia mua shoeka phialu to somel
 NAME samira ABL grove TOWARD spring route PST walk. 3SG LOC route water PST observe.
 (samira followed the channel from the grove towards the spring. They watched the water inside it.)
 
-shoeka shuna to pukate. phialu thue ha pukate mue shoeka to selu.
+shoeka shuna to hamure. phialu thue ha hamure mue shoeka to selu.
 route edge PST break. water THROUGH PROX break OUT.OF route PST flow.
 (One edge of the channel had broken. Water flowed through the break and out of the channel.)
 
@@ -47,7 +47,7 @@ muila phou shoeka whirua to nai. wheoli mua ha muila to thuroa.
 earth BELOW route wet PST be. reed LOC PROX earth PST grow.
 (The earth below the channel was wet. Reeds grew there.)
 
-pukate newhu to ma nai. shumu nia shoeka shuna to thuroa.
+hamure newhu to ma nai. shumu nia shoeka shuna to thuroa.
 break new PST NEG be. moss ON route edge PST grow.
 (The break was not new. Moss grew along the channel's broken edge.)
 
@@ -87,7 +87,7 @@ pelori phialu to milau. tuleno sio wheoli to manolu. nireku leo melothe to whapi
 bird water PST drink. frog BESIDE reed PST stay. insect ABOVE pond PST fly.
 (A bird drank from the water. The frog stayed beside the reeds. An insect flew over the pond.)
 
-pheo ne samira ha to somela shia shoeka to thalo. shoeka lue pukate tiu koshira kurathi to nai.
+pheo ne samira ha to somela shia shoeka to thalo. shoeka lue hamure tiu koshira kurathi to nai.
 POST NAME samira PROX PST observe 3SG route PST walk. route ABL break TOWARD grove dry PST be.
 (After samira had observed this, they walked the route. From the break toward the grove, the route was dry.)
 
@@ -115,7 +115,7 @@ lu he ne samira shoeka sholu shiroka. whirua menuro phialu so ma phelu. lu he sh
 COND IRR NAME samira route complete repair. wet habitat water FUT NEG hold. COND IRR 3SG route NEG repair. young tree water FUT NEG receive.
 (If samira repaired the channel completely, the wet habitat would hold no water. If they did not repair it, the young trees would receive none.)
 
-ne samira sio pukate to meilo. shia sukima to phaelo. shia tha shia shoeka po sonu shiroka tho to remo.
+ne samira sio hamure to meilo. shia sukima to phaelo. shia tha shia shoeka po sonu shiroka tho to remo.
 NAME samira BESIDE break PST sit. 3SG fear PST feel. 3SG DECL.COMP 3SG route POT alone repair DECL.COMP.CLOSE PST think.
 (samira sat beside the break. They felt fear. They had thought they could repair the channel alone.)
 
@@ -135,7 +135,7 @@ lo miona howhai mua whelamu shomelu to sholei. ne thinoe karume to nai. shia sio
 PL person evening LOC elm shadow PST gather. NAME thinoe goat PST be. 3SG BESIDE child PST stay.
 (That evening, people gathered in the shade of an elm. thinoe was a goat. The goat stayed beside the child.)
 
-ne samira seu sila tha shoeka shuna to pukate tho to shane. shia tha phialu mue shoeka to selu tho to shane.
+ne samira seu sila tha shoeka shuna to hamure tho to shane. shia tha phialu mue shoeka to selu tho to shane.
 NAME samira DAT community DECL.COMP route edge PST break DECL.COMP.CLOSE PST tell. 3SG DECL.COMP water OUT.OF route PST flow DECL.COMP.CLOSE PST tell.
 (samira told the community that the channel's edge had broken. They said that water was flowing out of it.)
 
@@ -155,7 +155,7 @@ lo miona maeli to manolu. howheli lo whelamu lirowha to roke.
 PL person quiet PST stay. wind PL elm leaf PST move.
 (The people stayed quiet. Wind moved the elm leaves.)
 
-wheo sha thia wheno pukate to hekawhi sho to haolu. ne samira sha mia ha kelua pukate to hekawhi sho to haolu.
+wheo sha thia wheno hamure to hekawhi sho to haolu. ne samira sha mia ha kelua hamure to hekawhi sho to haolu.
 elder QUOT.COMP 2SG when break PST find QUOT.COMP.CLOSE PST speak. NAME samira QUOT.COMP 1SG PROX morning break PST find QUOT.COMP.CLOSE PST speak.
 (The elder asked, "When did you find the break?" samira answered, "I found it this morning.")
 
@@ -199,7 +199,7 @@ lopia neo ne thinoe to thalo. lo phirae miona noe lopia nela ne thinoe to thalo.
 child FRONT NAME thinoe PST walk. PL different person BEHIND child COORD NAME thinoe PST walk.
 (The child walked in front of thinoe. The others followed behind the child and the goat.)
 
-lo miona mua pukate phialu selu to somela. lo shia mua whirua menuro wheoli nela tuleno to somela.
+lo miona mua hamure phialu selu to somela. lo shia mua whirua menuro wheoli nela tuleno to somela.
 PL person LOC break water flow PST observe. PL 3SG LOC wet habitat reed COORD frog PST observe.
 (At the break, they watched the water flow. They observed the reeds and the frog in the wet habitat.)
 
@@ -215,7 +215,7 @@ telo sha lo mia shoeka po thesa pisha sho to haolu.
 farmer QUOT.COMP PL 1SG route POT careful split QUOT.COMP.CLOSE PST speak.
 (The farmer said, "We can split the channel carefully.")
 
-toru whori miona sio pukate to kuneshi. shia roe thumai mua muphia ri shoeka to kire.
+toru whori miona sio hamure to kuneshi. shia roe thumai mua muphia ri shoeka to kire.
 roof mend person BESIDE break PST kneel. 3SG INS finger LOC mud two route PST shape.
 (The roof mender knelt beside the break. With a finger, they shaped two routes in the mud.)
 
@@ -263,11 +263,11 @@ child QUOT.COMP 1SG NAME thinoe FUT monitor QUOT.COMP.CLOSE PST speak. PL person
 ---
 
 ```
-lo miona pheo horathe mua pukate to haromi. lo shia mue shoeka keloa mueri to pilu.
+lo miona pheo horathe mua hamure to haromi. lo shia mue shoeka keloa mueri to pilu.
 PL person POST dawn LOC break PST meet. PL 3SG OUT.OF route rough clay PST take.
 (After dawn, the people met at the break. They took loose clay out of the channel.)
 
-lo miona whirua mueri to pumeli. lo shia roe ha mueri pukate to whori.
+lo miona whirua mueri to pumeli. lo shia roe ha mueri hamure to whori.
 PL person wet clay PST knead. PL 3SG INS PROX clay break PST mend.
 (They kneaded wet clay. With it, they mended the break.)
 

@@ -29,7 +29,7 @@ Phi is rich enough to write substantial material about household life, craft, fo
 
 The basic thermal field distinguishes `sukaro` hot, `sulae` warm, `neri` cool, and `pelui` cold. The Ecological Systems and Material Life module adds `sumeri` temperature as the neutral parameter and keeps heatwave compositional as `sharoi sukaro mosha`, a period of excessive heat whose place, duration, reference, and exact threshold can be stated. Medical adds `suloru` fever as a bodily condition rather than another word for temperature.
 
-Material response now separates `kema` strong from `keruko` sturdy, and `whelua` fragile from `huwha` weak. `luwhi` flexible and `tinako` rigid describe adjustment under force, while `thuroi` resilient concerns recovery afterward. `pukeri` damage and `rohemi` wear down keep an adverse change apart from gradual alteration through use.
+Material response now separates `kema` strong from `keruko` sturdy, and `whelua` fragile from `huwha` weak. `luwhi` flexible and `tinako` rigid describe adjustment under force, while `thuroi` resilient concerns recovery afterward. `harue` damage and `rohemi` wear down keep an adverse change apart from gradual alteration through use.
 
 Likewise, several apparent English gaps already have honest Phi resources: `phelona` for requiring or needing, `phelu` for holding or having, `riola` for labor/work, `laniru` for journey/travel, and `ruela` for a path or route. A vocabulary pass should begin from those meanings so any new term adds a wanted distinction rather than accidentally duplicating one.
 
@@ -45,7 +45,7 @@ The coverage repair adds direct base words where the existing detour no longer s
 | Ordinary body map | Seventeen roots and six registered compounds for brain, throat, joints, face and lower-torso landmarks, bodily fluids, mucus, fat, and flesh |
 | Bodily sensation and action | `sikoru` itch; `numaro` numbness; `tiphori` tingling; `whiloru` dizziness; `lisaku` lick; `pumari` suck; `nishoku` sneeze; `ketumi` hiccup; `rumeka` belch; `murase` swell; `kesiri` shrink |
 
-Forceful contact stays compositional. `kema palo` names the contact and its manner; `pesa`, `pukeri`, and `kawhoru` state displacement, material damage, or bodily injury when those consequences matter.
+Forceful contact stays compositional. `kema palo` names the contact and its manner; `pesa`, `harue`, and `kawhoru` state displacement, material damage, or bodily injury when those consequences matter.
 
 That repair did not declare the lexicon complete. It recovered material and measurement questions that earlier headings missed, then did the same for perception, form, conflict, and affect. Twelve recent roots now resolve the first set of ordinary bodily sensations and actions. Writing objects, selected animals, rice, and tea remain in the recovered set, along with several practical acts. Open questions stay open in the register; deferred ones carry a return condition. An uncertain answer may wait, but the question no longer disappears.
 

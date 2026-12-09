@@ -39,7 +39,7 @@ ha ri sherewha telua nai. ha ri sherewha riso ma phiketu. senao mua kirema nai.
 PROX two claim accurate be. PROX two claim RECP NEG contradict. same LOC criterion be.
 (These two claims are accurate. These two claims do not contradict each other. Sameness is in a criterion.)
 
-lo miona nia moru leko ro thalo. kerou rohemi. ha rohemi pukeri ma nai.
+lo miona nia moru leko ro thalo. kerou rohemi. ha rohemi harue ma nai.
 PL person ON wall surface HAB walk. stone wear down. PROX wear down damage NEG be.
 (People walk on the wall's surface habitually. The stone wears down. This wearing down is not damage.)
 
@@ -63,7 +63,7 @@ whori mua thena luera nai. luera lue thena ma whepu.
 mend LOC thing past be. past ABL thing NEG go.
 (The mending is in the thing's past. The past does not leave the thing.)
 
-moru roe whori ma pukeri.
+moru roe whori ma harue.
 wall INS mend NEG damage.
 (The wall does not worsen through the mending.)
 
@@ -91,7 +91,7 @@ mia ha whakeru kelomi. shorela mia sherewha hieru ka kelu.
 1SG PROX object accept. REPH 1SG claim narrow CAUS become.
 (I accept this objection. In other words, I make the claim narrow.)
 
-lu thena pukate. thena whoane ma manolu. whekai ha pukate whori nela pilewha ma kanu.
+lu thena hamure. thena whoane ma manolu. whekai ha hamure whori nela pilewha ma kanu.
 COND thing break. thing whole NEG stay. CONTR PROX break mend COORD make NEG choose.
 (If a thing breaks, it does not stay whole. However, this break does not choose between mending and making.)
 
@@ -156,7 +156,7 @@ cat PROX inquire NEG hold. cat ON wall surface walk. wall cat support.
 | Can Phi ask the identity question without a noun for identity? | `senao` (same) already carries the respect under discussion inside its own definition, so the essay names that respect with `kirema` (criterion) and asks which one governs. `noetha` (essential) then says what would be indispensable to the thing under a criterion. | The question becomes sharper in Phi than in English, where a bare "the same" hides the criterion it depends on. |
 | Do the repair verbs stay distinct in sustained use? | The wall takes `shiroka` (repair) as the primer's household has always used it, `whori` (mend) names the mending itself through the event-noun rule, `talome` (restore) supplies return toward a stated shape, and `pilewha` (make) remains distinct from both. | The four carry the argument without letting a physical break decide which act occurred. |
 | Does the visible trace of a mend need a root? | The event-noun rule supplies the result reading, so `moru whori` is both the wall's mending and the mend it left. `thesori` (evidence) covers the reading of wear as a record of use. | No root is coined here. Repeated use across further work can decide whether a dedicated noun for the seam earns its place; the question is registered rather than left in conversation. |
-| Can wear be described without implying decline? | `rohemi` (wear down) reports gradual change under use and says nothing about worsening, while `pukeri` (damage) reports the adverse change and `pukate` (break) the complete loss of wholeness. | Three words hold a distinction English usually leaves to tone. |
+| Can wear be described without implying decline? | `rohemi` (wear down) reports gradual change under use and says nothing about worsening, while `harue` (damage) reports the adverse change and `hamure` (break) the complete loss of wholeness. | Three words hold a distinction English usually leaves to tone. |
 | Which optional distinctions earn their place? | Philosophical Reasoning supplies `phiketu` (contradict), `remuma` (conclusion), and shared Commons term `whakeru` (object). Systems and Work supply `kelitho` (function), which keeps a wall's operation apart from deliberate `phoa` (do). | Four optional roots carry six module memberships across four learning paths. The essay needs no new root. |
 
 ## Five-pillar reading

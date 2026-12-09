@@ -1,11 +1,11 @@
 {
-  "word": "pukea",
+  "word": "tanure",
   "gloss": "danger",
-  "ipa": "/pu.ˈke̞.ä/",
+  "ipa": "/t̪ä.ˈn̪u.re̞/",
   "syllables": [
-    "pu",
-    "ke",
-    "a"
+    "ta",
+    "nu",
+    "re"
   ],
   "pos": "noun",
   "search_terms": [
@@ -13,12 +13,12 @@
     "risk of harm",
     "possible harm"
   ],
-  "description": "'pukea' names possible harm in the conditions being discussed. It lets a speaker warn before harm occurs without naming an enemy or assigning blame. 'pemaru' (hazard) is a potential source or condition of harm, 'peloma' (harmful) describes an effect or tendency, and 'shurano' (safe) is a practical judgement that relevant danger is absent or sufficiently controlled.",
-  "articulatory_notes": "The lips close for unvoiced 'p', and the syllable opens into high back rounded 'u'. The back of the tongue closes against the soft palate for 'k', and the syllable opens into stressed true-mid front unrounded 'e'. Open central unrounded 'a' takes a syllable of its own, with no glide across the 'e.a' hiatus.",
-  "usage_notes": "As a noun, 'pukea' can stand alone in a warning or precede another noun, as in 'pukea ruela' (a dangerous path). A fuller account can give the source, the people who may be exposed, the possible harm, and the evidence for likelihood or severity. A warning does not by itself authorize action over another person. In everyday speech 'pukea' is the word for any threat of harm, and it may name the thing that threatens. 'pemaru' (hazard) belongs to risk assessment, which lists a source apart from the people exposed to it.",
+  "description": "'tanure' names possible harm in the conditions being discussed. It lets a speaker warn before harm occurs without naming an enemy or assigning blame. 'pemaru' (hazard) is a potential source or condition of harm, 'peloma' (harmful) describes an effect or tendency, and 'shurano' (safe) is a practical judgement that relevant danger is absent or sufficiently controlled.",
+  "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into open central unrounded 'a'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into stressed high back rounded 'u'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into true-mid front unrounded 'e'.",
+  "usage_notes": "As a noun, 'tanure' can stand alone in a warning or precede another noun, as in 'tanure ruela' (a dangerous path). A fuller account can give the source, the people who may be exposed, the possible harm, and the evidence for likelihood or severity. A warning does not by itself authorize action over another person. In everyday speech 'tanure' is the word for any threat of harm, and it may name the thing that threatens. 'pemaru' (hazard) belongs to risk assessment, which lists a source apart from the people exposed to it.",
   "examples": [
     {
-      "phi": "pukea ha nai.",
+      "phi": "tanure ha nai.",
       "translation": "Danger is here."
     }
   ],

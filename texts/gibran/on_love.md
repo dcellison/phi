@@ -44,7 +44,7 @@ lu shia seu thia haolu. no shia theomi.
 (If love speaks to you, trust it.)
 gibran: "And when he speaks to you believe in him,"
 
-whekai shia haoni lo thia whemura ka po pukate. senao keiro nitho howheli thepalu ka kema pukeri.
+whekai shia haoni lo thia whemura ka po hamure. senao keiro nitho howheli thepalu ka kema harue.
 [CONTR [3SG voice] [PL [2SG dream]] CAUS POT break]. [[same way] [north wind] garden CAUS strong damage].
 (Yet love's voice can break your dreams, much as the north wind batters a garden.)
 gibran: "Though his voice may shatter your dreams as the north wind lays waste the garden."
@@ -216,7 +216,7 @@ gibran: "And then to sleep with a prayer for the beloved in your heart and a son
 ```
 pheo ne musatapha to haolu ne malitara sha no seu lo mia nia lothea haolu sho to haolu. ne musatapha ne musatapha koma to ka rihe. shia lo miona to somela. lo miona maeli to kelu. shia roe theisa haoni to haolu. lu lothea thia wholeo. no shai shia lo ruela kethua nela ratenu nai lothea ruela thalo. lu lothea lo whapile thia lomare. no shai [whu thoa lothea lo whapile se kupe] tiso laeno keluo thena seu thia kawhoru po loa lothea kelomi.
 
-lu shia seu thia haolu. no shia theomi. whekai shia haoni lo thia whemura ka po pukate. senao keiro nitho howheli thepalu ka kema pukeri. lothea roe [whu nia koma se whenuha] keluro thena thia so keluro. shia ri themo wholea so tiwha. senao keiro shia nia ha wholea tei thia lumeo thia so tiwha. lothea thia so ka thuroa. senao keiro shia thia lo loremi so kati. shia kau thia raeli so kalei. shia lo [whu mua sileta phelo tiripe] mo ko phaeli loremi so moli palo. shia lue thia raeli kau lo thia tumeki so whepu. lo thia tumeki muila kema phelu. shia lo thia tumeki so ka tiripe. shia kau miso phea lo [whu roe nirame se tiwha] napuro sholei thia so sholei.
+lu shia seu thia haolu. no shia theomi. whekai shia haoni lo thia whemura ka po hamure. senao keiro nitho howheli thepalu ka kema harue. lothea roe [whu nia koma se whenuha] keluro thena thia so keluro. shia ri themo wholea so tiwha. senao keiro shia nia ha wholea tei thia lumeo thia so tiwha. lothea thia so ka thuroa. senao keiro shia thia lo loremi so kati. shia kau thia raeli so kalei. shia lo [whu mua sileta phelo tiripe] mo ko phaeli loremi so moli palo. shia lue thia raeli kau lo thia tumeki so whepu. lo thia tumeki muila kema phelu. shia lo thia tumeki so ka tiripe. shia kau miso phea lo [whu roe nirame se tiwha] napuro sholei thia so sholei.
 
 lila thia salenu kelu shia thia thapori. lila shia lue thia lo napewha leiro shia thia shireku. shia muo whilume thia kuremi. shia tei thia luwhi thia pumeli. lila thia seu thoepa phiora thoepa holia nurome thoepa napa kelu shia muo shia thoepa therona thia sepho. lila thia lo [whu thia korua phelu] kupela sano lothea seu thia ha theula thena so phoa. thue ha sano thia ta lioru korua thiku phanoi so kelu.
 

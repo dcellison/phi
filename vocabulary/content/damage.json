@@ -1,11 +1,11 @@
 {
-  "word": "pukeri",
+  "word": "harue",
   "gloss": "damage",
-  "ipa": "/pu.ˈke̞.ri/",
+  "ipa": "/hä.ˈru.e̞/",
   "syllables": [
-    "pu",
-    "ke",
-    "ri"
+    "ha",
+    "ru",
+    "e"
   ],
   "pos": "verb",
   "valency": "intransitive",
@@ -13,13 +13,13 @@
     "be damaged",
     "sustain damage"
   ],
-  "description": "To undergo an adverse change that leaves condition or function worse than before. A cracked handle or a flooded garden can each 'pukeri' while remaining recognizably itself. A damaged thing may remain whole; 'pukate' (break) names the more complete loss of wholeness.",
-  "articulatory_notes": "The lips close for unvoiced 'p', and the syllable opens into high back rounded 'u'. The back of the tongue closes against the soft palate for 'k', and the syllable opens into stressed true-mid front unrounded 'e'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into high front unrounded 'i'.",
-  "sound_symbolism": "The shared opening 'pu' gives 'pukeri' an audible kinship with 'pukate' (break). 'pukate' continues through two more stops; 'pukeri' leaves the velar release for a brief tap, which makes the word feel less final.",
+  "description": "To undergo an adverse change that leaves condition or function worse than before. A cracked handle or a flooded garden can each 'harue' while remaining recognizably itself. A damaged thing may remain whole; 'hamure' (break) names the more complete loss of wholeness.",
+  "articulatory_notes": "Unvoiced breath passes through the open glottis for 'h', and the syllable opens into open central unrounded 'a'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into stressed high back rounded 'u'. True-mid front unrounded 'e' takes a syllable of its own, with no glide across the 'u.e' hiatus.",
+  "sound_symbolism": "'harue' opens on the same 'ha' as 'hamure' (break) and keeps its stressed 'u' and its 'r', so damage and breaking sound like kin.",
   "usage_notes": "The affected thing is the subject at base. Causative 'ka' adds the agent or force responsible, and the event-noun rule supplies damage as a noun.",
   "examples": [
     {
-      "phi": "lopha to pukeri.",
+      "phi": "lopha to harue.",
       "translation": "The vessel was damaged."
     }
   ],

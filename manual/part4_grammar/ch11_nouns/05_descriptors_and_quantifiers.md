@@ -84,6 +84,6 @@ one three-group beautiful garden
 
 Every adjective also licenses its quality noun without changing form. **thua** is fair and fairness; **whesoma** is mutual and mutuality; **siloma** is simple and simplicity. The lexicon records the adjective once, while grammar supplies the noun use.
 
-The reverse bridge is ordinary noun modification. A noun before another noun can identify an owner, source, kind, direction, or association: **nitho ruela** is the north path, **shiro whomu** a tree house, and **pukea ruela** a dangerous path, literally a danger path. Meaning and context choose the relation.
+The reverse bridge is ordinary noun modification. A noun before another noun can identify an owner, source, kind, direction, or association: **nitho ruela** is the north path, **shiro whomu** a tree house, and **tanure ruela** a dangerous path, literally a danger path. Meaning and context choose the relation.
 
 One word keeps one lexical class. Position and the quality-noun rule let it work beyond that home without turning every noun into an adjective or every adjective into two dictionary entries.

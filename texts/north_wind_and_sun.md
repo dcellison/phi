@@ -81,7 +81,7 @@ sun PST INCH bright give.
 (The sun began to shine.)
 aesop: "Then the Sun began to shine."
 
-mua thorui shia kerui loa moli to nai nela pheo nitho howheli puko pelui to te nai whu laniru miona mua nirelo sulae whethalu to phae nela shia nia miso lo talua whethalu to ka ralu manolu.
+mua thorui shia kerui loa moli to nai nela pheo nitho howheli tusoe pelui to te nai whu laniru miona mua nirelo sulae whethalu to phae nela shia nia miso lo talua whethalu to ka ralu manolu.
 LOC beginning 3SG bright give gentle PST be COORD POST north wind bitter cold PST CESS be REL journey person LOC pleasant warm garment PST open COORD 3SG ON REFL PL shoulder garment PST CAUS free stay.
 (At first, the sun shone gently, and after the north wind stopped being bitterly cold, the traveler opened the garment in the pleasant warmth and let it hang loose on their shoulders.)
 aesop: "At first his beams were gentle, and in the pleasant warmth after the bitter cold of the North Wind, the Traveler unfastened his cloak and let it hang loosely from his shoulders."
@@ -136,7 +136,7 @@ sileta sha su lo mia tha whu ra laniru miona whethalu po leiro miona mo kema nai
 
 roe nu ta teku kema howheli lo whethalu shuna roa laniru miona wheloni to reshi tiripe. whekai pheo mu thimu shia whethalu miso to ka noshi lomare. lao howheli to mo kema whesu miona roa miso whethalu to mo noshi phelu. nitho howheli roe korua therona whethalu to ru kema natu. whekai shia theula mesatu whuo lureko to nai.
 
-sileta to pa kerui loa. mua thorui shia kerui loa moli to nai nela pheo nitho howheli puko pelui to te nai whu laniru miona mua nirelo sulae whethalu to phae nela shia nia miso lo talua whethalu to ka ralu manolu. sileta kerui loa mo sulae to kelu. shia mo sulae to kelu. miona miso koma whethalu to leiro. shia miso komeri to hewhe. pheo laeno shemu shia ru sukaro to kelu. thelao shia lue miso wheloni miso whethalu to natu. shia whethalu to leiro. sio ruela ta shiro to whano. lila miona lue whu thape sileta kerui phesari miona tiu muila muo whu shia whelani shiro shomelu miso to whapho.
+sileta to pa kerui loa. mua thorui shia kerui loa moli to nai nela pheo nitho howheli tusoe pelui to te nai whu laniru miona mua nirelo sulae whethalu to phae nela shia nia miso lo talua whethalu to ka ralu manolu. sileta kerui loa mo sulae to kelu. shia mo sulae to kelu. miona miso koma whethalu to leiro. shia miso komeri to hewhe. pheo laeno shemu shia ru sukaro to kelu. thelao shia lue miso wheloni miso whethalu to natu. shia whethalu to leiro. sio ruela ta shiro to whano. lila miona lue whu thape sileta kerui phesari miona tiu muila muo whu shia whelani shiro shomelu miso to whapho.
 
 moli nela phenale sharemi porua korei. whekai kawhera porua ma korei nela theisa kapura porua ma korei.
 ```

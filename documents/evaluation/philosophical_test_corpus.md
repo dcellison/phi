@@ -348,7 +348,7 @@ B: mia ha masue hi nila. mia ha masue reo ma sano.
 1SG PROX measure DIR see. 1SG PROX measure mean NEG know.
 (I see this measurement directly. I do not know its meaning.)
 
-B: ha masue pukea po shelema. whekai mia ma sano.
+B: ha masue tanure po shelema. whekai mia ma sano.
 PROX measure danger POT signify. CONTR 1SG NEG know.
 (This measurement may signify danger. However, I do not know.)
 
@@ -386,7 +386,7 @@ A: mia ha nepha reo lilea phelona. lo mia therilu.
 These are before-state findings from the original scenario. The Medical module now supplies terms for symptoms, findings, diagnosis, prognosis, treatment, dose, and consent, while the later Ecological pass adds `sumeri` temperature as the parameter named by the preserved record. The dialogue remains unchanged so its earlier limitation can still be examined.
 
 - **Exact clinical information is preserved safely but remains outside the Phi analysis.** In the before-state dialogue, `ha masue` can name the record only as a generic measurement. Current `sumeri` can now identify temperature, but the exact value, unit, method, and clinical interpretation still belong to the source and its surrounding account.
-- **A recorded number is not a diagnosis.** `ha masue pukea po shelema` can express a deliberately tentative connection between a reading and danger. It cannot distinguish observation, symptom, test, indication, risk, diagnosis, prognosis, or a justified recommendation. The inability to explain the measurement is the intended failure, not a medical claim about the value shown.
+- **A recorded number is not a diagnosis.** `ha masue tanure po shelema` can express a deliberately tentative connection between a reading and danger. It cannot distinguish observation, symptom, test, indication, risk, diagnosis, prognosis, or a justified recommendation. The inability to explain the measurement is the intended failure, not a medical claim about the value shown.
 - **The existing resources support a respectful minimum, but not full informed consent.** `pi re` plus `po` can ask before touching or giving something; `ma nawho`, `rilano`, `thekao`, and an explicit `ma palo` can recognize and honor a refusal. Yet `po` also covers practical ability, `nawho` is ordinary agreement, and the language has no conventional way to state scope, duration, revocation, alternatives, benefits, burdens, or whether the explanation was sufficient for a decision.
 - **Care and a recorded measurement can be separated, but the decision frame is thin.** `mia theama phelona. ha masue theama ma nai.` distinguishes a need for care from the presence of one measurement. It does not provide a conventional way to discuss options, a care role, accountability, access needs, or a shared care plan.
 - **A separately presented technical phrase would preserve a label without solving the problem.** For example, the source term `informed consent` would not state what the person understood or what action they accepted. The Medical module now adds carefully scoped semantic resources and usage guidance without adding grammar or mistaking source preservation for explanation.
@@ -688,11 +688,11 @@ This scenario tests accountability after shared infrastructure fails. B saw a da
 Source instruction outside Phi: `inspect every 7 days`.
 
 ```
-A: laenu phialu keli to pukate. ha keli seu thepalu phialu ma loa.
+A: laenu phialu keli to hamure. ha keli seu thepalu phialu ma loa.
 commons water device PST break. PROX device DAT garden water NEG give.
 (The commons' water device broke. This device does not give water to the garden.)
 
-B: mia ha keli siru to hi nila. siru pukea po shelema.
+B: mia ha keli siru to hi nila. siru tanure po shelema.
 1SG PROX device marker PST DIR see. marker danger POT signify.
 (I saw the marker on this device directly. The marker may signify danger.)
 
@@ -704,15 +704,15 @@ C: mia tha mia ha keli so thiranu tho to seruni.
 1SG DECL.COMP 1SG PROX device FUT maintain DECL.COMP.CLOSE PST commit.
 (I committed that I would maintain this device.)
 
-C: whekai mia tha siru pukea po shelema tho to ma sano.
+C: whekai mia tha siru tanure po shelema tho to ma sano.
 CONTR 1SG DECL.COMP marker danger POT signify DECL.COMP.CLOSE PST NEG know.
 (However, I did not know that the marker might signify danger.)
 
-A: re thia ha keli to ka pukate.
+A: re thia ha keli to ka hamure.
 Q 2SG PROX device PST CAUS break.
 (Did you cause this device to break?)
 
-B: mia ha keli to ka ma pukate. whekai mia sila to ma shane.
+B: mia ha keli to ka ma hamure. whekai mia sila to ma shane.
 1SG PROX device PST CAUS NEG break. CONTR 1SG community PST NEG tell.
 (I did not cause this device to break. However, I did not tell the community.)
 
@@ -720,7 +720,7 @@ A: re thia thonai nai.
 Q 2SG responsible be.
 (Are you responsible?)
 
-B: mia to kanelu. mia thonai nai. whekai mia ha keli to ka ma pukate.
+B: mia to kanelu. mia thonai nai. whekai mia ha keli to ka ma hamure.
 1SG PST err. 1SG responsible be. CONTR 1SG PROX device PST CAUS NEG break.
 (I erred. I am responsible. However, I did not cause this device to break.)
 
@@ -1008,7 +1008,7 @@ B: mia thekao. ha phelui ha teru ma lilea.
 1SG acknowledge. PROX word PROX process NEG clarify.
 (I acknowledge that. This source term does not clarify this process.)
 
-A: whekai nia ruela wholea pukea nai.
+A: whekai nia ruela wholea tanure nai.
 CONTR ON path wood danger be.
 (However, the wood on the path is a danger.)
 
@@ -1076,7 +1076,7 @@ This scenario tests work-sharing after a promised repair. A shared workshop's wh
 Source records outside Phi: specification `axle opening: 24 mm`; warning `DO NOT MOVE UNTIL INSPECTED`; technical term `inspection`.
 
 ```
-A: laenu keritha rolu to pukate.
+A: laenu keritha rolu to hamure.
 commons workshop wheel PST break.
 (The commons workshop's wheel broke.)
 
@@ -1108,7 +1108,7 @@ A: thelao thia roe kiru wholea na kire.
 CONS 2SG INS chisel wood NEC shape.
 (Therefore, you must shape the wood with the chisel.)
 
-B: mia rilano. kiru tiso nai. roe kiru ha riola seu mia pukea nai.
+B: mia rilano. kiru tiso nai. roe kiru ha riola seu mia tanure nai.
 1SG refuse. chisel sharp be. INS chisel PROX labor DAT 1SG danger be.
 (I refuse. The chisel is sharp. This chisel work is dangerous for me.)
 

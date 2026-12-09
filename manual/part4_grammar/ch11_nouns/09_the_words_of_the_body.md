@@ -214,6 +214,6 @@ mia towhe nai.
 
 ## Unwell, never bad
 
-The lexicon refuses generic *bad*, and the sickroom shows why a more exact word helps. A person may be *mokela* (sick), a tool *pukeri* (damaged), or an act *peloma* (harmful). These are conditions that can be described and answered, not one verdict spread over everything.
+The lexicon refuses generic *bad*, and the sickroom shows why a more exact word helps. A person may be *mokela* (sick), a tool *harue* (damaged), or an act *peloma* (harmful). These are conditions that can be described and answered, not one verdict spread over everything.
 
 Grammar does not provide a bedside manner. It does, however, keep the person as subject in **mia mokela nai** and the pain as an object in **mia kipona phaelo**. A careful speaker can then ask where it hurts, offer water, and listen to the answer without turning the person into the condition.
