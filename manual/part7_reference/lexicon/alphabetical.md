@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1350 words.*
+*1347 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -773,7 +773,6 @@
 | `pumi` | use | /ˈpu.mi/ | verb |
 | `punoa` | society | /pu.ˈn̪o̞.ä/ | noun |
 | `punoki` | institution | /pu.ˈn̪o̞.ki/ | noun |
-| `puro` | strength | /ˈpu.ro̞/ | noun |
 | `puse` | spit | /ˈpu.se̞/ | verb |
 | `pushali` | overload | /pu.ˈʃä.li/ | verb |
 | `ra` | DIST | /ˈrä/ | particle |
@@ -1027,7 +1026,6 @@
 | `sulopa` | soup | /su.ˈlo̞.pä/ | noun |
 | `suloru` | fever | /su.ˈlo̞.ru/ | noun |
 | `sumeri` | temperature | /su.ˈme̞.ri/ | noun |
-| `sunai` | health | /su.ˈn̪ä.i/ | noun |
 | `sunoe` | regenerate | /su.ˈn̪o̞.e̞/ | verb |
 | `supili` | wrap | /su.ˈpi.li/ | verb |
 | `suro` | rope | /ˈsu.ro̞/ | noun |
@@ -1186,7 +1184,6 @@
 | `thunaro` | train | /θu.ˈn̪ä.ro̞/ | verb |
 | `thunepa` | sacred place | /θu.ˈn̪e̞.pä/ | noun |
 | `thunesi` | asynchronous | /θu.ˈn̪e̞.si/ | adjective |
-| `thuni` | intuitive | /ˈθu.n̪i/ | adjective |
 | `thunoa` | dignified | /θu.ˈn̪o̞.ä/ | adjective |
 | `thuo` | prosper | /ˈθu.o̞/ | verb |
 | `thurai` | vibrant | /θu.ˈrä.i/ | adjective |

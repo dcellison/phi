@@ -16,7 +16,7 @@
 0.47	1	te	CESS	function	ti	REP	function	146
 0.47	1	nia	ON	function	nea	aha	interjection	145
 0.47	1	le	HON.ROLE	function	li	RESTR	function	142
-0.47	1	ko	FOC	function	ku	OBJ	function	127
+0.47	1	ko	FOC	function	ku	OBJ	function	128
 0.47	1	lau	twenty-seven-group	content	lao	BECAUSE	function	124
 0.47	1	nophi	story	content	nophe	ABST.CLF	function	109
 0.47	1	hi	DIR	function	he	IRR	function	108
@@ -43,9 +43,9 @@
 0.47	1	philu	candle	content	philo	day	content	115
 0.47	1	sulai	musician	content	sulae	warm	content	115
 0.47	1	laenu	commons	content	laeno	long	content	113
+0.47	1	kima	scribe	content	kema	strong	content	62
 0.47	1	menua	counselor	content	menoa	face	content	60
 0.47	1	kelua	morning	content	keloa	rough	content	59
-0.47	1	kima	scribe	content	kema	strong	content	58
 0.47	1	solae	explain	content	solai	gold	content	39
 0.47	1	phui	flute	content	phoi	nine-group	content	38
 0.47	1	helui	change	content	heloi	generous	content	37
@@ -246,7 +246,7 @@
 0.50	1	wheloa	loom	content	theloa	truth	content	8
 0.50	1	sheloa	bloom	content	wheloa	loom	content	7
 0.50	1	telua	accurate	content	pelua	paper	content	7
-0.50	1	sunai	health	content	thunai	student	content	6
 0.50	1	motha	foundation	content	mosha	period	content	5
 0.50	1	whesaki	lose	content	whethaki	towel	content	5
 0.50	1	phuro	renew	content	suro	rope	content	4
+0.50	1	kesu	determined	content	tesu	iron	content	2

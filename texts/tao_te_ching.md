@@ -305,9 +305,9 @@ rigid COORD strong COM die come. soft COORD weak COM life come.
 (Rigidity and strength come with death. Softness and weakness come with life.)
 legge: "2. Thus it is that firmness and strength are the concomitants of death; softness and weakness, the concomitants of life."
 
-[whu miso [whu roe puro phoa] lo miona puro theomi] miona miso porua ma korei.
-[REL REFL [REL INS strength do] PL person strength trust] person REFL purpose NEG fulfill.
-(The person who trusts the strength of their own people who act through force does not fulfill their purpose.)
+[whu ku miso [whu roe kema phoa] lo miona kema theomi] miona miso porua ma korei.
+[REL OBJ REFL [REL INS strong do] PL person strong trust] person REFL purpose NEG fulfill.
+(A person who trusts the strength of their own people who act by strength does not fulfill their own purpose.)
 legge: "3. Hence he who (relies on) the strength of his forces does not conquer;"
 
 kema shiro [whu shia lomare] lo pelio pheno so ka nai. thelao [whu lo shiro kati] miona shia kanu.
@@ -348,7 +348,7 @@ phoe lo riola kethua kelu [whu ha keiro thole] miona lo riola thilonu. [whu ha k
 
 miona mua thowhia thimu luwhi nela huwha nai. miona mua lumeo thimu tinako nela kema nai. theula thena me phea ha nai. lo shiro nela lo phiene mua limu thuroa thimu whuloe nela whelua nai. lo shia mua lumeo thimu kurathi nai. lo shia mua lumeo thimu ki kureno.
 
-tinako nela kema nua lumeo shua. whuloe nela huwha nua lioru shua. [whu miso [whu roe puro phoa] lo miona puro theomi] miona miso porua ma korei. kema shiro [whu shia lomare] lo pelio pheno so ka nai. thelao [whu lo shiro kati] miona shia kanu. tinako nela kema noa mulu nai. whuloe nela huwha noa raelu nai.
+tinako nela kema nua lumeo shua. whuloe nela huwha nua lioru shua. [whu ku miso [whu roe kema phoa] lo miona kema theomi] miona miso porua ma korei. kema shiro [whu shia lomare] lo pelio pheno so ka nai. thelao [whu lo shiro kati] miona shia kanu. tinako nela kema noa mulu nai. whuloe nela huwha noa raelu nai.
 ```
 
 ## Translation limits

@@ -72,8 +72,6 @@ These nouns describe conditions, tissues, or fluids that speakers regularly loca
 | *suhari* | saliva |
 | *nuwhesu* | mucus |
 | *lomeki* | fat |
-| *sunai* | health |
-| *puro* | strength |
 
 When a care report needs to name the substance itself, Medical and Bodily Care has *tomewhu* (urine) and *mokathi* (faeces). The Household and Daily Life word *muneki* (latrine) names the ordinary place, so needing or going towards it does not require a clinical description.
 
@@ -212,7 +210,7 @@ mia towhe nai.
 (I am well.)
 ```
 
-*towhe* is the state, *sunai* (health) the condition beneath it, *wholumi* (healthy) the description of whatever holds that condition, a person, a forest, a community.
+*towhe* is the state. *wholumi* (healthy) describes whatever holds the condition beneath it, a person, a forest, a community, and in noun position it is that health. Strength works the same way: it is *kema* (strong) in noun position.
 
 ## Unwell, never bad
 

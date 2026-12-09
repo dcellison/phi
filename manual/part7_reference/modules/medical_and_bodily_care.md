@@ -14,7 +14,7 @@ The module does not replace what Phi already says about bodies and their care. I
 |---|---|
 | Body and experience | `wheloni` body, `mashuri` flesh, `phaelo` feel, `morae` sense, `kipona` pain, `sikoru` itch, `numaro` numbness, `tiphori` tingling, `whiloru` dizziness, `mokela` sick, `mokura` belly, `lorika` blood, `siwhe` sweat, `suhari` saliva |
 | Ordinary bodily acts | `whunei` breathe, `kehota` cough, `mupelo` vomit, `lisaku` lick, `pumari` suck, `nishoku` sneeze, `ketumi` hiccup, `rumeka` belch, `murase` swell, `kesiri` shrink, `nulae` sleep, `therilu` rest |
-| Health and care | `sunai` health, `wholumi` healthy, `theama` care, `theala` heal, `nepha` medicine, `naphe` help, `panoru` support, `thuleni` comfort, `shorupo` protect, `shurano` safe, `pukea` danger |
+| Health and care | `wholumi` healthy, `theama` care, `theala` heal, `nepha` medicine, `naphe` help, `panoru` support, `thuleni` comfort, `shorupo` protect, `shurano` safe, `pukea` danger |
 | Autonomy and interaction | `lesawhi` consent, `palo` touch, `loa` give, `kanu` choose, `nawho` agree, `rilano` refuse, `kelomi` accept, `thekao` acknowledge, `nawhea` respect, `kawhera` coerce, `whepelo` retaliate, `hasi` wait, `pi` politeness, `re` question |
 | Explanation and understanding | `reo` mean, `thelima` describe, `solae` explain, `lilea` clarify, `shelomu` understand, `sano` know, `nohero` believe, `nila` see, `hea` hear |
 | Evidence and modality | `masue` measure, `siru` marker, `sirami` record, `sherewha` claim, `thesori` evidence, `remotha` reason, `kirema` criterion, `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `na` necessity, `ma` negation, and separately preserved source material |

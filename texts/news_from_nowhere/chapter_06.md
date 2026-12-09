@@ -448,9 +448,9 @@ mia sha kona lo thiku phewhani. re thia nua lo mia ta lopha ma milau sho to thil
 (I asked, "Little neighbours, will you not drink the contents of a vessel with us?")
 morris: "\"Don't you drink a glass to us, dear little neighbours?\" said I."
 
-ta lopia sha mia lureko milau ma milau. mia tukoni kaelo phialu mo kaeli. whekai mia thia sunai pula sho to haolu.
-one child QUOT.COMP 1SG fruit drink NEG drink. 1SG sour sweet water CMPR like. CONTR 1SG 2SG health wish QUOT.COMP.CLOSE PST speak.
-(One child said, "I do not drink fruit drink. I prefer sweet and sour water. However, I wish you health.")
+ta lopia sha mia lureko milau ma milau. mia tukoni kaelo phialu mo kaeli. whekai mia ku thia wholumi pula sho to haolu.
+one child QUOT.COMP 1SG fruit drink NEG drink. 1SG sour sweet water CMPR like. CONTR 1SG OBJ 2SG healthy wish QUOT.COMP.CLOSE PST speak.
+(One child said, "I do not drink fruit drink. I prefer sweet and sour water. Still, I wish for your health.")
 morris: "\"I don't drink wine,\" said the lass; \"I like lemonade better: but I wish your health!\""
 
 phirae lopia sha mia phirae milau mo kaeli sho to haolu.

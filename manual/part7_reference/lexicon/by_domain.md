@@ -430,7 +430,7 @@
 | `whilume` | white | achromatic color at high perceived lightness |
 | `whoraka` | appreciate | positive recognition of a sensory or artistic quality |
 
-## cognition (250)
+## cognition (249)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -655,7 +655,6 @@
 | `thumela` | teach | conditions deliberately arranged for another person's learning |
 | `thunai` | student | directed attention towards acquiring understanding or skill |
 | `thunaro` | train | learning organised through demonstration and feedback |
-| `thuni` | intuitive | a thought or response arising without consciously followed reasoning |
 | `thuroa` | grow | understanding or a learned capacity developing over time |
 | `tiso` | sharp | keen attention or thought that detects fine distinctions |
 | `tukiro` | review | reassessment conducted under stated evidence or criteria |
@@ -1307,7 +1306,7 @@
 | `wholea` | wood | plant material worked into structures and objects or remade as fuel and paper |
 | `whori` | mend | material work that returns an object to use |
 
-## emotion (86)
+## emotion (85)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -1360,7 +1359,6 @@
 | `pharuki` | celebrate | joy given an outward communal or personal form |
 | `phemua` | inspire | an urge or hopeful energy stirred in the inspired person |
 | `pula` | wish | wanting an outcome to occur |
-| `puro` | strength | the inward capacity to continue under felt pressure |
 | `rashowhe` | excited | heightened glad energy around a present or expected event |
 | `rimawhu` | drudgery | tedium or loss of meaning felt within work |
 | `rinu` | want | the experience of wanting without a fixed degree or duration |
@@ -1446,7 +1444,7 @@
 | `whepelo` | retaliate | a harmful reprisal directed at someone for an earlier act |
 | `whero` | honest | a person's choice not to deceive in speech or conduct |
 
-## nature (253)
+## nature (252)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -1640,7 +1638,6 @@
 | `sulae` | warm | moderate warmth in air, water, sunlight, or weather |
 | `suliwha` | snake | a limbless elongated reptile across varied species and habitats |
 | `sumeri` | temperature | a thermal condition of living beings and inhabited places or their surrounding air, water, and soil |
-| `sunai` | health | the condition of life-sustaining functions in an organism or living system |
 | `sunoe` | regenerate | regrowth or replenishment in a living system |
 | `talome` | restore | ecological work towards a selected reference condition |
 | `tariki` | fox | a familiar wild animal of fields and woods, and of fables |
@@ -1704,7 +1701,7 @@
 | `whotami` | shrub | a usually low woody plant with several stems near the ground |
 | `whunei` | breathe | respiration among living organisms in their surrounding medium |
 
-## physical (535)
+## physical (533)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -2034,7 +2031,6 @@
 | `puko` | bitter | a bitter gustatory quality distinct from acidity |
 | `pumari` | suck | oral pressure used to draw material or hold something at the mouth |
 | `pumeli` | knead | changing a soft mass through repeated pressure and folding |
-| `puro` | strength | the capacity of a body or material to exert or withstand force |
 | `puse` | spit | an outward movement of material through the lips |
 | `pushali` | overload | bodily burden produced by excessive input or demand |
 | `raelu` | tall | height from base to top in a person or upright structure |
@@ -2117,7 +2113,6 @@
 | `sulopa` | soup | food whose ingredients are held in a liquid base |
 | `suloru` | fever | an elevated bodily temperature state |
 | `sumeri` | temperature | a parameter by which bodies, materials, and systems are compared from cooler to warmer |
-| `sunai` | health | the condition of a living body in its relevant context |
 | `sunoe` | regenerate | lost tissue or productive capacity rebuilt after depletion |
 | `suro` | rope | multiple strands constructed into a flexible line |
 | `takori` | load | a demand placed on material support, transmission, or processing |
@@ -2688,7 +2683,7 @@
 | `whirona` | hopeful | anticipation directed towards a future condition |
 | `whuero` | far (adj) | a time well removed from the present or another stated moment |
 
-## wisdom (47)
+## wisdom (46)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -2735,7 +2730,6 @@
 | `themone` | argument | a form through which beliefs can be tested and revised |
 | `thesani` | skill | practical understanding refined across repeated experience |
 | `thesori` | evidence | support whose source, relevance, and limits remain open to examination |
-| `thuni` | intuitive | immediate judgement that may draw on experience and still remains open to checking |
 | `whamoi` | doubt | recognition that judgment may remain open while inquiry continues |
 | `whelao` | good | a contextual favourable judgement whose grounds remain open to examination |
 | `wheloni` | body | the whole body as an object of sustained contemplative attention |

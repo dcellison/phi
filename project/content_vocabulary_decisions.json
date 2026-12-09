@@ -1274,6 +1274,17 @@
         "CV-ORD-83",
         "CV-ORD-84"
       ]
+    },
+    {
+      "id": "one-root-or-two",
+      "heading": "One root or two",
+      "migration_status": "complete",
+      "decision_status": "closed",
+      "candidate_ids": [
+        "CV-ORD-85",
+        "CV-ORD-86",
+        "CV-ORD-87"
+      ]
     }
   ],
   "candidates": [
@@ -7563,6 +7574,47 @@
       },
       "batches": [
         "everyday-modal-words"
+      ]
+    },
+    {
+      "id": "CV-ORD-85",
+      "concept": "health beside healthy",
+      "status": "compositional",
+      "placement": "base `wholumi` in noun position",
+      "summary": "The lexicon held noun `sunai` (health) beside adjective `wholumi` (healthy), and the two entries defined the same condition. Canon gives every adjective its quality noun, so by the maintainer's ruling of 2026-12-09 `sunai` is retired and health is `wholumi` in noun position.",
+      "expressions": [
+        "thia wholumi",
+        "mia ku thia wholumi pula"
+      ],
+      "batches": [
+        "one-root-or-two"
+      ]
+    },
+    {
+      "id": "CV-ORD-86",
+      "concept": "strength beside strong",
+      "status": "compositional",
+      "placement": "base `kema` in noun position",
+      "summary": "The lexicon held noun `puro` (strength) beside adjective `kema` (strong). By the maintainer's ruling of 2026-12-09 `puro` is retired and strength is `kema` in noun position; where the noun stands directly before a verb, `ku` keeps it from reading as manner.",
+      "expressions": [
+        "roe kema",
+        "ha miona kema"
+      ],
+      "batches": [
+        "one-root-or-two"
+      ]
+    },
+    {
+      "id": "CV-ORD-87",
+      "concept": "intuitive beside intuit",
+      "status": "compositional",
+      "placement": "base `hirune` as event noun and modifier",
+      "summary": "The lexicon held adjective `thuni` (intuitive) beside verb `hirune` (intuit), and the adjective's own entry gave intuition as its noun. Neither word had been used outside its entry. By the maintainer's ruling of 2026-12-09 `thuni` is retired: an intuition is the event noun of `hirune`, and before another noun it says that a judgement came that way.",
+      "expressions": [
+        "hirune remo"
+      ],
+      "batches": [
+        "one-root-or-two"
       ]
     }
   ],
