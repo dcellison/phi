@@ -18,5 +18,11 @@
   ],
   "semantic_domains": {
     "aesthetic": "green color on living and made surfaces"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "lirowha",
+      "relation": "kin"
+    }
+  ]
 }

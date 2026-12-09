@@ -24,5 +24,11 @@
   "semantic_domains": {
     "nature": "a plant organ commonly used for photosynthesis and gas exchange",
     "physical": "a thin plant structure with varied shape and texture"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "liro",
+      "relation": "kin"
+    }
+  ]
 }

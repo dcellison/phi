@@ -22,5 +22,11 @@
   "semantic_domains": {
     "nature": "a substantial natural watercourse within a drainage system",
     "spatial": "a channel and flowing route across land"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "lupho",
+      "relation": "kin"
+    }
+  ]
 }

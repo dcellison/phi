@@ -30,5 +30,11 @@
   },
   "modules": [
     "work-craft-and-repair"
+  ],
+  "lexical_relations": [
+    {
+      "word": "sepho",
+      "relation": "kin"
+    }
   ]
 }

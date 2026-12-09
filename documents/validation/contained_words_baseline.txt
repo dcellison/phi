@@ -50,7 +50,6 @@ leru whaleru
 lima thelima
 lina whelina
 liro liroa
-liro lirowha
 liro phuliro
 liru soliru
 loa keloa
@@ -63,7 +62,6 @@ lona lonae
 lona lonai
 lona phelona
 lopha lophae
-lori lorika
 lori lorima
 lori loriphi
 lori pelori
@@ -72,7 +70,6 @@ luma haluma
 luma koluma
 luma lumae
 luma lumani
-lupho luphore
 melu meluna
 melu meluri
 melu shomelu
@@ -147,7 +144,6 @@ relo pharelo
 relo sherelo
 relo turelo
 remo phiremo
-remo remotha
 reo mureo
 reo shareo
 reo thereo
@@ -160,7 +156,6 @@ rulo thirulo
 selu phoselu
 selu selua
 seme naseme
-sepho sephori
 shela whishela
 sheli shelira
 shelu sheluo
@@ -179,12 +174,10 @@ theo theomi
 theo theonu
 theru therua
 thesa thesani
-thiru thirulo
 thola tholau
 tholu tholua
 thua kethua
 toru torua
-ture turelo
 whema tewhema
 whema whemaki
 whemo whemoa

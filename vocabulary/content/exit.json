@@ -24,5 +24,11 @@
   "semantic_domains": {
     "activity": "crossing outward from a bounded place or activity",
     "spatial": "movement from inside to outside"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "thirulo",
+      "relation": "kin"
+    }
+  ]
 }
