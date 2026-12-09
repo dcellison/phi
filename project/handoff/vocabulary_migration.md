@@ -163,6 +163,7 @@ examples
 pillars, when direct
 semantic_domains
 modules, when optional
+lexical_relations, when the word has recorded kin
 ```
 
 ### Description

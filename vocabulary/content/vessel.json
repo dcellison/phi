@@ -23,5 +23,11 @@
   "semantic_domains": {
     "physical": "a formed hollow receptacle for holding or moving a substance",
     "ritual": "a receptacle whose stated use may carry ceremonial material"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "lophani",
+      "relation": "kin"
+    }
+  ]
 }

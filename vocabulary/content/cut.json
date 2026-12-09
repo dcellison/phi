@@ -28,5 +28,11 @@
     "activity": "using an edge to divide or open material",
     "creation": "cutting pieces to size during cooking or craft work",
     "physical": "separation produced by a sharp edge"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "katiru",
+      "relation": "kin"
+    }
+  ]
 }

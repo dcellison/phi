@@ -36,5 +36,11 @@
     "ecological-systems-and-material-life",
     "household-and-daily-life",
     "work-craft-and-repair"
+  ],
+  "lexical_relations": [
+    {
+      "word": "kelu",
+      "relation": "kin"
+    }
   ]
 }

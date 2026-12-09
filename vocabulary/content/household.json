@@ -32,5 +32,11 @@
   "modules": [
     "commons-and-collective-governance",
     "household-and-daily-life"
+  ],
+  "lexical_relations": [
+    {
+      "word": "whomu",
+      "relation": "kin"
+    }
   ]
 }

@@ -34,5 +34,11 @@
     "cognition": "holding a thought, view, or other mental content",
     "community": "holding a role, entitlement, or shared resource within a social relation",
     "physical": "keeping a person or object in a sustained grasp"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "phelure",
+      "relation": "kin"
+    }
+  ]
 }

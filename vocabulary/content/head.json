@@ -18,5 +18,11 @@
   ],
   "semantic_domains": {
     "physical": "the upper body region containing the face and major sense organs"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "komalu",
+      "relation": "kin"
+    }
+  ]
 }

@@ -24,5 +24,11 @@
   "semantic_domains": {
     "activity": "cleaning a body, cloth, dish, or other object with a liquid",
     "physical": "water or another washing liquid carrying unwanted matter from a surface"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "sawhathi",
+      "relation": "kin"
+    }
+  ]
 }

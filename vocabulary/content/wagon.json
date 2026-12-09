@@ -28,5 +28,11 @@
   "semantic_domains": {
     "physical": "a wheeled land carrier moved by pulling or pushing",
     "spatial": "a vehicle used to move people or goods along the ground"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "rolu",
+      "relation": "kin"
+    }
+  ]
 }

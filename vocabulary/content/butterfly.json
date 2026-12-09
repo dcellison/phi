@@ -20,5 +20,11 @@
   "semantic_domains": {
     "aesthetic": "a living pattern of wing colour and motion",
     "nature": "an adult scaled-wing insect conventionally classified as a butterfly"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "whapi",
+      "relation": "kin"
+    }
+  ]
 }

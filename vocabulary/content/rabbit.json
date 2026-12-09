@@ -20,5 +20,11 @@
   ],
   "semantic_domains": {
     "nature": "a long-eared mammal adapted for hopping"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "tupi",
+      "relation": "kin"
+    }
+  ]
 }

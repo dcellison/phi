@@ -25,5 +25,11 @@
     "activity": "a task or process with every required step finished",
     "cognition": "an account, set, or explanation containing what its stated scope requires",
     "physical": "an object or assembly with every required part present"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "nasholu",
+      "relation": "kin"
+    }
+  ]
 }

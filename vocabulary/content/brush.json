@@ -23,5 +23,11 @@
   "semantic_domains": {
     "creation": "a bristled tool used to apply or arrange material",
     "physical": "a hand implement that acts through repeated surface contact"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "phurilo",
+      "relation": "kin"
+    }
+  ]
 }

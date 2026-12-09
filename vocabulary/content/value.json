@@ -29,5 +29,11 @@
   "semantic_domains": {
     "cognition": "attributing importance or worth to someone or something",
     "wisdom": "reflective judgement about what merits care or attention"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "soneho",
+      "relation": "kin"
+    }
+  ]
 }

@@ -24,5 +24,11 @@
   "semantic_domains": {
     "activity": "going from a present situation along a path",
     "spatial": "directed travel through space"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "whepuri",
+      "relation": "kin"
+    }
+  ]
 }

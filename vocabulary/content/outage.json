@@ -29,5 +29,11 @@
   },
   "modules": [
     "systems-and-shared-infrastructure"
+  ],
+  "lexical_relations": [
+    {
+      "word": "selu",
+      "relation": "kin"
+    }
   ]
 }

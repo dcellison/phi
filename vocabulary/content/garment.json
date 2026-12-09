@@ -25,5 +25,11 @@
   "semantic_domains": {
     "creation": "an item shaped or assembled for wear",
     "physical": "clothing worn on or around the body"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "whetha",
+      "relation": "kin"
+    }
+  ]
 }

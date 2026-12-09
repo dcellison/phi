@@ -23,5 +23,15 @@
   "semantic_domains": {
     "creation": "the supporting base established before a structure rises",
     "physical": "the lowest load-carrying part of a built structure"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "mothami",
+      "relation": "kin"
+    },
+    {
+      "word": "remotha",
+      "relation": "kin"
+    }
+  ]
 }

@@ -32,5 +32,11 @@
   },
   "modules": [
     "household-and-daily-life"
+  ],
+  "lexical_relations": [
+    {
+      "word": "liru",
+      "relation": "kin"
+    }
   ]
 }

@@ -27,5 +27,11 @@
   "semantic_domains": {
     "activity": "work or a process that reaches useful or intended results",
     "creation": "a workshop, garden, or system that yields an actual result"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "poruli",
+      "relation": "kin"
+    }
+  ]
 }

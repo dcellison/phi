@@ -33,5 +33,11 @@
   "semantic_domains": {
     "cognition": "information, a person, a method, or an answer held in present knowledge",
     "community": "familiarity with people and knowledge held or exchanged within a group"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "sanowhu",
+      "relation": "kin"
+    }
+  ]
 }

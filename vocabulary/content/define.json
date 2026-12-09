@@ -35,5 +35,11 @@
   },
   "modules": [
     "philosophical-reasoning"
+  ],
+  "lexical_relations": [
+    {
+      "word": "kiro",
+      "relation": "kin"
+    }
   ]
 }

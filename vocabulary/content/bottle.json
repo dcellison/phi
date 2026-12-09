@@ -31,5 +31,11 @@
   },
   "modules": [
     "household-and-daily-life"
+  ],
+  "lexical_relations": [
+    {
+      "word": "lopha",
+      "relation": "kin"
+    }
   ]
 }

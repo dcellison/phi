@@ -218,13 +218,13 @@ D148 on 2026-12-09 removed one of them with `thelui`. None of the rest has been 
 
 ### Lexical relations between content words
 
-Status: Parked until curated navigation would justify maintaining the field.
+Status: Un-parked for one purpose by the maintainer's ruling of 2026-12-09 (D165); the rest stays parked.
 
-Revised definitions already cite the nearest Phi neighbour when the distinction helps a speaker. `thua` (fair) is located against `kolo` (equal), for example. This practice should continue as semantic neighbourhoods are revised, without making every entry recite a family tree. Search terms help English lookup and semantic domains collect broad areas, but neither records a direct relationship between two Phi words.
+`lexical_relations` is now an optional field with one relation, `kin`: an audible kinship that is meant, where one content word is heard whole inside another. Sixty-three pairs are recorded, each in both entries, on the evidence of an entry that already stated the kinship. The validator refuses a new containment that is not recorded, and 193 older pairs with no stated kinship are grandfathered in `documents/validation/contained_words_baseline.txt`.
 
-A future schema revision may add an optional `lexical_relations` array. Each item would name a canonical word and its controlled relationship, with a brief note where the boundary needs explanation. A link might record a contrast or place one word beneath a broader term. Validation can confirm that the target exists and apply reciprocal rules only where the relationship requires them.
+Twelve of those grandfathered pairs look related in meaning, but no entry says so, and they wait for the maintainer's word: `liro` (green) and `lirowha` (leaf); `lori` (vital) and `lorika` (blood); `lupho` (float) and `luphore` (river); `napa` (bread) and `napari` (rice); `remo` (think) and `remotha` (reason); `sepho` (send) and `sephori` (supply); `theko` (craft) and `thekopa` (recipe); `thesa` (careful) and `thesani` (skill); `thiru` (exit) and `thirulo` (output); `ture` (again) and `turelo` (feedback); `whema` (belong) and `tewhema` (partner); `whemo` (plain) and `whemoa` (empty). A pair he confirms is recorded as kin and leaves the baseline.
 
-This would be a curated lexical graph, not a substitute for vector search. Embeddings could later infer looser similarities from definitions and examples; curated links would preserve distinctions that the lexicon states outright. Revisit the field when the lexicon explorer needs related-word navigation or the project chooses to maintain an explicit lexical graph. The current schema and completed prose migration do not depend on that decision.
+Still parked: other kinds of relation (a contrast, a broader term), kinship that is not a containment (`sileta` and `silero` share an opening and neither contains the other), and related-word navigation in the lexicon explorer. Revisit them when the explorer needs that navigation or the project chooses to keep a fuller lexical graph.
 
 ### The certification queue, the novel, and the next original work
 

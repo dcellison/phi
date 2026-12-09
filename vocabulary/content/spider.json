@@ -19,5 +19,11 @@
   ],
   "semantic_domains": {
     "nature": "an eight-legged arachnid across both web-building and non-web-building species"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "niro",
+      "relation": "kin"
+    }
+  ]
 }

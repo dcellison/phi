@@ -29,5 +29,11 @@
   "semantic_domains": {
     "creation": "a rotating component used in craft, transport, or machinery",
     "physical": "a round object that turns around an axis"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "rolutha",
+      "relation": "kin"
+    }
+  ]
 }

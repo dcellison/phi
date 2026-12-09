@@ -27,5 +27,11 @@
     "aesthetic": "textile structure whose weave, texture, and drape shape visual work",
     "creation": "fibres or yarn assembled into a usable sheet material",
     "physical": "a continuous flexible textile structure"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "lirupa",
+      "relation": "kin"
+    }
+  ]
 }

@@ -37,5 +37,11 @@
   "modules": [
     "ecological-systems-and-material-life",
     "work-craft-and-repair"
+  ],
+  "lexical_relations": [
+    {
+      "word": "mophi",
+      "relation": "kin"
+    }
   ]
 }

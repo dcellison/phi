@@ -23,5 +23,23 @@
   "semantic_domains": {
     "creation": "textile material handled directly in ordinary making and care",
     "physical": "a flexible piece or amount of textile"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "whethaki",
+      "relation": "kin"
+    },
+    {
+      "word": "whethalu",
+      "relation": "kin"
+    },
+    {
+      "word": "whethamo",
+      "relation": "kin"
+    },
+    {
+      "word": "whethate",
+      "relation": "kin"
+    }
+  ]
 }

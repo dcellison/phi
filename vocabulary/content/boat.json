@@ -27,5 +27,11 @@
   "semantic_domains": {
     "physical": "a floating built vessel that carries people or things",
     "spatial": "a means of travel across water"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "lupho",
+      "relation": "kin"
+    }
+  ]
 }

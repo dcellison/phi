@@ -27,5 +27,15 @@
     "nature": "the ordinary flight of birds and wind-borne living material",
     "physical": "a body held aloft without surface support",
     "spatial": "an airborne path across a place"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "phiwhapi",
+      "relation": "kin"
+    },
+    {
+      "word": "whapile",
+      "relation": "kin"
+    }
+  ]
 }

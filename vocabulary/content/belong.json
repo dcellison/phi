@@ -29,5 +29,11 @@
     "community": "a lived relation of belonging within a group or relationship",
     "emotion": "felt attachment to people or place",
     "spatial": "belonging to a place experienced as home"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "whemari",
+      "relation": "kin"
+    }
+  ]
 }

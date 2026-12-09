@@ -29,5 +29,15 @@
     "creation": "animal fibre spun, felted, or otherwise formed into textile material",
     "nature": "hair fibre grown as part of an animal's fleece",
     "physical": "a crimped insulating fibre with behaviour shaped by species and treatment"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "mophiku",
+      "relation": "kin"
+    },
+    {
+      "word": "mophira",
+      "relation": "kin"
+    }
+  ]
 }

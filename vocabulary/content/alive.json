@@ -23,5 +23,11 @@
   "semantic_domains": {
     "nature": "the living condition shared by organisms",
     "physical": "the bodily distinction between being alive and having died"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "philima",
+      "relation": "kin"
+    }
+  ]
 }

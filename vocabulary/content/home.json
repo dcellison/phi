@@ -25,5 +25,11 @@
   "semantic_domains": {
     "community": "the felt relation that turns a dwelling into a place of rest and return",
     "spatial": "a dwelling understood as home rather than location alone"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "whomuri",
+      "relation": "kin"
+    }
+  ]
 }

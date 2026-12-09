@@ -29,5 +29,11 @@
   "semantic_domains": {
     "emotion": "tears accompanying grief, joy, pain, relief, or another felt response",
     "physical": "the bodily event of tears flowing"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "nuhe",
+      "relation": "kin"
+    }
+  ]
 }

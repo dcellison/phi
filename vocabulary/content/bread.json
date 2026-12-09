@@ -27,5 +27,11 @@
   "semantic_domains": {
     "creation": "a staple food made by mixing, shaping, and cooking meal or flour",
     "physical": "cooked grain food handled as a loaf, piece, or substance"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "napako",
+      "relation": "kin"
+    }
+  ]
 }

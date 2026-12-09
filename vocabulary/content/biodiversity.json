@@ -31,5 +31,11 @@
   },
   "modules": [
     "ecological-systems-and-material-life"
+  ],
+  "lexical_relations": [
+    {
+      "word": "lima",
+      "relation": "kin"
+    }
   ]
 }

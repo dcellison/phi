@@ -23,5 +23,11 @@
   "semantic_domains": {
     "cognition": "visual information entering awareness",
     "physical": "perception through sight"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "nilaki",
+      "relation": "kin"
+    }
+  ]
 }

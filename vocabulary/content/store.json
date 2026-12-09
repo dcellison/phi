@@ -31,5 +31,11 @@
     "activity": "arranging retention for later retrieval or release",
     "physical": "keeping matter or energy in a place or system across an interval",
     "temporal": "holding something now for access at a later time"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "phelu",
+      "relation": "kin"
+    }
+  ]
 }

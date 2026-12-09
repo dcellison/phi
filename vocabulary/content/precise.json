@@ -27,5 +27,19 @@
   "semantic_domains": {
     "aesthetic": "cleanly controlled detail or execution in a made form",
     "cognition": "narrow scope, exact expression, or little unintended variation"
-  }
+  },
+  "lexical_relations": [
+    {
+      "word": "kirothe",
+      "relation": "kin"
+    },
+    {
+      "word": "kirowhi",
+      "relation": "kin"
+    },
+    {
+      "word": "tukiro",
+      "relation": "kin"
+    }
+  ]
 }

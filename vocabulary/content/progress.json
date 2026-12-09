@@ -35,5 +35,11 @@
   },
   "modules": [
     "work-craft-and-repair"
+  ],
+  "lexical_relations": [
+    {
+      "word": "whepu",
+      "relation": "kin"
+    }
   ]
 }
