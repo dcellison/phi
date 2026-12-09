@@ -12,7 +12,7 @@ night come.
 (Night comes.)
 
 mia lo melu hi nila. mia siora phaelo.
-1SG PL friend DIR see. 1SG joy feel.
+1SG PL friend DIR see. 1SG glad feel.
 (I saw friends with my own eyes. I feel joy.)
 ```
 

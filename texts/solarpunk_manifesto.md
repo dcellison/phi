@@ -117,7 +117,7 @@ solarpunk: "The “punk” in Solarpunk is about rebellion, counterculture, post
 
 ```
 ha moenu lo nophi moenu nela sila rinoka kolo nai. shia li lo nophi ma reo. shia reo phe lo mia thela kau ha whireo po kamo pho me pharune.
-PROX culture PL story culture COORD community project equal be. 3SG RESTR PL story NEG meaning. 3SG meaning INT.COMP PL 1SG how ALL PROX future POT arrive INT.COMP.CLOSE ALSO include.
+PROX culture PL story culture COORD community project equal be. 3SG RESTR PL story NEG mean. 3SG mean INT.COMP PL 1SG how ALL PROX future POT arrive INT.COMP.CLOSE ALSO include.
 (This culture is equally a culture of stories and a community project. It does not mean stories alone. Its meaning also includes how we can arrive at this future.)
 solarpunk: "Solarpunk is a movement as much as it is a genre: it is not just about the stories, it is also about how we can get there."
 ```

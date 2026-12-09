@@ -1,6 +1,6 @@
 {
   "word": "kelai",
-  "gloss": "equals",
+  "gloss": "amount-to",
   "ipa": "/ke̞.ˈlä.i/",
   "syllables": [
     "ke",
@@ -10,6 +10,7 @@
   "pos": "verb",
   "valency": "intransitive",
   "search_terms": [
+    "equals",
     "result",
     "be equal"
   ],

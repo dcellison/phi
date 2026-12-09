@@ -75,7 +75,7 @@ ha lo miona lioru nela lioru lorua nohero. lo shia phelure molune mawha thimu wh
 gibran: "These are the believers in life and the bounty of life, and their coffer is never empty."
 
 soli miona roe siora loa. ha siora ha lo miona thawheno nai.
-[SOME person] [INS joy] give. [PROX joy] [[PROX PL person] reward] be.
+[SOME person] [INS glad] give. [PROX glad] [[PROX PL person] reward] be.
 (Some people give with joy. That joy is their reward.)
 gibran: "There are those who give with joy, and that joy is their reward."
 
@@ -85,7 +85,7 @@ soli miona roe kipona loa. ha kipona ha lo miona thoepa phialu thorea nai.
 gibran: "And there are those who give with pain, and that pain is their baptism."
 
 soli miona loa. ha lo miona mua loa kipona ma sano. ha lo miona siora ma sheraki. ha lo miona mua loa taleri ma theonu.
-SOME person give. PROX PL person LOC give pain NEG know. PROX PL person joy NEG search. PROX PL person LOC give virtuous NEG attend.
+SOME person give. PROX PL person LOC give pain NEG know. PROX PL person glad NEG search. PROX PL person LOC give virtuous NEG attend.
 (Some people give. These people do not know pain in giving. They do not seek joy. They do not attend to virtue in giving.)
 gibran: "And there are those who give and know not pain in giving, nor do they seek joy, nor give with mindfulness of virtue;"
 
@@ -111,7 +111,7 @@ COND 2SG QUOT.COMP Q 2SG POT give QUOT.COMP.CLOSE hear. 2SG give good be. COND 2
 gibran: "It is well to give when asked, but it is better to give unasked, through understanding;"
 
 heloi miona phe sua loami so howhela pho sheraki. ha sheraki sheo loa mo siora nai.
-[generous person] INT.COMP [who gift FUT receive] INT.COMP.CLOSE search. [PROX search] [THAN give] [CMPR joy] be.
+[generous person] INT.COMP [who gift FUT receive] INT.COMP.CLOSE search. [PROX search] [THAN give] [CMPR glad] be.
 (The generous person tries to find out who will receive the gift. This search is a greater joy than giving.)
 gibran: "And to the open-handed the search for one who shall receive is joy greater than giving."
 

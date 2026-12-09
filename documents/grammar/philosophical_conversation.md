@@ -26,7 +26,7 @@ pardon.
 
 ```
 pi no reo lilea.
-POL IMP meaning clarify.
+POL IMP mean clarify.
 (Please clarify the meaning.)
 ```
 

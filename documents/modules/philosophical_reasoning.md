@@ -26,7 +26,7 @@ These existing resources remain available to every Phi speaker and keep their or
 
 | Area | Existing resources | Continuing role |
 |---|---|---|
-| Meaning and reference | `reo` meaning, `relo` symbol, `shelema` signify, `lilea` clarify, `solae` explain, `thelima` describe, `phelui` word | Support ordinary questions about meaning, expression, and explanation. |
+| Meaning and reference | `reo` mean, `relo` symbol, `shelema` signify, `lilea` clarify, `solae` explain, `thelima` describe, `phelui` word | Support ordinary questions about meaning, expression, and explanation. |
 | Thought and revision | `remo` think, `nohero` believe, `sano` know, `shelomu` understand, `hirune` intuit, `kanelu` err, `helui` change | Preserve distinctions between mental acts and make revision sayable. |
 | Truth and accuracy | `shewho` true, `theloa` truth, `telua` accurate, `phelira` mistaken | Assess correspondence and error independently of argument structure. |
 | Source and modality | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `na` necessity, `ma` negation, `tha ... tho` proposition frame | State source, possibility, necessity, negation, and propositional content with ordinary grammar. |

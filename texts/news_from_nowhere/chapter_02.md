@@ -333,7 +333,7 @@ LOC PROX morning time UNIV place joyful be.
 morris: "it's jolly everywhere this time in the morning."
 
 thia mua kelua thorui to nowhane. mia siora phaelo. sileta li nosa ki rihe.
-2SG LOC morning beginning PST awaken. 1SG joy feel. sun RESTR now PFV rise.
+2SG LOC morning beginning PST awaken. 1SG glad feel. sun RESTR now PFV rise.
 (You woke at the beginning of morning, and I am glad. The sun has only just risen.)
 morris: "I'm glad you got up early; it's barely five o'clock yet.\""
 ```
@@ -404,7 +404,7 @@ mia tha tiwha tapu teshilo nai tho to morae. teshilo lo selu kire to phelu. tesh
 morris: "and I noticed that its clasp was of damascened steel beautifully wrought."
 
 shia phea whu mua raelu punoa noa nai ru kema nela phirole limu miona to ke nai. shia seu siora luphonu riola to ke phoa.
-3SG AS REL LOC tall society position be INTS strong COORD elegant young person PST INFER be. 3SG DAT joy boat labor PST INFER do.
+3SG AS REL LOC tall society position be INTS strong COORD elegant young person PST INFER be. 3SG DAT glad boat labor PST INFER do.
 (They seemed to be a very strong, elegant young person of high social position. It seemed that they did boat work for joy.)
 morris: "In short, he seemed to be like some specially manly and refined young gentleman, playing waterman for a spree,"
 
@@ -721,7 +721,7 @@ TOWARD river end PL large tree INTS thick PST stand.
 morris: "so thick were the big trees;"
 
 mia phea seu miso to hewhasu haolu. mia sha mia tha lo miona leo ra whelamu lokue to ma lorima tho siora phaelo. sho to haolu.
-1SG AS DAT REFL PST audible speak. 1SG QUOT.COMP 1SG DECL.COMP PL person ABOVE DIST elm place PST NEG build DECL.COMP.CLOSE joy feel. QUOT.COMP.CLOSE PST speak.
+1SG AS DAT REFL PST audible speak. 1SG QUOT.COMP 1SG DECL.COMP PL person ABOVE DIST elm place PST NEG build DECL.COMP.CLOSE glad feel. QUOT.COMP.CLOSE PST speak.
 (I said aloud, as if to myself, "I am glad they have not built over that elm-place.")
 morris: "and I said aloud, but as if to myself-- \"Well, I'm glad that they have not built over Barn Elms.\""
 
@@ -902,7 +902,7 @@ mia phe mia kua sheloi melu halemu thena po phelu pho so ma sano. su thia tha mi
 morris: "and I hope you won't think me rude if I say that I shouldn't know where to stow away so many mementos of friendship.\""
 
 shia to theisa hola. shia siora to phaelo.
-3SG PST loud laugh. 3SG joy PST feel.
+3SG PST loud laugh. 3SG glad PST feel.
 (They laughed loudly and joyfully.)
 morris: "And he laughed loud and merrily,"
 
@@ -917,7 +917,7 @@ mia sukima to pa phaelo. mia tha ha miona phelira remo phelu tho to remo. shai s
 morris: "I confess I began to be afraid that the man was mad, though he looked sane enough;"
 
 lao lo mia sio nulo reshi luphore to nai mia tha mia whelao whishe miona nai tho to siora remo.
-BECAUSE PL 1SG BESIDE deep fast river PST be 1SG DECL.COMP 1SG good swim person be DECL.COMP.CLOSE PST joy think.
+BECAUSE PL 1SG BESIDE deep fast river PST be 1SG DECL.COMP 1SG good swim person be DECL.COMP.CLOSE PST glad think.
 (Since we were beside a deep, swift river, I was rather glad to think that I was a good swimmer.)
 morris: "and I was rather glad to think that I was a good swimmer, since we were so close to a deep swift stream."
 
@@ -1028,7 +1028,7 @@ CONTR 1SG DECL.COMP 1SG 3SG mistaken think FUT CAUS return DECL.COMP.CLOSE fear 
 morris: "but fearing to stir up Colney Hatch again, I changed the sentence into,"
 
 mia tha mia thia lue riola sola lue siora natu tho sukima phaelo.
-1SG DECL.COMP 1SG 2SG ABL labor DISJ ABL joy pull DECL.COMP.CLOSE fear feel.
+1SG DECL.COMP 1SG 2SG ABL labor DISJ ABL glad pull DECL.COMP.CLOSE fear feel.
 ("I fear I would take you away from your work, or from your joy.")
 morris: "\"I fear I shall be taking you away from your work--or your amusement.\""
 
@@ -1139,7 +1139,7 @@ shia tiu lo mia to kamo. shia to seniku.
 morris: "As he came up smiling towards us,"
 
 mia roe siora tha mia tha shia remo phelira nai tho sherewha na leiro tho to nila.
-1SG INS joy DECL.COMP 1SG DECL.COMP 3SG think mistaken be DECL.COMP.CLOSE claim NEC release DECL.COMP.CLOSE PST see.
+1SG INS glad DECL.COMP 1SG DECL.COMP 3SG think mistaken be DECL.COMP.CLOSE claim NEC release DECL.COMP.CLOSE PST see.
 (I saw with pleasure that I had to release my claim that their thinking was mistaken.)
 morris: "I saw with pleasure that I must give up the Colney Hatch theory as to the waterman,"
 
@@ -1164,7 +1164,7 @@ shia tiwha shioli to nai. shioli phea lo lemi sima to se kati.
 morris: "and his belt being of filagree silver-work."
 
 shia seu mia ru phenale whelao philo to haolu. shia seu miso melu to siora haolu.
-3SG DAT 1SG INTS kind good day PST speak. 3SG DAT REFL friend PST joy speak.
+3SG DAT 1SG INTS kind good day PST speak. 3SG DAT REFL friend PST glad speak.
 (They greeted me very kindly and wished me a good day. They greeted their friend joyfully and said:)
 morris: "He gave me good-day very civilly, and greeting his friend joyously, said:"
 
@@ -1209,7 +1209,7 @@ CONTR BECAUSE POST FEW day PL 1SG LOC PL grass meadow NEC be 1SG PROX labor long
 morris: "But in any case I shouldn't have kept you out of it for long, since I am due in the hay-fields in a few days.\""
 
 newhu miona lo manuwhe riso to rohi. shia siora to phaelo.
-new person PL hand RECP PST rub. 3SG joy PST feel.
+new person PL hand RECP PST rub. 3SG glad PST feel.
 (The newcomer rubbed their hands with joy.)
 morris: "The newcomer rubbed his hands with glee,"
 
@@ -1224,7 +1224,7 @@ VOC neighbor. 2SG COORD friend NAME kulo luck hold. PL 2SG LOC PROX day good tim
 morris: "\"Neighbour, both you and friend Dick are lucky, and will have a good time to-day, as indeed I shall too."
 
 no lo thia nosa nua mia muo whomu whepu. no soli nuore pilu. teo. lo thia mua siora nurome po sahu.
-IMP PL 2SG now COM 1SG INTO home go. IMP SOME food take. watch out. PL 2SG LOC joy meal POT forget.
+IMP PL 2SG now COM 1SG INTO home go. IMP SOME food take. watch out. PL 2SG LOC glad meal POT forget.
 (Come into the house with me now, both of you, and take some food. Take care, or you may forget the meal while you are enjoying yourselves.)
 morris: "But you had better both come in with me at once and get something to eat, lest you should forget your dinner in your amusement."
 

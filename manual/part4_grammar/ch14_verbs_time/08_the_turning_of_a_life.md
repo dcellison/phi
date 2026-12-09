@@ -32,7 +32,7 @@ fruit mature become.
 
 ```
 lopia to thowhia.
-child PST born.
+child PST be-born.
 (The child was born.)
 ```
 

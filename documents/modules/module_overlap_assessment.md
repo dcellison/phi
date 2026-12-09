@@ -84,7 +84,7 @@ The largest first-pass corridors were Ecological and Systems with twelve assignm
 | `noporu` design | Accessibility and Participation; Systems and Shared Infrastructure | Access and technical function are shaped before an artifact is made. Design names the intended form and relations before anyone knows whether the result will work or be accessible. |
 | `somaki` test | Accessibility and Participation; Medical and Bodily Care; Systems and Shared Infrastructure | A defined procedure under stated conditions is independently needed in access evaluation, clinical work, and system analysis. Each field decides what the result supports. |
 | `luseri` provenance | Ecological Systems and Material Life | Material source and history matter to ecological extraction, reuse, contamination, and attribution without proving ownership or ethical approval. |
-| `kisome` assess, `sethoni` handoff | Medical and Bodily Care | A care team assesses evidence for a purpose and hands work or information to the next participant. Diagnosis and acceptance have to be said separately. |
+| `kisome` assess, `sethoni` hand-off | Medical and Bodily Care | A care team assesses evidence for a purpose and hands work or information to the next participant. Diagnosis and acceptance have to be said separately. |
 | `thimora` schedule, `lumethi` deadline | Accessibility and Participation | A participation process can exclude someone through its schedule or deadline even when the stated procedure is open. Both words leave room to ask who set the time and who agreed. |
 | `pilora` exploit | Commons and Collective Governance | Disproportionate benefit under real power asymmetry belongs to collective and institutional analysis as fully as it belongs to labor criticism. |
 

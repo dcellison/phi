@@ -219,19 +219,19 @@ Without `nela`, adjacent operands can be indistinguishable from one compound num
 
 ```text
 ri nela ta shao sholei. ta shao ri kelai.
-two COORD one three-group gather. one three-group two equals.
+two COORD one three-group gather. one three-group two amount-to.
 (Two plus three results in five.)
 
 ta phoi nela ta shao leiro. ri shao kelai.
-one nine-group COORD one three-group release. two three-group equals.
+one nine-group COORD one three-group release. two three-group amount-to.
 (Nine minus three results in six.)
 
 ta shao nela ri whelura. ri shao kelai.
-one three-group COORD two spread. two three-group equals.
+one three-group COORD two spread. two three-group amount-to.
 (Three multiplied by two results in six.)
 
 ta phoi nela ta shao phanoi. ta shao kelai.
-one nine-group COORD one three-group portion. one three-group equals.
+one nine-group COORD one three-group portion. one three-group amount-to.
 (Nine divided by three results in three.)
 ```
 
@@ -247,11 +247,11 @@ The classifier is always optional, but the referents and dimensions of an operat
 
 ```text
 ri lipha powhea nela ta shao lipha powhea sholei. ta shao ri lipha powhea kelai.
-two LIFE.CLF egg COORD one three-group LIFE.CLF egg gather. one three-group two LIFE.CLF egg equals.
+two LIFE.CLF egg COORD one three-group LIFE.CLF egg gather. one three-group two LIFE.CLF egg amount-to.
 (Two eggs plus three eggs results in five eggs.)
 
 ta shao themo norola nela ri whelura. ri shao themo norola kelai.
-one three-group THING.CLF bowl COORD two spread. two three-group THING.CLF bowl equals.
+one three-group THING.CLF bowl COORD two spread. two three-group THING.CLF bowl amount-to.
 (Three bowls multiplied by two results in six bowls.)
 ```
 
@@ -271,7 +271,7 @@ one nine-group COORD one three-group exceed.
 (Nine exceeds three; 9 > 3.)
 
 ta shao nela ta phoi thenoi.
-one three-group COORD one nine-group falls-short.
+one three-group COORD one nine-group fall-short.
 (Three falls short of nine; 3 < 9.)
 
 re ta shao nela ri shao sharoi.

@@ -1,6 +1,6 @@
 {
   "word": "sethoni",
-  "gloss": "handoff",
+  "gloss": "hand-off",
   "ipa": "/se̞.ˈθo̞.n̪i/",
   "syllables": [
     "se",
@@ -10,6 +10,7 @@
   "pos": "verb",
   "valency": "transitive",
   "search_terms": [
+    "handoff",
     "hand over work",
     "transfer responsibility"
   ],

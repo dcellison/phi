@@ -168,7 +168,7 @@ PL person LOC ORD one three-group one time PL 3SG PST small see.
 legge: "in the next they despised them."
 
 lu [whu punoa karami phelu] lo miona keiro to ma themuna. lo miona lo shia to ma themuna.
-COND [REL society authority hold] PL person way PST NEG faith. PL person PL 3SG PST NEG faith.
+COND [REL society authority hold] PL person way PST NEG have-faith. PL person PL 3SG PST NEG have-faith.
 (When the people who held authority lacked faith in the way, the people lacked faith in them.)
 legge: "Thus it was that when faith (in the Tao) was deficient (in the rulers) a want of faith in them ensued (in the people)."
 ```
@@ -277,7 +277,7 @@ Legge's light promise is a `muko seruni`, a careless commitment, rather than low
 
 ```
 miona mua thowhia thimu luwhi nela huwha nai. miona mua lumeo thimu tinako nela kema nai.
-person LOC born time flexible COORD weak be. person LOC die time rigid COORD strong be.
+person LOC be-born time flexible COORD weak be. person LOC die time rigid COORD strong be.
 (At birth a person is flexible and weak. At death a person is rigid and strong.)
 legge: "76. 1. Man at his birth is supple and weak; at his death, firm and strong."
 

@@ -141,7 +141,7 @@ mia phao phao phao tholua thena thonua nai. shia tha thia phea whu nosa nai so n
 morris: "You see, my great-grandfather is an antiquarian, and he will want to see you just as you are."
 
 mia thia na ma thumela. lu thia miso phea theula phirae miona ka kelu. thia lue lo miona thia whethalu somela siora po pilu. ha theali ma nai.
-1SG 2SG NEC NEG teach. COND 2SG REFL AS UNIV different person CAUS become. 2SG ABL PL person 2SG garment observe joy POT take. PROX fitting NEG be.
+1SG 2SG NEC NEG teach. COND 2SG REFL AS UNIV different person CAUS become. 2SG ABL PL person 2SG garment observe glad POT take. PROX fitting NEG be.
 (I must not teach you. If you make yourself like every other person, you may take away people's joy in observing your clothes. That is not fitting.)
 morris: "And, you know, I mustn't preach to you, but surely it wouldn't be right for you to take away people's pleasure of studying your attire, by just going and making yourself like everybody else."
 
@@ -408,7 +408,7 @@ child QUOT.COMP INTS welcome QUOT.COMP.CLOSE PST speak. 3SG adult person kind sp
 morris: "\"O, you are so very welcome,\" said the little lass, with an affectation of grown-up manners at their best which was very quaint."
 
 shia sha mia tha phea lo thia serao miona phelamo ru siora nai tho phaelo. shekoi lao tha lo thia lue whuero moriwhe to shua tho nuwhi nai mia ha siora phaelo sho to haolu.
-3SG QUOT.COMP 1SG DECL.COMP AS PL 2SG old person serve INTS joy be DECL.COMP.CLOSE feel. SPEC BECAUSE DECL.COMP PL 2SG ABL far sea PST come DECL.COMP.CLOSE clear be 1SG PROX joy feel QUOT.COMP.CLOSE PST speak.
+3SG QUOT.COMP 1SG DECL.COMP AS PL 2SG old person serve INTS glad be DECL.COMP.CLOSE feel. SPEC BECAUSE DECL.COMP PL 2SG ABL far sea PST come DECL.COMP.CLOSE clear be 1SG PROX glad feel QUOT.COMP.CLOSE PST speak.
 (They said, "Serving old people like you gives me great joy. I feel this joy especially because it is clear that you came from far across the sea.")
 morris: "\"It is such a pleasure to serve dear old gentlemen like you; especially when one can see at once that you have come from far over sea.\""
 
@@ -541,7 +541,7 @@ BECAUSE DIST PL person FEW labor RESTR POT do DIST PL person LOC exchange home U
 morris: "Well, these Idleness-stricken people used to serve booths _all_ their time, because they were fit for so little."
 
 mia tha mua ta luera thimu ra lo miona soli phea ha riola to se ko kawhera tho nohero. lu ra mokanu to se ma ru nephoru. ra lo miona ru mioru to ma nai. shekoi soli ra miona ru mioru to ma nai. lu ra mokanu to se ma ru nephoru. lo shia phomila to thowhia nela lo phomila ru mioru to ma nai. lo phewhani ha to ma pheruli.
-1SG DECL.COMP LOC one past time DIST PL person SOME AS PROX labor PST PASS FOC coerce DECL.COMP.CLOSE believe. COND DIST disease PST PASS NEG INTS treat. DIST PL person INTS beautiful PST NEG be. SPEC SOME DIST person INTS beautiful PST NEG be. COND DIST disease PST PASS NEG INTS treat. PL 3SG offspring PST born COORD PL offspring INTS beautiful PST NEG be. PL neighbor PROX PST NEG endure.
+1SG DECL.COMP LOC one past time DIST PL person SOME AS PROX labor PST PASS FOC coerce DECL.COMP.CLOSE believe. COND DIST disease PST PASS NEG INTS treat. DIST PL person INTS beautiful PST NEG be. SPEC SOME DIST person INTS beautiful PST NEG be. COND DIST disease PST PASS NEG INTS treat. PL 3SG offspring PST be-born COORD PL offspring INTS beautiful PST NEG be. PL neighbor PROX PST NEG endure.
 (I believe that, at one time in the past, some of those people were indeed coerced into work like this. If the disease was not treated intensely, those people were not very beautiful. More specifically, some of them were not very beautiful. If the disease was not treated intensely, their children were born and were not very beautiful. The neighbours could not endure this.)
 morris: "Indeed, I believe that at one time they were actually _compelled_ to do some such work, because they, especially the women, got so ugly and produced such ugly children if their disease was not treated sharply, that the neighbours couldn't stand it."
 
@@ -576,7 +576,7 @@ shia sha mia phao mua lo shia limu thimu lo shia ro sano. shia tha lo shia phea 
 morris: "But my father used to know some of them when they were young; and he said that they were as little like young women as might be: they had hands like bunches of skewers, and wretched little arms like sticks; and waists like hour-glasses, and thin lips and peaked noses and pale cheeks; and they were always pretending to be offended at anything you said or did to them."
 
 ha whaora ma nai. thelao lo whu lue lo shia to thowhia lopia mioru ma nai. lo phea lo shia miona li lo shia po lothea. mia seu lo shia nuhe phaelo.
-PROX wondrous NEG be. CONS PL REL ABL PL 3SG PST born child beautiful NEG be. PL AS PL 3SG person RESTR PL 3SG POT love. 1SG DAT PL 3SG sadness feel.
+PROX wondrous NEG be. CONS PL REL ABL PL 3SG PST be-born child beautiful NEG be. PL AS PL 3SG person RESTR PL 3SG POT love. 1SG DAT PL 3SG sadness feel.
 (That is not surprising. Therefore, the children born to them were not beautiful. Only people like them could love them. I feel sadness for them.)
 morris: "No wonder they bore ugly children, for no one except men like them could be in love with them--poor things!\""
 

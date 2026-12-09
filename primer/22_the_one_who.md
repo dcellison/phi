@@ -35,9 +35,9 @@
 
 | new word | say it | it means |
 |---|---|---|
-| siora | si · o · ra | joy |
+| siora | si · o · ra | glad |
 
-*The one who tells the stories: the elder. Then the visiting child reaches back a whole chapter: the one who gave seeds to the earth, thinoe. The elder, listening from the doorway, feels joy (a word the household has been feeling all book and can finally say).*
+*The one who tells the stories: the elder. Then the visiting child reaches back a whole chapter: the one who gave seeds to the earth, thinoe. The elder, listening from the doorway, feels glad (a word the household has been feeling all book and can finally say).*
 
 ## IV
 

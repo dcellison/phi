@@ -18,7 +18,7 @@ The adjective states, worn with *nai*:
 
 | Phi | Gloss |
 |-----|-------|
-| *siora* | joy |
+| *siora* | glad |
 | *loshi* | joyful |
 | *shena* | calm |
 | *noalu* | tranquil |
@@ -34,7 +34,7 @@ The adjective states, worn with *nai*:
 
 ```
 mia siora nai.
-1SG joy be.
+1SG glad be.
 (I am joyful.)
 ```
 

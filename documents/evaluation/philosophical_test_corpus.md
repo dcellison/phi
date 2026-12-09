@@ -94,7 +94,7 @@ PL 1SG PROX tell PST hear.
 (We heard this saying.)
 
 B: lo mia ha reo shareo.
-PL 1SG PROX meaning discuss.
+PL 1SG PROX mean discuss.
 (We discuss this meaning.)
 
 A: mia ma nawho.
@@ -120,15 +120,15 @@ The separately presented source preserves the wording being criticized. The foll
 
 ```
 A: ha relo hina reo.
-PROX symbol what meaning.
+PROX symbol what mean.
 (What does this symbol mean?)
 
 B: ha relo shea reo.
-PROX symbol peace meaning.
+PROX symbol peace mean.
 (This symbol means peace.)
 
 A: pi no reo lilea.
-POL IMP meaning clarify.
+POL IMP mean clarify.
 (Please clarify the meaning.)
 
 B: shea miona lorea.
@@ -198,15 +198,15 @@ CONS PL 1SG PROX device NEC repair.
 (Therefore, we must repair this device.)
 
 B: mia ma nawho. pi no ha phelui reo lilea.
-1SG NEG agree. POL IMP PROX word meaning clarify.
+1SG NEG agree. POL IMP PROX word mean clarify.
 (I do not agree. Please clarify the meaning of this statement.)
 
 A: ha teru ha phelui reo nai.
-PROX process PROX word meaning be.
+PROX process PROX word mean be.
 (This process is what this term means.)
 
 B: pi no ha phelui reo lilea.
-POL IMP PROX word meaning clarify.
+POL IMP PROX word mean clarify.
 (Please clarify the meaning of this term.)
 
 A: ha keli phialu lorea. phialu thepalu lorea. thepalu ha keli lorea.
@@ -218,7 +218,7 @@ B: mia ma shelomu.
 (I do not understand.)
 
 A: mia ha reo po ma lilea.
-1SG PROX meaning POT NEG clarify.
+1SG PROX mean POT NEG clarify.
 (I cannot clarify this meaning.)
 
 B: lo mia therilu.
@@ -282,11 +282,11 @@ A: mia nawho.
 (I agree.)
 
 B: ha teru ha phelui reo nai.
-PROX process PROX word meaning be.
+PROX process PROX word mean be.
 (This process is what this term means.)
 
 A: pi no ha phelui reo lilea.
-POL IMP PROX word meaning clarify.
+POL IMP PROX word mean clarify.
 (Please clarify the meaning of this term.)
 
 B: sileta kenua ha keli lorea. ha keli sila lorea. sila sileta kenua lorea.
@@ -298,7 +298,7 @@ A: mia ma shelomu.
 (I do not understand.)
 
 B: mia ha reo po ma lilea.
-1SG PROX meaning POT NEG clarify.
+1SG PROX mean POT NEG clarify.
 (I cannot clarify this meaning.)
 
 A: lo mia therilu.
@@ -345,7 +345,7 @@ PROX record PROX measure describe.
 (This record describes this measurement.)
 
 B: mia ha masue hi nila. mia ha masue reo ma sano.
-1SG PROX measure DIR see. 1SG PROX measure meaning NEG know.
+1SG PROX measure DIR see. 1SG PROX measure mean NEG know.
 (I see this measurement directly. I do not know its meaning.)
 
 B: ha masue pukea po shelema. whekai mia ma sano.
@@ -353,11 +353,11 @@ PROX measure danger POT signify. CONTR 1SG NEG know.
 (This measurement may signify danger. However, I do not know.)
 
 A: pi no ha masue reo lilea.
-POL IMP PROX measure meaning clarify.
+POL IMP PROX measure mean clarify.
 (Please clarify the meaning of this measurement.)
 
 B: mia ha masue reo po ma lilea.
-1SG PROX measure meaning POT NEG clarify.
+1SG PROX measure mean POT NEG clarify.
 (I cannot clarify the meaning of this measurement.)
 
 A: mia theama phelona. ha masue theama ma nai.
@@ -369,15 +369,15 @@ B: mia shelomu. pi re mia seu thia ha nepha po loa.
 (I understand. May I give you this medicine?)
 
 A: mia ma nawho. mia ha nepha reo ma shelomu.
-1SG NEG agree. 1SG PROX medicine meaning NEG understand.
+1SG NEG agree. 1SG PROX medicine mean NEG understand.
 (I do not agree. I do not understand the meaning of this medicine.)
 
 B: mia thia rilano thekao. mia ha nepha reo po lilea.
-1SG 2SG refuse acknowledge. 1SG PROX medicine meaning POT clarify.
+1SG 2SG refuse acknowledge. 1SG PROX medicine mean POT clarify.
 (I acknowledge your refusal. I can clarify the meaning of this medicine.)
 
 A: mia ha nepha reo lilea phelona. lo mia therilu.
-1SG PROX medicine meaning clarify require. PL 1SG rest.
+1SG PROX medicine mean clarify require. PL 1SG rest.
 (I require clarification of the medicine's meaning. We pause.)
 ```
 
@@ -506,7 +506,7 @@ PL 1SG DAT garden FEW water FUT give.
 (We will give a little water to the garden.)
 
 B: mia ha reo ma shelomu. pi no ha reo lilea.
-1SG PROX meaning NEG understand. POL IMP PROX meaning clarify.
+1SG PROX mean NEG understand. POL IMP PROX mean clarify.
 (I do not understand this meaning. Please clarify it.)
 
 A: shorela thepalu phialu phelona. lo mia luphore me shorupo. thelao lo mia seu thepalu phina phialu so loa.
@@ -514,7 +514,7 @@ REPH garden water require. PL 1SG river ALSO protect. CONS PL 1SG DAT garden FEW
 (In other words, the garden needs water. We also protect the river. Therefore, we will give a little water to the garden.)
 
 B: mia ha reo shelomu. whekai phoe mia kanu mia remo phelona.
-1SG PROX meaning understand. CONTR ANT 1SG choose 1SG think require.
+1SG PROX mean understand. CONTR ANT 1SG choose 1SG think require.
 (I understand this meaning. However, before I choose, I need to think.)
 
 A: pi re shia seu thia po haolu.
@@ -542,7 +542,7 @@ B: mia lo phelui to thekiro. mia seu lona lo shia to shorema.
 (I wrote the words. I contributed them to the meeting.)
 
 A: lo mia thia lo phelui to howhela. lo mia ha reo shelomu.
-PL 1SG 2SG PL word PST receive. PL 1SG PROX meaning understand.
+PL 1SG 2SG PL word PST receive. PL 1SG PROX mean understand.
 (We received your words. We understand this meaning.)
 
 B: mia tha lo mia seu thepalu phina phialu so loa tho ma nawho. whekai mia mua lona pawhela.
@@ -965,7 +965,7 @@ PROX place INS PROX word PASS describe.
 (This place is described with this source term.)
 
 A: ha phelui hina reo.
-PROX word what meaning.
+PROX word what mean.
 (What does this source term mean?)
 
 B: tokemi nia wholea thuroa.
@@ -1189,7 +1189,7 @@ PL 1SG NEG know. POST repair PL 1SG wheel FUT measure. PL 1SG wheel FUT observe.
 (We do not know. After the repair, we will measure the wheel. We will observe the wheel.)
 
 C: lo mia ha phelui reo so shareo.
-PL 1SG PROX word meaning FUT discuss.
+PL 1SG PROX word mean FUT discuss.
 (We will discuss the meaning of this source term.)
 
 B: mia ha kanu kelomi. whekai mia tha ha rolu shurano nai tho ma sano.

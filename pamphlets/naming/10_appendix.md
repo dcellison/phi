@@ -38,7 +38,7 @@
 | Name | The word | Who |
 |---|---|---|
 | `sulae` | warm | the honored friend |
-| `siora` | joy | the visiting child |
+| `siora` | glad | the visiting child |
 | `thinoe` | seed | the elder's elder |
 | `moli` | gentle | the beloved |
 | `keruko` | sturdy | the everyman |

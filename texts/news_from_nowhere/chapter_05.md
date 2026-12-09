@@ -190,7 +190,7 @@ cool COORD shadow 1SG excited think PST comfort.
 morris: "and the coolness and shade soothed my excited mind"
 
 mia muo whemura siora to whepu.
-1SG INTO dream joy PST go.
+1SG INTO dream glad PST go.
 (I passed into a dreamy pleasure.)
 morris: "into a condition of dreamy pleasure,"
 
@@ -261,7 +261,7 @@ PL 3SG INTS good body shape PST INFER hold.
 morris: "They seemed to me to be especially fine specimens of their race,"
 
 lo shia ru siora to phaelo.
-PL 3SG INTS joy PST feel.
+PL 3SG INTS glad PST feel.
 (They felt great joy.)
 morris: "and enjoying themselves to the utmost;"
 
@@ -386,7 +386,7 @@ DIST two forest different name hold. PL 3SG TOWARD DIST two forest HAB go DISJ T
 morris: "like Windsor, or the Forest of Dean, or the northern wastes."
 
 sheno ha menui seu lo shia phirae siora loa nela seu lo shia thiku keloa riola loa.
-ADD PROX dwell DAT PL 3SG different joy give COORD DAT PL 3SG small rough labor give.
+ADD PROX dwell DAT PL 3SG different glad give COORD DAT PL 3SG small rough labor give.
 (Besides, this way of living gives them other pleasures and a little rough work.)
 morris: "Apart from the other pleasures of it, it gives them a little rough work,"
 
@@ -457,7 +457,7 @@ NAME kulo QUOT.COMP DIST learn gather QUOT.COMP.CLOSE PST inquire.
 morris: "\"School?\" he said;"
 
 shia sha lia. ha phelui seu thia hina reo phelu sho to haolu.
-3SG QUOT.COMP yes. PROX word DAT 2SG what meaning hold QUOT.COMP.CLOSE PST speak.
+3SG QUOT.COMP yes. PROX word DAT 2SG what mean hold QUOT.COMP.CLOSE PST speak.
 (They said, "Yes. What does that word mean to you?")
 morris: "\"yes, what do you mean by that word?"
 
@@ -467,17 +467,17 @@ mia phe shia lo lopia seu thela phiremo pho ma nila.
 morris: "I don't see how it can have anything to do with children."
 
 mua ta reo lo mia ra phelui phea lo shalu sholei ro shemui.
-LOC one meaning PL 1SG DIST word AS PL fish gather HAB utter.
+LOC one mean PL 1SG DIST word AS PL fish gather HAB utter.
 (In one sense, we use that word for a gathering of fish.)
 morris: "We talk, indeed, of a school of herring,"
 
 mua phirae reo lo mia ra phelui phea shela senalu ro shemui.
-LOC different meaning PL 1SG DIST word AS art style HAB utter.
+LOC different mean PL 1SG DIST word AS art style HAB utter.
 (In another sense, we use it for a style of art.)
 morris: "and a school of painting,"
 
 mua thorui reo lo mia ra phelui phea lo lopia sholei po shemui. whekai whau ne kulo to hola shia sha mia tha mia phirae reo ma shelomu tho na thekao sho to haolu.
-LOC beginning meaning PL 1SG DIST word AS PL child gather POT utter. CONTR SIMUL NAME kulo PST laugh 3SG QUOT.COMP 1SG DECL.COMP 1SG different meaning NEG understand DECL.COMP.CLOSE NEC acknowledge QUOT.COMP.CLOSE PST speak.
+LOC beginning mean PL 1SG DIST word AS PL child gather POT utter. CONTR SIMUL NAME kulo PST laugh 3SG QUOT.COMP 1SG DECL.COMP 1SG different mean NEG understand DECL.COMP.CLOSE NEC acknowledge QUOT.COMP.CLOSE PST speak.
 (In the former sense, we might use that word for a gathering of children. But Guide laughed as they said, "I must acknowledge that I understand no other meaning.")
 morris: "and in the former sense we might talk of a school of children--but otherwise,\" said he, laughing, \"I must own myself beaten.\""
 
@@ -527,7 +527,7 @@ shia sha mia ta tholua haluma pe sano. thelao mia tha ra phelui lue ta tholua ph
 morris: "\"I know enough Latin to know that the word must come from _educere_,"
 
 ra tholua phelui miona mue lokue kulo reo phelu.
-DIST ancient word person OUT.OF place guide meaning hold.
+DIST ancient word person OUT.OF place guide mean hold.
 (That ancient word holds the meaning of guiding a person out of a place.)
 morris: "to lead out;"
 
@@ -537,7 +537,7 @@ mia tha miona ra phelui to shemui tho to ki hea.
 morris: "and I have heard it used;"
 
 whekai mia mawha whu ra phelui reo nuwhi po solae miona to haromi.
-CONTR 1SG NONE REL DIST word meaning clear POT explain person PST meet.
+CONTR 1SG NONE REL DIST word mean clear POT explain person PST meet.
 (But I have never met anyone who could explain its meaning clearly.)
 morris: "but I have never met anybody who could give me a clear explanation of what it means.\""
 
@@ -547,7 +547,7 @@ SIMUL 1SG DECL.COMP NAME kulo PROX PST clear acknowledge DECL.COMP.CLOSE PST hea
 morris: "You may imagine how my new friends fell in my esteem when I heard this frank avowal;"
 
 mia lo shia to thiku nila nela mia sha ra phelui limu miona thumela terura reo phelu sho to haolu.
-1SG PL 3SG PST small see COORD 1SG QUOT.COMP DIST word young person teach system meaning hold QUOT.COMP.CLOSE PST speak.
+1SG PL 3SG PST small see COORD 1SG QUOT.COMP DIST word young person teach system mean hold QUOT.COMP.CLOSE PST speak.
 (I looked down on them and said, "That word holds the meaning of a system for teaching young people.")
 morris: "and I said, rather contemptuously, \"Well, education means a system of teaching young people.\""
 ```
@@ -623,7 +623,7 @@ mia sha whekai lo shia remo thela se thumela sho to thilou.
 morris: "\"Yes, but their mental education,"
 
 mia lo shia remo thumela reo phelu.
-1SG PL 3SG think teach meaning hold.
+1SG PL 3SG think teach mean hold.
 (I mean the teaching of their minds.)
 morris: "the teaching of their minds,\" said I,"
 
@@ -944,7 +944,7 @@ CONTR 1SG QUOT.COMP Q 2SG DECL.COMP PL child PROX UNIV learn DECL.COMP.CLOSE tel
 morris: "Said I: \"But you don't mean that children learn all these things?\""
 
 ne kulo sha ha thia lo lopia reo pherami sho to haolu.
-NAME kulo QUOT.COMP PROX 2SG PL child meaning depend QUOT.COMP.CLOSE PST speak.
+NAME kulo QUOT.COMP PROX 2SG PL child mean depend QUOT.COMP.CLOSE PST speak.
 (Guide said, "That depends on what you mean by child.")
 morris: "Said he: \"That depends on what you mean by children;"
 
@@ -1065,7 +1065,7 @@ shia sha shai lo shia pharea shelu thunai kelu mia tha ha seu lo shia ru peloma 
 morris: "\"After all, I don't know that it does them much harm, even if they do grow up book-students."
 
 lo shia siora mua lo whu phina miona kanu riola nila ru nirelo nai.
-PL 3SG joy LOC PL REL FEW person choose labor see INTS pleasant be.
+PL 3SG glad LOC PL REL FEW person choose labor see INTS pleasant be.
 (It is a great pleasure to see their joy in work that few people choose.)
 morris: "Such people as that, 'tis a great pleasure seeing them so happy over work which is not much sought for."
 
@@ -1321,7 +1321,7 @@ CONS community PL REL want HAB fulfill.
 morris: "that it generally gained its point;"
 
 pheo theula phelui to se haolu mia seu thia tha mia siora nai tho na shane.
-POST UNIV word PST PASS speak 1SG DAT 2SG DECL.COMP 1SG joy be DECL.COMP.CLOSE NEC tell.
+POST UNIV word PST PASS speak 1SG DAT 2SG DECL.COMP 1SG glad be DECL.COMP.CLOSE NEC tell.
 (When all is said, I must tell you that I am glad of it.)
 morris: "and I must say that when all is said I am glad of it:"
 

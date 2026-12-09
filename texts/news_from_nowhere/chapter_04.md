@@ -145,7 +145,7 @@ mia mawha whu la nuhe mishoa menoa to nila.
 morris: "but none that had a glimmer of unhappiness,"
 
 lo mia sheloi miona to haromi. shelami miona whuo kupe lo siora to thenui mishoa.
-PL 1SG MANY person PST meet. MOST person WITHOUT hide PL joy PST direct express.
+PL 1SG MANY person PST meet. MOST person WITHOUT hide PL glad PST direct express.
 (We met many people. Most expressed their joy directly, without hiding it.)
 morris: "and the greater part (we came upon a good many people) were frankly and openly joyous."
 ```
@@ -318,7 +318,7 @@ NAME kulo QUOT.COMP RESTR PROX PL 1SG exchange place be QUOT.COMP.CLOSE PST spea
 morris: "\"O,\" said he, \"it is just our Hammersmith market;"
 
 lao lo mia ru thoruna nai mia tha thia shia ru kaeli tho ru siora nai.
-BECAUSE PL 1SG INTS proud be 1SG DECL.COMP 2SG 3SG INTS like DECL.COMP.CLOSE INTS joy be.
+BECAUSE PL 1SG INTS proud be 1SG DECL.COMP 2SG 3SG INTS like DECL.COMP.CLOSE INTS glad be.
 (Because we are very proud of it, I am very glad that you like it so much.)
 morris: "and I am glad you like it so much, for we are really proud of it."
 
@@ -358,7 +358,7 @@ SIMUL NAME kulo PST speak 3SG face ATTEN red PST become.
 morris: "He blushed a little as he said:"
 
 shia sha lao mia ha lokue lorima to naphe mia me siora nai. mia lo whalo ponu to kealo sho to haolu.
-3SG QUOT.COMP BECAUSE 1SG PROX place build PST help 1SG ALSO joy be. 1SG PL large door PST create QUOT.COMP.CLOSE PST speak.
+3SG QUOT.COMP BECAUSE 1SG PROX place build PST help 1SG ALSO glad be. 1SG PL large door PST create QUOT.COMP.CLOSE PST speak.
 (They said, "Because I helped build this place, I am glad too. I made the great doors.")
 morris: "\"I am glad of that, too, because I had a hand in it; I made the great doors,"
 
@@ -449,7 +449,7 @@ NAME kulo QUOT.COMP 1SG INT.COMP 2SG what shape person POT see INT.COMP.CLOSE NE
 morris: "\"I don't understand,\" said he, \"what kind of people you would expect to see;"
 
 mia phe thia kosha miona phelui hina reo pho me ma shelomu.
-1SG INT.COMP 2SG field person word what meaning INT.COMP.CLOSE ALSO NEG understand.
+1SG INT.COMP 2SG field person word what mean INT.COMP.CLOSE ALSO NEG understand.
 (I also do not understand what the words "field people" mean to you.)
 morris: "nor quite what you mean by 'country' people."
 
@@ -585,7 +585,7 @@ mia lo whu keloa whethalu phelu miona shareo.
 morris: "rough people.\""
 
 ne kulo to siora seniku. shia sha tua sho to haolu.
-NAME kulo PST joy smile. 3SG QUOT.COMP no QUOT.COMP.CLOSE PST speak.
+NAME kulo PST glad smile. 3SG QUOT.COMP no QUOT.COMP.CLOSE PST speak.
 (Guide smiled with joy and said, "No.")
 morris: "\"No,\" said he, smiling merrily,"
 
@@ -615,7 +615,7 @@ NAME kulo PL horse cord PST CAUS quiver.
 morris: "Therewith he shook the reins,"
 
 lo mia tiu sileta thorui to siora whepu.
-PL 1SG TOWARD sun beginning PST joy go.
+PL 1SG TOWARD sun beginning PST glad go.
 (We went joyfully eastward.)
 morris: "and we jogged along merrily eastward."
 ```

@@ -14,19 +14,19 @@ This is a grammatical boundary, not an optional pause. Without it, adjacent oper
 
 ```text
 ri nela ta shao sholei. ta shao ri kelai.
-two COORD one three-group gather. one three-group two equals.
+two COORD one three-group gather. one three-group two amount-to.
 (Two plus three results in five. — 2 + 3 = 5)
 
 ta phoi nela ta shao leiro. ri shao kelai.
-one nine-group COORD one three-group release. two three-group equals.
+one nine-group COORD one three-group release. two three-group amount-to.
 (Nine minus three results in six. — 9 − 3 = 6)
 
 ta shao nela ri whelura. ri shao kelai.
-one three-group COORD two spread. two three-group equals.
+one three-group COORD two spread. two three-group amount-to.
 (Three multiplied by two results in six. — 3 × 2 = 6)
 
 ta phoi nela ta shao phanoi. ta shao kelai.
-one nine-group COORD one three-group portion. one three-group equals.
+one nine-group COORD one three-group portion. one three-group amount-to.
 (Nine divided by three results in three. — 9 ÷ 3 = 3)
 ```
 
@@ -38,7 +38,7 @@ Addition and subtraction operate on the same kind of quantity. Classifiers remai
 
 ```text
 ri lipha powhea nela ta shao lipha powhea sholei. ta shao ri lipha powhea kelai.
-two LIFE.CLF egg COORD one three-group LIFE.CLF egg gather. one three-group two LIFE.CLF egg equals.
+two LIFE.CLF egg COORD one three-group LIFE.CLF egg gather. one three-group two LIFE.CLF egg amount-to.
 (Two eggs plus three eggs results in five eggs.)
 ```
 
@@ -50,7 +50,7 @@ In multiplication, the first operand may name what is counted and the second is 
 
 ```text
 ta shao themo norola nela ri whelura. ri shao themo norola kelai.
-one three-group THING.CLF bowl COORD two spread. two three-group THING.CLF bowl equals.
+one three-group THING.CLF bowl COORD two spread. two three-group THING.CLF bowl amount-to.
 (Three bowls multiplied by two results in six bowls.)
 ```
 
@@ -62,7 +62,7 @@ Division is the household's daily arithmetic: portioning among. The first operan
 
 ```text
 ta phoi ri lipha powhea nela ta shao himo miona phanoi. ta shao lipha powhea kelai. ri lipha powhea therilu.
-one nine-group two LIFE.CLF egg COORD one three-group HUM.CLF person portion. one three-group LIFE.CLF egg equals. two LIFE.CLF egg rest.
+one nine-group two LIFE.CLF egg COORD one three-group HUM.CLF person portion. one three-group LIFE.CLF egg amount-to. two LIFE.CLF egg rest.
 (Eleven eggs divided among three people results in three eggs for each, with two eggs remaining.)
 ```
 

@@ -8,7 +8,7 @@ Phi can narrate integer arithmetic with five verbs:
 | subtraction | *leiro* | release from |
 | multiplication | *whelura* | spread by |
 | division | *phanoi* | portion among |
-| result or equality | *kelai* | results; equals |
+| result or equality | *kelai* | results; amounts to |
 
 Each calculation uses an operation clause followed by a result clause. In the operation clause, `nela` separates the two operands and is mandatory:
 

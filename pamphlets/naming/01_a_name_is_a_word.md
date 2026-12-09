@@ -9,7 +9,7 @@ Phi's established cast bears ordinary words. Someone is walking around being war
 | Name | The word it is | Who carries it |
 |---|---|---|
 | `sulae` | warm | the honored friend |
-| `siora` | joy | the visiting child |
+| `siora` | glad | the visiting child |
 | `thinoe` | seed | the elder's elder, who taught the garden to give |
 | `moli` | gentle | the beloved of the intimate examples |
 | `keruko` | sturdy | the everyman of the neutral register |

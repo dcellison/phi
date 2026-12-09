@@ -184,7 +184,7 @@ su thia lothea shelomu nela lue ha shelomu kawhoru howhela.
 gibran: "To be wounded by your own understanding of love;"
 
 su thia roe kanu nela siora lorika leiro.
-[OPT 2SG [INS [choose.N COORD joy.N]] blood release].
+[OPT 2SG [INS [choose.N COORD glad.N]] blood release].
 (May you release blood by choice and with joy.)
 gibran: "And to bleed willingly and joyfully."
 
@@ -194,7 +194,7 @@ su thia mua horathe roe whapile korua nowhane. su lao me ta lothea philo thia sh
 gibran: "To wake at dawn with a winged heart and give thanks for another day of loving;"
 
 su thia mua thaeso therilu. su thia mua lothea ru siora phirena.
-[OPT 2SG [LOC midday] rest]. [OPT 2SG [LOC [love [INTS joy.N]]] meditate].
+[OPT 2SG [LOC midday] rest]. [OPT 2SG [LOC [love [INTS glad.N]]] meditate].
 (May you rest at midday. May you meditate in love's deep joy.)
 gibran: "To rest at the noon hour and meditate love’s ecstacy;"
 

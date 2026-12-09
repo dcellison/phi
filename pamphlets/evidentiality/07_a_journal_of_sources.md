@@ -12,7 +12,7 @@ mia lo melu to hi nila.
 (I saw friends directly.)
 
 mia siora phaelo.
-1SG joy feel.
+1SG glad feel.
 (I feel joy.)
 
 su lo mia therilu.

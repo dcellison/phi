@@ -20,7 +20,7 @@ shia melira meliho.
 
 ```
 meliphe siora loa.
-music joy give.
+music glad give.
 (Music gives joy.)
 ```
 
@@ -42,7 +42,7 @@ Concord has a verb of its own, and it is intransitive, because harmony is someth
 
 ```
 lo haoni leini.
-PL voice harmony.
+PL voice accord.
 (The voices harmonize.)
 ```
 

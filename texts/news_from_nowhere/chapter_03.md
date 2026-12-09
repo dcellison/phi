@@ -167,7 +167,7 @@ PL cloth light COORD bright PST be. PL cloth DAT season well PST be.
 morris: "the materials were light and gay to suit the season."
 
 lo miona nila ru nirelo thena to nai. lo miona menoa kire ru phenale nela siora to nai.
-PL person see INTS pleasant thing PST be. PL person face shape INTS kind COORD joy PST be.
+PL person see INTS pleasant thing PST be. PL person face shape INTS kind COORD glad PST be.
 (They were a genuine pleasure to look at, with such kind and happy expressions.)
 morris: "As to the women themselves, it was pleasant indeed to see them, they were so kind and happy-looking in expression of face,"
 
@@ -182,7 +182,7 @@ UNIV ATTEN beautiful PST be. one person INTS beautiful PST be. 3SG face shape ha
 morris: "All were at least comely, and one of them very handsome and regular of feature."
 
 lo miona whuo hasi tiu lo mia to siora shua. mu nilua kire mua lo miona to nai.
-PL person WITHOUT wait TOWARD PL 1SG PST joy come. zero shy shape LOC PL person PST be.
+PL person WITHOUT wait TOWARD PL 1SG PST glad come. zero shy shape LOC PL person PST be.
 (They came towards us joyfully and without waiting, with no sign of shyness.)
 morris: "They came up to us at once merrily and without the least affectation of shyness,"
 
@@ -395,7 +395,7 @@ mia sha thia nila. mia lue ha lo muila ru laeno thimu whuero to nai. thelao lo t
 morris: "\"You see, I have been such a long time away from Europe that things seem strange to me now;"
 
 whekai mia mua whalo shelira shuna to thowhia. lo miona mua ra lokue mia to numelo.
-CONTR 1SG LOC large forest edge PST born. PL person LOC DIST place 1SG PST nurture.
+CONTR 1SG LOC large forest edge PST be-born. PL person LOC DIST place 1SG PST nurture.
 (But I was born at the edge of a great forest, and people there raised me.)
 morris: "but I was born and bred on the edge of Epping Forest; Walthamstow and Woodford, to wit.\""
 ```
@@ -491,7 +491,7 @@ PL tree WITHOUT cut PST flourish.
 morris: "and the trees were let to grow."
 
 whekai mia mua sheloi luera torua ra lokue to ma nila. ta shemu phirae to nai. mua ra shemu lo mia shalimo miona seu siora kau ra raelu lokue to whepu.
-CONTR 1SG LOC MANY past year DIST place PST NEG see. one moment different PST be. LOC DIST moment PL 1SG alliance person DAT joy ALL DIST tall place PST go.
+CONTR 1SG LOC MANY past year DIST place PST NEG see. one moment different PST be. LOC DIST moment PL 1SG alliance person DAT glad ALL DIST tall place PST go.
 (But I did not see the place for many years after that. There was one exception, when we members of the alliance went to the high place for pleasure.)
 morris: "But I have not seen the place now for many years, except once, when we Leaguers went a pleasuring to High Beech."
 
@@ -552,7 +552,7 @@ VOC NAME selomi. IMP CESS inquire. PROX guest inquire good NEG be.
 morris: "\"Hold hard, Bob; this questioning of guests won't do."
 
 sheloi sano thia ka thenoi.
-MANY know 2SG CAUS falls-short.
+MANY know 2SG CAUS fall-short.
 ("Knowing so much is making you fall short.")
 morris: "Why, much learning is spoiling you."
 
@@ -592,12 +592,12 @@ weave person PST kind laugh. DIST young person TOWARD 3SG PST go. 3SG weave pers
 morris: "The weaver only laughed good-humouredly; and the girl went up to him and patted his cheek and said laughingly,"
 
 halu. shia phea ha to thowhia.
-aww. 3SG AS PROX PST born.
+aww. 3SG AS PROX PST be-born.
 ("Aww, they were born this way.")
 morris: "\"Poor fellow! he was born so.\""
 
 mia thiku remo tiwha to phaelo. whekai lao lo phirae miona to hola mia me to hola. sheno lao mia lo miona wheshoru ma nai siora nela whelao korua to nila mia nirelo to phaelo. thelao mia me to hola.
-1SG small think tie PST feel. CONTR BECAUSE PL different person PST laugh 1SG ALSO PST laugh. ADD BECAUSE 1SG PL person anxious NEG be joy COORD good heart PST see 1SG pleasant PST feel. CONS 1SG ALSO PST laugh.
+1SG small think tie PST feel. CONTR BECAUSE PL different person PST laugh 1SG ALSO PST laugh. ADD BECAUSE 1SG PL person anxious NEG be glad COORD good heart PST see 1SG pleasant PST feel. CONS 1SG ALSO PST laugh.
 (I felt a little puzzled. Still, I laughed because the others were laughing. Seeing that they were free of anxiety, joyful, and good-hearted pleased me, so I laughed for that reason too.)
 morris: "As for me, I was a little puzzled, but I laughed also, partly for company's sake, and partly with pleasure at their unanxious happiness and good temper;"
 
@@ -642,7 +642,7 @@ CONC 3SG AROUND good custom PL speak RESTR now PST hear weave person INS surpris
 morris: "In spite of the recent lecture on good manners, the weaver could not help giving a long \"whew\" of astonishment,"
 
 shia siloma korua lo phirae miona ru monelu to ka kelu. siora leo lo miona menoa to reshi whepu. whekai seu whelao keno lo miona to ma hola.
-3SG simple heart PL different person INTS amused PST CAUS become. joy ABOVE PL person face PST fast go. CONTR DAT good custom PL person PST NEG laugh.
+3SG simple heart PL different person INTS amused PST CAUS become. glad ABOVE PL person face PST fast go. CONTR DAT good custom PL person PST NEG laugh.
 (Weaver's simple heart greatly amused the others. Joy passed quickly over their faces, but good manners kept them from laughing.)
 morris: "and the others were so amused by his _naivete_ that the merriment flitted all over their faces, though for courtesy's sake they forbore actual laughter;"
 
@@ -652,7 +652,7 @@ mia lue ta miona tiu phirae miona roe remo tiwha mirae to nila. mua lumae mia to
 morris: "while I looked from one to the other in a puzzled manner, and at last said:"
 
 pi no seu mia shane. hina thenoi. thia tha mia lue lo thia sano rinu tho sano. pi no hola. pi no seu mia shane.
-POL IMP DAT 1SG tell. what falls-short. 2SG DECL.COMP 1SG ABL PL 2SG know want DECL.COMP.CLOSE know. POL IMP laugh. POL IMP DAT 1SG tell.
+POL IMP DAT 1SG tell. what fall-short. 2SG DECL.COMP 1SG ABL PL 2SG know want DECL.COMP.CLOSE know. POL IMP laugh. POL IMP DAT 1SG tell.
 ("Please tell me what is wrong. You know that I want to learn from you. Please laugh, but please tell me.")
 morris: "\"Tell me, please, what is amiss: you know I want to learn from you.  And please laugh; only tell me.\""
 
@@ -712,7 +712,7 @@ CONS WITHOUT harmful COORD WITHOUT INTS sweet speak 1SG DECL.COMP 2SG two nine-g
 morris: "so without offence or flattery, I should say that you were twenty.\""
 
 shia to siora hola. shia to haolu.
-3SG PST joy laugh. 3SG PST speak.
+3SG PST glad laugh. 3SG PST speak.
 (They laughed joyfully and said:)
 morris: "She laughed merrily, and said,"
 
@@ -813,7 +813,7 @@ VOC guest. Q 2SG DAT PROX friend one DISJ two inquire NEG send. now 2SG inquire 
 morris: "\"Now guest, won't you ask a question or two of our friend here?  It is only fair that you should have your turn.\""
 
 selomi miona sha mia roe siora so lonae. sho to haolu.
-weave person QUOT.COMP 1SG INS joy FUT respond. QUOT.COMP.CLOSE PST speak.
+weave person QUOT.COMP 1SG INS glad FUT respond. QUOT.COMP.CLOSE PST speak.
 (Weaver said, "I will answer them gladly.")
 morris: "\"I shall be very glad to answer them,\" said the weaver."
 
@@ -843,12 +843,12 @@ mia li roe keli wheloa selomi.
 morris: "I only do the most mechanical kind of weaving,"
 
 mia phea theko miona thenoi. mia phea ne kulo ma nai.
-1SG AS craft person falls-short. 1SG AS NAME kulo NEG be.
+1SG AS craft person fall-short. 1SG AS NAME kulo NEG be.
 (As a craftsperson, I fall short. I am not like Guide.)
 morris: "and am in fact but a poor craftsman, unlike Dick here."
 
 sheno mia roe keli seu lo shelu thiku riola. whekai mua mo thesa shelu riola mia thenoi.
-ADD 1SG INS device DAT PL book small labor. CONTR LOC CMPR careful book labor 1SG falls-short.
+ADD 1SG INS device DAT PL book small labor. CONTR LOC CMPR careful book labor 1SG fall-short.
 (Besides weaving, I do a little device-work for books. But I fall short at more careful book-work.)
 morris: "Then besides the weaving, I do a little with machine printing and composing, though I am little use at the finer kinds of printing;"
 
@@ -999,7 +999,7 @@ tall COORD strong PL person INS PROX slow graceful shape WITHOUT REFL see POT mo
 morris: "in the slowly graceful way which tall and well-built people may use without affectation."
 
 shia mua lioru pheno thimu to nai. whekai shia phea whu newhu whilemo li nosa ki howhela lopia siora to ke nai.
-3SG LOC life full time PST be. CONTR 3SG AS REL new toy RESTR now PFV receive child joy PST INFER be.
+3SG LOC life full time PST be. CONTR 3SG AS REL new toy RESTR now PFV receive child glad PST INFER be.
 (They were in life's full season, yet seemed as joyful as a child who had just received a new toy.)
 morris: "He was a man in the prime of life, but looked as happy as a child who has just got a new toy."
 
@@ -1029,7 +1029,7 @@ LOC PROX NAME kulo INTO speak PST fast enter. no. POL VOC NAME solai. IMP PROX n
 morris: "Here Dick broke in: \"No, please, Boffin! let it alone for the present."
 
 thia tha phemi siora nela therilu phelu tho rinu. ha nuwhi nai.
-2SG DECL.COMP guest joy COORD rest hold DECL.COMP.CLOSE want. PROX clear be.
+2SG DECL.COMP guest glad COORD rest hold DECL.COMP.CLOSE want. PROX clear be.
 (You want the guest to have joy and rest. That is clear.)
 morris: "Of course you want the guest to be happy and comfortable;"
 
@@ -1140,7 +1140,7 @@ shia ru whelao miona nai. thia shia na kaeli.
 morris: "\"He is a capital fellow, and you can't help liking him;"
 
 whekai ta thenoi mua shia nai. shia serao punoa lothea lo nophi ro thekiro.
-CONTR one falls-short LOC 3SG be. 3SG old society love PL story HAB write.
+CONTR one fall-short LOC 3SG be. 3SG old society love PL story HAB write.
 (But they have one shortcoming: they make a habit of writing stories in love with the old society.)
 morris: "but he has a weakness: he will spend his time in writing reactionary novels,"
 
