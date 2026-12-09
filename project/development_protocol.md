@@ -46,7 +46,7 @@ The full function-word shape charter is a canon ruling (see `/canon.md`); the ch
 - [ ] **Multi-syllable**: Required for content words; quantifiers, discourse markers (fricative-initial — the breath before reframing), and interrogatives are content-shaped (2-3 syllables)
 
 ### Sound and articulation review
-- [ ] **Complete spoken path**: `articulatory_notes` follows the word from its opening airflow through contact and release, vowel shape, stress, and any hiatus
+- [ ] **Complete spoken path**: `articulatory_notes` is generated from the spelling by `python3 scripts/generate_articulatory_notes.py --write` and follows the word through each contact, vowel, the stress, and any hiatus; it is not written by hand
 - [ ] **Physical accuracy**: The note describes sounds the word contains and keeps semantic interpretation out of the mechanics
 - [ ] **Ease and distinction**: The whole form remains comfortable enough for its intended frequency and distinct from crowded neighbours
 - [ ] **Optional sound symbolism**: Record only an audible kinship or a designed contrast with another Phi word, and name that word; state it as a resemblance between words rather than hidden morphology, and do not describe the mouth's movement as a picture of the meaning
@@ -112,7 +112,7 @@ The protocol is a quality checklist, not a burden-of-proof process. Phi is a per
 - Confirm pronunciation maintains pure vowels
 
 ### Step 4: Prose and Relational Alignment
-- Write an accurate `articulatory_notes` account of the complete word
+- Generate the `articulatory_notes` account with `python3 scripts/generate_articulatory_notes.py --write`
 - Decide whether the word has an audible kinship or a designed contrast with another Phi word; record it in `sound_symbolism` and name the other word, or omit the field
 - Record only direct pillar connections, with a rationale specific to this word
 - Add `usage_notes` only when the entry needs guidance beyond its definition and examples
@@ -190,7 +190,7 @@ A grammar amendment may be considered only when connected Phi use demonstrates a
 - Can it report or criticize a disfavored framing faithfully when needed?
 
 ### Learnability Test
-- Does the articulatory note make the spoken form teachable and accurate?
+- Does the generated articulatory note match the form, with `python3 scripts/generate_articulatory_notes.py --check` passing?
 - If a sound kinship is recorded, does the note name the other word and stop short of claiming morphology?
 - Can the concept be understood compositionally?
 - Does it follow all established patterns?

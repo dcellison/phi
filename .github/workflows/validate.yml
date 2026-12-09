@@ -61,6 +61,9 @@ jobs:
       - name: Check phrase-reading ledger is in sync
         run: python3 scripts/audit_phrase_readings.py --check
 
+      - name: Check articulatory notes are generated from the spelling
+        run: python3 scripts/generate_articulatory_notes.py --check
+
       - name: Check generated reference is in sync with vocabulary
         run: |
           python3 scripts/generate_reference.py
