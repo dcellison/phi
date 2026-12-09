@@ -75,13 +75,42 @@ def _known_ratio(text: str, lexicon: Lexicon) -> float:
     return known / len(words)
 
 
+def _open_phi_brackets(text: str, lexicon: Lexicon) -> str:
+    """Remove the brackets of every segment made only of lexicon words."""
+    pattern = re.compile(r"\[([^\[\]]*)\]")
+
+    def replace(match: re.Match[str]) -> str:
+        inner = match.group(1)
+        words = re.findall(r"[A-Za-z]+", inner)
+        if (
+            words
+            and ".." not in inner
+            and all(word in lexicon.words for word in words)
+            and not re.search(r"[^a-z. ]", inner)
+        ):
+            return " " + inner + " "
+        return "\x00" + inner + "\x01"
+
+    previous = None
+    while previous != text:
+        previous = text
+        text = pattern.sub(replace, text)
+    return text.replace("\x00", "[").replace("\x01", "]")
+
+
 def _candidate(text: str, lexicon: Lexicon) -> str | None:
     stripped = text.strip()
     stripped = re.sub(r"^\s*>\s*", "", stripped)
     stripped = SPEAKER_LABEL_RE.sub("", stripped)
     stripped = stripped.strip("*_ ")
     if "[" in stripped or "]" in stripped:
-        return None
+        # Structural brackets around Phi words mark a clause for the reader
+        # and are dropped; a bracket around anything else is a placeholder,
+        # and a line with a placeholder is a pattern, not a sentence.
+        opened = _open_phi_brackets(stripped, lexicon)
+        if "[" in opened or "]" in opened:
+            return None
+        stripped = " ".join(opened.split())
     if not PLAIN_PHI_RE.fullmatch(stripped):
         return None
     if _known_ratio(stripped, lexicon) <= 0.5:

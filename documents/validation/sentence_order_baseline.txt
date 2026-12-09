@@ -253,11 +253,13 @@ PHL004	sui	texts/care_and_coercion.md	1	sui sukaro lorui ne sanuwhe mua ne telar
 PHL004	sui	texts/news_from_nowhere/chapter_02.md	1	sui lo mia whepu mia muo phialu to nila.
 PHL004	sui	texts/news_from_nowhere/chapter_03.md	1	sui mia nu ta nuore muo phulae sepho mia nia wholea moru whu se kati nela solai phelu lo thekiro to nila.
 PHL004	sui	texts/news_from_nowhere/chapter_03.md	1	sui shia whepu shia lue lo mia whonepa sileta kerui phanoi to pilu.
+PHL004	thue	texts/gibran/on_love.md	1	thue ha sano thia ta lioru korua thiku phanoi so kelu.
 PHL004	thue	texts/news_from_nowhere/chapter_03.md	1	thue ta toreku mia soli thepalu to nila.
 PHL004	tiu	texts/news_from_nowhere/chapter_05.md	1	tiu ronua shia ma whuero whepu.
 PHL004	whuo	texts/news_from_nowhere/chapter_03.md	1	thelao whuo peloma nela whuo ru kaelo haolu mia tha thia ri phoi ri torua phelu tho po haolu.
 PHL005	lu	texts/news_from_nowhere/chapter_02.md	1	lu mia roe luphore lo kerime nila to whakomi.
 PHL005	lu	texts/news_from_nowhere/chapter_06.md	2	lu ra mokanu to se ma ru nephoru.
+PHL005	lu	texts/tao_te_ching.md	1	lu whu punoa karami phelu lo miona keiro to ma themuna.
 PHL005	lu	texts/velveteen_rabbit.md	1	lu lo shia to roke.
 PHL005	lu	texts/velveteen_rabbit.md	1	lu ne lopia kau wheli lokue to whepu.
 PHL005	lu	texts/velveteen_rabbit.md	1	lu ne lopia ne tupiwha noshi to phelu.

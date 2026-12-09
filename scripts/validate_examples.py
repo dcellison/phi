@@ -1260,6 +1260,40 @@ def strip_brackets(line):
     return re.sub(r"[.,!?\"'():;*`“”‘’]", " ", line)
 
 
+def open_phi_brackets(line, lexicon_words):
+    """Drop the brackets, and keep the words, of every bracketed segment
+    made only of Phi words. Texts bracket a clause to show its extent
+    (`[whu punoa karami phelu] lo miona ...`); those words are Phi and are
+    checked like any others. A bracket around anything else is a
+    placeholder such as `[operand 1]` and is left for strip_brackets."""
+    pattern = re.compile(r"\[([^\[\]]*)\]")
+
+    def replace(match):
+        inner = match.group(1)
+        tokens = re.findall(r"[A-Za-z]+", inner)
+        names = name_forms.marked_atom_indices([tok.lower() for tok in tokens])
+        phi = (
+            tokens
+            and ".." not in inner
+            and not re.search(r"[^A-Za-z. ]", inner)
+            and all(
+                tok.lower() in lexicon_words
+                or tok.lower() in WHITELIST
+                or (index in names and not name_forms.form_errors(tok.lower()))
+                for index, tok in enumerate(tokens)
+            )
+        )
+        if phi:
+            return " " + inner + " "
+        return "\x00" + inner + "\x01"
+
+    previous = None
+    while previous != line:
+        previous = line
+        line = pattern.sub(replace, line)
+    return line.replace("\x00", "[").replace("\x01", "]")
+
+
 def is_phi_line(raw_line, lexicon_words, strict=False):
     """Heuristic: a line/span consisting only of Phi-shaped tokens, enough
     of which are known lexicon words. The ratio requirement keeps English
@@ -1761,6 +1795,7 @@ def check_gloss_lines(rel, text, lexicon_words, gloss_of):
         phi_src = None
         if in_fence:
             cand = re.sub(r"^\s*[A-Za-z]:\s+", "", line)
+            cand = open_phi_brackets(cand, lexicon_words)
             if is_phi_line(cand.lower(), lexicon_words):
                 phi_src = cand
         else:
@@ -1773,6 +1808,9 @@ def check_gloss_lines(rel, text, lexicon_words, gloss_of):
         if nxt.strip().startswith("```"):
             continue
         gl = re.sub(r"^\s*(?:>\s*)?", "", nxt).strip().strip("*")
+        if in_fence and "[" in gl:
+            # structural brackets in a gloss line mirror those of the Phi
+            gl = " ".join(gl.replace("[", " ").replace("]", " ").split())
         if not gl or gl.startswith("(") or gl[0] in "\"“":
             continue  # translation line, not a gloss line
         if is_phi_line(gl.lower(), lexicon_words):
@@ -1828,7 +1866,13 @@ def check_docs(lexicon_words, paths=None, gloss_of=None, prepositions=None,
                 continue
             if in_fence:
                 # dialogue speaker labels (A:, B:) are apparatus, not Phi
-                candidates = [(re.sub(r"^\s*[A-Za-z]:\s+", "", line), False, False)]
+                candidates = [(
+                    open_phi_brackets(
+                        re.sub(r"^\s*[A-Za-z]:\s+", "", line), lexicon_words
+                    ),
+                    False,
+                    False,
+                )]
             else:
                 # Outside fences, Phi appears as **bold** example lines
                 # (checked in full, like fenced lines) and *italic* spans
