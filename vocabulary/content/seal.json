@@ -25,7 +25,7 @@
   },
   "semantic_domains": {
     "communication": "an authenticating mark attached to a record or message",
-    "creation": "a made mark or device used for authentication or closure"
+    "creation": "a made mark, or the device that makes it, used for authentication"
   },
   "modules": [
     "commons-and-collective-governance"

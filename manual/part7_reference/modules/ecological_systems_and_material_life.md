@@ -75,7 +75,7 @@ None of these three words belongs to a module. Weather decides whether a trip le
 | `hisophi` | noun | contaminant; agent outside a stated expected condition | A contaminant is simply outside the expected condition; `pesenu` makes the stronger claim of actual impairment. |
 | `pekira` | adjective | toxic; capable of biological harm under exposure | Toxic is a capability under exposure, not proof that harm actually occurred. |
 | `nomiki` | noun | concentration; amount of an agent per stated medium | Concentration is always a ratio against a named medium, never a bare total. |
-| `perawhi` | verb | expose; come into relevant contact with an agent | Exposure is contact; contact alone supplies neither dose nor harm. |
+| `perawhi` | verb | be-exposed-to; come into relevant contact with an agent | Exposure is contact; contact alone supplies neither dose nor harm. |
 | `whemori` | noun | waste; material or energy assigned no further intended use | Waste is relational too: the same fallen branch can be waste to one process and habitat to another. |
 | `lurepa` | noun | nutrient; material required or used for biological function | A nutrient is defined by biological function, narrower than food in general. |
 | `tukelu` | verb | recycle; process discarded material into new input or material | Recycling requires real processing, distinct from simple direct reuse. |
@@ -248,7 +248,7 @@ PROX contaminant toxic be.
 
 ```
 lo shalu ha hisophi perawhi.
-PL fish PROX contaminant expose.
+PL fish PROX contaminant be-exposed-to.
 (The fish are exposed to this contaminant.)
 ```
 

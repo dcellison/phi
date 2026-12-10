@@ -1,6 +1,6 @@
 {
   "word": "perawhi",
-  "gloss": "expose",
+  "gloss": "be-exposed-to",
   "ipa": "/pe̞.ˈrä.ʍi/",
   "syllables": [
     "pe",
@@ -10,6 +10,7 @@
   "pos": "verb",
   "valency": "transitive",
   "search_terms": [
+    "expose",
     "exposure",
     "contact with agent"
   ],

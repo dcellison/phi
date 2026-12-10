@@ -1,6 +1,6 @@
 # Phi Particle Reference
 
-This document provides a complete inventory of all particles in Phi, organized by the three-slot system. All particles follow strict CV structure and announce their grammatical function BEFORE the content they modify. The shape is chartered: one plain syllable, never a digraph onset. Phi's other one-syllable family, the seven complementizers, opens on a fricative digraph instead, so a listener can sort the two apart at the first sound.
+This document provides a complete inventory of all particles in Phi, organized by the three-slot system. All particles follow strict CV structure and announce their grammatical function BEFORE the content they modify. The shape is chartered: one plain syllable, never a digraph onset. Phi's other one-syllable family, the eight complementizers, opens on a fricative digraph instead, so a listener can sort the two apart at the first sound.
 
 ## The Three-Slot System
 
@@ -354,7 +354,7 @@ mia to si ke po ma shelomu.
 ```
 Order: Tense (`to`) > Aspect (`si`) > Voice (`se`) > Evidentiality (`hi`/`ke`/`ti`/`ho`) > Modality (`po`) > Negation (`ma`)
 
-### Pairs that share a rank
+### Pairs that a mishearing reverses
 
 Four pairs of Slot 1 particles can make opposite claims from the same place, so a mishearing changes what was said. Each entry names its partner.
 
@@ -434,7 +434,7 @@ Some meanings want a scope the stack does not give. Each has a settled way of be
 
 ## Slot 2: Word-Level Particles
 
-These particles appear **immediately before** the specific word they modify (noun, verb, or adjective). When several modify the same word, wider relations stand earlier — `ku` > `me`/`li` > `ha`/`ra` > `lo`/numerals > `ko` > `ru`/`la`/`pe`/`mi`/`mo` > word — modifier-first inside the phrase (canon, *Slot 2 nests*).
+These particles appear **immediately before** the specific word they modify (noun, verb, or adjective). When several modify the same word, wider relations stand earlier — `ku` or `tu` > `me`/`li` > `ha`/`ra` > `lo`/numerals > `ko` > `ru`/`la`/`pe`/`mi`/`mo` > word — modifier-first inside the phrase (canon, *Slot 2 nests*).
 
 ### Object
 
@@ -458,7 +458,7 @@ ku lopia to nila.
 OBJ child PST see.
 (It saw the child.)
 ```
-**Note**: a complement of `nai` or `kelu` never takes `ku`, a passive clause has no object to mark, and `ku` never opens the object of a preposition. With no Slot 1 particle after it, a word directly before the verb belongs to the object (canon: *`ku` opens the object*).
+**Note**: a passive clause has no object to mark, and `ku` never opens the object of a preposition. Before `nai` or `kelu` it opens the complement, as above. With no Slot 1 particle after it, a word directly before the verb belongs to the object (canon: *`ku` opens the object*).
 
 ### Subject
 
@@ -703,7 +703,7 @@ ne samira shua.
 NAME samira come.
 (samira comes.)
 ```
-**Note**: The atom may be a listed content word or a productive Phi-form onym absent from the current lexicon. A productive onym is one lowercase token with two, three, or four legal Phi syllables and no duplicated syllable with an onset; it is a name only under `ne` and gains no lexicon meaning. If the form matches a current lexicon entry, that entry must be a content word. Forms absent from the current lexicon follow the ordinary onym charter without a retirement or migration check. Formal and neutral speech keep `ne` at every mention. Conversational speech may omit it only after the referent is established and while reference remains unambiguous. An honorific may signal the same name expectation in the established conversational register. The marker applies to all proper designations, not only people. A preferred name with five or more syllables, multiple tokens, a non-Phi shape, or dependence on another script remains outside the Phi passage unless its bearer or naming community accepts a valid onym. Validate a proposed form with `python3 scripts/validate_examples.py name FORM`.
+**Note**: The atom may be a listed content word or a productive Phi-form onym absent from the current lexicon. A productive onym is one lowercase token with two, three, or four legal Phi syllables and no duplicated syllable with an onset; it is a name only under `ne` and gains no lexicon meaning. If the form matches a current lexicon entry, that entry must be a content word. Forms absent from the current lexicon follow the ordinary onym charter without a retirement or migration check. Formal and neutral speech keep `ne` at every mention. Conversational speech may omit it only after the referent is established and while reference remains unambiguous. An honorific may signal the same name expectation in the established conversational register. The marker applies to all proper designations, not only people. A preferred name with five or more syllables, multiple tokens, a non-Phi shape, or dependence on another script has no Phi form unless its bearer or naming community accepts a valid onym; without one it is quoted with `she … sho` before a noun (`she Zhang Wei sho miona`). Validate a proposed form with `python3 scripts/validate_examples.py name FORM`.
 
 ### Honorifics
 

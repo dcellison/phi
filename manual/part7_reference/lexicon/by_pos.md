@@ -1209,7 +1209,7 @@
 | `pashenu` | petition | a subject and an object |
 | `pawhela` | participate | a subject |
 | `peki` | squeeze | a subject and an object |
-| `perawhi` | expose | a subject and an object |
+| `perawhi` | be-exposed-to | a subject and an object |
 | `pesa` | push | a subject and an object |
 | `pesenu` | pollute | a subject and an object |
 | `peshu` | lie | a subject |
@@ -1430,7 +1430,7 @@
 | `whetuma` | appeal | a subject and an object |
 | `whilanu` | dissolve | a subject |
 | `whilao` | long-for | a subject and an object |
-| `whilie` | play | a subject |
+| `whilie` | play | a subject and an object |
 | `whinora` | plan | a subject and an object |
 | `whinu` | smell | a subject and an object |
 | `whiresu` | postpone | a subject and an object |

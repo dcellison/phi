@@ -8,7 +8,7 @@
 *Content words grouped by semantic domain. Words in several domains appear under each one.*
 
 
-## activity (341)
+## activity (339)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -48,7 +48,6 @@
 | `kenua` | energy | capacity available for action or work |
 | `keritha` | workshop | a place arranged to support practical work |
 | `kesu` | determined | resolve that sustains effort towards a chosen purpose |
-| `kethua` | hard | a task or condition that demands substantial effort |
 | `ketora` | control | adjustment or constraint of a technical process |
 | `kiranu` | qualified | eligibility for a stated role or activity |
 | `kire` | shape | working material or a line into a chosen configuration |
@@ -143,7 +142,7 @@
 | `pashenu` | petition | presenting a formal request for a stated action |
 | `pawhela` | participate | taking an active part in an event or process |
 | `peki` | squeeze | compressing a person or thing from opposing directions |
-| `perawhi` | expose | contact between an entity and a stated environmental agent |
+| `perawhi` | be-exposed-to | contact between an entity and a stated environmental agent |
 | `pesa` | push | applying force through pressure against a person or thing |
 | `pesenu` | pollute | an introduced agent causing or contributing to environmental impairment |
 | `phae` | open | the act that produces an open state |
@@ -315,7 +314,6 @@
 | `tulawhe` | reversible | acts and changes that admit a way back to the earlier condition |
 | `tumana` | bend | curving the body or a material on purpose |
 | `tumaru` | difficult | a task or condition that asks much effort or skill |
-| `tumoa` | heavy | work or obligation experienced as burdensome through metaphorical weight |
 | `tupeka` | burden | a difficult demand borne through action or responsibility |
 | `tupi` | jump | a jump treated as one bounded bodily act |
 | `turelo` | feedback | a returned effect that alters an ongoing process |
@@ -434,7 +432,7 @@
 | `whilume` | white | achromatic color at high perceived lightness |
 | `whoraka` | appreciate | positive recognition of a sensory or artistic quality |
 
-## cognition (252)
+## cognition (251)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -662,7 +660,6 @@
 | `thunaro` | train | learning organised through demonstration and feedback |
 | `thuroa` | grow | understanding or a learned capacity developing over time |
 | `tilari` | keen | perception or thought that catches fine distinctions |
-| `tisole` | sharp | keen attention or thought that detects fine distinctions |
 | `tukiro` | review | reassessment conducted under stated evidence or criteria |
 | `tumaru` | difficult | a question or idea that resists understanding |
 | `turelo` | feedback | a relation used to explain changing system behavior |
@@ -1144,7 +1141,7 @@
 | `heruna` | herb | plant material prepared for cooking, fragrance, or care |
 | `kapenu` | concrete | a composite material placed and hardened in buildings and infrastructure |
 | `katemu` | offcut | remaining material that may enter another making or repair task |
-| `kathu` | seal | a made mark or device used for authentication or closure |
+| `kathu` | seal | a made mark, or the device that makes it, used for authentication |
 | `kati` | cut | cutting pieces to size during cooking or craft work |
 | `katiru` | knife | a hand-held edge used to cut or shape ordinary material |
 | `kealo` | create | the emergence of something not previously present in that form |
@@ -1596,7 +1593,7 @@
 | `pelowha` | meadow | open land dominated by grasses and other non-woody plants |
 | `pelui` | cold | low temperature in air, water, weather, or a season |
 | `pemuki` | pig | a familiar farm animal and its wild kin in the woods |
-| `perawhi` | expose | an ecological relation among organisms, places, materials, and energy |
+| `perawhi` | be-exposed-to | an ecological relation among organisms, places, materials, and energy |
 | `perola` | rose | a rose shrub or its flower, resolved by context |
 | `pesenu` | pollute | harmful change in ecological media, conditions, or use |
 | `peshiro` | infection | an infectious agent acting in relation to a host |
@@ -1990,7 +1987,7 @@
 | `pelui` | cold | temperature felt as a strong chill rather than mild coolness |
 | `pemaru` | hazard | a material, energy source, condition, or process capable of harm |
 | `penuwha` | page | one face of a leaf or a page-shaped display unit |
-| `perawhi` | expose | contact through a route over a duration |
+| `perawhi` | be-exposed-to | contact through a route over a duration |
 | `pesa` | push | outward force transmitted through direct contact |
 | `pesenu` | pollute | movement or presence of matter, organisms, or energy with harmful effects |
 | `peshiro` | infection | a biological process in or on a body |
@@ -2628,7 +2625,7 @@
 | `phemiru` | visit | a stay with an understood end |
 | `pheomu` | leftovers | food carried beyond the meal that first served it |
 | `pheruli` | endure | continuation through a difficult interval |
-| `philo` | day | a daylight span or one complete daily cycle |
+| `philo` | day | one complete daily cycle, the day that is counted |
 | `phoemu` | midnight | the deep-night station between nightfall and dawn |
 | `pholeni` | depart | the bounded beginning of an absence or journey |
 | `phomila` | offspring | offspring continue a line beyond the parent's generation |
@@ -2703,7 +2700,7 @@
 | `whirona` | hopeful | anticipation directed towards a future condition |
 | `whuero` | far (adj) | a time well removed from the present or another stated moment |
 
-## wisdom (47)
+## wisdom (46)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -2724,7 +2721,6 @@
 | `norae` | method | a way selected in light of purpose, conditions, and observed results |
 | `norethi` | confident | firmness that remains distinguishable from knowledge and certainty |
 | `nukesa` | expert | understanding refined through long practice and reflection |
-| `nulo` | deep | sustained inquiry or knowing that reaches beneath an initial account |
 | `phenima` | thoughtful | reflection on likely effects before action |
 | `phewho` | sage | judgement shaped through sustained reflection, experience, or practice |
 | `phiwheki` | counterexample | attention to particulars that require a broad rule to be revised |

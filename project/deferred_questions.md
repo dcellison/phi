@@ -107,6 +107,32 @@ Canon and the manual's page on building sentences teach the rule and the three k
 
 D145 lets `ku` open the complement of `nai` or `kelu`. Canon, the particle reference, the particle finder, and three manual pages teach it (Slot 2 particles, building sentences, and expressing possession). The primer, the Short Road, and the pamphlets do not. `ku` stays optional, so no text is wrong for lacking it, but the texts hold 271 clauses on `nai` or `kelu` that divide in more than one way, to be read for it in the sweep. Per text: `a_second_way_for_water` 5; `babel_text` 4; `care_and_coercion` 4; `gibran/on_children` 3; `gibran/on_giving` 9; `gibran/on_love` 4; `gibran/on_work` 3; `heart_sutra` 7; `little_prince_excerpts` 1; `metta_sutta` 1; `news_from_nowhere/chapter_01` 15; `chapter_02` 31; `chapter_03` 43; `chapter_04` 20; `chapter_05` 21; `chapter_06` 25; `north_wind_and_sun` 1; `schleicher_fable` 1; `solarpunk_manifesto` 13; `the_mended_wall` 2; `the_report_at_dusk` 1; `the_worth_of_a_fallen_branch` 8; `velveteen_rabbit` 49. The count is structural and an upper bound: most of these a reader divides rightly by sense. The twenty-two units that open on a pronoun and a noun, the shape readers found hardest, come first: `gibran/on_children` 6; `gibran/on_giving` 11, 29; `gibran/on_work` 27; `little_prince_excerpts` 2; `news_from_nowhere/chapter_02` 8, 156, 211; `chapter_03` 119, 176, 211; `chapter_04` 63; `chapter_05` 205, 244; `chapter_06` 9, 25; `velveteen_rabbit` 6, 36, 95, 167, 324, 367. Several of these works are certified, and a changed unit there needs fresh source-blind derivation under D102. D145 also settles how a causative with three bare phrases is said when the one who causes and the one made to act could run together: the caused event takes a clause of its own under `pilewha`. The texts hold 54 such causatives, and 26 of them divide in more than one way, to be read in the sweep: `a_second_way_for_water` 17, 73; `babel_text` 9; `care_and_coercion` 38; `gibran/on_giving` 9, 26; `gibran/on_work` 27; `heart_sutra` 29; `news_from_nowhere/chapter_01` 38; `chapter_02` 39, 118, 225; `chapter_03` 92, 119, 216, 217; `chapter_05` 108, 226; `chapter_06` 14, 63; `north_wind_and_sun` 6; `schleicher_fable` 3; `solarpunk_manifesto` 18; `the_worth_of_a_fallen_branch` 28; `velveteen_rabbit` 60, 95. Most are causatives of a state (`hiso ka kelu`), where sense divides them.
 
+### Teaching-page lines found by the December 2026 assessment
+
+Status: Parked with the rest of the sweep. Found on 2026-12-10 by the readers of `build/phi_language_assessment_2026_12.md`; D192 corrected the entries, canon, and the reference pages and left these.
+
+Left behind by the renames of D183 and D191, where the word was replaced and what stood beside it was not:
+
+- `primer/03_big_and_small.md:14` shows `pelare` as "pe · lo · ri", and line 43 says that `peloru` and `pelare` "differ only in their final vowel", which was true of the older form.
+- `primer/08_tomorrow.md:58` shows `sherome` as "she · ro".
+- `pamphlets/tense_aspect/11_appendix.md:45` shows `pelare` as "pe · lo · ri"; `pamphlets/coordination/08_appendix.md:34` shows `thesue` as "the · su · a"; `pamphlets/pronouns_topic_drop/10_appendix.md:51` shows `theare` as "the · a · la".
+
+Older slips that no ruling waits on:
+
+- `primer/28_how_warm_is_the_soup.md:51` shows `whekai` as "whe · kai"; it is "whe · ka · i".
+- `primer/30_this_one_only_this_one.md:29` puts `li` on a quantity (`li ta powhea mua tomi nai.`), which canon refuses and the same page says three lines on; line 30 has the preposition after its object (`wheo li thia seu nophi loa.`).
+- `primer/24_the_news.md:47` and `:54` explain `sulae ti sano. wheo ke sano. phao ho sano.` as three other people's sources; by D157 each names the speaker's.
+- `primer/14_the_rules_of_the_house.md:57` translates `ruela` (path) as "rule"; `primer/27_the_wish.md:7` uses `whelao` (good) for "well"; `primer/15_at_the_market.md:55` asks about tomorrow with no `so`.
+- `short_road.md:124` and `texts/news_from_nowhere/chapter_02.md:779` have a period before `sho`. `short_road.md:151` and `texts/care_and_coercion.md:1` give a title with the question word `wheno`.
+- `manual/part4_grammar/ch09_particle_system/05_slot_2_word_level.md:97` has the heading "we and li"; the particle is `me`.
+- `manual/part4_grammar/ch11_nouns/08_the_words_of_place.md:38` has `keruko kuri` with no `ne`, as canon did until D192.
+- `manual/part4_grammar/ch12_numbers/05_conscious_calculation.md:33` uses `therilu` (rest) for what remains; the word is `manolu`.
+- `manual/part5_complex/ch20_relative_clauses/03_headed_relative_clauses.md:90` relativizes the object of intransitive `thalo`, and `:96` glosses a clause that has its own subject `shia` as "The person who told"; `04_headless_relative_clauses.md:56` has "created" with no `to`.
+- `manual/part6_mastery/ch22_living_in_phi/01_daily_practice.md:15` uses `phelole` (light in weight) of a morning.
+- Translations that follow the entries D192 corrected: `siora` rendered "joyful" in `manual/part4_grammar/ch11_nouns/10_the_words_of_the_heart.md:36`.
+
+The assessment's sections 6.1 and 6.2 hold the fuller count for the sweep's scope: eighteen statements and twenty-six untaught rulings in manual chapters 9 to 20, sixty-four lines in the primer and the entry pages, and six statements in manual chapter 23.
+
 ### Text lines awaiting the ordinary-words sweep
 
 Status: Parked by the maintainer's instruction of 2026-11-24 that the language is settled first and the texts are swept once afterwards.
