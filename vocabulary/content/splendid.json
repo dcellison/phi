@@ -1,0 +1,32 @@
+{
+  "word": "tonothe",
+  "gloss": "splendid",
+  "ipa": "/t̪o̞.ˈn̪o̞.θe̞/",
+  "syllables": [
+    "to",
+    "no",
+    "the"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "magnificent",
+    "grand",
+    "glorious"
+  ],
+  "description": "A hall dressed for a festival or a table set for a whole village may be 'tonothe': it impresses by its scale or by the richness of its display. 'mioru' (beautiful) can be said of a single petal; 'tonothe' needs something that fills the eye. 'whaora' (wondrous) is about surprise, which a splendid thing seen every day no longer gives.",
+  "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into true-mid back rounded 'o'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into stressed true-mid back rounded 'o'. Unvoiced air passes between the tongue tip and the upper teeth for 'th', and the syllable opens into true-mid front unrounded 'e'.",
+  "usage_notes": "'tonothe holia' is a splendid festival. With the intensifier, 'ru tonothe' is magnificent.",
+  "examples": [
+    {
+      "phi": "ha holia tonothe to nai.",
+      "translation": "This festival was splendid."
+    },
+    {
+      "phi": "lo miona tonothe whomu to lorima.",
+      "translation": "People built a splendid home."
+    }
+  ],
+  "semantic_domains": {
+    "aesthetic": "admiration for scale or for richness of display"
+  }
+}

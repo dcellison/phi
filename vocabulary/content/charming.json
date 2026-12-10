@@ -1,0 +1,32 @@
+{
+  "word": "lisale",
+  "gloss": "charming",
+  "ipa": "/li.ˈsä.le̞/",
+  "syllables": [
+    "li",
+    "sa",
+    "le"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "delightful",
+    "charm",
+    "winsome"
+  ],
+  "description": "A child's way of greeting every guest or a lane of small gardens can be 'lisale'. The word is for what wins a person over by its manner or by some small grace, where 'mioru' (beautiful) judges the form and 'nirelo' (pleasant) reports the pleasure felt. A charming thing need not be beautiful.",
+  "articulatory_notes": "The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into high front unrounded 'i'. Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into stressed open central unrounded 'a'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into true-mid front unrounded 'e'.",
+  "usage_notes": "'lisale silawho' is a charming village, and 'lisale keiro' a charming way of doing something.",
+  "examples": [
+    {
+      "phi": "ha silawho lisale nai.",
+      "translation": "This village is charming."
+    },
+    {
+      "phi": "lisale lopia to hola.",
+      "translation": "The charming child laughed."
+    }
+  ],
+  "semantic_domains": {
+    "aesthetic": "pleasure taken in a manner or a small grace"
+  }
+}

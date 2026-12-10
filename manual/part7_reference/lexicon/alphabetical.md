@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1358 words.*
+*1361 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -277,6 +277,7 @@
 | `liru` | fabric | /ˈli.ru/ | noun |
 | `lirupa` | bag | /li.ˈru.pä/ | noun |
 | `lisaku` | lick | /li.ˈsä.ku/ | verb |
+| `lisale` | charming | /li.ˈsä.le̞/ | adjective |
 | `litero` | ecosystem | /li.ˈt̪e̞.ro̞/ | noun |
 | `liwheso` | ecological community | /li.ˈʍe̞.so̞/ | noun |
 | `lo` | PL | /ˈlo̞/ | particle |
@@ -1067,6 +1068,7 @@
 | `teoki` | warn | /t̪e̞.ˈo̞.ki/ | verb |
 | `teru` | process | /ˈt̪e̞.ru/ | verb |
 | `terura` | system | /t̪e̞.ˈru.rä/ | noun |
+| `tesare` | appearance | /t̪e̞.ˈsä.re̞/ | noun |
 | `teshilo` | steel | /t̪e̞.ˈʃi.lo̞/ | noun |
 | `teshori` | quarantine | /t̪e̞.ˈʃo̞.ri/ | verb |
 | `tesu` | iron | /ˈt̪e̞.su/ | noun |
@@ -1223,6 +1225,7 @@
 | `tomewhu` | urine | /t̪o̞.ˈme̞.ʍu/ | noun |
 | `tomi` | pot | /ˈt̪o̞.mi/ | noun |
 | `tomora` | mountain | /t̪o̞.ˈmo̞.rä/ | noun |
+| `tonothe` | splendid | /t̪o̞.ˈn̪o̞.θe̞/ | adjective |
 | `torali` | tower | /t̪o̞.ˈrä.li/ | noun |
 | `toreku` | arch | /t̪o̞.ˈre̞.ku/ | noun |
 | `toru` | roof | /ˈt̪o̞.ru/ | noun |

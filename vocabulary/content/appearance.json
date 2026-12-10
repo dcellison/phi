@@ -1,0 +1,34 @@
+{
+  "word": "tesare",
+  "gloss": "appearance",
+  "ipa": "/t̪e̞.ˈsä.re̞/",
+  "syllables": [
+    "te",
+    "sa",
+    "re"
+  ],
+  "pos": "noun",
+  "search_terms": [
+    "looks",
+    "look",
+    "aspect",
+    "expression",
+    "bearing"
+  ],
+  "description": "'tesare' is how a person or thing looks to someone seeing it: a traveller's tired looks, the calm on a face, a house's front from the road. The form a thing has is its 'kire' (shape), and that stays while its 'tesare' changes with a mood or a coat of paint. What a thing looks like and what it is are separate claims, and the word makes only the first.",
+  "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into true-mid front unrounded 'e'. Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into stressed open central unrounded 'a'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into true-mid front unrounded 'e'.",
+  "usage_notes": "A possessor stands before it: 'shia tesare' is their appearance, and 'menoa tesare' is the look on a face.",
+  "examples": [
+    {
+      "phi": "shia tesare shena to nai.",
+      "translation": "Their appearance was calm."
+    },
+    {
+      "phi": "ha whomu tesare newhu nai.",
+      "translation": "The look of this home is new."
+    }
+  ],
+  "semantic_domains": {
+    "physical": "how a body or a thing looks to the eye"
+  }
+}

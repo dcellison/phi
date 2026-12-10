@@ -15,6 +15,10 @@
     {
       "phi": "mia menoa whirua nai.",
       "translation": "My face is wet."
+    },
+    {
+      "phi": "shia menoa tesare shena nai.",
+      "translation": "The look on their face is calm."
     }
   ],
   "semantic_domains": {
