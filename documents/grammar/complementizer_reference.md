@@ -43,12 +43,19 @@ Complementizers are one-syllable function words that introduce subordinate claus
 
 **Function**: Introduces and closes direct speech, preserving the exact words spoken
 **IPA**: /ˈʃä/ and /ˈʃo̞/
-**Position**: `sha` opens the quoted material; `sho` closes it. The main verb follows `sho`.
-**Structure**: `[Subject] sha [Quote] sho [Verb of speaking or receiving speech]`
+**Position**: `sha` opens the quoted material; `sho` closes it. After `sho` comes the main verb, or a noun that the quotation describes.
+**Structure**: `[Subject] sha [Quote] sho [Verb of speaking or receiving speech]`, or `sha [Quote] sho [Noun]` in a clause with any verb
 
 The frame verb may be a verb of speaking (`haolu`, `shemui`, `thilou`), of signing (`manushi`), or of receiving speech (`hea`): the quote is bounded by `sho` either way, and hearing exact words is as sayable as speaking them.
 
 **`sho` is required.** It marks where the quotation ends so the main verb can follow unambiguously.
+
+**A quotation before a noun**: a frame directly before a noun describes it by giving the noun's own wording or its name, and any verb may end the clause. A describer of the noun stands before `sha`.
+```
+lopia sha shea sho phelui to thekiro.
+child QUOT.COMP peace QUOT.COMP.CLOSE word PST write.
+(The child wrote the word "shea".)
+```
 
 **A speech of several sentences**: one frame holds the whole speech. The sentences inside keep their periods, `sho` follows the last quoted word with no period before it, and no part of the speech stands outside the frame. A text that sets a long speech in several aligned units opens a new frame in each; the speaker may be left unsaid.
 ```

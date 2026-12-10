@@ -1074,19 +1074,38 @@ class PhiParser:
                     opener,
                     closer + 1,
                     [inner] if inner else [],
+                    "names-noun"
+                    if kind == "sha" and self._quote_names_noun(closer, end)
+                    else None,
                 )
             )
 
-        quote_nodes = [node for node in nodes if node.kind == "sha-complement"]
+        # A quotation directly before a noun describes that noun (the word
+        # "lumeo"). Any other quotation is what the clause's verb says.
+        quote_nodes = [
+            node
+            for node in nodes
+            if node.kind == "sha-complement" and node.value != "names-noun"
+        ]
         if quote_nodes:
             matrix = self._word(end - 1)
             if matrix not in QUOTE_MATRIX_VERBS:
                 self._error(
                     "PHS081",
-                    "sha ... sho must modify haolu, shemui, thilou, hea, or manushi",
+                    "sha ... sho must stand directly before a noun it names, or "
+                    "modify haolu, shemui, thilou, hea, or manushi",
                     end - 1,
                 )
         return nodes
+
+    def _quote_names_noun(self, closer: int, end: int) -> bool:
+        """Whether the word after a quotation's closer is a noun it describes."""
+        following = closer + 1
+        return (
+            following < end - 1
+            and following not in self.name_atoms
+            and self.lexicon.pos(self._word(following)) == "noun"
+        )
 
     def _direct_frame_words(self, opener: int, closer: int) -> set[str]:
         words = set()

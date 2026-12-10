@@ -516,7 +516,15 @@ class ReadingCounter(PhiParser):
                     inner = self._count_quotation(index + 1, closer)
                 else:
                     inner = self._floor(self._count_sequence(index + 1, closer))
-                unit = Unit("FRAME", index, closer + 1, word)
+                # A quotation directly before a noun describes it and is
+                # part of that noun's phrase, so no phrase can end on it.
+                names_noun = (
+                    word == "sha"
+                    and closer + 1 < stop
+                    and closer + 1 not in self.name_atoms
+                    and self.lexicon.pos(self._word(closer + 1)) == "noun"
+                )
+                unit = Unit("QUOTED" if names_noun else "FRAME", index, closer + 1, word)
                 for rest, c, w in walk(closer + 1):
                     yield [unit, *rest], c * inner[0], w * inner[1]
                 return
