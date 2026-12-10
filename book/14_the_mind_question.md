@@ -40,6 +40,8 @@ Do announce-first speakers write differently in public? Chapter 1 measured the f
 
 Small questions, stated in advance, answerable either way. One maintainer cannot run them, because a study of speakers needs speakers; the community that could answer them is the same community chapters 12 and 13 imagined arriving word by word. The questions will keep. They are written down now so that failure stays imaginable, which is the one epistemic courtesy the century's grander projects never paid themselves.
 
+One measurement does not have to wait. When a translation on Phi's shelf is certified, a reader who has never seen the source turns the Phi back into English, and wherever that English parts from the original, the miss is written down and sorted by its cause: a role left open, a pronoun with two candidates, a phrase that could belong to either of two nouns. That record says nothing about minds. It counts how often a Phi sentence fails to survive a stranger, and it needs no community: one maintainer and one such reader are enough.
+
 ## The tide, again
 
 Morris left his narrator at the landing-stage with his hand in his pocket, certain of a custom that no longer existed, and his Phi grammar quietly marking the certainty as assumption. That narrator is this book's favorite person, because his position is the honest one: standing in a new country, guessing by the old rules, with a syllable's worth of self-knowledge riding along. The language he was speaking was built to keep that syllable available. Not to force it, and never to pretend it makes him wise, but to hold the door of the sentence open long enough for honesty to step in.
