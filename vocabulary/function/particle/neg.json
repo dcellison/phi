@@ -12,7 +12,7 @@
     "negation",
     "not"
   ],
-  "description": "The final Slot 1 particle 'ma' negates the fully specified predicate that follows it. The rest of the Slot 1 stack comes first and remains within its scope. Noun-phrase absence uses 'mawha' (NONE), while a negative attribute uses a prenominal relative clause.",
+  "description": "The final Slot 1 particle 'ma' negates the fully specified predicate that follows it. It stands last in the stack and denies the event as aspect and voice have shaped it, so 'si ma' is not doing and 'ka ma' denies the causing. Tense and an evidential stand over the denial. Noun-phrase absence uses 'mawha' (NONE), while a negative attribute uses a prenominal relative clause.",
   "articulatory_notes": "The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into open central unrounded 'a'.",
   "usage_notes": "Modal stays before negation: 'po ma' means cannot, while 'na ma' means must not. The 'na' (NEC) entry gives the freedom expression for need not, and the 'po' (POT) entry gives the frame for may not. In a negative attribute, 'ma' stays with the predicate inside a relative clause: 'whu mioru ma nai thekiro' means writing that is not beautiful.",
   "examples": [

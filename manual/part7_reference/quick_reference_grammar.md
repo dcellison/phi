@@ -16,6 +16,7 @@ Notation: the diagrams use square brackets to show the span of a slot, constitue
 | Transitive | S O V | `mia nophi kealo.` (I create a story.) |
 | Copular | S PRED nai | `shelira mioru nai.` (The forest is beautiful.) |
 | With a time word | S [time] O V | `mia nosa nophi kealo.` (I now create a story.) |
+| With manner | S O [Slot 1] [manner] V | `shia to shena haolu.` (They spoke calmly.) |
 | Question | re + statement | `re thia towhe nai.` (Are you well?) |
 | Imperative | no + predicate | `no lumani naphe.` (Help the family.) |
 | Conditional | lu A. B | `lu thia naphe. mia towhe phaelo.` (If you help, I feel well.) |
@@ -23,11 +24,11 @@ Notation: the diagrams use square brackets to show the span of a slot, constitue
 | Need not | S lila V ralu nai | `thia lila whepu ralu nai.` (You need not go.) |
 | May not | tha [negated clause] tho po nai | `tha shia so ma shua tho po nai.` (They might not come.) |
 
-Phi uses periods only: no commas, question marks, or exclamation marks. Punctuation is spoken (`re`, `sha…sho`, `kona`, the closers, `ne`), and pauses are free. Source material outside a Phi passage retains the script, punctuation, and case of its own medium. Topic-drop: an established subject may be omitted.
+Phi uses periods only: no commas, question marks, or exclamation marks. Punctuation is spoken (`re`, `sha…sho`, `kona`, the closers, `ne`), and pauses are free. Source material outside a Phi passage retains the script, punctuation, and case of its own medium. Topic-drop: an established subject may be omitted, and an unsaid subject is the subject of the sentence before. One bare phrase before a verb is its subject, so an object standing alone takes `ku`.
 
 ## The three slots
 
-**[Slot 0] [Subject] [Object] [Slot 1 stack] [Verb]**. Slot 2 attaches directly before the word it modifies.
+**[Slot 0] [Subject] [Adjuncts] [Object] [Slot 1 stack] [Verb]**. Slot 2 attaches directly before the word it modifies. A complement of `nai` or `kelu` stands before the Slot 1 stack, and a manner word stands between the stack and the verb.
 
 | Slot | Function | Particles |
 |---|---|---|
@@ -45,6 +46,7 @@ Phi uses periods only: no commas, question marks, or exclamation marks. Punctuat
 | `sha … sho` + NOUN | [sha quote sho] NOUN | the noun those words name: `sha lumeo sho phelui`, the word "lumeo" |
 | `she … sho` | as `sha … sho`, before V or NOUN | quotation of words that are not Phi: `she bonjour sho` |
 | `whu …` + NOUN | [whu clause] NOUN | relative clause (no closer; the head noun bounds it) |
+| `whu …` alone | [whu clause] | headless relative: the one who, that which (`whu to lumeo`, the one who died) |
 | `ne NAME` | before one name atom | listed content word or productive two-, three-, or four-syllable onym |
 | `kona [ne] NAME` | extra-clausal | vocative address |
 
@@ -55,7 +57,9 @@ Embedded clauses carry their own tense, and clause frames nest in matched pairs.
 Slot order: **[Quantifier] [Demonstrative] [Number or `lo`] [Classifier] [Adjective] [Noun]**. Quantity strategies are alternatives: an ordinary quantifier does not combine with a number, `lo`, or classifier; a numeral may take an optional classifier; `lo` marks only unquantified plurality.
 `ha ri himo mioru melu`: these two beautiful friends (as humans).
 
-Possessor first: `sila nophi` (the community's story). No articles.
+Possessor first: `sila nophi` (the community's story). No articles. `ha` and `ra` also stand alone: as this and that in any noun position (`ha mia kupela nai.`, this is my secret; `lo ha`, these) and as here and there before `nai` (`mia ha nai.`, I am here).
+
+Word classes do not change shape. Every verb is also the noun of its event (`thalo`, to walk and a walk), and every adjective is also the noun of its quality (`mioru`, beautiful and beauty). Entering a state is `kelu` with the quality before it; causing one is `ka` on `nai` or `kelu`.
 
 ## Numbers
 
@@ -71,7 +75,7 @@ Arithmetic: `[operand 1] nela [operand 2] [operation]. [result] kelai.` Operatio
 
 ## Conjunctions
 
-Coordinating: `nela` and · `thona` but · `sola` or. Subordinating: `pheo` after · `phoe` before · `whau` while · `lao` because · `shai` although · `lila` for (purpose). Every subordinator opens dependent material before the main clause: `[relator dependent clause] [main clause]`.
+Coordinating: `nela` and · `thona` but · `sola` or. Subordinating: `pheo` after · `phoe` before · `whau` while · `lao` because · `shai` although · `lila` for (purpose). Every subordinator opens dependent material before the main clause: `[relator dependent clause] [main clause]`. `pheo` and `phoe` also stand over a time phrase, which follows the subject (`melu phoe ri philo to kamo.`, the friend arrived two days ago); `lao` and `shai` also stand over a noun and keep the opening place.
 
 ## Pronouns and question words
 
