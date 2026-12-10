@@ -15,7 +15,7 @@ Notation: the diagrams use square brackets to show the span of a slot, constitue
 | Intransitive | S V | `mia nulae.` (I sleep.) |
 | Transitive | S O V | `mia nophi kealo.` (I create a story.) |
 | Copular | S PRED nai | `shelira mioru nai.` (The forest is beautiful.) |
-| With adverbial | S [Adv] O V | `mia nosa nophi kealo.` (I now create a story.) |
+| With a time word | S [time] O V | `mia nosa nophi kealo.` (I now create a story.) |
 | Question | re + statement | `re thia towhe nai.` (Are you well?) |
 | Imperative | no + predicate | `no lumani naphe.` (Help the family.) |
 | Conditional | lu A. B | `lu thia naphe. mia towhe phaelo.` (If you help, I feel well.) |
@@ -75,6 +75,6 @@ Coordinating: `nela` and · `thona` but · `sola` or. Subordinating: `pheo` afte
 
 ## Pronouns and question words
 
-`mia` 1SG · `thia` 2SG · `shia` 3SG (`lo mia` we, `lo thia` you-all, `lo shia` they) · `miso` REFL · `riso` RECP.
+`mia` 1SG · `thia` 2SG · `shia` 3SG · `hia` 3ALT, the other of two (`lo mia` we, `lo thia` you-all, `lo shia` they) · `miso` REFL · `riso` RECP.
 `sua` who · `hina` what · `wheno` when · `kua` where · `misa` why · `thela` how · `ria` how many.
 One content-question clause takes one gap-word. Reason order is `[subject] misa [other clause material]`; with a topic-dropped subject, `misa` comes first.

@@ -8,18 +8,22 @@
     "e"
   ],
   "pos": "verb",
-  "valency": "intransitive",
+  "valency": "transitive",
   "search_terms": [
     "recreation",
     "make-believe"
   ],
   "description": "Children invent a game in the garden; an adult may explore an idea simply to see what it does. 'whilie' is activity pursued for enjoyment, recreation, or open exploration rather than for a required product. It may be skilful and structured: 'riola' (labor) differs because its purpose or expected result governs the effort.",
   "articulatory_notes": "Unvoiced breath passes through rounded lips, with the back of the tongue raised, for 'wh', and the syllable opens into high front unrounded 'i'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed high front unrounded 'i'. True-mid front unrounded 'e' takes a syllable of its own, with no glide across the 'i.e' hiatus.",
-  "usage_notes": "'whilie' needs no direct object. A named game, role, place, or playmate can appear nearby; 'phea' (as) introduces a make-believe role. Noun 'whilie' covers play or one occasion of playing.",
+  "usage_notes": "'whilie' needs no direct object; a musical instrument that is played stands as one, as in 'sulai kuma whilie' (the musician plays the drum). A named game, role, place, or playmate can appear nearby; 'phea' (as) introduces a make-believe role. Noun 'whilie' covers play or one occasion of playing.",
   "examples": [
     {
       "phi": "lo lopia mua thepalu whilie.",
       "translation": "The children play in the garden."
+    },
+    {
+      "phi": "lopia nua tenere mua thepalu whilie.",
+      "translation": "The child plays with a grandparent in the garden."
     }
   ],
   "semantic_domains": {

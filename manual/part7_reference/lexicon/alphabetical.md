@@ -640,7 +640,7 @@
 | `pemaru` | hazard | /pe̞.ˈmä.ru/ | noun |
 | `pemuki` | pig | /pe̞.ˈmu.ki/ | noun |
 | `penuwha` | page | /pe̞.ˈn̪u.ʍä/ | noun |
-| `perawhi` | expose | /pe̞.ˈrä.ʍi/ | verb |
+| `perawhi` | be-exposed-to | /pe̞.ˈrä.ʍi/ | verb |
 | `perola` | rose | /pe̞.ˈro̞.lä/ | noun |
 | `pesa` | push | /ˈpe̞.sä/ | verb |
 | `pesenu` | pollute | /pe̞.ˈse̞.n̪u/ | verb |

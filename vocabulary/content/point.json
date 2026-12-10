@@ -19,11 +19,11 @@
   "examples": [
     {
       "phi": "moloi kau molupa thusemi.",
-      "translation": "The apprentice points toward the box."
+      "translation": "The apprentice points at the box."
     },
     {
       "phi": "moloi kau molupa to hi thusemi.",
-      "translation": "The apprentice pointed toward the box; I saw it."
+      "translation": "The apprentice pointed at the box; I saw it."
     }
   ],
   "semantic_domains": {

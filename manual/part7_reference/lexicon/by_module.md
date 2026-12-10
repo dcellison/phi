@@ -157,7 +157,7 @@
 | `nunoa` | forager | noun |
 | `pekira` | toxic | adjective |
 | `pemaru` | hazard | noun |
-| `perawhi` | expose | verb |
+| `perawhi` | be-exposed-to | verb |
 | `pesenu` | pollute | verb |
 | `phaluwhe` | flood | verb |
 | `pherami` | depend | verb |
@@ -270,7 +270,7 @@
 | `pekira` | toxic | adjective |
 | `pelaku` | severity | noun |
 | `pemaru` | hazard | noun |
-| `perawhi` | expose | verb |
+| `perawhi` | be-exposed-to | verb |
 | `peshiro` | infection | noun |
 | `phamori` | symptom | noun |
 | `phisuri` | sample | noun |
@@ -431,7 +431,7 @@
 | `nunoa` | forager | noun |
 | `pekira` | toxic | adjective |
 | `pemaru` | hazard | noun |
-| `perawhi` | expose | verb |
+| `perawhi` | be-exposed-to | verb |
 | `phaewhi` | studio | noun |
 | `phanu` | canvas | noun |
 | `phoselu` | power | noun |

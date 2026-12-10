@@ -14,7 +14,7 @@ Phi's phonetic system is built on three core principles:
 
 ### 2.1. Single Consonants (C)
 
-*   **p** /p/ - **p**in
+*   **p** /p/ - s**p**in
 *   **t** /t̪/ - A dental stop. The tongue tip touches the **back of the upper teeth**, not the ridge behind them.
 *   **k** /k/ - s**k**ip
 *   **m** /m/ - hi**m**

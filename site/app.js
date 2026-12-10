@@ -112,11 +112,10 @@
       return valuesScore(values, q);
     }
     if (field === "keywords")
-      return valuesScore([...(e.search_terms || []), e.concept], q);
+      return valuesScore(e.search_terms || [], q);
     if (field === "usage_and_examples")
       return valuesScore([
         e.usage_notes,
-        e.grammatical_notes,
         ...exampleValues(e),
       ], q);
     return textScore(e[field], q);

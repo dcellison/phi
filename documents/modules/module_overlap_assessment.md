@@ -4,7 +4,7 @@
 
 Since this review `shoraku` interpret has moved from Accessibility and Participation to base vocabulary under D141, and `morume` decompose from Ecological Systems and Material Life under D143; the table and counts below stand as the record of the review. The later [base vocabulary placement assessment](base_vocabulary_placement_assessment.md) classifies thirty older roots that were outside this review's source set. The [profile index](README.md) carries the current whole-lexicon totals; the counts below describe the 227 profile-pass roots.
 
-A speaker who selects Medical and Bodily Care in the lexicon explorer now sees forty-five words. The list includes the thirty roots coined for care and shared entries such as `hisophi` contaminant, `nomiki` concentration, `perawhi` expose, and `mothami` baseline. That is the practical result of this review: words that belong to care are now taught there even when another profile first gave them a lexical home.
+A speaker who selects Medical and Bodily Care in the lexicon explorer now sees forty-five words. The list includes the thirty roots coined for care and shared entries such as `hisophi` contaminant, `nomiki` concentration, `perawhi` be-exposed-to, and `mothami` baseline. That is the practical result of this review: words that belong to care are now taught there even when another profile first gave them a lexical home.
 
 ## What membership means
 
@@ -61,7 +61,7 @@ The largest first-pass corridors were Ecological and Systems with twelve assignm
 
 | Words | Also classified in | Reason |
 |---|---|---|
-| `hisophi` contaminant, `pekira` toxic, `nomiki` concentration, `perawhi` expose | Medical and Bodily Care; Work, Craft, and Repair | A clinic and a workshop may both need to say what is present, how much there is, whether it can harm a body, and who encountered it. The four words draw the same distinctions in either place. |
+| `hisophi` contaminant, `pekira` toxic, `nomiki` concentration, `perawhi` be-exposed-to | Medical and Bodily Care; Work, Craft, and Repair | A clinic and a workshop may both need to say what is present, how much there is, whether it can harm a body, and who encountered it. The four words draw the same distinctions in either place. |
 | `phisuri` sample | Medical and Bodily Care | A selected portion or observation and the limits of its representativeness are ordinary clinical and laboratory concerns. |
 | `mothami` baseline, `herani` trend, `somethi` monitor | Medical and Bodily Care; Systems and Shared Infrastructure | A temperature chart and a service log each need a chosen reference, a pattern across observations, and a way to watch change over time. Cause is a separate finding. |
 | `reteru` model | Systems and Shared Infrastructure | A purpose-bounded representation of a system belongs naturally in Systems. That module would need the word even without the ecological profile. |
