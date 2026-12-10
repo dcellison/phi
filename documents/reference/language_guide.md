@@ -10,7 +10,7 @@ It is built on these core principles:
 3.  **Radical inclusivity:** The language is fundamentally non-gendered and non-hierarchical.
 4.  **Harmony with nature:** It reflects and reinforces the connection between humans and the living world.
 5.  **Regularity and beauty:** It favors stable forms, recurring constructions, and a deliberate aesthetic while leaving actual learnability to be measured.
-6.  **Nonviolence by design:** Core vocabulary resists normalizing violence and domination, while marked exact material preserves the ability to report, testify, and critique.
+6.  **Nonviolence by design:** Core vocabulary resists normalizing violence and domination, while quotation, and source material kept beside the passage, preserve the ability to report, testify, and critique.
 
 ### 1.1. Philosophical domains
 
@@ -36,8 +36,8 @@ A learner may speak slowly while finding each vowel, and a difficult conversatio
 
 ## 2. What makes Phi special
 
-### 2.1. Sound as meaning
-Phi's lexicon uses recurring sound-symbolic associations: liquids often suggest connection, fricatives often accompany reflective concepts, and nasals often suggest grounding. These are project-internal mnemonic and aesthetic choices, not universal facts about sound or meaning.
+### 2.1. Sound kinship
+Phi assigns no meaning to a sound. Where one word is meant to be heard beside another, the two entries record it and name each other, as `sileta` (sun) and `silero` (star) share their opening. A shared run of sounds is a resemblance between words and never a root, and an entry describes how a word is spoken without picturing its meaning in the mouth.
 
 ### 2.2. Structure for mindfulness
 The Subject-Object-Verb order places arguments before the action, while the three-slot particle system announces many grammatical relationships early. Evidential particles let a speaker name the claimed source of a statement when it matters. These structures can become occasions for deliberate composition, but they do not force reflection, and verb-final order also requires listeners to retain material until the predicate arrives.

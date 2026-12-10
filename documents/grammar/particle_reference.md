@@ -6,7 +6,7 @@ This document provides a complete inventory of all particles in Phi, organized b
 
 Particles appear in a fixed order based on their slot:
 
-**[Slot 0] [Subject] [Adjuncts] [Object] [Slot 1 stack] [Verb]** — Slot 2 particles attach directly before whichever word they modify; adjunct prepositional phrases stand before the direct object (S PP O V) An adjunct that is not a clause follows an explicit subject and does not open the sentence ahead of it. A clause under `lao`, `pheo`, `phoe`, `shai`, or `whau` comes first and carries its own tense, counted from the moment of speaking; a `lila` clause carries none.
+**[Slot 0] [Subject] [Adjuncts] [Object] [Slot 1 stack] [Verb]** — Slot 2 particles attach directly before whichever word they modify; adjunct prepositional phrases stand before the direct object (S PP O V) An adjunct that is not a clause follows an explicit subject and does not open the sentence ahead of it. A clause under `lao`, `pheo`, `phoe`, `shai`, or `whau` comes first and carries its own tense, counted from the moment of speaking; so does a clause under `tei`, and a `lao` or `shai` phrase over a noun stands first as well. A `lila` clause carries no tense.
 
 Example:
 ```
@@ -48,7 +48,7 @@ IMP family help.
 ```
 lu thia naphe. mia towhe phaelo.
 COND 2SG help. 1SG well feel.
-(If you help, I will feel well.)
+(If you help, I feel well.)
 ```
 **Note**: with `ro` on the consequence the pair states a habit, English whenever (`lu pheralu lepa. lo mia mua whomu ro manolu.`), and a negated condition is unless. One past occasion is not a condition; English when takes `pheo` or `whau` there (canon: *"When" is sorted, not coined*).
 
@@ -85,7 +85,7 @@ OPT community well be.
 
 ### `pi` - Politeness Marker (POL)
 **Function**: Announces that the entire utterance is polite/respectful
-**Position**: Sentence-initial only (can combine with other Slot 0 particles)
+**Position**: Sentence-initial only. It combines with `re` and with `no` and with no other Slot 0 particle: `pi re`, `pi no`.
 **Example**:
 ```
 pi no lumani naphe.
@@ -705,6 +705,8 @@ DIST friend.
 (that friend)
 ```
 
+**Standing alone**: with no noun after them, `ha` and `ra` are this and that in any noun position (`ha mia kupela nai.`, this is my secret), `lo` makes the plural (`lo ha`, these), and before `nai` they are here and there (`mia ha nai.`, I am here). They are not the device for telling two people apart; that is `hia` (canon: *Predicative deictics*, *`hia` is the other one*).
+
 Both also stand alone, with no noun after them: `ha` (this), `ra` (that), and with `lo` the plurals `lo ha` (these) and `lo ra` (those).
 
 ### Proper Name Marker
@@ -845,6 +847,7 @@ mia miso nila.
 1SG REFL see.
 (I see myself.)
 ```
+Beside the object position it stands after a preposition (`shia neo miso to nila.`, they looked in front of themself) and before a noun as its owner (`shia miso whomu to nila.`, they saw their own home). It never supplies the subject.
 
 ### `riso` - Reciprocal Pronoun (RECP)
 **Function**: Announces mutual action between plural subjects
@@ -854,6 +857,7 @@ lo mia riso lothea.
 PL 1SG RECP love.
 (We love each other.)
 ```
+It also stands after a preposition (`lo miona lue riso to shonela.`, the people learned from each other) and as owner before the whole phrase it owns (`riso lo remo`, each other's thoughts). The subject must already be plural, by `lo`, a numeral, or coordination.
 
 ---
 
@@ -865,7 +869,7 @@ PL 1SG RECP love.
 | **1** | Verb phrase (Tense > Aspect > Voice > Evid > Modal > Neg) | `hu`, `to`, `so`, `ki`, `si`, `pa`, `te`, `ro`, `se`, `hi`, `ke`, `ti`, `ho`, `po`, `na`, `ka`, `ma` |
 | **2** | Word-level | `ku`, `tu`, `lo`, `nu`, `ko`, `mo`, `ha`, `ra`, `ne`, `sa`, `ni`, `le`, `ru`, `la`, `pe`, `mi`, `me`, `li` |
 
-**Note**: Complementizers (`whu`, `sha`/`sho`, `tha`/`tho`, `phe`/`pho`) and vocative (`kona`) are not particles—see `complementizer_reference.md`.
+**Note**: Complementizers (`whu`, `sha`/`sho`, `she`/`sho`, `tha`/`tho`, `phe`/`pho`) and vocative (`kona`) are not particles—see `complementizer_reference.md`.
 
 ---
 
