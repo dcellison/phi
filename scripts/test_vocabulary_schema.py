@@ -116,6 +116,26 @@ class VocabularySchemaTests(unittest.TestCase):
             [],
         )
 
+    def test_shape_report_counts_ending_and_opening(self):
+        self.assertEqual(validate_examples.word_ending(["ke", "lu"]), "elu")
+        self.assertEqual(validate_examples.word_ending(["phe", "lu", "i"]), "ui")
+        self.assertIsNone(validate_examples.word_ending(["she"]))
+        content = {
+            "kelu": ["ke", "lu"],
+            "shelu": ["she", "lu"],
+            "kelome": ["ke", "lo", "me"],
+            "noa": ["no", "a"],
+        }
+        lines = validate_examples.shape_report(content, "kemelu")
+        self.assertEqual(len(lines), 3)
+        self.assertIn("Ending -elu: 2 other content word(s)", lines[0])
+        self.assertIn("Opening ke-: 2 other content word(s)", lines[1])
+        self.assertIn("First sound k: 2 other content word(s)", lines[2])
+        # A word already in the lexicon is left out of its own counts.
+        self.assertIn("Ending -elu: 1 other", validate_examples.shape_report(content, "kelu")[0])
+        # A one-syllable form has no ending to report.
+        self.assertEqual(validate_examples.shape_report(content, "she"), [])
+
     def test_part_of_speech_is_one_scalar_value(self):
         entry = copy.deepcopy(self.by_word["sileta"])
         entry["pos"] = [entry["pos"]]

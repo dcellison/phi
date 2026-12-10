@@ -122,7 +122,7 @@ A new lexical form must:
 Run both collision tools before settling a form:
 
 ```bash
-python3 scripts/validate_examples.py neighbors CANDIDATE
+python3 scripts/validate_examples.py neighbors CANDIDATE   # also reports how full the ending and opening are
 python3 scripts/audit_phonetic_neighbors.py --candidate CANDIDATE
 ```
 
