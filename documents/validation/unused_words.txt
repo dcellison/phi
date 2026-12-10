@@ -8,7 +8,7 @@
 # The ledger is a measurement. It blocks no coinage.
 #
 # content words: 1226
-# never used: 164 (base 152, module 12)
+# never used: 163 (base 151, module 12)
 #
 # Columns: word, gloss, part of speech, modules (or base).
 
@@ -155,7 +155,6 @@ thonai	responsible	adjective	base
 thorae	facilitator	noun	commons-and-collective-governance
 thuo	prosper	verb	base
 thuroi	resilient	adjective	base
-tiale	able	adjective	base
 tilari	keen	adjective	base
 tiliku	bicycle	noun	base
 tipika	fingernail	noun	base

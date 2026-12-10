@@ -23,6 +23,8 @@ This page is the registry for those builds. The left column is what you want to 
 | something else, someone else | `tasa` with `thena` or `miona` | `re thia tasa thena rinu.` (Do you want anything else?) |
 | the other one, with no noun | the pronoun `hia` | `wheo seu lopia to haolu. hia to hola.` (The elder spoke to the child. The child laughed.) |
 | a different one | `phirae` | `mia phirae ruela rinu.` (I want a different path.) |
+| both | the numeral with a deictic | `ha ri melu to shua.` (Both friends came.) |
+| all three | the same, with the count | `ha ta shao lopia to shua.` (All three children came.) |
 
 English "another" is three words in Phi. One more of the same is `ture`, one unlike this is `phirae`, and the one left over is `tasa`.
 

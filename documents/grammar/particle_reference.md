@@ -211,6 +211,7 @@ mia ro theo.
 Active:  mia nophi kealo.    (I create the story.)
 Passive: nophi se kealo.     (The story is created.)
 ```
+**Note**: a passive names no doer. When the doer is said the sentence is active, with `ko` on the thing affected where that is the point: `lopia ko shelu to theo.` (It was the book the child read.) A `lue` phrase in a passive clause gives where something comes from, never who did it (canon: *A passive names no doer*).
 
 #### `ka` - Causative Voice (CAUS)
 **Function**: Announces that the subject causes someone/something else to do the action — a voice particle: like `se`, it restructures who acts and claims nothing about certainty or obligation
@@ -437,6 +438,9 @@ Some meanings want a scope the stack does not give. Each has a settled way of be
 | need not | the freedom periphrasis: `thia lila whepu ralu nai.` (You need not go.) |
 | may not, not necessarily | the possibility frame: `tha shia so ma shua tho po nai.` (They may not come.) |
 | may have | the same frame over a past clause: `tha shia to whepu tho po nai.` (They may have left.) |
+| begin to be able, become free or obliged | the modal adjective frame closed by `kelu`: `mia lila theo tiale kelu.` (I am becoming able to read.) |
+| used to be able, an aspect over a modality | the same frame with the aspect before `nai`: `mia lila thalo tiale to ro nai.` (I used to be able to walk.) |
+| make someone able, free, or obliged | the same frame with `ka nai`: `mia lopia lila nulae tiale ka nai.` (I made the child able to sleep.) |
 | make someone not do | a verb of its own, or two clauses |
 | a habit that belongs to the ones made to act | the aspect goes into a clause of its own (canon, *Aspect under `ka` describes the causing*) |
 | never or seldom, as a habit of not doing | a quantifier over time with the plain verb: `mia mawha thimu ha shane.` (I never tell this.) |
@@ -516,7 +520,7 @@ mia remo hu remo.
 1SG think PRED think.
 (I think a thought.)
 ```
-A pronoun that would repeat takes `miso` or `hia` in its second place, and kinship uses `tenere` (grandparent) in place of a stacked `phao`.
+A pronoun that would repeat takes `miso` or `hia` in its second place, and kinship uses `tenere` (grandparent) in place of a stacked `phao`. "This is here" names its thing: `ha thena ha nai.` Where the head of a relative clause would repeat the clause's own verb as its event noun, a possessor says it instead: `phao kimopa mioru nai.` (The parent's photograph is beautiful.) Words quoted inside `sha … sho` or `she … sho` are the quoted speaker's and stand as they were said.
 
 ### Number
 

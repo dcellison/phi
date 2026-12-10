@@ -886,6 +886,51 @@ class SentenceParserTest(unittest.TestCase):
                 self.assertValid(text)
         self.assertInvalid("no tu thia theo.", "PHS123")
 
+    def test_the_modal_adjective_frame_takes_nai_or_kelu(self):
+        for text in (
+            "mia lila theo tiale kelu.",
+            "thia lila whepu ralu to kelu.",
+            "mia lila thalo tiale to ro nai.",
+            "mia lopia lila nulae tiale ka nai.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        self.assertInvalid("mia lila theo mioru kelu.", "PHS061")
+
+    def test_tha_holds_a_statement_only(self):
+        for text in (
+            "shia tha no whepu tho to haolu.",
+            "shia tha su sila towhe nai tho to haolu.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS087")
+        for text in (
+            "shia sha no whepu sho to haolu.",
+            "shia tha mia na whepu tho to haolu.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+
+    def test_a_quotation_may_name_an_event_noun(self):
+        for text in (
+            "mia sha lia sho remo phelu.",
+            "mia sha shea sho thekiro to nila.",
+            "shia sha shea sho haolu.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        self.assertInvalid("mia sha lia sho nila.", "PHS081")
+
+    def test_a_condition_governs_a_sentence_and_not_a_call(self):
+        for text in (
+            "lu pheralu lepa. kona melu.",
+            "lu pheralu lepa. lia.",
+            "lu pheralu lepa. kona melu. no whepu.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS031")
+        self.assertValid("kona melu. lu pheralu lepa. no whepu.")
+
     def test_an_object_on_an_intransitive_verb_is_advised(self):
         self.assertAdvisories("mia ku lopia nulae.", [("PHL006", "ku")])
         self.assertAdvisories("lopia to se nulae.", [("PHL006", "se")])
