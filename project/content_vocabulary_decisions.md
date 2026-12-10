@@ -114,6 +114,7 @@ The register is a memory aid, not proof that Phi has no other gaps. An unnoticed
 | [One root or two](#one-root-or-two) | complete | closed | 3 |
 | [Metaphor splits](#metaphor-splits) | complete | closed | 8 |
 | [Gender descriptions](#gender-descriptions) | complete | closed | 5 |
+| [Praise and appearance](#praise-and-appearance) | complete | closed | 4 |
 
 ## Core material qualities
 
@@ -1146,6 +1147,15 @@ No lexical question from this batch remains outside an explicit coverage decisio
 | `CV-GENDER-03` | nonbinary, as a person's stated gender | Implemented | base community vocabulary, an adjective before a person or kin noun | Words: `lahi`. With two words only, anyone else could describe themselves only by negating both. `lahi` reports a gender that is neither a woman's nor a man's, or both, or between them, as the person states it; a more exact self-description stays in the person's own term beside the Phi. By the maintainer's rulings of 2026-12-09: Phi may state a person's gender as a description, with three words, and he chose the form. |
 | `CV-GENDER-04` | woman, man, girl, boy, mother, father, sister, brother, daughter, and son | Compositional | a gender adjective before base `miona`, `lopia`, `phao`, `lomea`, or `phomila` | `hune miona`, `somo miona`, `hune lopia`, `somo phao`, `hune lomea`, `somo phomila`. Each is the unmarked person or kin noun with `hune` or `somo` before it. The nouns stay unmarked, so no gendered class of person enters the lexicon, and the search terms mother, father, girl, boy, daughter, and son now lead to `phao`, `lopia`, and `phomila`. |
 | `CV-GENDER-05` | bodily sex in animals and plants, as in ewe, hen, or bull | Deferred | base nature vocabulary or the queued anatomy effort | When the queued effort on sexual and reproductive anatomy takes it up, or a text turns on an animal's sex. The three gender adjectives report what a person says and are not defined by a body, so they do not name the sex of an animal or a plant. Nothing in the present texts turns on one. |
+
+## Praise and appearance
+
+| ID | Concept | Status | Placement | Decision or return condition |
+|---|---|---|---|---|
+| `CV-ORD-96` | splendid | Implemented | base aesthetic vocabulary, beside `mioru` | Words: `tonothe`. The texts render splendid, magnificent, and grand as `ru mioru` (very beautiful), which loses what impresses by scale or display. Adjective `tonothe` takes that sense, and `mioru` keeps beauty at any size. By the maintainer's ruling of 2026-12-09, who chose the form. |
+| `CV-ORD-97` | charming | Implemented | base aesthetic vocabulary, beside `mioru` and `nirelo` | Words: `lisale`. Charming and delightful became `ru mioru` or `ru whelao` in the texts. Adjective `lisale` is for what pleases by its manner or a small grace; `mioru` judges form and `nirelo` reports the pleasure felt. By the maintainer's ruling of 2026-12-09, who chose the form. |
+| `CV-ORD-98` | appearance, looks, and the look on a face | Implemented | base physical vocabulary, beside `kire` | Words: `tesare`. `kire` (shape) served for looks, expression, style, and bearing, two dozen times in one chapter of the novel. Noun `tesare` is how a person or thing looks to the eye, and `kire` keeps shape and form. The look on a face is `menoa tesare`. By the maintainer's ruling of 2026-12-09, who chose the form. |
+| `CV-ORD-99` | pretty and handsome | Compositional | base `mioru` | `mioru miona`, `thiku mioru perola`. Both are `mioru` (beautiful), which the search terms pretty and handsome already lead to. The assessment's list of flattened praise named them beside splendid and charming; they were not offered for coinage, since neither says more than beautiful does of a person or a small thing. |
 
 ## Prompt sources
 

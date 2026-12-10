@@ -63,6 +63,7 @@ In the next table, **DONE** means implemented, documented, and verified at the l
 | One root or two | **DONE** | Of the eight pairs the November 2026 assessment listed, three second roots are retired: health is `wholumi` (healthy) in noun position, strength is `kema` (strong) in noun position, and intuitive is the event noun of `hirune` (intuit) before another noun. Five pairs stand, each with its reason in the entries. |
 | Metaphor splits | **DONE** | Eight words that carried an English metaphor beside their plain sense each give the second sense to a new base word: `tumaru` (difficult), `tamosu` (burdensome), `tilari` (keen), `seroha` (flattering), `hosala` (encompassing), `tholime` (profound), `tiroha` (daytime), and `tunule` (stopper). |
 | Gender descriptions | **DONE** | Three base adjectives report a person's stated gender: `hune` (female), `somo` (male), and `lahi` (nonbinary). Woman, man, girl, boy, and the gendered kin words are compositions over the unmarked nouns. |
+| Praise and appearance | **DONE** | Two base adjectives stand beside `mioru`: `tonothe` (splendid) and `lisale` (charming). Base noun `tesare` (appearance) takes looks and the look on a face from `kire`. |
 | Core speech and conversation | **DONE** | Fourteen inherited base verbs now use the target prose contract. Their speech distinctions remain covered, while a direct verb for meeting another person has its own open decision. |
 | Knowledge, understanding, belief, and memory | **DONE** | Six inherited base verbs now use the target prose contract. Knowledge, comprehension, belief, memory, forgetting, and recognition remain distinct; losing or misplacing a held thing no longer hides among them. |
 | Attention, observation, reflection, and imagination | **DONE** | Eight inherited base verbs now use the target prose contract. Directed attention, observation, reflection, contemplation, meditation, intuition, imagination, and dreaming remain distinct, and base `mewhali` now names sustained interest. |
@@ -2124,6 +2125,19 @@ Section 2.4 of the November 2026 assessment found gender to be the costliest ref
 
 The batch adds three base roots and search terms on `phao`, `lopia`, and `phomila`. Canon keeps its refusal of gendered person nouns and pronouns. No text changes: the lines whose source names a gender are listed in `project/deferred_questions.md`.
 
+## Praise and appearance
+
+Section 6.1 of the November 2026 assessment found that the novel renders splendid, charming, lovely, pretty, and handsome all as `ru mioru` or `ru whelao`, and that `kire` (shape) serves for looks, expression, kind, style, and build. Kind already had `rese`. The maintainer was offered splendid, charming, and appearance on 2026-12-09, ruled for all three, and chose each form.
+
+| Conceptual test | Present resources or decision | Status | Finding |
+|---|---|---|---|
+| Splendid | new base `tonothe` and `CV-ORD-96` | **IMPLEMENTED** | What impresses by scale or richness of display. `mioru` keeps beauty at any size. |
+| Charming | new base `lisale` and `CV-ORD-97` | **IMPLEMENTED** | What pleases by manner or a small grace. `nirelo` keeps the pleasure felt. |
+| Appearance, looks, the look on a face | new base `tesare` and `CV-ORD-98` | **IMPLEMENTED** | `kire` keeps shape and form. The look on a face is `menoa tesare`. |
+| Pretty and handsome | `CV-ORD-99` | **COMPOSITIONAL** | Both are `mioru`, which their search terms already reach. |
+
+The batch adds three base roots and one sentence each to the entries for `kire` and `mioru`. It changes no text: the lines that use `ru mioru` or `kire` in a sense that moved are listed in `project/deferred_questions.md`.
+
 ## Resolved review decisions
 
 Corpus pressure and the sharper semantic map support four base roots. None carries a module field because each distinction belongs in ordinary material, household, ecological, and reflective speech.
@@ -2215,4 +2229,4 @@ The gate applies only to content vocabulary. Phi's closed grammar remains closed
 
 ## Resume point
 
-The decision queue is closed. The register holds 127 implemented decisions and 179 compositional decisions. It also preserves 32 deferrals with return conditions, 44 source boundaries, 4 deliberate refusals, and the closed record of the seven ordinary words the maintainer set aside; no candidate is open or accepted but unfinished. All eight module paths and all 1,355 lexicon entries follow the target prose contract. D146 renamed forty-three roots to separate close pairs without changing any decision; this ledger and the register give the new forms. D148 did the same for three more. Eighteen post-migration literary retrofits complete the shelf, including the cross-chapter arch repair, the manure correction in *News from Nowhere* chapter 5, and the grain-work additions for Gibran's *On Love*. All seven manual parts, the primer, and all nine pamphlets have completed their teaching-corpus passes. Continue the D102 text certification queue, then translate *News from Nowhere* chapter 7. A passage changes only when expanded vocabulary genuinely improves it; changing English lexicon prose alone is not a reason to reopen Phi text.
+The decision queue is closed. The register holds 130 implemented decisions and 180 compositional decisions. It also preserves 32 deferrals with return conditions, 44 source boundaries, 4 deliberate refusals, and the closed record of the seven ordinary words the maintainer set aside; no candidate is open or accepted but unfinished. All eight module paths and all 1,355 lexicon entries follow the target prose contract. D146 renamed forty-three roots to separate close pairs without changing any decision; this ledger and the register give the new forms. D148 did the same for three more. Eighteen post-migration literary retrofits complete the shelf, including the cross-chapter arch repair, the manure correction in *News from Nowhere* chapter 5, and the grain-work additions for Gibran's *On Love*. All seven manual parts, the primer, and all nine pamphlets have completed their teaching-corpus passes. Continue the D102 text certification queue, then translate *News from Nowhere* chapter 7. A passage changes only when expanded vocabulary genuinely improves it; changing English lexicon prose alone is not a reason to reopen Phi text.

@@ -354,7 +354,7 @@
 | `whosanu` | absorb | a receiving body taking material into itself |
 | `whunei` | breathe | breathing as a continuing bodily act |
 
-## aesthetic (73)
+## aesthetic (75)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -372,6 +372,7 @@
 | `lina` | string (instrument) | a tensioned strand whose vibration produces musical sound |
 | `liro` | green | green color on living and made surfaces |
 | `liru` | fabric | textile structure whose weave, texture, and drape shape visual work |
+| `lisale` | charming | pleasure taken in a manner or a small grace |
 | `loriphi` | rainbow | a naturally ordered display of visible colours |
 | `lowhi` | vine | a living source of curving lines shaped by growth and support |
 | `luwhae` | graceful | flowing movement or form perceived as graceful |
@@ -421,6 +422,7 @@
 | `thiro` | serene | visible or audible composure in a person, scene, or work |
 | `thurai` | vibrant | strongly perceptible intensity in colour, sound, movement, or a scene |
 | `tinoa` | dye | a substance used to establish colour within a material |
+| `tonothe` | splendid | admiration for scale or for richness of display |
 | `tukoni` | sour | an acidic taste encountered in food and drink |
 | `tusoe` | bitter | bitterness encountered and sometimes sought in food, drink, or medicine |
 | `whekelu` | magic | magic as a frame within story, performance, or imaginative art |
@@ -1715,7 +1717,7 @@
 | `whotami` | shrub | a usually low woody plant with several stems near the ground |
 | `whunei` | breathe | respiration among living organisms in their surrounding medium |
 
-## physical (534)
+## physical (535)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -2140,6 +2142,7 @@
 | `teneki` | tight | held, stretched, or fitted so closely that nothing gives |
 | `tenoa` | tool | a tangible implement handled by a user |
 | `teru` | process | material passing through a set of operations |
+| `tesare` | appearance | how a body or a thing looks to the eye |
 | `teshilo` | steel | an iron-based alloy whose properties depend on composition and processing |
 | `tesu` | iron | a reactive metallic element and the main constituent of many ferrous materials |
 | `thalo` | walk | alternating bodily support on the feet |

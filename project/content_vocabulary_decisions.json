@@ -1314,6 +1314,18 @@
         "CV-GENDER-04",
         "CV-GENDER-05"
       ]
+    },
+    {
+      "id": "praise-and-appearance",
+      "heading": "Praise and appearance",
+      "migration_status": "complete",
+      "decision_status": "closed",
+      "candidate_ids": [
+        "CV-ORD-96",
+        "CV-ORD-97",
+        "CV-ORD-98",
+        "CV-ORD-99"
+      ]
     }
   ],
   "candidates": [
@@ -7871,6 +7883,74 @@
       "revisit_when": "the queued effort on sexual and reproductive anatomy takes it up, or a text turns on an animal's sex",
       "batches": [
         "gender-descriptions"
+      ]
+    },
+    {
+      "id": "CV-ORD-96",
+      "concept": "splendid",
+      "status": "implemented",
+      "placement": "base aesthetic vocabulary, beside `mioru`",
+      "summary": "The texts render splendid, magnificent, and grand as `ru mioru` (very beautiful), which loses what impresses by scale or display. Adjective `tonothe` takes that sense, and `mioru` keeps beauty at any size. By the maintainer's ruling of 2026-12-09, who chose the form.",
+      "implementation": {
+        "words": [
+          "tonothe"
+        ],
+        "files": [
+          "vocabulary/content/splendid.json"
+        ]
+      },
+      "batches": [
+        "praise-and-appearance"
+      ]
+    },
+    {
+      "id": "CV-ORD-97",
+      "concept": "charming",
+      "status": "implemented",
+      "placement": "base aesthetic vocabulary, beside `mioru` and `nirelo`",
+      "summary": "Charming and delightful became `ru mioru` or `ru whelao` in the texts. Adjective `lisale` is for what pleases by its manner or a small grace; `mioru` judges form and `nirelo` reports the pleasure felt. By the maintainer's ruling of 2026-12-09, who chose the form.",
+      "implementation": {
+        "words": [
+          "lisale"
+        ],
+        "files": [
+          "vocabulary/content/charming.json"
+        ]
+      },
+      "batches": [
+        "praise-and-appearance"
+      ]
+    },
+    {
+      "id": "CV-ORD-98",
+      "concept": "appearance, looks, and the look on a face",
+      "status": "implemented",
+      "placement": "base physical vocabulary, beside `kire`",
+      "summary": "`kire` (shape) served for looks, expression, style, and bearing, two dozen times in one chapter of the novel. Noun `tesare` is how a person or thing looks to the eye, and `kire` keeps shape and form. The look on a face is `menoa tesare`. By the maintainer's ruling of 2026-12-09, who chose the form.",
+      "implementation": {
+        "words": [
+          "tesare"
+        ],
+        "files": [
+          "vocabulary/content/appearance.json"
+        ]
+      },
+      "batches": [
+        "praise-and-appearance"
+      ]
+    },
+    {
+      "id": "CV-ORD-99",
+      "concept": "pretty and handsome",
+      "status": "compositional",
+      "placement": "base `mioru`",
+      "summary": "Both are `mioru` (beautiful), which the search terms pretty and handsome already lead to. The assessment's list of flattened praise named them beside splendid and charming; they were not offered for coinage, since neither says more than beautiful does of a person or a small thing.",
+      "expressions": [
+        "mioru miona",
+        "thiku mioru perola"
+      ],
+      "batches": [
+        "praise-and-appearance"
       ]
     }
   ],

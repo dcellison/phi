@@ -8,7 +8,7 @@
 *Content words appear under their listed lexical class. A rule-supplied event or quality noun does not add another class to the entry. Function words are grouped by grammatical class.*
 
 
-## adjective (238)
+## adjective (240)
 
 | Word | Gloss |
 |---|---|
@@ -58,6 +58,7 @@
 | `limu` | young |
 | `liro` | green |
 | `liroa` | playful |
+| `lisale` | charming |
 | `loetha` | open (receptive) |
 | `lokane` | accessible |
 | `lori` | vital |
@@ -218,6 +219,7 @@
 | `tilari` | keen |
 | `tinako` | rigid |
 | `tiso` | sharp |
+| `tonothe` | splendid |
 | `towhe` | well |
 | `tukoni` | sour |
 | `tulawhe` | reversible |
@@ -335,7 +337,7 @@
 | `thela` | how |
 | `wheno` | when |
 
-## noun (599)
+## noun (600)
 
 | Word | Gloss |
 |---|---|
@@ -817,6 +819,7 @@
 | `temu` | guild |
 | `tenoa` | tool |
 | `terura` | system |
+| `tesare` | appearance |
 | `teshilo` | steel |
 | `tesu` | iron |
 | `tewhema` | partner |
