@@ -141,6 +141,11 @@ class ReadingCounterTests(unittest.TestCase):
         self.assertEqual(3, self.counts("tu phao lopia shelu theo.")[0])
         self.assertEqual((1, 1), self.counts("tu phao ku lopia shelu theo."))
 
+    def test_the_verb_opener_separates_object_from_manner(self):
+        self.assertEqual(2, self.counts("shia whelao thumela.")[0])
+        self.assertEqual((1, 1), self.counts("shia hu whelao thumela."))
+        self.assertEqual(1, self.counts("shia whelao hu thumela.")[0])
+
     def test_a_lone_deictic_ends_its_phrase(self):
         for text in (
             "ha ra to nila.",

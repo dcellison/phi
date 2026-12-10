@@ -105,7 +105,31 @@ These particles appear **before the verb** and announce temporal, aspectual, evi
 
 **Tense > Aspect > Voice > Evidentiality > Modality > Negation**
 
-Each rank admits at most one particle per clause; the single ruled pairing is voice's `se ka`, the passive of a causative (canon, *One per rank*).
+Each rank admits at most one particle per clause; the single ruled pairing is voice's `se ka`, the passive of a causative (canon, *One per rank*). The optional opener `hu` may take the tense place instead of `to` or `so`.
+
+### The verb opener
+
+#### `hu` - Verb Phrase Opener (PRED)
+**Function**: Announces that the verb phrase begins here; claims no time
+**Usage**: Optional. `hu` takes the first place in the Slot 1 stack, where `to` or `so` would stand, and never stands with either. Other Slot 1 particles follow it in their ranks. A word before it is an argument or an adjunct; an adjective after it gives the manner of the act.
+**Example**:
+```
+shia whelao hu thumela.
+3SG good PRED teach.
+(They teach goodness.)
+```
+```
+shia hu whelao thumela.
+3SG PRED good teach.
+(They teach well.)
+```
+After a relative clause it keeps two verbs apart, and because it claims no time it also stands in a command or a purpose clause:
+```
+mia whu thia to kealo hu theo.
+1SG REL 2SG PST create PRED read.
+(I read what you created.)
+```
+**Note**: by sound `hu` is one vowel from `hi` and `ho`, later in the same stack, and one breath from `whu` (canon: *`hu` opens the verb phrase*).
 
 ### Tense Particles
 
@@ -340,6 +364,8 @@ Four pairs of Slot 1 particles can make opposite claims from the same place, so 
 | `ki` / `si` | complete / in progress | the first sound: a stop against a hiss |
 | `hi` / `ho` | witnessed / assumed | the vowel: front and unrounded against back and rounded |
 | `ka` / `ke` | causative / inferential | the vowel: `a` against `e` |
+
+The opener `hu` adds one more pair to say with care: it is one vowel from `hi` and `ho`, so a mishearing adds or drops a source claim.
 
 `ka` and `ke` are the closest, and both can fit the same words. `ku` before the caused participant leaves only the causative reading:
 ```
@@ -798,7 +824,7 @@ PL 1SG RECP love.
 | Slot | Function | Examples |
 |------|----------|----------|
 | **0** | Sentence frame | `re`, `no`, `lu`, `lu he`, `su`, `pi` |
-| **1** | Verb phrase (Tense > Aspect > Voice > Evid > Modal > Neg) | `to`, `so`, `ki`, `si`, `pa`, `te`, `ro`, `se`, `hi`, `ke`, `ti`, `ho`, `po`, `na`, `ka`, `ma` |
+| **1** | Verb phrase (Tense > Aspect > Voice > Evid > Modal > Neg) | `hu`, `to`, `so`, `ki`, `si`, `pa`, `te`, `ro`, `se`, `hi`, `ke`, `ti`, `ho`, `po`, `na`, `ka`, `ma` |
 | **2** | Word-level | `ku`, `tu`, `lo`, `nu`, `ko`, `mo`, `ha`, `ra`, `ne`, `sa`, `ni`, `le`, `ru`, `la`, `pe`, `mi`, `me`, `li` |
 
 **Note**: Complementizers (`whu`, `sha`/`sho`, `tha`/`tho`, `phe`/`pho`) and vocative (`kona`) are not particles—see `complementizer_reference.md`.

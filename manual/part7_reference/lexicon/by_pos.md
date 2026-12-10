@@ -951,7 +951,7 @@
 | `ri` | two |
 | `ta` | one |
 
-## particle (40)
+## particle (41)
 
 | Word | Gloss |
 |---|---|
@@ -959,6 +959,7 @@
 | `he` | IRR |
 | `hi` | DIR |
 | `ho` | ASSUM |
+| `hu` | PRED |
 | `ka` | CAUS |
 | `ke` | INFER |
 | `ki` | PFV |

@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1363 words.*
+*1364 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -82,6 +82,7 @@
 | `howhela` | receive | /ho̞.ˈʍe̞.lä/ | verb |
 | `howheli` | wind | /ho̞.ˈʍe̞.li/ | noun |
 | `howhenu` | weather | /ho̞.ˈʍe̞.n̪u/ | noun |
+| `hu` | PRED | /ˈhu/ | particle |
 | `hune` | female | /ˈhu.n̪e̞/ | adjective |
 | `hurao` | patient | /hu.ˈrä.o̞/ | adjective |
 | `hureki` | dirty | /hu.ˈre̞.ki/ | adjective |

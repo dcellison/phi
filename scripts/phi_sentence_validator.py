@@ -60,6 +60,9 @@ NOMINAL_RELATORS = frozenset({"lao", "shai"})
 # as a relator's does, and ends at its own verb.
 CLAUSAL_PREPOSITIONS = frozenset({"tei"})
 
+# The verb opener stands where a tense particle would and claims no time.
+VERB_OPENER = "hu"
+
 SLOT2_OUTER = frozenset({"me", "li"})
 SLOT2_DEIXIS = frozenset({"ha", "ra"})
 SLOT2_QUANTITY = frozenset({"lo"})
@@ -1228,6 +1231,14 @@ class PhiParser:
             if rank == "voice" and words == ["se", "ka"]:
                 continue
             if len(members) > 1:
+                if rank == "tense" and VERB_OPENER in words:
+                    self._error(
+                        "PHS101",
+                        "hu takes the place of to or so at the head of the Slot 1 "
+                        "stack, so it stands with neither",
+                        members[1][1],
+                    )
+                    continue
                 self._error(
                     "PHS101",
                     f"Slot 1 admits one {rank} particle per clause",
@@ -1934,6 +1945,10 @@ class PhiParser:
             return None
         word = self._word(index)
         if self.lexicon.pos(word) != "adjective":
+            return None
+        # The verb opener is said for this purpose: a speaker who puts hu after
+        # the adjective has placed it outside the verb phrase by choice.
+        if self._word(stack_start) == VERB_OPENER:
             return None
 
         # A word that marks a noun phrase settles the reading: the adjective is

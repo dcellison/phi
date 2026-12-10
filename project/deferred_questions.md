@@ -12,10 +12,6 @@ Phi needs ordinary, respectful language for sexual and reproductive anatomy. Con
 
 The effort will inventory existing body, birth, consent, and Medical vocabulary, then decide which distinctions belong in base vocabulary, an optional module, a registered compound, or separately preserved source terminology. Anatomy cannot be assigned to gender by default, and one common body cannot become the standard against which others are treated as deviations. Bodily sex in animals and plants (`CV-GENDER-05`) waits for this effort; the three gender adjectives of D173 report a person's statement and do not name it.
 
-### Optional subject and verb particles
-
-Status: Ruled on 2026-12-10. The subject particle `tu` is built (D185); the verb opener `hu` follows as D186, and this section leaves the ledger with it.
-
 ### Adjacent repeated words
 
 Status: Open design question, raised by the maintainer on 2026-11-24 and deliberately left for a later discussion.
@@ -34,7 +30,7 @@ Status: Parked with the rest of the teaching pass, by the maintainer's instructi
 
 D134 added a thirty-ninth particle. Canon, the references, and the manual teach it. These pages still say thirty-eight or give a particle inventory without it: `short_road.md` (the section heading "Thirty-eight particles keep their places", which `scripts/build_site.py` also pins), `primer/30_this_one_only_this_one.md` and `primer/README.md`, the Three Slots pamphlet (`00_title.md`, the Slot 2 pages, and `12_appendix.md`), `pamphlets/README.md`, and `pamphlets/catalogue.json`. The primer teaches no lesson on `ku`, and the Pronouns and Relative Clauses pamphlets do not mention it.
 
-D185 adds a fortieth particle, the subject opener `tu`. Canon, the entry, the particle reference, the particle finder, and the quick reference teach it. No teaching page shows it yet, and every page listed above that counts particles is now two behind.
+D185 and D186 add a fortieth and a forty-first particle, the subject opener `tu` and the verb opener `hu`. Canon, the entries, the particle reference, the particle finder, and the quick reference teach them. No teaching page shows either yet, and every page listed above that counts particles is now three behind. The manual's chapter on building sentences is where the three openers (`tu`, `ku`, `hu`) would be taught together.
 
 ### Teaching pages that do not yet know `hia`
 
