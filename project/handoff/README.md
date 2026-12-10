@@ -1,6 +1,6 @@
 # Phi continuation handoff
 
-This directory is the transfer package for continuing Phi after 17 July 2026. It was first assembled from the live repository after pull request #418 merged and its account of where the work stands was last made true on 10 December 2026, after pull request #783 and decision D193. It records the current position, the working method, the tools, and the maintainer's standing instructions that are easy to lose when a conversation ends.
+This directory is the transfer package for continuing Phi after 17 July 2026. It was first assembled from the live repository after pull request #418 merged and its account of where the work stands was last made true on 10 December 2026, after pull request #783 and decision D194. It records the current position, the working method, the tools, and the maintainer's standing instructions that are easy to lose when a conversation ends.
 
 This package is a map, not a new authority. When anything here disagrees with a live source, follow the authority order in [`canon.md`](../../canon.md), repair this package, and record a language decision where the disagreement is substantive.
 
@@ -20,7 +20,7 @@ Do not use `archive/` as current evidence. It preserves history, including appro
 
 ## Where the work stopped
 
-This section was last made true on 10 December 2026, after decision D193. For anything later, read [`project/development_log.md`](../development_log.md) from its newest row.
+This section was last made true on 10 December 2026, after decision D194. For anything later, read [`project/development_log.md`](../development_log.md) from its newest row.
 
 **The language.** The vocabulary migration is complete: every lexicon entry is target-shaped, all eight optional modules have complete learning paths, and the decision register has no open or accepted-but-unimplemented item. The grammar is closed, and since November 2026 the maintainer has reopened it deliberately several times. The optional openers `ku` (object), `tu` (subject), and `hu` (verb phrase) mark where a phrase begins. `hia` is a second third-person pronoun, and `miso` and `riso` reach beyond the object. `she … sho` quotes speech that is not Phi, and a quotation may stand before a noun it names. A `lu` condition governs exactly the next sentence. Canon also rules whose source an evidential names, the three layers of Slot 1 scope, a valency for every verb, and that no word stands beside itself. Plain `w` is gone, and Phi has one pronunciation. Canon holds each ruling, and the log's rows from D130 on hold the record.
 

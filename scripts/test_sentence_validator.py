@@ -842,6 +842,50 @@ class SentenceParserTest(unittest.TestCase):
                 self.assertValid(text)
         self.assertInvalid("mia roe ku wholea kati.", "PHS118")
 
+    def test_the_degree_of_a_comparison(self):
+        # Canon, Slot 2 nests: ru mo and la mo are fixed pairs.
+        for text in (
+            "shia ru mo whelao nai.",
+            "ha shiro la mo whalo nai.",
+            "shiro sheo whomu ru mo raelu nai.",
+            "ha thepalu mo ko mioru nai.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        for text in (
+            "shia pe mo whelao nai.",
+            "shia mi mo whelao nai.",
+            "shia mo ru whelao nai.",
+            "shia ru la whelao nai.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS112")
+
+    def test_no_evidential_where_nothing_is_claimed(self):
+        # Canon, Whose source an evidential names.
+        for text in (
+            "no shelu hi theo.",
+            "pi no thia ti shua.",
+            "su shia hi shua.",
+            "lila mia ke shonela mia theo.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS124")
+        for text in (
+            "lu shia to ke whepu. mia so manolu.",
+            "re shia to hi whepu.",
+            "mia phe shia to hi whepu pho to thilou.",
+            "lila mia tha shia to ke whepu tho sano mia theo.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+
+    def test_a_command_may_speak_the_one_addressed(self):
+        for text in ("no thia theo.", "no lo thia whepu.", "pi no lo thia shua."):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        self.assertInvalid("no tu thia theo.", "PHS123")
+
     def test_an_object_on_an_intransitive_verb_is_advised(self):
         self.assertAdvisories("mia ku lopia nulae.", [("PHL006", "ku")])
         self.assertAdvisories("lopia to se nulae.", [("PHL006", "se")])

@@ -595,6 +595,7 @@ class PhiParser:
             allow_gap=allow_gap,
             direct_question=any(node.value == "re" for node in frame_nodes),
             command=any(node.value == "no" for node in frame_nodes),
+            wish=any(node.value == "su" for node in frame_nodes),
         )
         if core is None:
             return None
@@ -691,6 +692,12 @@ class PhiParser:
             if len(self.diagnostics) != checkpoint:
                 del self.diagnostics[checkpoint:]
                 continue
+            if relator == "lila":
+                inner = self._nested_mask(start + 1, split)
+                self._refuse_evidential(
+                    [index for index in range(start + 1, split) if index not in inner],
+                    "a purpose clause claims nothing",
+                )
             return SyntaxNode(
                 "adverbial-clause",
                 start,
@@ -776,6 +783,7 @@ class PhiParser:
         allow_gap: bool,
         direct_question: bool = False,
         command: bool = False,
+        wish: bool = False,
     ) -> SyntaxNode | None:
         if start >= end:
             self._error("PHS050", "clause has no predicate", start)
@@ -812,6 +820,11 @@ class PhiParser:
             index for index in top_level if self._word(index) in self.lexicon.slot1_words
         ]
         self._validate_slot1(slot1_indices)
+        if command or wish:
+            self._refuse_evidential(
+                slot1_indices,
+                "a command claims nothing" if command else "a wish claims nothing",
+            )
         self._validate_interrogative_surface(
             start,
             predicate_index,
@@ -1351,6 +1364,17 @@ class PhiParser:
                     adjective_after[0],
                 )
 
+    def _refuse_evidential(self, indices: Sequence[int], reason: str) -> None:
+        """An evidential gives the source of a claim (canon, Whose source)."""
+        for index in indices:
+            if self.lexicon.slot1_rank.get(self._word(index)) == "evidentiality":
+                self._error(
+                    "PHS124",
+                    f"an evidential gives the source of a claim, and {reason}",
+                    index,
+                )
+                return
+
     def _validate_object_particle(
         self,
         start: int,
@@ -1683,6 +1707,18 @@ class PhiParser:
             members = [index for index in run if self._word(index) in group]
             if label == "degree" and words.count("mo") == 1 and "ko" in words:
                 members = [index for index in members if self._word(index) != "mo"]
+            if label == "degree":
+                # ru mo and la mo are fixed pairs: the degree of a comparison
+                # (canon, Slot 2 nests). No other degree word stands with mo.
+                members = [
+                    index
+                    for index in members
+                    if not (
+                        self._word(index) == "mo"
+                        and index - 1 in run
+                        and self._word(index - 1) in {"ru", "la"}
+                    )
+                ]
             if len(members) > 1:
                 self._error(
                     "PHS112",

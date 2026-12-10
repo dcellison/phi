@@ -295,6 +295,22 @@ NAME sulae DECL.COMP child PST go DECL.COMP.CLOSE PST REP speak.
 
 When the subject is the speaker, the two are one person: `mia tha pheralu to lepa tho ke sano.` says that the speaker knows of the rain by inference.
 
+Inside an embedded question the source belongs to the one the question is put to, as in the direct question it reports. With a verb of knowing or wondering nobody is asked, and it is the subject's own:
+
+```
+mia phe shia to hi whepu pho to thilou.
+1SG INT.COMP 3SG PST DIR go INT.COMP.CLOSE PST inquire.
+(I asked whether they left, as far as the one I asked had seen.)
+
+shia phe melu to hi kamo pho sano.
+3SG INT.COMP friend PST DIR arrive INT.COMP.CLOSE know.
+(They know, having seen it, whether the friend arrived.)
+```
+
+In a `lu` condition the source is the speaker's: `lu shia to ke whepu.` is if they left, as I infer. A frame that gives no one's speech or thought, as before `po nai`, leaves it with the speaker.
+
+An evidential gives the source of a claim, so it does not stand where nothing is claimed. A command, a wish with `su`, and a `lila` clause take none.
+
 A future event has not yet been witnessed, so `hi` has no source to claim beside `so`. A prediction from present signs takes `ke`, a forecast received from someone takes `ti`, and an expectation from the usual pattern takes `ho`: `pheralu so ho lepa.` (Rain will fall, I expect.)
 
 A speaker's own feeling is ordinarily unmarked: `mia siora phaelo.` (I feel joy.) `ke` or `ti` fits when the speaker reasons from bodily signs or repeats what someone else said about them. `hi` is possible and claims only that the feeling is felt at first hand, which the unmarked sentence seldom needs to add.
@@ -367,7 +383,7 @@ Four pairs of Slot 1 particles can make opposite claims from the same place, so 
 
 The opener `hu` adds one more pair to say with care: it is one vowel from `hi` and `ho`, so a mishearing adds or drops a source claim.
 
-`ka` and `ke` are the closest, and both can fit the same words. `ku` before the caused participant leaves only the causative reading:
+`ka` and `ke` are the closest, and both can fit the same words. With a verb that takes no object, `ku` before the caused participant leaves only the causative reading:
 ```
 mia lopia to ka nulae.
 1SG child PST CAUS sleep.
@@ -464,7 +480,7 @@ OBJ child PST see.
 
 #### `tu` - Subject Opener (SBJ)
 **Function**: Announces that the subject begins here, and with it the clause
-**Usage**: Optional wherever a subject is said. `tu` stands before the first word of the subject phrase, at its outer edge. The subject is the first phrase of its clause, so only a Slot 0 word, a discourse marker, or a dependent clause may stand before `tu`. It shows where the subject begins; `ku` or the Slot 1 stack shows where it ends. One per clause, and none in a command.
+**Usage**: Optional wherever a subject is said. `tu` stands before the first word of the subject phrase, at its outer edge. The subject is the first phrase of its clause, so only what opens that clause or stands ahead of it may come before `tu`: a Slot 0 word, a discourse marker, a vocative, a dependent clause or a `lao` or `shai` phrase, and the coordinator, relator, `whu`, or frame opener of a clause that is joined or embedded. It shows where the subject begins; `ku` or the Slot 1 stack shows where it ends. One per clause, and none in a command.
 **Example**: after a dependent clause it shows where the main clause begins.
 ```
 pheo melu to kamo tu lo mia to nuola.
@@ -593,7 +609,7 @@ ALSO FOC child PROX book POT read.
 
 ### Degree
 
-Four particles occupy the degree position, each standing directly in front of the word it measures. That word can be an adjective, a verb, or a noun with degrees of its own. One per phrase: they never stack with each other.
+Four particles occupy the degree position, each standing directly in front of the word it measures. That word can be an adjective, a verb, or a noun with degrees of its own. One per phrase: they never stack with each other. The one fixed pair is with the comparative: `ru` or `la` may stand directly before `mo`, so `ru mo whelao` is much better and `la mo whalo` a little larger.
 
 #### `ru` - Intensifier (INTS)
 **Function**: Announces intensification of the following word ("very", "truly")

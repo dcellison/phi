@@ -105,7 +105,7 @@ These stand at the very front, before everything, and only `pi re`, `pi no` and 
 | enough for the purpose | `pe` | `sulopa pe sulae nai.` |
 | more than the purpose allows | `mi` | `sulopa mi sulae nai.` |
 
-One at a time, immediately before the word being measured. Nouns take them too: `ru nuhe` is much sadness, and `nuhe` has no adjective to carry the degree instead.
+One at a time, immediately before the word being measured; only `ru` or `la` may stand before `mo`, for much more and a little more. Nouns take them too: `ru nuhe` is much sadness, and `nuhe` has no adjective to carry the degree instead.
 
 ## Comparing
 
