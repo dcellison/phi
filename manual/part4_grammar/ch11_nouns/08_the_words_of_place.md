@@ -149,7 +149,7 @@ shia sheo pelio whetha masue.
 (They measure the cloth against an arm.)
 ```
 
-Weight has a neutral noun too. *pamolu* names what is compared before either container is judged *tumoa* (heavy) or *phelo* (light):
+Weight has a neutral noun too. *pamolu* names what is compared before either container is judged *tumoa* (heavy) or *phelole* (light):
 
 ```
 shia ha molune pamolu masue.
@@ -183,7 +183,7 @@ The neutral noun says what is being gauged. The adjectives make the judgement.
 | *raeli* (height) | vertical extent | *raelu* tall, *mulu* low |
 | *lonai* (width) | side-to-side extent | *losha* wide, *hieru* narrow |
 | *nusho* (depth) | extent below a surface or into a thing | *nulo* deep, *saphei* shallow |
-| *pamolu* (weight) | force needed to lift or support | *tumoa* heavy, *phelo* light |
+| *pamolu* (weight) | force needed to lift or support | *tumoa* heavy, *phelole* light |
 
 Area and volume keep the measured thing in view. *leko ponalu* is surface size, *lokue ponalu* the size of a place, and *tholu ponalu* the size of a space. Scientific mass keeps its source distinction when it must be separated from ordinary weight.
 

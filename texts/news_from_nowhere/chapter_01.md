@@ -9,7 +9,7 @@
 ## The report
 
 ```
-melu tha reshi thorelu shareo mua ta shero mua shalimo to ki nai tho haolu.
+melu tha reshi thorelu shareo mua ta sherome mua shalimo to ki nai tho haolu.
 friend DECL.COMP fast converse discuss LOC one night LOC alliance PST PFV be DECL.COMP.CLOSE speak.
 (A friend says that one night at the alliance there had been a brisk conversational discussion.)
 morris: "Up at the League, says a friend, there had been one night a brisk conversational discussion,"
@@ -25,11 +25,11 @@ SOME different friend LOC discuss end PL new mature society future think PST INT
 morris: "finally shading off into a vigorous statement by various friends of their views on the future of the fully-developed new society."
 ```
 
-**Notes:** the opening frame is the narrator's own plain claim, since he heard the friend speak; everything inside `tha ... tho` arrives as the friend's account, and neither level needs a source particle. Both `mua shalimo`, at the alliance, and `mua ta shero`, on one night, belong to the discussion being reported. Phi does not add a listener whom Morris never names.
+**Notes:** the opening frame is the narrator's own plain claim, since he heard the friend speak; everything inside `tha ... tho` arrives as the friend's account, and neither level needs a source particle. Both `mua shalimo`, at the alliance, and `mua ta sherome`, on one night, belong to the discussion being reported. Phi does not add a listener whom Morris never names.
 
 "Up at the League" refers to a continuing association, so it takes `shalimo`, alliance. A meeting, `lona`, would name only the event. Existing `reshi` and `moluki` supply the brisk pace and the social transformation.
 
-Morris sets the scene "one night," which becomes the plain temporal adjunct `ta shero`. His "there had been" asks for completion at a past reference point, `to ki` rather than bare `to`.
+Morris sets the scene "one night," which becomes the plain temporal adjunct `ta sherome`. His "there had been" asks for completion at a past reference point, `to ki` rather than bare `to`.
 
 "The Morrow of the Revolution" is a particular next day rather than a vague future. The phrase `whireo philo`, tomorrow, belongs to `punoa moluki`, society's transformation. The standalone `hina` turns the disputed topic into a direct question, `so po` makes the future possible rather than certain, and `kelu`, become, lets the event happen without requiring a dedicated English-shaped verb.
 
@@ -198,7 +198,7 @@ The forgotten points are `themone`, arguments, judged `ru whelao nela kithela`, 
 
 The wish is the chapter's first direct quotation. First-person `mia` sits inside `sha ... sho`; `su` makes the longing audible and `seu miso` gives it its only listener. Both cries sound, with the second pointing back to the society through `shia`. The train stops as he forms the words. A short walking path leads from the station to his home beside the river, a little above a bridge supported by ropes. Morris supplies the five-minute measure, the engineering label, and the names Thames and London in the source witness.
 
-### shero mioru — The beautiful night
+### sherome mioru — The beautiful night
 
 ```
 shia mue nurako lokue to thiru.
@@ -221,7 +221,7 @@ friend DECL.COMP ANT 3SG TOWARD river PST long walk REL content NEG be whole hea
 (A friend says that before they had walked long toward the river, the whole shape of the heart that was not content, and the heaviness, must have fallen from them.)
 morris: "but had not gone many steps towards the river before (says our friend who tells the story) all that discontent and trouble seemed to slip off him."
 
-shila thorui shero mioru to nai.
+shila thorui sherome mioru to nai.
 winter beginning night beautiful PST be.
 (The night at the beginning of winter was beautiful.)
 morris: "It was a beautiful night of early winter,"

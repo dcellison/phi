@@ -59,7 +59,7 @@ PL home INS wood COORD different material PST PASS build.
 (The houses were built of wood and another material.)
 morris: "built of timber and plaster,"
 
-neo theli whomu mioru toru leo thalo ruela to whano. ra toru sheloi kerou toreku to phelu.
+neo theli whomu mioru toruni leo thalo ruela to whano. ra toruni sheloi kerou toreku to phelu.
 FRONT EACH home beautiful roof ABOVE walk path PST stand. DIST roof MANY stone arch PST hold.
 (Before each house, a beautiful roof stood above the walkway. It had many stone arches.)
 morris: "and with a pretty arcade over the footway before it."
@@ -597,7 +597,7 @@ PL CMPR large youth grass POT cut.
 (The bigger young people can cut grass.)
 morris: "the bigger lads can mow;"
 
-sheloi shia whelina toru po kealo.
+sheloi shia whelina toruni po kealo.
 MANY 3SG grass roof POT create.
 (Many can make grass roofs.)
 morris: "many can thatch"
@@ -652,7 +652,7 @@ PL 3SG PL think DAT MANY labor give.
 (They give thought plenty of work.)
 morris: "and doesn't give plenty of work for one's mind:"
 
-lu thia helia miona whelina toru kealo nila. thia remo so moluki.
+lu thia helia miona whelina toruni kealo nila. thia remo so moluki.
 COND 2SG youth person grass roof create see. 2SG think FUT transform.
 (If you saw a young person making a grass roof, you would change your mind.)
 morris: "you would change your opinion if you saw a Dorsetshire lad thatching, for instance."

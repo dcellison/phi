@@ -14,7 +14,7 @@ Phi divides the day into eight stations of light:
 | *lorui* | afternoon | the span after midday |
 | *howhai* | evening | the day settling |
 | *norawhi* | dusk | last light |
-| *shero* | night | the dark span |
+| *sherome* | night | the dark span |
 | *phoemu* | midnight | the still point |
 
 These are ordinary nouns, and the ordinary prepositions locate you among them: *sui* (during), *tei* (until), *mua* (in, at).
@@ -32,7 +32,7 @@ child UNTIL dusk play.
 ```
 
 ```
-mia mua shero sheluo.
+mia mua sherome sheluo.
 1SG LOC night listen.
 (I listen in the night.)
 ```

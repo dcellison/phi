@@ -47,7 +47,7 @@ mia po whepu nela repha po nilaki. lu mia ha phoa. ha nilaki newhu thesori loa.
 1SG POT go COORD bridge POT inspect. COND 1SG PROX do. PROX inspect new evidence give.
 (I can go and inspect the bridge. If I do this, the inspection gives new evidence.)
 
-whekai hirawho whalo nai nela shero nuelo nai. mia sui shero po kanelu.
+whekai hirawho whalo nai nela sherome nuelo nai. mia sui sherome po kanelu.
 CONTR distance large be COORD night dark be. 1SG DUR night POT err.
 (However, the distance is great and the night is dark. I may err during the night.)
 
@@ -55,7 +55,7 @@ lopia sui kelua thue repha so whepu. lu repha ki hamure. lopia mua tanure po nai
 child DUR morning THROUGH bridge FUT go. COND bridge PFV break. child LOC danger POT be.
 (A child will go by way of the bridge in the morning. If the bridge has broken, the child may be in danger.)
 
-lu repha whoane nai nela mia repha nilaki. mia sui shero thalo. mia ta thalo tupeka kolame.
+lu repha whoane nai nela mia repha nilaki. mia sui sherome thalo. mia ta thalo tupeka kolame.
 COND bridge whole be COORD 1SG bridge inspect. 1SG DUR night walk. 1SG one walk burden carry.
 (If the bridge is whole and I inspect it, I walk during the night. I bear the burden of one walk.)
 

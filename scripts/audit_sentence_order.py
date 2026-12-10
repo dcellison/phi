@@ -9,7 +9,9 @@ a person can. PHL003 marks a period before sho,
 which is a fault with no second reading. PHL005 marks a lu condition whose two
 sentences are past with no ro, which reads as "if" and is wrong for a single
 past occasion. PHL006 marks ku or passive se on a verb whose entry says it is
-intransitive, where either the clause or the entry is wrong.
+intransitive, where either the clause or the entry is wrong. PHL007 marks a word
+standing directly beside itself, which canon bars and which has no second
+reading.
 
 The committed ledger records the candidates already seen. Continuous
 integration regenerates it and fails on any difference, so a new candidate
@@ -55,6 +57,8 @@ HEADER = """\
 # PHL006  ku or passive se stands with a verb entered as intransitive, which
 #         takes an object only through ka. Either the clause needs ka or the
 #         entry's valency is wrong.
+# PHL007  a word stands directly beside itself. Canon bars it. Every line with
+#         this code is a known fault awaiting repair.
 #
 # Columns: code, flagged word, file, occurrences in that file, sentence.
 """

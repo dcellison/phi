@@ -23,7 +23,7 @@ rain CESS fall.
 `pa` places the attention on beginning. The lips close and open abruptly, onset in the mouth as well as the clause:
 
 ```
-lo pelori pa meliho.
+lo pelare pa meliho.
 PL bird INCH sing.
 (The birds begin to sing.)
 ```

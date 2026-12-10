@@ -1,23 +1,23 @@
 {
-  "word": "pelori",
+  "word": "pelare",
   "gloss": "bird",
-  "ipa": "/pe̞.ˈlo̞.ri/",
+  "ipa": "/pe̞.ˈlä.re̞/",
   "syllables": [
     "pe",
-    "lo",
-    "ri"
+    "la",
+    "re"
   ],
   "pos": "noun",
   "search_terms": [
     "avian",
     "feathered animal"
   ],
-  "description": "Feathers, wings, and a beak place an animal under 'pelori', the bird category. Many birds fly; penguins and ostriches make sure flight never becomes the admission test. 'nolika' (animal) is wider, while a local or scientific name can identify the species.",
-  "articulatory_notes": "The lips close for unvoiced 'p', and the syllable opens into true-mid front unrounded 'e'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed true-mid back rounded 'o'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into high front unrounded 'i'.",
-  "usage_notes": "Counts allow optional 'lipha'. Registered compounds include 'nuko pelori' (blackbird) and 'pelori whomu' (bird nest or home). The yard bird kept for eggs is 'kokapi' (chicken).",
+  "description": "Feathers, wings, and a beak place an animal under 'pelare', the bird category. Many birds fly; penguins and ostriches make sure flight never becomes the admission test. 'nolika' (animal) is wider, while a local or scientific name can identify the species.",
+  "articulatory_notes": "The lips close for unvoiced 'p', and the syllable opens into true-mid front unrounded 'e'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed open central unrounded 'a'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into true-mid front unrounded 'e'.",
+  "usage_notes": "Counts allow optional 'lipha'. Registered compounds include 'nuko pelare' (blackbird) and 'pelare whomu' (bird nest or home). The yard bird kept for eggs is 'kokapi' (chicken).",
   "examples": [
     {
-      "phi": "pelori mua shiro meliho.",
+      "phi": "pelare mua shiro meliho.",
       "translation": "A bird sings in the tree."
     }
   ],

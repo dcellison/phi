@@ -26,7 +26,7 @@
 ## III
 
 > **lopia mua luphore whilie. lohau whishe.**
-> lopia: **lu he mia pelori nai. mia whapi.**
+> lopia: **lu he mia pelare nai. mia whapi.**
 > lopia: **lu he mia shalu nai. mia mua phialu nulae.**
 
 | new word | say it | it means |
@@ -37,7 +37,7 @@
 
 ## IV
 
-> lopia: **lu he thia pelori nai. re thia whapi.**
+> lopia: **lu he thia pelare nai. re thia whapi.**
 > phao: **lia. mia whapi. mia kau sileta whapi.**
 > **lohau lue phialu shua.**
 

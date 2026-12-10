@@ -44,7 +44,7 @@
 
 > sulae: **mea. lo mia nemo nai.**
 > phao: **lo mia me nemo nai.**
-> **shero shua. ne sulae pao. ne siora pao.**
+> **sherome shua. ne sulae pao. ne siora pao.**
 > **lopia seu siora thiku loami loa.**
 
 *Thanks answer thanks: we are grateful; we also are grateful. At the gate, the child hands the visiting child a small gift of their own (a flower, of course), because that is what the garden is for, and because chapter six taught exactly this: some things gain meaning at each handing.*

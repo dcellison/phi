@@ -38,7 +38,7 @@
 
 ## IV
 
-> **shero shua.**
+> **sherome shua.**
 > **lopia phe whireo philo whelao so nai pho remo.**
 > **lopia nulae.**
 

@@ -13,7 +13,7 @@
   "usage_notes": "A developing egg can take optional 'lipha'; one counted as food or detached material can take 'themo'. A bare count leaves viability open.",
   "examples": [
     {
-      "phi": "pelori ri powhea shorupo.",
+      "phi": "pelare ri powhea shorupo.",
       "translation": "The bird protects two eggs."
     }
   ],

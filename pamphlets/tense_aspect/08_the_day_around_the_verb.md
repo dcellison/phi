@@ -10,7 +10,7 @@ The particles place an event in time; the time words say which time. Phi reads i
 | `lorui` | afternoon | the span after midday |
 | `howhai` | evening | the day settling |
 | `norawhi` | dusk | last light |
-| `shero` | night | the dark span |
+| `sherome` | night | the dark span |
 | `phoemu` | midnight | the still point |
 
 The ordinary prepositions set a clause among them, and the phrase stands in its home position, after the subject:
@@ -83,4 +83,4 @@ Many moments, few moments, some moments; and at the ends of the range, all time 
 2. The flowers grow in spring.
 3. Tomorrow the friend will arrive. Let the day and the direction agree.
 
-Answers: 1 `mia mua shero sheluo.` 2 `lo peloru mua whireme thuroa.` 3 `melu whireo philo so kamo.` The future's day after the subject, the direction before the verb.
+Answers: 1 `mia mua sherome sheluo.` 2 `lo peloru mua whireme thuroa.` 3 `melu whireo philo so kamo.` The future's day after the subject, the direction before the verb.

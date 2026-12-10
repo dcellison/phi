@@ -337,6 +337,17 @@ class VocabularySchemaTests(unittest.TestCase):
         self.assertTrue(
             any("quantity-tier stack" in error for error in errors)
         )
+        repeated = validate_examples.structured_example_errors(
+            "test",
+            0,
+            "shia shia whomu to nila.",
+            lexicon_words,
+            content_words,
+            prepositions,
+            validate_examples.slot1_rank_map(self.entries),
+            pos_by_word,
+        )
+        self.assertTrue(any("beside itself" in error for error in repeated))
 
     def test_purpose_frame_precedes_what_it_modifies(self):
         self.assertEqual(

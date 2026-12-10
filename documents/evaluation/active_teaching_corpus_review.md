@@ -253,7 +253,7 @@ All twenty-seven Markdown files under `primer/` are reviewed. The pass keeps its
 | `00_before_you_begin.md` | Revised | The vowel lesson now distinguishes careful targets from accepted accents, and the syllable account admits the canonical lone-vowel hiatus case. The exceptionless stress rule remains intact. |
 | `01_the_household.md` | Revised | The silent dog's dash apparatus is removed, and the closing practice attends to clear utterance rather than a deliberately slower pace or daily stopping point. |
 | `02_the_day_begins.md` | Revised | The simple doer, object, predicate pattern is scoped to this lesson instead of presented as the shape of every later construction. |
-| `03_big_and_small.md` | Revised | `peloru` and `pelori` become an audible final-vowel contrast rather than two garden ornaments, and the closing practice loses a prescribed slower tempo. |
+| `03_big_and_small.md` | Revised | `peloru` and `pelare` become an audible final-vowel contrast rather than two garden ornaments, and the closing practice loses a prescribed slower tempo. |
 | `04_at_the_door.md` | Revised | `re` is correctly introduced as a yes-or-no question marker, a malformed emphasis closer after `tua` is repaired, and `lo` is described as plural rather than counting. |
 | `05_whose_and_where.md` | Revised | The parent's table correction becomes valid Phi dialogue with period-only punctuation. The final lesson names the nested possessor and place-phrase order without claiming the reader failed to notice it. |
 | `06_around_the_village.md` | Revised | `lue` and `seu` are taught as relators before their objects. `sileta kerui loa` remains a chosen giving image beside direct base `sileta horae nai`, and the Part I review loses its clock estimate. |

@@ -14,7 +14,7 @@
 |---|---|---|
 | whu | whu | (opens a who/which clause) |
 
-*The person who habitually makes soup? The parent. Correct. Look at the shape:* whu sulopa ro pilewha *is a whole little sentence missing its doer, and* miona *steps in at the end to be that doer. Clause first, noun after: chapter three's* thiku pelori, *grown up.*
+*The person who habitually makes soup? The parent. Correct. Look at the shape:* whu sulopa ro pilewha *is a whole little sentence missing its doer, and* miona *steps in at the end to be that doer. Clause first, noun after: chapter three's* thiku pelare, *grown up.*
 
 ## II
 

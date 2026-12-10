@@ -19,7 +19,7 @@ PURP PL person INTO PL home go PL thing FRONT PL careful shape window PST PASS p
 (Things had been placed before the carefully shaped windows to draw people into the homes. People stood and looked, or went inside. Therefore, they came out carrying tied parcels under their arms. This was like an old exchange custom.)
 morris: "Wares were displayed in their finely designed fronts, as if to tempt people in, and people stood and looked at them, or went in and came out with parcels under their arms, just like the real thing."
 
-lila lo whu roe lo paloi whepu miona se shorupo phirole toreku toru leo thalo ruela mua theli ruela phanoi to whepu. shia phea lo whu mua tholua whuero lokue to se lorima thena to nai.
+lila lo whu roe lo paloi whepu miona se shorupo phirole toreku toruni leo thalo ruela mua theli ruela phanoi to whepu. shia phea lo whu mua tholua whuero lokue to se lorima thena to nai.
 PURP PL REL INS PL foot go person PASS protect elegant arch roof ABOVE walk path LOC EACH path portion PST go. 3SG AS PL REL LOC ancient far place PST PASS build thing PST be.
 (To protect people travelling on foot, an elegant roof of arches ran above the walkway along each part of the path. It resembled structures built in distant ancient places.)
 morris: "On each side of the street ran an elegant arcade to protect foot-passengers, as in some of the old Italian cities."

@@ -19,7 +19,7 @@ AS REL 1SG DAT 2SG PST PFV tell PROX home LOC 1SG old dwell place PST stand.
 (As I told you, this house stood on the site of my old home.)
 morris: "which, as I have told you, stood on the site of my old dwelling."
 
-whomu thiku laeno to nai. lo toru tisole lumae phei ruela to rato.
+whomu thiku laeno to nai. lo toruni tisole lumae phei ruela to rato.
 home small long PST be. PL roof sharp end AWAY path PST turn.
 (The house was longish, and the pointed ends of its roof faced away from the road.)
 morris: "It was a longish building with its gable ends turned away from the road,"
@@ -29,7 +29,7 @@ LOC FRONT PL 1SG wall long PL window PST be. PL window ALL low place PST go. LOC
 (The wall in front of us had long windows that came down fairly low, with stone tracery in them.)
 morris: "and long traceried windows coming rather low down set in the wall that faced us."
 
-lo miona roe rulo mueri kerou ha whomu to ki ru mioru lorima. toru tumoa keluo to nai.
+lo miona roe rulo mueri kerou ha whomu to ki ru mioru lorima. toruni tumoa keluo to nai.
 PL person INS red clay stone PROX home PST PFV INTS beautiful build. roof heavy metal PST be.
 (People had built the house beautifully from red brick, and its roof was heavy metal.)
 morris: "It was very handsomely built of red brick with a lead roof;"
@@ -65,7 +65,7 @@ CONTR BECAUSE POST short moment PL 1SG INTO home PST go 1SG LOC one moment PROX 
 (But since we went indoors soon afterwards, I took all this in at a glance.)
 morris: "However, all this I took in in a minute; for we were presently within doors,"
 
-lo mia mua lona lokue to whano. lo miona roe sheloi thiku helu kerou tomae to ki lorima. toru wholea kelo to se ma tawhemi.
+lo mia mua lona lokue to whano. lo miona roe sheloi thiku helu kerou tomae to ki lorima. toruni wholea kelono to se ma tawhemi.
 PL 1SG LOC meeting place PST stand. PL person INS MANY small smooth stone floor PST PFV build. roof wood frame PST PASS NEG cover.
 (We stood in a hall. People had built its floor from many small, smooth stones and left the roof's wooden frame uncovered.)
 morris: "and standing in a hall with a floor of marble mosaic and an open timber roof."
@@ -116,7 +116,7 @@ good build UNIV time DAT REL PL eye HAB take COORD anxious NEG be person PROX fe
 morris: "which satisfactory architecture always gives to an unanxious man who is in the habit of using his eyes."
 ```
 
-**Notes:** marble mosaic appears as a floor built of many small smooth stones. The open timber roof exposes its wooden frame (`wholea kelo`). The low `kerou toreku`, stone arches, guide (`kulo`) into `tholupi`, rooms. Fresco is the narrator's guess: pigment on physically soft clay, with `remo` marking the inference. The closing sentence runs long too. The hall offers space and freedom (`tholu nela ralu`), the feeling lifts the heart, and good building habitually brings it to an unanxious person who uses their eyes. Morris's sentence is about practised attention, not luck. Crosby Hall is exact in the source; Phi compares this room with the fine old hall the narrator remembers.
+**Notes:** marble mosaic appears as a floor built of many small smooth stones. The open timber roof exposes its wooden frame (`wholea kelono`). The low `kerou toreku`, stone arches, guide (`kulo`) into `tholupi`, rooms. Fresco is the narrator's guess: pigment on physically soft clay, with `remo` marking the inference. The closing sentence runs long too. The hall offers space and freedom (`tholu nela ralu`), the feeling lifts the heart, and good building habitually brings it to an unanxious person who uses their eyes. Morris's sentence is about practised attention, not luck. Crosby Hall is exact in the source; Phi compares this room with the fine old hall the narrator remembers.
 
 ## ta shao himo — The three
 
@@ -161,7 +161,7 @@ PL garment BETWEEN ancient society garment shape COORD old society simple garmen
 (Their clothing stood between the style of an ancient society and a simpler style from an old society. Clearly, however, it followed neither.)
 morris: "In short, their dress was somewhat between that of the ancient classical costume and the simpler forms of the fourteenth century garments, though it was clearly not an imitation of either:"
 
-lo whetha phelo nela kerui to nai. lo whetha seu meluna towhe to nai.
+lo whetha phelole nela kerui to nai. lo whetha seu meluna towhe to nai.
 PL cloth light COORD bright PST be. PL cloth DAT season well PST be.
 (The fabrics were light and bright, and well suited to the season.)
 morris: "the materials were light and gay to suit the season."
@@ -191,7 +191,7 @@ PROX one three-group HUM.CLF 1SG hand PST take. PL person PROX hand PST CAUS mov
 (These three took my hand. The people moved this hand. They saw me as a friend who had only now returned from a long journey.)
 morris: "and all three shook hands with me as if I were a friend newly come back from a long journey:"
 
-whekai lao mia roe luera shero whethalu to si se lomare mia tha lo miona roe whamoi mirae mia whethalu nila tho to na morae. sheno mia roa whethalu mawha thimu thesa to nai.
+whekai lao mia roe luera sherome whethalu to si se lomare mia tha lo miona roe whamoi mirae mia whethalu nila tho to na morae. sheno mia roa whethalu mawha thimu thesa to nai.
 CONTR BECAUSE 1SG INS past night garment PST IPFV PASS embrace 1SG DECL.COMP PL person INS doubt eye 1SG garment see DECL.COMP.CLOSE PST NEC sense. ADD 1SG AROUND garment NONE time careful PST be.
 (However, because I was wrapped in last night's clothes, I could not help sensing that the people were looking at my clothes with doubting eyes. Besides, I was never careful about clothes.)
 morris: "though I could not help noticing that they looked askance at my garments; for I had on my clothes of last night, and at the best was never a dressy person."
@@ -262,7 +262,7 @@ CONTR VOC NAME kulo 1SG DECL.COMP PROX strange person INTO 2SG boat climb DECL.C
 (But, Guide, I watched this stranger climb into your boat, and the thought fell out of my head.)
 morris: "but looking at the stranger here getting into your boat, Dick, put it out of my head;"
 
-thelao mia neo theula nuko pelori to ma kamo.
+thelao mia neo theula nuko pelare to ma kamo.
 CONS 1SG FRONT UNIV black bird PST NEG arrive.
 (So I did not get there before all the blackbirds.)
 morris: "so that I was not before _all_ the blackbirds:"
@@ -298,7 +298,7 @@ different shape PL thin grain bread surface AS small flute PST be. 1SG LOC far s
 morris: "to the thin pipe-stems of wheaten crust, such as I have eaten in Turin."
 ```
 
-**Notes:** with `nurome`, breakfast is a meal; `nuore` is the food on the table, and `tholupi` are the rooms the hurried host passes through. The roses differ in `ponalu`, size, and `kirero`, quality, exactly where Morris makes both comparisons. `perola` is the rose that later supplies the colour of a person's lips, while `napa` is the daily bread. Morris's farmhouse loaf has all four descriptions. The pipe-stems are thin breads shaped like little flutes (`phea thiku phui`), with Turin exact in the source and a far southern town in Phi. Strawberries stay at species-list distance as red berries on a great leaf. Blackbirds compose exactly (`lo nuko pelori`) because the joke needs them racing the housekeeper to the fruit. Her thought of the berries falls out of her head (`lue mia koma to lepa`) when the stranger climbs into the boat. The buttery is the food-place, and the delicate glass is a carefully made vessel in the middle of the table.
+**Notes:** with `nurome`, breakfast is a meal; `nuore` is the food on the table, and `tholupi` are the rooms the hurried host passes through. The roses differ in `ponalu`, size, and `kirero`, quality, exactly where Morris makes both comparisons. `perola` is the rose that later supplies the colour of a person's lips, while `napa` is the daily bread. Morris's farmhouse loaf has all four descriptions. The pipe-stems are thin breads shaped like little flutes (`phea thiku phui`), with Turin exact in the source and a far southern town in Phi. Strawberries stay at species-list distance as red berries on a great leaf. Blackbirds compose exactly (`lo nuko pelare`) because the joke needs them racing the housekeeper to the fruit. Her thought of the berries falls out of her head (`lue mia koma to lepa`) when the stranger climbs into the boat. The buttery is the food-place, and the delicate glass is a carefully made vessel in the middle of the table.
 
 ## lo thekiro — The writing on the wall
 
@@ -786,7 +786,7 @@ CONS goodbye.
 (So, goodbye.)
 morris: "so good-bye for the present.\""
 
-shia roe manuwhe seu lo mia kiroa to loa. shia thue lona lokue to phelo thalo.
+shia roe manuwhe seu lo mia kiroa to loa. shia thue lona lokue to phelole thalo.
 3SG INS hand DAT PL 1SG sign PST give. 3SG THROUGH meeting place PST light walk.
 (They waved to us and walked lightly through the hall.)
 morris: "She waved a hand to us, and stepped lightly down the hall,"
@@ -1169,7 +1169,7 @@ NAME selomi PST stubborn speak. VOC NAME kulo. 1SG DECL.COMP 3SG PL story INTS g
 (Weaver said stubbornly, "Guide, I think their stories are very good.")
 morris: "\"Well, Dick,\" said the weaver, doggedly, \"I think his novels are very good.\""
 
-ne kulo sha thia ha shewho remo. sho to haolu. ta philea pelori riso sholei.
+ne kulo sha thia ha shewho remo. sho to haolu. ta philea pelare riso sholei.
 NAME kulo QUOT.COMP 2SG PROX true think. QUOT.COMP.CLOSE PST speak. one feather bird RECP gather.
 (Guide said, "You truly think so. Birds of one feather gather together.")
 morris: "\"Of course you do,\" said Dick; \"birds of a feather flock together;"
@@ -1205,7 +1205,7 @@ LOC FRONT DIST place wagon PL 1SG PST wait. BETWEEN wagon two long wood strong s
 (A wagon waited for us in front of the doorway. A strong, stone-coloured horse stood between its two long wooden shafts. I could not help noticing the wagon.)
 morris: "before which, with a strong grey horse in the shafts, stood a carriage ready for us which I could not help noticing."
 
-rolutha phelo nela kelasu to nai. whekai mu whu mokela ka phaelo keloa mua rolutha to nai.
+rolutha phelole nela kelasu to nai. whekai mu whu mokela ka phaelo keloa mua rolutha to nai.
 wagon light COORD usable PST be. CONTR zero REL sick CAUS feel rough LOC wagon PST be.
 (The wagon was light and usable, with none of the roughness that makes a person feel sick.)
 morris: "It was light and handy, but had none of that sickening vulgarity"
@@ -1241,7 +1241,7 @@ NAME kulo PL horse tie PST move. PL 1SG PST go.
 morris: "Dick shook the reins, and we were off."
 ```
 
-**Notes:** the carriage that will carry the next several chapters enters as `rolutha`, wagon. Its two long wooden shafts are explicit, with the strong grey horse standing between them. `kelasu` is the vehicle's handiness, while `phelo` separates out its low weight. The "elegant" carriages of the narrator's century stay inside quotation marks: `sha phirole sho`, the word elegant uttered. Their sickening vulgarity is roughness that causes sickness (`mokela ka phaelo keloa`). The Wessex waggon is a farmer's wagon in Phi, while Morris's line gives Wessex. The reins are the horse's ties (`lo kalora tiwha`), and the troubadour bows as a musician (`sulai`). Morris gives the chapter no lingering farewell. The ties move, and they go.
+**Notes:** the carriage that will carry the next several chapters enters as `rolutha`, wagon. Its two long wooden shafts are explicit, with the strong grey horse standing between them. `kelasu` is the vehicle's handiness, while `phelole` separates out its low weight. The "elegant" carriages of the narrator's century stay inside quotation marks: `sha phirole sho`, the word elegant uttered. Their sickening vulgarity is roughness that causes sickness (`mokela ka phaelo keloa`). The Wessex waggon is a farmer's wagon in Phi, while Morris's line gives Wessex. The reins are the horse's ties (`lo kalora tiwha`), and the troubadour bows as a musician (`sulai`). Morris gives the chapter no lingering farewell. The ties move, and they go.
 
 ---
 
@@ -1255,7 +1255,7 @@ morris: "Dick shook the reins, and we were off."
 | Annie, Dick, Bob, Boffin, Henry Johnson, and Jim | The people who recur have Phi onyms: `ne luwhae`, `ne kulo`, `ne selomi`, `ne solai`, `ne keruko`, `ne whoru`. Every exact English name stays in Morris's lines. `ne phemi` differs only in that the narrator chooses it himself, on the page. |
 | May 1962, 1955, the fourteenth and nineteenth centuries, and the speakers' ages | Conventional dates and numbered centuries remain exact in the source. Elapsed years and ages that matter to the conversation are expressed exactly with Phi's ternary numerals. |
 | Marble mosaic, tracery, fresco, lead, armour, a High Table, a loom, printing, composing, a blowpipe, carriage shafts, and reins | Phi describes visible material, form, function, and relation. Some trade and architectural distinctions narrow where the lexicon has no dedicated root; Morris's adjacent wording identifies each precise label. |
-| Strawberries, roses, wheat, blackbirds, hornbeams, holly, balm, lavender, and plums | `perola`, `napa`, `napuro`, and `nuko pelori` carry recurring or composable distinctions. The remaining species stay exact in the source while Phi describes the fruit, tree, herb, colour, scent, or remembered setting that matters in the sentence. |
+| Strawberries, roses, wheat, blackbirds, hornbeams, holly, balm, lavender, and plums | `perola`, `napa`, `napuro`, and `nuko pelare` carry recurring or composable distinctions. The remaining species stay exact in the source while Phi describes the fruit, tree, herb, colour, scent, or remembered setting that matters in the sentence. |
 | Women, male men, fine lady, gentleman, baron, senator, and troubadour | Phi marks the narrator's gendered categories where his comparison depends on them, but does not make them general person-words. Rank and social title become reported role, appearance, or inference. The source preserves every original label. |
 | Fighting, defence, revenge, reactionary novels, commoners' rights, and the Corporation's control of the forest | Phi reports the acts and relations without coining martial or coercive roots: people harm one another, guardianship protects the guest, retaliation answers contempt, a city institution takes authority, and an old commons entitlement ends. These are translations of Morris's claims, not corrections to them. |
 | Optional vocabulary | Specialised terms come from Household and Daily Life, Work, Craft, and Repair, Commons and Collective Governance, Accessibility and Participation, Ecological Systems and Material Life, and Philosophical Reasoning. |

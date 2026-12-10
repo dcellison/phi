@@ -1,21 +1,22 @@
 {
-  "word": "kelo",
+  "word": "kelono",
   "gloss": "frame",
-  "ipa": "/ˈke̞.lo̞/",
+  "ipa": "/ke̞.ˈlo̞.n̪o̞/",
   "syllables": [
     "ke",
-    "lo"
+    "lo",
+    "no"
   ],
   "pos": "noun",
   "search_terms": [
     "structural frame",
     "surrounding support"
   ],
-  "description": "A supporting structure is 'kelo' when it surrounds an opening or gives an object its underlying shape. Window frames, picture frames, and load-carrying frames all qualify. 'norui' (boundary) names a limit whether or not anything material stands there; 'kelo' is the structure itself.",
-  "articulatory_notes": "The back of the tongue closes against the soft palate for 'k', and the syllable opens into stressed true-mid front unrounded 'e'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into true-mid back rounded 'o'.",
+  "description": "A supporting structure is 'kelono' when it surrounds an opening or gives an object its underlying shape. Window frames, picture frames, and load-carrying frames all qualify. 'norui' (boundary) names a limit whether or not anything material stands there; 'kelono' is the structure itself.",
+  "articulatory_notes": "The back of the tongue closes against the soft palate for 'k', and the syllable opens into true-mid front unrounded 'e'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed true-mid back rounded 'o'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into true-mid back rounded 'o'.",
   "examples": [
     {
-      "phi": "mia seu whinone kelo kealo.",
+      "phi": "mia seu whinone kelono kealo.",
       "translation": "I make a frame for the window."
     }
   ],

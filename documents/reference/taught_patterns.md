@@ -35,7 +35,7 @@ parent food make.
 **P04 · Plural.** `lo [noun]` — one small word makes many. Taught in ch. 3.
 
 ```
-lo pelori meliho.
+lo pelare meliho.
 PL bird sing.
 (The birds sing.)
 ```
@@ -43,7 +43,7 @@ PL bird sing.
 **P05 · The describer before the noun.** `[adjective] [noun]` — announce the quality, deliver the thing. Stackable. Taught in ch. 3.
 
 ```
-thiku pelori meliho.
+thiku pelare meliho.
 small bird sing.
 (A small bird sings.)
 ```
@@ -309,7 +309,7 @@ COND rain fall. PL 1SG LOC home rest.
 **P36 · The unreal if.** `lu he [condition]. [consequence].` — wishes and never-weres; one extra syllable buys the imagination. Taught in ch. 23.
 
 ```
-lu he mia pelori nai. mia whapi.
+lu he mia pelare nai. mia whapi.
 COND IRR 1SG bird be. 1SG fly.
 (If I were a bird, I would fly.)
 ```

@@ -175,12 +175,12 @@ PL build THAN AROUND PL plain home INTS different PST be.
 (The buildings were very different from the plain houses around them.)
 morris: "and in that way forming a great contrast to the unpretentiousness of the houses round about;"
 
-leo ha lo mulu lorima whalo lona lokue ratenu toru to rihe. ha toru roe tumoa keluo to se tawhemi.
+leo ha lo mulu lorima whalo lona lokue ratenu toruni to rihe. ha toruni roe tumoa keluo to se tawhemi.
 ABOVE PROX PL low build large meeting place steep roof PST rise. PROX roof INS heavy metal PST PASS cover.
 (Above the low buildings rose the steep roof of a great hall. The roof was covered with heavy metal.)
 morris: "while above this lower building rose the steep lead-covered roof"
 
-lo kema panoru moru phanoi nela lo raelu moru phanoi phou ha toru to whano.
+lo kema panoru moru phanoi nela lo raelu moru phanoi phou ha toruni to whano.
 PL strong support wall portion COORD PL tall wall portion BELOW PROX roof PST stand.
 (Strong wall supports and tall sections of wall stood beneath that roof.)
 morris: "and the buttresses and higher part of the wall of a great hall,"
@@ -205,7 +205,7 @@ LOC south path portion REL two three-group two wall portion hold build PST stand
 (On the south side of the road stood a building with eight wall sections.)
 morris: "On the other, the south side, of the road was an octagonal building"
 
-shia raelu toru to phelu.
+shia raelu toruni to phelu.
 3SG tall roof PST hold.
 (It had a high roof.)
 morris: "with a high roof,"
@@ -215,12 +215,12 @@ shia kire phea whuero whalo silawho thorea whomu kire to nai.
 (Its outline was like that of a ceremonial building in a distant city.)
 morris: "not unlike the Baptistry at Florence in outline,"
 
-roa lorima mulu toru to whano.
+roa lorima mulu toruni to whano.
 AROUND build low roof PST stand.
 (A low roof surrounded the building.)
 morris: "except that it was surrounded by a lean-to"
 
-phou toru kerou toreku thalo ruela to whano.
+phou toruni kerou toreku thalo ruela to whano.
 BELOW roof stone arch walk path PST stand.
 (Beneath that roof stood a walkway of stone arches.)
 morris: "that clearly made an arcade or cloisters to it:"

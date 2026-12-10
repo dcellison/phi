@@ -440,7 +440,7 @@ These particles appear **immediately before** the specific word they modify (nou
 
 #### `ku` - Object Opener (OBJ)
 **Function**: Announces that the direct object begins here, or the complement before `nai` and `kelu`
-**Usage**: Optional wherever a subject is said, and needed when an object stands alone (canon: *The lone phrase is the subject*). `ku` stands at the outer edge of the object phrase, before `me` or `li` and before any possessor. Everything from `ku` to the Slot 1 stack, or to the verb when there is no stack, is the object; the subject, every adjunct, and in a causative the one made to act stand before it. Before `nai` or `kelu` the phrase it opens is the complement: `mia phao ku wheru nai` (my parent is a poet). One per clause.
+**Usage**: Optional wherever a subject is said, and needed when an object stands alone (canon: *The lone phrase is the subject*). `ku` stands at the outer edge of the object phrase, before `me` or `li` and before any possessor. Everything from `ku` to the Slot 1 stack, or to the verb when there is no stack, is the object; the subject, every adjunct, and in a causative the one made to act stand before it. Before `nai` or `kelu` the phrase it opens is the complement: `mia phao ku wherule nai` (my parent is a poet). One per clause.
 **Example**:
 ```
 phao lopia ku shelu theo.
@@ -483,6 +483,24 @@ REL SBJ 1SG see person come.
 (The person I see is coming.)
 ```
 **Note**: `tu` and `ku` may stand in one clause: `tu phao ku lopia shelu theo.` (The parent reads the child's book.) By sound `tu` is one step from `ku` and from `ta` (canon: *`tu` opens the subject*).
+
+### Keeping a word from itself
+
+No Phi word stands directly beside itself (canon: *No word stands beside itself*). Where two phrases would bring the same word together, the opener of the second phrase stands between them: `tu` before a subject, `ku` before an object or complement, `hu` before the verb.
+```
+whu naphe ku naphe howhela.
+REL help OBJ help receive.
+(One who helps receives help.)
+
+whu tu whu mia lothea miona to kealo nophi mioru nai.
+REL SBJ REL 1SG love person PST create story beautiful be.
+(The story that the person whom I love created is beautiful.)
+
+mia remo hu remo.
+1SG think PRED think.
+(I think a thought.)
+```
+A pronoun that would repeat takes `miso` or `hia` in its second place, and kinship uses `tenere` (grandparent) in place of a stacked `phao`.
 
 ### Number
 

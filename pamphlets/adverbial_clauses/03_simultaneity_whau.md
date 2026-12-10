@@ -52,4 +52,4 @@ For each item, build the sentence, and decide whether the span wants a clause or
 2. Say that you walked during the night, with the night as a plain span.
 3. While I was already reading, my friend arrived.
 
-Answers: 1 `whau lopia nulae phao moru shiroka.` The sleeping has its own subject, so it wants a clause and `whau`. 2 `mia sui shero to thalo.` The night is a stretch, not somebody's deed, so `sui` over the noun is right and no relator is needed. 3 `whau mia si theo melu to kamo.` The imperfective on the framing verb is doing real work here, since the point is that the reading was already going when the arrival happened.
+Answers: 1 `whau lopia nulae phao moru shiroka.` The sleeping has its own subject, so it wants a clause and `whau`. 2 `mia sui sherome to thalo.` The night is a stretch, not somebody's deed, so `sui` over the noun is right and no relator is needed. 3 `whau mia si theo melu to kamo.` The imperfective on the framing verb is doing real work here, since the point is that the reading was already going when the arrival happened.

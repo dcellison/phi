@@ -96,8 +96,8 @@ This registry is machine-checked and machine-published: `python3 scripts/validat
 |---|---|---|---|
 | `tiu thowhia shua` | come toward birth | seeking birth; the not-yet-born | Birth lies ahead, but nothing in the phrase says that the approach was chosen. The Metta Sutta fixes this reading. |
 | `thowhia phao` | birth parent | the parent in the birth relation | Birth names the relevant parent without assigning gender to parenthood as a whole. The Metta Sutta uses the phrase in its parent and child simile. |
-| `shero phiwhapi` | night butterfly | moth in ordinary descriptive reference | The night-active image gives an ordinary reading for moth. Exact species identity remains with its source. |
-| `nuko pelori` | black bird | black bird; blackbird in ordinary context | Colour and bird identify the creature in ordinary context. Exact species identity remains with its source. |
+| `sherome phiwhapi` | night butterfly | moth in ordinary descriptive reference | The night-active image gives an ordinary reading for moth. Exact species identity remains with its source. |
+| `nuko pelare` | black bird | black bird; blackbird in ordinary context | Colour and bird identify the creature in ordinary context. Exact species identity remains with its source. |
 | `shiro pakewhu` | tree stem | trunk | A trunk is a tree's principal stem. The compound also works for trees with several trunks and leaves exact botanical boundaries with their sources. |
 | `peloru lirowha` | flower leaf | petal | A petal is the leaf-like part of a flower in ordinary description. Exact modified structures can retain their botanical account. |
 | `tokemi lureko` | fungus fruit | mushroom; fungal fruiting body | The visible fruiting body is only one part of the fungus. Keeping `tokemi` audible prevents the mushroom from standing for the whole organism. |
@@ -106,9 +106,9 @@ This registry is machine-checked and machine-published: `python3 scripts/validat
 | `sorila phiene` | cultivation plant | crop; cultivated plant | The expression names a plant through the act of cultivation. Harvested produce, yield, and legal crop categories remain separate. |
 | `whuloe nolika paloi` | soft animal foot | paw | Yielding contact distinguishes the familiar paw from a hard hoof. Exact pads, claws, and species anatomy can be stated when they matter. |
 | `kethua nolika paloi` | hard animal foot | hoof | The hard animal foot is the ordinary visible distinction. Split and unsplit hooves keep their exact source descriptions. |
-| `kethua pelori phulae` | hard bird mouth | beak; bill | The bird and its hard mouth structure remain audible together. Shape and feeding use can be stated for the particular bird. |
+| `kethua pelare phulae` | hard bird mouth | beak; bill | The bird and its hard mouth structure remain audible together. Shape and feeding use can be stated for the particular bird. |
 | `keloe nolika` | companion animal | pet | Companionship names a present relation rather than ownership. A household can state care, residence, and responsibility separately. |
-| `pelori whomu` | bird home | nest | The bird's home is the ordinary nest expression. Material, location, eggs, and present occupation remain separate observations. |
+| `pelare whomu` | bird home | nest | The bird's home is the ordinary nest expression. Material, location, eggs, and present occupation remain separate observations. |
 | `hemoko whomu` | bee home | hive; bee nest | Bee identifies the residents and home the structure. Colony, managed hive, and exact species remain distinct. |
 | `limu nolika` | young animal | young animal | The same age word works across species until an exact life stage or husbandry class matters. |
 | `nolika haoni` | animal voice | animal call | The expression reports a vocal sound without pretending that every species or situation has one fixed call. |
@@ -135,7 +135,7 @@ This registry is machine-checked and machine-published: `python3 scripts/validat
 | `therona muralo` | fire material | fuel | The material is fuel because it feeds a fire. The expression says what it does without praising the fuel or hiding its origin. |
 | `theru pelua` | thick paper | card; cardboard | Thick paper covers ordinary card and cardboard where the sheet form matters. Corrugation, lamination, and exact grade can be added when they change the object. |
 | `whelotu keluo` | mixed metal | alloy | An alloy is metal made from a deliberate material mixture. Its material description states the constituents and their proportions. |
-| `muwhi toru` | interior roof | ceiling | The roof names the upper cover; the interior tells us which face a person sees from inside. A suspended or decorated ceiling can add its material and construction. |
+| `muwhi toruni` | interior roof | ceiling | The roof names the upper cover; the interior tells us which face a person sees from inside. A suspended or decorated ceiling can add its material and construction. |
 | `rihe ruela` | rising path | stairs; stairway | Stairs are a route whose ordinary course rises or falls between levels. Step shape, handrails, gradient, and access remain available as separate facts. |
 | `muwhi ruela` | interior path | corridor; hallway | A corridor is the path through the inside of a building. Its width, doors, turns, and uses can be stated without making one institutional floor plan universal. |
 | `norui ponu` | boundary door | gate | A gate is the movable closure at a boundary. The compound does not decide who set that boundary, who holds a key, or who may pass. |

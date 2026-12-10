@@ -39,7 +39,7 @@
 
 > lopia: **re ne thinoe whelao miona to nai.**
 > wheo: **lia. mia sha muila theula howhela sho ro haolu.**
-> **shero shua. lo mia nulae.**
+> **sherome shua. lo mia nulae.**
 
 *Was thinoe good? Yes, and the elder still says her words, habitually,* ro haolu: *the quotation carried forward like a seed, planted in a new season every time it is spoken. That is what quotation is for, in the end. It is how a household outlives its members. This garden, with its trees and its flowers, is thinoe's sentence, still being said.*
 

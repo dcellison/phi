@@ -22,7 +22,7 @@ Read the left column aloud once. Every pair is two syllables, and the rhythm nev
 Put the table to work on one remembered day:
 
 ```
-lo pelori to pa meliho.
+lo pelare to pa meliho.
 PL bird PST INCH sing.
 (The birds began to sing.)
 ```

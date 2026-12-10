@@ -12,7 +12,7 @@ Prepositions over clauses are the five hiatus-shaped clause relators `lao` (BECA
 
 | Word | Gloss | Meaning | Example |
 |---|---|---|---|
-| `mua` | LOC | in, inside, at (never a motion endpoint) | `mia mua shero sheluo.` (I listen in the night.) |
+| `mua` | LOC | in, inside, at (never a motion endpoint) | `mia mua sherome sheluo.` (I listen in the night.) |
 | `nia` | ON | on, upon, surface contact | `shumu nia kerou thuroa.` (The moss grows on the stone.) |
 | `leo` | ABOVE | above, over | `neparu leo tomora nai.` (The cloud is above the mountain.) |
 | `phou` | BELOW | under, below | `lo shalu phou repha whepu.` (The fish pass below the bridge.) |
@@ -63,7 +63,7 @@ With the day-cycle nouns these are Phi's time-telling; see the natural-clock rul
 | `roe` | INS | with, by means of | `mia roe kiru wholea kati.` (I cut the wood with the chisel.) |
 | `seu` | DAT | to, for (recipient or beneficiary) | `mia seu thia loami loa.` (I give you a gift.) |
 | `sheo` | THAN | than, compared to | `tomora sheo shiro mo raelu nai.` (The mountain is taller than the tree.) |
-| `phea` | AS | as, in the manner of | `lopia phea pelori meliho.` (The child sings like a bird.) |
+| `phea` | AS | as, in the manner of | `lopia phea pelare meliho.` (The child sings like a bird.) |
 | `whuo` | WITHOUT | without, in absence of | `mia whuo lumoi thalo.` (I walk without a lantern.) |
 
 ## The compass, for reference

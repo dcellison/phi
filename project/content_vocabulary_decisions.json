@@ -3180,10 +3180,10 @@
       "expressions": [
         "whuloe nolika paloi",
         "kethua nolika paloi",
-        "kethua pelori phulae",
+        "kethua pelare phulae",
         "nolika whila",
         "keloe nolika",
-        "pelori whomu",
+        "pelare whomu",
         "hemoko whomu",
         "limu nolika",
         "nolika haoni",
@@ -3294,7 +3294,7 @@
       "placement": "base compounds",
       "summary": "Six common building features are short relations among an interior, route, boundary, wall, door, roof, and smoke. The registered compounds fit many building traditions and spare six opaque roots.",
       "expressions": [
-        "muwhi toru",
+        "muwhi toruni",
         "rihe ruela",
         "muwhi ruela",
         "norui ponu",
@@ -6120,8 +6120,8 @@
       "summary": "An arcade is an arrangement rather than another kind of span. Phi can count the arches and state the roof, path, wall, or building around them, while an exact historical label remains in the adjacent source when its identity matters.",
       "expressions": [
         "lo toreku",
-        "toreku toru",
-        "phou toru thalo ruela"
+        "toreku toruni",
+        "phou toruni thalo ruela"
       ],
       "batches": [
         "architectural-arch-repair"
@@ -6722,7 +6722,7 @@
       "summary": "Coming through alive is staying alive, `lima manolu`, and lasting through a hardship is `pheruli`. The entry for `manolu` already lets a descriptor before it give the quality that continues.",
       "expressions": [
         "theula miona to lima manolu",
-        "mia shero pheruli"
+        "mia sherome pheruli"
       ],
       "batches": [
         "ordinary-words-second-set"
@@ -7241,7 +7241,7 @@
       "concept": "chicken, hen, and fowl",
       "status": "implemented",
       "placement": "base animal vocabulary",
-      "summary": "The Velveteen Rabbit writes the fowl-house as `pelori whomu` (bird house), and source-blind readers took `whomu pelori` (home bird) as chickens at only 55 and 60 percent, with pet birds and house sparrows as other readings. It passes the species test as an animal of the daily round. Noun `kokapi` covers hen, rooster, and flock.",
+      "summary": "The Velveteen Rabbit writes the fowl-house as `pelare whomu` (bird house), and source-blind readers took `whomu pelare` (home bird) as chickens at only 55 and 60 percent, with pet birds and house sparrows as other readings. It passes the species test as an animal of the daily round. Noun `kokapi` covers hen, rooster, and flock.",
       "implementation": {
         "words": [
           "kokapi"
@@ -7782,7 +7782,7 @@
       "concept": "daytime",
       "status": "implemented",
       "placement": "base time vocabulary",
-      "summary": "`philo` (day) meant both the light part of the day and the whole counted cycle. `tiroha` takes the light part, set against `shero` (night), and `philo` keeps the whole cycle. By the maintainer's ruling of 2026-12-09, who chose the form.",
+      "summary": "`philo` (day) meant both the light part of the day and the whole counted cycle. `tiroha` takes the light part, set against `sherome` (night), and `philo` keeps the whole cycle. By the maintainer's ruling of 2026-12-09, who chose the form.",
       "implementation": {
         "words": [
           "tiroha"

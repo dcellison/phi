@@ -35,14 +35,11 @@ kaeli kaelo
 kaeli keli
 kaeli maeli
 kaeli raeli
-kaelo kelo
 kaelo kuelo
-kealo kelo
 keiro kiro
 keiro leiro
 kela kelai
 kela keli
-kela kelo
 kela keloa
 kela kelu
 kela kelua
@@ -51,21 +48,9 @@ kelai keli
 kelai keloi
 kelai kolai
 kelai kulai
-keli kelo
 keli keloi
 keli kelu
 keli teli
-kelo keloa
-kelo keloe
-kelo keloi
-kelo kelu
-kelo keluo
-kelo keno
-kelo kolo
-kelo kuelo
-kelo kulo
-kelo relo
-kelo telo
 keloa keloe
 keloa keloi
 keloa kelua
@@ -145,7 +130,6 @@ kori lori
 koru korua
 koru moru
 koru poru
-koru toru
 koru whoru
 korua lorua
 korua porua
@@ -169,7 +153,6 @@ leiro liro
 leru lerua
 leru liru
 leru teru
-leru wheru
 lerua lorua
 lima limu
 lima lina
@@ -260,7 +243,6 @@ morae norae
 moreke moreko
 moru motu
 moru poru
-moru toru
 moru whoru
 mosha motha
 mueri muero
@@ -305,7 +287,6 @@ palo palu
 palu pilu
 palu ralu
 peloma pelowha
-pelori peloru
 pelua pelui
 pelua relua
 pelua telua
@@ -318,7 +299,6 @@ phaeli phaelo
 phaeli phaewhi
 phaelo phaeno
 phaelo pharelo
-phaelo phelo
 phaelo phielo
 phaelo shaelo
 phaeno pheno
@@ -326,11 +306,6 @@ phamo phao
 phao shao
 phari phuri
 phelira shelira
-phelo phelu
-phelo pheno
-phelo phewho
-phelo phielo
-phelo philo
 phelu phelui
 phelu philu
 phelu shelu
@@ -357,7 +332,6 @@ phuri phuro
 ponu poru
 ponu sonu
 poru porua
-poru toru
 poru whoru
 porua torua
 raeli raelu
@@ -404,8 +378,6 @@ shemu shemui
 shemu shumu
 shena shuna
 shena thena
-shero shewho
-shero shiro
 shila shiloa
 shila shilu
 shila sila
@@ -442,8 +414,6 @@ temu tesu
 tenoa tinoa
 teru tesu
 teru theru
-teru toru
-teru wheru
 tesu tisu
 thaemo thaeso
 thalo whalo
@@ -493,8 +463,6 @@ thunoa thuroa
 thurai thuroi
 thuroa thuroi
 tolae tomae
-toru torua
-toru whoru
 whaero whero
 whaero whuero
 whalo whano
@@ -505,13 +473,8 @@ whema whemo
 whemo whero
 wheni whenu
 whenu whepu
-whenu wheru
 whenu whoenu
-whepu wheru
-whero wheru
 whero whuero
-wheru whiru
-wheru whoru
 whesha whesho
 whesha whetha
 whiru whirua
@@ -531,8 +494,6 @@ kanu phanu
 kela shela
 kelai thelai
 keli sheli
-kelo kesho
-kelo phelo
 keloa keshoa
 keloa sheloa
 keloa theloa
@@ -652,8 +613,6 @@ palu shalu
 peloma theloma
 pesa thesa
 phaeli raeli
-phelo relo
-phelo telo
 phelu selu
 phelui telui
 phiora siora
@@ -683,7 +642,6 @@ selomi thelomi
 sheli teli
 sheloa wheloa
 shemu temu
-shero whero
 shupi tupi
 sila whila
 siora sithora
@@ -692,7 +650,6 @@ solae sophae
 tesu whesu
 theloa wheloa
 thema whema
-theru wheru
 thiru whiru
 thole thophe
 whema whesha
@@ -713,7 +670,6 @@ rei ri
 whakeru whaleru
 whalo whapho
 whano whapho
-wheiru wheru
 wheiru whiru
 whekate whethate
 whelani whelathi
@@ -736,7 +692,6 @@ wheo whesho
 whepanu wheparu
 whepu whesu
 wheraku wheshaku
-wheru whesu
 whila whilao
 whila whipha
 whilanu whilaru

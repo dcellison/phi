@@ -24,6 +24,8 @@
 # PHL006  ku or passive se stands with a verb entered as intransitive, which
 #         takes an object only through ka. Either the clause needs ka or the
 #         entry's valency is wrong.
+# PHL007  a word stands directly beside itself. Canon bars it. Every line with
+#         this code is a known fault awaiting repair.
 #
 # Columns: code, flagged word, file, occurrences in that file, sentence.
 
@@ -265,3 +267,27 @@ PHL005	lu	texts/velveteen_rabbit.md	1	lu ne lopia kau wheli lokue to whepu.
 PHL005	lu	texts/velveteen_rabbit.md	1	lu ne lopia ne tupiwha noshi to phelu.
 PHL005	lu	texts/velveteen_rabbit.md	1	lu ne tupiwha ra to ma nai.
 PHL005	lu	texts/velveteen_rabbit.md	1	lu shia kau wheli lokue to se whapho.
+PHL007	mia	texts/news_from_nowhere/chapter_02.md	1	re mia mia riola sola thia riola so pilu.
+PHL007	mia	texts/news_from_nowhere/chapter_03.md	1	ha heruna kema kaelo whinu seu mia mia lopia thimu lo thorui philo to ka halemu.
+PHL007	mia	texts/news_from_nowhere/chapter_06.md	1	mia mia keloa shilu whethalu to nila.
+PHL007	mia	texts/velveteen_rabbit.md	1	shia sha no seu mia mia ne tupiwha loa sho to haolu.
+PHL007	phao	texts/news_from_nowhere/chapter_03.md	2	mua ra lokue mia phao phao phao menui.
+PHL007	phao	texts/news_from_nowhere/chapter_04.md	2	thia kau mia phao phao phao na reshi whepu.
+PHL007	phao	texts/news_from_nowhere/chapter_05.md	2	mia phao phao phao mua ta ro menui.
+PHL007	phao	texts/news_from_nowhere/chapter_05.md	2	mia phao phao phao tha mia mua mioru lorima remole thiku remo tiwha phelu tho soli shemu ro shane.
+PHL007	phao	texts/news_from_nowhere/chapter_05.md	2	mia phao phao phao tha mua lo whu punoa to tiwha nela lo miona riso peloma riola to phoa thimu lo miona luera nophi ro ru sone tho ro shane.
+PHL007	phao	texts/news_from_nowhere/chapter_05.md	2	ne kulo sha mia phao phao phao ha shane sho to haolu.
+PHL007	phao	texts/news_from_nowhere/chapter_06.md	2	mia phao phao phao tholua thena thonua nai.
+PHL007	phao	texts/news_from_nowhere/chapter_06.md	2	sheno mia tha shia seu shia phao phao phao tha mia shorui ka ma kelu tho rinu tho to ke remo.
+PHL007	shia	texts/news_from_nowhere/chapter_06.md	1	shia shia luera lioru to ke themio.
+PHL007	shia	texts/velveteen_rabbit.md	1	ha shia shia nolue laeno to ka kelu.
+PHL007	shia	texts/velveteen_rabbit.md	1	lo shia shia to laeno nila.
+PHL007	shia	texts/velveteen_rabbit.md	1	lo shia shia to maeli nila.
+PHL007	shia	texts/velveteen_rabbit.md	1	pheo shia tha theula whaeshi tupiwha roa ne tupiwha rotiku tho to nila shia shia rokai tolae to pakiro halemu.
+PHL007	shia	texts/velveteen_rabbit.md	1	phoe shia phe shia hina si phoa pho to remo shia shia rokai paloi thumai to ka rihe.
+PHL007	shia	texts/velveteen_rabbit.md	1	shia shia nophae hisae to pakiro lupaki.
+PHL007	shia	texts/velveteen_rabbit.md	1	shia shia rokai tolae phoa siora ru whalo to nai.
+PHL007	shia	texts/velveteen_rabbit.md	1	shia shia to ru kema lothea.
+PHL007	thia	texts/gibran/on_giving.md	1	lu thia thia naseru mi thesue theonu.
+PHL007	thia	texts/velveteen_rabbit.md	1	shia sha thia thia serao ne tupiwha na phelu sho to haolu.
+PHL007	tupiwha	texts/velveteen_rabbit.md	1	lo shia phea ne tupiwha tupiwha to nai.

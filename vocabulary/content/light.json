@@ -1,21 +1,22 @@
 {
-  "word": "phelo",
+  "word": "phelole",
   "gloss": "light",
-  "ipa": "/ˈɸe̞.lo̞/",
+  "ipa": "/ɸe̞.ˈlo̞.le̞/",
   "syllables": [
     "phe",
-    "lo"
+    "lo",
+    "le"
   ],
   "pos": "adjective",
   "search_terms": [
     "lightweight"
   ],
-  "description": "An object is 'phelo' when its low physical weight requires little force to lift or support in context. It is the counterpart of 'tumoa' (heavy), while 'pamolu' names weight before either judgement. Illumination belongs to 'kerui' (bright), and Phi states freedom from obligation through its burden vocabulary rather than the English homonym 'light'.",
-  "articulatory_notes": "Unvoiced breath passes between the two lips for 'ph', with the teeth clear of the lip, and the syllable opens into stressed true-mid front unrounded 'e'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into true-mid back rounded 'o'.",
-  "usage_notes": "The phrase 'phelo whiru' means a light basket. Any object may take 'phelo' when its physical weight is at issue. Comparison or measurement of the neutral magnitude takes 'pamolu' without calling it high or low.",
+  "description": "An object is 'phelole' when its low physical weight requires little force to lift or support in context. It is the counterpart of 'tumoa' (heavy), while 'pamolu' names weight before either judgement. Illumination belongs to 'kerui' (bright), and Phi states freedom from obligation through its burden vocabulary rather than the English homonym 'light'.",
+  "articulatory_notes": "Unvoiced breath passes between the two lips for 'ph', with the teeth clear of the lip, and the syllable opens into true-mid front unrounded 'e'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed true-mid back rounded 'o'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into true-mid front unrounded 'e'.",
+  "usage_notes": "The phrase 'phelole whiru' means a light basket. Any object may take 'phelole' when its physical weight is at issue. Comparison or measurement of the neutral magnitude takes 'pamolu' without calling it high or low.",
   "examples": [
     {
-      "phi": "whiru phelo nai.",
+      "phi": "whiru phelole nai.",
       "translation": "The basket is light."
     }
   ],

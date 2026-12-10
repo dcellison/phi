@@ -15,10 +15,6 @@ kanu sikanu
 kela kelai
 kela kelasu
 kela mokela
-kelo keloa
-kelo keloe
-kelo keloi
-kelo kelomi
 kelu kelua
 kelu keluo
 kelu keluro
@@ -64,7 +60,6 @@ lona phelona
 lopha lophae
 lori lorima
 lori loriphi
-lori pelori
 lori shalori
 luma haluma
 luma koluma
@@ -126,7 +121,6 @@ phamo phamori
 phanu phanuli
 phari nuphari
 phari whephari
-phelo phelona
 phelu naphelu
 phelu phelui
 phelu pheluka
@@ -175,7 +169,6 @@ thesa thesani
 thola tholau
 tholu tholua
 thua kethua
-toru torua
 whema tewhema
 whema whemaki
 whemo whemoa

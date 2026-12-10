@@ -1,21 +1,22 @@
 {
-  "word": "wheru",
+  "word": "wherule",
   "gloss": "poet",
-  "ipa": "/ˈʍe̞.ru/",
+  "ipa": "/ʍe̞.ˈru.le̞/",
   "syllables": [
     "whe",
-    "ru"
+    "ru",
+    "le"
   ],
   "pos": "noun",
   "search_terms": [
     "verse maker",
     "poem maker"
   ],
-  "description": "Someone who composes poems is a 'wheru' (poet). Phi uses 'melira' (song) for a poem as well as a song because written verse remains a work for the voice. A poet may work on the page or entirely through speech and memory.",
-  "articulatory_notes": "Unvoiced breath passes through rounded lips, with the back of the tongue raised, for 'wh', and the syllable opens into stressed true-mid front unrounded 'e'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into high back rounded 'u'.",
+  "description": "Someone who composes poems is a 'wherule' (poet). Phi uses 'melira' (song) for a poem as well as a song because written verse remains a work for the voice. A poet may work on the page or entirely through speech and memory.",
+  "articulatory_notes": "Unvoiced breath passes through rounded lips, with the back of the tongue raised, for 'wh', and the syllable opens into true-mid front unrounded 'e'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into stressed high back rounded 'u'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into true-mid front unrounded 'e'.",
   "examples": [
     {
-      "phi": "wheru melira thekiro.",
+      "phi": "wherule melira thekiro.",
       "translation": "The poet writes a poem."
     }
   ],

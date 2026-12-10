@@ -19,11 +19,11 @@
   "usage_notes": "What is observed comes before the verb. Imperfective 'si' keeps the observation underway; habitual 'ro' marks a repeated practice instead. The same form is a noun for an observation or the act of observing. 'somethi' (monitor) adds repeated observation and records across time; 'nilaki' (inspect) adds examination against stated criteria.",
   "examples": [
     {
-      "phi": "mia pelori somela.",
+      "phi": "mia pelare somela.",
       "translation": "I observe a bird."
     },
     {
-      "phi": "lopia pelori hi somela.",
+      "phi": "lopia pelare hi somela.",
       "translation": "The child observes a bird; I see it."
     }
   ],

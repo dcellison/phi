@@ -23,9 +23,9 @@
 
 ## II
 
-> **theula philo. sileta rihe. shero shua.**
+> **theula philo. sileta rihe. sherome shua.**
 > **theula miona ro rihe.**
-> **theula pelori ro meliho.**
+> **theula pelare ro meliho.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -39,7 +39,7 @@
 
 > **whireme shua. lo peloru sheloa.**
 > **keloi shua. whaero sulae nai.**
-> **muero shua. lo pelori whepu.**
+> **muero shua. lo pelare whepu.**
 > **shila shua. whaero pelui nai.**
 > **torua thalo.**
 

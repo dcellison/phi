@@ -12,16 +12,6 @@ Phi needs ordinary, respectful language for sexual and reproductive anatomy. Con
 
 The effort will inventory existing body, birth, consent, and Medical vocabulary, then decide which distinctions belong in base vocabulary, an optional module, a registered compound, or separately preserved source terminology. Anatomy cannot be assigned to gender by default, and one common body cannot become the standard against which others are treated as deviations. Bodily sex in animals and plants (`CV-GENDER-05`) waits for this effort; the three gender adjectives of D173 report a person's statement and do not name it.
 
-### Adjacent repeated words
-
-Status: Open design question, raised by the maintainer on 2026-11-24 and deliberately left for a later discussion.
-
-The maintainer never intended a Phi word to stand directly beside itself and finds the repetition ugly. Canon carries only the narrow case: a subject pronoun is not said a second time to mark its own possession (not `mia mia melu`). Nothing else forbids the pattern, the validators accept it, and it entered the corpus without his knowledge.
-
-It arises in four ways. A pronoun subject meets the same pronoun as possessor or object (`shia shia rokai`, `mia mia riola`, `thia thia naseru`); *The Velveteen Rabbit* holds most of these, with others in *News from Nowhere* and *On Giving*. A name meets itself the same way (`ne tupiwha tupiwha`). Kinship stacks a term on itself, as in `phao phao phao` for a great-grandparent in *News from Nowhere*. The grammar itself produces the last kind: nested relatives open with `whu whu`, a headless relative sets a noun beside the same form used as its verb (`whu naphe naphe howhela`), both taught in the Relative Clauses pamphlet, and two declarative frames opening together give `tha tha`, which a parser regression test pins.
-
-Since this entry was written, D128 has licensed `miso` and `riso` as possessors, so the pronoun kind has its replacement (`shia miso rokai`); the existing lines change as their texts are certified. A ruling still has to say whether the bar covers every adjacent repetition or only some of these kinds, and what replaces each one: a restructured clause, a new kinship word, a rule for nested frames. Several affected lines stand in certified translations, so each repair there needs fresh source-blind derivation, and a validator check should follow the ruling, not precede it.
-
 ## Parked corpus and tooling work
 
 ### Teaching pages that do not yet know `ku`
@@ -64,6 +54,19 @@ D136 rules that a lone bare phrase before a verb is its subject and that an obje
 - `news_from_nowhere/chapter_06` 106 has a `tha` frame before `peshu`, which its entry calls intransitive while allowing reported content. The entry and the line should be read together.
 
 What brings this back: the maintainer's word that the language-level items of the November 2026 assessment are settled.
+
+### Lines and pages awaiting the repeated-word sweep
+
+Status: Parked with the rest of the sweep. Ruled on 2026-12-10 (D190): no word stands beside itself.
+
+The order ledger lists every sentence in the texts under PHL007, 24 when ruled, and may only shrink.
+
+- A pronoun twice, 15 sentences: *The Velveteen Rabbit* (eight with `shia shia`, one each with `thia thia` and `mia mia`), *News from Nowhere* chapters 2, 3, and 6, and Gibran's *On Giving*. Most are a subject and its own possessor and take `miso`; where the two are different persons the second is `hia`. Each needs reading in place.
+- Kinship, 8 sentences in *News from Nowhere* chapters 3 to 6: `phao phao phao` becomes `phao tenere` (D189).
+- A name beside the same noun, 1 sentence: *The Velveteen Rabbit*, `ne tupiwha tupiwha`, which takes `ku` or a recast.
+- The Relative Clauses pamphlet teaches the pattern and is outside the ledger: `04_headless_relatives.md` lines 84, 158, 164, 184, and 234 (`whu naphe naphe howhela`, `whu kealo kealo nila`, `whu thuroa thuroa`), `05_advanced_patterns.md` lines 12, 41, 58, and 70 (`whu whu`), and `07_exercises.md` lines 61, 118, 166, 239, and 243. Each takes an opener.
+
+*The Velveteen Rabbit*, *On Giving*, and chapter 1 are certified, so a changed unit there needs fresh source-blind derivation under D102. PHL007 becomes a hard error once the texts are swept.
 
 ### A certified line that reads "long ago" as "before long"
 
@@ -158,7 +161,7 @@ Several of these units are in certified works and need fresh source-blind deriva
 
 D142 coins `pemuki` (pig), `kokapi` (chicken), `tamoha` (thigh), `nesile` (eyebrow), and `tariki` (fox), and registers `kaelo kirae` (sugar), `nuore phiene` (vegetable), `whila nireku` (louse), and `mirae whila` (eyelash). The same parking applies and nothing in the texts was changed. No source line says sugar, spice, pig, fox, lizard, turtle, louse, or thigh.
 
-- The fowl-house, written `pelori whomu` (bird house), now `kokapi whomu`: `velveteen_rabbit` 317, 329.
+- The fowl-house, written `pelare whomu` (bird house), now `kokapi whomu`: `velveteen_rabbit` 317, 329.
 - Knit his brows, written with `komeri` (forehead), to be read for `nesile`: `news_from_nowhere/chapter_04` 102. The brow that is mopped or written upon is the forehead and rightly keeps `komeri`: `gibran/on_work` 11; `north_wind_and_sun` 13.
 - Cabbages and turnips, written `kosha nuore` (field food), to be read against `nuore phiene`: `news_from_nowhere/chapter_06` 11.
 
@@ -221,7 +224,7 @@ Until D146 the validator's collision rule compared letters, so a fricative digra
 
 D148 removed one of them with `thelui`. D183 measured the whole set: 749 one-sound pairs among content words, 122 of them sharing a part of speech and a field of use. It separated the eight where the meanings were also near (heal and care, mindful and careful, jaw and injury, catch and coerce, authentic and warm, careless and stubborn, aware and accurate, sharp and clean). 114 pairs meeting the test remain. Most set a breath against a plain consonant or two unlike plain consonants, and their meanings are far apart.
 
-Two things were seen and left for the maintainer's word. First, pairs in one field whose words are both common and already meet in a sentence: `moru` (wall) with `toru` (roof), twice in the texts; `pelori` (bird) with `peloru` (flower); `shero` (night) with `shiro` (tree). Each would cost dozens of text lines. Second, rare words at the centre of the largest neighbourhoods, where one rename clears many pairs at almost no cost in the texts: `kelo` (frame, 3 uses, 17 neighbours), `wheru` (poet, 3 uses, 10), `kiro` (precise, 4 uses, 9), `thiru` (exit, 2 uses, 9), and `phelo` (light, 6 uses, 9).
+D191 took up the two groups D183 had left. Six words were renamed by the maintainer's choice (`kelo`, `wheru`, `phelo`, `toru`, `pelori`, `shero`), and two were kept for their recorded kin (`kiro`, `thiru`). 106 pairs that share a part of speech and a field remain; the eight judged closest in meaning were separated under D183, and the largest neighbourhood is now `shelu` (book), a word used too often to move cheaply. Nothing here is waiting for a ruling.
 
 ### Lexical relations between content words
 

@@ -45,7 +45,7 @@
 
 ## IV
 
-> **shero shua. theula miona mua thepalu meilo.**
+> **sherome shua. theula miona mua thepalu meilo.**
 > wheo: **lo mia po nuawhe thuroa.**
 
 | new word | say it | it means |

@@ -15,7 +15,7 @@
   ],
   "description": "Links a subject to a predicate that identifies, describes, or locates it. 'nai' also asserts that an event or condition exists or occurs. It states the relation in the clause; it does not imply permanence, approval, or a deeper essence.",
   "articulatory_notes": "The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into stressed open central unrounded 'a'. High front unrounded 'i' takes a syllable of its own, with no glide across the 'a.i' hiatus.",
-  "usage_notes": "The predicate stands before 'nai': an adjective, noun, place phrase, or the deictic 'ha' or 'ra' can fill that position. Questions and tense keep the same frame. A clause-initial pronoun remains the subject, so 'mia lohau nai' means 'I am a dog', not 'my dog exists'. When a descriptor follows the noun, the pronoun and the noun form a possessed subject: 'mia lohau whelao nai' (my dog is good). A second noun in that place leaves the clause to divide either way, and 'ku' (OBJ) opens the complement to settle it: 'mia phao ku wheru nai' (my parent is a poet).",
+  "usage_notes": "The predicate stands before 'nai': an adjective, noun, place phrase, or the deictic 'ha' or 'ra' can fill that position. Questions and tense keep the same frame. A clause-initial pronoun remains the subject, so 'mia lohau nai' means 'I am a dog', not 'my dog exists'. When a descriptor follows the noun, the pronoun and the noun form a possessed subject: 'mia lohau whelao nai' (my dog is good). A second noun in that place leaves the clause to divide either way, and 'ku' (OBJ) opens the complement to settle it: 'mia phao ku wherule nai' (my parent is a poet).",
   "examples": [
     {
       "phi": "shelira mioru nai.",
@@ -30,7 +30,7 @@
       "translation": "My dog is good."
     },
     {
-      "phi": "mia phao ku wheru nai.",
+      "phi": "mia phao ku wherule nai.",
       "translation": "My parent is a poet."
     },
     {

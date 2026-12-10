@@ -45,7 +45,7 @@
 ## IV
 
 > **howhai shua.**
-> **lo pelori shua.**
+> **lo pelare shua.**
 > **lopia lue luphore shua.**
 > **lohau lue luphore shua.**
 

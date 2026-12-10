@@ -11,10 +11,10 @@ It cannot make a speaker mindful or kind; grammar has never been good at supervi
 Here is a Phi sentence in the order a listener receives it:
 
 > **lopia** — a child —
-> **thiku pelori** — a small bird —
+> **thiku pelare** — a small bird —
 > **nila.** — sees.
 
-Read it in order: a child, a small bird, sees. The bird arrives before the seeing, and **thiku**, small, arrives before **pelori**, bird. Phi calls that shared direction *announce, then deliver*.
+Read it in order: a child, a small bird, sees. The bird arrives before the seeing, and **thiku**, small, arrives before **pelare**, bird. Phi calls that shared direction *announce, then deliver*.
 
 That is enough machinery for a greeting. *The Short Road* follows the principle through a guided tour; for now, the patience of the verb is enough. It waits until the child and bird are both present. Phi words do not conjugate or decline. They are remarkably unwilling to change clothes, even around midnight.
 

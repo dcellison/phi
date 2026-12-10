@@ -45,7 +45,7 @@ These two are the only same-rank pair in the language, and their order is fixed:
 | the subject starts here | `tu` | `pheo melu to kamo tu lo mia to nuola.` |
 | the verb phrase starts here | `hu` | `shia whelao hu thumela.` |
 
-Without `ku` that sentence is the parent's child reading a book or the parent reading the child's book, and the listener chooses. With it, the object is `shelu` and the two nouns before it are one subject. Where a subject is said it is optional, like the four source particles below: said when the edge matters. An object standing alone always takes it, since a lone phrase before a verb is the subject. Before `nai` or `kelu` it opens the complement in the same way: `mia phao ku wheru nai` is my parent is a poet, and `mia ku phao wheru nai` is I am the parent's poet.
+Without `ku` that sentence is the parent's child reading a book or the parent reading the child's book, and the listener chooses. With it, the object is `shelu` and the two nouns before it are one subject. Where a subject is said it is optional, like the four source particles below: said when the edge matters. An object standing alone always takes it, since a lone phrase before a verb is the subject. Before `nai` or `kelu` it opens the complement in the same way: `mia phao ku wherule nai` is my parent is a poet, and `mia ku phao wherule nai` is I am the parent's poet.
 
 `tu` does for the subject what `ku` does for the object. After a dependent clause nothing says where the main clause begins, and `tu` says it: the friend's arriving ends, and `lo mia` starts the eating. Inside a relative clause it settles which of the two the head is: `whu tu mia nila miona` is the person I see.
 
@@ -90,7 +90,7 @@ Need not is the one that surprises people. It is not a particle at all; the free
 | is this so? | `re` | `re thia shua.` |
 | do this | `no` | `no shua.` |
 | if this, then that | `lu` | `lu pheralu lepa. mia so manolu.` |
-| if this were so, contrary to fact | `lu he` | `lu he mia pelori nai. mia whapi.` |
+| if this were so, contrary to fact | `lu he` | `lu he mia pelare nai. mia whapi.` |
 | may it be so | `su` | `su thia whelao nai.` |
 | said with courtesy | `pi` | `pi re thia po shua.` |
 

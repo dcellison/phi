@@ -389,7 +389,7 @@
 | `nuelo` | dark | a dim scene or a color seen as a dark shade |
 | `nuko` | black | the achromatic category at the low end of perceived lightness |
 | `palethu` | tactile | form deliberately available to touch |
-| `pelori` | bird | a living source of observed song, colour, and flight |
+| `pelare` | bird | a living source of observed song, colour, and flight |
 | `peloru` | flower | a recurring source of colour, scent, form, and ornament |
 | `perola` | rose | a layered flower frequently used in scent, colour, and ornament |
 | `phaewhi` | studio | a place arranged around sustained artistic practice |
@@ -428,7 +428,7 @@
 | `whekelu` | magic | magic as a frame within story, performance, or imaginative art |
 | `whelisha` | color | the visual category used to name and compare colors |
 | `wheloa` | loom | a device through which woven pattern and texture take form |
-| `wheru` | poet | someone composing patterned works for voice or page |
+| `wherule` | poet | someone composing patterned works for voice or page |
 | `wheshapi` | decorate | visible additions made chiefly for their effect on form or appearance |
 | `whilaru` | comb | a grooming tool whose visible form may be deliberately ornamented |
 | `whilume` | white | achromatic color at high perceived lightness |
@@ -1119,7 +1119,7 @@
 | `wheparu` | discriminate | unequal treatment of a person or group |
 | `whepelo` | retaliate | retaliation through a social or institutional power relation |
 | `whephari` | coordinate | organising shared activity without encoding authority over participants |
-| `wheru` | poet | a recognised practice that brings poems into shared memory and speech |
+| `wherule` | poet | a recognised practice that brings poems into shared memory and speech |
 | `whesha` | lazy | a bounded judgement about effort where an accepted contribution is at issue |
 | `wheshaku` | outbreak | a health pattern within a selected population and place |
 | `whesoma` | mutual | reciprocity among people in a shared relationship |
@@ -1151,7 +1151,7 @@
 | `kelasu` | usable | a made object or interface that can be operated in practice |
 | `keli` | device | a made arrangement of parts with a particular function |
 | `kelitho` | function | the role for which a component or system is arranged |
-| `kelo` | frame | a supporting structure made around or within another object |
+| `kelono` | frame | a supporting structure made around or within another object |
 | `keluo` | metal | a broad class of materials used in tools, structures, conductors, and ornament |
 | `kenoa` | hemp | a plant source for rope, cloth, paper, and related craft |
 | `keritha` | workshop | space and equipment for making or repair |
@@ -1300,7 +1300,7 @@
 | `toka` | hammer | a striking implement used to fit, drive, break, or shape material |
 | `torali` | tower | a tall structure assembled from material parts |
 | `toreku` | arch | a built span assembled or cut over an opening |
-| `toru` | roof | the upper covering built across a structure |
+| `toruni` | roof | the upper covering built across a structure |
 | `tukelu` | recycle | transforming prior material for further making or use |
 | `wheloa` | loom | a frame or machine that holds threads for weaving |
 | `whelotu` | mix | distributing ingredients through a preparation |
@@ -1591,7 +1591,7 @@
 | `panoru` | support | relations that allow organisms or ecological processes to continue |
 | `pareshi` | cliff | an exposed steep face of rock, earth, or ice |
 | `pekira` | toxic | potential biological effects on organisms or living groups |
-| `pelori` | bird | a feathered winged vertebrate, whether or not it flies |
+| `pelare` | bird | a feathered winged vertebrate, whether or not it flies |
 | `peloru` | flower | the reproductive structure of a flowering plant |
 | `pelowha` | meadow | open land dominated by grasses and other non-woody plants |
 | `pelui` | cold | low temperature in air, water, weather, or a season |
@@ -1633,7 +1633,7 @@
 | `shalumi` | salmon | fish species conventionally grouped as salmon across varied life cycles |
 | `shelira` | forest | a tree-shaped habitat and living community |
 | `sheloa` | bloom | flowering in a plant |
-| `shero` | night | the recurring span of darkness between dusk and dawn |
+| `sherome` | night | the recurring span of darkness between dusk and dawn |
 | `shila` | winter | the cold, short-day portion of a temperate year |
 | `shiro` | tree | a woody perennial plant with one or more enduring stems |
 | `shomelu` | shadow | a light-dependent dark region in an outdoor or indoor scene |
@@ -1767,8 +1767,8 @@
 | `kawhoru` | injury | damage or a health-relevant change in the body |
 | `kehota` | cough | a forceful expulsion of air from the lungs |
 | `keli` | device | a functional object or assembly |
-| `kelo` | frame | the material support that holds an opening or overall shape |
 | `keloa` | rough | an uneven or coarse surface that catches against touch or motion |
+| `kelono` | frame | the material support that holds an opening or overall shape |
 | `keluo` | metal | materials with metallic bonding and the properties that follow from it |
 | `kema` | strong | force exerted or withstood by bodies and materials |
 | `kenua` | energy | physical capacity that may be stored, transferred, or used for change |
@@ -2004,7 +2004,7 @@
 | `pharoe` | chest | the upper front torso and the cavity holding the heart and lungs |
 | `phelasi` | shelf | a level support for kept objects |
 | `phelime` | format | a sensory form such as audible, visual, or tactile presentation |
-| `phelo` | light | low physical weight relative to the force needed for lifting or support |
+| `phelole` | light | low physical weight relative to the force needed for lifting or support |
 | `phelona` | require | food, water, shelter, or care required by a body |
 | `phelu` | hold | keeping a person or object in a sustained grasp |
 | `pheluka` | lightning | a discharge that produces light, heat, and expanding air |
@@ -2194,7 +2194,7 @@
 | `tomae` | floor | the constructed lower surface that supports bodies and objects |
 | `tomewhu` | urine | liquid bodily waste released through the urinary tract |
 | `tomi` | pot | a deep rigid receptacle that can hold contents during heating |
-| `toru` | roof | an exterior cover that spans and protects occupied space |
+| `toruni` | roof | an exterior cover that spans and protects occupied space |
 | `towhe` | well | a present report that one's bodily condition is good |
 | `tukelu` | recycle | a material process with inputs, outputs, losses, and changed properties |
 | `tukoni` | sour | gustatory acidity such as citrus or vinegar |
@@ -2351,7 +2351,7 @@
 | `hopu` | hole | an opening that something can pass through or fall into |
 | `kalei` | climb | travel from a lower position towards a higher one |
 | `kamo` | arrive | arrival at a destination |
-| `kelo` | frame | a structure defining the extent of an opening |
+| `kelono` | frame | a structure defining the extent of an opening |
 | `kepuno` | shop | a standing place that people go to for goods |
 | `kerime` | shore | the shifting edge and wider coastal strip between land and water |
 | `keritha` | workshop | a room, building, or bounded work area |
@@ -2513,7 +2513,7 @@
 | `tomora` | mountain | prominent high ground used in orientation and route finding |
 | `torali` | tower | a built form defined by substantial vertical extent |
 | `toreku` | arch | an architectural form crossing an opening between side supports |
-| `toru` | roof | the upper boundary of a building or shelter |
+| `toruni` | roof | the upper boundary of a building or shelter |
 | `tupi` | jump | a brief airborne path between positions |
 | `turema` | return | movement back towards a previous location |
 | `whaero` | sky | the apparent expanse above and around an observer |
@@ -2647,7 +2647,7 @@
 | `sheli` | impatient | difficulty allowing waiting to continue |
 | `shemu` | moment | a brief interval or particular occasion in time |
 | `sheramu` | slow | an action or change that proceeds slowly |
-| `shero` | night | the dark portion of the daily cycle |
+| `sherome` | night | the dark portion of the daily cycle |
 | `shila` | winter | the season between autumn and spring |
 | `shimalo` | discipline | a chosen course sustained through repeated returns |
 | `shua` | come | an event, time, or condition becoming present |
