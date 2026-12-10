@@ -295,6 +295,21 @@ class SentenceParserTest(unittest.TestCase):
         # The noun does not become the predicate.
         self.assertInvalid("mia sha lumeo sho phelui.", "PHS070")
 
+    def test_she_quotes_words_that_are_not_phi(self):
+        self.assertValid("shia she bonjour sho to haolu.")
+        self.assertValid("mia she saudade sho phelui ma sano.")
+        self.assertValid("mia she croissant sho napa to nuola.")
+        # The quoted words keep their own letters and punctuation.
+        self.assertValid("shia she Ça va? Très bien. sho to haolu.")
+        # A she frame may stand inside a Phi quotation.
+        self.assertValid("shia sha mia she bonjour sho to hea sho to haolu.")
+        # A foreign word is quoted and never used bare.
+        self.assertInvalid("mia she croissant sho to nuola.", "PHS081")
+        self.assertInvalid("mia she sho napa to nuola.", "PHS086")
+        self.assertInvalid("shia she bonjour to haolu.", "PHS022")
+        # Outside a frame, a word that is not Phi is still an error.
+        self.assertInvalid("mia croissant to nuola.", "PHS003")
+
     def test_slot_two_and_quantity_errors(self):
         self.assertInvalid("lo ha melu shua.", "PHS111")
         self.assertInvalid("lo ha likori nolika phirae nai.", "PHS111")

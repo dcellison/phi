@@ -92,6 +92,7 @@ import compound_registry
 import content_catalogues
 import generate_reference
 import name_forms
+import phi_foreign
 import vocabulary_prose_coverage
 
 PROJECT_ROOT = Path(__file__).parent.parent
@@ -131,10 +132,9 @@ COMPLEMENT_PAIRS = {
     "tha": "tho",
     "phe": "pho",
     "sha": "sho",
+    "she": "sho",
 }
-COMPLEMENT_CLOSERS = {
-    closer: opener for opener, closer in COMPLEMENT_PAIRS.items()
-}
+COMPLEMENT_CLOSERS = frozenset(COMPLEMENT_PAIRS.values())
 SLOT0_WORDS = {"pi", "re", "no", "lu", "he", "su"}
 DISCOURSE_MARKERS = {
     "phisu", "shekoi", "shelao", "sheno", "shorela", "thelao", "whekai",
@@ -250,7 +250,7 @@ PURPOSE_FRAME_PREFIXES = {
     "phisu", "shekoi", "shelao", "sheno", "shorela", "thelao", "whekai",
     "pheo", "phoe", "lao", "shai", "whu",
 }
-FRAME_OPENERS = {"tha", "phe", "sha"}
+FRAME_OPENERS = {"tha", "phe", "sha", "she"}
 FRAME_CLOSERS = {"tho", "pho", "sho"}
 COORDINATING_CONJUNCTIONS = {"nela", "thona", "sola"}
 
@@ -748,6 +748,7 @@ def check_lexicon(entries):
             prose_fields[f"semantic_domains.{k}"] = v
         for field, text in prose_fields.items():
             for span in QUOTED.findall(text):
+                span = phi_foreign.core(span)
                 tokens = [t.strip(".?!") for t in span.split()]
                 tokens = [t for t in tokens if t]
                 if not tokens or not all(set(t) <= PHI_LETTERS for t in tokens):
@@ -1409,8 +1410,7 @@ def slot0_frame_errors(raw_line):
             stack.append(token)
             continue
         if token in COMPLEMENT_CLOSERS:
-            expected_opener = COMPLEMENT_CLOSERS[token]
-            if stack and stack[-1] == expected_opener:
+            if stack and COMPLEMENT_PAIRS[stack[-1]] == token:
                 stack.pop()
             depths.append(len(stack))
             continue
@@ -1468,8 +1468,7 @@ def discourse_frame_errors(raw_line):
             stack.append(token)
             continue
         if token in COMPLEMENT_CLOSERS:
-            expected_opener = COMPLEMENT_CLOSERS[token]
-            if stack and stack[-1] == expected_opener:
+            if stack and COMPLEMENT_PAIRS[stack[-1]] == token:
                 stack.pop()
             depths.append(len(stack))
             continue
@@ -1526,8 +1525,7 @@ def conditional_frame_errors(raw_line, pos_by_word):
             stack.append(token)
             continue
         if token in COMPLEMENT_CLOSERS:
-            expected_opener = COMPLEMENT_CLOSERS[token]
-            if stack and stack[-1] == expected_opener:
+            if stack and COMPLEMENT_PAIRS[stack[-1]] == token:
                 stack.pop()
             depths.append(len(stack))
             continue
@@ -1626,6 +1624,11 @@ def structured_example_errors(
     """Validate one target-contract example beyond its JSON shape."""
     label = f"{rel}: examples[{index}].phi"
     errors = []
+    if phi_foreign.has_empty_frame(phi):
+        errors.append(f"{label}: she ... sho holds at least one quoted word")
+    # The quoted words of a she ... sho frame are not Phi and keep their own
+    # spelling; everything around them is checked as Phi.
+    phi = phi_foreign.core(phi)
     if phi != phi.lower():
         errors.append(f"{label}: Phi examples use lowercase only")
     if not re.fullmatch(
@@ -1795,15 +1798,19 @@ def check_gloss_lines(rel, text, lexicon_words, gloss_of):
         phi_src = None
         if in_fence:
             cand = re.sub(r"^\s*[A-Za-z]:\s+", "", line)
+            cand, quoted = phi_foreign.strip_payloads(cand)
             cand = open_phi_brackets(cand, lexicon_words)
             if is_phi_line(cand.lower(), lexicon_words):
-                phi_src = cand
+                phi_src = (cand, quoted)
         else:
             m = re.match(r"^\s*(?:>\s*)?\*\*([^*]+)\*\*\s*$", line)
-            if m and is_phi_line(m.group(1).lower(), lexicon_words, strict=True):
-                phi_src = m.group(1)
-        if not phi_src or phi_src.lstrip().startswith("*") or idx + 1 >= len(lines):
+            if m:
+                cand, quoted = phi_foreign.strip_payloads(m.group(1))
+                if is_phi_line(cand.lower(), lexicon_words, strict=True):
+                    phi_src = (cand, quoted)
+        if not phi_src or phi_src[0].lstrip().startswith("*") or idx + 1 >= len(lines):
             continue
+        phi_src, quoted = phi_src
         nxt = lines[idx + 1]
         if nxt.strip().startswith("```"):
             continue
@@ -1814,6 +1821,17 @@ def check_gloss_lines(rel, text, lexicon_words, gloss_of):
         if not gl or gl.startswith("(") or gl[0] in "\"“":
             continue  # translation line, not a gloss line
         if is_phi_line(gl.lower(), lexicon_words):
+            continue
+        # A she ... sho frame's quoted words stand in the gloss line as they
+        # are, between the two labels.
+        gl, glossed = phi_foreign.strip_payloads(
+            gl, phi_foreign.GLOSS_OPENER, phi_foreign.GLOSS_CLOSER
+        )
+        if quoted != glossed:
+            errors.append(
+                f"{rel}:{idx + 2}: gloss line must repeat the quoted words of "
+                f"each she ... sho frame unchanged: expected {quoted}, got {glossed}"
+            )
             continue
         actual = gloss_line_tokens(gl)
         if not actual:
@@ -1893,6 +1911,8 @@ def check_docs(lexicon_words, paths=None, gloss_of=None, prepositions=None,
                     if not re.fullmatch(r"[a-z]+(?:\.[a-z]+)+", c.strip())
                 ]
             for cand, strict, excuse_commas in candidates:
+                # the quoted words of a she ... sho frame are not Phi
+                cand = phi_foreign.core(cand)
                 # detection is case-blind so capitalized Phi cannot hide
                 if not is_phi_line(cand.lower(), lexicon_words, strict=strict):
                     continue

@@ -13,6 +13,7 @@ from pathlib import Path
 
 import compound_registry
 import name_forms
+import phi_foreign
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -20,8 +21,8 @@ FENCE_RE = re.compile(r"```[^\n]*\n(.*?)\n```", re.S)
 SOURCE_RE = re.compile(r"([a-z][a-z0-9-]*):\s*(.+)", re.S)
 WORKING_SOURCE_RE = re.compile(r"- `([a-z][a-z0-9-]*)`:\s*(.+)")
 PHI_TOKEN_RE = re.compile(r"[a-z]+|\.")
-COMPLEMENT_OPENERS = {"tha": "tho", "phe": "pho", "sha": "sho"}
-COMPLEMENT_CLOSERS = {closer: opener for opener, closer in COMPLEMENT_OPENERS.items()}
+COMPLEMENT_OPENERS = {"tha": "tho", "phe": "pho", "sha": "sho", "she": "sho"}
+COMPLEMENT_CLOSERS = frozenset(COMPLEMENT_OPENERS.values())
 CONTENT_GAP_WORDS = {"sua", "hina", "wheno", "kua", "misa", "thela", "ria"}
 NAME_MARKERS = {name_forms.NAME_MARKER, *name_forms.HONORIFICS}
 PACKET_FORMAT = "phi-compact-derivation-bundle-v1"
@@ -126,14 +127,15 @@ def unit_digest(unit: TranslationUnit) -> str:
 
 
 def phi_tokens(phi: str, *, keep_periods: bool = False) -> list[str]:
-    tokens = PHI_TOKEN_RE.findall(phi.lower())
+    # The quoted words of a she ... sho frame are not Phi and are not counted.
+    tokens = PHI_TOKEN_RE.findall(phi_foreign.core(phi).lower())
     return tokens if keep_periods else [token for token in tokens if token != "."]
 
 
 def phi_sentences(phi: str) -> list[list[str]]:
     return [
         words
-        for sentence in phi.split(".")
+        for sentence in phi_foreign.core(phi).split(".")
         if (words := re.findall(r"[a-z]+", sentence.lower()))
     ]
 
@@ -252,7 +254,9 @@ def unknown_phi_forms(phi: str, lexicon: dict[str, dict]) -> list[str]:
 def gloss_scaffold(phi: str, lexicon: dict[str, dict]) -> str:
     output: list[str] = []
     expecting_name = False
-    for token in phi_tokens(phi, keep_periods=True):
+    quoted = iter(phi_foreign.strip_payloads(phi)[1])
+    tokens = phi_tokens(phi, keep_periods=True)
+    for position, token in enumerate(tokens):
         if token == ".":
             if output:
                 output[-1] += "."
@@ -273,6 +277,11 @@ def gloss_scaffold(phi: str, lexicon: dict[str, dict]) -> str:
                 raise ValueError(f"unknown Phi form in gloss scaffold: {token}")
             gloss = re.sub(r"\s*\([^)]*\)", "", entry["gloss"]).strip()
         output.extend(gloss.split())
+        # The quoted words of a she ... sho frame stand in the gloss as they are.
+        if token == phi_foreign.OPENER and tokens[position + 1 : position + 2] == [
+            phi_foreign.CLOSER
+        ]:
+            output.extend(next(quoted, "").split())
     return " ".join(output)
 
 

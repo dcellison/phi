@@ -100,6 +100,14 @@ class ReadingCounterTests(unittest.TestCase):
         # A quotation with no noun after it is still a phrase of its own.
         self.assertEqual((1, 1), self.counts("shia sha lia sho to haolu."))
 
+    def test_a_she_frame_divides_as_a_sha_frame_does(self):
+        self.assertEqual((1, 1), self.counts("shia she bonjour sho to haolu."))
+        result = self.counter.analyse("lopia she croissant sho napa to nuola.")
+        self.assertEqual(
+            ["[lopia] [she sho napa]", "[lopia she sho napa]"],
+            result.clauses[0].divisions,
+        )
+
     def test_opener_what_if_closes_the_seam_before_a_slot_two_word(self):
         self.assertEqual((2, 2), self.counts("phao ha shelu theo."))
         strict = ReadingCounter(openers=frozenset({"ha", "ra", "lo"}))

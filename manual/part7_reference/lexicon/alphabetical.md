@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1361 words.*
+*1362 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -901,6 +901,7 @@
 | `sharino` | conscience | /ʃä.ˈri.n̪o̞/ | noun |
 | `sharoi` | exceed | /ʃä.ˈro̞.i/ | verb |
 | `shawheri` | advocate | /ʃä.ˈʍe̞.ri/ | verb |
+| `she` | FOREIGN.COMP | /ˈʃe̞/ | complementizer |
 | `shea` | peace | /ˈʃe̞.ä/ | noun |
 | `shekoi` | SPEC | /ʃe̞.ˈko̞.i/ | discourse |
 | `shela` | art | /ˈʃe̞.lä/ | noun |

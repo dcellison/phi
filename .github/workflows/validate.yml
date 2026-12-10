@@ -25,6 +25,7 @@ jobs:
         run: |
           python3 scripts/validate_sentences.py
           python3 scripts/test_sentence_validator.py
+          python3 scripts/test_phi_foreign.py
           python3 scripts/test_phi_readings.py
           python3 scripts/test_phi_roles.py
 

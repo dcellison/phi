@@ -43,11 +43,12 @@ Phi uses periods only: no commas, question marks, or exclamation marks. Punctuat
 | `phe … pho` | S phe [question] pho V | embedded question, yes/no or content |
 | `sha … sho` | S sha [quote] sho V | direct quotation (exact words) |
 | `sha … sho` + NOUN | [sha quote sho] NOUN | the noun those words name: `sha lumeo sho phelui`, the word "lumeo" |
+| `she … sho` | as `sha … sho`, before V or NOUN | quotation of words that are not Phi: `she bonjour sho` |
 | `whu …` + NOUN | [whu clause] NOUN | relative clause (no closer; the head noun bounds it) |
 | `ne NAME` | before one name atom | listed content word or productive two-, three-, or four-syllable onym |
 | `kona [ne] NAME` | extra-clausal | vocative address |
 
-Embedded clauses carry their own tense, and clause frames nest in matched pairs. `sha ... sho` quotes grammatical Phi speech. Foreign wording, source-script names, source-form exact values and records, identifiers, formulas, and other unassimilated material remain outside Phi syntax in the surrounding medium; exact integers from 0 through 242 may also be rendered with internal Phi numerals when adequate.
+Embedded clauses carry their own tense, and clause frames nest in matched pairs. `sha ... sho` quotes grammatical Phi speech, and `she ... sho` quotes spoken words of another language. Outside a `she` frame, foreign wording, source-script names, source-form exact values and records, identifiers, formulas, and other unassimilated material remain outside Phi syntax in the surrounding medium; exact integers from 0 through 242 may also be rendered with internal Phi numerals when adequate.
 
 ## Noun phrase order
 
