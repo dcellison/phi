@@ -355,7 +355,7 @@ class ReadingCounter(PhiParser):
             for split in range(start + 2, end):
                 if not self._valid_nominal_span(start + 1, split):
                     continue
-                if needs_time and not self._is_time_phrase(self._words(start + 1, split)):
+                if needs_time and not self._is_time_phrase(self._words(start + 1, split), start + 1):
                     continue
                 if not self._parses(split, end, allow_gap=allow_gap):
                     continue

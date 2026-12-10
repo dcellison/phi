@@ -705,7 +705,7 @@ class PhiParser:
             for split in range(start + 2, end):
                 if not self._valid_nominal_span(start + 1, split):
                     continue
-                is_time_phrase = self._is_time_phrase(self._words(start + 1, split))
+                is_time_phrase = self._is_time_phrase(self._words(start + 1, split), start + 1)
                 checkpoint = len(self.diagnostics)
                 main = self._parse_clause(split, end, allow_gap=allow_gap)
                 parsed = len(self.diagnostics) == checkpoint
@@ -799,8 +799,8 @@ class PhiParser:
             return SyntaxNode("invalid-core-clause", start, end)
 
         nested = self._nested_mask(start, end)
-        frame_nodes = self._validate_complement_frames(start, end)
         relative_nodes, relative_mask = self._validate_relative_clauses(start, end, nested)
+        frame_nodes = self._validate_complement_frames(start, end, relative_mask)
         nested |= relative_mask
 
         top_level = [
@@ -836,7 +836,9 @@ class PhiParser:
                 nested,
             )
         self._validate_slot2_and_quantity(start, end, nested)
-        self._validate_object_particle(start, predicate_index, slot1_indices, nested)
+        self._validate_object_particle(
+            start, predicate_index, slot1_indices, nested, allow_gap
+        )
         self._validate_subject_particle(
             start, predicate_index, slot1_indices, nested, command
         )
@@ -993,16 +995,39 @@ class PhiParser:
             or (word == "pai" and position == 0)
         )
 
-    def _is_time_phrase(self, words: Sequence[str]) -> bool:
-        """A time noun, with nothing before it but counts, measures, and deixis."""
+    def _time_owner_word(self, word: str) -> bool:
+        """Whether a word may be, or belong to, the owner of a time noun."""
+        return word in SLOT2_NAME or self.lexicon.pos(word) in {"noun", "pronoun"}
+
+    def _is_time_phrase(self, words: Sequence[str], first: int | None = None) -> bool:
+        """A time noun, counted, measured, pointed at, or owned.
+
+        The head is a time noun (canon, Temporal distance). An owner may stand
+        before it: a pronoun, a noun, or a name, whose atom is known by its
+        place in the sentence, so ``first`` gives the index of the first word.
+        """
         if not words or words[-1] not in self.lexicon.temporal_nouns:
             return False
         if words[0] == "whu":
             return True
-        return all(
-            self._time_phrase_word(word, position)
-            for position, word in enumerate(words[:-1])
-        )
+        owner_may_stand = True
+        for position, word in enumerate(words[:-1]):
+            atom = first is not None and first + position in self.name_atoms
+            if not atom and word not in SLOT2_NAME and (
+                word in self.lexicon.temporal_nouns
+                or self._time_phrase_word(word, position)
+            ):
+                owner_may_stand = False
+                continue
+            if atom or self._time_owner_word(word):
+                # The owner stands first, as any possessor does. After a
+                # count, a measure, or a deictic it would be another phrase:
+                # pheo ha mia ... is a bare ha and then a subject.
+                if not owner_may_stand:
+                    return False
+                continue
+            return False
+        return True
 
     def _validate_temporal_phrases(
         self,
@@ -1028,10 +1053,14 @@ class PhiParser:
                 words: list[str] = []
                 for other in range(first, boundary):
                     word = self._word(other)
-                    if other in nested or not self._time_phrase_word(word, len(words)):
+                    if other in nested or not (
+                        other in self.name_atoms
+                        or self._time_owner_word(word)
+                        or self._time_phrase_word(word, len(words))
+                    ):
                         break
                     words.append(word)
-                    if self._is_time_phrase(words):
+                    if self._is_time_phrase(words, first):
                         found = True
                         break
             if not found:
@@ -1043,11 +1072,15 @@ class PhiParser:
                 )
 
     def _validate_complement_frames(
-        self, start: int, end: int
+        self, start: int, end: int, inside_relative: set[int] | frozenset[int] = frozenset()
     ) -> list[SyntaxNode]:
         nodes = []
         for opener in sorted(self.frame_close):
             closer = self.frame_close[opener]
+            if opener in inside_relative:
+                # The relative clause was parsed as a clause of its own, and
+                # its frames were checked there against its own verb.
+                continue
             if not (start <= opener < closer < end):
                 continue
             if any(
@@ -1304,7 +1337,11 @@ class PhiParser:
                 index
                 for index in range(start, first)
                 if index not in nested
-                and self.lexicon.pos(self._word(index)) in {"noun", "adjective"}
+                and (
+                    index in self.name_atoms
+                    or self.lexicon.pos(self._word(index))
+                    in {"noun", "adjective", "pronoun"}
+                )
             ]
             if len(before_stack) < 2:
                 self._error(
@@ -1320,6 +1357,7 @@ class PhiParser:
         predicate_index: int,
         slot1_indices: Sequence[int],
         nested: set[int],
+        allow_gap: bool = False,
     ) -> None:
         """ku opens the direct object, or the complement of nai or kelu, and the phrase runs to the verb group."""
         marks = [
@@ -1358,7 +1396,14 @@ class PhiParser:
         previous = mark - 1
         while previous >= start and previous in nested:
             previous -= 1
-        if previous >= start and self._word(previous) in self.lexicon.prepositions:
+        if (
+            previous >= start
+            and self._word(previous) in self.lexicon.prepositions
+            and not allow_gap
+        ):
+            # In a relative clause the preposition's object may be the gap
+            # (canon, Oblique relative gaps), and ku then opens the object
+            # that follows: whu mia roe ku wholea kati kiru.
             self._error(
                 "PHS118",
                 "ku opens the direct object, never the object of a preposition",
@@ -1369,7 +1414,11 @@ class PhiParser:
             for index in range(mark + 1, boundary)
             if index not in nested and self._word(index) != "."
         ]
-        lone_deictic = bool(object_words) and self._word(object_words[-1]) in SLOT2_DEIXIS
+        phrase_words = list(object_words)
+        while phrase_words and self._word(phrase_words[-1]) in SLOT2_DEGREE:
+            # A degree word directly before the verb measures the verb.
+            phrase_words.pop()
+        lone_deictic = bool(phrase_words) and self._word(phrase_words[-1]) in SLOT2_DEIXIS
         if not any(
             index in self.name_atoms or self.lexicon.is_nominal(self._word(index))
             for index in object_words
@@ -1542,6 +1591,30 @@ class PhiParser:
         ):
             self._validate_slot2_run(run[1:], target)
             return
+        # ku, tu, me, and li stand at the outer edge of the phrase they open,
+        # and that phrase may be the bare plural: ku lo ha, me lo ra.
+        lead = 0
+        while lead < len(words) and words[lead] in (
+            SLOT2_OBJECT | SLOT2_SUBJECT | SLOT2_OUTER
+        ):
+            lead += 1
+        if lead and words[lead : lead + 2] in (["lo", "ha"], ["lo", "ra"]):
+            for earlier, later in zip(run[:lead], run[1:lead]):
+                if SLOT2_RANK[self._word(later)] < SLOT2_RANK[self._word(earlier)]:
+                    self._error(
+                        "PHS111",
+                        "Slot 2 nesting is ku > me/li > ha/ra > quantity > ko > degree > target",
+                        later,
+                    )
+            outer = [index for index in run[:lead] if self._word(index) in SLOT2_OUTER]
+            if len(outer) > 1:
+                self._error(
+                    "PHS112",
+                    "only one additive/restrictive particle may modify the same target",
+                    outer[1],
+                )
+            self._validate_slot2_run(run[lead:], target)
+            return
         if words in (["lo", "ha"], ["lo", "ra"]):
             # The bare plural stands in any noun position. Only material it
             # could be taken to modify shows the order is wrong.
@@ -1549,6 +1622,19 @@ class PhiParser:
                 "noun", "adjective", "numeral", "quantifier", "classifier"
             }:
                 return
+            if self.lexicon.pos(self._word(target)) == "adjective":
+                # these are beautiful, these come quickly: a descriptor with
+                # no noun after it is a complement or a manner word, and the
+                # bare plural stands whole before it.
+                after = target + 1
+                while after < len(self.tokens) and self.lexicon.pos(
+                    self._word(after)
+                ) == "adjective":
+                    after += 1
+                if after >= len(self.tokens) or self.lexicon.pos(
+                    self._word(after)
+                ) != "noun":
+                    return
             self._error(
                 "PHS111",
                 "lo ha and lo ra are bare plural pronouns; a following noun takes ha lo or ra lo",
@@ -1723,7 +1809,11 @@ class PhiParser:
             if index in nested or self._word(index) not in self.lexicon.prepositions:
                 continue
             next_index = self._next_visible(index + 1, boundary, nested)
-            if next_index is None or self._word(next_index) in self.lexicon.slot1_words:
+            if (
+                next_index is None
+                or self._word(next_index) in self.lexicon.slot1_words
+                or (allow_gap and self._word(next_index) in SLOT2_OBJECT)
+            ):
                 dangling.append(index)
                 continue
         if dangling:

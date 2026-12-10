@@ -771,6 +771,77 @@ class SentenceParserTest(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertInvalid(text, code)
 
+    def test_the_bare_plural_stands_before_a_complement_and_after_an_opener(self):
+        # Canon, Slot 2 nests: lo ha and lo ra stand alone as noun phrases.
+        for text in (
+            "lo ha mioru nai.",
+            "lo ha towhe nai.",
+            "lo ha reshi shua.",
+            "mia ku lo ha nila.",
+            "tu lo ha to shua.",
+            "me lo ha to shua.",
+            "li lo ra to shua.",
+            "su lo mia lo ha ru thape.",
+            "su lo mia ku lo ha ru thape.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        for text, code in (
+            ("lo ha mioru peloru nai.", "PHS111"),
+            ("lo ha shelu nai.", "PHS111"),
+            ("mia ku lo ha shelu nila.", "PHS111"),
+            ("mia me ku lo ha nila.", "PHS111"),
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, code)
+
+    def test_manner_before_kelu_with_any_subject(self):
+        # Canon, The complement stands before the Slot 1 stack.
+        for text in (
+            "shia serao to reshi kelu.",
+            "lopia serao to reshi kelu.",
+            "ne sulae serao to reshi kelu.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        self.assertInvalid("shia to reshi kelu.", "PHS104")
+
+    def test_a_quotation_inside_a_relative_clause_answers_to_its_verb(self):
+        for text in (
+            "whu sha lia sho to haolu miona shua.",
+            "mia whu sha lia sho to haolu miona nila.",
+            "whu she bonjour sho to haolu miona shua.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        self.assertInvalid("mia sha lia sho nila.", "PHS081")
+
+    def test_a_time_phrase_may_have_an_owner(self):
+        # Canon, Temporal distance, widened 2026-12-10.
+        for text in (
+            "mia pheo mia lopia thimu to whepu.",
+            "mia pheo thia holia so shua.",
+            "mia pheo wheo holia so shua.",
+            "mia pheo ne sulae holia so shua.",
+            "mia pheo ne samira holia so shua.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        for text in ("mia pheo nurome so shua.", "mia pheo ha so shua."):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS062")
+
+    def test_ku_after_the_stranded_preposition_of_a_relative_clause(self):
+        # Canon, Oblique relative gaps, extended 2026-12-10.
+        for text in (
+            "whu mia roe ku wholea kati kiru tisole nai.",
+            "whu mia seu ku shelu to loa miona shua.",
+            "whu mia roe wholea kati kiru tisole nai.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        self.assertInvalid("mia roe ku wholea kati.", "PHS118")
+
     def test_an_object_on_an_intransitive_verb_is_advised(self):
         self.assertAdvisories("mia ku lopia nulae.", [("PHL006", "ku")])
         self.assertAdvisories("lopia to se nulae.", [("PHL006", "se")])
