@@ -7,13 +7,21 @@
     "o"
   ],
   "pos": "noun",
+  "search_terms": [
+    "mother",
+    "father"
+  ],
   "description": "A 'phao' is a parent through a continuing relation to a child. The relation may come through birth or accepted caregiving. Adoption belongs here; 'thowhia phao' (birth parent) makes the biological source explicit when it matters. Parenting itself is said through acts such as 'numelo' (nurture) and 'theama' (care).",
   "articulatory_notes": "Unvoiced breath passes between the two lips for 'ph', with the teeth clear of the lip, and the syllable opens into stressed open central unrounded 'a'. True-mid back rounded 'o' takes a syllable of its own, with no glide across the 'a.o' hiatus.",
-  "usage_notes": "The unmarked noun leaves gender unstated. A possessor before 'phao' identifies whose parent is meant, while the surrounding clause states the care, descent, or sourced status under discussion.",
+  "usage_notes": "The unmarked noun leaves gender unstated; 'hune phao' is a mother and 'somo phao' a father when a speaker wants to say so. A possessor before 'phao' identifies whose parent is meant, while the surrounding clause states the care, descent, or sourced status under discussion.",
   "examples": [
     {
       "phi": "phao lopia numelo.",
       "translation": "The parent nurtures the child."
+    },
+    {
+      "phi": "mia hune phao to hola.",
+      "translation": "My mother laughed."
     }
   ],
   "pillars": {

@@ -843,7 +843,7 @@
 | `whisola` | exchange | exchanging stories, knowledge, or other communicative material |
 | `wholeo` | invite | communicating an opening to enter or take part |
 
-## community (281)
+## community (284)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -859,6 +859,7 @@
 | `holia` | festival | a gathering or occasion organised for shared celebration |
 | `hosala` | encompassing | an attitude that takes in people beyond one's own circle |
 | `howhela` | receive | receiving something from another participant in a social relation |
+| `hune` | female | a gender a person states for herself, said beside the words for people and kin |
 | `kalora` | horse | a horse in a stated relation with people or shared work |
 | `kanuro` | decision | a decision made within a group or institutional process |
 | `kanuwha` | authorize | a social grant with an identifiable source and recipient |
@@ -886,6 +887,7 @@
 | `kulo` | guide | an accompanying relation between a knowledgeable guide and another traveller |
 | `kupela` | secret | a confidence or withheld fact held within a social relationship |
 | `laenu` | commons | land, space, or resources held in a shared community relation |
+| `lahi` | nonbinary | a gender a person states for themselves that is neither of the other two |
 | `leini` | accord | participants maintaining a workable accord without becoming uniform |
 | `lesawhi` | consent | a permission relation among affected participants |
 | `limoe` | creature | a non-human participant encountered in story or shared life |
@@ -1042,6 +1044,7 @@
 | `sithora` | role | a continuing social position that can pass between holders |
 | `soki` | settle | a person or group establishing residence in a shared place |
 | `someru` | supervise | a bounded work relation whose authority has a separate source |
+| `somo` | male | a stated gender that makes the kin words father, brother, and son |
 | `sonari` | isolate | a protective relation requiring support and review |
 | `soneho` | tradeoff | a choice structure whose gains and burdens may fall on different people |
 | `sonu` | alone | the social circumstance of being without company |

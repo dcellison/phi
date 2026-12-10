@@ -129,7 +129,7 @@ The documentation must not claim that people directly perceive three, nine, or t
 - `thorea` is the only ceremony word. Specific rites are described rather than standardized as vocabulary.
 - Death is `lumeo` and receives no softened substitute. Gentleness comes through grammar, grief, and care rather than euphemism.
 - Art-form and genre roots are generally refused under "a work is its making." `melira` covers song and poem; `kire` covers shaping and drawing as an event noun; `shela` is art as the category. Further instruments may still be coined through the full protocol when actual musical life needs them.
-- Universal gendered person classes and marriage as a universal institution are currently refused. Exact self-description and legal or cultural status may remain in source material. Consent, partnership, kinship, and bodily care remain speakable.
+- Gendered person classes, as nouns or pronouns, and marriage as a universal institution are currently refused. A person's stated gender is said with one of three adjectives, `hune` (female), `somo` (male), or `lahi` (nonbinary), which no sentence requires (D173). A more exact self-description and legal or cultural status may remain in source material. Consent, partnership, kinship, and bodily care remain speakable.
 - Generic "bad" is refused. State whether something is harmful, broken, unwell, mistaken, cruel, unsuitable, or otherwise defective in the way that matters.
 - East and west are the solar compounds `sileta thorui` and `sileta lumae`. North and south remain direct roots.
 

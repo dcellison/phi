@@ -1,0 +1,36 @@
+{
+  "word": "hune",
+  "gloss": "female",
+  "ipa": "/ˈhu.n̪e̞/",
+  "syllables": [
+    "hu",
+    "ne"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "woman",
+    "girl",
+    "she"
+  ],
+  "description": "Someone who says she is a woman is 'hune'. The adjective reports a gender as the person states it, or as a source states it of a character, and it leaves the body out of the account. 'hune miona' is a woman, 'hune lopia' a girl, and 'hune phao' a mother. Its two companions are 'somo' (male) and 'lahi' (nonbinary).",
+  "articulatory_notes": "Unvoiced breath passes through the open glottis for 'h', and the syllable opens into stressed high back rounded 'u'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into true-mid front unrounded 'e'.",
+  "sound_symbolism": "'hune' was given sounds that 'somo' and 'lahi' do not have in the same places, a designed contrast, so one misheard sound cannot make it either of them.",
+  "usage_notes": "Phi never requires the word: 'miona' (person) is complete alone, and 'shia' refers to anyone. As a predicate it takes 'nai', as in 'mia hune nai'.",
+  "examples": [
+    {
+      "phi": "hune miona to haolu.",
+      "translation": "The woman spoke."
+    },
+    {
+      "phi": "mia hune nai.",
+      "translation": "I am a woman."
+    },
+    {
+      "phi": "hune phao ku lopia numelo.",
+      "translation": "The mother nurtures the child."
+    }
+  ],
+  "semantic_domains": {
+    "community": "a gender a person states for herself, said beside the words for people and kin"
+  }
+}

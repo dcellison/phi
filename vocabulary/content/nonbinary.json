@@ -1,0 +1,31 @@
+{
+  "word": "lahi",
+  "gloss": "nonbinary",
+  "ipa": "/ˈlä.hi/",
+  "syllables": [
+    "la",
+    "hi"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "non-binary",
+    "genderqueer"
+  ],
+  "description": "A person whose gender is neither a woman's nor a man's, or is both, or moves between them, may call themselves 'lahi'. One adjective gathers many self-descriptions here, so a speaker who wants a more exact one keeps their own term beside the Phi. It stands with 'hune' (female) and 'somo' (male), and like them it reports what the person says.",
+  "articulatory_notes": "The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed open central unrounded 'a'. Unvoiced breath passes through the open glottis for 'h', and the syllable opens into high front unrounded 'i'.",
+  "sound_symbolism": "Its four sounds differ, place by place, from those of 'hune' and 'somo', a contrast chosen so that the three stay apart in quick speech.",
+  "usage_notes": "'lahi miona' is a nonbinary person. Leaving out all three words says nothing about a person's gender, which is different from saying 'lahi'.",
+  "examples": [
+    {
+      "phi": "mia lahi nai.",
+      "translation": "I am nonbinary."
+    },
+    {
+      "phi": "mia melu lahi nai.",
+      "translation": "My friend is nonbinary."
+    }
+  ],
+  "semantic_domains": {
+    "community": "a gender a person states for themselves that is neither of the other two"
+  }
+}

@@ -113,6 +113,7 @@ The register is a memory aid, not proof that Phi has no other gaps. An unnoticed
 | [Everyday modal words](#everyday-modal-words) | complete | closed | 3 |
 | [One root or two](#one-root-or-two) | complete | closed | 3 |
 | [Metaphor splits](#metaphor-splits) | complete | closed | 8 |
+| [Gender descriptions](#gender-descriptions) | complete | closed | 5 |
 
 ## Core material qualities
 
@@ -573,7 +574,7 @@ No lexical question from this batch remains outside an explicit coverage decisio
 | `CV-PHIL-01` | emergence and correlation | Implemented | Philosophical Reasoning, Systems, Ecological, and Medical learning paths according to meaning | See the complete decision under [Reason, belief, ritual, and value](#reason-belief-ritual-and-value). |
 | `CV-SYSTEMS-02` | feedforward control | Implemented | Systems and Shared Infrastructure | Words: `naropu`. `naropu` names control that acts from an observed or expected input before the resulting output returns. Prediction supplies the expectation; feedforward begins when that expectation changes control. |
 | `CV-ECON-01` | money, prices, wages, debt, profit, taxation, budgets, and monetary accounting | Declined | no Phi lexical roots; exact source records remain available beside a Phi account | See the complete decision under [Reason, belief, ritual, and value](#reason-belief-ritual-and-value). |
-| `CV-MED-SENSITIVE-01` | mental health, reproductive health, sexuality, gender, abuse, and coercive care | Deferred | base, Medical, or another sensitive domain profile | When separate scenarios are ready for each area, with autonomy, varied lived experience, refusal, power, and exact source terminology kept visible. The first Medical pass reserved these areas because they need language for self-description, consent, harm, care, and source-defined classifications without treating any one experience as the norm. |
+| `CV-MED-SENSITIVE-01` | mental health, reproductive health, sexuality, gender, abuse, and coercive care | Deferred | base, Medical, or another sensitive domain profile | When separate scenarios are ready for each area, with autonomy, varied lived experience, refusal, power, and exact source terminology kept visible. The first Medical pass reserved these areas because they need language for self-description, consent, harm, care, and source-defined classifications without treating any one experience as the norm. Words for a person's stated gender were decided on their own as `CV-GENDER-01` to `CV-GENDER-03`; gender in care and the other areas stay here. |
 
 ## Philosophical Reasoning module prose
 
@@ -1135,6 +1136,16 @@ No lexical question from this batch remains outside an explicit coverage decisio
 | `CV-ORD-93` | profound understanding | Implemented | base cognition vocabulary | Words: `tholime`. `nulo` (deep) carried deep knowing as an English extension. `tholime` takes depth of understanding, the registered composition for wisdom becomes `tholime sano`, and `nulo` keeps distance inward or downward. By the maintainer's ruling of 2026-12-09, who chose the form. |
 | `CV-ORD-94` | daytime | Implemented | base time vocabulary | Words: `tiroha`. `philo` (day) meant both the light part of the day and the whole counted cycle. `tiroha` takes the light part, set against `shero` (night), and `philo` keeps the whole cycle. By the maintainer's ruling of 2026-12-09, who chose the form. |
 | `CV-ORD-95` | stopper | Implemented | base household vocabulary | Words: `tunule`. `kathu` (seal) meant both an authenticating mark and a piece that closes a vessel. `tunule` takes the closing piece, and `kathu` keeps the mark. By the maintainer's ruling of 2026-12-09, who chose the form. |
+
+## Gender descriptions
+
+| ID | Concept | Status | Placement | Decision or return condition |
+|---|---|---|---|---|
+| `CV-GENDER-01` | female, as a person's stated gender | Implemented | base community vocabulary, an adjective before a person or kin noun | Words: `hune`. Canon refused gendered person classes and left a person's gender to the source line, so a woman in a source became a person in Phi. `hune` reports that a person says she is a woman, or that a source says so of a character, and says nothing about a body. By the maintainer's rulings of 2026-12-09: Phi may state a person's gender as a description, with three words, and he chose the form. |
+| `CV-GENDER-02` | male, as a person's stated gender | Implemented | base community vocabulary, an adjective before a person or kin noun | Words: `somo`. `somo` reports that a person says he is a man, or that a source says so of a character, and says nothing about a body. It shares no sound in any position with `hune`. By the maintainer's rulings of 2026-12-09: Phi may state a person's gender as a description, with three words, and he chose the form. |
+| `CV-GENDER-03` | nonbinary, as a person's stated gender | Implemented | base community vocabulary, an adjective before a person or kin noun | Words: `lahi`. With two words only, anyone else could describe themselves only by negating both. `lahi` reports a gender that is neither a woman's nor a man's, or both, or between them, as the person states it; a more exact self-description stays in the person's own term beside the Phi. By the maintainer's rulings of 2026-12-09: Phi may state a person's gender as a description, with three words, and he chose the form. |
+| `CV-GENDER-04` | woman, man, girl, boy, mother, father, sister, brother, daughter, and son | Compositional | a gender adjective before base `miona`, `lopia`, `phao`, `lomea`, or `phomila` | `hune miona`, `somo miona`, `hune lopia`, `somo phao`, `hune lomea`, `somo phomila`. Each is the unmarked person or kin noun with `hune` or `somo` before it. The nouns stay unmarked, so no gendered class of person enters the lexicon, and the search terms mother, father, girl, boy, daughter, and son now lead to `phao`, `lopia`, and `phomila`. |
+| `CV-GENDER-05` | bodily sex in animals and plants, as in ewe, hen, or bull | Deferred | base nature vocabulary or the queued anatomy effort | When the queued effort on sexual and reproductive anatomy takes it up, or a text turns on an animal's sex. The three gender adjectives report what a person says and are not defined by a body, so they do not name the sex of an animal or a plant. Nothing in the present texts turns on one. |
 
 ## Prompt sources
 

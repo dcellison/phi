@@ -1301,6 +1301,19 @@
         "CV-ORD-94",
         "CV-ORD-95"
       ]
+    },
+    {
+      "id": "gender-descriptions",
+      "heading": "Gender descriptions",
+      "migration_status": "complete",
+      "decision_status": "closed",
+      "candidate_ids": [
+        "CV-GENDER-01",
+        "CV-GENDER-02",
+        "CV-GENDER-03",
+        "CV-GENDER-04",
+        "CV-GENDER-05"
+      ]
     }
   ],
   "candidates": [
@@ -2241,7 +2254,7 @@
       "concept": "mental health, reproductive health, sexuality, gender, abuse, and coercive care",
       "status": "deferred",
       "placement": "base, Medical, or another sensitive domain profile",
-      "summary": "The first Medical pass reserved these areas because they need language for self-description, consent, harm, care, and source-defined classifications without treating any one experience as the norm.",
+      "summary": "The first Medical pass reserved these areas because they need language for self-description, consent, harm, care, and source-defined classifications without treating any one experience as the norm. Words for a person's stated gender were decided on their own as `CV-GENDER-01` to `CV-GENDER-03`; gender in care and the other areas stay here.",
       "revisit_when": "separate scenarios are ready for each area, with autonomy, varied lived experience, refusal, power, and exact source terminology kept visible",
       "batches": [
         "recovered-cross-inventory-prompts",
@@ -7775,6 +7788,89 @@
       },
       "batches": [
         "metaphor-splits"
+      ]
+    },
+    {
+      "id": "CV-GENDER-01",
+      "concept": "female, as a person's stated gender",
+      "status": "implemented",
+      "placement": "base community vocabulary, an adjective before a person or kin noun",
+      "summary": "Canon refused gendered person classes and left a person's gender to the source line, so a woman in a source became a person in Phi. `hune` reports that a person says she is a woman, or that a source says so of a character, and says nothing about a body. By the maintainer's rulings of 2026-12-09: Phi may state a person's gender as a description, with three words, and he chose the form.",
+      "implementation": {
+        "words": [
+          "hune"
+        ],
+        "files": [
+          "vocabulary/content/female.json"
+        ]
+      },
+      "batches": [
+        "gender-descriptions"
+      ]
+    },
+    {
+      "id": "CV-GENDER-02",
+      "concept": "male, as a person's stated gender",
+      "status": "implemented",
+      "placement": "base community vocabulary, an adjective before a person or kin noun",
+      "summary": "`somo` reports that a person says he is a man, or that a source says so of a character, and says nothing about a body. It shares no sound in any position with `hune`. By the maintainer's rulings of 2026-12-09: Phi may state a person's gender as a description, with three words, and he chose the form.",
+      "implementation": {
+        "words": [
+          "somo"
+        ],
+        "files": [
+          "vocabulary/content/male.json"
+        ]
+      },
+      "batches": [
+        "gender-descriptions"
+      ]
+    },
+    {
+      "id": "CV-GENDER-03",
+      "concept": "nonbinary, as a person's stated gender",
+      "status": "implemented",
+      "placement": "base community vocabulary, an adjective before a person or kin noun",
+      "summary": "With two words only, anyone else could describe themselves only by negating both. `lahi` reports a gender that is neither a woman's nor a man's, or both, or between them, as the person states it; a more exact self-description stays in the person's own term beside the Phi. By the maintainer's rulings of 2026-12-09: Phi may state a person's gender as a description, with three words, and he chose the form.",
+      "implementation": {
+        "words": [
+          "lahi"
+        ],
+        "files": [
+          "vocabulary/content/nonbinary.json"
+        ]
+      },
+      "batches": [
+        "gender-descriptions"
+      ]
+    },
+    {
+      "id": "CV-GENDER-04",
+      "concept": "woman, man, girl, boy, mother, father, sister, brother, daughter, and son",
+      "status": "compositional",
+      "placement": "a gender adjective before base `miona`, `lopia`, `phao`, `lomea`, or `phomila`",
+      "summary": "Each is the unmarked person or kin noun with `hune` or `somo` before it. The nouns stay unmarked, so no gendered class of person enters the lexicon, and the search terms mother, father, girl, boy, daughter, and son now lead to `phao`, `lopia`, and `phomila`.",
+      "expressions": [
+        "hune miona",
+        "somo miona",
+        "hune lopia",
+        "somo phao",
+        "hune lomea",
+        "somo phomila"
+      ],
+      "batches": [
+        "gender-descriptions"
+      ]
+    },
+    {
+      "id": "CV-GENDER-05",
+      "concept": "bodily sex in animals and plants, as in ewe, hen, or bull",
+      "status": "deferred",
+      "placement": "base nature vocabulary or the queued anatomy effort",
+      "summary": "The three gender adjectives report what a person says and are not defined by a body, so they do not name the sex of an animal or a plant. Nothing in the present texts turns on one.",
+      "revisit_when": "the queued effort on sexual and reproductive anatomy takes it up, or a text turns on an animal's sex",
+      "batches": [
+        "gender-descriptions"
       ]
     }
   ],
