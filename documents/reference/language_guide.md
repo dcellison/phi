@@ -71,6 +71,8 @@ Instead, all grammatical meaning is conveyed through:
 
 This design choice makes the language highly consistent and transparent. Once a word is learned, its form is stable, and its function is determined by its position and the particles associated with it. This moves away from memorization of conjugations and declensions, and toward a more fluid, context-driven understanding of meaning.
 
+Function words come first in their phrase and content heads come last in theirs: prepositions, clause openers, the relativizer, particles, and demonstratives precede, and verbs and nouns close. Because subject and object both stand before the verb with no case ending between them, a run of bare words can divide in more than one way. Languages with this order almost always mark their nouns for case (Greenberg's Universal 41). Phi keeps its words unchanged and gives the speaker three optional openers: `tu` before the subject, `ku` before the object, and `hu` before the verb phrase. Fixed order gives a writer one way to build a sentence, and the openers are for the places where a listener would otherwise have two ways to take it apart.
+
 ## 3. Learning path
 
 ### 3.1. Start with sounds

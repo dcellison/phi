@@ -65,6 +65,12 @@ D136 rules that a lone bare phrase before a verb is its subject and that an obje
 
 What brings this back: the maintainer's word that the language-level items of the November 2026 assessment are settled.
 
+### A certified line that reads "long ago" as "before long"
+
+Status: Parked with the rest of the sweep.
+
+*The Velveteen Rabbit* line 898, `lo shia phoe laeno thimu to te kerui loa`, renders Williams's "that had long ago lost their polish", and its source-blind English says "Before long, they stopped shining." The Phi agrees with the registry row D187 added (`phoe laeno thimu` with `to` is long ago). The English is the misreading, and the unit needs a fresh source-blind derivation under D102 with the registry in the reader's packet.
+
 ### Lines and pages awaiting the condition's reach
 
 Status: Parked with the rest of the sweep.
