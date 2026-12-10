@@ -197,9 +197,9 @@ An embedded content question contains one gap-word. A second unknown takes a coo
 
 ## Source material and names
 
-Every complementizer but `she` frames Phi. `she ... sho` quotes spoken words of another language, and outside that frame foreign wording, source-script names, source-form exact values and records, identifiers, formulas, and other unassimilated artifacts remain outside Phi syntax and appear separately through the surrounding document, interface, or conversation. Exact integers from 0 through 242 may also be rendered with internal Phi numerals when that representation is adequate. Phi can refer to a separately presented record, translate its meaning with `tha ... tho`, or quote grammatical Phi with `sha ... sho`, but no outside token occupies a nominal position merely because it is printed beside Phi.
+Every complementizer but `she` frames Phi. `she ... sho` quotes spoken words of another language, a personal name with no Phi form among them. Source-script text, source-form exact values and records, identifiers, formulas, and passages too long to quote remain outside Phi syntax and appear separately through the surrounding document, interface, or conversation. Exact integers from 0 through 242 may also be rendered with internal Phi numerals when that representation is adequate. Phi can refer to a separately presented record, translate its meaning with `tha ... tho`, or quote grammatical Phi with `sha ... sho`, but no outside token occupies a nominal position merely because it is printed beside Phi.
 
-`ne` directly licenses one lowercase name-form of two, three, or four legal Phi syllables (`ne samira`) or a listed content word borne as a name. A preferred name with five or more syllables, multiple tokens, a non-Phi shape, or dependence on another script remains outside the Phi passage unless the bearer or naming community accepts a valid Phi-form onym.
+`ne` directly licenses one lowercase name-form of two, three, or four legal Phi syllables (`ne samira`) or a listed content word borne as a name. A preferred name with five or more syllables, multiple tokens, a non-Phi shape, or dependence on another script has no Phi form unless the bearer or naming community accepts a valid Phi-form onym. Without one it is quoted before a noun: `she Zhang Wei sho miona` (the person called "Zhang Wei").
 
 ---
 

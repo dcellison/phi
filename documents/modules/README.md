@@ -12,7 +12,7 @@ Every profile follows these rules:
 2. Existing roots remain in the shared lexicon. When another profile needs one, the word may stay a listed dependency or gain another module classification if it belongs in both learning paths. Neither choice changes its definition or gives a profile exclusive ownership.
 3. A root may appear in several profiles. `theama` belongs in care, household, access, and community discussion whenever it is useful; no profile gets to narrow its meaning by listing it.
 4. Core resources needed for ordinary life, identity, consent, safety, testimony, or communication stay available outside every profile.
-5. Foreign wording, source-script names, exact records, formulas, identifiers, and other unassimilated artifacts remain outside Phi passages. A domain profile may describe or translate source material without turning its tokens into Phi words.
+5. Spoken words of another language stand only inside `she ... sho`. Source-script text, exact records, formulas, identifiers, and other unassimilated artifacts remain outside Phi passages. A domain profile may describe or translate source material without turning its tokens into Phi words.
 6. A module is optional as a learning and use focus, not as a parsing rule. A speaker unfamiliar with a specialized term may ask for a core paraphrase, explanation, transparent expression, or separately presented source form as appropriate.
 
 ## Profile Statuses

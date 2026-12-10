@@ -76,13 +76,13 @@ A productive Phi-form onym:
 
 Formal, neutral, portable, and machine-validated Phi retains `ne` at every mention. Household or conversational speech may omit it after the referent is established and while reference remains clear. Keeping `ne` is always correct.
 
-A preferred name that is multiword, source-script dependent, five or more syllables, or otherwise non-Phi stays outside the Phi passage unless its bearer accepts a Phi-form onym. Do not force adaptation for tool convenience.
+A preferred name that is multiword, source-script dependent, five or more syllables, or otherwise non-Phi has no Phi form unless its bearer accepts a Phi-form onym. Without one it is quoted with `she … sho` before a noun: `she Zhang Wei sho miona` (the person called "Zhang Wei"). Do not force adaptation for tool convenience.
 
 ## Source material
 
-The guest and exact frames were removed. Do not restore them under another name.
+The guest and exact frames were removed and stay removed. `she … sho` (D179) is a different thing: it quotes spoken words of another language unadapted, before a verb of speaking or the noun they name, and nothing inside it becomes Phi. Do not extend it to adapted forms or to notation.
 
-Foreign wording, source-script names, exact values and records, identifiers, formulas, quotations, legal and medical text, citations, and other unassimilated artifacts remain beside or around Phi in the surrounding page, interface, or conversation. Phi may point to, describe, translate, analyse, or discuss them, but the source tokens occupy no Phi syntactic position under current canon.
+Source-script text, exact values and records, identifiers, formulas, tables, legal and medical text, citations, and passages too long to quote remain beside or around Phi in the surrounding page, interface, or conversation. Phi may point to, describe, translate, analyse, or discuss them, and their tokens occupy no Phi syntactic position. A `she … sho` quotation may hold a personal name, a clock time, a unit, or a price as someone's words (D180); the refusals concern what Phi has words for. Translations keep their own rule: people and turning-point names take onyms, and the exact source name stays in the adjacent source line.
 
 This boundary preserves source identity and parity between Romanization and Tengwar. It says nothing about approval, condemnation, stigma, or Phi's capacity to understand the material.
 

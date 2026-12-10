@@ -301,6 +301,9 @@ class SentenceParserTest(unittest.TestCase):
         self.assertValid("mia she croissant sho napa to nuola.")
         # The quoted words keep their own letters and punctuation.
         self.assertValid("shia she Ça va? Très bien. sho to haolu.")
+        # A name with no Phi form, and a clock time as someone's words.
+        self.assertValid("she Zhang Wei sho miona to shua.")
+        self.assertValid("shia she five o'clock sho to haolu.")
         # A she frame may stand inside a Phi quotation.
         self.assertValid("shia sha mia she bonjour sho to hea sho to haolu.")
         # A foreign word is quoted and never used bare.
