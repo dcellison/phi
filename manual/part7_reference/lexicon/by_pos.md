@@ -338,7 +338,7 @@
 | `thela` | how |
 | `wheno` | when |
 
-## noun (600)
+## noun (601)
 
 | Word | Gloss |
 |---|---|
@@ -818,6 +818,7 @@
 | `telo` | farmer |
 | `telui` | rhythm |
 | `temu` | guild |
+| `tenere` | grandparent |
 | `tenoa` | tool |
 | `terura` | system |
 | `tesare` | appearance |

@@ -115,6 +115,7 @@ The register is a memory aid, not proof that Phi has no other gaps. An unnoticed
 | [Metaphor splits](#metaphor-splits) | complete | closed | 8 |
 | [Gender descriptions](#gender-descriptions) | complete | closed | 5 |
 | [Praise and appearance](#praise-and-appearance) | complete | closed | 4 |
+| [Kinship by steps](#kinship-by-steps) | complete | closed | 3 |
 
 ## Core material qualities
 
@@ -1156,6 +1157,14 @@ No lexical question from this batch remains outside an explicit coverage decisio
 | `CV-ORD-97` | charming | Implemented | base aesthetic vocabulary, beside `mioru` and `nirelo` | Words: `lisale`. Charming and delightful became `ru mioru` or `ru whelao` in the texts. Adjective `lisale` is for what pleases by its manner or a small grace; `mioru` judges form and `nirelo` reports the pleasure felt. By the maintainer's ruling of 2026-12-09, who chose the form. |
 | `CV-ORD-98` | appearance, looks, and the look on a face | Implemented | base physical vocabulary, beside `kire` | Words: `tesare`. `kire` (shape) served for looks, expression, style, and bearing, two dozen times in one chapter of the novel. Noun `tesare` is how a person or thing looks to the eye, and `kire` keeps shape and form. The look on a face is `menoa tesare`. By the maintainer's ruling of 2026-12-09, who chose the form. |
 | `CV-ORD-99` | pretty and handsome | Compositional | base `mioru` | `mioru miona`, `thiku mioru perola`. Both are `mioru` (beautiful), which the search terms pretty and handsome already lead to. The assessment's list of flattened praise named them beside splendid and charming; they were not offered for coinage, since neither says more than beautiful does of a person or a small thing. |
+
+## Kinship by steps
+
+| ID | Concept | Status | Placement | Decision or return condition |
+|---|---|---|---|---|
+| `CV-KIN-01` | grandparent | Implemented | base community vocabulary, beside `phao` | Words: `tenere`. The texts said grandparent and great-grandparent by stacking `phao` on itself. On 2026-12-10 the maintainer ruled that no word stands beside itself and chose to coin a word for grandparent over counting generations with `thalume`. He chose the form `tenere`. |
+| `CV-KIN-02` | great-grandparent | Compositional | base `phao` before `tenere` | `phao tenere`, `mia phao tenere ha whomu to lorima`. A great-grandparent is a grandparent's parent, said with two different words. A line that runs further back is counted with `noruwha` before `thalume`. |
+| `CV-KIN-03` | grandchild | Deferred | base community vocabulary, beside `phomila` | When a text turns on a grandchild, or the maintainer asks for the pair to be completed. A child's child would stack `phomila` or `lopia` on itself, which the ruling bars. No text has needed the word, and `lumira` (descendant) covers the relation without counting its steps. The maintainer was offered a matching coinage on 2026-12-10 and chose grandparent alone. |
 
 ## Prompt sources
 

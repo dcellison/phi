@@ -1326,6 +1326,17 @@
         "CV-ORD-98",
         "CV-ORD-99"
       ]
+    },
+    {
+      "id": "kinship-by-steps",
+      "heading": "Kinship by steps",
+      "migration_status": "complete",
+      "decision_status": "closed",
+      "candidate_ids": [
+        "CV-KIN-01",
+        "CV-KIN-02",
+        "CV-KIN-03"
+      ]
     }
   ],
   "candidates": [
@@ -7951,6 +7962,49 @@
       ],
       "batches": [
         "praise-and-appearance"
+      ]
+    },
+    {
+      "id": "CV-KIN-01",
+      "concept": "grandparent",
+      "status": "implemented",
+      "placement": "base community vocabulary, beside `phao`",
+      "summary": "The texts said grandparent and great-grandparent by stacking `phao` on itself. On 2026-12-10 the maintainer ruled that no word stands beside itself and chose to coin a word for grandparent over counting generations with `thalume`. He chose the form `tenere`.",
+      "implementation": {
+        "words": [
+          "tenere"
+        ],
+        "files": [
+          "vocabulary/content/grandparent.json"
+        ]
+      },
+      "batches": [
+        "kinship-by-steps"
+      ]
+    },
+    {
+      "id": "CV-KIN-02",
+      "concept": "great-grandparent",
+      "status": "compositional",
+      "placement": "base `phao` before `tenere`",
+      "summary": "A great-grandparent is a grandparent's parent, said with two different words. A line that runs further back is counted with `noruwha` before `thalume`.",
+      "expressions": [
+        "phao tenere",
+        "mia phao tenere ha whomu to lorima"
+      ],
+      "batches": [
+        "kinship-by-steps"
+      ]
+    },
+    {
+      "id": "CV-KIN-03",
+      "concept": "grandchild",
+      "status": "deferred",
+      "placement": "base community vocabulary, beside `phomila`",
+      "summary": "A child's child would stack `phomila` or `lopia` on itself, which the ruling bars. No text has needed the word, and `lumira` (descendant) covers the relation without counting its steps. The maintainer was offered a matching coinage on 2026-12-10 and chose grandparent alone.",
+      "revisit_when": "a text turns on a grandchild, or the maintainer asks for the pair to be completed",
+      "batches": [
+        "kinship-by-steps"
       ]
     }
   ],

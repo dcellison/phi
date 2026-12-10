@@ -845,7 +845,7 @@
 | `whisola` | exchange | exchanging stories, knowledge, or other communicative material |
 | `wholeo` | invite | communicating an opening to enter or take part |
 
-## community (284)
+## community (285)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -1059,6 +1059,7 @@
 | `telo` | farmer | a livelihood and food-provision role whose land and labour relations may be shared or contested |
 | `temoe` | tend | practical tending of another person |
 | `temu` | guild | an association formed around shared skilled practice |
+| `tenere` | grandparent | a family relation two generations above a child |
 | `teshori` | quarantine | a public-health relation with material and social obligations |
 | `tewhema` | partner | a paired practical or personal relationship |
 | `thaemo` | precious | a person, object, or practice cherished within a relationship or group |

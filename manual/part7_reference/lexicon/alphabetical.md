@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1364 words.*
+*1365 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -1065,6 +1065,7 @@
 | `temoe` | tend | /t̪e̞.ˈmo̞.e̞/ | verb |
 | `temu` | guild | /ˈt̪e̞.mu/ | noun |
 | `teneki` | tight | /t̪e̞.ˈn̪e̞.ki/ | adjective |
+| `tenere` | grandparent | /t̪e̞.ˈn̪e̞.re̞/ | noun |
 | `tenoa` | tool | /t̪e̞.ˈn̪o̞.ä/ | noun |
 | `teo` | watch out | /ˈt̪e̞.o̞/ | interjection |
 | `teoki` | warn | /t̪e̞.ˈo̞.ki/ | verb |
