@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+"""Keep the ledger of source-blind derivation findings.
+
+Each time a reader who has never seen a source turns frozen Phi into English,
+that reader is taking a comprehension test. Where the English they write
+disagrees with the source, or two such readers disagree with each other, the
+disagreement is a finding about how the Phi was understood. This script reads
+the findings recorded in ``project/derivation_findings.json`` and writes the
+ledger that sorts them by cause and gives a rate for each run.
+
+The ledger is a measurement. It blocks nothing.
+
+    python3 scripts/derivation_ledger.py --write
+    python3 scripts/derivation_ledger.py --check
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+FINDINGS = ROOT / "project" / "derivation_findings.json"
+LEDGER = ROOT / "documents" / "evaluation" / "derivation_ledger.md"
+FORMAT = "phi-derivation-findings-v1"
+
+# The causes, in the order the ledger prints them.
+CAUSES = {
+    "role": "who does what: subject, object, or another participant taken for a different one, or a relative clause whose open place could be filled two ways",
+    "referent": "which person or thing a word points to: a pronoun, a demonstrative, an unmarked owner, or several participants not kept apart",
+    "attachment": "what a describing word or phrase belongs to",
+    "time": "when, or in what order: tense, aspect, or a relation of before, after, and during",
+    "word sense": "a word read in a sense its entry does not give, or used for one",
+    "other": "anything else: mood, number, a construction no reference licenses, or a slip in the reader's English where the Phi was sound",
+    "unsorted": "counted in the record, but with no cause given",
+}
+
+
+class LedgerError(ValueError):
+    """The findings file does not have the expected shape."""
+
+
+def load(path: Path = FINDINGS) -> dict:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def validate(data: dict) -> list[str]:
+    problems: list[str] = []
+    if data.get("format") != FORMAT:
+        problems.append(f"format must be {FORMAT!r}")
+    runs = data.get("runs")
+    if not isinstance(runs, list) or not runs:
+        return problems + ["runs must be a non-empty list"]
+    seen: set[str] = set()
+    for index, run in enumerate(runs):
+        where = f"run {index + 1}"
+        if not isinstance(run, dict):
+            problems.append(f"{where} must be an object")
+            continue
+        run_id = run.get("id")
+        if not isinstance(run_id, str) or not run_id:
+            problems.append(f"{where} needs an id")
+        elif run_id in seen:
+            problems.append(f"{where} repeats the id {run_id!r}")
+        else:
+            seen.add(run_id)
+            where = run_id
+        for key in ("label", "decision", "read"):
+            if not isinstance(run.get(key), str) or not run[key].strip():
+                problems.append(f"{where} needs {key}")
+        units = run.get("units")
+        if not isinstance(units, int) or isinstance(units, bool) or units < 1:
+            problems.append(f"{where} needs a positive whole number of units")
+        if "not_itemized" in run and (
+            not isinstance(run["not_itemized"], str) or not run["not_itemized"].strip()
+        ):
+            problems.append(f"{where} has an empty not_itemized note")
+        findings = run.get("findings")
+        if not isinstance(findings, list):
+            problems.append(f"{where} needs a findings list, which may be empty")
+            continue
+        for number, finding in enumerate(findings, start=1):
+            spot = f"{where}, finding {number}"
+            if not isinstance(finding, dict):
+                problems.append(f"{spot} must be an object")
+                continue
+            if finding.get("cause") not in CAUSES:
+                problems.append(f"{spot} has an unknown cause {finding.get('cause')!r}")
+            count = finding.get("count")
+            if not isinstance(count, int) or isinstance(count, bool) or count < 1:
+                problems.append(f"{spot} needs a positive whole count")
+            if not isinstance(finding.get("finding"), str) or not finding["finding"].strip():
+                problems.append(f"{spot} needs a finding sentence")
+    return problems
+
+
+def tally(run: dict) -> dict[str, int]:
+    counts = {cause: 0 for cause in CAUSES}
+    for finding in run["findings"]:
+        counts[finding["cause"]] += finding["count"]
+    return counts
+
+
+def rate(total: int, units: int) -> str:
+    return f"{100 * total / units:.1f}"
+
+
+def cell(value: int) -> str:
+    return str(value) if value else ""
+
+
+def render(data: dict) -> str:
+    runs = data["runs"]
+    causes = list(CAUSES)
+    lines = [
+        "# Source-blind derivation ledger",
+        "",
+        "This file is generated by `python3 scripts/derivation_ledger.py --write` from `project/derivation_findings.json`. Edit the findings there and regenerate.",
+        "",
+        "Under the isolated translation process, a reader who has never seen the source turns frozen Phi into English. Where that English disagrees with the source, or two such readers disagree with each other, the Phi was understood in a way its writer did not intend. This ledger records each such finding, sorted by cause, with a rate for every hundred units read. It is the project's one measurement of how Phi is understood by a reader who has only the Phi.",
+        "",
+        "A finding is entered before its repair, in the pull request that certifies or repairs the text. The ledger is a measurement and blocks nothing.",
+        "",
+        "## How to read the figures",
+        "",
+        "- A unit is one aligned block of a text, usually one or two sentences. For the dictionary run a unit is one distinct example sentence.",
+        "- The rate is findings for every hundred units read in that run.",
+        "- Runs before 2026-12-09 were entered from the decision log and the corpus review, which name findings in summary. Where a record gives a number with no cause, the findings are counted as unsorted. Where it names kinds of fault with no number, the run is marked *not itemized* and its rate is a lower bound, printed with \"at least\".",
+        "- A reader's own slip in English, where the Phi was sound, is counted under *other*. It is a finding about the reading and not about the Phi.",
+        "",
+        "## Causes",
+        "",
+        "| Cause | What it covers |",
+        "|---|---|",
+    ]
+    for cause, meaning in CAUSES.items():
+        lines.append(f"| {cause} | {meaning[0].upper()}{meaning[1:]}. |")
+    lines += [
+        "",
+        "## By run",
+        "",
+        "| Run | Decision | Units | " + " | ".join(causes) + " | Findings | For every hundred units |",
+        "|---|---|---:|" + "---:|" * len(causes) + "---:|---:|",
+    ]
+    totals = {cause: 0 for cause in causes}
+    total_units = 0
+    any_open = False
+    for run in runs:
+        counts = tally(run)
+        total = sum(counts.values())
+        for cause in causes:
+            totals[cause] += counts[cause]
+        total_units += run["units"]
+        open_run = "not_itemized" in run
+        any_open = any_open or open_run
+        figure = rate(total, run["units"])
+        if open_run:
+            figure = f"at least {figure}"
+        lines.append(
+            f"| {run['label']} | {run['decision']} | {run['units']:,} | "
+            + " | ".join(cell(counts[cause]) for cause in causes)
+            + f" | {total} | {figure} |"
+        )
+    grand = sum(totals.values())
+    figure = rate(grand, total_units)
+    if any_open:
+        figure = f"at least {figure}"
+    lines.append(
+        f"| **All runs** | | {total_units:,} | "
+        + " | ".join(cell(totals[cause]) for cause in causes)
+        + f" | {grand} | {figure} |"
+    )
+    lines += ["", "## The findings", ""]
+    for run in runs:
+        lines += [f"### {run['label']}", "", f"{run['decision']}. {run['read']}", ""]
+        if run["findings"]:
+            lines += ["| Cause | Count | Finding |", "|---|---:|---|"]
+            for finding in run["findings"]:
+                lines.append(f"| {finding['cause']} | {finding['count']} | {finding['finding']} |")
+        else:
+            lines.append("No finding.")
+        if "not_itemized" in run:
+            lines += ["", f"Not itemized: {run['not_itemized']}"]
+        lines.append("")
+    return "\n".join(lines).rstrip("\n") + "\n"
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--write", action="store_true", help="rewrite the ledger")
+    mode.add_argument("--check", action="store_true", help="fail if the ledger is stale")
+    args = parser.parse_args(argv)
+
+    data = load()
+    problems = validate(data)
+    if problems:
+        for problem in problems:
+            print(f"ERROR: {problem}", file=sys.stderr)
+        return 1
+    text = render(data)
+    if args.write:
+        LEDGER.write_text(text, encoding="utf-8")
+        runs = data["runs"]
+        print(f"wrote {LEDGER.relative_to(ROOT)}: {len(runs)} runs, {sum(sum(tally(r).values()) for r in runs)} findings")
+        return 0
+    if not LEDGER.exists() or LEDGER.read_text(encoding="utf-8") != text:
+        print(
+            f"ERROR: {LEDGER.relative_to(ROOT)} is stale; rerun: python3 scripts/derivation_ledger.py --write",
+            file=sys.stderr,
+        )
+        return 1
+    print(f"checked {LEDGER.relative_to(ROOT)}: {len(data['runs'])} runs")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

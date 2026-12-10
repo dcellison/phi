@@ -1,0 +1,371 @@
+{
+  "format": "phi-derivation-findings-v1",
+  "runs": [
+    {
+      "id": "north_wind_and_sun",
+      "label": "The North Wind and the Sun",
+      "decision": "D103",
+      "units": 17,
+      "read": "One fresh reader derived all seventeen units.",
+      "findings": [
+        {
+          "cause": "other",
+          "count": 2,
+          "finding": "The reader grouped two English lines wrongly at assembly. The Phi was sound, and a second reader derived both units again."
+        }
+      ]
+    },
+    {
+      "id": "metta_sutta",
+      "label": "Metta Sutta",
+      "decision": "D105",
+      "units": 36,
+      "read": "One fresh reader derived all thirty-six units; two more derived the repaired units.",
+      "findings": [
+        {
+          "cause": "role",
+          "count": 1,
+          "finding": "The object of seeking in the opening was open to two readings."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "The family round had no optative force."
+        },
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "`lonae` (respond) had been used for easy."
+        }
+      ]
+    },
+    {
+      "id": "solarpunk_manifesto",
+      "label": "A Solarpunk Manifesto",
+      "decision": "D106",
+      "units": 38,
+      "read": "Fresh readers derived all thirty-eight units and audited them.",
+      "findings": [
+        {
+          "cause": "time",
+          "count": 1,
+          "finding": "A temporal relation read backwards."
+        },
+        {
+          "cause": "role",
+          "count": 1,
+          "finding": "A passive was missing."
+        },
+        {
+          "cause": "role",
+          "count": 2,
+          "finding": "A relative clause and a coordination each left their roles malformed."
+        },
+        {
+          "cause": "referent",
+          "count": 1,
+          "finding": "A purpose clause rested on a demonstrative."
+        }
+      ],
+      "not_itemized": "later readers also corrected English grouping and naturalness, and the record gives no number."
+    },
+    {
+      "id": "schleicher_fable",
+      "label": "Schleicher's fable",
+      "decision": "D107",
+      "units": 4,
+      "read": "One fresh reader derived all four units; others derived and audited the repaired unit.",
+      "findings": [
+        {
+          "cause": "referent",
+          "count": 1,
+          "finding": "Repeated singular horse phrases did not establish three different horses."
+        }
+      ]
+    },
+    {
+      "id": "human_rights_article_one",
+      "label": "UDHR Article 1",
+      "decision": "D108",
+      "units": 2,
+      "read": "Independent fresh readers derived both units.",
+      "findings": [
+        {
+          "cause": "attachment",
+          "count": 1,
+          "finding": "`roe lomea phiora` (in a sibling spirit) could belong to the required action or to the holding of the obligation."
+        }
+      ]
+    },
+    {
+      "id": "babel_text",
+      "label": "The Babel text",
+      "decision": "D109",
+      "units": 9,
+      "read": "One fresh reader derived all nine units and another audited them.",
+      "findings": [
+        {
+          "cause": "role",
+          "count": 3,
+          "finding": "Relative clauses left a role open in the mortar, authority-holder, and tower-top phrases."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "The reader's natural English left out `leko` (surface). The Phi was sound."
+        }
+      ]
+    },
+    {
+      "id": "little_prince_excerpts",
+      "label": "The Little Prince selections",
+      "decision": "D110",
+      "units": 5,
+      "read": "One fresh reader derived all five units and another confirmed the sample.",
+      "findings": []
+    },
+    {
+      "id": "velveteen_rabbit",
+      "label": "The Velveteen Rabbit",
+      "decision": "D111",
+      "units": 426,
+      "read": "One fresh reader derived all 426 units and another audited them.",
+      "findings": [
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "The first reader gave one phrase an anatomical reading the Phi did not support."
+        }
+      ],
+      "not_itemized": "the audit also exposed faults of order, tense, attachment, and identity. The record says that 91 changed units were derived again and does not separate what the readers found from what the source-side pass had already changed."
+    },
+    {
+      "id": "on_love",
+      "label": "The Prophet, On Love",
+      "decision": "D112",
+      "units": 33,
+      "read": "One fresh reader derived all thirty-three units and another compared them.",
+      "findings": [
+        {
+          "cause": "attachment",
+          "count": 4,
+          "finding": "Four phrases could attach to more than one head."
+        },
+        {
+          "cause": "other",
+          "count": 2,
+          "finding": "Two corrections to the reader's English alone."
+        }
+      ]
+    },
+    {
+      "id": "on_children",
+      "label": "The Prophet, On Children",
+      "decision": "D113",
+      "units": 18,
+      "read": "One fresh reader derived all eighteen units and another reviewed them.",
+      "findings": [
+        {
+          "cause": "other",
+          "count": 3,
+          "finding": "Three possessive structures were invalid."
+        },
+        {
+          "cause": "attachment",
+          "count": 1,
+          "finding": "The topic of the opening request was attached to the wrong phrase."
+        },
+        {
+          "cause": "attachment",
+          "count": 2,
+          "finding": "The relations of strength and of gladness were each open to two readings."
+        }
+      ]
+    },
+    {
+      "id": "on_giving",
+      "label": "The Prophet, On Giving",
+      "decision": "D119",
+      "units": 32,
+      "read": "Fresh readers derived all thirty-two units and audited them.",
+      "findings": [
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "A reflexive stood as a possessor, which was then invalid."
+        },
+        {
+          "cause": "role",
+          "count": 1,
+          "finding": "Relative clauses left a role open."
+        },
+        {
+          "cause": "referent",
+          "count": 1,
+          "finding": "A participant was not kept in view from one clause to the next."
+        },
+        {
+          "cause": "attachment",
+          "count": 1,
+          "finding": "A phrase could attach to more than one head."
+        },
+        {
+          "cause": "unsorted",
+          "count": 1,
+          "finding": "The record names five passages (dog, cup, worth, giver, wing) and four kinds of fault, so at least one more finding has no cause given."
+        }
+      ]
+    },
+    {
+      "id": "dictionary_examples",
+      "label": "Dictionary examples",
+      "decision": "D122",
+      "units": 1354,
+      "read": "Twelve fresh readers derived every distinct example sentence in the lexicon with the stored English withheld. Of 1,354 sentences, 990 matched the stored English word for word once articles were set aside, and most of the rest differed harmlessly.",
+      "findings": [
+        {
+          "cause": "word sense",
+          "count": 3,
+          "finding": "The stored English gave a sense the word does not have: wind for evening, tomorrow for future, and a word for what gives joy said of the person who feels it."
+        },
+        {
+          "cause": "role",
+          "count": 4,
+          "finding": "The stored English gave a participant a role the Phi does not: writing on the paper, searching the shelf, helping with the garden, and a place said with a bare noun before `nai`."
+        },
+        {
+          "cause": "attachment",
+          "count": 1,
+          "finding": "A describing word was the predicate in the Phi and a modifier in the English."
+        },
+        {
+          "cause": "other",
+          "count": 5,
+          "finding": "A verb in the complement place, a missing plural, two adjectives used as nouns, and an object the Phi does not state."
+        },
+        {
+          "cause": "attachment",
+          "count": 3,
+          "finding": "Two noun phrases set side by side before `senao` (same) read as one possessed noun."
+        },
+        {
+          "cause": "time",
+          "count": 2,
+          "finding": "`pheo` (after) stood over a bare noun, which no reference licensed."
+        },
+        {
+          "cause": "referent",
+          "count": 2,
+          "finding": "A bare `ha` (this) as subject had a second reading."
+        },
+        {
+          "cause": "other",
+          "count": 5,
+          "finding": "Five more examples leaned on bare `ha` as a subject, which the references did not yet teach."
+        },
+        {
+          "cause": "word sense",
+          "count": 3,
+          "finding": "A word used outside the range its own entry gives: valid of a conclusion, `mu` for no members, and what the pelvis supports."
+        },
+        {
+          "cause": "role",
+          "count": 2,
+          "finding": "An object the verb's entry does not allow: `wiso` under `phoa`, and voting on a proposal."
+        },
+        {
+          "cause": "time",
+          "count": 2,
+          "finding": "A deadline with no tense, and a posture verb read as either standing or standing up."
+        },
+        {
+          "cause": "other",
+          "count": 2,
+          "finding": "A place phrase opening a clause with no subject, and `phoa` (do) over a plain noun."
+        },
+        {
+          "cause": "referent",
+          "count": 51,
+          "finding": "`ha` stood in the Phi where the English said \"the\"; every reader wrote \"this\"."
+        },
+        {
+          "cause": "referent",
+          "count": 14,
+          "finding": "The English named an owner the Phi does not mark."
+        },
+        {
+          "cause": "word sense",
+          "count": 13,
+          "finding": "`wepu` (go) was rendered \"left\"; every reader wrote \"went\"."
+        },
+        {
+          "cause": "word sense",
+          "count": 25,
+          "finding": "`mua` (in, at) stood where the English said \"on\"."
+        },
+        {
+          "cause": "other",
+          "count": 7,
+          "finding": "One Phi sentence carried two different stored translations."
+        }
+      ]
+    },
+    {
+      "id": "relator_repairs_d124",
+      "label": "Relator repairs, first round",
+      "decision": "D124",
+      "units": 16,
+      "read": "Fresh readers derived and checked sixteen repaired units of *The Velveteen Rabbit* and chapters 1 to 3 of *News from Nowhere*.",
+      "findings": [
+        {
+          "cause": "attachment",
+          "count": 1,
+          "finding": "A numeral was taken to count bells where the source counts one bell's strokes."
+        },
+        {
+          "cause": "other",
+          "count": 2,
+          "finding": "A reflexive stood before its prepositional phrase, and a bare time phrase needed its preposition."
+        }
+      ]
+    },
+    {
+      "id": "relator_repairs_d127",
+      "label": "Relator repairs, second round",
+      "decision": "D127",
+      "units": 35,
+      "read": "Fresh readers derived and checked thirty-five repaired units in nine texts.",
+      "findings": [
+        {
+          "cause": "unsorted",
+          "count": 9,
+          "finding": "Nine units were refined after the checks. The record lists the kinds of fault for the whole round without saying which the readers found."
+        }
+      ]
+    },
+    {
+      "id": "news_from_nowhere_chapter_01",
+      "label": "News from Nowhere, chapter 1",
+      "decision": "D129",
+      "units": 77,
+      "read": "Three fresh readers derived all seventy-seven units and a fourth checked twenty-six.",
+      "findings": [
+        {
+          "cause": "role",
+          "count": 1,
+          "finding": "A relative clause about the rope-supported bridge read both ways."
+        },
+        {
+          "cause": "time",
+          "count": 1,
+          "finding": "A relative clause's tense said \"had stood\" where the source says \"was standing\"."
+        },
+        {
+          "cause": "other",
+          "count": 3,
+          "finding": "A `tha` frame held two sentences, `li` stood on a quantity, and a degree particle stood on a preposition."
+        }
+      ]
+    }
+  ]
+}
