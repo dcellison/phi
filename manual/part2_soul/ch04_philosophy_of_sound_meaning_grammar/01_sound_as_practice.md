@@ -2,7 +2,7 @@
 
 Before a word has meaning, it is a shape made by the mouth. Natural languages inherit most of those shapes through histories no one designed: sound change, borrowing, and chance. They develop sound symbolism too, but no single hand chooses the whole inventory. Phi could choose, and this section is about what the choosing was for.
 
-The short version: in Phi, phonetics can become a physical reminder. Say *thesua* (mindful) and notice what your mouth just did. The unvoiced `th` began in breath; the hiatus moved from `u` to a separate `a` instead of gliding past the boundary. The word does not make its speaker mindful. It offers a small occasion to notice breath and articulation while meaning is still becoming sound.
+The short version: in Phi, phonetics can become a physical reminder. Say *thesue* (mindful) and notice what your mouth just did. The unvoiced `th` began in breath; the hiatus moved from `u` to a separate `e` instead of gliding past the boundary. The word does not make its speaker mindful. It offers a small occasion to notice breath and articulation while meaning is still becoming sound.
 
 ## What the body practices
 

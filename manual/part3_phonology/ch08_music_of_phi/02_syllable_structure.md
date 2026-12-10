@@ -12,7 +12,7 @@ A bare vowel syllable occurs only as the second half of hiatus. Words themselves
 |------|-----------------|----------------|
 | `lothea` | lo.the.a | `th` stays together; `e.a` is hiatus |
 | `mioru` | mi.o.ru | `i.o` is hiatus |
-| `thesua` | the.su.a | `u.a` is hiatus |
+| `thesue` | the.su.e | `u.e` is hiatus |
 | `thomari` | tho.ma.ri | three onset-vowel syllables |
 
 Counting syllables is unusually kind to the learner: count the vowels. `phelona` has `e`, `o`, and `a`, so it has three syllables. Canonical vocabulary forms have no more than three syllables. Productive Phi-form names have two, three, or four.

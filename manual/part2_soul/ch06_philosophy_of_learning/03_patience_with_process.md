@@ -1,6 +1,6 @@
 # Patience with process
 
-The first attempts at `thesua` may turn its final two vowels into one. Slowing down can reveal the hiatus, but the learner is not thereby sentenced to slow speech forever. The aim is a recoverable contrast at whatever pace the mouth can manage with attention.
+The first attempts at `thesue` may turn its final two vowels into one. Slowing down can reveal the hiatus, but the learner is not thereby sentenced to slow speech forever. The aim is a recoverable contrast at whatever pace the mouth can manage with attention.
 
 Language courses often promise fluency on a schedule. A deadline can organise study, but it cannot decide when a sound becomes comfortable or a word becomes available without prompting. Learners arrive with different first languages and bodies. Their hearing, available time, and reasons for study differ too. Progress will not keep one timetable merely because the timetable has excellent typography.
 

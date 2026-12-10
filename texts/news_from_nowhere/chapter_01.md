@@ -279,7 +279,7 @@ morris: "and he felt as if he were in a pleasant country place--pleasanter, inde
 
 **Notes:** the station is `nurako lokue`, the railway's place. Outside it, the two states from the carriage return: the man is not content, and he still feels sadness in his heart. His muttered wish repeats in full. The walk then turns his state. Before he has gone far towards the river, his discontented mood and its heaviness seem to fall from him. The report matrix carries Morris's parenthesis, while inner `ke` marks "seemed" rather than declaring an inward change the narrator cannot inspect.
 
-The night is at `shila thorui`, winter's beginning. After `sukaro tholupi`, the hot room, and the carriage `whu pothu`, which stinks, the air is `pe neri`, cool enough, and therefore fresh. Phi does not borrow the English sensory meaning of "sharp" for `tiso`, whose physical sense belongs to edges. The wind has lately turned a little from `sileta lumae`, the sun's end, towards north. Morris gives the exact points; Phi keeps the recent change and direction. Only one or two small cloud-flecks cross the cleared sky.
+The night is at `shila thorui`, winter's beginning. After `sukaro tholupi`, the hot room, and the carriage `whu pothu`, which stinks, the air is `pe neri`, cool enough, and therefore fresh. Phi does not borrow the English sensory meaning of "sharp" for `tisole`, whose physical sense belongs to edges. The wind has lately turned a little from `sileta lumae`, the sun's end, towards north. Morris gives the exact points; Phi keeps the recent change and direction. Only one or two small cloud-flecks cross the cleared sky.
 
 As the man goes home, `whau` makes his glimpse of the moon simultaneous with the walk rather than a separate event. The young moon hangs at `whaero kesho`, the sky's middle, like a thing tied among the branches of a tall old elm. Its `limu` and the tree's `serao`, young and old, keep the quiet contrast in Morris's image. The worn, unbeautiful place is at the great town's edge, then almost drops out of memory. He feels like a person in pleasant country among fields, a place more pleasant than the distant countryside he has known. Morris's line gives London and its local category "suburb"; Phi does not turn either into universal geography.
 
@@ -391,12 +391,12 @@ PROX strange INTS conscious thing SOME moment ALSO REL good sleep person surpris
 (This strange, very wakeful thing sometimes surprises people who sleep well, too.)
 morris: "in that curiously wide-awake condition which sometimes surprises even good sleepers;"
 
-lo mia tha lo mia theula remori ru tiso nai tho phaelo.
+lo mia tha lo mia theula remori ru tisole nai tho phaelo.
 PL 1SG DECL.COMP PL 1SG UNIV reason INTS sharp be DECL.COMP.CLOSE feel.
 (We feel that all our reason is very sharp.)
 morris: "a condition under which we feel all our wits preternaturally sharpened,"
 
-theula whu lo mia mua theula luera thimu muo to koema nuhe remo tiwha tiu ha ru tiso remori miso na pesa. sheno lo mia lioru nupira nela holume tiu ha ru tiso remori miso na pesa.
+theula whu lo mia mua theula luera thimu muo to koema nuhe remo tiwha tiu ha ru tisole remori miso na pesa. sheno lo mia lioru nupira nela holume tiu ha ru tisole remori miso na pesa.
 UNIV REL PL 1SG LOC UNIV past time INTO PST enter sadness think tie TOWARD PROX INTS sharp reason REFL NEC push. ADD PL 1SG life shame COORD loss TOWARD PROX INTS sharp reason REFL NEC push.
 (All the sad confusions that we got into in all past time must push themselves toward this very sharp reason. In addition, the shame and loss of our lives must push themselves toward this very sharp reason.)
 morris: "while all the miserable muddles we have ever got into, all the disgraces and losses of our lives, will insist on thrusting themselves forward for the consideration of those sharpened wits."

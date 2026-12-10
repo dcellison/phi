@@ -17,7 +17,7 @@ thia miso sano.
 The subject supplies the person and the number, so `miso` itself never changes:
 
 ```
-lo mia miso theala.
+lo mia miso theare.
 PL 1SG REFL heal.
 (We heal ourselves.)
 ```
@@ -79,4 +79,4 @@ The second one answers a question the pronouns alone cannot. `shia whomu to nila
 3. They thank themselves.
 4. We teach ourselves. Each member, their own teacher.
 
-Answers: 1 `mia miso theala.` 2 `thia miso nila.` 3 `shia miso whaline.` 4 `lo mia miso thumela.` The subject changed four times; `miso` never did. One small word, always in the object seat, always pointing back.
+Answers: 1 `mia miso theare.` 2 `thia miso nila.` 3 `shia miso whaline.` 4 `lo mia miso thumela.` The subject changed four times; `miso` never did. One small word, always in the object seat, always pointing back.

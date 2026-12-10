@@ -28,7 +28,7 @@ lu lothea thia wholeo. no shai shia lo ruela kethua nela ratenu nai lothea ruela
 (If love invites you, although its paths are hard and steep, walk the path of love.)
 gibran: "When love beckons to you, follow him, Though his ways are hard and steep."
 
-lu lothea lo whapile thia lomare. no shai [whu thoa lothea lo whapile se kupe] tiso laeno keluo thena seu thia kawhoru po loa lothea kelomi.
+lu lothea lo whapile thia lomare. no shai [whu thoa lothea lo whapile se kupe] tisole laeno keluo thena seu thia kawhoru po loa lothea kelomi.
 [COND [love [PL wing]] 2SG embrace]. [IMP [CONC [[[REL [AMONG [love [PL wing]]] PASS hide] [sharp [long [metal thing]]]] [DAT 2SG] injury POT give] love accept].
 (If love's wings embrace you, accept love, though the sharp, long metal thing hidden among its wings may injure you.)
 gibran: "And when his wings enfold you yield to him, Though the sword hidden among his pinions may wound you."
@@ -214,7 +214,7 @@ gibran: "And then to sleep with a prayer for the beloved in your heart and a son
 ## Complete translation
 
 ```
-pheo ne musatapha to haolu ne malitara sha no seu lo mia nia lothea haolu sho to haolu. ne musatapha ne musatapha koma to ka rihe. shia lo miona to somela. lo miona maeli to kelu. shia roe theisa haoni to haolu. lu lothea thia wholeo. no shai shia lo ruela kethua nela ratenu nai lothea ruela thalo. lu lothea lo whapile thia lomare. no shai [whu thoa lothea lo whapile se kupe] tiso laeno keluo thena seu thia kawhoru po loa lothea kelomi.
+pheo ne musatapha to haolu ne malitara sha no seu lo mia nia lothea haolu sho to haolu. ne musatapha ne musatapha koma to ka rihe. shia lo miona to somela. lo miona maeli to kelu. shia roe theisa haoni to haolu. lu lothea thia wholeo. no shai shia lo ruela kethua nela ratenu nai lothea ruela thalo. lu lothea lo whapile thia lomare. no shai [whu thoa lothea lo whapile se kupe] tisole laeno keluo thena seu thia kawhoru po loa lothea kelomi.
 
 lu shia seu thia haolu. no shia theomi. whekai shia haoni lo thia whemura ka po hamure. senao keiro nitho howheli thepalu ka kema harue. lothea roe [whu nia koma se whenuha] keluro thena thia so keluro. shia ri themo wholea so tiwha. senao keiro shia nia ha wholea tei thia lumeo thia so tiwha. lothea thia so ka thuroa. senao keiro shia thia lo loremi so kati. shia kau thia raeli so kalei. shia lo [whu mua sileta phelo tiripe] mo ko phaeli loremi so moli palo. shia lue thia raeli kau lo thia tumeki so whepu. lo thia tumeki muila kema phelu. shia lo thia tumeki so ka tiripe. shia kau miso phea lo [whu roe nirame se tiwha] napuro sholei thia so sholei.
 

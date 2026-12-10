@@ -31,7 +31,7 @@ Across a sentence boundary, the discourse markers take over: `whekai` for the re
 | `shena` | she · na | calm |
 | `pelui` | pe · lu · i | cold |
 | `shaelo` | sha · e · lo | brave |
-| `thesua` | the · su · a | mindful |
+| `thesue` | the · su · a | mindful |
 | `pula` | pu · la | wish |
 | `maeli` | ma · e · li | quiet |
 | `sulae` | su · la · e | warm |

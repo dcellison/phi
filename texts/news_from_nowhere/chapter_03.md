@@ -19,7 +19,7 @@ AS REL 1SG DAT 2SG PST PFV tell PROX home LOC 1SG old dwell place PST stand.
 (As I told you, this house stood on the site of my old home.)
 morris: "which, as I have told you, stood on the site of my old dwelling."
 
-whomu thiku laeno to nai. lo toru tiso lumae phei ruela to rato.
+whomu thiku laeno to nai. lo toru tisole lumae phei ruela to rato.
 home small long PST be. PL roof sharp end AWAY path PST turn.
 (The house was longish, and the pointed ends of its roof faced away from the road.)
 morris: "It was a longish building with its gable ends turned away from the road,"
@@ -430,7 +430,7 @@ LOC DIST old society PL person UNIV tree head PST HAB REP cut. Q PROX true be. P
 (According to report, people in that old society regularly cut the tops from every tree. Is that true? Please tell me.)
 morris: "could you tell me what truth there is in the rumour that in the nineteenth century the trees were all pollards?\""
 
-ha thilou mia serao thimu lioru sano phanoi to kawhepa.
+ha thilou mia serao thimu lioru sano phanoi to kawheme.
 PROX inquire 1SG old time life know portion PST catch.
 (This question caught hold of the part of me that knew about life in the old days.)
 morris: "This was catching me on my archaeological natural-history side,"
@@ -521,7 +521,7 @@ morris: "At that point I suddenly remembered Dick's date, and stopped short rath
 ## ria torua — How many years
 
 ```
-therua selomi miona mia remo tiwha to ma morae. shia roa shia miso keno hamure pai selua to ke nai. shia to reshi haolu.
+therua selomi miona mia remo tiwha to ma morae. shia roa shia miso keno hamure pai selana to ke nai. shia to reshi haolu.
 eager weave person 1SG think tie PST NEG sense. 3SG AROUND 3SG REFL custom break NEAR aware PST INFER be. 3SG PST fast speak.
 (The eager Weaver did not notice my tangled thoughts. They seemed almost aware that they had broken a custom, and spoke quickly:)
 morris: "The eager weaver didn't notice my confusion, but said hastily, as if he were almost aware of his breach of good manners,"
@@ -611,7 +611,7 @@ CONTR VOC PL neighbor.
 ("But neighbours,")
 morris: "\"But neighbours\""
 
-mia ha phelui to ki kawhepa.
+mia ha phelui to ki kawheme.
 1SG PROX word PST PFV catch.
 (I had caught that word.)
 morris: "(I had caught up that word),"
@@ -797,7 +797,7 @@ DUR 3SG go 3SG ABL PL 1SG table sun bright portion PST take. one old storyteller
 morris: "taking (as Scott says) at least part of the sun from our table as she went."
 ```
 
-**Notes:** the ages are this section's machinery, and the ternary numerals carry all four. The narrator is close to fifty-six (`pai ri lau ri torua`), guesses twenty for his companion (`ri phoi ri`), hears forty-two (`ta lau ta phoi ri shao`), and is mistaken for a person of eighty (`ri lau ri phoi ri shao ri`). The question itself is canon's `thia ria torua phelu.`, asked by the one person in the room whose manners sit loosely. `selua` makes him almost aware of that breach, and `ke` leaves the awareness as the narrator's inference. Morris's saying about a woman's age is still a reported old saying about a gendered person category. It has not quietly become advice about everyone. Flattery is over-sweet speech (`ru kaelo haolu`), but the compliment is searched for, not conveniently found. In the portrait, ivory is smooth bone while `meshoi`, `phimei`, and `manuwhe kiparu` give cheek, lip, and wrist their own bodies. Her parting includes yesterday's book, the work she means to finish, and the sunlight she seems to take from the table. Morris credits Scott; Phi credits an old storyteller, with the name exact in the source.
+**Notes:** the ages are this section's machinery, and the ternary numerals carry all four. The narrator is close to fifty-six (`pai ri lau ri torua`), guesses twenty for his companion (`ri phoi ri`), hears forty-two (`ta lau ta phoi ri shao`), and is mistaken for a person of eighty (`ri lau ri phoi ri shao ri`). The question itself is canon's `thia ria torua phelu.`, asked by the one person in the room whose manners sit loosely. `selana` makes him almost aware of that breach, and `ke` leaves the awareness as the narrator's inference. Morris's saying about a woman's age is still a reported old saying about a gendered person category. It has not quietly become advice about everyone. Flattery is over-sweet speech (`ru kaelo haolu`), but the compliment is searched for, not conveniently found. In the portrait, ivory is smooth bone while `meshoi`, `phimei`, and `manuwhe kiparu` give cheek, lip, and wrist their own bodies. Her parting includes yesterday's book, the work she means to finish, and the sunlight she seems to take from the table. Morris credits Scott; Phi credits an old storyteller, with the name exact in the source.
 
 ## selomi nela tari remo — Weaving and mathematics
 

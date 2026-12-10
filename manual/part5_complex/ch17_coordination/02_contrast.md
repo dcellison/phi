@@ -17,7 +17,7 @@ mia shelomu thona thia ma shelomu.
 Like **nela**, **thona** can join words, phrases, or clauses. Here it joins two descriptions of the same person:
 
 ```
-shia shaelo thona thesua nai.
+shia shaelo thona thesue nai.
 3SG brave ADVRS mindful be.
 (They are brave but mindful.)
 ```

@@ -36,7 +36,7 @@
 | `kasira` | vote | formally registering a choice or stance in a procedure |
 | `katemu` | offcut | a piece created when work separates material from its intended main form |
 | `kati` | cut | using an edge to divide or open material |
-| `kawhepa` | catch | meeting a moving body or object to stop or support its motion |
+| `kawheme` | catch | meeting a moving body or object to stop or support its motion |
 | `kawhera` | coerce | power or threat closing practical alternatives available to another person or animal |
 | `kealo` | create | bringing a new work, idea, or arrangement into existence |
 | `keiro` | way | a manner or approach through which an action proceeds |
@@ -104,7 +104,7 @@
 | `moluki` | transform | extensive change caused or undergone |
 | `mophiku` | shear | the practical work of removing an animal's fleece by cutting |
 | `muholi` | dig | removing or shifting workable material to make an opening |
-| `muko` | careless | an action performed without attention reasonably available for avoiding mistakes or harm |
+| `mukome` | careless | an action performed without attention reasonably available for avoiding mistakes or harm |
 | `muphera` | stock | items held for future practical use |
 | `muraki` | harvest | the work of gathering a mature crop |
 | `muro` | stubborn | persistence in a course despite reasons to adjust it |
@@ -270,9 +270,9 @@
 | `thape` | burn | setting or allowing material to burn |
 | `thapori` | thresh | working a harvested crop to release its grain or seed |
 | `thawheno` | reward | a benefit connected to an act or result |
-| `theala` | heal | care or remedy supporting recovery |
 | `theali` | fitting | an action or method suited to its present purpose and conditions |
 | `theama` | care | attentive practical work directed towards need or wellbeing |
+| `theare` | heal | care or remedy supporting recovery |
 | `thekamu` | intervene | a deliberate action within bodily care |
 | `theko` | craft | making carried out through learned practical skill |
 | `thelumo` | ritual | a patterned action performed for personal or shared significance |
@@ -504,7 +504,7 @@
 | `moshaki` | bored | attention left with too little available interest to sustain engagement |
 | `mothami` | baseline | a selected reference condition used for comparison |
 | `mothime` | premise | a proposition serving as a starting point in inference |
-| `muko` | careless | insufficient attention to foreseeable consequences in a stated act |
+| `mukome` | careless | insufficient attention to foreseeable consequences in a stated act |
 | `murethi` | impairment | a stated difference in cognitive function |
 | `muro` | stubborn | resistance to reconsidering a position or judgement |
 | `nai` | be | identity, classification, and attributed states |
@@ -585,9 +585,9 @@
 | `samethu` | equivalent | a selected match in meaning or function |
 | `sano` | know | information, a person, a method, or an answer held in present knowledge |
 | `sanowhu` | predictable | advance anticipation of an event or pattern from prior information |
+| `selana` | aware | awareness directed towards a present fact, sensation, event, or condition |
 | `seloi` | insightful | perception of a relation or significance that is not immediately apparent |
 | `selu` | flow | a discernible course taken by thought or attention |
-| `selua` | aware | awareness directed towards a present fact, sensation, event, or condition |
 | `senami` | pattern | structure recognised across repeated or related instances |
 | `senao` | same | identity or broad sameness established on a stated or recoverable basis |
 | `sharemi` | persuade | trying to influence another person's belief or judgement |
@@ -647,7 +647,7 @@
 | `thesa` | careful | attention directed towards the mistakes or consequences that matter in an act |
 | `thesani` | skill | procedural knowledge developed through practice |
 | `thesori` | evidence | material considered for what it supports or counts against |
-| `thesua` | mindful | deliberate attention to present experience or action |
+| `thesue` | mindful | deliberate attention to present experience or action |
 | `thewhuni` | legible | marks available for the act of reading |
 | `thilonu` | prepare | forethought applied to the conditions an activity will need |
 | `thilou` | inquire | seeking information where knowledge is incomplete |
@@ -662,7 +662,7 @@
 | `thunaro` | train | learning organised through demonstration and feedback |
 | `thuroa` | grow | understanding or a learned capacity developing over time |
 | `tilari` | keen | perception or thought that catches fine distinctions |
-| `tiso` | sharp | keen attention or thought that detects fine distinctions |
+| `tisole` | sharp | keen attention or thought that detects fine distinctions |
 | `tukiro` | review | reassessment conducted under stated evidence or criteria |
 | `tumaru` | difficult | a question or idea that resists understanding |
 | `turelo` | feedback | a relation used to explain changing system behavior |
@@ -741,9 +741,9 @@
 | `nawheso` | consensus | participants' stated positions considered under a consensus procedure |
 | `nawho` | agree | stating accord on a proposition or proposed course |
 | `noeli` | warm (emotional) | warmth expressed through voice, greeting, or parting |
-| `noemi` | authentic | a voice or expression faithful to the speaker's lived commitments |
 | `nomei` | name | the form used to identify and address a particular referent |
 | `nomela` | encourage | words or gestures that give confidence or hope |
+| `nomene` | authentic | a voice or expression faithful to the speaker's lived commitments |
 | `nophi` | story | a narrative formed for telling, reading, or sharing |
 | `nosheku` | retract | withdrawal of an earlier claim or proposal from one's present contribution |
 | `nowhiso` | interface | an informational interface can mediate exchange without guaranteeing understanding |
@@ -1387,7 +1387,7 @@
 | `tamosu` | burdensome | the felt weight of an obligation or condition |
 | `thaemo` | precious | someone or something held dear by a stated person |
 | `thamei` | sincere | genuine feeling made present in words or gesture |
-| `theala` | heal | recovery from a stated emotional hurt |
+| `theare` | heal | recovery from a stated emotional hurt |
 | `themoka` | treasure | a particular referent held especially dear |
 | `themuna` | have-faith | felt confidence that permits continued engagement before an outcome is known |
 | `theomi` | trust | felt confidence that permits reliance under uncertainty |
@@ -1425,7 +1425,7 @@
 | `naremu` | guilt | an affective response to a judgement about conduct or responsibility |
 | `naseme` | obliged | what one owes, apart from what one wants or needs |
 | `nawhea` | respect | conduct shaped by recognition of another person's worth and autonomy |
-| `noemi` | authentic | fidelity between a person's conduct and the commitments they recognize as their own |
+| `nomene` | authentic | fidelity between a person's conduct and the commitments they recognize as their own |
 | `nophei` | loyal | loyalty weighed alongside refusal and the effects of remaining |
 | `parelu` | deserve | deservingness distinguished from inherent worth and rights |
 | `peloma` | harmful | damage, suffering, or lost capacity as grounds for evaluating conduct and conditions |
@@ -1759,10 +1759,10 @@
 | `kapura` | shout | a forceful vocal act produced through breath and voice |
 | `katemu` | offcut | a separated piece whose size, grain, and condition remain material facts |
 | `katheo` | acute | recent onset, rapid development, or short duration in a bodily condition |
-| `kathoru` | jaw | the hinged facial structure that holds the teeth |
+| `kathone` | jaw | the hinged facial structure that holds the teeth |
 | `kati` | cut | separation produced by a sharp edge |
 | `katiru` | knife | a handled cutting implement for kitchens and workshops |
-| `kawhepa` | catch | the contact that changes a moving body's course or brings it to rest |
+| `kawheme` | catch | the contact that changes a moving body's course or brings it to rest |
 | `kawhoru` | injury | damage or a health-relevant change in the body |
 | `kehota` | cough | a forceful expulsion of air from the lungs |
 | `keli` | device | a functional object or assembly |
@@ -2148,8 +2148,8 @@
 | `thalo` | walk | alternating bodily support on the feet |
 | `thape` | burn | consumption or damage through fire and intense heat |
 | `thapori` | thresh | separation produced through repeated impact, rubbing, or treading |
-| `theala` | heal | living tissue or a body recovering from illness or injury |
 | `theama` | care | bodily care or practical attention to material condition |
+| `theare` | heal | living tissue or a body recovering from illness or injury |
 | `theisa` | loud | high perceived intensity in a sound or its source |
 | `thekamu` | intervene | an action on a body, health state, or bodily environment |
 | `thelai` | balm | an external preparation intended to ease soreness or irritation |
@@ -2184,7 +2184,7 @@
 | `tipika` | fingernail | the hard plate growing at the end of a finger |
 | `tiripe` | quiver | rapid involuntary or lightly controlled motion of a body or part |
 | `tisharu` | puncture | penetration that leaves a hole |
-| `tiso` | sharp | a fine edge or point able to cut or pierce readily |
+| `tisole` | sharp | a fine edge or point able to cut or pierce readily |
 | `tisu` | needle | a slender tool with a point and usually an eye |
 | `tiwha` | tie | holding objects together or against a point with cord or rope |
 | `toka` | hammer | a hand tool that transfers force through a weighted head |

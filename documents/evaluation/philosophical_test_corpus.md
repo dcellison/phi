@@ -1108,7 +1108,7 @@ A: thelao thia roe kiru wholea na kire.
 CONS 2SG INS chisel wood NEC shape.
 (Therefore, you must shape the wood with the chisel.)
 
-B: mia rilano. kiru tiso nai. roe kiru ha riola seu mia tanure nai.
+B: mia rilano. kiru tisole nai. roe kiru ha riola seu mia tanure nai.
 1SG refuse. chisel sharp be. INS chisel PROX labor DAT 1SG danger be.
 (I refuse. The chisel is sharp. This chisel work is dangerous for me.)
 

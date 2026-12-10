@@ -1,11 +1,11 @@
 {
-  "word": "kawhepa",
+  "word": "kawheme",
   "gloss": "catch",
-  "ipa": "/kä.ˈʍe̞.pä/",
+  "ipa": "/kä.ˈʍe̞.me̞/",
   "syllables": [
     "ka",
     "whe",
-    "pa"
+    "me"
   ],
   "pos": "verb",
   "valency": "transitive",
@@ -13,12 +13,12 @@
     "intercept",
     "take hold of"
   ],
-  "description": "A cup slips from one hand, and another catches it before it reaches the floor. 'kawhepa' meets a moving body or object and stops or supports its motion. When someone catches a child who slips, the verb is limited to that physical meeting; custody or confinement is another claim. 'howhela' (receive) can happen without interception, while 'phelu' (hold) describes the continuing grasp after the catch.",
-  "articulatory_notes": "The back of the tongue closes against the soft palate for 'k', and the syllable opens into open central unrounded 'a'. Unvoiced breath passes through rounded lips, with the back of the tongue raised, for 'wh', and the syllable opens into stressed true-mid front unrounded 'e'. The lips close for unvoiced 'p', and the syllable opens into open central unrounded 'a'.",
-  "usage_notes": "A net or other instrument takes 'roe'; the moving body or object remains the direct object. Used as a noun, 'kawhepa' is a catch. Later clauses can say whether contact led to support, holding, or release.",
+  "description": "A cup slips from one hand, and another catches it before it reaches the floor. 'kawheme' meets a moving body or object and stops or supports its motion. When someone catches a child who slips, the verb is limited to that physical meeting; custody or confinement is another claim. 'howhela' (receive) can happen without interception, while 'phelu' (hold) describes the continuing grasp after the catch.",
+  "articulatory_notes": "The back of the tongue closes against the soft palate for 'k', and the syllable opens into open central unrounded 'a'. Unvoiced breath passes through rounded lips, with the back of the tongue raised, for 'wh', and the syllable opens into stressed true-mid front unrounded 'e'. The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into true-mid front unrounded 'e'.",
+  "usage_notes": "A net or other instrument takes 'roe'; the moving body or object remains the direct object. Used as a noun, 'kawheme' is a catch. Later clauses can say whether contact led to support, holding, or release.",
   "examples": [
     {
-      "phi": "mia suro kawhepa.",
+      "phi": "mia suro kawheme.",
       "translation": "I catch the rope."
     }
   ],

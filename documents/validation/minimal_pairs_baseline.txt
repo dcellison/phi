@@ -22,7 +22,6 @@ helui phelui
 helui telui
 heno keno
 heno pheno
-hiso tiso
 hola holia
 hola mola
 hola thola
@@ -87,7 +86,6 @@ kelua keluo
 kelua kenua
 kelua pelua
 kelua relua
-kelua selua
 kelua telua
 kelua whelua
 keluo keluro
@@ -268,8 +266,6 @@ mosha motha
 mueri muero
 muero muro
 muero whuero
-muko muro
-muko nuko
 mureo muro
 muro muroa
 muro suro
@@ -284,10 +280,8 @@ neri nuri
 nila nilua
 nila sila
 noa nosa
-noeli noemi
 noeli soeli
 noeli whoeli
-noemi nomi
 nomei nomi
 nomela somela
 nomi tomi
@@ -314,7 +308,6 @@ peloma pelowha
 pelori peloru
 pelua pelui
 pelua relua
-pelua selua
 pelua telua
 pelua whelua
 pelui phelui
@@ -375,7 +368,6 @@ relo remo
 relo reo
 relo rulo
 relo telo
-relua selua
 relua telua
 relua whelua
 remo reo
@@ -385,10 +377,7 @@ roela roena
 roela ruela
 rulo ruloi
 seloi selomi
-selu selua
 selu shelu
-selua telua
-selua whelua
 senao serao
 shaemu shemu
 shalu shelu
@@ -458,8 +447,6 @@ teru wheru
 tesu tisu
 thaemo thaeso
 thalo whalo
-theala theali
-theala theama
 theama thema
 theisa thesa
 thekao theko
@@ -478,8 +465,6 @@ theo thuo
 theo wheo
 theru therua
 theru thiru
-therua thesua
-thesa thesua
 thiku thimu
 thiku thinu
 thiku thiru
@@ -507,7 +492,6 @@ thunai thurai
 thunoa thuroa
 thurai thuroi
 thuroa thuroi
-tiso tisu
 tolae tomae
 toru torua
 toru whoru
@@ -544,7 +528,6 @@ kaelo shaelo
 kamo phamo
 kanu kathu
 kanu phanu
-kathoru kawhoru
 kela shela
 kelai thelai
 keli sheli
@@ -723,7 +706,6 @@ whesaki whethaki
 # the other `wh`, and came to stand one sound apart when the two were written
 # alike. None rests on `ph` against `wh` or `h` against `wh`. The section
 # may only shrink.
-kawhepa kawhera
 moriwhe muriwhe
 newhu nowhu
 norawhi nurawhi

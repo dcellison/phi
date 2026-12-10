@@ -9,7 +9,7 @@ tree beautiful be ADVRS small be.
 ```
 
 ```
-shia shaelo thona thesua nai.
+shia shaelo thona thesue nai.
 3SG brave ADVRS mindful be.
 (They are brave but mindful.)
 ```

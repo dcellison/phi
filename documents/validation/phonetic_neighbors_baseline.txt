@@ -61,7 +61,6 @@
 0.47	1	liru	fabric	content	liro	green	content	20
 0.47	1	keloe	companion	content	keloi	summer	content	19
 0.47	1	shela	art	content	shila	winter	content	19
-0.47	1	tisu	needle	content	tiso	sharp	content	19
 0.47	1	moriwhe	sea	content	muriwhe	worm	content	18
 0.47	1	whiru	basket	content	wheru	poet	content	18
 0.47	1	whemura	dream	content	whimura	humidity	content	17
@@ -238,11 +237,8 @@
 0.50	1	sheloa	bloom	content	theloa	truth	content	13
 0.50	1	telo	farmer	content	kelo	frame	content	13
 0.50	1	whiru	basket	content	thiru	exit	content	13
-0.50	1	kawhoru	injury	content	kathoru	jaw	content	11
 0.50	1	koru	harmonious	content	poru	productive	content	11
 0.50	1	pelui	cold	content	telui	rhythm	content	11
-0.50	1	nuko	black	content	muko	careless	content	10
-0.50	1	selua	aware	content	whelua	fragile	content	10
 0.50	1	heloi	generous	content	seloi	insightful	content	9
 0.50	1	moeli	hearth	content	noeli	warm (emotional)	content	9
 0.50	1	shilu	blue	content	philu	candle	content	9
@@ -250,3 +246,7 @@
 0.50	1	sheloa	bloom	content	wheloa	loom	content	7
 0.50	1	telua	accurate	content	pelua	paper	content	7
 0.50	1	motha	foundation	content	mosha	period	content	5
+0.50	1	whesaki	lose	content	whethaki	towel	content	5
+0.50	1	phuro	renew	content	suro	rope	content	4
+0.50	1	kesu	determined	content	tesu	iron	content	2
+0.50	1	whema	belong	content	thema	guardian	content	2

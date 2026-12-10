@@ -1,18 +1,18 @@
 {
-  "word": "kathoru",
+  "word": "kathone",
   "gloss": "jaw",
-  "ipa": "/kä.ˈθo̞.ru/",
+  "ipa": "/kä.ˈθo̞.n̪e̞/",
   "syllables": [
     "ka",
     "tho",
-    "ru"
+    "ne"
   ],
   "pos": "noun",
-  "description": "The 'kathoru' is the hinged bony structure of the face that holds the teeth and opens or closes the mouth. Ordinary use may concern the whole jaw or one side; an exact bone or joint keeps its source name when that precision matters. 'kulai' (tooth) is what the jaw holds, while 'phulae' (mouth) is the opening it moves.",
-  "articulatory_notes": "The back of the tongue closes against the soft palate for 'k', and the syllable opens into open central unrounded 'a'. Unvoiced air passes between the tongue tip and the upper teeth for 'th', and the syllable opens into stressed true-mid back rounded 'o'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into high back rounded 'u'.",
+  "description": "The 'kathone' is the hinged bony structure of the face that holds the teeth and opens or closes the mouth. Ordinary use may concern the whole jaw or one side; an exact bone or joint keeps its source name when that precision matters. 'kulai' (tooth) is what the jaw holds, while 'phulae' (mouth) is the opening it moves.",
+  "articulatory_notes": "The back of the tongue closes against the soft palate for 'k', and the syllable opens into open central unrounded 'a'. Unvoiced air passes between the tongue tip and the upper teeth for 'th', and the syllable opens into stressed true-mid back rounded 'o'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into true-mid front unrounded 'e'.",
   "examples": [
     {
-      "phi": "mia kathoru roke.",
+      "phi": "mia kathone roke.",
       "translation": "My jaw moves."
     }
   ],

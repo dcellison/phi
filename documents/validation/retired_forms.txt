@@ -6,6 +6,8 @@ heloa
 heru
 hiru
 kaero
+kathoru
+kawhepa
 keru
 kolu
 kolua
@@ -16,8 +18,10 @@ meno
 molu
 mothare
 mueli
+muko
 nawheri
 nira
+noemi
 noru
 nowhae
 nuora
@@ -46,6 +50,7 @@ puko
 puro
 rena
 rewha
+selua
 sena
 seru
 shelo
@@ -61,15 +66,18 @@ tawhi
 teluno
 thaemu
 thaeru
+theala
 thei
 thelu
 thelui
 themore
 themui
 thero
+thesua
 thorai
 thoru
 thuni
+tiso
 tolu
 tuko
 wha

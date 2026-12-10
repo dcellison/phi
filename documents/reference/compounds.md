@@ -142,7 +142,7 @@ This registry is machine-checked and machine-published: `python3 scripts/validat
 | `norui moru` | boundary wall | fence; enclosing wall | A fence gives a boundary material form, whether its construction is open or solid. Material and height can distinguish wire, rails, woven panels, masonry, or another local form. |
 | `thumiro ruela` | smoke route | chimney; flue | A chimney gives smoke a made route out of an occupied place. Draft, heat, soot, and exact safe construction remain part of the source guidance for the structure in use. |
 | `sorila lokue` | cultivating-place | farm | The farm takes its name from the work done on it. Its fields and its animals have their own words when one of them is meant. |
-| `theala lokue` | healing-place | hospital; clinic | People go there to be healed, and that is all the name says. How large the place is and who runs it are for the sentence to add. |
+| `theare lokue` | healing-place | hospital; clinic | People go there to be healed, and that is all the name says. How large the place is and who runs it are for the sentence to add. |
 | `silawho ruela` | village path | street | A street is a path with a settlement along it. Bare `ruela` still serves once the houses are in view. |
 | `newhu shane` | new telling | news | News is whatever someone tells that the listener has not heard yet. Because `shane` is a verb of telling, there is always a teller to ask how they know. |
 | `howheli rolu` | wind wheel | windmill; wind turbine | The wind turns the wheel, and the phrase stops there. Grinding grain or making electricity is what the wheel is then put to. |

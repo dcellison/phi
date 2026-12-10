@@ -59,7 +59,7 @@ Apply topic-drop where it is safe, and restore the subject where it is not.
 
 ### Part B
 
-6. `thia miso sano.` 7. `lo mia miso theala.` 8. `lo shia riso sano.` 9. `mia nela thia riso lothea.` 10. `ra shiro ru whalo nai.` 11. `mia ha nai.`
+6. `thia miso sano.` 7. `lo mia miso theare.` 8. `lo shia riso sano.` 9. `mia nela thia riso lothea.` 10. `ra shiro ru whalo nai.` 11. `mia ha nai.`
 
 ### Part C
 

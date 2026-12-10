@@ -114,7 +114,7 @@ burden ABL 1SG PST PFV NEG fall.
 (The burden still had not fallen away from me.)
 morris: "I had by no means shaken off the feeling of oppression,"
 
-mia mua theula lokue ha lokue ru selua to po ma nai.
+mia mua theula lokue ha lokue ru selana to po ma nai.
 1SG LOC UNIV place PROX place INTS aware PST POT NEG be.
 (Wherever I was, I could not have been fully aware of this place.)
 morris: "and wherever I might have been should scarce have been quite conscious of the place;"
@@ -474,7 +474,7 @@ LOC PROX river DISJ DIST river.
 (In this river or that one.)
 morris: "Tay or Thames;"
 
-whekai lo miona roe lo mera theula thimu shalumi ma kawhepa.
+whekai lo miona roe lo mera theula thimu shalumi ma kawheme.
 CONTR PL person INS PL net UNIV time salmon NEG catch.
 (But people do not always catch salmon with the nets.)
 morris: "but of course they are not always in use;"
@@ -846,7 +846,7 @@ shia phenale miona ke nai. thelao mia seu shia soli mo thena loa to rinu.
 (They seemed kind, so I wanted to give them something more.)
 morris: "He seems such a nice fellow that I'm sure I don't grudge him a little over-payment."
 
-lao shia korua ru tiso nai mia phe lu mia seu shia lo thiku keluo thena loa. shia sui ta sola ri philo mia kulo po kelomi pho to remo.
+lao shia korua ru tisole nai mia phe lu mia seu shia lo thiku keluo thena loa. shia sui ta sola ri philo mia kulo po kelomi pho to remo.
 BECAUSE 3SG heart INTS sharp be 1SG INT.COMP COND 1SG DAT 3SG PL small metal thing give. 3SG DUR one DISJ two day 1SG guide POT accept INT.COMP.CLOSE PST think.
 (Because their mind was so sharp, I wondered whether, if I gave them the little metal pieces, they might agree to guide me for one or two days.)
 morris: "I wonder, by the way, whether I couldn't hire him as a guide for a day or two, since he is so intelligent."
@@ -1178,7 +1178,7 @@ Q 1SG 1SG labor DISJ 2SG labor FUT take.
 (Will I take my work, or yours?)
 morris: "Am I to have my work, or rather your work?"
 
-mia mua luera shero tha lila lo mia lo shalu kawhepa lo mia tiu luphore thorui whepu tho to whemura.
+mia mua luera shero tha lila lo mia lo shalu kawheme lo mia tiu luphore thorui whepu tho to whemura.
 1SG LOC past night DECL.COMP PURP PL 1SG PL fish catch PL 1SG TOWARD river beginning go DECL.COMP.CLOSE PST dream.
 (I dreamed last night that we went towards the river's beginning in order to catch fish.)
 morris: "I dreamed last night that we were off up the river fishing.\""

@@ -2732,7 +2732,7 @@
       "implementation": {
         "words": [
           "phimei",
-          "kathoru",
+          "kathone",
           "meshoi",
           "komeri"
         ],
@@ -4725,7 +4725,7 @@
       "placement": "base change and healing with Medical recovery, relapse, symptom, finding, and course vocabulary",
       "summary": "Cure makes a stronger claim than treatment or present improvement, so a speaker states which condition ended and under whose criterion. Remission and recurrence likewise depend on a previous state and clinical source. Recovery and relapse keep their direct words; other changes identify what improved or worsened and over which interval.",
       "expressions": [
-        "theala",
+        "theare",
         "helanu",
         "morashi",
         "turema",
@@ -5596,10 +5596,10 @@
       "concept": "ethical integrity or uprightness shown when conduct remains faithful to stated commitments under pressure",
       "status": "implemented",
       "placement": "Philosophical Reasoning and Commons and Collective Governance",
-      "summary": "The Metta translation used 'whero' (honest) for upright, which preserved freedom from deliberate deception and lost the wider relation between ethical commitment and conduct. 'noemi' (authentic) reaches fidelity to one's own commitments but cannot say whether those commitments are ethically sound. The distinction belongs wherever a person or institution is asked to keep a stated principle when doing so has a cost.",
+      "summary": "The Metta translation used 'whero' (honest) for upright, which preserved freedom from deliberate deception and lost the wider relation between ethical commitment and conduct. 'nomene' (authentic) reaches fidelity to one's own commitments but cannot say whether those commitments are ethically sound. The distinction belongs wherever a person or institution is asked to keep a stated principle when doing so has a cost.",
       "expressions": [
         "whero",
-        "noemi",
+        "nomene",
         "letharo",
         "seruni"
       ],
@@ -6754,11 +6754,11 @@
       "id": "CV-ORD-31",
       "concept": "doctor and healer",
       "status": "compositional",
-      "placement": "base `theala` in a relative clause",
-      "summary": "The maintainer ruled on 2026-11-25 that `CV-MED-09` stands: care roles are composed and no base noun for a healer is coined. A doctor is the person who heals, as The Velveteen Rabbit already writes it. Doctor and healer become search terms on `theala`.",
+      "placement": "base `theare` in a relative clause",
+      "summary": "The maintainer ruled on 2026-11-25 that `CV-MED-09` stands: care roles are composed and no base noun for a healer is coined. A doctor is the person who heals, as The Velveteen Rabbit already writes it. Doctor and healer become search terms on `theare`.",
       "expressions": [
-        "whu theala miona",
-        "whu theala miona to shua"
+        "whu theare miona",
+        "whu theare miona to shua"
       ],
       "batches": [
         "ordinary-words-third-set"
@@ -7514,11 +7514,11 @@
       "id": "CV-ORD-78",
       "concept": "hospital and clinic",
       "status": "compositional",
-      "placement": "registered compound `theala lokue`",
-      "summary": "`CV-MED-09` already describes a care place by what happens there. Readers took `theala lokue` (healing place) as a hospital at 85 percent before registration and at 90 after; `theama lokue` (care place) read at 78 and 80, with a care home beside it. It matches `whu theala miona` for doctor.",
+      "placement": "registered compound `theare lokue`",
+      "summary": "`CV-MED-09` already describes a care place by what happens there. Readers took `theare lokue` (healing place) as a hospital at 85 percent before registration and at 90 after; `theama lokue` (care place) read at 78 and 80, with a care home beside it. It matches `whu theare miona` for doctor.",
       "expressions": [
-        "theala lokue",
-        "shia mua theala lokue nai"
+        "theare lokue",
+        "shia mua theare lokue nai"
       ],
       "batches": [
         "ordinary-words-seventh-set"
@@ -7699,7 +7699,7 @@
       "concept": "keen perception or thought",
       "status": "implemented",
       "placement": "base cognition vocabulary",
-      "summary": "`tiso` (sharp) carried sharp thought and a sharp eye as an English extension. `tilari` takes keen, and `tiso` keeps the edge or point. By the maintainer's ruling of 2026-12-09, who chose the form.",
+      "summary": "`tisole` (sharp) carried sharp thought and a sharp eye as an English extension. `tilari` takes keen, and `tisole` keeps the edge or point. By the maintainer's ruling of 2026-12-09, who chose the form.",
       "implementation": {
         "words": [
           "tilari"

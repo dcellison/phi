@@ -1,11 +1,11 @@
 {
-  "word": "thesua",
+  "word": "thesue",
   "gloss": "mindful",
-  "ipa": "/θe̞.ˈsu.ä/",
+  "ipa": "/θe̞.ˈsu.e̞/",
   "syllables": [
     "the",
     "su",
-    "a"
+    "e"
   ],
   "pos": "adjective",
   "search_terms": [
@@ -13,16 +13,16 @@
     "present",
     "deliberately aware"
   ],
-  "description": "With 'thesua', attention is deliberately present to current experience and action. Sensation, thought, speech, and response can all receive it before judgement takes over. Mindfulness prescribes no speaking speed and proves nothing by itself about kindness, truth, or fit; 'selua' (aware) is broader and may be unchosen, while 'theonu' (attend) names the act of directing focus.",
-  "articulatory_notes": "Unvoiced air passes between the tongue tip and the upper teeth for 'th', and the syllable opens into true-mid front unrounded 'e'. Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into stressed high back rounded 'u'. Open central unrounded 'a' takes a syllable of its own, with no glide across the 'u.a' hiatus.",
+  "description": "With 'thesue', attention is deliberately present to current experience and action. Sensation, thought, speech, and response can all receive it before judgement takes over. Mindfulness prescribes no speaking speed and proves nothing by itself about kindness, truth, or fit; 'selana' (aware) is broader and may be unchosen, while 'theonu' (attend) names the act of directing focus.",
+  "articulatory_notes": "Unvoiced air passes between the tongue tip and the upper teeth for 'th', and the syllable opens into true-mid front unrounded 'e'. Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into stressed high back rounded 'u'. True-mid front unrounded 'e' takes a syllable of its own, with no glide across the 'u.e' hiatus.",
   "usage_notes": "The adjective may stand before a noun, with 'nai' (be), or as a manner before an action. Its quality noun is mindfulness. A fluent speaker may act mindfully at any pace that preserves attention and intelligibility.",
   "examples": [
     {
-      "phi": "mia thesua nai.",
+      "phi": "mia thesue nai.",
       "translation": "I am mindful."
     },
     {
-      "phi": "shia thesua haolu.",
+      "phi": "shia thesue haolu.",
       "translation": "They speak mindfully."
     }
   ],

@@ -52,7 +52,7 @@ The governance terms pass for the same reason. Before the follow-up migration, `
 | `patore` hit, `lerasu` cruel, `tisharu` puncture | Added together in commit `6ef76685` on 17 July 2026 and merged through PR #404 | `patore` is retired after the separate ruling below. The other two name ethical conduct and an ordinary physical process. |
 | `kawhera` coerce and `whepelo` retaliate | Added to Commons in commit `d479c6c1` on 10 July, promoted to base vocabulary in `194b2bcd` on 12 July, and migrated to the target prose contract in `b44aebae` on 16 July | Keep. Their move to base made consent and institutional reprisal easier to discuss across domains; it did not broaden either word into a generic violence verb. |
 | Commons power terms | `karami`, `nasholu`, `nashaku`, `norulo`, and `phenori` entered with the Commons module in `d479c6c1` | Keep in the module. Their definitions treat authority and ownership as claims that can be contested. |
-| `tiwha` tie and `kawhepa` catch | Added in the owner-approved core verb batch `c413061f` on 4 July | Kept and tightened. `tiwha` now requires consent or coercion to be stated when a person is restrained; `kawhepa` focuses on physical interception and support rather than social capture. |
+| `tiwha` tie and `kawheme` catch | Added in the owner-approved core verb batch `c413061f` on 4 July | Kept and tightened. `tiwha` now requires consent or coercion to be stated when a person is restrained; `kawheme` focuses on physical interception and support rather than social capture. |
 
 ## Resolved lexical ruling
 
@@ -92,11 +92,11 @@ The canonical entry is removed and `patore` is added to the short retired-form l
 
 ## Resolved prose rulings
 
-### `tiwha` (tie) and `kawhepa` (catch)
+### `tiwha` (tie) and `kawheme` (catch)
 
-These older verbs have legitimate daily uses, but their former prose reached close to captivity. `tiwha` listed a person among the things that may be tied. `kawhepa` said that catching brought a moving person or thing under immediate control. Neither root means capture or imprisonment, and `tiwha` has been used deliberately in the Ring Verse refusal to make imposed physical fastening uncomfortable rather than relational.
+These older verbs have legitimate daily uses, but their former prose reached close to captivity. `tiwha` listed a person among the things that may be tied. `kawheme` said that catching brought a moving person or thing under immediate control. Neither root means capture or imprisonment, and `tiwha` has been used deliberately in the Ring Verse refusal to make imposed physical fastening uncomfortable rather than relational.
 
-Both words remain. Cordwork stays at the centre of `tiwha`, with consent or coercion part of the account when a person is physically restrained. `kawhepa` describes meeting a moving body or object to stop or support its motion; custody and confinement require separate claims.
+Both words remain. Cordwork stays at the centre of `tiwha`, with consent or coercion part of the account when a person is physically restrained. `kawheme` describes meeting a moving body or object to stop or support its motion; custody and confinement require separate claims.
 
 ### `thema` (guardian)
 
@@ -138,7 +138,7 @@ The neighbouring `CV-AIM-01` was reworded during the audit to ask only about phy
 
 ## Follow-up completed
 
-1. `tiwha`, `kawhepa`, `thema`, and `nashaku` now state their physical or institutional scope directly. Their entries also make agency, consent, and coercion visible.
+1. `tiwha`, `kawheme`, `thema`, and `nashaku` now state their physical or institutional scope directly. Their entries also make agency, consent, and coercion visible.
 2. The thirteen combat-metaphor entries now describe logical relations and physical properties without importing victory or martial scenery. Their accounts of weather, care, and truth are direct as well.
 3. The seven hierarchy entries now define learning, craft association, record-keeping, and stewardship without master or servant framing.
 

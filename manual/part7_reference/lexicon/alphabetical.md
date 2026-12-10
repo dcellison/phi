@@ -107,12 +107,12 @@
 | `kasuno` | selfish | /kä.ˈsu.n̪o̞/ | adjective |
 | `katemu` | offcut | /kä.ˈt̪e̞.mu/ | noun |
 | `katheo` | acute | /kä.ˈθe̞.o̞/ | adjective |
-| `kathoru` | jaw | /kä.ˈθo̞.ru/ | noun |
+| `kathone` | jaw | /kä.ˈθo̞.n̪e̞/ | noun |
 | `kathu` | seal | /ˈkä.θu/ | noun |
 | `kati` | cut | /ˈkä.t̪i/ | verb |
 | `katiru` | knife | /kä.ˈt̪i.ru/ | noun |
 | `kau` | ALL | /ˈkä.u/ | preposition |
-| `kawhepa` | catch | /kä.ˈʍe̞.pä/ | verb |
+| `kawheme` | catch | /kä.ˈʍe̞.me̞/ | verb |
 | `kawhera` | coerce | /kä.ˈʍe̞.rä/ | verb |
 | `kawhoru` | injury | /kä.ˈʍo̞.ru/ | noun |
 | `ke` | INFER | /ˈke̞/ | particle |
@@ -459,7 +459,7 @@
 | `muholi` | dig | /mu.ˈho̞.li/ | verb |
 | `muila` | earth | /mu.ˈi.lä/ | noun |
 | `mukesi` | spoil | /mu.ˈke̞.si/ | verb |
-| `muko` | careless | /ˈmu.ko̞/ | adjective |
+| `mukome` | careless | /mu.ˈko̞.me̞/ | adjective |
 | `mukowha` | cow | /mu.ˈko̞.ʍä/ | noun |
 | `mulu` | low | /ˈmu.lu/ | adjective |
 | `munari` | sediment | /mu.ˈn̪ä.ri/ | noun |
@@ -534,7 +534,6 @@
 | `noalu` | tranquil | /n̪o̞.ˈä.lu/ | adjective |
 | `noe` | BEHIND | /ˈn̪o̞.e̞/ | preposition |
 | `noeli` | warm (emotional) | /n̪o̞.ˈe̞.li/ | adjective |
-| `noemi` | authentic | /n̪o̞.ˈe̞.mi/ | adjective |
 | `noetha` | essential | /n̪o̞.ˈe̞.θä/ | adjective |
 | `nohero` | believe | /n̪o̞.ˈhe̞.ro̞/ | verb |
 | `nolami` | bond | /n̪o̞.ˈlä.mi/ | verb |
@@ -543,6 +542,7 @@
 | `noluha` | swallow | /n̪o̞.ˈlu.hä/ | verb |
 | `nomei` | name | /n̪o̞.ˈme̞.i/ | noun |
 | `nomela` | encourage | /n̪o̞.ˈme̞.lä/ | verb |
+| `nomene` | authentic | /n̪o̞.ˈme̞.n̪e̞/ | adjective |
 | `nomi` | present | /ˈn̪o̞.mi/ | noun |
 | `nomiki` | concentration | /n̪o̞.ˈmi.ki/ | noun |
 | `nomira` | collect | /n̪o̞.ˈmi.rä/ | verb |
@@ -861,11 +861,11 @@
 | `se` | PASS | /ˈse̞/ | particle |
 | `sekaru` | transfer | /se̞.ˈkä.ru/ | verb |
 | `sekuna` | accuse | /se̞.ˈku.n̪ä/ | verb |
+| `selana` | aware | /se̞.ˈlä.n̪ä/ | adjective |
 | `selawhi` | slippery | /se̞.ˈlä.ʍi/ | adjective |
 | `seloi` | insightful | /se̞.ˈlo̞.i/ | adjective |
 | `selomi` | weave | /se̞.ˈlo̞.mi/ | verb |
 | `selu` | flow | /ˈse̞.lu/ | verb |
-| `selua` | aware | /se̞.ˈlu.ä/ | adjective |
 | `seluto` | pour | /se̞.ˈlu.t̪o̞/ | verb |
 | `seluwhe` | outage | /se̞.ˈlu.ʍe̞/ | noun |
 | `seme` | easy | /ˈse̞.me̞/ | adjective |
@@ -1087,9 +1087,9 @@
 | `thapori` | thresh | /θä.ˈpo̞.ri/ | verb |
 | `thasu` | modest | /ˈθä.su/ | adjective |
 | `thawheno` | reward | /θä.ˈʍe̞.n̪o̞/ | noun |
-| `theala` | heal | /θe̞.ˈä.lä/ | verb |
 | `theali` | fitting | /θe̞.ˈä.li/ | adjective |
 | `theama` | care | /θe̞.ˈä.mä/ | verb |
+| `theare` | heal | /θe̞.ˈä.re̞/ | verb |
 | `theisa` | loud | /θe̞.ˈi.sä/ | adjective |
 | `thekamu` | intervene | /θe̞.ˈkä.mu/ | verb |
 | `thekao` | acknowledge | /θe̞.ˈkä.o̞/ | verb |
@@ -1136,7 +1136,7 @@
 | `thesa` | careful | /ˈθe̞.sä/ | adjective |
 | `thesani` | skill | /θe̞.ˈsä.n̪i/ | noun |
 | `thesori` | evidence | /θe̞.ˈso̞.ri/ | noun |
-| `thesua` | mindful | /θe̞.ˈsu.ä/ | adjective |
+| `thesue` | mindful | /θe̞.ˈsu.e̞/ | adjective |
 | `theula` | UNIV | /θe̞.ˈu.lä/ | quantifier |
 | `thewhaki` | electricity | /θe̞.ˈʍä.ki/ | noun |
 | `thewhuni` | legible | /θe̞.ˈʍu.n̪i/ | adjective |
@@ -1212,7 +1212,7 @@
 | `tiroe` | instant | /t̪i.ˈro̞.e̞/ | noun |
 | `tiroha` | daytime | /t̪i.ˈro̞.hä/ | noun |
 | `tisharu` | puncture | /t̪i.ˈʃä.ru/ | verb |
-| `tiso` | sharp | /ˈt̪i.so̞/ | adjective |
+| `tisole` | sharp | /t̪i.ˈso̞.le̞/ | adjective |
 | `tisu` | needle | /ˈt̪i.su/ | noun |
 | `tiu` | TOWARD | /ˈt̪i.u/ | preposition |
 | `tiwha` | tie | /ˈt̪i.ʍä/ | verb |

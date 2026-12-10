@@ -18,7 +18,7 @@ The head:
 | *meshoi* | cheek |
 | *phulae* | mouth |
 | *phimei* | lip |
-| *kathoru* | jaw |
+| *kathone* | jaw |
 | *lathoe* | tongue |
 | *kulai* | tooth |
 | *whila* | hair |
@@ -188,10 +188,10 @@ mia kiparu murase.
 
 ## The healing house
 
-Healing has a small base family: *nepha* (medicine), *theala* (heal), *talome* (restore), *theama* (care), and *numelo* (nurture). The Medical and Bodily Care module adds narrower remedies and care relations for speakers who need them.
+Healing has a small base family: *nepha* (medicine), *theare* (heal), *talome* (restore), *theama* (care), and *numelo* (nurture). The Medical and Bodily Care module adds narrower remedies and care relations for speakers who need them.
 
 ```
-nepha mia theala.
+nepha mia theare.
 medicine 1SG heal.
 (The medicine heals me.)
 ```

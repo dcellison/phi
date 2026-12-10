@@ -29,7 +29,7 @@ For **th** /θ/, rest the tongue tip lightly between the teeth or just behind th
 Let the air flow from the first instant, with no stop in front of it. `th` has three near neighbours to stay clear of: `t`, `s`, and `ph`.
 
 - `thomari` /θo̞.ˈmä.ri/ (courage)
-- `thesua` /θe̞.ˈsu.ä/ (mindful)
+- `thesue` /θe̞.ˈsu.e̞/ (mindful)
 - `lothea` /lo̞.ˈθe̞.ä/ (love)
 
 ## sh behind the ridge
