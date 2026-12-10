@@ -100,6 +100,13 @@ class ReadingCounterTests(unittest.TestCase):
         # A quotation with no noun after it is still a phrase of its own.
         self.assertEqual((1, 1), self.counts("shia sha lia sho to haolu."))
 
+    def test_the_object_particle_keeps_ka_and_ke_apart(self):
+        # Without ku the same words fit the causative and the inferential.
+        self.assertEqual(2, self.counts("mia lopia to ka nulae.")[0])
+        self.assertEqual(2, self.counts("mia lopia to ke nulae.")[0])
+        # With ku before the caused participant one reading is left.
+        self.assertEqual((1, 1), self.counts("mia ku lopia to ka nulae."))
+
     def test_a_she_frame_divides_as_a_sha_frame_does(self):
         self.assertEqual((1, 1), self.counts("shia she bonjour sho to haolu."))
         result = self.counter.analyse("lopia she croissant sho napa to nuola.")
