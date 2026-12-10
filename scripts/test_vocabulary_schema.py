@@ -221,7 +221,8 @@ class VocabularySchemaTests(unittest.TestCase):
 
     def test_slot_1_metadata_matches_canonical_categories(self):
         expected = {
-            "tense": {"to", "so"},
+            # hu, the verb opener, is entered in the tense place and claims no time.
+            "tense": {"to", "so", "hu"},
             "aspect": {"ki", "si", "pa", "te", "ro"},
             "voice": {"se", "ka"},
             "evidentiality": {"hi", "ke", "ti", "ho"},

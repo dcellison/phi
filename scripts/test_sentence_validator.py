@@ -309,6 +309,24 @@ class SentenceParserTest(unittest.TestCase):
         self.assertInvalid("tu ku lopia nila.", "PHS122")
         self.assertInvalid("no tu lopia shua.", "PHS123")
 
+    def test_hu_opens_the_verb_phrase_in_the_tense_place(self):
+        self.assertValid("shia hu whelao thumela.")
+        self.assertValid("mia whu thia to kealo hu theo.")
+        self.assertValid("shia hu si theo.")
+        self.assertValid("no hu whelao thumela.")
+        self.assertValid("lila mia shonela tu mia hu theo.")
+        # It takes the place of to or so and heads the stack.
+        self.assertInvalid("shia hu to theo.", "PHS101")
+        self.assertInvalid("shia to hu theo.", "PHS101")
+        self.assertInvalid("shia si hu theo.", "PHS100")
+        self.assertInvalid("hu shia thalo.", "PHS102")
+        # An adjective before hu is an object by the speaker's choice, so the
+        # manner advisory that follows to or so stays silent.
+        result = self.assertValid("shia whelao hu thumela.")
+        self.assertEqual([], [item.code for item in result.advisories])
+        result = self.assertValid("shia whelao to thumela.")
+        self.assertEqual(["PHL001"], [item.code for item in result.advisories])
+
     def test_a_quotation_directly_before_a_noun_names_it(self):
         self.assertValid("mia sha lumeo sho phelui sano.")
         self.assertValid("sha lumeo sho phelui lumeo reo.")
