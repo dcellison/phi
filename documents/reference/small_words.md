@@ -46,8 +46,14 @@ Three of the four measure against `nosa`, now: until now, until now and not, bef
 | as soon as | a `pheo` clause, then `pheo mu thimu` | `pheo melu to kamo lo mia pheo mu thimu to whepu.` (As soon as the friend arrived, we left.) |
 | early | `phoe theali thimu` | `pheralu phoe theali thimu to shua.` (The rain came early.) |
 | late | `pheo theali thimu` | `melu pheo theali thimu to kamo.` (The friend arrived late.) |
+| two days ago | `phoe` with a counted time, and `to` | `melu phoe ri philo to kamo.` (The friend arrived two days ago.) |
+| in two days | `pheo` with a counted time, and `so` | `mia pheo ri philo so shua.` (I will come in two days.) |
+| long ago | `phoe laeno thimu`, with `to` | `melu phoe laeno thimu to kamo.` (The friend arrived long ago.) |
+| a little while ago | `phoe teku shemu`, with `to` | `melu phoe teku shemu to kamo.` (The friend arrived a little while ago.) |
 | since then | `lue` with a time, then `tei nosa` | `mia lue ra philo tei nosa shia ma nila.` (I have not seen them since that day.) |
 | since something happened | a `pheo` clause, then `tei nosa` | `pheo melu to whepu mia tei nosa ma nulae.` (I have not slept since the friend left.) |
+
+`phoe` with `to` measures back from now, and `pheo` with `so` measures forward. So `phoe laeno thimu` is a long time before now. English before long means soon, and that is `pheo teku shemu`.
 
 `pheo mu thimu` is after zero time, a count that comes to nothing. It says how short the wait was. How fast the going was is `reshi`, and the two can disagree.
 
