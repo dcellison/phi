@@ -63,6 +63,8 @@ Diagnostic codes begin with `PHS`. They are stable enough for regression tests a
 
 `PHS085` catches the clearest missing question frame: a top-level gap-word is followed by a visibly finite inner predicate and then a matrix predicate. The diagnostic points back to `phe ... pho` without pretending that every unmarked verb has a known valency.
 
+`PHS122` and `PHS123` hold the subject particle in its place. `tu` opens the subject, and the subject is the first phrase of its clause, so `PHS122` reports a `tu` with anything of its clause before it, a second `tu`, or a `tu` with no subject phrase after it. `PHS123` reports `tu` in a command, whose subject is unsaid.
+
 `PHS081` covers both quotation frames. A `sha ... sho` or `she ... sho` frame must stand directly before a noun-class word that it names, or the clause must end in one of the five verbs of speaking, signing, or hearing. The quoted words of a `she ... sho` frame are not Phi, and the parser never sees them: `scripts/phi_foreign.py` removes them first, so the frame reaches the grammar as the bare pair `she sho`. `PHS086` reports a frame that was already bare in the source, with nothing quoted.
 
 ## Order advisories

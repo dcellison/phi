@@ -951,7 +951,7 @@
 | `ri` | two |
 | `ta` | one |
 
-## particle (39)
+## particle (40)
 
 | Word | Gloss |
 |---|---|
@@ -994,6 +994,7 @@
 | `te` | CESS |
 | `ti` | REP |
 | `to` | PST |
+| `tu` | SBJ |
 
 ## preposition (27)
 

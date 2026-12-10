@@ -109,7 +109,7 @@ def open_role(clause: ClauseReadings, object_verbs: Counter[str] | set[str]) -> 
         return None
     if "se" in clause.slot1 or "ka" in clause.slot1:
         return None
-    if clause.object_marked:
+    if clause.object_marked or clause.subject_marked:
         return None
     if clause.bare_counts != (1,):
         return None

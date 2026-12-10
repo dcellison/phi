@@ -69,8 +69,12 @@ SLOT2_NAME = frozenset({"ne", "sa", "ni", "le"})
 # The optional object particle opens the direct object phrase and stands at
 # its outermost edge, before me or li and before any possessor.
 SLOT2_OBJECT = frozenset({"ku"})
+# The optional subject particle opens the subject phrase, which is the first
+# phrase of its clause, and stands at the same outer edge.
+SLOT2_SUBJECT = frozenset({"tu"})
 SLOT2_WORDS = (
     SLOT2_OBJECT
+    | SLOT2_SUBJECT
     | SLOT2_OUTER
     | SLOT2_DEIXIS
     | SLOT2_QUANTITY
@@ -81,6 +85,7 @@ SLOT2_WORDS = (
 )
 SLOT2_RANK = {
     **{word: -1 for word in SLOT2_OBJECT},
+    **{word: -1 for word in SLOT2_SUBJECT},
     **{word: 0 for word in SLOT2_OUTER},
     **{word: 1 for word in SLOT2_DEIXIS},
     "lo": 2,
@@ -585,6 +590,7 @@ class PhiParser:
             end,
             allow_gap=allow_gap,
             direct_question=any(node.value == "re" for node in frame_nodes),
+            command=any(node.value == "no" for node in frame_nodes),
         )
         if core is None:
             return None
@@ -765,6 +771,7 @@ class PhiParser:
         *,
         allow_gap: bool,
         direct_question: bool = False,
+        command: bool = False,
     ) -> SyntaxNode | None:
         if start >= end:
             self._error("PHS050", "clause has no predicate", start)
@@ -826,6 +833,9 @@ class PhiParser:
             )
         self._validate_slot2_and_quantity(start, end, nested)
         self._validate_object_particle(start, predicate_index, slot1_indices, nested)
+        self._validate_subject_particle(
+            start, predicate_index, slot1_indices, nested, command
+        )
         self._validate_prepositions(start, end, predicate_index, slot1_indices, nested, allow_gap)
         self._validate_predicative_order(start, predicate_index, slot1_indices, nested)
 
@@ -1372,6 +1382,74 @@ class PhiParser:
                 )
                 break
 
+    def _validate_subject_particle(
+        self,
+        start: int,
+        predicate_index: int,
+        slot1_indices: Sequence[int],
+        nested: set[int],
+        command: bool,
+    ) -> None:
+        """tu opens the subject, which is the first phrase of its clause."""
+        marks = [
+            index
+            for index in range(start, predicate_index)
+            if index not in nested
+            and index not in self.name_atoms
+            and self._word(index) in SLOT2_SUBJECT
+        ]
+        if not marks:
+            return
+        if len(marks) > 1:
+            self._error(
+                "PHS122",
+                "a clause has one subject, so tu stands once",
+                marks[1],
+            )
+        mark = marks[0]
+        if command:
+            self._error(
+                "PHS123",
+                "a command leaves its subject unsaid, so it has no subject for tu to open",
+                mark,
+            )
+            return
+        if mark != start:
+            self._error(
+                "PHS122",
+                "tu opens the subject, which is the first phrase of its clause; "
+                "nothing of the clause stands before it",
+                mark,
+            )
+            return
+        stops = [predicate_index, *slot1_indices]
+        stops += [
+            index
+            for index in range(mark + 1, predicate_index)
+            if index not in nested
+            and index not in self.name_atoms
+            and (
+                self._word(index) in SLOT2_OBJECT
+                or self._word(index) in self.lexicon.prepositions
+            )
+        ]
+        boundary = min(stops)
+        subject_words = [
+            index
+            for index in range(mark + 1, boundary)
+            if index not in nested and self._word(index) != "."
+        ]
+        lone_deictic = bool(subject_words) and self._word(subject_words[-1]) in SLOT2_DEIXIS
+        if not any(
+            index in self.name_atoms or self.lexicon.is_nominal(self._word(index))
+            for index in subject_words
+        ) and not lone_deictic and not any(
+            mark < opener < boundary for opener in self.frame_close
+        ) and not any(
+            self._word(index) == "whu" for index in range(mark + 1, boundary)
+        ):
+            self._error("PHS122", "tu needs a subject phrase after it", mark)
+
     def _validate_predicative_order(
         self,
         start: int,
@@ -1448,7 +1526,7 @@ class PhiParser:
         if (
             len(words) > 1
             and words[0] in SLOT2_DEIXIS
-            and words[1] in SLOT2_OBJECT | SLOT2_OUTER | SLOT2_DEIXIS
+            and words[1] in SLOT2_OBJECT | SLOT2_SUBJECT | SLOT2_OUTER | SLOT2_DEIXIS
         ):
             self._validate_slot2_run(run[1:], target)
             return

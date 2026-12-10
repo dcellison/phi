@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1362 words.*
+*1363 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -1232,6 +1232,7 @@
 | `toru` | roof | /ˈt̪o̞.ru/ | noun |
 | `torua` | year | /t̪o̞.ˈru.ä/ | noun |
 | `towhe` | well | /ˈt̪o̞.ʍe̞/ | adjective |
+| `tu` | SBJ | /ˈt̪u/ | particle |
 | `tua` | no | /ˈt̪u.ä/ | interjection |
 | `tukelu` | recycle | /t̪u.ˈke̞.lu/ | verb |
 | `tukiro` | review | /t̪u.ˈki.ro̞/ | verb |

@@ -292,6 +292,23 @@ class SentenceParserTest(unittest.TestCase):
         self.assertInvalid("mia sha kia sho remo.", "PHS081")
         self.assertValid("shia sha mia kumoli nai sho to manushi.")
 
+    def test_tu_opens_the_subject_and_its_clause(self):
+        self.assertValid("tu lopia to nila.")
+        self.assertValid("pheo melu to kamo tu lo mia to nuola.")
+        self.assertValid("lao pheralu tu ruela whirua nai.")
+        self.assertValid("whu tu mia nila miona shua.")
+        self.assertValid("tu phao ku lopia shelu theo.")
+        self.assertValid("lu tu pheralu lepa. tu lo mia so thalo.")
+        self.assertValid("su tu lo mia thalo.")
+        # The subject is the first phrase of its clause.
+        self.assertInvalid("lopia tu shelu theo.", "PHS122")
+        self.assertInvalid("mua whomu tu lopia nai.", "PHS122")
+        self.assertInvalid("tu lopia tu shelu theo.", "PHS122")
+        # It needs a subject after it, and a command has none to open.
+        self.assertInvalid("tu to nila.", "PHS122")
+        self.assertInvalid("tu ku lopia nila.", "PHS122")
+        self.assertInvalid("no tu lopia shua.", "PHS123")
+
     def test_a_quotation_directly_before_a_noun_names_it(self):
         self.assertValid("mia sha lumeo sho phelui sano.")
         self.assertValid("sha lumeo sho phelui lumeo reo.")

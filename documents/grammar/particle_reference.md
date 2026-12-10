@@ -434,6 +434,30 @@ OBJ child PST see.
 ```
 **Note**: a complement of `nai` or `kelu` never takes `ku`, a passive clause has no object to mark, and `ku` never opens the object of a preposition. With no Slot 1 particle after it, a word directly before the verb belongs to the object (canon: *`ku` opens the object*).
 
+### Subject
+
+#### `tu` - Subject Opener (SBJ)
+**Function**: Announces that the subject begins here, and with it the clause
+**Usage**: Optional wherever a subject is said. `tu` stands before the first word of the subject phrase, at its outer edge. The subject is the first phrase of its clause, so only a Slot 0 word, a discourse marker, or a dependent clause may stand before `tu`. It shows where the subject begins; `ku` or the Slot 1 stack shows where it ends. One per clause, and none in a command.
+**Example**: after a dependent clause it shows where the main clause begins.
+```
+pheo melu to kamo tu lo mia to nuola.
+POST friend PST arrive SBJ PL 1SG PST eat.
+(After the friend arrived, we ate.)
+```
+```
+lao pheralu tu ruela whirua nai.
+BECAUSE rain SBJ path wet be.
+(Because of the rain, the path is wet.)
+```
+Inside a relative clause it shows that the phrase left there is the subject, so the head is the object:
+```
+whu tu mia nila miona shua.
+REL SBJ 1SG see person come.
+(The person I see is coming.)
+```
+**Note**: `tu` and `ku` may stand in one clause: `tu phao ku lopia shelu theo.` (The parent reads the child's book.) By sound `tu` is one step from `ku` and from `ta` (canon: *`tu` opens the subject*).
+
 ### Number
 
 #### `lo` - Plural Marker (PL)
@@ -775,7 +799,7 @@ PL 1SG RECP love.
 |------|----------|----------|
 | **0** | Sentence frame | `re`, `no`, `lu`, `lu he`, `su`, `pi` |
 | **1** | Verb phrase (Tense > Aspect > Voice > Evid > Modal > Neg) | `to`, `so`, `ki`, `si`, `pa`, `te`, `ro`, `se`, `hi`, `ke`, `ti`, `ho`, `po`, `na`, `ka`, `ma` |
-| **2** | Word-level | `ku`, `lo`, `nu`, `ko`, `mo`, `ha`, `ra`, `ne`, `sa`, `ni`, `le`, `ru`, `la`, `pe`, `mi`, `me`, `li` |
+| **2** | Word-level | `ku`, `tu`, `lo`, `nu`, `ko`, `mo`, `ha`, `ra`, `ne`, `sa`, `ni`, `le`, `ru`, `la`, `pe`, `mi`, `me`, `li` |
 
 **Note**: Complementizers (`whu`, `sha`/`sho`, `tha`/`tho`, `phe`/`pho`) and vocative (`kona`) are not particles—see `complementizer_reference.md`.
 
