@@ -131,6 +131,16 @@ class ReadingCounterTests(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertEqual((1, 1), self.counts(text))
 
+    def test_the_subject_particle_settles_where_a_main_clause_begins(self):
+        open_join = self.counter.analyse("lao pheralu ruela whirua nai.")
+        self.assertEqual([2], [join.alternatives for join in open_join.joins])
+        marked = self.counter.analyse("lao pheralu tu ruela whirua nai.")
+        self.assertEqual([1], [join.alternatives for join in marked.joins])
+        self.assertEqual(1, marked.conservative)
+        # It marks where the subject begins, not where it ends.
+        self.assertEqual(3, self.counts("tu phao lopia shelu theo.")[0])
+        self.assertEqual((1, 1), self.counts("tu phao ku lopia shelu theo."))
+
     def test_a_lone_deictic_ends_its_phrase(self):
         for text in (
             "ha ra to nila.",

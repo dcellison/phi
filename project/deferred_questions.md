@@ -14,16 +14,7 @@ The effort will inventory existing body, birth, consent, and Medical vocabulary,
 
 ### Optional subject and verb particles
 
-Status: Open design question, raised by the maintainer on 2026-11-24 after the object particle was proposed. Measured, not ruled.
-
-Phi's 2021 design had optional markers for subject, object, and verb (`si`, `na`, `te`, forms that now do other work). D134 restores an optional object marker as `ku`. The question is whether a subject particle and a verb particle should join it.
-
-The addendum to `archive/seams_study.md` holds the measurement. On the ambiguous sentences of the texts shelf, `ku` can settle 72 percent; a subject particle or a verb particle adds about three points each; `ku` with `mua` or `sui` before a bare time phrase reaches 89 percent, and all four devices 95 percent. A subject particle would show where a main clause begins after a dependent clause and let a lone phrase be asserted as subject. A verb particle would separate manner from object where no Slot 1 particle stands and show where a relative clause ends; it would amount to an optional present-tense particle beside `to` and `so`.
-
-D145 has since let `ku` open the complement of `nai` or `kelu`, which settles the seam between a subject and a noun complement without a subject particle. The measurement above was taken before that extension.
-
-What brings this back: the maintainer's ruling, or evidence from the phrase-reading ledger once `ku` is in use.
-
+Status: Ruled on 2026-12-10. The subject particle `tu` is built (D185); the verb opener `hu` follows as D186, and this section leaves the ledger with it.
 
 ### Adjacent repeated words
 
@@ -42,6 +33,8 @@ Since this entry was written, D128 has licensed `miso` and `riso` as possessors,
 Status: Parked with the rest of the teaching pass, by the maintainer's instruction of 2026-11-24 that the structural questions come first.
 
 D134 added a thirty-ninth particle. Canon, the references, and the manual teach it. These pages still say thirty-eight or give a particle inventory without it: `short_road.md` (the section heading "Thirty-eight particles keep their places", which `scripts/build_site.py` also pins), `primer/30_this_one_only_this_one.md` and `primer/README.md`, the Three Slots pamphlet (`00_title.md`, the Slot 2 pages, and `12_appendix.md`), `pamphlets/README.md`, and `pamphlets/catalogue.json`. The primer teaches no lesson on `ku`, and the Pronouns and Relative Clauses pamphlets do not mention it.
+
+D185 adds a fortieth particle, the subject opener `tu`. Canon, the entry, the particle reference, the particle finder, and the quick reference teach it. No teaching page shows it yet, and every page listed above that counts particles is now two behind.
 
 ### Teaching pages that do not yet know `hia`
 

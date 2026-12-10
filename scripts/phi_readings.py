@@ -58,6 +58,7 @@ from phi_sentence_validator import (
     SLOT2_DEIXIS,
     SLOT2_OBJECT,
     SLOT2_OUTER,
+    SLOT2_SUBJECT,
     SLOT2_WORDS,
     SyntaxNode,
     TEMPORAL_NP_RELATORS,
@@ -122,6 +123,8 @@ class ClauseReadings:
     third_persons: int = 0
     # Whether the object particle opens the object, which settles its role.
     object_marked: bool = False
+    # Whether the subject particle opens the subject, which settles it too.
+    subject_marked: bool = False
 
 
 @dataclass
@@ -414,6 +417,7 @@ class ReadingCounter(PhiParser):
         slot1: tuple[str, ...] = ()
         third_persons = 0
         object_marked = False
+        subject_marked = False
         mark = self._mark()
         for units, inner_c, inner_w in self._unit_sequences(start, predicate_index):
             if inner_w == 0:
@@ -452,6 +456,9 @@ class ReadingCounter(PhiParser):
             slot1 = tuple(u.word for u in units if u.cls == "S1")
             object_marked = object_marked or any(
                 u.cls == "S2" and u.word in SLOT2_OBJECT for u in pre
+            )
+            subject_marked = subject_marked or any(
+                u.cls == "S2" and u.word in SLOT2_SUBJECT for u in pre
             )
             third_persons = max(
                 third_persons,
@@ -493,6 +500,7 @@ class ReadingCounter(PhiParser):
                     bare_heads=bare_heads or (),
                     third_persons=third_persons,
                     object_marked=object_marked,
+                    subject_marked=subject_marked,
                 )
             )
         return cons_total, wide_total
@@ -719,6 +727,15 @@ class ReadingCounter(PhiParser):
                 continue
             body = pre[:tail]
             for boundaries, types in self._segmentations(body, allow_gap, full):
+                # The subject particle opens the first phrase, and that
+                # phrase is the subject, never an adjunct.
+                if (
+                    body
+                    and body[0].cls == "S2"
+                    and body[0].word in SLOT2_SUBJECT
+                    and types[0] not in {"BARE", "TIME"}
+                ):
+                    continue
                 if marks:
                     start_of_last = boundaries[-2] if len(boundaries) > 1 else 0
                     if start_of_last != marks[0] or types[-1] != "BARE":
@@ -837,6 +854,9 @@ class ReadingCounter(PhiParser):
                     earlier.cls != "S2" for earlier in conjunct[:offset]
                 ):
                     return None
+                # tu opens its phrase and its clause; it never stands inside one.
+                if unit.cls == "S2" and unit.word in SLOT2_SUBJECT and offset > 0:
+                    return None
                 if (
                     unit.cls == "S2"
                     and unit.word in self.openers
@@ -849,7 +869,7 @@ class ReadingCounter(PhiParser):
                 # and its phrase has ended.
                 if (
                     unit.cls == "S2"
-                    and unit.word in SLOT2_OBJECT | SLOT2_OUTER | SLOT2_DEIXIS
+                    and unit.word in SLOT2_OBJECT | SLOT2_SUBJECT | SLOT2_OUTER | SLOT2_DEIXIS
                     and offset > 0
                     and all(earlier.cls == "S2" for earlier in conjunct[:offset])
                     and any(earlier.word in SLOT2_DEIXIS for earlier in conjunct[:offset])

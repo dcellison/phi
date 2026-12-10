@@ -4,7 +4,7 @@ The particle reference and manual chapter 9 are organized by slot, which is the 
 
 This page runs the other way. The left column is what you want to say; the middle column is the word for it. Cross-references at the end lead to the rules.
 
-Every particle appears here exactly once, under the job it does. Thirty-nine of them, and the whole page is one sitting.
+Every particle appears here exactly once, under the job it does. Forty of them, and the whole page is one sitting.
 
 ## Putting an event in time
 
@@ -42,8 +42,11 @@ These two are the only same-rank pair in the language, and their order is fixed:
 | You want to say | Reach for | Example |
 |---|---|---|
 | the object starts here | `ku` | `phao lopia ku shelu theo.` |
+| the subject starts here | `tu` | `pheo melu to kamo tu lo mia to nuola.` |
 
 Without `ku` that sentence is the parent's child reading a book or the parent reading the child's book, and the listener chooses. With it, the object is `shelu` and the two nouns before it are one subject. Where a subject is said it is optional, like the four source particles below: said when the edge matters. An object standing alone always takes it, since a lone phrase before a verb is the subject. Before `nai` or `kelu` it opens the complement in the same way: `mia phao ku wheru nai` is my parent is a poet, and `mia ku phao wheru nai` is I am the parent's poet.
+
+`tu` does for the subject what `ku` does for the object. After a dependent clause nothing says where the main clause begins, and `tu` says it: the friend's arriving ends, and `lo mia` starts the eating. Inside a relative clause it settles which of the two the head is: `whu tu mia nila miona` is the person I see.
 
 ## Naming where your claim comes from
 

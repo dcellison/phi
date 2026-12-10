@@ -1,0 +1,36 @@
+{
+  "word": "tu",
+  "gloss": "SBJ",
+  "ipa": "/ˈt̪u/",
+  "syllables": [
+    "tu"
+  ],
+  "slot": 2,
+  "pos": "particle",
+  "search_terms": [
+    "subject marker",
+    "nominative",
+    "start of a clause"
+  ],
+  "description": "After a dependent clause, nothing in 'pheo melu to kamo lo mia to nuola' says where the arriving ends and the eating begins. Subject 'tu' says it: the subject starts at 'tu', and so does its clause. It is optional wherever a subject is said, and a speaker reaches for it when the start of a clause would otherwise be a guess. Its partner 'ku' (OBJ) opens the object from the other side.",
+  "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into high back rounded 'u'.",
+  "usage_notes": "'tu' stands before the first word of the subject phrase. The subject is the first phrase of its clause, so nothing of that clause stands in front of 'tu'; a Slot 0 word, a discourse marker, or a dependent clause may. It shows where the subject begins and leaves its end to 'ku' or to the verb's own particles. Inside a relative clause it shows that the phrase left there is the subject, which makes the head the object: 'whu tu mia nila miona' is the person I see, where 'whu ku mia nila miona' is the person who sees me. A command has no said subject and takes no 'tu'. It stands once in a clause, and by sound it is one step from 'ku' and from 'ta' (one).",
+  "examples": [
+    {
+      "phi": "pheo melu to kamo tu lo mia to nuola.",
+      "translation": "After the friend arrived, we ate."
+    },
+    {
+      "phi": "lao pheralu tu ruela whirua nai.",
+      "translation": "Because of the rain, the path is wet."
+    },
+    {
+      "phi": "whu tu mia nila miona shua.",
+      "translation": "The person I see is coming."
+    },
+    {
+      "phi": "tu phao ku lopia shelu theo.",
+      "translation": "The parent reads the child's book."
+    }
+  ]
+}
