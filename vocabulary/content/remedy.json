@@ -17,7 +17,7 @@
   "usage_notes": "Context can supply the ailment, or the speaker can state it beside the remedy. Exact ingredients and procedure names stay with their sources, as do the supporting evidence and instructions. The intended fit between means and problem remains open to the affected person's report and later result.",
   "examples": [
     {
-      "phi": "helone mia theala.",
+      "phi": "helone mia theare.",
       "translation": "The remedy heals me."
     }
   ],

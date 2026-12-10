@@ -12,13 +12,13 @@
 
 The subject supplies person and number, so **miso** never changes:
 
-**mia miso theala.** — I heal myself.
+**mia miso theare.** — I heal myself.
 
-**thia miso theala.** — You heal yourself.
+**thia miso theare.** — You heal yourself.
 
-**shia miso theala.** — They heal themselves.
+**shia miso theare.** — They heal themselves.
 
-**lo mia miso theala.** — We heal ourselves.
+**lo mia miso theare.** — We heal ourselves.
 
 With a plural subject, **miso** returns the action to each acting member. Action among the members belongs instead to **riso**.
 

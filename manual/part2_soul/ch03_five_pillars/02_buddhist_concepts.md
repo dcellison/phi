@@ -8,7 +8,7 @@ The borrowed tools include mindfulness, compassion, equanimity, and attention to
 
 ## Mindfulness as grammar
 
-Phi calls deliberate attention to present experience `thesua` (mindful). The word includes attention to speech while it is still happening, before habit has carried the sentence farther than its speaker intended.
+Phi calls deliberate attention to present experience `thesue` (mindful). The word includes attention to speech while it is still happening, before habit has carried the sentence farther than its speaker intended.
 
 In a Subject-Object-Verb clause, the participants arrive before the action that joins them. A speaker can use that order as a small exercise in keeping the scene present until the verb comes. The order asks for neither a long pause nor a completed thought before speech begins; fluent Phi may move quickly. Its value is the occasion for attention, not delay.
 

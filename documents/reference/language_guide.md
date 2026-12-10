@@ -96,7 +96,7 @@ mia thia lothea.
 
 **Mindful intention:**
 ```
-lo mia sila thesua lorima.
+lo mia sila thesue lorima.
 PL 1SG community mindful build.
 (We build community mindfully.)
 ```

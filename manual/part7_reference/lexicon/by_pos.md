@@ -85,7 +85,7 @@
 | `moshaki` | bored |
 | `motu` | humble |
 | `muene` | plain (unadorned) |
-| `muko` | careless |
+| `mukome` | careless |
 | `mulu` | low |
 | `mureli` | brown |
 | `mureo` | stable |
@@ -103,8 +103,8 @@
 | `nirelo` | pleasant |
 | `noalu` | tranquil |
 | `noeli` | warm (emotional) |
-| `noemi` | authentic |
 | `noetha` | essential |
+| `nomene` | authentic |
 | `nophei` | loyal |
 | `noraku` | blocked |
 | `norethi` | confident |
@@ -150,9 +150,9 @@
 | `samethu` | equivalent |
 | `sanowhu` | predictable |
 | `saphei` | shallow |
+| `selana` | aware |
 | `selawhi` | slippery |
 | `seloi` | insightful |
-| `selua` | aware |
 | `seme` | easy |
 | `senao` | same |
 | `serao` | old |
@@ -200,7 +200,7 @@
 | `theru` | thick |
 | `therua` | eager |
 | `thesa` | careful |
-| `thesua` | mindful |
+| `thesue` | mindful |
 | `thewhuni` | legible |
 | `thiku` | small |
 | `thiro` | serene |
@@ -218,7 +218,7 @@
 | `tiale` | able |
 | `tilari` | keen |
 | `tinako` | rigid |
-| `tiso` | sharp |
+| `tisole` | sharp |
 | `tonothe` | splendid |
 | `towhe` | well |
 | `tukoni` | sour |
@@ -380,7 +380,7 @@
 | `karami` | authority |
 | `karume` | goat |
 | `katemu` | offcut |
-| `kathoru` | jaw |
+| `kathone` | jaw |
 | `kathu` | seal |
 | `katiru` | knife |
 | `kawhoru` | injury |
@@ -1088,7 +1088,7 @@
 | `kapura` | shout | a subject and an object |
 | `kasira` | vote | a subject and an object |
 | `kati` | cut | a subject and an object |
-| `kawhepa` | catch | a subject and an object |
+| `kawheme` | catch | a subject and an object |
 | `kawhera` | coerce | a subject and an object |
 | `kealo` | create | a subject and an object |
 | `kehota` | cough | a subject |
@@ -1348,8 +1348,8 @@
 | `thalo` | walk | a subject |
 | `thape` | burn | either way |
 | `thapori` | thresh | a subject and an object |
-| `theala` | heal | either way |
 | `theama` | care | a subject and an object |
+| `theare` | heal | either way |
 | `thekamu` | intervene | a subject and an object |
 | `thekao` | acknowledge | a subject and an object |
 | `thekasi` | caption | a subject and an object |

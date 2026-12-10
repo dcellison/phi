@@ -255,7 +255,7 @@ legge: "Therefore the sage, while he never does what is great, is able on that a
 Phi has `kethua`, hard, for a task or condition that demands substantial effort, but it has no separate adjective for easy. Negating `kethua` supplies the other side without making it a second root. `phoe` places preparation before affairs become difficult. Legge's master is a person who practices this way; `phewho` appears only where the source has a sage.
 
 ```
-[whu muko seruni] miona phina seruni ro korei.
+[whu mukome seruni] miona phina seruni ro korei.
 [REL careless commit] person FEW commit HAB fulfill.
 (A person who commits carelessly usually fulfils few commitments.)
 legge: "3. He who lightly promises is sure to keep but little faith;"
@@ -271,7 +271,7 @@ CONC labor hard PASS NEG see sage labor hard see. CONS sage NONE time hard hold.
 legge: "Therefore the sage sees difficulty even in what seems easy, and so never has any difficulties."
 ```
 
-Legge's light promise is a `muko seruni`, a careless commitment, rather than low physical weight borrowed through an English homonym. `ro` turns poor fulfilment into a pattern without claiming logical certainty. The last pair uses `kethua` first for difficult work and then as the quality noun difficulty. The final sentence makes the relation possessive: the sage never has it.
+Legge's light promise is a `mukome seruni`, a careless commitment, rather than low physical weight borrowed through an English homonym. `ro` turns poor fulfilment into a pattern without claiming logical certainty. The last pair uses `kethua` first for difficult work and then as the quality noun difficulty. The final sentence makes the relation possessive: the sage never has it.
 
 ### Chapter 76: the soft outlasts the hard
 
@@ -344,7 +344,7 @@ miona whuo phoa remo phoa. miona lo riola phoa. shia tupeka ma phaelo. miona the
 
 phoe lo riola kethua kelu [whu ha keiro thole] miona lo riola thilonu. [whu ha keiro thole] miona [whu so whalo kelu] lo thiku thena phoa. theula [whu kethua nai] muila thena lue [whu kethua ma nai] mirela shua. theula whalo thena lue thiku thena shua. phewho whalo thena mawha thimu phoa. thelao phewho lo mo ko whalo thena po korei.
 
-[whu muko seruni] miona phina seruni ro korei. [whu tha lo riola kethua ma nai tho theula thimu remo] miona [whu kethua nai] lo riola ro hekawhi. shai riola kethua se ma nila phewho riola kethua nila. thelao phewho mawha thimu kethua phelu.
+[whu mukome seruni] miona phina seruni ro korei. [whu tha lo riola kethua ma nai tho theula thimu remo] miona [whu kethua nai] lo riola ro hekawhi. shai riola kethua se ma nila phewho riola kethua nila. thelao phewho mawha thimu kethua phelu.
 
 miona mua thowhia thimu luwhi nela huwha nai. miona mua lumeo thimu tinako nela kema nai. theula thena me phea ha nai. lo shiro nela lo phiene mua limu thuroa thimu whuloe nela whelua nai. lo shia mua lumeo thimu kurathi nai. lo shia mua lumeo thimu ki kureno.
 

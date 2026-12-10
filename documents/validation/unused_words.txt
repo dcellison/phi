@@ -71,9 +71,9 @@ naseme	obliged	adjective	base
 nesile	eyebrow	noun	base
 nirowhe	spider	noun	base
 nishoku	sneeze	verb	base
-noemi	authentic	adjective	base
 noluha	swallow	verb	base
 nomela	encourage	verb	base
+nomene	authentic	adjective	base
 nophei	loyal	adjective	base
 noruwha	generation	noun	base
 nowhiso	interface	noun	accessibility-and-participation,systems-and-shared-infrastructure

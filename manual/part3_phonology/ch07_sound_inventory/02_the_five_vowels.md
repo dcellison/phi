@@ -30,7 +30,7 @@ For **i** /i/, raise the front of the tongue close to the hard palate without ma
 
 - `shiro` /ˈʃi.ro̞/ (tree)
 - `shea` /ˈʃe̞.ä/ (peace)
-- `thesua` /θe̞.ˈsu.ä/ (mindful)
+- `thesue` /θe̞.ˈsu.e̞/ (mindful)
 
 ## The back vowels: o and u
 

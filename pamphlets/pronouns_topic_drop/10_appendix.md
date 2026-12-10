@@ -48,7 +48,7 @@ Before a noun the deictic leads; standing alone, `lo` leads.
 | `lothea` | lo · the · a | love |
 | `whaline` | wha · li · ne | thank |
 | `naphe` | na · phe | help |
-| `theala` | the · a · la | heal |
+| `theare` | the · a · la | heal |
 | `thumela` | thu · me · la | teach |
 | `shelomu` | she · lo · mu | understand |
 | `phelu` | phe · lu | hold |

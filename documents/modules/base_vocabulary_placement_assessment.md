@@ -96,7 +96,7 @@ Broader `keli` device, `kenua` energy, and `phaliso` network stay in base vocabu
 
 | Roots | Also classified in | Placement reason |
 |---|---|---|
-| `helone` remedy, `thelai` balm, `whenu` tonic | None | These name particular curative or soothing preparations. Base `nepha` medicine, `theala` heal, `theama` care, and bodily self-report preserve the ordinary care layer. |
+| `helone` remedy, `thelai` balm, `whenu` tonic | None | These name particular curative or soothing preparations. Base `nepha` medicine, `theare` heal, `theama` care, and bodily self-report preserve the ordinary care layer. |
 
 Pain and sickness stay in base vocabulary, as do coughing and vomiting. Broad care words also stay: health, medicine, breath, and rest. The body itself is not specialist vocabulary. A speaker can report a problem and ask for care without first choosing the medical module.
 

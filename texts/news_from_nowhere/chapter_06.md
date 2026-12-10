@@ -85,7 +85,7 @@ CONC UNIV thing PST PFV be 1SG hand INTO 1SG garment bag PST go. two old key LOC
 (Despite everything that had happened, my hand went into the bag in my garment. Two old keys were there, and there were no other metal things. Their metal surfaces had been damaged. I felt a little sad. I remembered taking my metal exchange-signs from the bag while we spoke in the old guest meeting-place. I had shown them to Luwhae and therefore left them there.)
 morris: "But in spite of all that had happened, my hand went down into my pocket again, where to my dismay it met nothing metallic except two rusty old keys, and I remembered that amidst our talk in the guest-hall at Hammersmith I had taken the cash out of my pocket to show to the pretty Annie, and had left it lying there."
 
-mia menoa ru nuhe kire to phelu. ne kulo ha to nila nela to pa tiso haolu.
+mia menoa ru nuhe kire to phelu. ne kulo ha to nila nela to pa tisole haolu.
 1SG face INTS sadness shape PST hold. NAME kulo PROX PST see COORD PST INCH sharp speak.
 (My face looked very sad. Guide saw this and began to speak sharply.)
 morris: "My face fell fifty per cent., and Dick, beholding me, said rather sharply--"
@@ -95,7 +95,7 @@ NAME kulo QUOT.COMP hello NAME phemi. 2SG now what feel QUOT.COMP.CLOSE PST inqu
 (Guide asked, "Hello, Guest. What are you feeling now?")
 morris: "\"Hilloa, Guest! what's the matter now?"
 
-re tiso nireku nai.
+re tisole nireku nai.
 Q sharp insect be.
 (Is it a sharp insect?)
 morris: "Is it a wasp?\""
@@ -110,7 +110,7 @@ NAME kulo QUOT.COMP 2SG LOC PROX exchange place same shape thing POT take. IMP a
 (Guide said, "You can take another thing of the same kind in this exchange-place. Do not feel anxious.")
 morris: "\"Well,\" said he, \"whatever you have left behind, you can get in this market again, so don't trouble yourself about it.\""
 
-mia pheo ha thimu selua to kelu. mia ha lo lokue whaora keno to halemu. mia phirae luera punoa whisola terura nela ra thimu keluo whisola kiroa solae to ma rinu. thelao mia to teku haolu.
+mia pheo ha thimu selana to kelu. mia ha lo lokue whaora keno to halemu. mia phirae luera punoa whisola terura nela ra thimu keluo whisola kiroa solae to ma rinu. thelao mia to teku haolu.
 1SG POST PROX time aware PST become. 1SG PROX PL place wondrous custom PST remember. 1SG different past society exchange system COORD DIST time metal exchange sign explain PST NEG want. CONS 1SG PST short speak.
 (By then I had become aware. I remembered the wondrous customs of this place. I did not want to explain another exchange system from a past society or the metal exchange-signs of that time. Therefore, I spoke briefly.)
 morris: "I had come to my senses by this time, and remembering the astounding customs of this country, had no mind for another lecture on social economy and the Edwardian coinage; so I said only--"
@@ -277,7 +277,7 @@ shia sha mia melu kurathi thumiro lirowha nela thumiro keli rinu. re thia shia p
 (They asked, "My friend wants dried smoke-leaf and a smoke-device. Can you help them?")
 morris: "\"My friend here wants tobacco and a pipe; can you help him?\""
 
-ta lopia sha lia. mia po naphe sho to haolu. shia shena nela selua kire to phelu. ha seu mia monelu to nai.
+ta lopia sha lia. mia po naphe sho to haolu. shia shena nela selana kire to phelu. ha seu mia monelu to nai.
 one child QUOT.COMP yes. 1SG POT help QUOT.COMP.CLOSE PST speak. 3SG calm COORD aware shape PST hold. PROX DAT 1SG amused PST be.
 (One child said, "Yes. I can help." The child wore a calm, aware expression. I found this amusing.)
 morris: "\"O yes, certainly,\" said the girl with a sort of demure alertness which was somewhat amusing."
@@ -570,7 +570,7 @@ old person QUOT.COMP yes neighbor. PROX UNIV true be. 1SG SOME REL DIST disease 
 (The elder said, "Yes, neighbour. All of that is true. I have seen some old people who had that disease.")
 morris: "\"Yes, all that is true, neighbour; and I have seen some of those poor women grown old."
 
-shia sha mia phao mua lo shia limu thimu lo shia ro sano. shia tha lo shia phea limu miona ru phirae to ti nai tho to shane. lo shia manuwhe phea lo lemi wholea sima sholei to nai. lo shia pelio phea lo thiku lemi wholea to nai. lo shia norapi phea whu mua hieru kesho riso lorea ri norola to nai. lo shia lemi phimei nela tiso nophae nela whilume meshoi to phelu. lo shia tha theula whu lo miona haolu sola phoa thena shia nuhe ka kelu tho ro peshu sho to haolu.
+shia sha mia phao mua lo shia limu thimu lo shia ro sano. shia tha lo shia phea limu miona ru phirae to ti nai tho to shane. lo shia manuwhe phea lo lemi wholea sima sholei to nai. lo shia pelio phea lo thiku lemi wholea to nai. lo shia norapi phea whu mua hieru kesho riso lorea ri norola to nai. lo shia lemi phimei nela tisole nophae nela whilume meshoi to phelu. lo shia tha theula whu lo miona haolu sola phoa thena shia nuhe ka kelu tho ro peshu sho to haolu.
 3SG QUOT.COMP 1SG parent LOC PL 3SG young time PL 3SG HAB know. 3SG DECL.COMP PL 3SG AS young person INTS different PST REP be DECL.COMP.CLOSE PST tell. PL 3SG hand AS PL thin wood thread gather PST be. PL 3SG arm AS PL small thin wood PST be. PL 3SG waist AS REL LOC narrow middle RECP connect two bowl PST be. PL 3SG thin lip COORD sharp nose COORD white cheek PST hold. PL 3SG DECL.COMP UNIV REL PL person speak DISJ do thing 3SG sadness CAUS become DECL.COMP.CLOSE HAB lie QUOT.COMP.CLOSE PST speak.
 (They said, "My parent knew them when they were young. My parent told me that they were reportedly very different as young people. Their hands resembled bundles of thin wooden strands. Their arms resembled small pieces of thin wood. Their waists resembled two bowls joined at a narrow middle. They had thin lips, sharp noses, and white cheeks. They habitually lied that anything people said or did made them sad.")
 morris: "But my father used to know some of them when they were young; and he said that they were as little like young women as might be: they had hands like bunches of skewers, and wretched little arms like sticks; and waists like hour-glasses, and thin lips and peaked noses and pale cheeks; and they were always pretending to be offended at anything you said or did to them."
@@ -585,7 +585,7 @@ old person PST CESS speak. 3SG 3SG past life PST INFER reflect. CONS 3SG PST INC
 (The elder stopped speaking and seemed to reflect on their past life. Therefore, they began to speak again.)
 morris: "He stopped, and seemed to be musing on his past life, and then said:"
 
-serao miona sha re thia tha lo miona mua luera thimu seu ra whesha mokanu wheshoru to nai tho sano sho to thilou. shia sha lila lo mia lo shia theala lo mia sheloi tupeka to phelu sho to haolu.
+serao miona sha re thia tha lo miona mua luera thimu seu ra whesha mokanu wheshoru to nai tho sano sho to thilou. shia sha lila lo mia lo shia theare lo mia sheloi tupeka to phelu sho to haolu.
 old person QUOT.COMP Q 2SG DECL.COMP PL person LOC past time DAT DIST lazy disease anxious PST be DECL.COMP.CLOSE know QUOT.COMP.CLOSE PST inquire. 3SG QUOT.COMP PURP PL 1SG PL 3SG heal PL 1SG MANY burden PST hold QUOT.COMP.CLOSE PST speak.
 (The elder asked, "Do you know that people once felt anxious about that disease of laziness?" They said, "To heal them, we carried many burdens.")
 morris: "\"And do you know, neighbours, that once on a time people were still anxious about that disease of Idleness: at one time we gave ourselves a great deal of trouble in trying to cure people of it."

@@ -153,7 +153,7 @@ class SentenceParserTest(unittest.TestCase):
             "mia whu thia to pilewha sulopa nuola.",
             "whu mia mua to thalo shelira mioru nai.",
             "whu ha nai ha nai.",
-            "shia mua nupira whu shia mua shareo to ki sahu sheloi tiso themone ki themio.",
+            "shia mua nupira whu shia mua shareo to ki sahu sheloi tisole themone ki themio.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)

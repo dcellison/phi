@@ -64,7 +64,7 @@ Practise each digraph in words:
 | Digraph | Physical focus | Words |
 |---------|----------------|-------|
 | ph /ɸ/ | air between the lips | `phirole`, `nophi` |
-| th /θ/ | air at the teeth | `thomari`, `thesua` |
+| th /θ/ | air at the teeth | `thomari`, `thesue` |
 | sh /ʃ/ | broad channel behind the tooth ridge | `shea`, `shiro`, `shelira` |
 | wh /ʍ/ | rounded lips without voice | `whemura`, `whelani`, `whunei` |
 
