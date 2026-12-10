@@ -2138,6 +2138,18 @@ Section 6.1 of the November 2026 assessment found that the novel renders splendi
 
 The batch adds three base roots and one sentence each to the entries for `kire` and `mioru`. It changes no text: the lines that use `ru mioru` or `kire` in a sense that moved are listed in `project/deferred_questions.md`.
 
+## Kinship by steps
+
+On 2026-12-10 the maintainer ruled that no Phi word stands beside itself. Kinship was the one kind of repetition with no replacement in the grammar: nine lines of *News from Nowhere* say great-grandparent as `phao phao phao`. Offered a coined word for grandparent, a count of generations with `thalume`, or a coined pair with grandchild, he chose the first and then chose the form.
+
+| Conceptual test | Present resources or decision | Status | Finding |
+|---|---|---|---|
+| Grandparent | new base `tenere` and `CV-KIN-01` | **IMPLEMENTED** | A parent's parent, by birth or by accepted caregiving. Gender is said with `hune` or `somo` when a speaker wants it. |
+| Great-grandparent | `phao tenere` and `CV-KIN-02` | **COMPOSITIONAL** | Two different words. Further back, `noruwha` counts the steps before `thalume`. |
+| Grandchild | `CV-KIN-03` | **DEFERRED** | No text has needed it, and `lumira` covers the relation without counting. |
+
+The batch adds one base root and one example to the entry for `thalume`. It changes no text: the nine lines are listed in `project/deferred_questions.md`.
+
 ## Resolved review decisions
 
 Corpus pressure and the sharper semantic map support four base roots. None carries a module field because each distinction belongs in ordinary material, household, ecological, and reflective speech.

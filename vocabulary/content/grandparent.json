@@ -1,0 +1,31 @@
+{
+  "word": "tenere",
+  "gloss": "grandparent",
+  "ipa": "/t̪e̞.ˈn̪e̞.re̞/",
+  "syllables": [
+    "te",
+    "ne",
+    "re"
+  ],
+  "pos": "noun",
+  "search_terms": [
+    "grandmother",
+    "grandfather"
+  ],
+  "description": "A 'tenere' is a parent's parent, by birth or by accepted caregiving, as 'phao' (parent) is. The word counts exactly two steps of descent. 'thalume' (ancestor) is anyone earlier in the line, and 'wheo' (elder) is a role in a community that needs no kinship at all.",
+  "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into true-mid front unrounded 'e'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into stressed true-mid front unrounded 'e'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into true-mid front unrounded 'e'.",
+  "usage_notes": "The unmarked noun leaves gender unstated; 'hune tenere' is a grandmother and 'somo tenere' a grandfather when a speaker wants to say so. A possessor stands first, as in 'mia tenere' (my grandparent). One step further back is 'phao tenere', a great-grandparent, and a longer line is counted with 'noruwha' (generation) before 'thalume'.",
+  "examples": [
+    {
+      "phi": "tenere seu lopia nophi to theo.",
+      "translation": "The grandparent read a story to the child."
+    },
+    {
+      "phi": "mia phao tenere ha whomu to lorima.",
+      "translation": "My great-grandparent built this home."
+    }
+  ],
+  "semantic_domains": {
+    "community": "a family relation two generations above a child"
+  }
+}
