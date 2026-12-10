@@ -458,7 +458,7 @@ ku lopia to nila.
 OBJ child PST see.
 (It saw the child.)
 ```
-**Note**: a passive clause has no object to mark, and `ku` never opens the object of a preposition. Before `nai` or `kelu` it opens the complement, as above. With no Slot 1 particle after it, a word directly before the verb belongs to the object (canon: *`ku` opens the object*).
+**Note**: a passive clause has no object to mark, and `ku` never opens the object of a preposition. In a relative clause it may stand directly after a preposition whose own object is the gap, and it opens the direct object there as anywhere: `whu mia roe ku wholea kati kiru` (the chisel I cut the wood with). Before `nai` or `kelu` it opens the complement, as above. With no Slot 1 particle after it, a word directly before the verb belongs to the object (canon: *`ku` opens the object*).
 
 ### Subject
 
