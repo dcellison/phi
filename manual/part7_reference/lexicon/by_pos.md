@@ -262,13 +262,14 @@
 | `nophe` | ABST.CLF |
 | `themo` | THING.CLF |
 
-## complementizer (7)
+## complementizer (8)
 
 | Word | Gloss |
 |---|---|
 | `phe` | INT.COMP |
 | `pho` | INT.COMP.CLOSE |
 | `sha` | QUOT.COMP |
+| `she` | FOREIGN.COMP |
 | `sho` | QUOT.COMP.CLOSE |
 | `tha` | DECL.COMP |
 | `tho` | DECL.COMP.CLOSE |

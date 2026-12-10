@@ -22,6 +22,7 @@ import re
 from typing import Iterable, Iterator, Sequence
 
 import name_forms
+import phi_foreign
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -35,8 +36,10 @@ NOMINAL_POS = frozenset(
     {"noun", "verb", "adjective", "pronoun", "interrogative"}
 )
 
-COMPLEMENT_PAIRS = {"tha": "tho", "phe": "pho", "sha": "sho"}
-COMPLEMENT_CLOSERS = {closer: opener for opener, closer in COMPLEMENT_PAIRS.items()}
+COMPLEMENT_PAIRS = {"tha": "tho", "phe": "pho", "sha": "sho", "she": "sho"}
+COMPLEMENT_CLOSERS = frozenset(COMPLEMENT_PAIRS.values())
+# Both quotation openers: sha for Phi words, she for words that are not Phi.
+QUOTE_OPENERS = frozenset({"sha", "she"})
 QUOTE_MATRIX_VERBS = frozenset({"haolu", "shemui", "thilou", "hea", "manushi"})
 
 SLOT0_SINGLE = frozenset({"re", "no", "su"})
@@ -246,6 +249,10 @@ class PhiParser:
         self.diagnostics: list[Diagnostic] = []
 
     def parse(self, text: str, *, allow_fragments: bool = False) -> ParseResult:
+        # The quoted words of a she ... sho frame are not Phi and are not
+        # read; the frame stays in the sentence as the bare pair she sho.
+        original = text
+        text, self.foreign_payloads = phi_foreign.strip_payloads(text)
         self.tokens = self._tokenize(text)
         self.frame_close = {}
         self.frame_open = {}
@@ -254,6 +261,8 @@ class PhiParser:
 
         self._validate_surface(text)
         self._validate_words()
+        if phi_foreign.has_empty_frame(original):
+            self._error("PHS086", "she ... sho holds at least one quoted word")
         self._pair_complement_frames()
         tree = None
         if not self.diagnostics:
@@ -262,7 +271,7 @@ class PhiParser:
         advisories = (
             self._collect_advisories(tree) if tree is not None and not diagnostics else []
         )
-        return ParseResult(text, self.tokens, tree, diagnostics, advisories)
+        return ParseResult(original, self.tokens, tree, diagnostics, advisories)
 
     def _tokenize(self, text: str) -> list[Token]:
         return [
@@ -327,7 +336,8 @@ class PhiParser:
                 if COMPLEMENT_PAIRS[opener] != word:
                     self._error(
                         "PHS021",
-                        f"'{word}' closes '{COMPLEMENT_CLOSERS[word]}', not open '{opener}'",
+                        f"'{word}' does not close open '{opener}', which needs "
+                        f"'{COMPLEMENT_PAIRS[opener]}'",
                         index,
                     )
                     continue
@@ -1034,8 +1044,12 @@ class PhiParser:
                 continue
             kind = self._word(opener)
             checkpoint = len(self.diagnostics)
-            inner = self._parse_sequence(
-                opener + 1, closer, allow_fragments=(kind == "sha")
+            inner = (
+                None
+                if kind == "she"
+                else self._parse_sequence(
+                    opener + 1, closer, allow_fragments=(kind == "sha")
+                )
             )
             if kind == "phe":
                 inner_words = self._direct_frame_words(opener, closer)
@@ -1075,7 +1089,7 @@ class PhiParser:
                     closer + 1,
                     [inner] if inner else [],
                     "names-noun"
-                    if kind == "sha" and self._quote_names_noun(closer, end)
+                    if kind in QUOTE_OPENERS and self._quote_names_noun(closer, end)
                     else None,
                 )
             )
@@ -1085,14 +1099,15 @@ class PhiParser:
         quote_nodes = [
             node
             for node in nodes
-            if node.kind == "sha-complement" and node.value != "names-noun"
+            if node.kind in {"sha-complement", "she-complement"}
+            and node.value != "names-noun"
         ]
         if quote_nodes:
             matrix = self._word(end - 1)
             if matrix not in QUOTE_MATRIX_VERBS:
                 self._error(
                     "PHS081",
-                    "sha ... sho must stand directly before a noun it names, or "
+                    "a quotation must stand directly before a noun it names, or "
                     "modify haolu, shemui, thilou, hea, or manushi",
                     end - 1,
                 )

@@ -77,6 +77,32 @@ class VocabularySchemaTests(unittest.TestCase):
         self.assertEqual(len(errors), 1)
         self.assertIn("gloss line mismatch", errors[0])
 
+    def test_gloss_lint_reads_around_the_quoted_words_of_a_she_frame(self):
+        words = set(self.by_word)
+        glosses = {
+            word: entry["gloss"] for word, entry in self.by_word.items()
+        }
+        good = (
+            "```\nshia she bonjour sho to haolu.\n"
+            "3SG FOREIGN.COMP bonjour QUOT.COMP.CLOSE PST speak.\n```"
+        )
+        self.assertEqual(
+            validate_examples.check_gloss_lines("example.md", good, words, glosses),
+            [],
+        )
+        changed = good.replace("FOREIGN.COMP bonjour", "FOREIGN.COMP hello")
+        errors = validate_examples.check_gloss_lines(
+            "example.md", changed, words, glosses
+        )
+        self.assertEqual(len(errors), 1)
+        self.assertIn("quoted words", errors[0])
+        wrong_label = good.replace("PST speak", "PST utter")
+        errors = validate_examples.check_gloss_lines(
+            "example.md", wrong_label, words, glosses
+        )
+        self.assertEqual(len(errors), 1)
+        self.assertIn("gloss line mismatch", errors[0])
+
     def test_gloss_lint_still_skips_parenthetical_translations(self):
         words = set(self.by_word)
         glosses = {

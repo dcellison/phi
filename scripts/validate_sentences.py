@@ -11,6 +11,7 @@ import re
 import sys
 from typing import Iterable, Iterator
 
+import phi_foreign
 from phi_sentence_validator import Lexicon, ParseResult, PhiParser, SyntaxNode
 
 
@@ -111,9 +112,12 @@ def _candidate(text: str, lexicon: Lexicon) -> str | None:
         if "[" in opened or "]" in opened:
             return None
         stripped = " ".join(opened.split())
-    if not PLAIN_PHI_RE.fullmatch(stripped):
+    # The quoted words of a she ... sho frame are not Phi. The line is judged
+    # by the Phi around them, and the parser is given the whole line.
+    core = phi_foreign.core(stripped)
+    if not PLAIN_PHI_RE.fullmatch(core):
         return None
-    if _known_ratio(stripped, lexicon) <= 0.5:
+    if _known_ratio(core, lexicon) <= 0.5:
         return None
     return stripped
 

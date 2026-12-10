@@ -6,7 +6,7 @@ This document covers complementizers and the vocative marker—function words th
 
 ## Complementizers
 
-Complementizers are one-syllable function words that introduce subordinate clauses, and they hold the bracketing shape of the function-word charter: a fricative digraph and a vowel, a shape nothing else in the language takes. They announce the relationship between the main clause and the embedded clause that follows, and the three opener and closer pairs share a sound pattern: each pair keeps its consonant and contrasts only the vowel. `-o` closes every frame, `-a` opens the declarative and quotative frames, and the interrogative opener is `phe`, whose vowel keeps it two sounds from `tha`.
+Complementizers are one-syllable function words that introduce subordinate clauses, and they hold the bracketing shape of the function-word charter: a fricative digraph and a vowel, a shape nothing else in the language takes. They announce the relationship between the main clause and the embedded clause that follows, and the three opener and closer pairs share a sound pattern: each pair keeps its consonant and contrasts only the vowel. `-o` closes every frame, `-a` opens the declarative and quotative frames, and the interrogative opener is `phe`, whose vowel keeps it two sounds from `tha`. The quotative frame has a second opener, `she`, for words that are not Phi.
 
 ### `whu` - Relativizer (REL)
 
@@ -76,6 +76,32 @@ mia sha mia so whepu sho to haolu.
 ```
 
 **Note**: Distinct from `tha`/`tho` (declarative); `sha`/`sho` preserves exact words, `tha`/`tho` reports content/meaning.
+
+---
+
+### `she` / `sho` - Foreign quotation (FOREIGN.COMP / QUOT.COMP.CLOSE)
+
+**Function**: Quotes words that are not Phi, as their own language says them
+**IPA**: /ˈʃe̞/ and /ˈʃo̞/
+**Position**: `she` opens the quoted words; `sho` closes them. The frame stands wherever `sha ... sho` stands.
+**Structure**: `[Subject] she [Words] sho [Verb of speaking or receiving speech]`, or `she [Words] sho [Noun]` in a clause with any verb
+
+Nothing between `she` and `sho` is Phi. A speaker gives those words as their own language does, and a writer keeps their spelling and script in every writing mode. A gloss line repeats them unchanged.
+
+**A foreign word is quoted and never used bare.** It stands before a speaking verb or before the noun it names, so a Phi noun always says what the thing is.
+
+**`sho` is required**, and the frame ends at the first one.
+
+**Examples**:
+```
+shia she bonjour sho to haolu.
+3SG FOREIGN.COMP bonjour QUOT.COMP.CLOSE PST speak.
+(They said, "Bonjour.")
+
+mia she croissant sho napa to nuola.
+1SG FOREIGN.COMP croissant QUOT.COMP.CLOSE bread PST eat.
+(I ate the bread called "croissant".)
+```
 
 ---
 
@@ -171,7 +197,7 @@ An embedded content question contains one gap-word. A second unknown takes a coo
 
 ## Source material and names
 
-Complementizers frame Phi clauses only. Foreign wording, source-script names, source-form exact values and records, identifiers, formulas, and other unassimilated artifacts remain outside Phi syntax and appear separately through the surrounding document, interface, or conversation. Exact integers from 0 through 242 may also be rendered with internal Phi numerals when that representation is adequate. Phi can refer to a separately presented record, translate its meaning with `tha ... tho`, or quote grammatical Phi with `sha ... sho`, but no outside token occupies a nominal position merely because it is printed beside Phi.
+Every complementizer but `she` frames Phi. `she ... sho` quotes spoken words of another language, and outside that frame foreign wording, source-script names, source-form exact values and records, identifiers, formulas, and other unassimilated artifacts remain outside Phi syntax and appear separately through the surrounding document, interface, or conversation. Exact integers from 0 through 242 may also be rendered with internal Phi numerals when that representation is adequate. Phi can refer to a separately presented record, translate its meaning with `tha ... tho`, or quote grammatical Phi with `sha ... sho`, but no outside token occupies a nominal position merely because it is printed beside Phi.
 
 `ne` directly licenses one lowercase name-form of two, three, or four legal Phi syllables (`ne samira`) or a listed content word borne as a name. A preferred name with five or more syllables, multiple tokens, a non-Phi shape, or dependence on another script remains outside the Phi passage unless the bearer or naming community accepts a valid Phi-form onym.
 
@@ -213,7 +239,8 @@ VOC NAME HON.INTIM moli. 1SG 2SG love.
 |------|-------|----------|--------|
 | `whu` | REL | Introduces relative clauses | — (pre-nominal position bounds it) |
 | `sha` | QUOT.COMP | Opens direct quotation (exact words) | `sho` (required) |
-| `sho` | QUOT.COMP.CLOSE | Closes direct quotation | — |
+| `she` | FOREIGN.COMP | Opens a quotation of words that are not Phi | `sho` (required) |
+| `sho` | QUOT.COMP.CLOSE | Closes either quotation | — |
 | `tha` | DECL.COMP | Opens embedded statements (reported content) | `tho` (required) |
 | `tho` | DECL.COMP.CLOSE | Closes embedded statements | — |
 | `phe` | INT.COMP | Opens embedded questions | `pho` (required) |

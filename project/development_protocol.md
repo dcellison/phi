@@ -40,7 +40,7 @@ This "announce then deliver" principle creates transparent communication where a
 ### Structural Hierarchy
 The full function-word shape charter is a canon ruling (see `/canon.md`); the checklist summarizes it.
 - [ ] **Plain single syllable (CV)**: Reserved for particles and base numerals (mu, ta, ri); particles never take fricative digraphs
-- [ ] **Fricative single syllable (FV)**: The bracketing shape, reserved for the seven complementizers; one digraph per frame, with -o closing and -a opening, except the question opener `phe` (tha tho, phe pho, sha sho), and the unpaired relativizer whu
+- [ ] **Fricative single syllable (FV)**: The bracketing shape, reserved for the eight complementizers; one digraph per frame, with -o closing and -a opening, except the question opener `phe` and the foreign-quotation opener `she` (tha tho, phe pho, sha sho, she sho), and the unpaired relativizer whu
 - [ ] **Hiatus disyllable ((C)V.V)**: The relator shape — prepositions (mua, thue, seu), core pronouns (mia, thia, shia, hia), clause-relators (lao, pheo, phoe, shai, whau), and scale units (shao, phoi, lau, rei)
 - [ ] **Plain disyllable (CV.CV)**: The frame shape — frame conjunctions, classifiers, the vocative, and the -so pronoun pair (miso, riso)
 - [ ] **Multi-syllable**: Required for content words; quantifiers, discourse markers (fricative-initial — the breath before reframing), and interrogatives are content-shaped (2-3 syllables)

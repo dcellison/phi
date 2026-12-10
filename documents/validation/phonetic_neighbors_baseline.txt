@@ -119,6 +119,7 @@
 0.50	1	theo	read	content	pheo	POST	function	302
 0.50	1	he	IRR	function	se	PASS	function	298
 0.50	1	shua	come	content	sua	who	function	298
+0.50	1	she	FOREIGN.COMP	function	se	PASS	function	276
 0.50	1	shea	peace	content	phea	AS	function	260
 0.50	1	hea	hear	content	phea	AS	function	238
 0.50	1	theo	read	content	sheo	THAN	function	232
@@ -129,6 +130,7 @@
 0.50	1	wheo	elder	content	pheo	POST	function	186
 0.50	1	phoa	do	content	thoa	AMONG	function	185
 0.50	1	pheo	POST	function	sheo	THAN	function	184
+0.50	1	she	FOREIGN.COMP	function	phe	INT.COMP	function	172
 0.50	1	thelao	CONS	function	shelao	SUMM	function	160
 0.50	1	pi	POL	function	ti	REP	function	157
 0.50	1	whelao	good	content	shelao	SUMM	function	155
@@ -158,6 +160,7 @@
 0.50	1	whuo	WITHOUT	function	phuo	phew	interjection	42
 0.50	1	shela	art	content	thela	how	function	35
 0.50	1	pheno	full	content	wheno	when	function	31
+0.50	1	she	FOREIGN.COMP	function	he	IRR	function	30
 0.50	1	whemo	plain	content	themo	THING.CLF	function	30
 0.50	1	wheli	ANY	function	theli	EACH	function	23
 0.50	1	phei	AWAY	function	hei	hey	interjection	14
@@ -247,6 +250,3 @@
 0.50	1	sheloa	bloom	content	wheloa	loom	content	7
 0.50	1	telua	accurate	content	pelua	paper	content	7
 0.50	1	motha	foundation	content	mosha	period	content	5
-0.50	1	whesaki	lose	content	whethaki	towel	content	5
-0.50	1	phuro	renew	content	suro	rope	content	4
-0.50	1	kesu	determined	content	tesu	iron	content	2

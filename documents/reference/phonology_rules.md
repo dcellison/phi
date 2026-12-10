@@ -89,7 +89,7 @@ A lexicon word cannot contain the same syllable twice. Source material outside P
 
 The function-word shape charter is a canon ruling; this list summarizes its four tiers.
 
-- **Single Syllable Forms:** Two families share the shortest shape and never overlap. Plain `CV` is reserved for particles and base numerals (mu, ta, ri); particles never take a fricative digraph, so that a single plain syllable is always a slot word. `FV`, a fricative digraph plus its vowel, is the bracketing shape: the seven complementizers (tha, tho, phe, pho, sha, sho, whu) and nothing else.
+- **Single Syllable Forms:** Two families share the shortest shape and never overlap. Plain `CV` is reserved for particles and base numerals (mu, ta, ri); particles never take a fricative digraph, so that a single plain syllable is always a slot word. `FV`, a fricative digraph plus its vowel, is the bracketing shape: the eight complementizers (tha, tho, phe, pho, sha, she, sho, whu) and nothing else.
 - **Hiatus Disyllables (`(C)V.V`):** The relator shape: prepositions (mua, thue, seu), the core pronouns (mia, thia, shia, hia), the clause relators (lao, pheo, phoe, shai, whau), and the scale units (shao, phoi, lau, rei).
 - **Plain Disyllables (`CV.CV`):** The frame shape: the vocative kona, the four classifiers, the frame conjunctions, and the `-so` pronoun pair (miso, riso).
 - **Multi-Syllable Forms:** Used for content words (nouns, verbs, descriptors); quantifiers, discourse markers, and interrogatives are content-shaped.

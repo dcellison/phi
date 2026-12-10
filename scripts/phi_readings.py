@@ -53,6 +53,7 @@ from phi_sentence_validator import (
     NUMERAL_SCALES,
     PREDICATIVE_VERBS,
     PhiParser,
+    QUOTE_OPENERS,
     SLOT2_DEGREE,
     SLOT2_DEIXIS,
     SLOT2_OBJECT,
@@ -241,7 +242,7 @@ class ReadingCounter(PhiParser):
             word = self._word(index)
             words.append(word)
             closer = self.frame_close.get(index)
-            if word == "sha" and closer is not None and closer < end:
+            if word in QUOTE_OPENERS and closer is not None and closer < end:
                 words.append("...")
                 index = closer
                 continue
@@ -514,12 +515,14 @@ class ReadingCounter(PhiParser):
             if closer is not None and closer < stop + 1:
                 if word == "sha":
                     inner = self._count_quotation(index + 1, closer)
+                elif word == "she":
+                    inner = (1, 1)
                 else:
                     inner = self._floor(self._count_sequence(index + 1, closer))
                 # A quotation directly before a noun describes it and is
                 # part of that noun's phrase, so no phrase can end on it.
                 names_noun = (
-                    word == "sha"
+                    word in QUOTE_OPENERS
                     and closer + 1 < stop
                     and closer + 1 not in self.name_atoms
                     and self.lexicon.pos(self._word(closer + 1)) == "noun"

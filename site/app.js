@@ -427,9 +427,13 @@
 
   function exampleGloss(phi) {
     let expectingName = false;
+    // Between she and sho stand quoted words that are not Phi: shown as they are.
+    let quoting = false;
     return phi.split(" ").map((token) => {
       const core = token.replace(/\.$/, "");
       const stop = token.endsWith(".") ? "." : "";
+      if (quoting && core !== "sho") return token;
+      quoting = core === "she";
       const gloss = (glosses.get(core) || core).replace(/\s*\([^)]*\)/g, "");
       const isLabel = gloss === gloss.toUpperCase();
       const shown = expectingName && !isLabel ? core : gloss;

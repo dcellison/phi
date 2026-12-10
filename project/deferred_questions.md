@@ -6,11 +6,9 @@ This ledger contains only questions and work that remain deliberately open or pa
 
 ### A source expression inside a Phi clause
 
-Status: Open design question. The spoken practice is ruled (D174).
+Status: Answered by D179 for spoken words. The boundary rule's own wording is next.
 
-Canon keeps foreign wording and source-script names, exact values, identifiers, and other unassimilated artifacts outside Phi syntax. The rule preserves source fidelity and lets every writing mode carry the same Phi passage. A page sets the source beside the Phi. In conversation, by D174, the Phi sentence points to the item and ends, and the source words follow as their own utterance.
-
-The question still open is whether a clearly bounded source expression may ever stand inside an otherwise Phi clause without becoming Phi vocabulary, for example inside `sha … sho`. The maintainer was offered that course on 2026-12-09 and chose the sentence boundary, without closing this one. An unadapted name or title is one test. Measurements, identifiers, and foreign quotations provide others. Phi's grammar and particle system are complete, so the answer belongs in existing grammar and discourse practice rather than another external frame. The canonical rule governs until this question receives a ruling. What brings it back: connected spoken use that shows two utterances for one thought to be a real burden, or the maintainer's word.
+The question was whether a clearly bounded source expression may stand inside an otherwise Phi clause without becoming Phi vocabulary. D179 answers it for speech: `she … sho` quotes words of another language before a speaking verb or before the noun they name, and nothing inside the frame becomes Phi. Canon's bullet *Source material remains outside Phi* carries the exception in one clause. Still to be restated as their own decision: what remains outside (records whose written form matters, and what is too long to quote), the scope of the spoken rule of D174 now that a word can be quoted in the sentence, and the standing of an unadapted personal name inside the frame, which the maintainer has not ruled on.
 
 ### Sexual and reproductive anatomy
 
@@ -88,7 +86,7 @@ What brings this back: the maintainer's word that the language-level items of th
 
 Status: Parked with the rest of the teaching pass.
 
-D178 lets `sha … sho` stand directly before a noun and describe it. Canon, the three entries, the complementizer reference, and the quick reference teach it. No teaching page says the opposite, and none shows the construction yet: manual chapter 19 (`03_speech.md`), the Spoken Punctuation pamphlet (`03_the_quotation_marks.md`, whose line 15 speaks of the matrix predicate as what follows `sho`), the Naming pamphlet, and the primer lesson that introduces quotation (`21_the_elders_story.md`).
+D178 lets `sha … sho` stand directly before a noun and describe it, and D179 adds `she … sho` for words that are not Phi. Canon, the entries, the complementizer reference, and the quick reference teach both. None of these pages shows either construction yet: manual chapter 19 (`03_speech.md`), the Spoken Punctuation pamphlet (`03_the_quotation_marks.md`, whose line 15 speaks of the matrix predicate as what follows `sho`), the Naming pamphlet, and the primer lesson that introduces quotation (`21_the_elders_story.md`).
 
 ### Teaching pages that do not yet know the lone-phrase rule
 
