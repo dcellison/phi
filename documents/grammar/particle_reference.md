@@ -319,6 +319,32 @@ mia to si ke po ma shelomu.
 ```
 Order: Tense (`to`) > Aspect (`si`) > Voice (`se`) > Evidentiality (`hi`/`ke`/`ti`/`ho`) > Modality (`po`) > Negation (`ma`)
 
+### Pairs that share a rank
+
+Four pairs of Slot 1 particles can make opposite claims from the same place, so a mishearing changes what was said. Each entry names its partner.
+
+| Pair | Claims | What tells them apart |
+|---|---|---|
+| `to` / `so` | past / future | the first sound: a stop against a hiss |
+| `ki` / `si` | complete / in progress | the first sound: a stop against a hiss |
+| `hi` / `ho` | witnessed / assumed | the vowel: front and unrounded against back and rounded |
+| `ka` / `ke` | causative / inferential | the vowel: `a` against `e` |
+
+`ka` and `ke` are the closest, and both can fit the same words. `ku` before the caused participant leaves only the causative reading:
+```
+mia lopia to ka nulae.
+1SG child PST CAUS sleep.
+(I made the child sleep.)
+
+mia lopia to ke nulae.
+1SG child PST INFER sleep.
+(My child evidently slept.)
+
+mia ku lopia to ka nulae.
+1SG OBJ child PST CAUS sleep.
+(I made the child sleep.)
+```
+
 ### Scope inside Slot 1
 
 The order of Slot 1 is fixed, and it is not a map of scope. Scope runs in three layers. The evidential gives the source for the whole tensed clause, wherever it stands. Tense, aspect, and voice shape the event in the order they stand. Modality and negation stand last and apply to the event as aspect and voice have shaped it, inside tense.

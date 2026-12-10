@@ -38,7 +38,7 @@ documents/evaluation/philosophical_capability_matrix.md	19	8	16	1	0	0	0	0	0
 documents/evaluation/philosophical_test_corpus.md	279	125	207	21	0	6	0	0	0
 documents/grammar/complementizer_reference.md	25	3	6	1	0	8	0	0	0
 documents/grammar/numeral_reference.md	14	0	0	0	0	0	0	0	0
-documents/grammar/particle_reference.md	63	8	17	22	0	6	0	0	0
+documents/grammar/particle_reference.md	66	10	19	22	0	6	0	0	0
 documents/grammar/philosophical_conversation.md	14	2	2	7	0	0	0	0	0
 documents/modules/household_and_daily_life.md	5	2	3	0	0	0	0	0	0
 documents/modules/work_craft_and_repair.md	2	2	2	0	0	0	0	0	0
@@ -276,4 +276,4 @@ texts/the_mended_wall.md	57	25	45	2	0	1	1	0	0
 texts/the_report_at_dusk.md	56	30	47	3	0	2	2	0	0
 texts/the_worth_of_a_fallen_branch.md	56	26	42	0	0	1	1	0	0
 texts/velveteen_rabbit.md	530	223	323	24	4	376	158	25	0
-vocabulary/	1826	750	1156	82	2	0	0	0	0
+vocabulary/	1827	750	1156	82	2	0	0	0	0
