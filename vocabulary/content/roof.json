@@ -1,22 +1,23 @@
 {
-  "word": "toru",
+  "word": "toruni",
   "gloss": "roof",
-  "ipa": "/ˈt̪o̞.ru/",
+  "ipa": "/t̪o̞.ˈru.n̪i/",
   "syllables": [
     "to",
-    "ru"
+    "ru",
+    "ni"
   ],
   "pos": "noun",
   "search_terms": [
     "overhead cover",
     "building roof"
   ],
-  "description": "Across a building or shelter, 'toru' forms the upper exterior covering. It spans the occupied space and turns away weather or other exposure according to its material and condition. A ceiling is the interior-facing upper surface and can be named 'muwhi toru' (interior roof).",
-  "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into stressed true-mid back rounded 'o'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into high back rounded 'u'.",
+  "description": "Across a building or shelter, 'toruni' forms the upper exterior covering. It spans the occupied space and turns away weather or other exposure according to its material and condition. A ceiling is the interior-facing upper surface and can be named 'muwhi toruni' (interior roof).",
+  "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into true-mid back rounded 'o'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into stressed high back rounded 'u'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into high front unrounded 'i'.",
   "usage_notes": "A leaking or neglected roof remains a roof. Dryness and safety depend on its condition.",
   "examples": [
     {
-      "phi": "toru nia lo moru nai.",
+      "phi": "toruni nia lo moru nai.",
       "translation": "The roof is on the walls."
     }
   ],

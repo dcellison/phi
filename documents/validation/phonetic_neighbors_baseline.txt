@@ -31,17 +31,13 @@
 0.47	1	hea	hear	content	hia	3ALT	function	57
 0.47	1	sua	who	function	soa	sorry	interjection	33
 0.47	1	whenu	tonic	content	wheno	when	function	9
-0.47	1	phelu	hold	content	phelo	light	content	396
 0.47	1	philu	candle	content	phelu	hold	content	394
-0.47	1	kelu	become	content	kelo	frame	content	240
 0.47	1	loa	give	content	lua	lovely	interjection	238
 0.47	1	shilu	blue	content	shelu	book	content	180
 0.47	1	whelao	good	content	whilao	long-for	content	179
-0.47	1	shero	night	content	shiro	tree	content	168
 0.47	1	solae	explain	content	sulae	warm	content	132
 0.47	1	kolo	equal	content	kulo	guide	content	127
 0.47	1	ruela	path	content	roela	scroll	content	123
-0.47	1	philo	day	content	phelo	light	content	117
 0.47	1	philu	candle	content	philo	day	content	115
 0.47	1	sulai	musician	content	sulae	warm	content	115
 0.47	1	laenu	commons	content	laeno	long	content	113
@@ -64,7 +60,6 @@
 0.47	1	keloe	companion	content	keloi	summer	content	19
 0.47	1	shela	art	content	shila	winter	content	19
 0.47	1	moriwhe	sea	content	muriwhe	worm	content	18
-0.47	1	whiru	basket	content	wheru	poet	content	18
 0.47	1	whemura	dream	content	whimura	humidity	content	17
 0.47	1	thiru	exit	content	theru	thick	content	15
 0.47	1	whinu	smell	content	whenu	tonic	content	15
@@ -74,7 +69,6 @@
 0.47	1	thonai	responsible	content	thunai	student	content	11
 0.47	1	kiru	chisel	content	kiro	precise	content	10
 0.47	1	lumira	descendant	content	lumera	nourish	content	9
-0.47	1	whero	honest	content	wheru	poet	content	9
 0.47	1	kolai	pigment	content	kulai	tooth	content	7
 0.47	1	kori	leather	content	kuri	right	content	7
 0.47	1	sheloa	bloom	content	shiloa	pure	content	6
@@ -214,7 +208,6 @@
 0.50	1	whila	hair	content	shila	winter	content	57
 0.50	1	thorui	beginning	content	shorui	weary	content	55
 0.50	1	whetha	cloth	content	whesha	lazy	content	53
-0.50	1	whero	honest	content	shero	night	content	50
 0.50	1	telua	accurate	content	kelua	morning	content	45
 0.50	1	thinu	put	content	whinu	smell	content	45
 0.50	1	kelua	morning	content	pelua	paper	content	42
@@ -224,15 +217,12 @@
 0.50	1	thelomi	lake	content	selomi	weave	content	35
 0.50	1	selu	flow	content	helu	smooth	content	34
 0.50	1	norae	method	content	morae	sense	content	33
-0.50	1	koru	harmonious	content	toru	roof	content	30
 0.50	1	whiru	basket	content	siru	marker	content	26
-0.50	1	poru	productive	content	toru	roof	content	25
 0.50	1	kenoa	hemp	content	tenoa	tool	content	24
 0.50	1	pheno	full	content	heno	satisfy	content	23
 0.50	1	loshi	joyful	content	lowhi	vine	content	22
 0.50	1	lopha	vessel	content	losha	wide	content	20
 0.50	1	thumai	finger	content	thunai	student	content	20
-0.50	1	wheru	poet	content	theru	thick	content	20
 0.50	1	soeli	cup	content	whoeli	natural	content	19
 0.50	1	nea	aha	interjection	mea	thanks	interjection	18
 0.50	1	shalu	fish	content	halu	aww	interjection	17
@@ -240,7 +230,6 @@
 0.50	1	lima	alive	content	lina	string (instrument)	content	15
 0.50	1	thiru	exit	content	siru	marker	content	15
 0.50	1	sheloa	bloom	content	theloa	truth	content	13
-0.50	1	telo	farmer	content	kelo	frame	content	13
 0.50	1	whiru	basket	content	thiru	exit	content	13
 0.50	1	koru	harmonious	content	poru	productive	content	11
 0.50	1	pelui	cold	content	telui	rhythm	content	11
@@ -250,3 +239,14 @@
 0.50	1	wheloa	loom	content	theloa	truth	content	8
 0.50	1	sheloa	bloom	content	wheloa	loom	content	7
 0.50	1	telua	accurate	content	pelua	paper	content	7
+0.50	1	motha	foundation	content	mosha	period	content	5
+0.50	1	whesaki	lose	content	whethaki	towel	content	5
+0.50	1	phuro	renew	content	suro	rope	content	4
+0.50	1	kesu	determined	content	tesu	iron	content	2
+0.50	1	whema	belong	content	thema	guardian	content	2
+0.50	1	thorae	facilitator	content	horae	radiant	content	1
+0.50	1	muroa	fertile	content	nuroa	kitchen	content	0
+0.50	1	thuo	prosper	content	phuo	phew	interjection	0
+0.59	1	he	IRR	function	ha	PROX	function	1376
+0.59	1	me	ALSO	function	ma	NEG	function	1041
+0.59	1	ne	NAME	function	na	NEC	function	863

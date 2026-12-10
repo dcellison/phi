@@ -49,13 +49,13 @@
 
 > lopia: **re lo peloru so sheloa.**
 > wheo: **lia. lo peloru so sheloa.**
-> **shero shua.**
+> **sherome shua.**
 > **lo mia nulae.**
 > **misheko rihe.**
 
 | new word | say it | it means |
 |---|---|---|
-| shero | she · ro | night |
+| sherome | she · ro | night |
 
 *Will the flowers bloom? They will. The elder says it the way elders say such things: with the same words the child used, returned in the same order, and no doubt anywhere in them. Night comes; we sleep; the cat considers this a sensible beginning.*
 

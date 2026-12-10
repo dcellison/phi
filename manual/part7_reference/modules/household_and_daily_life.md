@@ -13,7 +13,7 @@ The module words enter a crowded house. Phi already names the dwelling, its peop
 | Area | Core Phi resources |
 |---|---|
 | Dwelling and company | `whomu` home, `menui` dwell, `manolu` stay, `shuroa` shelter, `lumani` family, `melu` friend, `phemi` guest, `phemila` host, `phewhani` neighbor |
-| Interior and furniture | `nuroa` kitchen, `nuwhera` bed, `whonepa` table, `meipa` seat, `ponu` door, `whinone` window, `moru` wall, `tomae` floor, `toru` roof, `tholu` space |
+| Interior and furniture | `nuroa` kitchen, `nuwhera` bed, `whonepa` table, `meipa` seat, `ponu` door, `whinone` window, `moru` wall, `tomae` floor, `toruni` roof, `tholu` space |
 | Food and vessels | `nuore` food, `napa` bread, `sulopa` soup, `phialu` water, `nuola` eat, `milau` drink, `pharelo` cook, `norola` bowl, `soeli` cup, `palu` plate, `tomi` pot, `lopha` vessel, `molune` container, `whiru` basket |
 | Cloth, rest, and temperature | `whetha` cloth, `liru` fabric, `whethalu` garment, `whosanu` absorb, `nulae` sleep, `therilu` rest, `sukaro` hot, `sulae` warm, `whuloe` soft, `kurathi` dry, `whirua` wet |
 | Upkeep and repair | `sawha` wash, `hewhe` wipe, `hiso` clean, `muhena` dust, `phuri` brush, `shiroka` repair, `talome` restore, `tenoa` tool, `thinu` put, `phelu` hold |

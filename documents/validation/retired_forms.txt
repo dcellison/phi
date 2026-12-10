@@ -8,6 +8,7 @@ hiru
 kaero
 kathoru
 kawhepa
+kelo
 keru
 kolu
 kolua
@@ -28,10 +29,12 @@ nuora
 patha
 patho
 patore
+pelori
 pha
 phaelu
 phaero
 pharomu
+phelo
 pheloma
 phelora
 phelotu
@@ -54,6 +57,7 @@ selua
 sena
 seru
 shelo
+shero
 sheru
 shola
 sholo
@@ -79,6 +83,7 @@ thoru
 thuni
 tiso
 tolu
+toru
 tuko
 wha
 whaeli
@@ -88,6 +93,7 @@ whela
 whelira
 whelo
 whemi
+wheru
 whia
 whiero
 while

@@ -24,7 +24,7 @@ When the reason deserves its own sentence, give it one, and open the conclusion 
 
 **Wrong:** `*mia tei lopia to pa nulae to thole.` intended as "I practiced until the child fell asleep."
 
-After the subject, `tei` takes a noun phrase and nothing larger. An endpoint with its own tense is a clause, and a clause under `tei` stands first like any frame: `tei lopia to pa nulae mia to thole.` When a plain time will do, name it and leave the phrase where it was: `mia tei shero to thole.`
+After the subject, `tei` takes a noun phrase and nothing larger. An endpoint with its own tense is a clause, and a clause under `tei` stands first like any frame: `tei lopia to pa nulae mia to thole.` When a plain time will do, name it and leave the phrase where it was: `mia tei sherome to thole.`
 
 ### Error 5: the swapped pair
 

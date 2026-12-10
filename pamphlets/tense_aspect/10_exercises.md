@@ -9,7 +9,7 @@ For each sentence, give the tense, the view, and the claim in plain English.
 1. `phao moru si shiroka.`
 2. `mia napa to ki pharelo.`
 3. `wheo to ro meliho.`
-4. `lo pelori so pa meliho.`
+4. `lo pelare so pa meliho.`
 5. `lopia sui philo to whilie.`
 
 ## Part B: Build the clause
@@ -67,7 +67,7 @@ Each item holds two claims. Give each claim its own clause.
 
 ### Part D
 
-17. `shia to pa meliho. shia to si meliho.` The onset is one claim, the flow another. 18. `mia to te theo. mia sui shero to ki theo.` The ceasing stands alone; the completion arrives later, with its own time phrase and its own particle. 19. `lopia ro whilie. lopia si nulae.` Both are true at once, which is the whole lesson: the pattern holds between its instances while a different verb flows. 20. `lo mia so pa meliho. lo mia so ro meliho.` The arrangement begins once, then stands; future tense carries both claims forward.
+17. `shia to pa meliho. shia to si meliho.` The onset is one claim, the flow another. 18. `mia to te theo. mia sui sherome to ki theo.` The ceasing stands alone; the completion arrives later, with its own time phrase and its own particle. 19. `lopia ro whilie. lopia si nulae.` Both are true at once, which is the whole lesson: the pattern holds between its instances while a different verb flows. 20. `lo mia so pa meliho. lo mia so ro meliho.` The arrangement begins once, then stands; future tense carries both claims forward.
 
 ### Part E
 

@@ -83,7 +83,7 @@ mia whuo masue whaora to pa phaelo.
 (I began to feel wonder without measure.)
 morris: "mere measureless wonder:"
 
-whau mia mua luera shero to pa nulae shila to nai.
+whau mia mua luera sherome to pa nulae shila to nai.
 SIMUL 1SG LOC past night PST INCH sleep winter PST be.
 (When I went to sleep last night, it was winter.)
 morris: "for it was winter when I went to bed the last night,"
@@ -98,7 +98,7 @@ CONTR river PST stay. river BELOW sun PST bright quiver. tide NEAR full PST be.
 (But the river remained. It quivered brightly beneath the sun, and the tide was nearly full.)
 morris: "However, there was still the Thames sparkling under the sun, and near high water,"
 
-mia mua luera shero tha luphore phou lunei kerui tiripe tho to ki hi nila.
+mia mua luera sherome tha luphore phou lunei kerui tiripe tho to ki hi nila.
 1SG LOC past night DECL.COMP river BELOW moon bright quiver DECL.COMP.CLOSE PST PFV DIR see.
 (Last night I had seen, with my own eyes, the river quivering brightly under the moon.)
 morris: "as last night I had seen it gleaming under the moon."
@@ -424,7 +424,7 @@ mia tha mia na thorelu tho to phaelo.
 (I felt that I had to talk.)
 morris: "I felt that I must make some conversation;"
 
-mia tiu ra roe manuwhe kiroa to loa. mua ra kerime soli phelo wholea ruela to nila. lo ruela kau phialu to whepu.
+mia tiu ra roe manuwhe kiroa to loa. mua ra kerime soli phelole wholea ruela to nila. lo ruela kau phialu to whepu.
 1SG TOWARD DIST INS hand sign PST give. LOC DIST shore SOME light wood path PST see. PL path ALL water PST go.
 (I pointed to the far bank. There I saw some light wooden paths that ran down to the water.)
 morris: "so I pointed to the Surrey bank, where I noticed some light plank stages running down the foreshore,"
@@ -515,7 +515,7 @@ THROUGH river bridge PST stand. ON PL shore PL home PST stand.
 (A bridge stood across the river, and houses stood on its banks.)
 morris: "For though there was a bridge across the stream and houses on its banks,"
 
-whekai theula thena lue luera shero to ki ru moluki.
+whekai theula thena lue luera sherome to ki ru moluki.
 CONTR UNIV thing ABL past night PST PFV INTS transform.
 (But everything had utterly changed since last night.)
 morris: "how all was changed from last night!"
@@ -675,7 +675,7 @@ PL home ABL river small far PST stand.
 (They stood back a little way from the river.)
 morris: "standing back a little way from the river;"
 
-pai theula whomu roe rulo mueri kerou to ki se lorima. lo whomu toru mueri to nai.
+pai theula whomu roe rulo mueri kerou to ki se lorima. lo whomu toruni mueri to nai.
 NEAR UNIV home INS red clay stone PST PFV PASS build. PL home roof clay PST be.
 (Most of the houses had been built of red brick, and their roofs were clay.)
 morris: "they were mostly built of red brick and roofed with tiles,"
@@ -1178,7 +1178,7 @@ Q 1SG 1SG labor DISJ 2SG labor FUT take.
 (Will I take my work, or yours?)
 morris: "Am I to have my work, or rather your work?"
 
-mia mua luera shero tha lila lo mia lo shalu kawheme lo mia tiu luphore thorui whepu tho to whemura.
+mia mua luera sherome tha lila lo mia lo shalu kawheme lo mia tiu luphore thorui whepu tho to whemura.
 1SG LOC past night DECL.COMP PURP PL 1SG PL fish catch PL 1SG TOWARD river beginning go DECL.COMP.CLOSE PST dream.
 (I dreamed last night that we went towards the river's beginning in order to catch fish.)
 morris: "I dreamed last night that we were off up the river fishing.\""
@@ -1228,7 +1228,7 @@ IMP PL 2SG now COM 1SG INTO home go. IMP SOME food take. watch out. PL 2SG LOC g
 (Come into the house with me now, both of you, and take some food. Take care, or you may forget the meal while you are enjoying yourselves.)
 morris: "But you had better both come in with me at once and get something to eat, lest you should forget your dinner in your amusement."
 
-mia tha pheo mia to nulae thia mua luera shero muo phemi whomu to kamo tho ho remo.
+mia tha pheo mia to nulae thia mua luera sherome muo phemi whomu to kamo tho ho remo.
 1SG DECL.COMP POST 1SG PST sleep 2SG LOC past night INTO guest home PST arrive DECL.COMP.CLOSE ASSUM think.
 (I suppose you arrived in the guest-house last night, after I was asleep.)
 morris: "I suppose you came into the Guest House after I had gone to bed last night?\""

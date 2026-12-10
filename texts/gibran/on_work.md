@@ -186,7 +186,7 @@ COND 2SG PL vine berry squeeze NEG like. 2SG feel fruit drink toxic CAUS become.
 (When you do not like squeezing vine berries, your feeling makes the fruit drink toxic.)
 gibran: "And if you grudge the crushing of the grapes, your grudge distils a poison in the wine."
 
-lu thia phea lo thoepa phiora meliho nela thia meliho ma lothea. thia philo haoni nela shero haoni seu lo miona hewhasu te ka kelu.
+lu thia phea lo thoepa phiora meliho nela thia meliho ma lothea. thia philo haoni nela sherome haoni seu lo miona hewhasu te ka kelu.
 COND 2SG AS PL sacred spirit sing COORD 2SG sing NEG love. 2SG day voice COORD night voice DAT PL person audible CESS CAUS become.
 (If you sing like sacred spirits and do not love the singing, you make the voices of day and night cease to be audible to people.)
 gibran: "And if you sing though as angels, and love not the singing, you muffle man’s ears to the voices of the day and the voices of the night."
@@ -205,7 +205,7 @@ lu whekai thia kipona phaelo. thia tha thowhia peloma nai nela mashuri panoru [w
 
 roe lothea riola hina nai. lu he [whu thia meropi] miona ha whetha so whenuha. thia roe [whu lue thia korua se natu] lo sima whetha selomi. lu he [whu thia meropi] miona mua ha whomu so menui. thia roe noeli lothea ha whomu lorima. lu he [whu thia meropi] miona ha lureko so nuola. thia roe phaeli lo thinoe thophe. thia roe siora lureko muraki. thia theula [whu thia kire] thena roe thia phiora ta whunei pheno ka kelu. thia tha theula [whu to lumeo nela to se thoreni] miona roa thia whano nela somela tho sano. mia lue thia phea [whu nulae] miona tha [whu kerou theko nela mua kerou miso norea kire hekawhi] miona sheo [whu muila sorila] miona mo thunoa nai tho ro ti hea. mia lue thia tha [whu loriphi kema pilu nela nia whetha phea miona loriphi whelisha kire] miona sheo [whu seu lo mia lo palowhe theko] miona mo thunoa nai tho me ro ti hea. whekai mua thaeso mia ma nulae. mia ru selana nai. howheli seu lo whalo shiro kaelo haolu. shia seu mo ko thiku whelina senao keiro haolu. li [whu howheli haoni melira ka kelu] miona thunoa nai. shia lothea ha melira mo kaelo ka kelu.
 
-riola [whu se po nila] lothea nai. lu thia roe lothea po ma riola nela li whuo kaeli riola. thia lue riola pholeni. thia mua thunepa maewho meilo. thia lue [whu roe siora riola] miona loami howhela. ha keiro sheo whuo kaeli riola mo whelao nai. lu thia whuo theama napa napako. thia [whu miona li thiku lumera] tusoe napa napako. lu thia lo lowhi mirulo peki ma kaeli. thia phaelo lureko milau pekira ka kelu. lu thia phea lo thoepa phiora meliho nela thia meliho ma lothea. thia philo haoni nela shero haoni seu lo miona hewhasu te ka kelu.
+riola [whu se po nila] lothea nai. lu thia roe lothea po ma riola nela li whuo kaeli riola. thia lue riola pholeni. thia mua thunepa maewho meilo. thia lue [whu roe siora riola] miona loami howhela. ha keiro sheo whuo kaeli riola mo whelao nai. lu thia whuo theama napa napako. thia [whu miona li thiku lumera] tusoe napa napako. lu thia lo lowhi mirulo peki ma kaeli. thia phaelo lureko milau pekira ka kelu. lu thia phea lo thoepa phiora meliho nela thia meliho ma lothea. thia philo haoni nela sherome haoni seu lo miona hewhasu te ka kelu.
 ```
 
 ## Translation limits

@@ -477,7 +477,7 @@ Scientific density adds a defined relation among magnitudes and a method of meas
 
 ### What a balance compares
 
-`tumoa` and `phelo` judge an object heavy or light in context. The judgement is useful, but it cannot name the neutral property being measured when two heavy baskets have equal weight or a basket's weight changes while it remains light enough to lift.
+`tumoa` and `phelole` judge an object heavy or light in context. The judgement is useful, but it cannot name the neutral property being measured when two heavy baskets have equal weight or a basket's weight changes while it remains light enough to lift.
 
 Phi uses `pamolu` (weight) for that magnitude:
 

@@ -7,7 +7,7 @@ A journal gives Phi somewhere to be used without an audience waiting for the nex
 A Phi journal entry is not an essay. Three sentences is a complete practice:
 
 ```
-shero shua.
+sherome shua.
 night come.
 (Night comes.)
 

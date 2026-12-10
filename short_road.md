@@ -100,7 +100,7 @@ Two nines and a three make twenty-one. The grouping is audible, but familiarity 
 
 ## The day follows the sky
 
-Phi has no word for *hour*, *minute*, or *o'clock*. Ordinary time follows eight stations of the sun. From first light to afternoon they are `horathe` (dawn), `kelua` (morning), `thaeso` (midday), and `lorui` (afternoon). Then come `howhai` (evening), `norawhi` (dusk), `shero` (night), and `phoemu` (midnight). A friend may arrive during the morning rather than at 9:40.
+Phi has no word for *hour*, *minute*, or *o'clock*. Ordinary time follows eight stations of the sun. From first light to afternoon they are `horathe` (dawn), `kelua` (morning), `thaeso` (midday), and `lorui` (afternoon). Then come `howhai` (evening), `norawhi` (dusk), `sherome` (night), and `phoemu` (midnight). A friend may arrive during the morning rather than at 9:40.
 
 When clock time matters, a medicine schedule, transport record, or scientific observation retains the exact figure in its surrounding medium. Phi has chosen not to turn that notation into ordinary vocabulary.
 

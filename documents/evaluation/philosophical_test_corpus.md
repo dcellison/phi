@@ -976,7 +976,7 @@ B: lo nireku mua wholea menui.
 PL insect LOC wood dwell.
 (Insects dwell in the wood.)
 
-B: lo pelori lo nireku nuola.
+B: lo pelare lo nireku nuola.
 PL bird PL insect eat.
 (Birds eat the insects.)
 

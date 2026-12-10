@@ -125,7 +125,7 @@
 | `pelui` | cold |
 | `phaeli` | tender |
 | `phelira` | mistaken |
-| `phelo` | light |
+| `phelole` | light |
 | `phenale` | kind |
 | `phenima` | thoughtful |
 | `pheno` | full |
@@ -386,9 +386,9 @@
 | `kawhoru` | injury |
 | `keiro` | way |
 | `keli` | device |
-| `kelo` | frame |
 | `keloe` | companion |
 | `keloi` | summer |
+| `kelono` | frame |
 | `kelua` | morning |
 | `keluo` | metal |
 | `keno` | custom |
@@ -640,8 +640,8 @@
 | `pareshi` | cliff |
 | `patoku` | solid |
 | `pelaku` | severity |
+| `pelare` | bird |
 | `pelio` | arm |
-| `pelori` | bird |
 | `peloru` | flower |
 | `pelowha` | meadow |
 | `pelua` | paper |
@@ -764,7 +764,7 @@
 | `shemu` | moment |
 | `sherelo` | right (normative) |
 | `shereni` | entitlement |
-| `shero` | night |
+| `sherome` | night |
 | `shila` | winter |
 | `shioli` | silver |
 | `shiro` | tree |
@@ -890,8 +890,8 @@
 | `tomora` | mountain |
 | `torali` | tower |
 | `toreku` | arch |
-| `toru` | roof |
 | `torua` | year |
+| `toruni` | roof |
 | `tuleno` | frog |
 | `tulira` | tail |
 | `tumeki` | root |
@@ -918,7 +918,7 @@
 | `whenu` | tonic |
 | `wheo` | elder |
 | `wheoli` | reed |
-| `wheru` | poet |
+| `wherule` | poet |
 | `wheshaku` | outbreak |
 | `whetha` | cloth |
 | `whethaki` | towel |

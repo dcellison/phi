@@ -54,7 +54,7 @@ lothea roe [whu nia koma se whenuha] keluro thena thia so keluro. shia ri themo 
 (Love will honor you with a token of honor worn on the head. It will tie two pieces of wood. In the same way, it will tie you on this wood until you die. Love will make you grow. In the same way, it will cut your branches.)
 gibran: "For even as love crowns you so shall he crucify you. Even as he is for your growth so is he for your pruning."
 
-shia kau thia raeli so kalei. shia lo [whu mua sileta phelo tiripe] mo ko phaeli loremi so moli palo.
+shia kau thia raeli so kalei. shia lo [whu mua sileta phelole tiripe] mo ko phaeli loremi so moli palo.
 3SG [ALL [2SG height]] FUT climb. 3SG [PL [[REL [LOC sun] light quiver] [CMPR FOC tender] branch]] FUT gentle touch.
 (Love will climb to your height and gently touch the most tender branches, which quiver lightly in the sun.)
 gibran: "Even as he ascends to your height and caresses your tenderest branches that quiver in the sun,"
@@ -162,7 +162,7 @@ lu whau thia lo rinu na phelu thia lothea. su thia ha lo rinu phelu.
 (If you love while you must hold desires, may you hold these desires.)
 gibran: "But if you love and must needs have desires, let these be your desires:"
 
-su thia lue patoku muo larewhu kelu. su thia phea thiku luphore nai. ha luphore selu. shia seu shero ha luphore melira meliho.
+su thia lue patoku muo larewhu kelu. su thia phea thiku luphore nai. ha luphore selu. shia seu sherome ha luphore melira meliho.
 [OPT 2SG [ABL solid] [INTO liquid] become]. [OPT 2SG [AS [small river]] be]. [PROX river] flow. 3SG [DAT night] [[PROX river] song] sing.
 (May you change from solid to liquid. May you be like a small river. This river flows and sings its song to the night.)
 gibran: "To melt and be like a running brook that sings its melody to the night."
@@ -216,13 +216,13 @@ gibran: "And then to sleep with a prayer for the beloved in your heart and a son
 ```
 pheo ne musatapha to haolu ne malitara sha no seu lo mia nia lothea haolu sho to haolu. ne musatapha ne musatapha koma to ka rihe. shia lo miona to somela. lo miona maeli to kelu. shia roe theisa haoni to haolu. lu lothea thia wholeo. no shai shia lo ruela kethua nela ratenu nai lothea ruela thalo. lu lothea lo whapile thia lomare. no shai [whu thoa lothea lo whapile se kupe] tisole laeno keluo thena seu thia kawhoru po loa lothea kelomi.
 
-lu shia seu thia haolu. no shia theomi. whekai shia haoni lo thia whemura ka po hamure. senao keiro nitho howheli thepalu ka kema harue. lothea roe [whu nia koma se whenuha] keluro thena thia so keluro. shia ri themo wholea so tiwha. senao keiro shia nia ha wholea tei thia lumeo thia so tiwha. lothea thia so ka thuroa. senao keiro shia thia lo loremi so kati. shia kau thia raeli so kalei. shia lo [whu mua sileta phelo tiripe] mo ko phaeli loremi so moli palo. shia lue thia raeli kau lo thia tumeki so whepu. lo thia tumeki muila kema phelu. shia lo thia tumeki so ka tiripe. shia kau miso phea lo [whu roe nirame se tiwha] napuro sholei thia so sholei.
+lu shia seu thia haolu. no shia theomi. whekai shia haoni lo thia whemura ka po hamure. senao keiro nitho howheli thepalu ka kema harue. lothea roe [whu nia koma se whenuha] keluro thena thia so keluro. shia ri themo wholea so tiwha. senao keiro shia nia ha wholea tei thia lumeo thia so tiwha. lothea thia so ka thuroa. senao keiro shia thia lo loremi so kati. shia kau thia raeli so kalei. shia lo [whu mua sileta phelole tiripe] mo ko phaeli loremi so moli palo. shia lue thia raeli kau lo thia tumeki so whepu. lo thia tumeki muila kema phelu. shia lo thia tumeki so ka tiripe. shia kau miso phea lo [whu roe nirame se tiwha] napuro sholei thia so sholei.
 
 lila thia salenu kelu shia thia thapori. lila shia lue thia lo napewha leiro shia thia shireku. shia muo whilume thia kuremi. shia tei thia luwhi thia pumeli. lila thia seu thoepa phiora thoepa holia nurome thoepa napa kelu shia muo shia thoepa therona thia sepho. lila thia lo [whu thia korua phelu] kupela sano lothea seu thia ha theula thena so phoa. thue ha sano thia ta lioru korua thiku phanoi so kelu.
 
 lu thia mua sukima li lothea shea nela li lothea nirelo sheraki. thelao tha thia roe whetha salenu wheloni tawhemi nela mue lothea thapori tomae pholeni tho seu thia mo whelao nai. lokue mawha meluna phelu. thia muo ha lokue so koema. thia so hola. whekai thia li soli hola so mishoa. thia so nuhewha. whekai thia li soli mirae phialu so leiro. lothea li miso loa. lothea li lue miso pilu. lothea mawha thena phelu nela tha shia se phelu tho ma rinu. lothea seu lothea henoi nai.
 
-lu thia lothea. no sha thoepa phiora mua mia korua nai sho ma haolu. no whekai sha mia mua thoepa phiora korua nai sho haolu. no tha thia thue lothea ruela lothea po kulo tho ma remo. lu lothea tha thia lothea kulo parelu tho hekawhi. lothea thue thia ruela thia kulo. lothea li tha miso korei tho rinu. lu whau thia lo rinu na phelu thia lothea. su thia ha lo rinu phelu. su thia lue patoku muo larewhu kelu. su thia phea thiku luphore nai. ha luphore selu. shia seu shero ha luphore melira meliho.
+lu thia lothea. no sha thoepa phiora mua mia korua nai sho ma haolu. no whekai sha mia mua thoepa phiora korua nai sho haolu. no tha thia thue lothea ruela lothea po kulo tho ma remo. lu lothea tha thia lothea kulo parelu tho hekawhi. lothea thue thia ruela thia kulo. lothea li tha miso korei tho rinu. lu whau thia lo rinu na phelu thia lothea. su thia ha lo rinu phelu. su thia lue patoku muo larewhu kelu. su thia phea thiku luphore nai. ha luphore selu. shia seu sherome ha luphore melira meliho.
 
 su thia mi phaeli kipona sano. su thia lothea shelomu nela lue ha shelomu kawhoru howhela. su thia roe kanu nela siora lorika leiro. su thia mua horathe roe whapile korua nowhane. su lao me ta lothea philo thia sha mea sho haolu. su thia mua thaeso therilu. su thia mua lothea ru siora phirena. su thia mua howhai roe nemo kau whomu turema. su whau thia nulae mua thia korua seu [whu thia meropi] miona thoreni nai. su whau thia nulae nia thia lo phimei ta whoraka melira nai.
 ```

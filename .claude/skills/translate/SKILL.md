@@ -109,7 +109,7 @@ Steps 2 through 5 decide what each sentence says. This step checks how it stands
 - **SOV, with adjuncts between subject and object**: S PP O V, circumstances announced before the thing acted on (canon's adjunct-order bullet).
 - **Every preposition precedes its object**, always: `mua shalimo`, never `shalimo mua`. Nested relators are legal in that same order (`seu leo whaero`, to the sky above). The one licensed surface exception is the oblique relative, where the object is gapped and the preposition stands directly before the verb phrase (`whu mia mua to thalo shelira`).
 - **The Slot 1 cluster attaches to the verb**, in canon order (Tense > Aspect > Voice > Evidentiality > Modality > Negation): `to ro nai`, `to si nai`, `to ki ka kelu`. No aspect particle floats earlier in the sentence; if a particle is not immediately in front of the verb with its cluster, it is in the wrong place.
-- **Manner runs [Slot 1][descriptor][verb]** (`to ru noeli pholeni`), and a predicate stands before the Slot 1 cluster and `nai` (`shero mioru to nai`).
+- **Manner runs [Slot 1][descriptor][verb]** (`to ru noeli pholeni`), and a predicate stands before the Slot 1 cluster and `nai` (`sherome mioru to nai`).
 - **Discourse adverbs stand after any Slot 0 particle, before the subject**; possessors precede the possessed; quantifiers and numerals precede their nouns; a `whu` clause precedes its head.
 
 The validator now nets the mechanically detectable slice of this (a preposition followed by a Slot 1 particle, or standing sentence-final), but the net is deliberately narrow: a postposed relator followed by a plain noun reads the same as a well-formed phrase, so this read-back is the real check, every sentence, every time.
@@ -180,7 +180,7 @@ Source (public domain, William Morris, *News from Nowhere*, 1890): a single sent
 
 First draft, after step 2 was skipped: one Phi sentence carrying only the reportative frame, with everything else compressed away. Nothing wrong grammatically; everything else simply missing.
 
-After running steps 2 through 4 properly: four Phi sentences. The meeting's place and pace, `mua lona ta shero reshi shareo to nai.` The transformation it turned on, `punoa moluki whireo philo.` The friends' energy and its topic, `lo melu whireo punoa ki therua haolu.` Every word in all three, `lona`, `reshi`, `moluki`, `therua`, `shero`, `whireo`, `philo`, was already in the lexicon before the first draft was written. Nothing was coined to fix it. The fix was reading the dictionary properly the first time.
+After running steps 2 through 4 properly: four Phi sentences. The meeting's place and pace, `mua lona ta sherome reshi shareo to nai.` The transformation it turned on, `punoa moluki whireo philo.` The friends' energy and its topic, `lo melu whireo punoa ki therua haolu.` Every word in all three, `lona`, `reshi`, `moluki`, `therua`, `sherome`, `whireo`, `philo`, was already in the lexicon before the first draft was written. Nothing was coined to fix it. The fix was reading the dictionary properly the first time.
 
 At the phase boundary, those Phi sentences go into anonymous bounded packets without Morris's sentence, the old parenthetical English, or the commentary above. The English reader receives the shared compact reference once, then each packet in order. Morris returns after the English is finished, when the source-to-Phi direction receives its own audit again. If that audit changes one of the Phi sentences, the English for that unit is thrown away and a fresh unit-scoped packet replaces it.
 

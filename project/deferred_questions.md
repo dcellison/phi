@@ -161,7 +161,7 @@ Several of these units are in certified works and need fresh source-blind deriva
 
 D142 coins `pemuki` (pig), `kokapi` (chicken), `tamoha` (thigh), `nesile` (eyebrow), and `tariki` (fox), and registers `kaelo kirae` (sugar), `nuore phiene` (vegetable), `whila nireku` (louse), and `mirae whila` (eyelash). The same parking applies and nothing in the texts was changed. No source line says sugar, spice, pig, fox, lizard, turtle, louse, or thigh.
 
-- The fowl-house, written `pelori whomu` (bird house), now `kokapi whomu`: `velveteen_rabbit` 317, 329.
+- The fowl-house, written `pelare whomu` (bird house), now `kokapi whomu`: `velveteen_rabbit` 317, 329.
 - Knit his brows, written with `komeri` (forehead), to be read for `nesile`: `news_from_nowhere/chapter_04` 102. The brow that is mopped or written upon is the forehead and rightly keeps `komeri`: `gibran/on_work` 11; `north_wind_and_sun` 13.
 - Cabbages and turnips, written `kosha nuore` (field food), to be read against `nuore phiene`: `news_from_nowhere/chapter_06` 11.
 
@@ -224,7 +224,7 @@ Until D146 the validator's collision rule compared letters, so a fricative digra
 
 D148 removed one of them with `thelui`. D183 measured the whole set: 749 one-sound pairs among content words, 122 of them sharing a part of speech and a field of use. It separated the eight where the meanings were also near (heal and care, mindful and careful, jaw and injury, catch and coerce, authentic and warm, careless and stubborn, aware and accurate, sharp and clean). 114 pairs meeting the test remain. Most set a breath against a plain consonant or two unlike plain consonants, and their meanings are far apart.
 
-Two things were seen and left for the maintainer's word. First, pairs in one field whose words are both common and already meet in a sentence: `moru` (wall) with `toru` (roof), twice in the texts; `pelori` (bird) with `peloru` (flower); `shero` (night) with `shiro` (tree). Each would cost dozens of text lines. Second, rare words at the centre of the largest neighbourhoods, where one rename clears many pairs at almost no cost in the texts: `kelo` (frame, 3 uses, 17 neighbours), `wheru` (poet, 3 uses, 10), `kiro` (precise, 4 uses, 9), `thiru` (exit, 2 uses, 9), and `phelo` (light, 6 uses, 9).
+D191 took up the two groups D183 had left. Six words were renamed by the maintainer's choice (`kelo`, `wheru`, `phelo`, `toru`, `pelori`, `shero`), and two were kept for their recorded kin (`kiro`, `thiru`). 106 pairs that share a part of speech and a field remain; the eight judged closest in meaning were separated under D183, and the largest neighbourhood is now `shelu` (book), a word used too often to move cheaply. Nothing here is waiting for a ruling.
 
 ### Lexical relations between content words
 

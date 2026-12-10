@@ -6,7 +6,7 @@
 
 > **kelua shua.**
 > **sileta pa rihe.**
-> **lo pelori pa meliho.**
+> **lo pelare pa meliho.**
 > **whomu maeli nai.**
 
 | new word | say it | it means |
@@ -48,7 +48,7 @@
 > **lopia maeli whunei.**
 > **thia whunei.**
 
-*Look at* maeli *standing before the verbs: a describing word placed before a doing describes the doing; quietly breathing, the way* thiku pelori *was a small bird. And then the last line, which is not about the household at all. It is about you. Take it as the book's first request: one breath, at reading pace, before you go on.*
+*Look at* maeli *standing before the verbs: a describing word placed before a doing describes the doing; quietly breathing, the way* thiku pelare *was a small bird. And then the last line, which is not about the household at all. It is about you. Take it as the book's first request: one breath, at reading pace, before you go on.*
 
 ---
 

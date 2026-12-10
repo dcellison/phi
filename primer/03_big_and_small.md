@@ -1,17 +1,17 @@
-# 3 · lo pelori
+# 3 · lo pelare
 
 *Two small tools in this chapter. The word* **lo** *before a noun makes it many. And a describing word placed before a noun describes it. You met* thiku *and* whalo *as things a sentence says; now watch them walk up and stand beside a noun instead.*
 
 ## I
 
-> **pelori meliho.**
-> **lo pelori meliho.**
-> **lo pelori whapi.**
-> **lopia lo pelori nila.**
+> **pelare meliho.**
+> **lo pelare meliho.**
+> **lo pelare whapi.**
+> **lopia lo pelare nila.**
 
 | new word | say it | it means |
 |---|---|---|
-| pelori | pe · lo · ri | bird |
+| pelare | pe · lo · ri | bird |
 | meliho | me · li · ho | sing |
 | lo | lo | (makes many) |
 | whapi | wha · pi | fly |
@@ -20,12 +20,12 @@
 
 ## II
 
-> **thiku pelori meliho.**
+> **thiku pelare meliho.**
 > **whalo lohau nulae.**
 > **whelao phao nuore pilewha.**
-> **lo thiku pelori whapi.**
+> **lo thiku pelare whapi.**
 
-*No new words. Look instead at where the old ones stand. Before a noun:* thiku pelori, *a small bird. The describer announces; the noun delivers. You have been reading this order since chapter one without being told.*
+*No new words. Look instead at where the old ones stand. Before a noun:* thiku pelare, *a small bird. The describer announces; the noun delivers. You have been reading this order since chapter one without being told.*
 
 ## III
 
@@ -40,15 +40,15 @@
 | peloru | pe · lo · ru | flower |
 | thepalu | the · pa · lu | garden |
 
-*The trees are large, the flowers are small, and all of it is good. Notice* peloru *and* pelori*: flower and bird differ only in their final vowel. Give that last syllable its full sound; the garden depends on it.*
+*The trees are large, the flowers are small, and all of it is good. Notice* peloru *and* pelare*: flower and bird differ only in their final vowel. Give that last syllable its full sound; the garden depends on it.*
 
 ## IV
 
 > **lopia mua thepalu nai.** *Say it and keep walking; the little word* mua *is chapter five's secret, arriving early so your ear knows it when it is named.*
 > **lopia lo peloru nila.**
 > **wheo lo shiro nila.**
-> **lohau lo pelori nila.**
-> **lo pelori whapi.**
+> **lohau lo pelare nila.**
+> **lo pelare whapi.**
 > **whaero whalo nai.**
 
 | new word | say it | it means |

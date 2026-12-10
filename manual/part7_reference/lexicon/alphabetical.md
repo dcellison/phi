@@ -125,11 +125,11 @@
 | `kelasu` | usable | /ke̞.ˈlä.su/ | adjective |
 | `keli` | device | /ˈke̞.li/ | noun |
 | `kelitho` | function | /ke̞.ˈli.θo̞/ | verb |
-| `kelo` | frame | /ˈke̞.lo̞/ | noun |
 | `keloa` | rough | /ke̞.ˈlo̞.ä/ | adjective |
 | `keloe` | companion | /ke̞.ˈlo̞.e̞/ | noun |
 | `keloi` | summer | /ke̞.ˈlo̞.i/ | noun |
 | `kelomi` | accept | /ke̞.ˈlo̞.mi/ | verb |
+| `kelono` | frame | /ke̞.ˈlo̞.n̪o̞/ | noun |
 | `kelu` | become | /ˈke̞.lu/ | verb |
 | `kelua` | morning | /ke̞.ˈlu.ä/ | noun |
 | `keluo` | metal | /ke̞.ˈlu.o̞/ | noun |
@@ -630,9 +630,9 @@
 | `peki` | squeeze | /ˈpe̞.ki/ | verb |
 | `pekira` | toxic | /pe̞.ˈki.rä/ | adjective |
 | `pelaku` | severity | /pe̞.ˈlä.ku/ | noun |
+| `pelare` | bird | /pe̞.ˈlä.re̞/ | noun |
 | `pelio` | arm | /pe̞.ˈli.o̞/ | noun |
 | `peloma` | harmful | /pe̞.ˈlo̞.mä/ | adjective |
-| `pelori` | bird | /pe̞.ˈlo̞.ri/ | noun |
 | `peloru` | flower | /pe̞.ˈlo̞.ru/ | noun |
 | `pelowha` | meadow | /pe̞.ˈlo̞.ʍä/ | noun |
 | `pelua` | paper | /pe̞.ˈlu.ä/ | noun |
@@ -675,7 +675,7 @@
 | `phelasi` | shelf | /ɸe̞.ˈlä.si/ | noun |
 | `phelime` | format | /ɸe̞.ˈli.me̞/ | noun |
 | `phelira` | mistaken | /ɸe̞.ˈli.rä/ | adjective |
-| `phelo` | light | /ˈɸe̞.lo̞/ | adjective |
+| `phelole` | light | /ɸe̞.ˈlo̞.le̞/ | adjective |
 | `phelona` | require | /ɸe̞.ˈlo̞.n̪ä/ | verb |
 | `phelu` | hold | /ˈɸe̞.lu/ | verb |
 | `phelui` | word | /ɸe̞.ˈlu.i/ | noun |
@@ -928,7 +928,7 @@
 | `sherelo` | right (normative) | /ʃe̞.ˈre̞.lo̞/ | noun |
 | `shereni` | entitlement | /ʃe̞.ˈre̞.n̪i/ | noun |
 | `sherewha` | claim | /ʃe̞.ˈre̞.ʍä/ | verb |
-| `shero` | night | /ˈʃe̞.ro̞/ | noun |
+| `sherome` | night | /ʃe̞.ˈro̞.me̞/ | noun |
 | `shewho` | true | /ˈʃe̞.ʍo̞/ | adjective |
 | `shia` | 3SG | /ˈʃi.ä/ | pronoun |
 | `shila` | winter | /ˈʃi.lä/ | noun |
@@ -1231,8 +1231,8 @@
 | `tonothe` | splendid | /t̪o̞.ˈn̪o̞.θe̞/ | adjective |
 | `torali` | tower | /t̪o̞.ˈrä.li/ | noun |
 | `toreku` | arch | /t̪o̞.ˈre̞.ku/ | noun |
-| `toru` | roof | /ˈt̪o̞.ru/ | noun |
 | `torua` | year | /t̪o̞.ˈru.ä/ | noun |
+| `toruni` | roof | /t̪o̞.ˈru.n̪i/ | noun |
 | `towhe` | well | /ˈt̪o̞.ʍe̞/ | adjective |
 | `tu` | SBJ | /ˈt̪u/ | particle |
 | `tua` | no | /ˈt̪u.ä/ | interjection |
@@ -1313,7 +1313,7 @@
 | `whepuri` | progress | /ʍe̞.ˈpu.ri/ | verb |
 | `wheraku` | erode | /ʍe̞.ˈrä.ku/ | verb |
 | `whero` | honest | /ˈʍe̞.ro̞/ | adjective |
-| `wheru` | poet | /ˈʍe̞.ru/ | noun |
+| `wherule` | poet | /ʍe̞.ˈru.le̞/ | noun |
 | `whesaki` | lose | /ʍe̞.ˈsä.ki/ | verb |
 | `whesha` | lazy | /ˈʍe̞.ʃä/ | adjective |
 | `wheshaku` | outbreak | /ʍe̞.ˈʃä.ku/ | noun |

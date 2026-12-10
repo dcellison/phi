@@ -43,7 +43,7 @@
 
 ## IV
 
-> **shero shua. lopia nophi shane.**
+> **sherome shua. lopia nophi shane.**
 > lopia: **mia suliwha hi nila. sulae ti sano. wheo ke sano. phao ho sano.**
 > wheo: **lia. theula miona shewho haolu.**
 

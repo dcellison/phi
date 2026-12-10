@@ -179,7 +179,7 @@ class SentenceParserTest(unittest.TestCase):
     def test_conditionals(self):
         for text in (
             "lu pheralu lepa. lo mia mua whomu therilu.",
-            "lu he mia pelori nai. mia whapi.",
+            "lu he mia pelare nai. mia whapi.",
             "lu thia mia naphe. mia thia so whaline.",
             "lu thia shelu shelomu. thia mia so naphe.",
         ):
@@ -254,7 +254,7 @@ class SentenceParserTest(unittest.TestCase):
         self.assertInvalid("mia re thia nila.", "PHS052")
         self.assertInvalid("pi su sila towhe nai.", "PHS051")
         self.assertInvalid("pi lu pheralu lepa. lo mia therilu.", "PHS051")
-        self.assertInvalid("he mia pelori nai.", "PHS030")
+        self.assertInvalid("he mia pelare nai.", "PHS030")
         self.assertInvalid("lu pheralu lepa.", "PHS031")
         # A condition governs the next sentence; more consequences join it.
         self.assertValid("lu pheralu lepa. lo mia so thalo nela lo mia so hola.")
@@ -631,7 +631,7 @@ class SentenceParserTest(unittest.TestCase):
             "repha phoe ra thimu mua ra lokue to whano.",
             "mia phoe ha shemu thia to ma thilou.",
             "pheo shia ha to haolu kohura mosha to nai.",
-            "pheo ha shero whepu shia to nulae.",
+            "pheo ha sherome whepu shia to nulae.",
             "whekai phoe pai ri phoi ri shao ta torua punoki karami to pilu.",
         ):
             with self.subTest(text=text):
@@ -712,10 +712,10 @@ class SentenceParserTest(unittest.TestCase):
             "mia phao ku telo nai.",
             "mia ku phao telo nai.",
             "shia mirae ku palowhe kerou to nai.",
-            "mia melu ku wheru to kelu.",
+            "mia melu ku wherule to kelu.",
             "mia norola ku hiso ka kelu.",
             "ku telo nai.",
-            "mia phao ku wheru nai.",
+            "mia phao ku wherule nai.",
             # The causative seam: a clause of its own, or ku on the one made to act.
             "phao tha lopia melu ku shelu theo tho pilewha.",
             "phao lopia tha melu ku sulai kelu tho to pilewha.",
@@ -732,7 +732,7 @@ class SentenceParserTest(unittest.TestCase):
             ("mia to ku shelu theo.", "PHS118"),
             ("mia ku mua whomu nai.", "PHS118"),
             ("mia ku to nai.", "PHS118"),
-            ("mia phao ku telo ku wheru nai.", "PHS118"),
+            ("mia phao ku telo ku wherule nai.", "PHS118"),
             ("ku shelu se theo.", "PHS119"),
         ):
             with self.subTest(text=text):

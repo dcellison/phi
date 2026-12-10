@@ -1,17 +1,18 @@
 {
-  "word": "shero",
+  "word": "sherome",
   "gloss": "night",
-  "ipa": "/ˈʃe̞.ro̞/",
+  "ipa": "/ʃe̞.ˈro̞.me̞/",
   "syllables": [
     "she",
-    "ro"
+    "ro",
+    "me"
   ],
   "pos": "noun",
-  "description": "'shero' is the dark span between dusk and dawn. It can name the environment of darkness or one portion of the daily cycle; sleep, work, travel, ceremony, and wakefulness are separate matters that may occur within it.",
-  "articulatory_notes": "Unvoiced air passes over the tongue blade just behind the alveolar ridge for 'sh', and the syllable opens into stressed true-mid front unrounded 'e'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into true-mid back rounded 'o'.",
+  "description": "'sherome' is the dark span between dusk and dawn. It can name the environment of darkness or one portion of the daily cycle; sleep, work, travel, ceremony, and wakefulness are separate matters that may occur within it.",
+  "articulatory_notes": "Unvoiced air passes over the tongue blade just behind the alveolar ridge for 'sh', and the syllable opens into true-mid front unrounded 'e'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into stressed true-mid back rounded 'o'. The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into true-mid front unrounded 'e'.",
   "examples": [
     {
-      "phi": "mia mua shero sheluo.",
+      "phi": "mia mua sherome sheluo.",
       "translation": "I listen in the night."
     }
   ],

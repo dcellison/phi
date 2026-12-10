@@ -12,11 +12,11 @@ day come. 1SG PROX be.
 (The day comes. I am here.)
 ```
 
-The bare present and plain copula carry the arrival. Change the sentence with the weather, light, or mood: `pheralu shua` (the rain comes), `kelua phelo nai` (the morning is light), `mia shorui nai` (I am weary). The vocabulary may vary; the useful part is attending to one actual morning.
+The bare present and plain copula carry the arrival. Change the sentence with the weather, light, or mood: `pheralu shua` (the rain comes), `kelua phelole nai` (the morning is light), `mia shorui nai` (I am weary). The vocabulary may vary; the useful part is attending to one actual morning.
 
 ## Naming while walking
 
-Walk anywhere and name what you pass, noun by noun, with the demonstratives: `ha shiro` (this tree), `ra whomu` (that home), `lo pelori` (birds). When a word is missing, notice what kind of absence it is. The word may already sit in an optional module, the idea may compose, or its exact identity may belong to source material. A recurring ordinary gap is worth recording rather than quietly losing.
+Walk anywhere and name what you pass, noun by noun, with the demonstratives: `ha shiro` (this tree), `ra whomu` (that home), `lo pelare` (birds). When a word is missing, notice what kind of absence it is. The word may already sit in an optional module, the idea may compose, or its exact identity may belong to source material. A recurring ordinary gap is worth recording rather than quietly losing.
 
 ## The evening pair
 

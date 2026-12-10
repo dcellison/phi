@@ -59,7 +59,7 @@ The arithmetic supplies an integer quotient and remainder; `henoi ma nai` then m
 ### The walk home
 
 ```
-shero shua. rei silero.
+sherome shua. rei silero.
 night come. eighty-one-group star.
 (Night comes. A great many stars.)
 

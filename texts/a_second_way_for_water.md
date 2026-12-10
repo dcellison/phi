@@ -83,7 +83,7 @@ shomelu lue lo wheoli leo phialu to nai. phialu phou ha shomelu neri to nai.
 shadow ABL PL reed ABOVE water PST be. water BELOW PROX shadow cool PST be.
 (Shade from the reeds lay over the water. Beneath that shade, the water was cool.)
 
-pelori phialu to milau. tuleno sio wheoli to manolu. nireku leo melothe to whapi.
+pelare phialu to milau. tuleno sio wheoli to manolu. nireku leo melothe to whapi.
 bird water PST drink. frog BESIDE reed PST stay. insect ABOVE pond PST fly.
 (A bird drank from the water. The frog stayed beside the reeds. An insect flew over the pond.)
 
@@ -171,7 +171,7 @@ wheo to seniku. shia sha phialu ta shoeka to ma seruni sho to haolu.
 elder PST smile. 3SG QUOT.COMP water one route PST NEG commit QUOT.COMP.CLOSE PST speak.
 (The elder smiled. "The water did not commit to one route," they said.)
 
-toru whori miona sha lo mia lue serao toru mueta po thola sho to haolu. ne thinoe whelamu lirowha to nuola.
+toruni whori miona sha lo mia lue serao toruni mueta po thola sho to haolu. ne thinoe whelamu lirowha to nuola.
 roof mend person QUOT.COMP PL 1SG ABL old roof ceramic POT bring QUOT.COMP.CLOSE PST speak. NAME thinoe elm leaf PST eat.
 (The roof mender said, "We can bring tiles from the old roof." thinoe ate an elm leaf.)
 
@@ -215,7 +215,7 @@ telo sha lo mia shoeka po thesa pisha sho to haolu.
 farmer QUOT.COMP PL 1SG route POT careful split QUOT.COMP.CLOSE PST speak.
 (The farmer said, "We can split the channel carefully.")
 
-toru whori miona sio hamure to kuneshi. shia roe thumai mua muphia ri shoeka to kire.
+toruni whori miona sio hamure to kuneshi. shia roe thumai mua muphia ri shoeka to kire.
 roof mend person BESIDE break PST kneel. 3SG INS finger LOC mud two route PST shape.
 (The roof mender knelt beside the break. With a finger, they shaped two routes in the mud.)
 
@@ -235,7 +235,7 @@ lopia mueta leo muphia to thinu. shomelu nia muphia to nai.
 child ceramic ABOVE mud PST put. shadow ON mud PST be.
 (The child placed a tile above the mud. Its shadow lay across the surface.)
 
-wheo sha lo mia lue serao toru mueta po thola. ha mueta seu menuro shoeka shomelu po loa sho to haolu.
+wheo sha lo mia lue serao toruni mueta po thola. ha mueta seu menuro shoeka shomelu po loa sho to haolu.
 elder QUOT.COMP PL 1SG ABL old roof ceramic POT bring. PROX ceramic DAT habitat route shadow POT give QUOT.COMP.CLOSE PST speak.
 (The elder said, "We can bring tiles from the old roof. This tile can give shade to the habitat's channel.")
 
@@ -251,7 +251,7 @@ lo shia whirua muila nela lirowha kire so somethi. lo miona riporu to kanu.
 PL 3SG wet earth COORD leaf shape FUT monitor. PL person task PST choose.
 (They would monitor the wet earth and the leaves' shape. The people chose their tasks.)
 
-ne samira shoeka kire riporu to kanu. toru whori miona mueta thinu riporu to kanu. phirae miona mueri thola riporu to kanu.
+ne samira shoeka kire riporu to kanu. toruni whori miona mueta thinu riporu to kanu. phirae miona mueri thola riporu to kanu.
 NAME samira route shape task PST choose. roof mend person ceramic put task PST choose. different person clay bring task PST choose.
 (samira chose the channel-shaping task. The roof mender chose to place the tiles. Another person chose to bring the clay.)
 
@@ -275,7 +275,7 @@ pheo mueri to se pumeli mueri sulae to kelu. muphia nia lo miona manuwhe to nai.
 POST clay PST PASS knead clay warm PST become. mud ON PL person hand PST be.
 (After the clay had been kneaded, the clay became warm. Mud was on the people's hands.)
 
-toru whori miona lue serao toru mueta to thola. lopia thiku mueta to kolame.
+toruni whori miona lue serao toruni mueta to thola. lopia thiku mueta to kolame.
 roof mend person ABL old roof ceramic PST bring. child small ceramic PST carry.
 (The roof mender brought tiles from the old roof. The child carried the small ones.)
 
