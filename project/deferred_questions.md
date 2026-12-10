@@ -76,6 +76,12 @@ D136 rules that a lone bare phrase before a verb is its subject and that an obje
 
 What brings this back: the maintainer's word that the language-level items of the November 2026 assessment are settled.
 
+### Lines and pages awaiting the condition's reach
+
+Status: Parked with the rest of the sweep.
+
+D184 rules that a `lu` condition governs exactly the sentence after it. Canon, the entry, and the two grammar references say so, and the parser already read it that way. Two things wait. In the texts, a consequence that the source carries over several sentences now needs its parts joined with `nela` or the condition said again; the lines are not counted, because only the meaning shows them, and each text is read for it at the sweep (*The Velveteen Rabbit* has the most conditions inside a frame, twelve). In the teaching pages, manual chapter 10 (`05_questions_requests_conditions.md`) teaches the pair without saying where it ends or that it may stand inside a frame.
+
 ### Teaching pages that state the old source boundary
 
 Status: Parked with the rest of the teaching pass. These pages say that foreign words, quotations, or unadapted names cannot stand in a Phi sentence. Since D179 and D180 they can, inside `she … sho`. Canon, the protocol, the handoff, the references, and the entries are current.

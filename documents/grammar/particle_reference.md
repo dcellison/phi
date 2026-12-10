@@ -52,6 +52,17 @@ COND 2SG help. 1SG well feel.
 ```
 **Note**: with `ro` on the consequence the pair states a habit, English whenever (`lu pheralu lepa. lo mia mua whomu ro manolu.`), and a negated condition is unless. One past occasion is not a condition; English when takes `pheo` or `whau` there (canon: *"When" is sorted, not coined*).
 
+**Reach**: the condition governs exactly the sentence after it, and the sentence after the pair stands on its own. A consequence in several parts joins them with `nela`, `thona`, or `sola`, and several conditions join the same way inside the `lu` sentence. Inside `tha ... tho`, `phe ... pho`, or `sha ... sho` the pair stands whole, with its period (canon: *A condition governs the next sentence*).
+```
+lu pheralu lepa. lo mia so thalo nela lo mia so hola.
+COND rain fall. PL 1SG FUT walk COORD PL 1SG FUT laugh.
+(If it rains, we will walk and we will laugh.)
+
+shia tha lu pheralu lepa. lo mia so thalo tho to haolu.
+3SG DECL.COMP COND rain fall. PL 1SG FUT walk DECL.COMP.CLOSE PST speak.
+(They said that if it rains we will walk.)
+```
+
 ### `lu he` - Irrealis Conditional (COND.IRR)
 **Function**: Announces an unreal, hypothetical, or counterfactual conditional ("if only", "if it were that")
 **Position**: Sentence-initial only (two particles)

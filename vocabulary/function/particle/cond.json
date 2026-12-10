@@ -16,7 +16,7 @@
   ],
   "description": "Conditional 'lu' opens an if-clause treated as a live possibility. Phi places that condition in its own sentence before the consequence. Conditions contrary to fact take the pair 'lu he' (COND IRR).",
   "articulatory_notes": "The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into high back rounded 'u'.",
-  "usage_notes": "At the absolute beginning, 'lu' scopes over the condition alone. Its final verb closes that sentence, and the consequence begins another with ordinary word order. A consequence marked with 'ro' (HAB) turns the pair into a habit, English whenever, and a negated condition does the work of unless. A single past occasion is not a condition at all; English when takes 'pheo' (POST) or 'whau' (SIMUL) there.",
+  "usage_notes": "At the absolute beginning, 'lu' scopes over the condition alone. Its final verb closes that sentence, and the consequence begins another with ordinary word order. A consequence marked with 'ro' (HAB) turns the pair into a habit, English whenever, and a negated condition does the work of unless. A single past occasion is not a condition at all; English when takes 'pheo' (POST) or 'whau' (SIMUL) there. The condition reaches exactly the sentence after it. A consequence in several parts joins them there with 'nela' (COORD), and whatever follows the pair stands alone. Inside 'tha ... tho' or a quotation the pair stands whole, period included.",
   "examples": [
     {
       "phi": "lu pheralu lepa. lo mia mua whomu therilu.",
@@ -29,6 +29,10 @@
     {
       "phi": "lu pheralu ma lepa. lo mia so thalo.",
       "translation": "Unless it rains, we will walk."
+    },
+    {
+      "phi": "lu pheralu lepa. lo mia so thalo nela lo mia so hola.",
+      "translation": "If it rains, we will walk and we will laugh."
     }
   ],
   "pillars": {
