@@ -1170,9 +1170,9 @@ def slot1_words():
 def modal_adjective_frame(tokens, index, local_end):
     """True when the `lila` at `index` belongs to a modal adjective frame:
     `S lila V ADJ nai`, where ADJ is `ralu`, `naseme`, or `tiale`, `nai`
-    closes the local clause, and only Slot 1 particles stand between the
-    adjective and `nai`."""
-    if local_end < 2 or tokens[local_end - 1] != "nai":
+    or `kelu` closes the local clause, and only Slot 1 particles stand
+    between the adjective and that verb."""
+    if local_end < 2 or tokens[local_end - 1] not in {"nai", "kelu"}:
         return False
     position = local_end - 2
     while position > index and tokens[position] in slot1_words():

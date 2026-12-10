@@ -453,6 +453,15 @@ class PhiParser:
         consequence = self._parse_utterance(
             consequence_start, consequence_end, allow_fragments=False
         )
+        if consequence is not None and consequence.kind in {"vocative", "interjection"}:
+            # The condition governs exactly the next sentence, and that
+            # sentence is a statement, a question, or a command (canon).
+            self._error(
+                "PHS031",
+                "a lu condition governs the sentence after it; a call or an "
+                "interjection stands before the condition, not after it",
+                consequence_start,
+            )
         if condition:
             children.append(condition)
         if consequence:
@@ -976,7 +985,7 @@ class PhiParser:
                 continue
             freedom = (
                 word == "lila"
-                and self._word(predicate_index) == "nai"
+                and self._word(predicate_index) in {"nai", "kelu"}
                 and any(
                     self._word(other) in MODAL_ADJECTIVES
                     for other in range(index + 1, predicate_index)
@@ -1128,6 +1137,13 @@ class PhiParser:
                         "tha ... tho embeds a statement, not a direct question",
                         opener,
                     )
+                if inner_words & {"no", "su"}:
+                    self._error(
+                        "PHS087",
+                        "tha ... tho embeds a statement; a command or a wish is "
+                        "quoted with sha ... sho or stated as an obligation",
+                        opener,
+                    )
                 if inner_words & self.lexicon.interrogatives:
                     self._error(
                         "PHS084",
@@ -1179,7 +1195,10 @@ class PhiParser:
         return (
             following < end - 1
             and following not in self.name_atoms
-            and self.lexicon.pos(self._word(following)) == "noun"
+            # Every verb is also the noun of its event (canon, the class
+            # rules), so sha lia sho remo is the thought "yes". The last word
+            # of the clause is its verb and is never the noun named.
+            and self.lexicon.pos(self._word(following)) in {"noun", "verb"}
         )
 
     def _direct_frame_words(self, opener: int, closer: int) -> set[str]:

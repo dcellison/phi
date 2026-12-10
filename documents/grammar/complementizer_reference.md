@@ -114,6 +114,8 @@ mia she croissant sho napa to nuola.
 
 **`tho` is required.** Because Phi's SOV word order places the main verb after the complement clause, `tho` is needed to mark where the embedded clause ends and the main verb begins. Without it, two adjacent verbs would be ambiguous.
 
+**A statement only.** `tha` holds a statement, so `re`, `no`, and `su` do not stand inside it. A question is embedded with `phe … pho`. A command or a wish is reported in its own words with `sha … sho` (`shia sha no whepu sho to haolu.`, they said "go") or as what it laid on someone (`shia tha mia na whepu tho to haolu.`, they said that I must go).
+
 **Examples**:
 ```
 mia tha shia to whepu tho shelomu.

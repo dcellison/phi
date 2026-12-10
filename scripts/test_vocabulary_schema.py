@@ -407,6 +407,9 @@ class VocabularySchemaTests(unittest.TestCase):
             "mia lila thalo tiale ma nai",
             "mia lila whepu naseme to nai",
             "mia lue ha seruni lila naphe naseme nai",
+            # The frame may close with kelu, for entering the state (D195).
+            "mia lila whepu naseme kelu",
+            "mia lila theo tiale pa kelu",
         ):
             with self.subTest(sentence=sentence):
                 self.assertEqual(
@@ -417,7 +420,7 @@ class VocabularySchemaTests(unittest.TestCase):
                 )
         for sentence in (
             "mia lila whepu siora nai",
-            "mia lila whepu naseme kelu",
+            "mia lila whepu siora kelu",
             "mia whepu lila thalo tiale",
         ):
             with self.subTest(sentence=sentence):
