@@ -74,6 +74,7 @@ Exit code 0 = no errors (warnings allowed), 1 = errors found.
 
 import argparse
 import csv
+from collections import Counter
 import json
 import re
 import sys
@@ -2113,12 +2114,68 @@ def one_step_apart(a, b):
     return sound_distance_leq1(a, b) or edit_distance_leq1(a, b)
 
 
+def word_ending(syllables):
+    """The stressed vowel and all that follows it: the part of a word that rhymes."""
+    if len(syllables) < 2:
+        return None
+    return syllables[-2][-1] + syllables[-1]
+
+
+def shape_report(content, candidate):
+    """Say how full a candidate's ending and opening already are.
+
+    `content` maps every content word to its syllables. The counts leave the
+    candidate itself out, so an existing word can be asked about too. The
+    lines are information for whoever is choosing a form; nothing here blocks.
+    """
+    syllables = syllabify(candidate) or []
+    if len(syllables) < 2:
+        return []
+    others = {
+        word: syls for word, syls in content.items() if word != candidate and syls
+    }
+    endings = Counter(
+        ending for syls in others.values() if (ending := word_ending(syls))
+    )
+    openings = Counter(syls[0] for syls in others.values())
+    onsets = Counter(syls[0][:-1] or "(none)" for syls in others.values())
+
+    def fullest(counter, shown, mark):
+        return ", ".join(mark(key) + f" {count}" for key, count in counter.most_common(shown))
+
+    def place(counter, key):
+        return 1 + sum(1 for count in counter.values() if count > counter[key])
+
+    ending = word_ending(syllables)
+    opening = syllables[0]
+    onset = opening[:-1] or "(none)"
+    lines = [
+        f"Ending -{ending}: {endings[ending]} other content word(s) end this way "
+        f"(place {place(endings, ending)} of {len(endings) + (ending not in endings)} "
+        f"endings; fullest: {fullest(endings, 5, lambda key: '-' + key)}).",
+        f"Opening {opening}-: {openings[opening]} other content word(s) begin with "
+        f"this syllable (fullest: {fullest(openings, 3, lambda key: key + '-')}).",
+        f"First sound {onset}: {onsets[onset]} other content word(s); the range runs from "
+        f"{onsets.most_common()[-1][0]} {onsets.most_common()[-1][1]} to "
+        f"{onsets.most_common(1)[0][0]} {onsets.most_common(1)[0][1]}.",
+    ]
+    return lines
+
+
 def neighbors_report(entries, candidate):
     """Print every lexicon word one sound or one letter from `candidate`."""
     phon = check_word_phonology(candidate)
     if phon:
         print(f"'{candidate}' is not phonotactically legal: {'; '.join(phon)}")
         return 1
+    for line in shape_report(
+        {
+            data["word"]: data.get("syllables", []) for rel, data in entries
+            if len(rel.parts) > 1 and rel.parts[1] == "content" and "word" in data
+        },
+        candidate,
+    ):
+        print(line)
     hits = []
     for rel, data in entries:
         w = data.get("word", "")
