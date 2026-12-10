@@ -19,6 +19,10 @@
     {
       "phi": "keritha henoi muphera phelu.",
       "translation": "The workshop has enough stock."
+    },
+    {
+      "phi": "mia ha muphera to tari.",
+      "translation": "I counted this stock."
     }
   ],
   "pillars": {

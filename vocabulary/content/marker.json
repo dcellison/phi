@@ -19,6 +19,10 @@
     {
       "phi": "mia roe lo siru runaki.",
       "translation": "I find my way using the markers."
+    },
+    {
+      "phi": "mia nia ruela siru to thinu.",
+      "translation": "I put a marker on the path."
     }
   ],
   "semantic_domains": {

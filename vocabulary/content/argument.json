@@ -20,6 +20,10 @@
     {
       "phi": "ha themone kithela nai.",
       "translation": "This argument is valid."
+    },
+    {
+      "phi": "shia ha themone to whekate.",
+      "translation": "They refuted this argument."
     }
   ],
   "pillars": {

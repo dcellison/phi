@@ -18,6 +18,10 @@
     {
       "phi": "mia roe whetha norola tawhemi.",
       "translation": "I cover the bowl with cloth."
+    },
+    {
+      "phi": "mia ri themo whetha phelu.",
+      "translation": "I have two pieces of cloth."
     }
   ],
   "semantic_domains": {

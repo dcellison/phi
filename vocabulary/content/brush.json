@@ -18,6 +18,10 @@
     {
       "phi": "mia roe phuri phanu wheshapi.",
       "translation": "I decorate the canvas with a brush."
+    },
+    {
+      "phi": "ha phuri newhu nai.",
+      "translation": "This brush is new."
     }
   ],
   "semantic_domains": {

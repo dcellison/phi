@@ -19,6 +19,10 @@
     {
       "phi": "whelina liro nai.",
       "translation": "The grass is green."
+    },
+    {
+      "phi": "mophira whelina nuola.",
+      "translation": "The sheep eats grass."
     }
   ],
   "semantic_domains": {

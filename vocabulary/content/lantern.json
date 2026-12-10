@@ -20,6 +20,10 @@
     {
       "phi": "mia whuo lumoi thalo.",
       "translation": "I walk without a lantern."
+    },
+    {
+      "phi": "phao mua ponu lumoi to thinu.",
+      "translation": "The parent put the lantern at the door."
     }
   ],
   "semantic_domains": {

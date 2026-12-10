@@ -18,6 +18,10 @@
     {
       "phi": "lopia tei norawhi whilie.",
       "translation": "The child plays until dusk."
+    },
+    {
+      "phi": "norawhi mioru to nai.",
+      "translation": "The dusk was beautiful."
     }
   ],
   "semantic_domains": {

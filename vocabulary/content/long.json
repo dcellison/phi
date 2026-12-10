@@ -19,6 +19,10 @@
     {
       "phi": "ruela laeno nai.",
       "translation": "The path is long."
+    },
+    {
+      "phi": "mia laeno nophi to theo.",
+      "translation": "I read a long story."
     }
   ],
   "semantic_domains": {

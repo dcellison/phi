@@ -21,6 +21,10 @@
     {
       "phi": "mia ha rolu somaki.",
       "translation": "I test this wheel."
+    },
+    {
+      "phi": "rolutha ri rolu phelu.",
+      "translation": "The wagon has two wheels."
     }
   ],
   "pillars": {

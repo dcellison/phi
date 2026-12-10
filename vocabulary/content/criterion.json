@@ -20,6 +20,10 @@
     {
       "phi": "ha kirema noetha nai.",
       "translation": "This criterion is essential."
+    },
+    {
+      "phi": "lo mia ri kirema phelu.",
+      "translation": "We have two criteria."
     }
   ],
   "pillars": {

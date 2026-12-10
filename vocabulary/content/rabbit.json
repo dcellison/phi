@@ -16,6 +16,10 @@
     {
       "phi": "tupiwha mua whelina tupi.",
       "translation": "The rabbit jumps in the grass."
+    },
+    {
+      "phi": "tupiwha lureko to nuola.",
+      "translation": "The rabbit ate the fruit."
     }
   ],
   "semantic_domains": {

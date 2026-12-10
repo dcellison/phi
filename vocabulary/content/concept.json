@@ -21,6 +21,10 @@
     {
       "phi": "ha remole ruka nai.",
       "translation": "This concept is complex."
+    },
+    {
+      "phi": "mia ha remole ma shelomu.",
+      "translation": "I do not understand this concept."
     }
   ],
   "pillars": {

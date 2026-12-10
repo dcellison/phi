@@ -19,6 +19,10 @@
     {
       "phi": "tupiwha mua whelina tupi.",
       "translation": "The rabbit jumps in the grass."
+    },
+    {
+      "phi": "lopia lue kerou to tupi.",
+      "translation": "The child jumped from the stone."
     }
   ],
   "semantic_domains": {

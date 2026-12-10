@@ -21,6 +21,10 @@
     {
       "phi": "ha kirema noetha nai.",
       "translation": "This criterion is essential."
+    },
+    {
+      "phi": "mia noetha tenoa phelu.",
+      "translation": "I have an essential tool."
     }
   ],
   "pillars": {
