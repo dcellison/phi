@@ -4,12 +4,6 @@ This ledger contains only questions and work that remain deliberately open or pa
 
 ## Design and language questions
 
-### A source expression inside a Phi clause
-
-Status: Answered by D179 for spoken words. The boundary rule's own wording is next.
-
-The question was whether a clearly bounded source expression may stand inside an otherwise Phi clause without becoming Phi vocabulary. D179 answers it for speech: `she … sho` quotes words of another language before a speaking verb or before the noun they name, and nothing inside the frame becomes Phi. Canon's bullet *Source material remains outside Phi* carries the exception in one clause. Still to be restated as their own decision: what remains outside (records whose written form matters, and what is too long to quote), the scope of the spoken rule of D174 now that a word can be quoted in the sentence, and the standing of an unadapted personal name inside the frame, which the maintainer has not ruled on.
-
 ### Sexual and reproductive anatomy
 
 Status: Queued as a separate scenario-led vocabulary effort.
@@ -81,6 +75,19 @@ D136 rules that a lone bare phrase before a verb is its subject and that an obje
 - `news_from_nowhere/chapter_06` 106 has a `tha` frame before `peshu`, which its entry calls intransitive while allowing reported content. The entry and the line should be read together.
 
 What brings this back: the maintainer's word that the language-level items of the November 2026 assessment are settled.
+
+### Teaching pages that state the old source boundary
+
+Status: Parked with the rest of the teaching pass. These pages say that foreign words, quotations, or unadapted names cannot stand in a Phi sentence. Since D179 and D180 they can, inside `she … sho`. Canon, the protocol, the handoff, the references, and the entries are current.
+
+- The manual: chapter 23, `01_where_source_material_lives.md` line 3 and `02_names_across_languages.md` lines 11, 13, and 17; chapter 19, `03_speech.md` line 39; `appendix_a_glossary.md` line 15. Chapter 23 teaches the whole boundary and needs a section on the frame; it does not yet show the spoken practice of D174 either.
+- The Source Material pamphlet: `00_title.md` 7, `01_four_choices.md` 10 (the four choices become five), `02_names_and_adaptation.md` 11 and 13, `04_reference_without_an_atom.md`, `07_exercises.md` 7, `08_answers.md` 5, `09_quick_reference.md` 9.
+- The Naming pamphlet: `00_title.md` 7 and 20; `01_a_name_is_a_word.md` 53 and 57; `02_the_announcing_ne.md` 7; `06_the_spoken_capital.md` 9; `09_exercises.md` 119; `10_appendix.md` 19.
+- The Spoken Punctuation pamphlet: `01_one_silent_mark.md` 38, `03_the_quotation_marks.md` 39, `10_common_errors.md` 33, `12_appendix.md` 28 and 51. The Complementizers pamphlet: `01_understanding_embedded_clauses.md`, `05_quotative_sha_sho.md`, and `07_common_errors.md`, which teach `sha … sho` as the only quotation and do not know `she`.
+- The book: `05_what_it_will_not_say.md` lines 19, 35, 37, and 69. Line 19 holds the sentence the maintainer doubted on 2026-07-13, and line 37 says `sha ... sho` gives no route around the rule.
+- The source-material paragraph in each of the eight module chapters under `manual/part7_reference/modules/` and their guides under `documents/modules/`.
+
+Pages that keep exact values outside are still right and need no change: the numbers chapter and the Ternary Numerals pamphlet (integers above 242), the words of time, the words of the exchange, the journaling page, the Short Road, and book chapter 11. They may gain one sentence saying that a figure someone spoke can be quoted.
 
 ### Teaching pages that do not yet know the naming quotation
 

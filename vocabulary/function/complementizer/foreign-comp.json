@@ -14,7 +14,7 @@
   ],
   "description": "With 'she', a speaker quotes words that are not Phi: a greeting in another language, or the name another language gives a dish. The closer is 'sho' (QUOT.COMP.CLOSE), shared with 'sha' (QUOT.COMP), which quotes Phi. Phi's sounds, spelling, and grammar stop at 'she' and resume at 'sho'; the words between are said as their own language says them.",
   "articulatory_notes": "Unvoiced air passes over the tongue blade just behind the alveolar ridge for 'sh', and the syllable opens into true-mid front unrounded 'e'.",
-  "usage_notes": "The frame stands where 'sha ... sho' stands: before a verb of speaking, signing, or hearing, or directly before a noun that the quoted words name, as in 'she croissant sho napa' (the bread called \"croissant\"). The quoted word cannot stand alone as a subject or an object; the Phi noun after 'sho' says what the thing is. In writing the quoted words keep their own spelling, and the frame ends at the first 'sho'.",
+  "usage_notes": "The frame stands where 'sha ... sho' stands: before a verb of speaking, signing, or hearing, or directly before a noun that the quoted words name, as in 'she croissant sho napa' (the bread called \"croissant\"). The quoted word cannot stand alone as a subject or an object; the Phi noun after 'sho' says what the thing is. In writing the quoted words keep their own spelling, and the frame ends at the first 'sho'. A name with no Phi form is quoted the same way. A clock time, a unit, or a price can be quoted too, as the words of whoever said them.",
   "examples": [
     {
       "phi": "shia she bonjour sho to haolu.",
@@ -27,6 +27,10 @@
     {
       "phi": "mia she croissant sho napa to nuola.",
       "translation": "I ate the bread called \"croissant\"."
+    },
+    {
+      "phi": "she Zhang Wei sho miona to shua.",
+      "translation": "The person called \"Zhang Wei\" came."
     }
   ],
   "pillars": {

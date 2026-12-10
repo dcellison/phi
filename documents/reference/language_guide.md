@@ -127,7 +127,7 @@ Phi translates a source without treating its values as permission to improve ano
 
 The work begins with a thorough search of the lexicon, compound registry, and grammar. A transparent description may keep a concept's parts visible; a recurring concept may need a new root. When Phi cannot keep a distinction whole, the notes name the distance instead of letting fluent English conceal it. The Metta Sutta tests philosophical precision, the Solarpunk Manifesto tests sustained political and cultural prose, and Aesop's fable and Schleicher's fable give Phi two familiar linguistic benchmarks.
 
-Some exact material belongs beside the Phi rather than inside it. Names, quotations, formulas, identifiers, source-script wording, and technical notation remain in the surrounding record when their exact form matters. The Phi passage may point to that record, describe it, translate it, or argue with it.
+Some exact material belongs beside the Phi rather than inside it. Names, quotations, formulas, identifiers, source-script wording, and technical notation remain in the surrounding record when their exact form matters. The Phi passage may point to that record, describe it, translate it, or argue with it. A spoken word or name of another language can also be quoted inside the sentence with `she ... sho`, before a verb of speaking or the noun it names.
 
 An answer to a source is not presented as its translation. The Ring Verse therefore remains visible beside an original Phi refusal: Tolkien's line makes its own claim, and Phi makes another. Original Phi work takes the same responsibility from the other direction. Phi comes first, and the English beneath it must say exactly what the Phi says.
 

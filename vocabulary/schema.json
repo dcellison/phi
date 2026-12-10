@@ -117,8 +117,8 @@
           "phi": {
             "type": "string",
             "minLength": 1,
-            "pattern": "^[a-z]+(?: [a-z]+)*\\.(?: [a-z]+(?: [a-z]+)*\\.)*$",
-            "description": "One or more complete Phi sentences using periods as their only punctuation."
+            "pattern": "^(?:she \\S(?:.*?\\S)? sho|[a-z]+)(?: (?:she \\S(?:.*?\\S)? sho|[a-z]+))*\\.(?: (?:she \\S(?:.*?\\S)? sho|[a-z]+)(?: (?:she \\S(?:.*?\\S)? sho|[a-z]+))*\\.)*$",
+            "description": "One or more complete Phi sentences using periods as their only punctuation. The quoted words of a she ... sho frame keep their own spelling."
           },
           "translation": {
             "type": "string",

@@ -138,7 +138,7 @@ Keep ordinary life, identity, consent, safety, testimony, and general communicat
 
 ### Source material
 
-Exact foreign wording, names in their source form, quotations, identifiers, formulas, units, medical and legal records, exact measurements, classifications, and other unassimilated artifacts remain outside Phi syntax. Phi can point to them and discuss them. Do not restore the retired guest or exact frames, and do not imply that separate presentation approves or condemns the source.
+Outside a `she … sho` quotation, exact foreign wording, names in their source form, identifiers, formulas, units, medical and legal records, exact measurements, classifications, and other unassimilated artifacts remain outside Phi syntax. Phi can point to them and discuss them. Do not restore the retired guest or exact frames, and do not imply that separate presentation approves or condemns the source.
 
 ### Refusal
 

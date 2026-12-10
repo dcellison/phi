@@ -75,4 +75,4 @@ A habit carried over from another language is something to practise out of. It i
 
 ### 5.3. Source material
 
-Unassimilated source material remains outside Phi and follows its own pronunciation, spelling, or description convention. A valid Phi-form name or newly admitted vocabulary item follows this document in full; no temporary outside token acquires Phi pronunciation merely by appearing beside a Phi passage.
+The quoted words of a `she ... sho` frame, and source material set beside a passage, follow their own pronunciation, spelling, or description convention. A valid Phi-form name or newly admitted vocabulary item follows this document in full; no outside token acquires Phi pronunciation merely by appearing in or beside a Phi passage.

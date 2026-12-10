@@ -76,7 +76,7 @@ A new word records a pillar only when its connection is direct and specific. A w
 - [ ] **Use compositional strategies**: Build complex ideas from simple roots
 - [ ] **Enable exact translation**: Concepts should carry difficult source claims without collapsing them into convenient near-synonyms
 - [ ] **Review refusals case by case**: A refusal must not obstruct care, self-identification, consent, safety, testimony, or philosophical critique
-- [ ] **Keep source artifacts outside Phi syntax**: Preserve foreign wording, source-form exact records and values, scripts, units, formulas, and identifiers in the surrounding medium while Phi points to, translates, or analyzes them; an integer from 0 through 242 may also be rendered internally when adequate
+- [ ] **Keep source artifacts outside Phi syntax**: Spoken words of another language enter a sentence only as the quoted words of a `she … sho` frame; preserve source-script text, source-form exact records and values, formulas, and identifiers in the surrounding medium while Phi points to, translates, or analyzes them; an integer from 0 through 242 may also be rendered internally when adequate
 - [ ] **Create semantic families**: Build interconnected word networks where shared roots illuminate meanings (mycelial approach)
 
 ## Word Creation Protocol
@@ -137,8 +137,8 @@ The protocol is a quality checklist, not a burden-of-proof process. Phi is a per
 
 ## Source Material Checklist
 
-- [ ] The Phi passage contains only Phi vocabulary, grammatical Phi clauses, and valid Phi-form names
-- [ ] Foreign wording, source-script names, source-form exact records, formulas, identifiers, and quotations remain visibly outside the Phi passage; internal Phi numerals do not replace a source artifact whose original form matters
+- [ ] The Phi passage contains only Phi vocabulary, grammatical Phi clauses, valid Phi-form names, and the quoted words of `she … sho` frames
+- [ ] Spoken words of another language stand only inside `she … sho`, before a verb of speaking or the noun they name; source-script text, source-form exact records, formulas, identifiers, and passages too long to quote remain visibly outside the Phi passage; internal Phi numerals do not replace a source artifact whose original form matters
 - [ ] The source artifact retains its own spelling, script, punctuation, notation, version, and provenance where those properties matter
 - [ ] The Phi account identifies what it is pointing to and does not claim that its analysis exhausts the source concept
 - [ ] Separate presentation is described as a boundary of language, not approval, condemnation, stigma, or loss of precision
@@ -155,7 +155,7 @@ The protocol is a quality checklist, not a burden-of-proof process. Phi is a per
 - [ ] A retired content form may be chosen as a name without regaining its former gloss or returning to the lexicon
 - [ ] Any otherwise valid four-syllable form is accepted without consulting lexical retirement or migration history
 - [ ] It is not rejected merely for lexical edit-distance proximity; real referential confusion is handled by clarification, as with shared human names
-- [ ] A preferred name with five or more syllables, multiple tokens, a non-Phi shape, or dependence on another script remains outside the Phi passage unless the bearer or naming community accepts another valid onym
+- [ ] A preferred name with five or more syllables, multiple tokens, a non-Phi shape, or dependence on another script has no Phi form unless the bearer or naming community accepts another valid onym; without one it is quoted with `she … sho` before a noun (`she Zhang Wei sho miona`)
 - [ ] Run `python3 scripts/validate_examples.py name <form>` before publishing the name; the command must accept its shape and confirm that it does not match a current function or other non-content word
 
 ## Grammar Amendment Boundary
