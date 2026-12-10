@@ -19,6 +19,10 @@
     {
       "phi": "no ponu tapu.",
       "translation": "Close the door."
+    },
+    {
+      "phi": "lohau mua ponu whano.",
+      "translation": "The dog stands at the door."
     }
   ],
   "semantic_domains": {

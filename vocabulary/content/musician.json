@@ -18,6 +18,10 @@
     {
       "phi": "sulai kuma whilie.",
       "translation": "The musician plays the drum."
+    },
+    {
+      "phi": "sulai mua silawho menui.",
+      "translation": "The musician lives in the village."
     }
   ],
   "semantic_domains": {

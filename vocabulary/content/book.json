@@ -17,6 +17,10 @@
     {
       "phi": "mia shelu theo.",
       "translation": "I read a book."
+    },
+    {
+      "phi": "ha shelu serao nai.",
+      "translation": "This book is old."
     }
   ],
   "pillars": {

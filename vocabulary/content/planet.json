@@ -18,6 +18,10 @@
     {
       "phi": "ne muila nowhari nai.",
       "translation": "Earth is a planet."
+    },
+    {
+      "phi": "mia sui shero nowhari to nila.",
+      "translation": "I saw a planet during the night."
     }
   ],
   "semantic_domains": {

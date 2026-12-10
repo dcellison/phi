@@ -20,6 +20,10 @@
     {
       "phi": "mia mua maewho whano.",
       "translation": "I stand at the threshold."
+    },
+    {
+      "phi": "lohau nia maewho nulae.",
+      "translation": "The dog sleeps on the threshold."
     }
   ],
   "semantic_domains": {

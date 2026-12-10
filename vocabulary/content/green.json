@@ -14,6 +14,10 @@
     {
       "phi": "whelina liro nai.",
       "translation": "The grass is green."
+    },
+    {
+      "phi": "lopia liro lirowha to nila.",
+      "translation": "The child saw a green leaf."
     }
   ],
   "semantic_domains": {

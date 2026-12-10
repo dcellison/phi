@@ -366,6 +366,30 @@
           "finding": "A `tha` frame held two sentences, `li` stood on a quantity, and a degree particle stood on a preposition."
         }
       ]
+    },
+    {
+      "id": "new_dictionary_examples_d188",
+      "label": "New dictionary examples",
+      "decision": "D188",
+      "units": 95,
+      "read": "Ninety-five new example sentences, one for each entry whose only example also served another entry, were read by four fresh readers, two for each half, from the Phi, a gloss line, and the compact lexicon alone. Every first reading matched the stored English apart from articles. Five sentences were revised after that reading, three for the findings below and two that the readers had taken rightly but with less confidence, and a fifth fresh reader read the revised five; all five first readings matched.",
+      "findings": [
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "`helone ha mokanu ma theare.` made a disease the object of `theare` (heal). Both readers took the sense and both noted that the entry gives the affected person or tissue as what is healed."
+        },
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "`su thia towhe nulae.` used `towhe` (well) as a manner word before the verb. Both readers took the sense and both noted that the entry gives it as a predicate with `nai` or a quality noun with `phaelo`."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "`mia noetha tenoa phelu.` had stored English with a plural, tools, where the Phi marks no number; both readers wrote one tool."
+        }
+      ]
     }
   ]
 }

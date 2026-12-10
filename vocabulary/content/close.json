@@ -19,6 +19,10 @@
     {
       "phi": "no ponu tapu.",
       "translation": "Close the door."
+    },
+    {
+      "phi": "howheli ponu to tapu.",
+      "translation": "The wind closed the door."
     }
   ],
   "pillars": {

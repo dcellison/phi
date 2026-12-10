@@ -19,6 +19,10 @@
     {
       "phi": "kalora rolutha natu.",
       "translation": "The horse pulls the wagon."
+    },
+    {
+      "phi": "lo mia rolutha to nuawhe natu.",
+      "translation": "We pulled the wagon together."
     }
   ],
   "semantic_domains": {

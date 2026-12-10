@@ -21,6 +21,10 @@
     {
       "phi": "ha thesori ha sherewha panoru.",
       "translation": "This evidence supports this claim."
+    },
+    {
+      "phi": "lo mia thesori to sholei.",
+      "translation": "We gathered evidence."
     }
   ],
   "pillars": {

@@ -44,7 +44,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | Relator repairs, first round | D124 | 16 |  |  | 1 |  |  | 2 |  | 3 | 18.8 |
 | Relator repairs, second round | D127 | 35 |  |  |  |  |  |  | 9 | 9 | 25.7 |
 | News from Nowhere, chapter 1 | D129 | 77 | 1 |  |  | 1 |  | 3 |  | 5 | 6.5 |
-| **All runs** | | 2,102 | 15 | 70 | 14 | 6 | 46 | 34 | 10 | 195 | at least 9.3 |
+| New dictionary examples | D188 | 95 |  |  |  |  | 2 | 1 |  | 3 | 3.2 |
+| **All runs** | | 2,197 | 15 | 70 | 14 | 6 | 48 | 35 | 10 | 198 | at least 9.0 |
 
 ## The findings
 
@@ -201,3 +202,13 @@ D129. Three fresh readers derived all seventy-seven units and a fourth checked t
 | role | 1 | A relative clause about the rope-supported bridge read both ways. |
 | time | 1 | A relative clause's tense said "had stood" where the source says "was standing". |
 | other | 3 | A `tha` frame held two sentences, `li` stood on a quantity, and a degree particle stood on a preposition. |
+
+### New dictionary examples
+
+D188. Ninety-five new example sentences, one for each entry whose only example also served another entry, were read by four fresh readers, two for each half, from the Phi, a gloss line, and the compact lexicon alone. Every first reading matched the stored English apart from articles. Five sentences were revised after that reading, three for the findings below and two that the readers had taken rightly but with less confidence, and a fifth fresh reader read the revised five; all five first readings matched.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| word sense | 1 | `helone ha mokanu ma theare.` made a disease the object of `theare` (heal). Both readers took the sense and both noted that the entry gives the affected person or tissue as what is healed. |
+| word sense | 1 | `su thia towhe nulae.` used `towhe` (well) as a manner word before the verb. Both readers took the sense and both noted that the entry gives it as a predicate with `nai` or a quality noun with `phaelo`. |
+| other | 1 | `mia noetha tenoa phelu.` had stored English with a plural, tools, where the Phi marks no number; both readers wrote one tool. |

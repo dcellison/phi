@@ -19,6 +19,10 @@
     {
       "phi": "pheralu lepa.",
       "translation": "Rain falls."
+    },
+    {
+      "phi": "lirowha lue shiro to lepa.",
+      "translation": "The leaf fell from the tree."
     }
   ],
   "semantic_domains": {

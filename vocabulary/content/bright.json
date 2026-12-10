@@ -20,6 +20,10 @@
     {
       "phi": "sileta kerui nai.",
       "translation": "The sun is bright."
+    },
+    {
+      "phi": "mia kerui silero to nila.",
+      "translation": "I saw a bright star."
     }
   ],
   "semantic_domains": {

@@ -19,6 +19,10 @@
     {
       "phi": "mia kau silawho whepu.",
       "translation": "I go to the village."
+    },
+    {
+      "phi": "melu phoe horathe to whepu.",
+      "translation": "The friend left before dawn."
     }
   ],
   "semantic_domains": {

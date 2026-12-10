@@ -20,6 +20,10 @@
     {
       "phi": "ha mokanu nurawhi nai.",
       "translation": "This disease is chronic."
+    },
+    {
+      "phi": "lo mia ha mokanu to shareo.",
+      "translation": "We discussed this disease."
     }
   ],
   "semantic_domains": {

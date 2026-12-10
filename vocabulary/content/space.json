@@ -18,6 +18,10 @@
     {
       "phi": "ha tholu nuelo nai.",
       "translation": "This space is dark."
+    },
+    {
+      "phi": "ha tholupi henoi tholu phelu.",
+      "translation": "This room has enough space."
     }
   ],
   "semantic_domains": {

@@ -19,6 +19,10 @@
     {
       "phi": "ha tholu nuelo nai.",
       "translation": "This space is dark."
+    },
+    {
+      "phi": "mia muo nuelo tholupi to whepu.",
+      "translation": "I went into the dark room."
     }
   ],
   "semantic_domains": {

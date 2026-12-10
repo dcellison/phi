@@ -21,6 +21,10 @@
     {
       "phi": "mia ha keli thiranu.",
       "translation": "I maintain this device."
+    },
+    {
+      "phi": "ha keli kau thepalu phialu kolame.",
+      "translation": "This device carries water to the garden."
     }
   ],
   "semantic_domains": {
