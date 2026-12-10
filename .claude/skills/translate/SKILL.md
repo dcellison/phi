@@ -171,6 +171,7 @@ Notes and gap logs state the translation's current reasoning. They are never a c
 - Invoke the actual Humanizer skill on new or changed reader-facing prose before committing. Derived English receives its Humanizer pass from the anonymous packets. Intros, notes, and gap logs receive their own pass after assembly. Never alter Phi, exact gloss, or source quotation for style.
 - In the PR body, record the Phi freeze SHA-256, batch manifest, independently audited units, deterministic sample, resolved semantic disagreements, and any unit-scoped retry. Confirm that the source and earlier English remained hidden throughout derivation and audit.
 - Update `project/translation_process_status.json`, regenerate the readable ledger with `python3 scripts/translation_process_status.py --write`, and run its `--check` mode. Record the aligned-layer SHA-256 as well as the Phi freeze so a later hand edit to the gloss, English, or citations cannot retain certification unnoticed.
+- Enter every disagreement the source-blind readers exposed in `project/derivation_findings.json` before repairing it: the run for this work, the cause (role, referent, attachment, time, word sense, or other), a count, and one sentence on what was read and what was meant. A reader's own slip in English counts, under other. Then run `python3 scripts/derivation_ledger.py --write` and its `--check` mode (D176).
 - Work on a branch, open a PR, flag judgement calls explicitly in the body, and wait for merge before cleaning up.
 
 ## Worked example

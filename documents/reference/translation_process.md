@@ -195,6 +195,13 @@ python3 scripts/translation_process_status.py --write
 python3 scripts/translation_process_status.py --check
 ```
 
+Every disagreement the source-blind readers expose is also a measurement of how the Phi was understood. Before repairing one, enter it in `project/derivation_findings.json` under the run for this work, with its cause (role, referent, attachment, time, word sense, or other) and one sentence saying what was read and what was meant. A reader's slip in English where the Phi was sound is entered too, under other. Then regenerate the [derivation ledger](../evaluation/derivation_ledger.md), which gives the rate for every hundred units read:
+
+```bash
+python3 scripts/derivation_ledger.py --write
+python3 scripts/derivation_ledger.py --check
+```
+
 Certification records how a particular published version was made. It does not make the translation immune to criticism. A later fidelity finding may reopen the Phi, but it must also reopen everything downstream of the Phi.
 
 ## Scope

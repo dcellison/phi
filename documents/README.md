@@ -37,6 +37,7 @@ The [grammar index](grammar/) leads to the authoritative machinery references an
 | [Language assessment](evaluation/language_assessment.md) | Current assessment of learnability, expressive coverage, comparisons, and remaining risks. |
 | [Active text corpus review](evaluation/active_text_corpus_review.md) | Review method, completed decisions, narrow dependency repairs, and status for each work on the literary shelf. |
 | [Isolated translation certification](evaluation/translation_process_status.md) | Complete machine-checked queue showing which translations have passed the isolated process. |
+| [Source-blind derivation ledger](evaluation/derivation_ledger.md) | Every finding a source-blind reader has exposed, sorted by cause, with a rate for each run. Generated from `project/derivation_findings.json`. |
 | [Active teaching corpus review](evaluation/active_teaching_corpus_review.md) | Contextual review method and file-by-file status for the manual, primer, pamphlets, and current project documents. |
 | [Lexicon expansion survey](evaluation/lexicon_expansion_survey.md) | Current vocabulary coverage review and corpus-led admission priorities. |
 | [Content vocabulary scenario tests](evaluation/content_vocabulary_scenario_tests.md) | Practical tests for unresolved content distinctions before a decision to compose, coin, or defer them. |

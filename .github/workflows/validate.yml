@@ -67,6 +67,11 @@ jobs:
       - name: Check articulatory notes are generated from the spelling
         run: python3 scripts/generate_articulatory_notes.py --check
 
+      - name: Check the source-blind derivation ledger
+        run: |
+          python3 scripts/derivation_ledger.py --check
+          python3 scripts/test_derivation_ledger.py
+
       - name: Check generated reference is in sync with vocabulary
         run: |
           python3 scripts/generate_reference.py
