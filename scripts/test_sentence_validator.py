@@ -256,6 +256,16 @@ class SentenceParserTest(unittest.TestCase):
         self.assertInvalid("pi lu pheralu lepa. lo mia therilu.", "PHS051")
         self.assertInvalid("he mia pelori nai.", "PHS030")
         self.assertInvalid("lu pheralu lepa.", "PHS031")
+        # A condition governs the next sentence; more consequences join it.
+        self.assertValid("lu pheralu lepa. lo mia so thalo nela lo mia so hola.")
+        self.assertValid("lu pheralu lepa sola howheli kema nai. lo mia mua whomu so manolu.")
+        self.assertValid("lu pheralu lepa. re thia so shua.")
+        self.assertInvalid(
+            "lu pheralu lepa. lu howheli kema nai. lo mia mua whomu so manolu.", "PHS030"
+        )
+        # Inside a frame the pair stands whole, with its period.
+        self.assertValid("shia tha lu pheralu lepa. lo mia so thalo tho to haolu.")
+        self.assertValid("mia phe lu pheralu lepa. thia so shua pho ma sano.")
         self.assertInvalid("mia theo lila mia shonela.", "PHS061")
         self.assertInvalid("re thia hina nila.", "PHS055")
 

@@ -195,6 +195,12 @@ An embedded content question contains one gap-word. A second unknown takes a coo
 
 ---
 
+## A condition inside a frame
+
+A `lu` condition and its consequence are two sentences, and inside a frame they stay two: the period stands between them and the closer follows the consequence. `shia tha lu pheralu lepa. lo mia so thalo tho to haolu.` is "they said that if it rains we will walk". The same holds inside `phe ... pho` and `sha ... sho`.
+
+---
+
 ## Source material and names
 
 Every complementizer but `she` frames Phi. `she ... sho` quotes spoken words of another language, a personal name with no Phi form among them. Source-script text, source-form exact values and records, identifiers, formulas, and passages too long to quote remain outside Phi syntax and appear separately through the surrounding document, interface, or conversation. Exact integers from 0 through 242 may also be rendered with internal Phi numerals when that representation is adequate. Phi can refer to a separately presented record, translate its meaning with `tha ... tho`, or quote grammatical Phi with `sha ... sho`, but no outside token occupies a nominal position merely because it is printed beside Phi.
