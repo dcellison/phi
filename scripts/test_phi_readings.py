@@ -89,6 +89,17 @@ class ReadingCounterTests(unittest.TestCase):
             [(part.text, part.conservative) for part in parts],
         )
 
+    def test_a_quotation_before_a_noun_stays_in_that_nouns_phrase(self):
+        result = self.counter.analyse("lopia sha lumeo sho phelui to theo.")
+        clause = result.clauses[0]
+        self.assertEqual(
+            ["[lopia] [sha lumeo sho phelui]", "[lopia sha lumeo sho phelui]"],
+            clause.divisions,
+        )
+        self.assertNotIn("[lopia sha lumeo sho] [phelui]", clause.divisions)
+        # A quotation with no noun after it is still a phrase of its own.
+        self.assertEqual((1, 1), self.counts("shia sha lia sho to haolu."))
+
     def test_opener_what_if_closes_the_seam_before_a_slot_two_word(self):
         self.assertEqual((2, 2), self.counts("phao ha shelu theo."))
         strict = ReadingCounter(openers=frozenset({"ha", "ra", "lo"}))

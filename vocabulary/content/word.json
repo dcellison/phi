@@ -14,11 +14,15 @@
   ],
   "description": "One conventional unit of a language is a 'phelui' (word), with a form and a shared lexical or grammatical use. The noun can also refer to particular wording when several words are gathered as 'lo phelui' (words). 'shemui' (utter) produces a bounded stretch of wording, while a word remains the unit being used or discussed.",
   "articulatory_notes": "Unvoiced breath passes between the two lips for 'ph', with the teeth clear of the lip, and the syllable opens into true-mid front unrounded 'e'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed high back rounded 'u'. High front unrounded 'i' takes a syllable of its own, with no glide across the 'u.i' hiatus.",
-  "usage_notes": "Exact spoken words can stand inside 'sha ... sho'. In metalinguistic use, a Phi form remains lowercase and can be discussed as a 'phelui' without turning its English gloss into part of the Phi sentence.",
+  "usage_notes": "A word under discussion stands inside 'sha ... sho' directly before 'phelui': 'sha shea sho phelui' is the word \"shea\". The quoted form stays lowercase, and its English gloss stays out of the Phi sentence.",
   "examples": [
     {
       "phi": "mia ha phelui sano.",
       "translation": "I know this word."
+    },
+    {
+      "phi": "lopia sha shea sho phelui to thekiro.",
+      "translation": "The child wrote the word \"shea\"."
     }
   ],
   "pillars": {

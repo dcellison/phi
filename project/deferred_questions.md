@@ -84,6 +84,12 @@ D136 rules that a lone bare phrase before a verb is its subject and that an obje
 
 What brings this back: the maintainer's word that the language-level items of the November 2026 assessment are settled.
 
+### Teaching pages that do not yet know the naming quotation
+
+Status: Parked with the rest of the teaching pass.
+
+D178 lets `sha … sho` stand directly before a noun and describe it. Canon, the three entries, the complementizer reference, and the quick reference teach it. No teaching page says the opposite, and none shows the construction yet: manual chapter 19 (`03_speech.md`), the Spoken Punctuation pamphlet (`03_the_quotation_marks.md`, whose line 15 speaks of the matrix predicate as what follows `sho`), the Naming pamphlet, and the primer lesson that introduces quotation (`21_the_elders_story.md`).
+
 ### Teaching pages that do not yet know the lone-phrase rule
 
 Status: Parked with the rest of the teaching pass, by the maintainer's instruction of 2026-11-24.

@@ -282,6 +282,19 @@ class SentenceParserTest(unittest.TestCase):
         self.assertInvalid("mia sha kia sho remo.", "PHS081")
         self.assertValid("shia sha mia kumoli nai sho to manushi.")
 
+    def test_a_quotation_directly_before_a_noun_names_it(self):
+        self.assertValid("mia sha lumeo sho phelui sano.")
+        self.assertValid("sha lumeo sho phelui lumeo reo.")
+        self.assertValid("mia ha sha lumeo sho phelui sano.")
+        # The noun's clause may still have a speaking verb of its own.
+        self.assertValid("shia sha lia sho phelui to haolu.")
+        # With no noun after the closer, the verb must be one of speaking.
+        self.assertInvalid("mia sha lumeo sho sano.", "PHS081")
+        # A describing word between the closer and the noun breaks the link.
+        self.assertInvalid("mia sha lumeo sho thiku phelui sano.", "PHS081")
+        # The noun does not become the predicate.
+        self.assertInvalid("mia sha lumeo sho phelui.", "PHS070")
+
     def test_slot_two_and_quantity_errors(self):
         self.assertInvalid("lo ha melu shua.", "PHS111")
         self.assertInvalid("lo ha likori nolika phirae nai.", "PHS111")
