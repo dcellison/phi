@@ -1641,6 +1641,16 @@ def structured_example_errors(
         )
         return errors
 
+    # No word stands beside itself (canon). The texts are tracked by the
+    # order ledger until they are swept; a dictionary example may not do it.
+    for sentence in phi.split("."):
+        words = sentence.split()
+        for first, second in zip(words, words[1:]):
+            if first == second:
+                errors.append(
+                    f"{label}: '{first}' stands directly beside itself "
+                    "(canon: no word stands beside itself)"
+                )
     for frame_error in complement_frame_errors(phi, pos_by_word):
         errors.append(f"{label}: {frame_error}")
     for frame_error in slot0_frame_errors(phi):

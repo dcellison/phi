@@ -110,6 +110,7 @@ ADVISORY_QUOTE_PERIOD = "PHL003"
 ADVISORY_FRONTED_ADJUNCT = "PHL004"
 ADVISORY_PAST_CONDITION = "PHL005"
 ADVISORY_INTRANSITIVE_OBJECT = "PHL006"
+ADVISORY_REPEATED_WORD = "PHL007"
 
 
 @dataclass(frozen=True)
@@ -1773,6 +1774,19 @@ class PhiParser:
                         "a period stands between this word and sho; the closer "
                         "follows the last quoted word directly",
                         max(closer - 2, opener),
+                    )
+                )
+        # No word stands beside itself (canon). Within a sentence, a word
+        # directly after the same word is a fault with no second reading.
+        for index in range(1, len(self.tokens)):
+            word = self._word(index)
+            if word != "." and word == self._word(index - 1):
+                found.append(
+                    Diagnostic(
+                        ADVISORY_REPEATED_WORD,
+                        f"'{word}' stands directly beside itself; an opener (tu, ku, hu), "
+                        "miso or hia, a kinship word, or a recast sentence keeps the two apart",
+                        index,
                     )
                 )
         return self._deduplicate(sorted(found, key=lambda item: item.token_index))

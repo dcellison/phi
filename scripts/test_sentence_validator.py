@@ -292,6 +292,34 @@ class SentenceParserTest(unittest.TestCase):
         self.assertInvalid("mia sha kia sho remo.", "PHS081")
         self.assertValid("shia sha mia kumoli nai sho to manushi.")
 
+    def test_a_word_beside_itself_is_reported_and_an_opener_clears_it(self):
+        for text, word in (
+            ("shia shia whomu to nila.", "shia"),
+            ("whu naphe naphe howhela.", "naphe"),
+            ("mia tha tha shia so ma shua tho po nai tho remo.", "tha"),
+            ("mia remo remo.", "remo"),
+        ):
+            with self.subTest(text=text):
+                self.assertAdvisories(text, [("PHL007", word)])
+        for text in (
+            "shia miso whomu to nila.",
+            "whu naphe ku naphe howhela.",
+            "mia tha tu tha shia so ma shua tho po nai tho remo.",
+            "mia remo hu remo.",
+            "whu tu whu mia lothea miona to kealo nophi mioru nai.",
+            "ne tupiwha ku tupiwha nai.",
+            "mia phao tenere ha whomu to lorima.",
+            "whu mia melu phelu melu to shua.",
+        ):
+            with self.subTest(text=text):
+                result = self.assertValid(text)
+                self.assertNotIn("PHL007", [item.code for item in result.advisories])
+        # A period ends the sentence, and quoted foreign words are not Phi.
+        for text in ("shia sha lia. lia sho to haolu.", "shia she bye bye sho to haolu."):
+            with self.subTest(text=text):
+                result = self.assertValid(text)
+                self.assertNotIn("PHL007", [item.code for item in result.advisories])
+
     def test_tu_opens_the_subject_and_its_clause(self):
         self.assertValid("tu lopia to nila.")
         self.assertValid("pheo melu to kamo tu lo mia to nuola.")

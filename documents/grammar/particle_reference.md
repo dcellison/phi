@@ -484,6 +484,24 @@ REL SBJ 1SG see person come.
 ```
 **Note**: `tu` and `ku` may stand in one clause: `tu phao ku lopia shelu theo.` (The parent reads the child's book.) By sound `tu` is one step from `ku` and from `ta` (canon: *`tu` opens the subject*).
 
+### Keeping a word from itself
+
+No Phi word stands directly beside itself (canon: *No word stands beside itself*). Where two phrases would bring the same word together, the opener of the second phrase stands between them: `tu` before a subject, `ku` before an object or complement, `hu` before the verb.
+```
+whu naphe ku naphe howhela.
+REL help OBJ help receive.
+(One who helps receives help.)
+
+whu tu whu mia lothea miona to kealo nophi mioru nai.
+REL SBJ REL 1SG love person PST create story beautiful be.
+(The story that the person whom I love created is beautiful.)
+
+mia remo hu remo.
+1SG think PRED think.
+(I think a thought.)
+```
+A pronoun that would repeat takes `miso` or `hia` in its second place, and kinship uses `tenere` (grandparent) in place of a stacked `phao`.
+
 ### Number
 
 #### `lo` - Plural Marker (PL)
