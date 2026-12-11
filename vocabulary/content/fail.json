@@ -22,8 +22,8 @@
       "translation": "This component failed."
     },
     {
-      "phi": "ha monaki to ke thonuki.",
-      "translation": "This component failed, I infer."
+      "phi": "luma nuelo nai. ha monaki to ke thonuki.",
+      "translation": "The lamp is dark. This component failed, I infer."
     }
   ],
   "semantic_domains": {

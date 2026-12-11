@@ -22,8 +22,8 @@
       "translation": "The parent smiles."
     },
     {
-      "phi": "phao hi seniku.",
-      "translation": "The parent smiles; I see it."
+      "phi": "lopia tha phao to ma seniku tho to haolu. phao to hi seniku.",
+      "translation": "The child said that the parent had not smiled. The parent smiled; I saw it."
     }
   ],
   "semantic_domains": {

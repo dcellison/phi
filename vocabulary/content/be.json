@@ -34,8 +34,8 @@
       "translation": "My parent is a poet."
     },
     {
-      "phi": "shelira mioru ti nai.",
-      "translation": "The forest is beautiful, by report."
+      "phi": "mia ra shelira ki ma nila. ra shelira mioru ti nai.",
+      "translation": "I have not seen that forest. That forest is beautiful, by report."
     }
   ],
   "semantic_domains": {

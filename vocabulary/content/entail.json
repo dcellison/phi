@@ -23,8 +23,8 @@
       "translation": "This premise entails this conclusion."
     },
     {
-      "phi": "ha mothime ha remuma ke natheri.",
-      "translation": "This premise entails this conclusion, I infer."
+      "phi": "mia ha themone ki ma theo. ha mothime ha remuma ti natheri.",
+      "translation": "I have not read this argument. This premise entails this conclusion, by report."
     }
   ],
   "pillars": {

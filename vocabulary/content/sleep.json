@@ -22,8 +22,8 @@
       "translation": "The cat is sleeping."
     },
     {
-      "phi": "misheko si ke nulae.",
-      "translation": "The cat is sleeping, I infer."
+      "phi": "whomu maeli nai. lopia si ke nulae.",
+      "translation": "The home is quiet. The child is sleeping, I infer."
     }
   ],
   "semantic_domains": {

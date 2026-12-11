@@ -8,7 +8,7 @@
 # The ledger is a measurement. It blocks no coinage.
 #
 # content words: 1226
-# never used: 163 (base 151, module 12)
+# never used: 158 (base 147, module 11)
 #
 # Columns: word, gloss, part of speech, modules (or base).
 
@@ -33,13 +33,11 @@ keshoa	reptile	noun	base
 kesiri	shrink	verb	base
 ketumi	hiccup	verb	base
 kewhati	thorn	noun	base
-kima	scribe	noun	work-craft-and-repair
 kitenu	corner	noun	base
 kiwhate	bite	verb	base
 koremu	bark	noun	base
 kothe	problem	noun	base
 kurona	horn	noun	base
-lakari	map	noun	base
 lerasu	cruel	adjective	base
 lina	string (instrument)	noun	base
 loetha	open (receptive)	adjective	base
@@ -86,7 +84,6 @@ nuwhesu	mucus	noun	base
 nuwhoe	stage	noun	base
 pareshi	cliff	noun	base
 pemuki	pig	noun	base
-penuwha	page	noun	base
 peshuma	buttocks	noun	base
 phaewhi	studio	noun	work-craft-and-repair
 phamo	console	verb	base
@@ -110,7 +107,6 @@ renoa	liberate	verb	base
 rese	sort	noun	base
 rikina	twist	verb	base
 ripati	ladder	noun	base
-riti	line	noun	base
 roena	copper	noun	base
 romishe	contemplate	verb	base
 rumeka	belch	verb	base
@@ -161,7 +157,6 @@ tipika	fingernail	noun	base
 tiroe	instant	noun	base
 tiroha	daytime	noun	base
 tisharu	puncture	verb	base
-toloi	messenger	noun	base
 tomewhu	urine	noun	medical-and-bodily-care
 tumana	bend	verb	base
 tumaru	difficult	adjective	base
