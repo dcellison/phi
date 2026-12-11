@@ -130,6 +130,16 @@ Older slips that no ruling waits on:
 
 The assessment's sections 6.1 and 6.2 hold the fuller count for the sweep's scope: eighteen statements and twenty-six untaught rulings in manual chapters 9 to 20, sixty-four lines in the primer and the entry pages, and six statements in manual chapter 23.
 
+### What the primer is for (decided 2026-12-11, D202)
+
+The primer was built to teach every particle and no longer does. The December 2026 assessment (section 6.2) found that a learner who finishes it has never met a content question, a name that is not Phi-shaped, the openers `ku`, `tu`, and `hu`, the clause relators, or `hia` and `miso`, and it set out three courses. The maintainer chose on 2026-12-11. No primer work starts until he opens the sweep; this is the plan the sweep follows when he does.
+
+- **Into the ladder:** the question words (`sua`, `hina`, `wheno`, `kua`, `misa`, `thela`, `ria`) and names, with `she … sho` and how to say one's own name. A beginner needs these on the first day.
+- **The rest of the ladder stays as it is**, corrected by the sweep: the lines listed in this file, the four signposts that still say the course ends at chapter 24, and the four pointers to the wrong manual chapter.
+- **A graded bridge from chapter 30 to the first text** carries what the ladder does not teach: the openers with their two reading rules, the clause relators (because, after, before, while, although, in order to, until), `hia`, `miso`, and `riso`. The assessment noted that *The Mended Wall* already opens with the primer's own storm, wall, parent, and cat in sentences under five words, and that the primer never mentions it.
+
+Not decided: where in the thirty chapters the question words and names go, whether the bridge is a new part of the primer or a separate page, and whether the primer gains exercises or a cumulative word list.
+
 ### Text lines awaiting the ordinary-words sweep
 
 Status: Parked by the maintainer's instruction of 2026-11-24 that the language is settled first and the texts are swept once afterwards.
