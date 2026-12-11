@@ -601,6 +601,86 @@ def lexical_relation_errors(entries):
     return errors, warnings
 
 
+# A sound note records a kinship or a designed contrast with another Phi
+# word (canon, *A kinship in sound is three sounds or a designed set*).
+# Sets designed together are listed here; a word in one may carry a note
+# although no named word shares three sounds in a row with it.
+SOUND_SETS = (
+    # kin by design
+    frozenset({"sulae", "sukaro", "suloru", "sumeri"}),
+    frozenset({"lima", "liona", "lioru", "limu"}),
+    frozenset({"mua", "mue", "muo"}),
+    frozenset({"mia", "thia", "shia", "hia"}),
+    frozenset({"miso", "riso"}),
+    frozenset({"ta", "ri", "ria", "riso", "tari"}),
+    frozenset({"reo", "relo"}),
+    frozenset({"theo", "thekiro"}),
+    frozenset({"theli", "theula"}),
+    frozenset({"phisu", "sheno", "shorela", "shekoi", "shelao", "thelao",
+               "whekai"}),
+    # contrasts and mirrors by design
+    frozenset({"hune", "somo", "lahi"}),
+    frozenset({"neo", "noe"}),
+    frozenset({"pheo", "phoe"}),
+    frozenset({"saphei", "nulo"}),
+    frozenset({"kesiri", "murase"}),
+    frozenset({"naropu", "turelo"}),
+    frozenset({"sephaki", "rishonu"}),
+    frozenset({"thirulo", "koewhi"}),
+    frozenset({"rilano", "nawho", "nawheso"}),
+)
+SOUND_KINSHIP_FLOOR = 3
+
+
+def word_sounds(word):
+    """The sounds of a Phi word in order, each fricative digraph as one."""
+    return re.findall("|".join(DIGRAPHS) + "|[a-z]", word)
+
+
+def shared_sound_run(first, second):
+    """The longest run of sounds that stands in both words."""
+    a, b = word_sounds(first), word_sounds(second)
+    best = 0
+    for i in range(len(a)):
+        for j in range(len(b)):
+            k = 0
+            while i + k < len(a) and j + k < len(b) and a[i + k] == b[j + k]:
+                k += 1
+            best = max(best, k)
+    return best
+
+
+def sound_note_errors(entries):
+    """Check that each `sound_symbolism` note has something to record.
+
+    The note must name a lexicon word that shares at least three sounds
+    in a row with the entry's word, or the entry's word must belong to a
+    set in SOUND_SETS. One shared syllable, a shared consonant, or a
+    particle heard inside the word is too small a likeness."""
+    words = {data.get("word") for _, data in entries}
+    errors = []
+    for rel, data in entries:
+        note = data.get("sound_symbolism")
+        word = data.get("word", "")
+        if not note or not word:
+            continue
+        if any(word in group for group in SOUND_SETS):
+            continue
+        named = {
+            other for other in re.findall(r"'([a-z]+)'", note)
+            if other in words and other != word
+        }
+        if any(shared_sound_run(word, other) >= SOUND_KINSHIP_FLOOR
+               for other in named):
+            continue
+        errors.append(
+            f"{rel}: sound_symbolism names no word that shares "
+            f"{SOUND_KINSHIP_FLOOR} sounds in a row with '{word}', and "
+            f"'{word}' is in no designed set; remove the note or name the kin"
+        )
+    return errors
+
+
 def cited_gloss_present(gloss, paren):
     """True when a parenthetical cites the gloss as whole words. A
     substring test would accept (meaning) for the gloss 'mean'."""
@@ -710,6 +790,7 @@ def check_lexicon(entries):
     relation_errors, relation_warnings = lexical_relation_errors(entries)
     errors.extend(relation_errors)
     warnings.extend(relation_warnings)
+    errors.extend(sound_note_errors(entries))
 
     # Phi examples quoted inside JSON prose fields must use real words
     # in canon Slot 1 order, and single-word citations "'word' (gloss)"

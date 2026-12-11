@@ -541,6 +541,39 @@ class VocabularySchemaTests(unittest.TestCase):
         self.assertFalse(present("fall-short", "falls-short"))
         self.assertFalse(present("born", "be-born"))
 
+    def test_sound_note_needs_three_shared_sounds_or_a_designed_set(self):
+        def entry(word, note=None):
+            data = {"word": word}
+            if note:
+                data["sound_symbolism"] = note
+            return (f"vocabulary/content/{word}.json", data)
+
+        self.assertEqual(validate_examples.word_sounds("phiwhapi"),
+                         ["ph", "i", "wh", "a", "p", "i"])
+        self.assertEqual(validate_examples.shared_sound_run("lumeo", "lumae"), 3)
+        self.assertEqual(validate_examples.shared_sound_run("herani", "helui"), 2)
+        # three sounds in a row with a named word
+        self.assertEqual(validate_examples.sound_note_errors([
+            entry("lumeo", "Close to 'lumae' (end)."), entry("lumae"),
+        ]), [])
+        # one shared syllable is too little
+        errors = validate_examples.sound_note_errors([
+            entry("herani", "Breathy 'he' recalls 'helui' (change)."),
+            entry("helui"),
+        ])
+        self.assertTrue(any("shares 3 sounds" in error for error in errors))
+        # a particle heard inside the word is too little
+        errors = validate_examples.sound_note_errors([
+            entry("hasi", "The last syllable echoes 'si'."), entry("si"),
+        ])
+        self.assertEqual(len(errors), 1)
+        # a word of a designed set passes without a three-sound kin
+        self.assertEqual(validate_examples.sound_note_errors([
+            entry("sukaro", "With 'sulae' (warm) on 'su'."), entry("sulae"),
+            entry("saphei", "Shares no syllable with 'nulo' (deep)."),
+            entry("nulo"),
+        ]), [])
+
     def test_contained_words_are_found_at_syllable_boundaries(self):
         pairs = validate_examples.contained_word_pairs({
             "kanu": ["ka", "nu"],
