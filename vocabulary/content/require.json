@@ -15,11 +15,15 @@
   ],
   "description": "A thirsty person may require water, and a repair may require a tool that is not yet present. 'phelona' states a necessity relation under the conditions at hand: one person, activity, or result depends on something else. Particle 'na' (NEC) makes an action necessary, while 'noetha' (essential) describes something judged indispensable.",
   "articulatory_notes": "Unvoiced breath passes between the two lips for 'ph', with the teeth clear of the lip, and the syllable opens into true-mid front unrounded 'e'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed true-mid back rounded 'o'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into open central unrounded 'a'.",
-  "usage_notes": "The required thing comes before the verb, with the person or situation that requires it as subject. Used as an event noun, 'phelona' is a requirement or need. Wanting remains 'rinu' (want), and an attributed social obligation is module word 'naseru' (obligation).",
+  "usage_notes": "The required thing comes before the verb, with the person or situation that requires it as subject. Used as an event noun, 'phelona' is a requirement or need. Wanting remains 'rinu' (want), and an attributed social obligation is module word 'naseru' (obligation). English depend on has two homes in Phi. Someone who cannot manage without another person requires that person's help, as in 'wheo lue lopia ku naphe phelona' (the elder requires help from the child). An outcome that hangs on a condition is a 'lu' sentence, which says on what it hangs and which way: 'lu pheralu lepa. holia ma sute.' (if rain falls, the festival does not happen).",
   "examples": [
     {
       "phi": "mia phialu phelona.",
       "translation": "I require water."
+    },
+    {
+      "phi": "wheo lue lopia ku naphe phelona.",
+      "translation": "The elder requires help from the child."
     }
   ],
   "pillars": {

@@ -46,7 +46,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | News from Nowhere, chapter 1 | D129 | 77 | 1 |  |  | 1 |  | 3 |  | 5 | 6.5 |
 | New dictionary examples | D188 | 95 |  |  |  |  | 2 | 1 |  | 3 | 3.2 |
 | Evidential dictionary examples | D198 | 49 |  | 1 |  |  | 3 |  |  | 4 | 8.2 |
-| **All runs** | | 2,246 | 15 | 71 | 14 | 6 | 51 | 35 | 10 | 202 | at least 9.0 |
+| Three sentences for the word-choice test | D200 | 3 |  |  | 1 |  |  |  |  | 1 | 33.3 |
+| **All runs** | | 2,249 | 15 | 71 | 15 | 6 | 51 | 35 | 10 | 203 | at least 9.0 |
 
 ## The findings
 
@@ -224,3 +225,11 @@ D198. Forty-nine new example units of one to three sentences, each written so th
 | word sense | 1 | `theula phemi lue nuroa to thiru.` put the place left after `lue` (ABL). Both readers took the sense and one noted that the entry for `thiru` (exit) gives the interior after `mue` (OUT.OF). |
 | referent | 1 | `wheo tha shia to kapura tho to haolu. shia seu lopia to hi whishela.` left both `shia` open. The reader of the revised units took the first as the elder, where a third person was meant, and gave the reading 55 percent. |
 | word sense | 1 | `tomi mua tomae to lepa.` put the floor after `mua` (LOC). The reader took the sense and noted that `mua` locates a fall already within a place, where `muo` (INTO) marks what is fallen into. |
+
+### Three sentences for the word-choice test
+
+D200. Three new sentences written after the word-choice test of D200 were read by one fresh reader from the Phi, a gloss line, and the compact lexicon alone: an example for `phelona` (require), the `lu` pair that says an outcome depends on a condition, and a new first example for `shelema` (signify). All three first readings matched, at 72, 95, and 96 percent. The reader of the first, `wheo ku lopia naphe phelona.`, noted that the child could be the one helped as well as the one helping, so the sentence became `wheo lue lopia ku naphe phelona.` (the elder requires help from the child), which was not read again.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| attachment | 1 | `wheo ku lopia naphe phelona.` left open whether the child gives the help or receives it, since a noun before an event noun may be its doer or its object. The reader took the meant reading at 72 percent. |

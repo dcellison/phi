@@ -419,6 +419,20 @@
           "finding": "`tomi mua tomae to lepa.` put the floor after `mua` (LOC). The reader took the sense and noted that `mua` locates a fall already within a place, where `muo` (INTO) marks what is fallen into."
         }
       ]
+    },
+    {
+      "id": "depends_on_and_signify_d200",
+      "label": "Three sentences for the word-choice test",
+      "decision": "D200",
+      "units": 3,
+      "read": "Three new sentences written after the word-choice test of D200 were read by one fresh reader from the Phi, a gloss line, and the compact lexicon alone: an example for `phelona` (require), the `lu` pair that says an outcome depends on a condition, and a new first example for `shelema` (signify). All three first readings matched, at 72, 95, and 96 percent. The reader of the first, `wheo ku lopia naphe phelona.`, noted that the child could be the one helped as well as the one helping, so the sentence became `wheo lue lopia ku naphe phelona.` (the elder requires help from the child), which was not read again.",
+      "findings": [
+        {
+          "cause": "attachment",
+          "count": 1,
+          "finding": "`wheo ku lopia naphe phelona.` left open whether the child gives the help or receives it, since a noun before an event noun may be its doer or its object. The reader took the meant reading at 72 percent."
+        }
+      ]
     }
   ]
 }
