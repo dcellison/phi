@@ -681,6 +681,116 @@ def sound_note_errors(entries):
     return errors
 
 
+ENTRY_PROSE_FIELDS = ("description", "usage_notes", "sound_symbolism")
+QUOTED_PHI = re.compile(r"(?<![A-Za-z])'([a-z][a-z .]*?)'(?![A-Za-z])")
+QUOTED_CAPITAL = re.compile(r"(?<![A-Za-z])'([A-Za-z][A-Za-z .]*?)'(?![A-Za-z])")
+BREAKDOWN_CELL = re.compile(r"^[a-z]+(?: · [a-z]+)+$")
+
+
+def entry_prose(data):
+    """The hand-written prose of an entry, field by field."""
+    for field in ENTRY_PROSE_FIELDS:
+        if data.get(field):
+            yield field, data[field]
+    for key, value in (data.get("pillars") or {}).items():
+        yield f"pillars.{key}", value
+
+
+def example_headword_errors(entries):
+    """Every example of an entry contains the entry's own word."""
+    errors = []
+    for rel, data in entries:
+        word = data.get("word", "")
+        for example in data.get("examples") or []:
+            phi = example.get("phi", "") if isinstance(example, dict) else ""
+            if word and word not in re.findall(r"[a-z]+", phi):
+                errors.append(
+                    f"{rel}: example '{phi}' does not contain the "
+                    f"headword '{word}'"
+                )
+    return errors
+
+
+def capitalised_phi_errors(entries):
+    """No Phi word quoted in an entry's prose carries a capital.
+
+    Phi has no capital letters (canon, *Letters*), and a quoted Phi form
+    that opens an English sentence keeps its lowercase. A lone quoted
+    word shorter than four letters is skipped, since it may be English."""
+    words = {data.get("word", "") for _, data in entries}
+    errors = []
+    for rel, data in entries:
+        for field, text in entry_prose(data):
+            for span in QUOTED_CAPITAL.findall(text):
+                if span == span.lower():
+                    continue
+                tokens = [token.strip(".") for token in span.split()]
+                tokens = [token for token in tokens if token]
+                if not tokens or not all(t.lower() in words for t in tokens):
+                    continue
+                if len(tokens) == 1 and len(tokens[0]) < 4:
+                    continue
+                errors.append(
+                    f"{rel}: {field} quotes Phi with a capital letter: "
+                    f"'{span}'"
+                )
+    return errors
+
+
+def quoted_phrase_errors(entries, parser=None):
+    """A quoted Phi phrase of three or more words in an entry's prose
+    parses, with fragments allowed. Phrases that hold an ellipsis or a
+    word outside the lexicon, such as a name, are not judged."""
+    if parser is None:
+        from phi_sentence_validator import PhiParser
+        parser = PhiParser()
+    words = {data.get("word", "") for _, data in entries}
+    errors = []
+    for rel, data in entries:
+        for field, text in entry_prose(data):
+            for span in QUOTED_PHI.findall(text):
+                if "..." in span:
+                    continue
+                tokens = [t for t in span.replace(".", " ").split() if t]
+                if len(tokens) < 3 or not all(t in words for t in tokens):
+                    continue
+                sentence = span if span.endswith(".") else span + "."
+                result = parser.parse(sentence, allow_fragments=True)
+                if not result.ok:
+                    codes = ", ".join(d.code for d in result.diagnostics)
+                    errors.append(
+                        f"{rel}: {field} quotes '{span}', which does not "
+                        f"parse as a sentence or a phrase ({codes})"
+                    )
+    return errors
+
+
+def syllable_breakdown_errors(rel, text):
+    """A syllable breakdown printed beside a word joins to that word.
+
+    In a table, a cell such as `pe · la · re` standing after a cell that
+    holds one Phi word must be that word's syllables. After a rename the
+    word changes and the breakdown beside it is easily left behind."""
+    errors = []
+    for lineno, line in enumerate(text.splitlines(), start=1):
+        if " · " not in line or "|" not in line:
+            continue
+        cells = [cell.strip().strip("`*") for cell in line.split("|")]
+        for index in range(1, len(cells)):
+            if not BREAKDOWN_CELL.match(cells[index]):
+                continue
+            word = cells[index - 1]
+            if not re.fullmatch(r"[a-z]+", word):
+                continue
+            canonical = syllabify(word)
+            if canonical is not None and canonical != cells[index].split(" · "):
+                errors.append(
+                    f"{rel}:{lineno}: the breakdown '{cells[index]}' beside "
+                    f"'{word}' should be '{' · '.join(canonical)}'"
+                )
+    return errors
+
+
 def cited_gloss_present(gloss, paren):
     """True when a parenthetical cites the gloss as whole words. A
     substring test would accept (meaning) for the gloss 'mean'."""
@@ -791,6 +901,9 @@ def check_lexicon(entries):
     errors.extend(relation_errors)
     warnings.extend(relation_warnings)
     errors.extend(sound_note_errors(entries))
+    errors.extend(example_headword_errors(entries))
+    errors.extend(capitalised_phi_errors(entries))
+    errors.extend(quoted_phrase_errors(entries))
 
     # Phi examples quoted inside JSON prose fields must use real words
     # in canon Slot 1 order, and single-word citations "'word' (gloss)"
@@ -1969,6 +2082,7 @@ def check_docs(lexicon_words, paths=None, gloss_of=None, prepositions=None,
             continue
         if gloss_of:
             errors.extend(check_gloss_lines(rel, text, lexicon_words, gloss_of))
+        errors.extend(syllable_breakdown_errors(rel, text))
         in_fence = False
         for lineno, line in enumerate(text.splitlines(), start=1):
             if line.strip().startswith("```"):

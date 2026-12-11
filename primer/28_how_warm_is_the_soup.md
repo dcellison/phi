@@ -48,7 +48,7 @@
 
 | new word | say it | it means |
 |---|---|---|
-| whekai | whe · kai | however, but |
+| whekai | whe · ka · i | however, but |
 
 *The child is very small. The child is nevertheless strong enough. Both sentences are true at once, and the second is the one the child would want said.*
 

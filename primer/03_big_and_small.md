@@ -11,7 +11,7 @@
 
 | new word | say it | it means |
 |---|---|---|
-| pelare | pe · lo · ri | bird |
+| pelare | pe · la · re | bird |
 | meliho | me · li · ho | sing |
 | lo | lo | (makes many) |
 | whapi | wha · pi | fly |

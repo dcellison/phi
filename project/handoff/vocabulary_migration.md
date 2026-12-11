@@ -128,7 +128,7 @@ python3 scripts/audit_phonetic_neighbors.py --candidate CANDIDATE
 
 The validator's one-step rule is a hard gate subject only to the existing grandfathered baseline. A step is one sound or one letter, and a fricative digraph is one sound. The phonetic-neighbour score is advisory and never orders a rename by itself. Natural opposites should be easy to distinguish, not designed as minimal pairs.
 
-When a form replaces another form, search the entire active repository explicitly. The validator has a known limitation around single-word italic mentions. Update examples, compounds, manual and primer teaching, texts, generated references, and sound-related prose in context. Retire the old short form in `documents/validation/retired_forms.txt`; D146 retired every form its renames vacated. Four-syllable forms are excluded by class and do not belong in that file.
+When a form replaces another form, search the entire active repository explicitly. The validator has a known limitation around single-word italic mentions. Update examples, compounds, manual and primer teaching, texts, generated references, and sound-related prose in context. A syllable breakdown printed beside the word, such as `pe · la · re`, changes with it; the validator checks a breakdown in a table against the word in the cell before it, and a breakdown in running prose is still yours to find. Retire the old short form in `documents/validation/retired_forms.txt`; D146 retired every form its renames vacated. Four-syllable forms are excluded by class and do not belong in that file.
 
 ### Base and modules
 

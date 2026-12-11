@@ -113,13 +113,10 @@ Status: Parked with the rest of the sweep. Found on 2026-12-10 by the readers of
 
 Left behind by the renames of D183 and D191, where the word was replaced and what stood beside it was not:
 
-- `primer/03_big_and_small.md:14` shows `pelare` as "pe · lo · ri", and line 43 says that `peloru` and `pelare` "differ only in their final vowel", which was true of the older form.
-- `primer/08_tomorrow.md:58` shows `sherome` as "she · ro".
-- `pamphlets/tense_aspect/11_appendix.md:45` shows `pelare` as "pe · lo · ri"; `pamphlets/coordination/08_appendix.md:34` shows `thesue` as "the · su · a"; `pamphlets/pronouns_topic_drop/10_appendix.md:51` shows `theare` as "the · a · la".
+- `primer/03_big_and_small.md:43` says that `peloru` and `pelare` "differ only in their final vowel", which was true of the older form. (The six wrong syllable breakdowns that stood in this list were corrected in D201 by the maintainer's ruling.)
 
 Older slips that no ruling waits on:
 
-- `primer/28_how_warm_is_the_soup.md:51` shows `whekai` as "whe · kai"; it is "whe · ka · i".
 - `primer/30_this_one_only_this_one.md:29` puts `li` on a quantity (`li ta powhea mua tomi nai.`), which canon refuses and the same page says three lines on; line 30 has the preposition after its object (`wheo li thia seu nophi loa.`).
 - `primer/24_the_news.md:47` and `:54` explain `sulae ti sano. wheo ke sano. phao ho sano.` as three other people's sources; by D157 each names the speaker's.
 - `primer/14_the_rules_of_the_house.md:57` translates `ruela` (path) as "rule"; `primer/27_the_wish.md:7` uses `whelao` (good) for "well"; `primer/15_at_the_market.md:55` asks about tomorrow with no `so`.
@@ -132,6 +129,16 @@ Older slips that no ruling waits on:
 - Translations that follow the entries D192 corrected: `siora` rendered "joyful" in `manual/part4_grammar/ch11_nouns/10_the_words_of_the_heart.md:36`.
 
 The assessment's sections 6.1 and 6.2 hold the fuller count for the sweep's scope: eighteen statements and twenty-six untaught rulings in manual chapters 9 to 20, sixty-four lines in the primer and the entry pages, and six statements in manual chapter 23.
+
+### What the primer is for (decided 2026-12-11, D202)
+
+The primer was built to teach every particle and no longer does. The December 2026 assessment (section 6.2) found that a learner who finishes it has never met a content question, a name that is not Phi-shaped, the openers `ku`, `tu`, and `hu`, the clause relators, or `hia` and `miso`, and it set out three courses. The maintainer chose on 2026-12-11. No primer work starts until he opens the sweep; this is the plan the sweep follows when he does.
+
+- **Into the ladder:** the question words (`sua`, `hina`, `wheno`, `kua`, `misa`, `thela`, `ria`) and names, with `she … sho` and how to say one's own name. A beginner needs these on the first day.
+- **The rest of the ladder stays as it is**, corrected by the sweep: the lines listed in this file, the four signposts that still say the course ends at chapter 24, and the four pointers to the wrong manual chapter.
+- **A graded bridge from chapter 30 to the first text** carries what the ladder does not teach: the openers with their two reading rules, the clause relators (because, after, before, while, although, in order to, until), `hia`, `miso`, and `riso`. The assessment noted that *The Mended Wall* already opens with the primer's own storm, wall, parent, and cat in sentences under five words, and that the primer never mentions it.
+
+Not decided: where in the thirty chapters the question words and names go, whether the bridge is a new part of the primer or a separate page, and whether the primer gains exercises or a cumulative word list.
 
 ### Text lines awaiting the ordinary-words sweep
 

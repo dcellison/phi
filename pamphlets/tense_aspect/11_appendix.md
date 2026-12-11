@@ -42,7 +42,7 @@ An unmarked clause is present, its view unchosen. Tense stands first, aspect sec
 | `pharelo` | pha · re · lo | cook |
 | `nuola` | nu · o · la | eat |
 | `phemi` | phe · mi | guest |
-| `pelare` | pe · lo · ri | bird |
+| `pelare` | pe · la · re | bird |
 | `rihe` | ri · he | rise |
 | `whunei` | whu · ne · i | breathe |
 | `whishe` | whi · she | swim |

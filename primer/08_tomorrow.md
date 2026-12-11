@@ -55,7 +55,7 @@
 
 | new word | say it | it means |
 |---|---|---|
-| sherome | she · ro | night |
+| sherome | she · ro · me | night |
 
 *Will the flowers bloom? They will. The elder says it the way elders say such things: with the same words the child used, returned in the same order, and no doubt anywhere in them. Night comes; we sleep; the cat considers this a sensible beginning.*
 
