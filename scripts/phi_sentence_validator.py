@@ -168,6 +168,9 @@ class Lexeme:
     temporal: bool = False
     # What a verb takes: intransitive, transitive, both, or complement.
     valency: str | None = None
+    # A noun whose own examples make it the object of phaelo and never the
+    # complement of nai: a feeling or sensation that is felt, not been.
+    felt: bool = False
 
 
 class Lexicon:
@@ -201,6 +204,9 @@ class Lexicon:
             for word, entry in self.entries.items()
             if entry.pos == "noun" and entry.temporal
         )
+        self.felt_nouns = frozenset(
+            word for word, entry in self.entries.items() if entry.felt
+        )
 
     @classmethod
     def load(cls, root: Path = VOCABULARY_ROOT) -> "Lexicon":
@@ -220,9 +226,27 @@ class Lexicon:
                     slot1_rank=data.get("slot1_rank"),
                     temporal="temporal" in data.get("semantic_domains", {}),
                     valency=data.get("valency"),
+                    felt=cls._felt_noun(data),
                 )
             )
         return cls(entries)
+
+    @staticmethod
+    def _felt_noun(data: dict) -> bool:
+        """Whether a noun's own examples have it felt with phaelo and never
+        predicated with nai (canon, States are worn, sensations are felt)."""
+        if data.get("pos") != "noun" or "nature" in data.get("semantic_domains", {}):
+            return False
+        word = data.get("word", "")
+        stack = r"(?: (?:to|so|hu|ki|si|pa|te|ro|se|ka|hi|ho|ti|ke|po|na|ma))*"
+        felt = been = False
+        for example in data.get("examples") or []:
+            phi = example.get("phi", "") if isinstance(example, dict) else ""
+            if re.search(rf"\b{re.escape(word)}{stack} phaelo\.", phi):
+                felt = True
+            if re.search(rf"\b{re.escape(word)}{stack} nai\.", phi):
+                been = True
+        return felt and not been
 
     def pos(self, word: str) -> str | None:
         entry = self.entries.get(word)
@@ -1475,6 +1499,87 @@ class PhiParser:
                     index,
                 )
 
+        # An exact numeral is well formed: descending scales, each with ta
+        # or ri, and an optional final unit; a bare scale approximates; mu
+        # stands alone (canon, Finite ternary numerals and audible operands).
+        position = 0
+        while position < len(top_level):
+            if plain(top_level[position]) not in numeral:
+                position += 1
+                continue
+            run_start = position
+            while (
+                position < len(top_level)
+                and plain(top_level[position]) in numeral
+                and (
+                    position == run_start
+                    or top_level[position] == top_level[position - 1] + 1
+                )
+            ):
+                position += 1
+            run = [plain(index) for index in top_level[run_start:position]]
+            bare_scale = len(run) == 1 and run[0] in NUMERAL_SCALES
+            if not bare_scale and self._parse_numeral(run, 0) != len(run):
+                self._error(
+                    "PHS117",
+                    "malformed exact numeral; two quantities need nela between them",
+                    top_level[run_start],
+                )
+
+        slot1_words = {self._word(index) for index in slot1_indices}
+        # A future event has not been witnessed (canon, A future event has
+        # no witness).
+        if {"so", "hi"} <= slot1_words:
+            self._error(
+                "PHS138",
+                "hi claims witness and a future event has none; use ke, ti, or ho",
+                next(index for index in slot1_indices if self._word(index) == "hi"),
+            )
+
+        singular = {"mia", "thia", "shia", "hia"}
+        if before and not allow_gap and not command:
+            first_position = 1 if plain(before[0]) == "tu" and len(before) > 1 else 0
+            first = plain(before[first_position])
+            after = (
+                plain(before[first_position + 1])
+                if first_position + 1 < len(before)
+                else ""
+            )
+            whole_subject = (
+                after in {"", "riso", "ku", "me", "li"}
+                or after in lexicon.prepositions
+            )
+            # riso brings no plurality with it (canon, miso and riso beyond
+            # the object).
+            reciprocal = next(
+                (index for index in before if plain(index) == "riso"), None
+            )
+            if first in singular and whole_subject and reciprocal is not None:
+                self._error(
+                    "PHS139",
+                    f"riso needs a plural subject, and '{first}' is one person; "
+                    f"say lo {first} or name both",
+                    reciprocal,
+                )
+            # A feeling that is a noun is felt, not been (canon, States are
+            # worn, sensations are felt).
+            named = {"tu", "lo", "ne", "sa", "ni", "le"} | singular
+            if (
+                self._word(predicate_index) == "nai"
+                and len(before) >= 2
+                and plain(before[-1]) in lexicon.felt_nouns
+                and all(
+                    index in self.name_atoms or plain(index) in named
+                    for index in before[:-1]
+                )
+            ):
+                self._error(
+                    "PHS140",
+                    f"'{plain(before[-1])}' is felt with phaelo; a person is not "
+                    "their feeling",
+                    before[-1],
+                )
+
         predicate = self._word(predicate_index)
         intransitive = (
             lexicon.valency(predicate) == "intransitive"
@@ -2269,7 +2374,14 @@ class PhiParser:
             if previous in self.lexicon.prepositions or previous in COORDINATORS:
                 continue
             words = [self._word(item) for item in before[position : position + 2]]
-            if previous == "lo" or not self._opens_with_subject(words):
+            after_time_noun = (
+                previous in self.lexicon.temporal_nouns
+                and before[position] not in self.name_atoms
+                and self.lexicon.pos(words[0]) == "noun"
+            )
+            if previous == "lo" or not (
+                self._opens_with_subject(words) or after_time_noun
+            ):
                 continue
             return Diagnostic(
                 ADVISORY_FRONTED_ADJUNCT,

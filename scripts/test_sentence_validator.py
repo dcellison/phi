@@ -1037,6 +1037,47 @@ class SentenceParserTest(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertValid(text)
 
+    def test_the_remaining_bars_are_enforced(self):
+        refused = {
+            "mia mu shao torua phelu.": "PHS117",
+            "nu ri ta lopia shua.": "PHS117",
+            "ta shao ri ta shao sharoi.": "PHS117",
+            "pheralu so hi lepa.": "PHS138",
+            "mia riso lothea.": "PHS139",
+            "shia riso whomu to nila.": "PHS139",
+            "mia kipona nai.": "PHS140",
+            "ne sulae nuhe nai.": "PHS140",
+            "thia sukima to nai.": "PHS140",
+        }
+        for text, code in refused.items():
+            with self.subTest(text=text):
+                self.assertInvalid(text, code)
+        for text in (
+            "ta phoi nela ta shao sharoi.",
+            "mia ri phoi ta shao torua phelu.",
+            "mia shao themo whiru phelu.",
+            "ri rei ri lau ri phoi ri shao ri miona shua.",
+            "pheralu so ho lepa.",
+            "pheralu to hi lepa.",
+            "lo mia riso lothea.",
+            "mia nela thia riso lothea.",
+            "lo miona riso lo remo sheluo.",
+            "mia kipona phaelo.",
+            "kipona nai.",
+            "ha kipona nai.",
+            "mia shea nai.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        self.assertIn("kipona", self.lexicon.felt_nouns)
+        self.assertNotIn("shea", self.lexicon.felt_nouns)
+        self.assertNotIn("horuma", self.lexicon.felt_nouns)
+
+    def test_a_noun_after_a_fronted_time_phrase_is_advised(self):
+        self.assertAdvisories("tei norawhi lopia whilie.", [("PHL004", "tei")])
+        self.assertAdvisories("lopia tei norawhi whilie.", [])
+        self.assertAdvisories("mua whomu therilu.", [])
+
     def test_a_pronoun_after_a_noun_before_an_intransitive_verb_is_advised(self):
         self.assertAdvisories("lopia mia nulae.", [("PHL006", "mia")])
         self.assertAdvisories("lopia seu mia hola.", [])
