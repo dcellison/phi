@@ -707,6 +707,14 @@ class PhiParser:
                     [index for index in range(start + 1, split) if index not in inner],
                     "a purpose clause claims nothing",
                 )
+                for index in range(start + 1, split):
+                    if index not in inner and self._word(index) in {"to", "so"}:
+                        self._error(
+                            "PHS132",
+                            "a purpose clause carries no tense",
+                            index,
+                        )
+                        break
             return SyntaxNode(
                 "adverbial-clause",
                 start,
@@ -836,6 +844,13 @@ class PhiParser:
             )
         if command:
             self._refuse_tense(slot1_indices)
+        self._validate_canon_bars(
+            top_level,
+            slot1_indices,
+            predicate_index,
+            allow_gap=allow_gap,
+            command=command,
+        )
         self._validate_interrogative_surface(
             start,
             predicate_index,
@@ -1383,6 +1398,129 @@ class PhiParser:
                     "a result complement of kelu precedes Slot 1; "
                     "only manner may follow the stack",
                     adjective_after[0],
+                )
+
+    def _validate_canon_bars(
+        self,
+        top_level: Sequence[int],
+        slot1_indices: Sequence[int],
+        predicate_index: int,
+        *,
+        allow_gap: bool,
+        command: bool,
+    ) -> None:
+        """Refuse a few shapes that canon bars and no other check catches."""
+        lexicon = self.lexicon
+        boundary = slot1_indices[0] if slot1_indices else predicate_index
+        before = [index for index in top_level if index < boundary]
+        numeral = NUMERAL_DIGITS | frozenset(NUMERAL_SCALES)
+
+        def plain(index: int | None) -> str:
+            if index is None or index in self.name_atoms:
+                return ""
+            return self._word(index)
+
+        # Neither miso nor riso ever supplies the subject (canon, miso and
+        # riso beyond the object). In a relative clause the gap may be the
+        # subject, and in a command the subject is the one addressed.
+        if before and not allow_gap and not command:
+            first = before[0]
+            if plain(first) == "tu" and len(before) > 1:
+                first = before[1]
+            if plain(first) in {"miso", "riso"}:
+                self._error(
+                    "PHS133",
+                    f"'{plain(first)}' never supplies the subject; it points "
+                    "back to one",
+                    first,
+                )
+
+        for position, index in enumerate(top_level):
+            word = plain(index)
+            if not word:
+                continue
+            following = top_level[position + 1] if position + 1 < len(top_level) else None
+            previous = top_level[position - 1] if position else None
+            if word == "lo" and plain(following) == "riso":
+                self._error(
+                    "PHS133",
+                    "riso stands before the whole possessed phrase, so riso lo, "
+                    "not lo riso",
+                    following,
+                )
+            if word == "li" and (
+                plain(following) in numeral
+                or plain(following) in lexicon.quantifiers
+                or plain(following) == "ria"
+            ):
+                # li is a fence, not a sigh (canon): it restricts identity
+                # and is refused on a quantity.
+                self._error(
+                    "PHS134",
+                    "li restricts identity and does not stand on a quantity",
+                    index,
+                )
+            if word in lexicon.classifiers and not (
+                plain(previous) in numeral or plain(previous) == "ria"
+            ):
+                self._error(
+                    "PHS135",
+                    f"classifier '{word}' follows a numeral or ria",
+                    index,
+                )
+            if word == "ko" and (plain(following) in NUMERAL_DIGITS or plain(following) == "lo"):
+                self._error(
+                    "PHS111",
+                    "Slot 2 nesting is ku > me/li > ha/ra > quantity > ko > degree > target",
+                    index,
+                )
+
+        predicate = self._word(predicate_index)
+        intransitive = (
+            lexicon.valency(predicate) == "intransitive"
+            and "ka" not in {self._word(index) for index in slot1_indices}
+        )
+        # misa follows an explicit subject (canon, misa has a fixed place).
+        # With an intransitive verb a bare phrase after misa can only be
+        # that subject.
+        if (
+            intransitive
+            and not allow_gap
+            and len(before) > 1
+            and plain(before[0]) == "misa"
+            and lexicon.pos(plain(before[1])) in {"noun", "pronoun"}
+        ):
+            self._error(
+                "PHS136",
+                "misa follows an explicit subject and does not stand ahead of it",
+                before[0],
+            )
+
+        # A relative clause must leave its head a role. With the subject
+        # marked by tu, an intransitive verb or a marked object leaves none
+        # unless a preposition is stranded.
+        if allow_gap and any(plain(index) == "tu" for index in before):
+            marked_object = any(plain(index) == "ku" for index in before)
+            stranded = False
+            for position, index in enumerate(top_level):
+                if plain(index) in lexicon.prepositions:
+                    following = (
+                        top_level[position + 1]
+                        if position + 1 < len(top_level)
+                        else predicate_index
+                    )
+                    if (
+                        following == predicate_index
+                        or following in slot1_indices
+                        or plain(following) == "ku"
+                    ):
+                        stranded = True
+            if (intransitive or marked_object) and not stranded:
+                self._error(
+                    "PHS137",
+                    "the relative clause says its own subject and leaves its "
+                    "head noun no role",
+                    before[0],
                 )
 
     def _refuse_tense(self, indices: Sequence[int]) -> None:
@@ -2029,6 +2167,29 @@ class PhiParser:
                 "with ka; either the clause or the entry's valency needs a look",
                 mark,
             )
+        boundary = slot1_indices[0] if slot1_indices else predicate_index
+        before = [index for index in top_level if index < boundary]
+        for position in range(1, len(before)):
+            index, previous = before[position], before[position - 1]
+            if index in self.name_atoms or previous in self.name_atoms:
+                continue
+            in_adjunct = any(
+                self._word(earlier) in self.lexicon.prepositions
+                for earlier in before[:position]
+                if earlier not in self.name_atoms
+            )
+            if (
+                not in_adjunct
+                and self.lexicon.pos(self._word(index)) == "pronoun"
+                and self._word(index) not in {"miso", "riso"}
+                and self.lexicon.pos(self._word(previous)) in {"noun", "pronoun"}
+            ):
+                return Diagnostic(
+                    ADVISORY_INTRANSITIVE_OBJECT,
+                    f"'{predicate}' is entered as intransitive, and a second bare "
+                    "phrase stands before it; it takes an object only with ka",
+                    index,
+                )
         if "se" in slot1:
             passive = next(index for index in slot1_indices if self._word(index) == "se")
             return Diagnostic(
