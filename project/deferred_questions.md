@@ -12,6 +12,15 @@ Phi needs ordinary, respectful language for sexual and reproductive anatomy. Con
 
 The effort will inventory existing body, birth, consent, and Medical vocabulary, then decide which distinctions belong in base vocabulary, an optional module, a registered compound, or separately preserved source terminology. Anatomy cannot be assigned to gender by default, and one common body cannot become the standard against which others are treated as deviations. Bodily sex in animals and plants (`CV-GENDER-05`) waits for this effort; the three gender adjectives of D173 report a person's statement and do not name it.
 
+## Open work the maintainer asked to have tracked (2026-12-11)
+
+After the ten leading recommendations of the December 2026 assessment were done or decided (D192 to D202), the maintainer asked that four items be kept in view and worked in this order. The assessment is `build/phi_language_assessment_2026_12.md`, which is untracked; each item names its section there.
+
+1. **The remaining recommendations of its section 9.** Done since: the search terms and the two entry sentences (D203). Still open: whether a figurative extension is registered or free, with `loa` for give off, `seu` for for, and `roa` for about (recommendation 10, section 5.5); whether an adjective state may stand before `phaelo` (11, section 4.5); a decision for each gap of Appendix C that has none: a plain verb for asking for something, knot, freeze and melt, chew, a germ, clap, ring as a bell does, oven or kiln, the sex of an animal, a ball, a high position, and a building (12); a reference page on scope for the two-reading sentences of section 4.4 (16); the December entries as the written standard for an entry that is reopened (17, section 5.2); and where an entry's usage note stands against a grammar reference in the authority order (19, section 8.2). Recommendation 22, a recording and a listening test, is recorded and is not to be proposed again.
+2. **The rule edges still open from D195**, listed in that log row: how the word `sho` itself is mentioned; a relative clause whose gap is a possessor; tense in a command; `ko mo` beside `mo ko` and `sheo` with no `mo`; a bare scale word before a classifier; two quotations for one noun and a quotation before a name; and `hia` in a dependent clause that stands before its main clause.
+3. **The seventeen sentences that canon forbids and the parser accepts** (section 4.4), among them a name after an honorific with no `ne`, a tense inside a `lila` clause, `miso` or `riso` as a subject, `li` on a quantity, and a classifier with no numeral.
+4. **The sweep of texts and teaching pages**, which is his to open. The lists below are its scope, and *What the primer is for* is its plan for the primer.
+
 ## Parked corpus and tooling work
 
 ### Teaching pages that do not yet know `ku`
