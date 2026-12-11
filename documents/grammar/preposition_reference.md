@@ -62,7 +62,7 @@ With the day-cycle nouns these are Phi's time-telling; see the natural-clock rul
 | `nua` | COM | with, in company of | `mia nua melu thalo.` (I walk with the friend.) |
 | `roe` | INS | with, by means of | `mia roe kiru wholea kati.` (I cut the wood with the chisel.) |
 | `seu` | DAT | to, for (recipient or beneficiary) | `mia seu thia loami loa.` (I give you a gift.) |
-| `sheo` | THAN | than, compared to | `tomora sheo shiro mo raelu nai.` (The mountain is taller than the tree.) |
+| `sheo` | THAN | than, compared to; against, with a verb of measuring and no `mo` | `tomora sheo shiro mo raelu nai.` (The mountain is taller than the tree.) |
 | `phea` | AS | as, in the manner of | `lopia phea pelare meliho.` (The child sings like a bird.) |
 | `whuo` | WITHOUT | without, in absence of | `mia whuo lumoi thalo.` (I walk without a lantern.) |
 

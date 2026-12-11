@@ -495,6 +495,20 @@
           "finding": "`mia sheo thia lopia lothea mo lopia lothea.` put `mo` before the countable noun `lopia`, where canon gives it the sense of amount. The reader noted more children as a real second meaning; `mo` now stands before the verb."
         }
       ]
+    },
+    {
+      "id": "remaining_edges_d207",
+      "label": "Sentences for the remaining rule edges",
+      "decision": "D207",
+      "units": 6,
+      "read": "Six sentences that carry the rulings and wordings of D207 were read by one fresh reader from the Phi, a gloss line, and the compact lexicon alone: a possessor said through `phelu`, `hia` in a dependent clause that stands first, two quotations joined as two noun phrases, focus on the thing compared, a command with a time phrase, and a bare scale before a classifier. All six first readings matched, five at 90 to 95 percent and the last at 75.",
+      "findings": [
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "`mia shao themo whiru phelu.` was meant as about three baskets. The reader took it so at 75 percent and noted that a classifier usually follows a full number expression, so exactly three is a real second meaning."
+        }
+      ]
     }
   ]
 }

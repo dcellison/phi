@@ -955,6 +955,42 @@ class SentenceParserTest(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertInvalid(text, "PHS106")
 
+    def test_a_command_carries_no_tense(self):
+        for text in ("no so whepu.", "no to whepu.", "pi no so shua."):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS125")
+        for text in (
+            "no si theo.",
+            "no hu whepu.",
+            "no pheo teku shemu whepu.",
+            "shia sha no whepu sho to haolu.",
+            "no shia tha mia to whepu tho shane.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+
+    def test_focus_does_not_stand_before_the_comparative(self):
+        self.assertInvalid("ha ko mo whalo nai.", "PHS126")
+        for text in (
+            "ha mo ko whalo nai.",
+            "ha ru mo whalo nai.",
+            "ha ko lohau sheo ra lohau mo whalo nai.",
+            "me ko lopia ha shelu po theo.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+
+    def test_wordings_of_the_remaining_edges_parse(self):
+        for text in (
+            "whu ku whu mia to nila lohau phelu miona shua.",
+            "mia sha lia sho phelui nela sha mea sho phelui to thekiro.",
+            "mia shao themo whiru phelu.",
+            "wheo seu lopia to haolu. pheo hia to hola wheo to whepu.",
+            "mia sheo thia lopia lothea ku lopia mo lothea.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+
     def test_a_quotation_before_its_noun_is_a_phrase(self):
         for text in (
             "sha shea sho phelui.",

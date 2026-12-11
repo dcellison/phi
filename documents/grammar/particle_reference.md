@@ -40,6 +40,7 @@ no lumani naphe.
 IMP family help.
 (Help the family.)
 ```
+**Tense**: a command carries none. Neither `to` nor `so` follows `no`, and a time phrase says when: `no pheo teku shemu whepu.` (Go soon.) Aspect particles and `hu` may stand.
 
 ### `lu` - Realis Conditional (COND)
 **Function**: Announces a real or likely conditional ("if")
@@ -574,6 +575,7 @@ mia ko lothea shelomu.
 1SG FOC love understand.
 (I understand *love* [specifically, not other things].)
 ```
+**Note**: `ko` does not stand directly before `mo`, which would differ from the superlative `mo ko` by order alone. Focus on a comparison goes on the thing compared: `ha ko lohau sheo ra lohau mo whalo nai.` (It is this dog that is larger than that dog.)
 
 ### Addition and restriction
 

@@ -297,7 +297,7 @@ The numeral system can make some exact counts longer and some approximate or suf
 - Scales: `shao` 3, `phoi` 9, `lau` 27, `rei` 81.
 - Exact range: 0-242; maximum `ri rei ri lau ri phoi ri shao ri`.
 - Exact form: descending scales, `ta` or `ri` before each scale, no repeated scale, omitted zero positions, optional final units.
-- Approximate form: bare scale, with no fixed rounding interval.
+- Approximate form: bare scale, with no fixed rounding interval. It takes a classifier as an exact numeral does.
 - Classifiers: `himo` people, `lipha` living, `themo` detached or crafted objects, `nophe` abstract, time, or events; always optional.
 - Ordinal: `nu [cardinal]`; position as a noun: `[cardinal] noa`.
 - Arithmetic: `[operand 1] nela [operand 2] [operation]. [result] kelai.`
