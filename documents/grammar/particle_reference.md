@@ -52,7 +52,7 @@ COND 2SG help. 1SG well feel.
 ```
 **Note**: with `ro` on the consequence the pair states a habit, English whenever (`lu pheralu lepa. lo mia mua whomu ro manolu.`), and a negated condition is unless. One past occasion is not a condition; English when takes `pheo` or `whau` there (canon: *"When" is sorted, not coined*).
 
-**Reach**: the condition governs exactly the sentence after it, and the sentence after the pair stands on its own. A consequence in several parts joins them with `nela`, `thona`, or `sola`, and several conditions join the same way inside the `lu` sentence. Inside `tha ... tho`, `phe ... pho`, or `sha ... sho` the pair stands whole, with its period (canon: *A condition governs the next sentence*).
+**Reach**: the condition governs exactly the sentence after it, and the sentence after the pair stands on its own. A consequence in several parts joins them with `nela`, `thona`, or `sola`, and several conditions join the same way inside the `lu` sentence. Inside `tha ... tho`, `phe ... pho`, or `sha ... sho` the pair stands whole, with its period (canon: *A condition governs the next sentence*, *A consequence or a condition in several parts*, *A conditional inside a frame*).
 ```
 lu pheralu lepa. lo mia so thalo nela lo mia so hola.
 COND rain fall. PL 1SG FUT walk COORD PL 1SG FUT laugh.
@@ -705,7 +705,7 @@ DIST friend.
 (that friend)
 ```
 
-**Standing alone**: with no noun after them, `ha` and `ra` are this and that in any noun position (`ha mia kupela nai.`, this is my secret), `lo` makes the plural (`lo ha`, these), and before `nai` they are here and there (`mia ha nai.`, I am here). They are not the device for telling two people apart; that is `hia` (canon: *Predicative deictics*, *`hia` is the other one*).
+**Standing alone**: with no noun after them, `ha` and `ra` are this and that in any noun position (`ha mia kupela nai.`, this is my secret), `lo` makes the plural (`lo ha`, these), and before `nai` they are here and there (`mia ha nai.`, I am here). They are not the device for telling two people apart; that is `hia` (canon: *Predicative deictics*, *`ha` and `ra` stand alone as this and that*, *Lone `ha` and `ra` are not the device for two persons*).
 
 Both also stand alone, with no noun after them: `ha` (this), `ra` (that), and with `lo` the plurals `lo ha` (these) and `lo ra` (those).
 
