@@ -49,7 +49,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | Three sentences for the word-choice test | D200 | 3 |  |  | 1 |  |  |  |  | 1 | 33.3 |
 | Sentences for the rulings on English habits | D204 | 8 |  |  |  |  | 2 |  |  | 2 | 25.0 |
 | Sentences for five new words and seven compositions | D205 | 14 |  |  |  |  | 1 |  |  | 1 | 7.1 |
-| **All runs** | | 2,271 | 15 | 71 | 15 | 6 | 54 | 35 | 10 | 206 | at least 9.1 |
+| Sentences for the page on saying which you mean | D206 | 20 |  | 1 | 3 |  |  |  |  | 4 | 20.0 |
+| **All runs** | | 2,291 | 15 | 72 | 18 | 6 | 54 | 35 | 10 | 210 | at least 9.2 |
 
 ## The findings
 
@@ -252,3 +253,13 @@ D205. Fourteen sentences were read by one fresh reader from the Phi, a gloss lin
 | Cause | Count | Finding |
 |---|---:|---|
 | word sense | 1 | `mia teli whilie.` was offered for ringing a bell. The reader took it as playing the bell as an instrument, at 60 percent, and noted that `whilie` is play and music and does not cover ringing to call or warn. |
+
+### Sentences for the page on saying which you mean
+
+D206. The reference page gives, for each of eight sentences with two readings, a form for each reading. Fifteen such forms were read by one fresh reader from the Phi, a gloss line, and the compact lexicon alone, with the instruction to say whether each other reading was a real second meaning. Eleven were taken as meant at 85 percent or more with no real second meaning. Four were not settled, five revised forms were read by a second reader, and the page prints only forms a reader took as meant. The comparison is the exception: no form tried settled it, and the page says so.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| attachment | 1 | `mia whepu. pheralu remotha ma nai.` was meant as I am going, and the rain is not why. The reader gave it 60 percent and also heard rain is no reason to stay. `pheralu ku ha whepu remotha ma nai.` (the rain is not the reason for this going) was then read as meant at 85 percent. |
+| referent | 1 | `phao tha lopia ku phao sawha tho pilewha.` repeated `phao` for the parent who is washed. The reader noted that the second `phao` may be another parent, at 75 percent. With `hia` in its place a second reader took the parent at 70 percent and noted that a third person in the scene would take it. |
+| attachment | 2 | A comparison whose standard is a clause has no form that settles it. `thia lopia lothea. mia mo lothea.` and `mia thia lothea. mia lopia mo lothea.` were taken as meant at 78 and 80 percent with a real second meaning each, and the same pair with `sheo ha` (than this) fell to 50 and 65 percent, since bare `ha` may be the child as readily as the matter just said. |

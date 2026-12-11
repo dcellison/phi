@@ -466,6 +466,30 @@
           "finding": "`mia teli whilie.` was offered for ringing a bell. The reader took it as playing the bell as an instrument, at 60 percent, and noted that `whilie` is play and music and does not cover ringing to call or warn."
         }
       ]
+    },
+    {
+      "id": "scope_page_d206",
+      "label": "Sentences for the page on saying which you mean",
+      "decision": "D206",
+      "units": 20,
+      "read": "The reference page gives, for each of eight sentences with two readings, a form for each reading. Fifteen such forms were read by one fresh reader from the Phi, a gloss line, and the compact lexicon alone, with the instruction to say whether each other reading was a real second meaning. Eleven were taken as meant at 85 percent or more with no real second meaning. Four were not settled, five revised forms were read by a second reader, and the page prints only forms a reader took as meant. The comparison is the exception: no form tried settled it, and the page says so.",
+      "findings": [
+        {
+          "cause": "attachment",
+          "count": 1,
+          "finding": "`mia whepu. pheralu remotha ma nai.` was meant as I am going, and the rain is not why. The reader gave it 60 percent and also heard rain is no reason to stay. `pheralu ku ha whepu remotha ma nai.` (the rain is not the reason for this going) was then read as meant at 85 percent."
+        },
+        {
+          "cause": "referent",
+          "count": 1,
+          "finding": "`phao tha lopia ku phao sawha tho pilewha.` repeated `phao` for the parent who is washed. The reader noted that the second `phao` may be another parent, at 75 percent. With `hia` in its place a second reader took the parent at 70 percent and noted that a third person in the scene would take it."
+        },
+        {
+          "cause": "attachment",
+          "count": 2,
+          "finding": "A comparison whose standard is a clause has no form that settles it. `thia lopia lothea. mia mo lothea.` and `mia thia lothea. mia lopia mo lothea.` were taken as meant at 78 and 80 percent with a real second meaning each, and the same pair with `sheo ha` (than this) fell to 50 and 65 percent, since bare `ha` may be the child as readily as the matter just said."
+        }
+      ]
     }
   ]
 }
