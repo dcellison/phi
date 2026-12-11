@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1365 words.*
+*1370 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -825,11 +825,13 @@
 | `roe` | INS | /ˈro̞.e̞/ | preposition |
 | `roela` | scroll | /ro̞.ˈe̞.lä/ | noun |
 | `roena` | copper | /ro̞.ˈe̞.n̪ä/ | noun |
+| `rohame` | male-bodied | /ro̞.ˈhä.me̞/ | adjective |
 | `rohemi` | wear down | /ro̞.ˈhe̞.mi/ | verb |
 | `rohi` | rub | /ˈro̞.hi/ | verb |
 | `rokai` | back | /ro̞.ˈkä.i/ | noun |
 | `roke` | move | /ˈro̞.ke̞/ | verb |
 | `rokili` | spine | /ro̞.ˈki.li/ | noun |
+| `rolane` | ball | /ro̞.ˈlä.n̪e̞/ | noun |
 | `rolia` | worth | /ro̞.ˈli.ä/ | noun |
 | `rolu` | wheel | /ˈro̞.lu/ | noun |
 | `rolutha` | wagon | /ro̞.ˈlu.θä/ | noun |
@@ -1028,6 +1030,7 @@
 | `sulae` | warm | /su.ˈlä.e̞/ | adjective |
 | `sulai` | musician | /su.ˈlä.i/ | noun |
 | `sulema` | exclude | /su.ˈle̞.mä/ | verb |
+| `sulime` | oven | /su.ˈli.me̞/ | noun |
 | `suliwha` | snake | /su.ˈli.ʍä/ | noun |
 | `sulopa` | soup | /su.ˈlo̞.pä/ | noun |
 | `suloru` | fever | /su.ˈlo̞.ru/ | noun |
@@ -1067,6 +1070,7 @@
 | `teneki` | tight | /t̪e̞.ˈn̪e̞.ki/ | adjective |
 | `tenere` | grandparent | /t̪e̞.ˈn̪e̞.re̞/ | noun |
 | `tenoa` | tool | /t̪e̞.ˈn̪o̞.ä/ | noun |
+| `tenuhi` | germ | /t̪e̞.ˈn̪u.hi/ | noun |
 | `teo` | watch out | /ˈt̪e̞.o̞/ | interjection |
 | `teoki` | warn | /t̪e̞.ˈo̞.ki/ | verb |
 | `teru` | process | /ˈt̪e̞.ru/ | verb |
@@ -1149,6 +1153,7 @@
 | `thimelo` | pace | /θi.ˈme̞.lo̞/ | noun |
 | `thimora` | schedule | /θi.ˈmo̞.rä/ | noun |
 | `thimu` | time | /ˈθi.mu/ | noun |
+| `thinela` | female-bodied | /θi.ˈn̪e̞.lä/ | adjective |
 | `thinoe` | seed | /θi.ˈn̪o̞.e̞/ | noun |
 | `thinu` | put | /ˈθi.n̪u/ | verb |
 | `thiranu` | maintain | /θi.ˈrä.n̪u/ | verb |

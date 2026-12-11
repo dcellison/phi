@@ -1,0 +1,34 @@
+{
+  "word": "thinela",
+  "gloss": "female-bodied",
+  "ipa": "/θi.ˈn̪e̞.lä/",
+  "syllables": [
+    "thi",
+    "ne",
+    "la"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "female animal",
+    "hen",
+    "ewe",
+    "doe"
+  ],
+  "description": "A 'thinela kokapi' is a hen, the chicken that lays. 'thinela' describes an animal or a plant whose body is of the female sex, as a farmer or a gardener observes it. For a person the word is 'hune' (female), which reports the gender that person states and leaves the body unsaid.",
+  "articulatory_notes": "Unvoiced air passes between the tongue tip and the upper teeth for 'th', and the syllable opens into high front unrounded 'i'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into stressed true-mid front unrounded 'e'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into open central unrounded 'a'.",
+  "sound_symbolism": "'thinela' shares no sound in the same place with 'rohame' (male-bodied), a designed contrast between the two.",
+  "usage_notes": "The adjective stands before the animal or plant, or before 'nai'. It is not used of a person.",
+  "examples": [
+    {
+      "phi": "thinela kokapi mua thepalu nai.",
+      "translation": "The hen is in the garden."
+    },
+    {
+      "phi": "ha mophira thinela nai.",
+      "translation": "This sheep is female."
+    }
+  ],
+  "semantic_domains": {
+    "nature": "the female sex of an animal's or a plant's body"
+  }
+}

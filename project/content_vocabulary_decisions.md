@@ -116,6 +116,7 @@ The register is a memory aid, not proof that Phi has no other gaps. An unnoticed
 | [Gender descriptions](#gender-descriptions) | complete | closed | 5 |
 | [Praise and appearance](#praise-and-appearance) | complete | closed | 4 |
 | [Kinship by steps](#kinship-by-steps) | complete | closed | 3 |
+| [Gaps noticed by the December assessment](#gaps-noticed-by-the-december-assessment) | complete | closed | 12 |
 
 ## Core material qualities
 
@@ -1165,6 +1166,23 @@ No lexical question from this batch remains outside an explicit coverage decisio
 | `CV-KIN-01` | grandparent | Implemented | base community vocabulary, beside `phao` | Words: `tenere`. The texts said grandparent and great-grandparent by stacking `phao` on itself. On 2026-12-10 the maintainer ruled that no word stands beside itself and chose to coin a word for grandparent over counting generations with `thalume`. He chose the form `tenere`. |
 | `CV-KIN-02` | great-grandparent | Compositional | base `phao` before `tenere` | `phao tenere`, `mia phao tenere ha whomu to lorima`. A great-grandparent is a grandparent's parent, said with two different words. A line that runs further back is counted with `noruwha` before `thalume`. |
 | `CV-KIN-03` | grandchild | Deferred | base community vocabulary, beside `phomila` | When a text turns on a grandchild, or the maintainer asks for the pair to be completed. A child's child would stack `phomila` or `lopia` on itself, which the ruling bars. No text has needed the word, and `lumira` (descendant) covers the relation without counting its steps. The maintainer was offered a matching coinage on 2026-12-10 and chose grandparent alone. |
+
+## Gaps noticed by the December assessment
+
+| ID | Concept | Status | Placement | Decision or return condition |
+|---|---|---|---|---|
+| `CV-GAP-01` | asking someone for something | Compositional | the quotation frame, or `rinu` with `lue` | `shia sha pi no seu mia phialu loa sho to haolu`. A request is reported in its own words inside `sha ... sho`, as canon rules for a command, or as what the asker wanted. Canon's *A command is quoted or restated* already covers it. |
+| `CV-GAP-02` | knot | Compositional | the result noun of base `tiwha` | `tiwha`, `ha tiwha kema nai`. A knot is the result noun of `tiwha` (tie), which the event-noun rule supplies and the entry's search terms already name. |
+| `CV-GAP-03` | freeze and melt as changes of state | Compositional | `kelu` with base `kerithe` or `larewhu` | `phialu kerithe to kelu`, `kerithe larewhu to kelu`. Entering a state is `kelu` with the state before it. Freezing is becoming ice and melting is becoming liquid. The entries for `kerithe` and `larewhu` now say so and carry the search terms. |
+| `CV-GAP-04` | chew | Compositional | base `kuremi` with the teeth as instrument | `lopia roe kulai napa kuremi`. The entry for `kuremi` (grind) already gives the teeth as its instrument when repeated chewing reduces food. It now carries the search term. |
+| `CV-GAP-05` | a germ or infectious agent as a thing | Implemented | Medical module, beside `peshiro` | Words: `tenuhi`. `peshiro` (infection) is the agent acting in a host, and five medical entries needed a word for the agent before or apart from a host. The maintainer chose to coin one on 2026-12-11 and chose the form `tenuhi`. |
+| `CV-GAP-06` | clap | Compositional | canon, *Physical impact keeps its parts visible* | `ri manuwhe riso palo`. Canon says applause as two hands touching each other in rhythm, with `whoraka`, `pharuki`, or `nomela` naming the gathering's response. |
+| `CV-GAP-07` | ring, as a bell does | Compositional | base `teli` with `shonuwha`, `hea`, or `whilie` | `teli ku shonuwha pilewha`, `mia teli hea`. A bell that rings makes a sound, and a person hears it. Playing a bell as music is `whilie`. A source-blind reader took `mia teli whilie` as playing an instrument and not as ringing to call or warn, so that expression is kept for music alone. |
+| `CV-GAP-08` | oven or kiln | Implemented | Household module, in the thermal set on `su` | Words: `sulime`. `napako` (bake) and `moeli` (hearth) existed, and a closed heated chamber had no word. The maintainer chose on 2026-12-11 to coin one noun for both, with what it fires said before it, and chose the form `sulime`. |
+| `CV-GAP-09` | the sex of an animal or a plant | Implemented | base adjectives, kept apart from `hune` and `somo` | Words: `thinela`, `rohame`. Canon's *Gender is a description* left bodily sex in animals and plants undecided. Offered description by what the animal does with a deferred word, two new adjectives, or an extension of `hune` and `somo`, the maintainer chose two new adjectives on 2026-12-11 and chose the forms `thinela` (female-bodied) and `rohame` (male-bodied). They are not used of a person. `CV-REPRO-01`, on reproduction and breeding, stays deferred. |
+| `CV-GAP-10` | ball or sphere | Implemented | base, beside `sorule` and `rolu` | Words: `rolane`. `sorule` is a flat outline and no word named a body round in every direction. The maintainer chose to coin one on 2026-12-11 and chose the form `rolane`, which shares `rol` with `rolu` (wheel). |
+| `CV-GAP-11` | a high position | Compositional | base `raelu` | `raelu noa`. Canon's *Basic dimension and distance boundaries* gives `raelu` for vertical extent or position, so it is the opposite of `mulu` (low) as well as tall. The entry says so and has the search term. |
+| `CV-GAP-12` | a building as a structure | Compositional | the result noun of base `lorima` | `lorima`, `ha lorima raelu nai`. `whomu` is a home. A building is what building makes, the result noun of `lorima` (build). The entry now says so and carries the search term. |
 
 ## Prompt sources
 

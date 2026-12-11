@@ -2150,6 +2150,27 @@ On 2026-12-10 the maintainer ruled that no Phi word stands beside itself. Kinshi
 
 The batch adds one base root and one example to the entry for `thalume`. It changes no text: the nine lines are listed in `project/deferred_questions.md`.
 
+## Gaps noticed by the December assessment
+
+Appendix C of the December 2026 assessment listed twelve gaps for which the register held no decision. Each has one now. Seven are said with what the language already has, and the maintainer chose on 2026-12-11 to coin for the other five and chose each form.
+
+| Conceptual test | Present resources or decision | Status | Finding |
+|---|---|---|---|
+| Asking someone for something | the quotation frame; `CV-GAP-01` | **COMPOSITIONAL** | A request is reported in its own words, as canon rules for a command. |
+| Knot | result noun of `tiwha`; `CV-GAP-02` | **COMPOSITIONAL** | The event-noun rule supplies it. |
+| Freeze and melt | `kelu` with `kerithe` or `larewhu`; `CV-GAP-03` | **COMPOSITIONAL** | Entering a state is `kelu` with the state before it. |
+| Chew | `kuremi` with the teeth as instrument; `CV-GAP-04` | **COMPOSITIONAL** | The entry already gave the teeth as an instrument. |
+| Germ | new Medical `tenuhi`; `CV-GAP-05` | **IMPLEMENTED** | An infectious agent as a thing, before or apart from a host. |
+| Clap | two hands touching each other; `CV-GAP-06` | **COMPOSITIONAL** | Canon's ruling on physical impact covers it. |
+| Ring, as a bell does | `teli` with `shonuwha`, `hea`, or `whilie`; `CV-GAP-07` | **COMPOSITIONAL** | `whilie` is kept for a bell played as music. |
+| Oven or kiln | new Household `sulime`; `CV-GAP-08` | **IMPLEMENTED** | One closed heated chamber, with what it fires said before it. |
+| Sex of an animal or a plant | new base `thinela` and `rohame`; `CV-GAP-09` | **IMPLEMENTED** | Two adjectives for a body, kept apart from `hune` and `somo`. `CV-REPRO-01` stays deferred. |
+| Ball or sphere | new base `rolane`; `CV-GAP-10` | **IMPLEMENTED** | A body round in every direction. |
+| A high position | `raelu`; `CV-GAP-11` | **COMPOSITIONAL** | Canon gives `raelu` for vertical extent or position. |
+| A building | result noun of `lorima`; `CV-GAP-12` | **COMPOSITIONAL** | A building is what building makes. |
+
+The batch adds five roots, four search terms, and three usage sentences. It changes no text.
+
 ## Resolved review decisions
 
 Corpus pressure and the sharper semantic map support four base roots. None carries a module field because each distinction belongs in ordinary material, household, ecological, and reflective speech.

@@ -48,7 +48,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | Evidential dictionary examples | D198 | 49 |  | 1 |  |  | 3 |  |  | 4 | 8.2 |
 | Three sentences for the word-choice test | D200 | 3 |  |  | 1 |  |  |  |  | 1 | 33.3 |
 | Sentences for the rulings on English habits | D204 | 8 |  |  |  |  | 2 |  |  | 2 | 25.0 |
-| **All runs** | | 2,257 | 15 | 71 | 15 | 6 | 53 | 35 | 10 | 205 | at least 9.1 |
+| Sentences for five new words and seven compositions | D205 | 14 |  |  |  |  | 1 |  |  | 1 | 7.1 |
+| **All runs** | | 2,271 | 15 | 71 | 15 | 6 | 54 | 35 | 10 | 206 | at least 9.1 |
 
 ## The findings
 
@@ -243,3 +244,11 @@ D204. Eight sentences that carry the rulings of D204 were read by one fresh read
 |---|---:|---|
 | word sense | 1 | `wheo roa luphore to haolu.` was meant as the elder spoke about the river. The reader took about at 50 percent and only because the entry for `roa` mentions it; beside a river the spatial sense, spoke around the river, came as readily. |
 | word sense | 1 | `mia ku whinone kelono kealo.` used `kealo` (create) for making a window frame, as the entry's example had. The reader took the sense at 72 percent and noted that the entry for `kealo` sends physical making to `pilewha` or `lorima`. |
+
+### Sentences for five new words and seven compositions
+
+D205. Fourteen sentences were read by one fresh reader from the Phi, a gloss line, and the compact lexicon alone: the ten examples of the entries for `rolane`, `sulime`, `tenuhi`, `thinela`, and `rohame`, and four compositions offered for gaps that take no new word. Thirteen first readings matched at 88 to 95 percent. The one below did not, and the register now gives another expression for it, which was not read.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| word sense | 1 | `mia teli whilie.` was offered for ringing a bell. The reader took it as playing the bell as an instrument, at 60 percent, and noted that `whilie` is play and music and does not cover ringing to call or warn. |

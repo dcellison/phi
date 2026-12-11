@@ -8,7 +8,7 @@
 *Content words grouped by semantic domain. Words in several domains appear under each one.*
 
 
-## activity (339)
+## activity (340)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -202,6 +202,7 @@
 | `ritako` | workload | the combined demand of work under stated conditions |
 | `rohi` | rub | working through repeated or sustained sliding contact |
 | `roke` | move | changing position or continuing in motion |
+| `rolane` | ball | an object thrown, rolled, or caught in play |
 | `rotiku` | dance | participation in dancing as recreation, practice, or performance |
 | `ruemi` | lie down | holding or entering a horizontal or reclining posture |
 | `rulami` | adventure | an undertaking whose course is not fully known at the outset |
@@ -1132,7 +1133,7 @@
 | `whomuri` | household | a person or group sharing domestic arrangements |
 | `whoru` | keeper | a person recognised as responsible for stated continuing care |
 
-## creation (179)
+## creation (180)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -1270,6 +1271,7 @@
 | `sitheku` | transcribe | making a stable textual rendering of language |
 | `solai` | gold | a corrosion-resistant metal worked into thin forms and coatings |
 | `sophae` | cotton | a plant fibre spun or assembled into textile material |
+| `sulime` | oven | a built fixture for baking food or firing clay |
 | `suro` | rope | a strong flexible line assembled for pulling, climbing, securing, or support |
 | `talome` | restore | recovery of a feature or arrangement in a made thing |
 | `tapulo` | jar | a rigid storage vessel with a broad mouth |
@@ -1457,7 +1459,7 @@
 | `whepelo` | retaliate | a harmful reprisal directed at someone for an earlier act |
 | `whero` | honest | a person's choice not to deceive in speech or conduct |
 
-## nature (253)
+## nature (256)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -1618,6 +1620,7 @@
 | `pilomu` | sycamore | a tree locally or textually called sycamore |
 | `pisha` | split | seeds, branches, and other living forms opening or dividing |
 | `powhea` | egg | an animal reproductive structure in which an embryo may develop |
+| `rohame` | male-bodied | the male sex of an animal's or a plant's body |
 | `ronua` | south | a cardinal direction related to Earth's rotation and the observed sky |
 | `ruka` | complex | a living or ecological system with many interacting relations |
 | `ruloi` | flourish | abundant growth in plants or a living place |
@@ -1657,6 +1660,7 @@
 | `telame` | amphibian | a vertebrate class that includes frogs, salamanders, and caecilians |
 | `telo` | farmer | work through soil and water, shaped by weather, seed, and living growth |
 | `temoe` | tend | regular work with a garden, animal, or other living thing |
+| `tenuhi` | germ | an infectious agent apart from a host |
 | `thaeso` | midday | the daily station around the sun's highest apparent position |
 | `thaluro` | ocean | the connected planetary body of salt water |
 | `thape` | burn | combustion in a hearth, field, or wildfire |
@@ -1669,6 +1673,7 @@
 | `theriko` | frost | ice crystals formed on exposed surfaces under freezing conditions |
 | `therona` | fire | combustion occurring in landscapes or weather-shaped conditions |
 | `thewhaki` | electricity | physical phenomena associated with electric charge in natural and built settings |
+| `thinela` | female-bodied | the female sex of an animal's or a plant's body |
 | `thinoe` | seed | a plant reproductive structure containing an embryo |
 | `thiwhera` | scatter | seed, light, or organisms dispersed through a living place |
 | `thokaru` | volcano | a landform and vent produced by material rising from within a planetary body |
@@ -1715,7 +1720,7 @@
 | `whotami` | shrub | a usually low woody plant with several stems near the ground |
 | `whunei` | breathe | respiration among living organisms in their surrounding medium |
 
-## physical (535)
+## physical (538)
 
 | Word | Gloss | In this domain |
 |---|---|---|
@@ -2064,6 +2069,7 @@
 | `rokai` | back | the rear region of the human torso |
 | `roke` | move | motion of a body or material object |
 | `rokili` | spine | the articulated bony column within the back |
+| `rolane` | ball | a body round in every direction |
 | `rolu` | wheel | a round object that turns around an axis |
 | `rolutha` | wagon | a wheeled land carrier moved by pulling or pushing |
 | `rotiku` | dance | patterned movement made through the body |
@@ -2122,6 +2128,7 @@
 | `sukaro` | hot | high temperature strongly felt through contact or surrounding air |
 | `sukima` | fear | the bodily tightening and arousal of fear |
 | `sulae` | warm | a readily felt temperature above cool and below hot |
+| `sulime` | oven | a closed chamber that holds heat |
 | `sulopa` | soup | food whose ingredients are held in a liquid base |
 | `suloru` | fever | an elevated bodily temperature state |
 | `sumeri` | temperature | a parameter by which bodies, materials, and systems are compared from cooler to warmer |
@@ -2139,6 +2146,7 @@
 | `telui` | rhythm | recurrence felt through bodily movement, breath, or contact |
 | `teneki` | tight | held, stretched, or fitted so closely that nothing gives |
 | `tenoa` | tool | a tangible implement handled by a user |
+| `tenuhi` | germ | a living or replicating thing too small to see |
 | `teru` | process | material passing through a set of operations |
 | `tesare` | appearance | how a body or a thing looks to the eye |
 | `teshilo` | steel | an iron-based alloy whose properties depend on composition and processing |

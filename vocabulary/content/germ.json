@@ -1,0 +1,36 @@
+{
+  "word": "tenuhi",
+  "gloss": "germ",
+  "ipa": "/t̪e̞.ˈn̪u.hi/",
+  "syllables": [
+    "te",
+    "nu",
+    "hi"
+  ],
+  "pos": "noun",
+  "search_terms": [
+    "pathogen",
+    "microbe",
+    "infectious agent"
+  ],
+  "description": "Unwashed hands can carry a 'tenuhi' from one person's food to another's. The word is an infectious agent taken as a thing, too small to see, before it has entered any host or apart from one. Once it has established itself in a body the condition is 'peshiro' (infection). A 'hisophi' (contaminant) is anything outside a sample's expected state, living or otherwise.",
+  "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into true-mid front unrounded 'e'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into stressed high back rounded 'u'. Unvoiced breath passes through the open glottis for 'h', and the syllable opens into high front unrounded 'i'.",
+  "usage_notes": "Germs are countable, though a speaker usually means many. A person who meets one is the subject of 'perawhi' (be-exposed-to).",
+  "examples": [
+    {
+      "phi": "lo tenuhi nia manuwhe nai.",
+      "translation": "Germs are on the hands."
+    },
+    {
+      "phi": "mia ku lo tenuhi ma nila.",
+      "translation": "I do not see the germs."
+    }
+  ],
+  "semantic_domains": {
+    "nature": "an infectious agent apart from a host",
+    "physical": "a living or replicating thing too small to see"
+  },
+  "modules": [
+    "medical-and-bodily-care"
+  ]
+}
