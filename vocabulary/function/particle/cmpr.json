@@ -13,7 +13,7 @@
   ],
   "description": "Comparative 'mo' places a gradable word against a spoken or recoverable standard. It forms regular comparisons such as 'mo whelao' (better) and 'mo thiku' (smaller). The comparison falls on amount when the noun is countable, so 'mo thena' is more things. Intensifier 'ru' (INTS) raises degree on its own.",
   "articulatory_notes": "The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into true-mid back rounded 'o'.",
-  "usage_notes": "When the standard is stated, its 'sheo' (THAN) phrase precedes the comparative predicate. The fixed sequence 'mo ko' forms the superlative, while 'ru mo' means much more. Context may leave the standard unspoken when it is already clear.",
+  "usage_notes": "When the standard is stated, its 'sheo' (THAN) phrase precedes the comparative predicate. The fixed sequence 'mo ko' forms the superlative, while 'ru mo' means much more. Context may leave the standard unspoken when it is already clear. 'ko' never stands directly before 'mo'. A standard that is an event is said whole after 'sheo': 'mia sheo thia lopia lothea ku lopia mo lothea' (I love the child more than you love the child).",
   "examples": [
     {
       "phi": "thepalu sheo shelira mo mioru nai.",

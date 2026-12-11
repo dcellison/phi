@@ -50,7 +50,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | Sentences for the rulings on English habits | D204 | 8 |  |  |  |  | 2 |  |  | 2 | 25.0 |
 | Sentences for five new words and seven compositions | D205 | 14 |  |  |  |  | 1 |  |  | 1 | 7.1 |
 | Sentences for the page on saying which you mean | D206 | 26 |  | 1 | 3 |  | 1 |  |  | 5 | 19.2 |
-| **All runs** | | 2,297 | 15 | 72 | 18 | 6 | 55 | 35 | 10 | 211 | at least 9.2 |
+| Sentences for the remaining rule edges | D207 | 6 |  |  |  |  | 1 |  |  | 1 | 16.7 |
+| **All runs** | | 2,303 | 15 | 72 | 18 | 6 | 56 | 35 | 10 | 212 | at least 9.2 |
 
 ## The findings
 
@@ -264,3 +265,11 @@ D206. The reference page gives, for each of eight sentences with two readings, a
 | referent | 1 | `phao tha lopia ku phao sawha tho pilewha.` repeated `phao` for the parent who is washed. The reader noted that the second `phao` may be another parent, at 75 percent. With `hia` in its place a second reader took the parent at 70 percent and noted that a third person in the scene would take it. |
 | attachment | 2 | A comparison whose standard is a clause. Two-sentence forms (`thia lopia lothea. mia mo lothea.`) were taken as meant at 78 and 80 percent with a real second meaning each, and the same pair with `sheo ha` (than this) fell to 50 and 65 percent, since bare `ha` may be the child as readily as the matter just said. With the standard said whole as an event-noun phrase after `sheo` and `mo` before the verb (`mia sheo thia lopia lothea ku lopia mo lothea.`), readers took both meanings as meant at 80 and 88 percent; the same with both sides as noun phrases before `nai` read at 65 and 85. |
 | word sense | 1 | `mia sheo thia lopia lothea mo lopia lothea.` put `mo` before the countable noun `lopia`, where canon gives it the sense of amount. The reader noted more children as a real second meaning; `mo` now stands before the verb. |
+
+### Sentences for the remaining rule edges
+
+D207. Six sentences that carry the rulings and wordings of D207 were read by one fresh reader from the Phi, a gloss line, and the compact lexicon alone: a possessor said through `phelu`, `hia` in a dependent clause that stands first, two quotations joined as two noun phrases, focus on the thing compared, a command with a time phrase, and a bare scale before a classifier. All six first readings matched, five at 90 to 95 percent and the last at 75.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| word sense | 1 | `mia shao themo whiru phelu.` was meant as about three baskets. The reader took it so at 75 percent and noted that a classifier usually follows a full number expression, so exactly three is a real second meaning. |

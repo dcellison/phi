@@ -834,6 +834,8 @@ class PhiParser:
                 slot1_indices,
                 "a command claims nothing" if command else "a wish claims nothing",
             )
+        if command:
+            self._refuse_tense(slot1_indices)
         self._validate_interrogative_surface(
             start,
             predicate_index,
@@ -1383,6 +1385,17 @@ class PhiParser:
                     adjective_after[0],
                 )
 
+    def _refuse_tense(self, indices: Sequence[int]) -> None:
+        """A command carries no tense (canon, A command carries no tense)."""
+        for index in indices:
+            if self._word(index) in {"to", "so"}:
+                self._error(
+                    "PHS125",
+                    "a command carries no tense; a time phrase says when",
+                    index,
+                )
+                return
+
     def _refuse_evidential(self, indices: Sequence[int], reason: str) -> None:
         """An evidential gives the source of a claim (canon, Whose source)."""
         for index in indices:
@@ -1699,6 +1712,17 @@ class PhiParser:
         target_pos = self.lexicon.pos(target_word)
         if any(word in {"ne", "sa", "ni", "le"} for word in words):
             return
+
+        for offset in range(len(words) - 1):
+            # ko mo would differ from the superlative mo ko by order alone
+            # (canon, The superlative).
+            if words[offset : offset + 2] == ["ko", "mo"]:
+                self._error(
+                    "PHS126",
+                    "ko does not stand directly before mo; the superlative "
+                    "is mo ko, and focus goes on the thing compared",
+                    run[offset],
+                )
 
         normalized = []
         offset = 0
