@@ -166,6 +166,16 @@ modules, when optional
 lexical_relations, when the word has recorded kin
 ```
 
+### The written standard
+
+The entries coined since November 2026 are the standard for any entry that is written or reopened (D206). Five readers of the December 2026 assessment, asked to name model entries without knowing which were new, chose half of the new ones and twenty of the 1,164 older ones. What those entries share:
+
+- the description opens on a scene in which the word is used;
+- each neighbouring word is separated by a test a speaker could apply to a situation;
+- the examples each show a different construction, and none is another example with one particle added.
+
+Good models to read before writing: `teoki`, `saluhe`, `tenere`, `hinoma`, `kothe`, `lakari`, `kepuno`, `manushi`, `mepe`, `seme`. When an older entry is reopened for any reason, bring it to this standard in the same change. Two formulas of the migration are not carried forward: a sentence that something "stays with its source record" where no record exists, and a definition that denies a claim no one would make.
+
 ### Description
 
 Write two to four sentences that define the actual range. Begin with a concrete use, form, relation, or contrast where the word allows it. Cite a nearby Phi word as `'word' (exact gloss)` only when the distinction helps. State one boundary once. Do not finish with an insurance-policy list of everything the word does not mean.
