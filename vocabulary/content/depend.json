@@ -22,8 +22,8 @@
       "translation": "This system depends on that component."
     },
     {
-      "phi": "ha terura ra monaki ke pherami.",
-      "translation": "This system depends on that component, I infer."
+      "phi": "pheo ra monaki to thonuki ha terura to te kelitho. ha terura ra monaki ke pherami.",
+      "translation": "After that component failed, this system stopped functioning. This system depends on that component, I infer."
     }
   ],
   "semantic_domains": {

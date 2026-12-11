@@ -22,8 +22,8 @@
       "translation": "This claim contradicts that claim."
     },
     {
-      "phi": "ha sherewha ra sherewha ke phiketu.",
-      "translation": "This claim contradicts that claim, I infer."
+      "phi": "mia ha ri sherewha to theo. ha sherewha ra sherewha ke phiketu.",
+      "translation": "I read these two claims. This claim contradicts that claim, I infer."
     }
   ],
   "semantic_domains": {

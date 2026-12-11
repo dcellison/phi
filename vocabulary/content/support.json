@@ -26,8 +26,8 @@
       "translation": "I support you."
     },
     {
-      "phi": "ha thesori ha sherewha ke panoru.",
-      "translation": "This evidence supports this claim, I infer."
+      "phi": "toruni ma lepa. ha moru ku toruni ke panoru.",
+      "translation": "The roof does not fall. This wall supports the roof, I infer."
     }
   ],
   "pillars": {

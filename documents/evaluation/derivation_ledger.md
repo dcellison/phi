@@ -45,7 +45,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | Relator repairs, second round | D127 | 35 |  |  |  |  |  |  | 9 | 9 | 25.7 |
 | News from Nowhere, chapter 1 | D129 | 77 | 1 |  |  | 1 |  | 3 |  | 5 | 6.5 |
 | New dictionary examples | D188 | 95 |  |  |  |  | 2 | 1 |  | 3 | 3.2 |
-| **All runs** | | 2,197 | 15 | 70 | 14 | 6 | 48 | 35 | 10 | 198 | at least 9.0 |
+| Evidential dictionary examples | D198 | 49 |  | 1 |  |  | 3 |  |  | 4 | 8.2 |
+| **All runs** | | 2,246 | 15 | 71 | 14 | 6 | 51 | 35 | 10 | 202 | at least 9.0 |
 
 ## The findings
 
@@ -212,3 +213,14 @@ D188. Ninety-five new example sentences, one for each entry whose only example a
 | word sense | 1 | `helone ha mokanu ma theare.` made a disease the object of `theare` (heal). Both readers took the sense and both noted that the entry gives the affected person or tissue as what is healed. |
 | word sense | 1 | `su thia towhe nulae.` used `towhe` (well) as a manner word before the verb. Both readers took the sense and both noted that the entry gives it as a predicate with `nai` or a quality noun with `phaelo`. |
 | other | 1 | `mia noetha tenoa phelu.` had stored English with a plural, tools, where the Phi marks no number; both readers wrote one tool. |
+
+### Evidential dictionary examples
+
+D198. Forty-nine new example units of one to three sentences, each written so that the unit gives the ground for its evidential, were read by four fresh readers, two for each half, from the Phi, a gloss line, and the compact lexicon alone. Each reader was also asked what the evidential told them and whether the rest of the unit gave a reason for it. Every first reading matched the intended English apart from articles and the first two findings below. Fifteen units were revised after that reading: those two; four witnessed units in which both readers found no reason for `hi`, rebuilt as something seen against something told; five where a subject and an object met with no mark or a bare `shia` had no antecedent, which the readers took rightly at 75 to 88 percent; and four where the source of a report was implied and not said. A fifth fresh reader read the revised fifteen and took twelve as meant at 85 percent or more. The other three gave the last two findings below and one unit whose reason the reader called loose; they were revised again and read by a sixth reader, who took all three as meant, at 78, 88, and 92 percent. The sixth reader still called the reason in the unit for `shoraku` (interpret) partial, and that unit then took as its first sentence one that two readers had already read in the unit for `tukiro` (review), with `ra` added. Readers are models and each unit was read by two of them, or by one after a revision.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| word sense | 1 | `mia ra lona to ma theonu.` used `theonu` (attend) for being present at a meeting. Both readers took the sense, at 72 and 60 percent, and both noted that the entry gives attention and sends presence at an event to `pawhela` or a clause of coming or presence. |
+| word sense | 1 | `theula phemi lue nuroa to thiru.` put the place left after `lue` (ABL). Both readers took the sense and one noted that the entry for `thiru` (exit) gives the interior after `mue` (OUT.OF). |
+| referent | 1 | `wheo tha shia to kapura tho to haolu. shia seu lopia to hi whishela.` left both `shia` open. The reader of the revised units took the first as the elder, where a third person was meant, and gave the reading 55 percent. |
+| word sense | 1 | `tomi mua tomae to lepa.` put the floor after `mua` (LOC). The reader took the sense and noted that `mua` locates a fall already within a place, where `muo` (INTO) marks what is fallen into. |
