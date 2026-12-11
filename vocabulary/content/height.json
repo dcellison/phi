@@ -10,11 +10,12 @@
   "pos": "noun",
   "search_terms": [
     "vertical extent",
-    "distance from base to top"
+    "distance from base to top",
+    "top"
   ],
   "description": "'raeli' is the vertical extent from a lower reference point to an upper one. The dimension comes before anyone judges the object tall or low. 'raelu' (tall) evaluates that extent, while 'nusho' (depth) measures downward or inward from a reference surface.",
   "articulatory_notes": "The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into open central unrounded 'a'. Stressed true-mid front unrounded 'e' takes a syllable of its own, with no glide across the 'a.e' hiatus. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into high front unrounded 'i'.",
-  "usage_notes": "The measured thing commonly appears as a possessor, as in 'shiro raeli' (the tree's height). 'masue' (measure) reports the act. Context supplies the exact unit and reference points.",
+  "usage_notes": "The measured thing commonly appears as a possessor, as in 'shiro raeli' (the tree's height). 'masue' (measure) reports the act. Context supplies the exact unit and reference points. The top of a thing is the end of its height, as in 'torali raeli lumae' (the top of the tower).",
   "examples": [
     {
       "phi": "mia shiro raeli masue.",
