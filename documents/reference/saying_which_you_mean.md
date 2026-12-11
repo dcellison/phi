@@ -75,14 +75,14 @@ Give the caused event a clause of its own inside `tha ... tho`, under `pilewha`.
 
 ## More than whom
 
-`mia sheo thia mo lopia lothea.` compares, and `sheo` takes a noun phrase. It does not say whether you are set beside the one who loves or beside the one who is loved. No single sentence settles this. Two sentences come close, because the first sets what is being compared.
+`mia sheo thia mo lopia lothea.` compares, and it does not say whether you are set beside the one who loves or beside the one who is loved. `sheo` takes a noun phrase, and a verb is also the noun of its event. So say the whole of what you compare with, as an event, after `sheo`.
 
 | You mean | Say |
 |---|---|
-| more than you love the child | `thia lopia lothea. mia mo lothea.` (You love the child. I love more.) |
-| more than I love you | `mia thia lothea. mia lopia mo lothea.` (I love you. I love the child more.) |
+| more than you love the child | `mia sheo thia lopia lothea ku lopia mo lothea.` (I love the child more than you love the child.) |
+| more than I love you | `mia sheo mia thia lothea ku lopia mo lothea.` (I love the child more than I love you.) |
 
-A listener can still take the second sentence another way, so when the difference matters, say what you are comparing in a sentence of its own.
+`ku` opens the object, and `mo` stands directly before the verb, where it measures the loving. Before `lopia` it would count children. In the first form `thia lopia` can still be heard as your child, and a name or `ha` on the child settles that: `thia ha lopia lothea`.
 
 ## Where the rules live
 

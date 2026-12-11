@@ -471,8 +471,8 @@
       "id": "scope_page_d206",
       "label": "Sentences for the page on saying which you mean",
       "decision": "D206",
-      "units": 20,
-      "read": "The reference page gives, for each of eight sentences with two readings, a form for each reading. Fifteen such forms were read by one fresh reader from the Phi, a gloss line, and the compact lexicon alone, with the instruction to say whether each other reading was a real second meaning. Eleven were taken as meant at 85 percent or more with no real second meaning. Four were not settled, five revised forms were read by a second reader, and the page prints only forms a reader took as meant. The comparison is the exception: no form tried settled it, and the page says so.",
+      "units": 26,
+      "read": "The reference page gives, for each of eight sentences with two readings, a form for each reading. Fifteen such forms were read by one fresh reader from the Phi, a gloss line, and the compact lexicon alone, with the instruction to say whether each other reading was a real second meaning. Eleven were taken as meant at 85 percent or more with no real second meaning. Four were not settled, five revised forms were read by a second reader, and six further forms of the comparison by three more. The page prints only forms a reader took as meant.",
       "findings": [
         {
           "cause": "attachment",
@@ -487,7 +487,12 @@
         {
           "cause": "attachment",
           "count": 2,
-          "finding": "A comparison whose standard is a clause has no form that settles it. `thia lopia lothea. mia mo lothea.` and `mia thia lothea. mia lopia mo lothea.` were taken as meant at 78 and 80 percent with a real second meaning each, and the same pair with `sheo ha` (than this) fell to 50 and 65 percent, since bare `ha` may be the child as readily as the matter just said."
+          "finding": "A comparison whose standard is a clause. Two-sentence forms (`thia lopia lothea. mia mo lothea.`) were taken as meant at 78 and 80 percent with a real second meaning each, and the same pair with `sheo ha` (than this) fell to 50 and 65 percent, since bare `ha` may be the child as readily as the matter just said. With the standard said whole as an event-noun phrase after `sheo` and `mo` before the verb (`mia sheo thia lopia lothea ku lopia mo lothea.`), readers took both meanings as meant at 80 and 88 percent; the same with both sides as noun phrases before `nai` read at 65 and 85."
+        },
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "`mia sheo thia lopia lothea mo lopia lothea.` put `mo` before the countable noun `lopia`, where canon gives it the sense of amount. The reader noted more children as a real second meaning; `mo` now stands before the verb."
         }
       ]
     }
