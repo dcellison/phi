@@ -1,0 +1,34 @@
+{
+  "word": "rolane",
+  "gloss": "ball",
+  "ipa": "/ro̞.ˈlä.n̪e̞/",
+  "syllables": [
+    "ro",
+    "la",
+    "ne"
+  ],
+  "pos": "noun",
+  "search_terms": [
+    "sphere",
+    "globe",
+    "round body"
+  ],
+  "description": "Children throw a 'rolane' across a yard, and a drop of water on a waxed leaf pulls itself into one. The word is a ball or sphere, a body that is round in every direction, solid or hollow. 'sorule' (circle) is the flat outline, and 'rolu' (wheel) turns on an axle.",
+  "articulatory_notes": "The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into true-mid back rounded 'o'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed open central unrounded 'a'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into true-mid front unrounded 'e'.",
+  "sound_symbolism": "'rolane' opens on the 'rol' of 'rolu' (wheel), so the two round things that roll sound like kin.",
+  "usage_notes": "A noun before it says what the ball is made of or used for, as in 'mophi rolane' (a ball of wool).",
+  "examples": [
+    {
+      "phi": "lo lopia ku rolane whapho.",
+      "translation": "The children throw a ball."
+    },
+    {
+      "phi": "mophi rolane mua whiru nai.",
+      "translation": "The ball of wool is in the basket."
+    }
+  ],
+  "semantic_domains": {
+    "activity": "an object thrown, rolled, or caught in play",
+    "physical": "a body round in every direction"
+  }
+}

@@ -8,7 +8,7 @@
 *Content words appear under their listed lexical class. A rule-supplied event or quality noun does not add another class to the entry. Function words are grouped by grammatical class.*
 
 
-## adjective (240)
+## adjective (242)
 
 | Word | Gloss |
 |---|---|
@@ -143,6 +143,7 @@
 | `rashowhe` | excited |
 | `ratenu` | steep |
 | `reshi` | fast |
+| `rohame` | male-bodied |
 | `ruesha` | compassionate |
 | `ruka` | complex |
 | `rulo` | red |
@@ -203,6 +204,7 @@
 | `thesue` | mindful |
 | `thewhuni` | legible |
 | `thiku` | small |
+| `thinela` | female-bodied |
 | `thiro` | serene |
 | `thoepa` | sacred |
 | `tholime` | profound |
@@ -338,7 +340,7 @@
 | `thela` | how |
 | `wheno` | when |
 
-## noun (601)
+## noun (604)
 
 | Word | Gloss |
 |---|---|
@@ -739,6 +741,7 @@
 | `roena` | copper |
 | `rokai` | back |
 | `rokili` | spine |
+| `rolane` | ball |
 | `rolia` | worth |
 | `rolu` | wheel |
 | `rolutha` | wagon |
@@ -801,6 +804,7 @@
 | `suilo` | dew |
 | `sukima` | fear |
 | `sulai` | musician |
+| `sulime` | oven |
 | `suliwha` | snake |
 | `sulopa` | soup |
 | `suloru` | fever |
@@ -820,6 +824,7 @@
 | `temu` | guild |
 | `tenere` | grandparent |
 | `tenoa` | tool |
+| `tenuhi` | germ |
 | `terura` | system |
 | `tesare` | appearance |
 | `teshilo` | steel |

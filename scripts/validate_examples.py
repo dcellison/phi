@@ -607,7 +607,7 @@ def lexical_relation_errors(entries):
 # although no named word shares three sounds in a row with it.
 SOUND_SETS = (
     # kin by design
-    frozenset({"sulae", "sukaro", "suloru", "sumeri"}),
+    frozenset({"sulae", "sukaro", "suloru", "sumeri", "sulime"}),
     frozenset({"lima", "liona", "lioru", "limu"}),
     frozenset({"mua", "mue", "muo"}),
     frozenset({"mia", "thia", "shia", "hia"}),
@@ -620,6 +620,7 @@ SOUND_SETS = (
                "whekai"}),
     # contrasts and mirrors by design
     frozenset({"hune", "somo", "lahi"}),
+    frozenset({"thinela", "rohame"}),
     frozenset({"neo", "noe"}),
     frozenset({"pheo", "phoe"}),
     frozenset({"saphei", "nulo"}),

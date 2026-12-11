@@ -7,8 +7,8 @@
 # entry's example. Its own entry's examples do not count.
 # The ledger is a measurement. It blocks no coinage.
 #
-# content words: 1226
-# never used: 158 (base 147, module 11)
+# content words: 1231
+# never used: 163 (base 150, module 13)
 #
 # Columns: word, gloss, part of speech, modules (or base).
 
@@ -108,6 +108,8 @@ rese	sort	noun	base
 rikina	twist	verb	base
 ripati	ladder	noun	base
 roena	copper	noun	base
+rohame	male-bodied	adjective	base
+rolane	ball	noun	base
 romishe	contemplate	verb	base
 rumeka	belch	verb	base
 saluhe	permit	verb	base
@@ -129,6 +131,7 @@ soleki	follow	verb	base
 soriu	yellow	adjective	base
 sotira	hang	verb	base
 suhari	saliva	noun	base
+sulime	oven	noun	household-and-daily-life
 sunoe	regenerate	verb	base
 supili	wrap	verb	base
 tamoha	thigh	noun	base
@@ -136,6 +139,7 @@ tamosu	burdensome	adjective	base
 tariki	fox	noun	base
 temu	guild	noun	commons-and-collective-governance,work-craft-and-repair
 teneki	tight	adjective	base
+tenuhi	germ	noun	medical-and-bodily-care
 teoki	warn	verb	base
 teru	process	verb	base
 tesu	iron	noun	base
@@ -146,6 +150,7 @@ thelumo	ritual	noun	base
 thenari	deer	noun	base
 thenule	sanctuary	noun	base
 thereo	mediator	noun	commons-and-collective-governance
+thinela	female-bodied	adjective	base
 thokaru	volcano	noun	base
 thonai	responsible	adjective	base
 thorae	facilitator	noun	commons-and-collective-governance

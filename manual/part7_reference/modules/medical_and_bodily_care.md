@@ -72,6 +72,7 @@ Informed consent stays a process, not a compound that proves its own conditions.
 | `hisaro` | noun | clinical finding; health-relevant observation produced by a stated method | A finding carries its method with it; without the method it is just a number. |
 | `kawhoru` | noun | injury; bodily change or damage associated with an event or exposure | Injury names the body's change, not who is to blame for it. |
 | `mokanu` | noun | disease; classified pattern or process affecting health | A disease is a classification; the person is never the classification. |
+| `tenuhi` | noun | germ; an infectious agent before or apart from a host | A germ on a hand is not yet an infection. |
 | `peshiro` | noun | infection; infectious agent present and active in a host | Infection means the agent is present and active; exposure alone is not it. |
 | `thephaku` | noun | inflammation; local or systemic bodily response pattern | Inflammation is the body's response, not the invader. |
 | `suloru` | noun | fever; elevated bodily temperature under a stated reference | A fever is elevated against a stated reference; the exact reading lives in the record. |

@@ -10,11 +10,12 @@
   "pos": "noun",
   "search_terms": [
     "liquid matter",
-    "liquid phase"
+    "liquid phase",
+    "melt"
   ],
   "description": "Oil settles into the shape of a jar and follows the jar when poured. It is 'larewhu': material that, under the conditions at hand, keeps roughly the same volume while taking its container's shape. 'selu' (flow) reports movement; the phase remains 'larewhu' while the oil rests.",
   "articulatory_notes": "The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into open central unrounded 'a'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into stressed true-mid front unrounded 'e'. Unvoiced breath passes through rounded lips, with the back of the tongue raised, for 'wh', and the syllable opens into high back rounded 'u'.",
-  "usage_notes": "'larewhu muralo' means liquid material. As a predicate with 'nai' (be), 'larewhu' gives the subject's current phase; 'phialu' (water), by contrast, identifies the substance across phase changes.",
+  "usage_notes": "'larewhu muralo' means liquid material. As a predicate with 'nai' (be), 'larewhu' gives the subject's current phase; 'phialu' (water), by contrast, identifies the substance across phase changes. Melting is becoming liquid: 'kerithe larewhu to kelu' (the ice melted).",
   "examples": [
     {
       "phi": "loesi larewhu nai.",

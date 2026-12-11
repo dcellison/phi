@@ -452,6 +452,20 @@
           "finding": "`mia ku whinone kelono kealo.` used `kealo` (create) for making a window frame, as the entry's example had. The reader took the sense at 72 percent and noted that the entry for `kealo` sends physical making to `pilewha` or `lorima`."
         }
       ]
+    },
+    {
+      "id": "twelve_gaps_d205",
+      "label": "Sentences for five new words and seven compositions",
+      "decision": "D205",
+      "units": 14,
+      "read": "Fourteen sentences were read by one fresh reader from the Phi, a gloss line, and the compact lexicon alone: the ten examples of the entries for `rolane`, `sulime`, `tenuhi`, `thinela`, and `rohame`, and four compositions offered for gaps that take no new word. Thirteen first readings matched at 88 to 95 percent. The one below did not, and the register now gives another expression for it, which was not read.",
+      "findings": [
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "`mia teli whilie.` was offered for ringing a bell. The reader took it as playing the bell as an instrument, at 60 percent, and noted that `whilie` is play and music and does not cover ringing to call or warn."
+        }
+      ]
     }
   ]
 }

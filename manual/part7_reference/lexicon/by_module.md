@@ -188,7 +188,7 @@
 
 ## Household and Daily Life
 
-*46 words in this learning path.*
+*47 words in this learning path.*
 
 | Word | Gloss | Part of speech |
 |---|---|---|
@@ -225,6 +225,7 @@
 | `shireku` | sift | verb |
 | `shorai` | commune | verb |
 | `sitawhi` | inventory | noun |
+| `sulime` | oven | noun |
 | `tapulo` | jar | noun |
 | `tapuri` | lid | noun |
 | `thekopa` | recipe | noun |
@@ -241,7 +242,7 @@
 
 ## Medical and Bodily Care
 
-*54 words in this learning path.*
+*55 words in this learning path.*
 
 | Word | Gloss | Part of speech |
 |---|---|---|
@@ -286,6 +287,7 @@
 | `soranu` | screen | verb |
 | `suloru` | fever | noun |
 | `sumeri` | temperature | noun |
+| `tenuhi` | germ | noun |
 | `teshori` | quarantine | verb |
 | `thekamu` | intervene | verb |
 | `thelai` | balm | noun |

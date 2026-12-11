@@ -1,0 +1,34 @@
+{
+  "word": "rohame",
+  "gloss": "male-bodied",
+  "ipa": "/ro̞.ˈhä.me̞/",
+  "syllables": [
+    "ro",
+    "ha",
+    "me"
+  ],
+  "pos": "adjective",
+  "search_terms": [
+    "male animal",
+    "rooster",
+    "ram",
+    "buck"
+  ],
+  "description": "A 'rohame kokapi' is a rooster. 'rohame' describes an animal or a plant whose body is of the male sex, as a farmer or a gardener observes it. For a person the word is 'somo' (male), which reports the gender that person states and leaves the body unsaid.",
+  "articulatory_notes": "The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into true-mid back rounded 'o'. Unvoiced breath passes through the open glottis for 'h', and the syllable opens into stressed open central unrounded 'a'. The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into true-mid front unrounded 'e'.",
+  "sound_symbolism": "'rohame' shares no sound in the same place with 'thinela' (female-bodied), a designed contrast between the two.",
+  "usage_notes": "The adjective stands before the animal or plant, or before 'nai'. It is not used of a person.",
+  "examples": [
+    {
+      "phi": "rohame kokapi nia toruni whano.",
+      "translation": "The rooster stands on the roof."
+    },
+    {
+      "phi": "ha karume rohame nai.",
+      "translation": "This goat is male."
+    }
+  ],
+  "semantic_domains": {
+    "nature": "the male sex of an animal's or a plant's body"
+  }
+}

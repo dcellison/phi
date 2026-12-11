@@ -1,20 +1,20 @@
 {
   "contract": "lexicon-prose-v1",
-  "total": 1365,
+  "total": 1370,
   "states": {
     "legacy": 0,
     "partial": 0,
     "dual": 0,
-    "target": 1365
+    "target": 1370
   },
   "by_kind": {
     "content": {
-      "total": 1226,
+      "total": 1231,
       "states": {
         "legacy": 0,
         "partial": 0,
         "dual": 0,
-        "target": 1226
+        "target": 1231
       }
     },
     "function": {
@@ -37,11 +37,11 @@
     }
   },
   "fields": {
-    "articulatory_notes": 1365,
-    "examples": 1365,
-    "search_terms": 1246,
-    "usage_notes": 1194,
-    "sound_symbolism": 194,
+    "articulatory_notes": 1370,
+    "examples": 1370,
+    "search_terms": 1251,
+    "usage_notes": 1200,
+    "sound_symbolism": 198,
     "pillars": 775,
     "concept": 0,
     "grammatical_notes": 0
