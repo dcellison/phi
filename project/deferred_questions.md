@@ -113,13 +113,10 @@ Status: Parked with the rest of the sweep. Found on 2026-12-10 by the readers of
 
 Left behind by the renames of D183 and D191, where the word was replaced and what stood beside it was not:
 
-- `primer/03_big_and_small.md:14` shows `pelare` as "pe · lo · ri", and line 43 says that `peloru` and `pelare` "differ only in their final vowel", which was true of the older form.
-- `primer/08_tomorrow.md:58` shows `sherome` as "she · ro".
-- `pamphlets/tense_aspect/11_appendix.md:45` shows `pelare` as "pe · lo · ri"; `pamphlets/coordination/08_appendix.md:34` shows `thesue` as "the · su · a"; `pamphlets/pronouns_topic_drop/10_appendix.md:51` shows `theare` as "the · a · la".
+- `primer/03_big_and_small.md:43` says that `peloru` and `pelare` "differ only in their final vowel", which was true of the older form. (The six wrong syllable breakdowns that stood in this list were corrected in D201 by the maintainer's ruling.)
 
 Older slips that no ruling waits on:
 
-- `primer/28_how_warm_is_the_soup.md:51` shows `whekai` as "whe · kai"; it is "whe · ka · i".
 - `primer/30_this_one_only_this_one.md:29` puts `li` on a quantity (`li ta powhea mua tomi nai.`), which canon refuses and the same page says three lines on; line 30 has the preposition after its object (`wheo li thia seu nophi loa.`).
 - `primer/24_the_news.md:47` and `:54` explain `sulae ti sano. wheo ke sano. phao ho sano.` as three other people's sources; by D157 each names the speaker's.
 - `primer/14_the_rules_of_the_house.md:57` translates `ruela` (path) as "rule"; `primer/27_the_wish.md:7` uses `whelao` (good) for "well"; `primer/15_at_the_market.md:55` asks about tomorrow with no `so`.

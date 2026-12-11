@@ -2203,6 +2203,8 @@ class PhiParser:
             return False
         if len(words) == 1 and words[0] in self.lexicon.quantifiers:
             return True
+        if self._quoted_noun_fragment(start, end):
+            return True
         if any(word in self.lexicon.slot1_words for word in words):
             return False
         if any(word in COMPLEMENT_PAIRS or word in COMPLEMENT_CLOSERS for word in words):
@@ -2210,6 +2212,33 @@ class PhiParser:
         if self.lexicon.pos(words[-1]) == "verb":
             return False
         return self._valid_nominal_span(start, end)
+
+    def _quoted_noun_fragment(self, start: int, end: int) -> bool:
+        """A quotation directly before the noun it names, as a phrase alone.
+
+        Canon prints `sha lumeo sho phelui` (the word "lumeo") as a noun
+        phrase. Describers may stand before the opener, and what follows
+        the closer is a nominal span that ends in a noun."""
+        for opener in range(start, end):
+            word = self._word(opener)
+            if word in QUOTE_OPENERS:
+                closer = self.frame_close.get(opener)
+                if closer is None or closer >= end - 1:
+                    return False
+                outside = self._words(start, opener) + self._words(closer + 1, end)
+                if any(
+                    other in self.lexicon.slot1_words
+                    or other in COMPLEMENT_PAIRS
+                    or other in COMPLEMENT_CLOSERS
+                    for other in outside
+                ):
+                    return False
+                if self.lexicon.pos(self._word(end - 1)) != "noun":
+                    return False
+                return self._valid_nominal_span(closer + 1, end)
+            if word in COMPLEMENT_PAIRS:
+                return False
+        return False
 
     def _valid_nominal_span(self, start: int, end: int) -> bool:
         if start >= end:

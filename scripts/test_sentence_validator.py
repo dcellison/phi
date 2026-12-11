@@ -955,6 +955,24 @@ class SentenceParserTest(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertInvalid(text, "PHS106")
 
+    def test_a_quotation_before_its_noun_is_a_phrase(self):
+        for text in (
+            "sha shea sho phelui.",
+            "ha sha lumeo sho phelui.",
+            "she saudade sho phelui.",
+            "sha mia to whepu sho phelui.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text, fragments=True)
+        # outside fragment mode the phrase is not a sentence
+        self.assertInvalid("sha shea sho phelui.", "PHS070")
+        # a verb after the closer is a clause, not a named noun
+        for text in ("sha lia sho remo.", "sha shea sho to phelui."):
+            with self.subTest(text=text):
+                self.assertFalse(
+                    self.parser.parse(text, allow_fragments=True).ok
+                )
+
     def test_sentence_cli_fragment_mode(self):
         command = [
             sys.executable,

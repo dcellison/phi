@@ -87,7 +87,7 @@ python3 scripts/validate_examples.py neighbors CANDIDATE
 python3 scripts/validate_examples.py name PROPOSED_ONYM
 ```
 
-The full run checks JSON Schema, canonical serialization, phonotactics, IPA, syllables, filenames, duplicate words, duplicate-gloss warnings, minimal pairs, documentation vocabulary, source citations, productive names, the three-syllable ceiling, quantity-tier stacking, compound registry integrity, generated references, and prose-coverage freshness.
+The full run checks JSON Schema, canonical serialization, phonotactics, IPA, syllables, filenames, duplicate words, duplicate-gloss warnings, minimal pairs, documentation vocabulary, source citations, productive names, the three-syllable ceiling, quantity-tier stacking, compound registry integrity, generated references, and prose-coverage freshness. It also checks five things about form that readers once had to find: a sound note names a word that shares three sounds in a row with its own or belongs to a designed set (D199); every example contains its entry's word; no Phi word quoted in an entry's prose has a capital; a quoted Phi phrase of three or more words in an entry's prose parses, fragments allowed; and a syllable breakdown in a table matches the word in the cell before it (D201).
 
 For vocabulary and Phi prose, zero errors and zero warnings is the expected result. A duplicate-gloss warning may expose a genuine semantic collision even when schema validation succeeds.
 

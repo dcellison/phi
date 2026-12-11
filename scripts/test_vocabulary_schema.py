@@ -574,6 +574,85 @@ class VocabularySchemaTests(unittest.TestCase):
             entry("nulo"),
         ]), [])
 
+    def test_every_example_contains_its_headword(self):
+        entries = [
+            ("vocabulary/content/ancestor.json", {
+                "word": "thalume",
+                "examples": [
+                    {"phi": "mia lo thalume keluro.", "translation": ""},
+                    {"phi": "lopia nua tenere whilie.", "translation": ""},
+                ],
+            }),
+        ]
+        errors = validate_examples.example_headword_errors(entries)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("tenere", errors[0])
+
+    def test_quoted_phi_in_entry_prose_has_no_capital(self):
+        def entry(word, note=""):
+            return (f"vocabulary/content/{word}.json",
+                    {"word": word, "usage_notes": note})
+
+        lexicon = [entry("sileta"), entry("kenua"), entry("to"), entry("pa")]
+        for note, expected in (
+            ("'Sileta kenua' is solar energy.", 1),
+            ("'To pa' is began.", 1),
+            ("'Sileta' names the sun.", 1),
+            ("The pair 'sileta kenua' is solar energy.", 0),
+            ("English 'To' is not Phi.", 0),
+            ("The child's bowl and the elder's cup.", 0),
+        ):
+            with self.subTest(note=note):
+                errors = validate_examples.capitalised_phi_errors(
+                    lexicon + [entry("thena", note)]
+                )
+                self.assertEqual(len(errors), expected)
+
+    def test_quoted_phi_phrase_in_entry_prose_parses(self):
+        class FakeResult:
+            def __init__(self, ok):
+                self.ok = ok
+                self.diagnostics = [] if ok else [type("D", (), {"code": "PHS999"})()]
+
+        class FakeParser:
+            def __init__(self):
+                self.seen = []
+
+            def parse(self, text, *, allow_fragments=False):
+                self.seen.append((text, allow_fragments))
+                return FakeResult("mehalu" not in text)
+
+        def entry(word, note=""):
+            return (f"vocabulary/content/{word}.json",
+                    {"word": word, "description": note})
+
+        words = [entry(w) for w in ("ma", "mehalu", "nai", "mia", "theo", "sha", "sho")]
+        parser = FakeParser()
+        errors = validate_examples.quoted_phrase_errors(
+            words + [entry("thena", "Say 'ma mehalu nai', or 'mia theo', "
+                           "or 'sha ... sho theo', or 'mia zzz nai theo'.")],
+            parser,
+        )
+        # two words, an ellipsis, and an unknown word are not judged
+        self.assertEqual(parser.seen, [("ma mehalu nai.", True)])
+        self.assertEqual(len(errors), 1)
+        self.assertIn("PHS999", errors[0])
+
+    def test_syllable_breakdown_beside_a_word_joins_to_it(self):
+        text = "\n".join([
+            "| Word | Say it | Meaning |",
+            "|---|---|---|",
+            "| pelare | pe · lo · ri | bird |",
+            "| whapi | wha · pi | fly |",
+            "| **whekai** | whe · kai | but |",
+            "| lo pelare | lo · pe · la · re | birds |",
+            "# 3 · lo pelare",
+        ])
+        errors = validate_examples.syllable_breakdown_errors("primer/x.md", text)
+        self.assertEqual(len(errors), 2)
+        self.assertIn("pe · la · re", errors[0])
+        self.assertIn("whe · ka · i", errors[1])
+
     def test_contained_words_are_found_at_syllable_boundaries(self):
         pairs = validate_examples.contained_word_pairs({
             "kanu": ["ka", "nu"],
