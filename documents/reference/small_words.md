@@ -83,6 +83,7 @@ Except has no word of its own because `li` already draws the fence. Only the par
 | whenever | `lu`, with `ro` on the consequence | `lu pheralu lepa. lo mia mua whomu ro manolu.` (Whenever it rains, we stay at home.) |
 | until something happens | `tei` over a clause, standing first | `tei pheralu to te lepa lo mia mua whomu to manolu.` (Until the rain stopped falling, we stayed at home.) |
 | unless | `lu` and a negated condition | `lu pheralu ma lepa. lo mia so thalo.` (Unless it rains, we will walk.) |
+| it depends on | `lu` and the condition it hangs on | `lu pheralu lepa. holia ma sute.` (If rain falls, the festival does not happen.) |
 | only if | `lu` with both sentences negated | `lu thia ma naphe. mia ha so po ma phoa.` (If you do not help, I will not be able to do this.) |
 | even if | `shai`, with `po` in its clause | `shai pheralu po lepa lo mia so thalo.` (Even if it rains, we will walk.) |
 | whether or not | `lu`, the verb and its negation joined by `sola` | `lu pheralu lepa sola ma lepa. lo mia so thalo.` (Whether it rains or not, we will walk.) |
