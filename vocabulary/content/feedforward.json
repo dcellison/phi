@@ -14,7 +14,7 @@
   ],
   "description": "'naropu' is a control relation in which information about an input or expected disturbance changes the process before the resulting output returns. A cistern controller may reduce incoming flow when upstream rain is reported, rather than waiting for the water level to rise. Feedback answers a returned effect; feedforward acts from what is already known or reasonably expected ahead of it.",
   "articulatory_notes": "The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into open central unrounded 'a'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into stressed true-mid back rounded 'o'. The lips close for unvoiced 'p', and the syllable opens into high back rounded 'u'.",
-  "sound_symbolism": "Open nasal 'na' begins before the tongue turns through stressed 'ro' and reaches the firm lip contact of 'pu'. The word moves towards its final point rather than bending back. This gives it a useful contrast with 'turelo' (feedback).",
+  "sound_symbolism": "'naropu' shares no syllable with 'turelo' (feedback), which keeps the two counterparts apart in the ear.",
   "usage_notes": "The noun may be countable or mass. The relation includes the observed or predicted input, the basis for that expectation, the control action, and the output still to come. Prediction supplies an expectation. Feedforward begins when that expectation changes control before the output returns.",
   "examples": [
     {
