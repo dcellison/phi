@@ -16,8 +16,8 @@
   "usage_notes": "'pasharo' predicates with 'nai' (be); noun use means frustration. The surrounding sentence can name what was attempted and what blocked it without treating the feeling as blame.",
   "examples": [
     {
-      "phi": "miona pasharo phaelo.",
-      "translation": "The person feels frustrated."
+      "phi": "miona ku pasharo phaelo.",
+      "translation": "The person feels frustration."
     }
   ],
   "semantic_domains": {

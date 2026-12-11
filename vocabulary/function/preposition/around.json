@@ -10,15 +10,21 @@
   "search_terms": [
     "around",
     "encircling",
-    "surrounding"
+    "surrounding",
+    "about",
+    "concerning"
   ],
   "description": "'roa' marks a surrounding position or a path that circles its landmark. The verb tells whether the relation is still or in motion. With 'thoa' (AMONG), by contrast, the subject occupies a place inside the surrounding group.",
   "articulatory_notes": "The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into stressed true-mid back rounded 'o'. Open central unrounded 'a' takes a syllable of its own, with no glide across the 'o.a' hiatus.",
-  "usage_notes": "The encircled landmark follows 'roa'. A motion verb gives a route around it; a stative predicate gives a surrounding arrangement. Context can extend the same relation to considering a subject from several sides.",
+  "usage_notes": "The encircled landmark follows 'roa'. A motion verb gives a route around it; a stative predicate gives a surrounding arrangement. Context can extend the same relation to considering a subject from several sides. With a verb of speaking, asking, knowing, or warning, 'roa' names the topic, English about: 'lo mia roa ha kothe so haolu' (we will talk about this problem). Where the landmark is a place that can be gone round, the spatial sense comes first.",
   "examples": [
     {
       "phi": "lo lopia roa therona rotiku.",
       "translation": "The children dance around the fire."
+    },
+    {
+      "phi": "wheo roa ha kanuro to haolu.",
+      "translation": "The elder spoke about this decision."
     }
   ]
 }
