@@ -16,7 +16,7 @@
 0.47	1	me	ALSO	function	mi	EXC	function	213
 0.47	1	te	CESS	function	ti	REP	function	146
 0.47	1	nia	ON	function	nea	aha	interjection	145
-0.47	1	le	HON.ROLE	function	li	RESTR	function	142
+0.47	1	le	HON.ROLE	function	li	RESTR	function	141
 0.47	1	ko	FOC	function	ku	OBJ	function	130
 0.47	1	lau	twenty-seven-group	content	lao	BECAUSE	function	125
 0.47	1	hi	DIR	function	he	IRR	function	110

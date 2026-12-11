@@ -26,10 +26,10 @@
 ## III
 
 > **li wheo ha sano.**
-> **li ta powhea mua tomi nai.**
+> **ta powhea mua tomi nai.**
 > **wheo li thia seu nophi loa.**
 
-*Only the elder knows this. There is only one egg in the pot. The elder tells the story to you alone.* **li** *fences who and which and where; it never counts. One egg is one egg because the numeral says so.*
+*Only the elder knows this. There is one egg in the pot. The elder tells the story to you alone.* **li** *fences who and which and where; it never counts. One egg is one egg because the numeral says so.*
 
 ## IV
 

@@ -18,7 +18,7 @@ After the ten leading recommendations of the December 2026 assessment were done 
 
 1. **The remaining recommendations of its section 9.** Done since: the search terms and the two entry sentences (D203); the rulings on figurative extension, giving off, about, an adjective state before `phaelo`, and the authority order on grammar (D204, recommendations 10, 11, and 19). Done also: a decision for each of the twelve gaps of Appendix C, with five words coined (D205, recommendation 12); and the reference page on scope and the written standard for entries (D206, recommendations 16 and 17). Nothing of section 9 is open except recommendation 22, a recording and a listening test, which is recorded and is not to be proposed again. Left by D204 for the maintainer: whether `tusoe pelui` (bitter cold), which its entry calls an established phrase, joins the compound registry. Recommendation 22, a recording and a listening test, is recorded and is not to be proposed again.
 2. **The rule edges still open from D195.** Done (D207): a command carries no tense, `ko` does not stand before `mo`, and the other five are settled as wording in canon.
-3. **The seventeen sentences that canon forbids and the parser accepts** (section 4.4), among them a name after an honorific with no `ne`, a tense inside a `lila` clause, `miso` or `riso` as a subject, `li` on a quantity, and a classifier with no numeral.
+3. **The seventeen sentences that canon forbids and the parser accepts.** Done for the structural ones (D208): the parser now refuses a tense in a `lila` clause, `miso` or `riso` as a subject and `lo riso`, `li` on a quantity, a classifier with no numeral, `misa` ahead of an explicit subject, `ko` before a numeral, and a relative clause that leaves its head no role, and it advises on a pronoun standing as a second bare phrase before an intransitive verb. By the maintainer's ruling an honorific may stand without `ne`, so that case is lawful. Not done, and left here: a comparison of magnitudes with no `nela` and other malformed numerals (`mia mu shao torua phelu`); `riso` with a singular subject (`mia riso lothea`); a non-clause adjunct before the subject with `tei`; `hi` beside `so`, which the particle reference bars and canon does not; and `mia kipona nai`, which is a matter of meaning that the parser cannot see.
 4. **The sweep of texts and teaching pages**, which is his to open. The lists below are its scope, and *What the primer is for* is its plan for the primer.
 
 ## Parked corpus and tooling work
@@ -126,7 +126,7 @@ Left behind by the renames of D183 and D191, where the word was replaced and wha
 
 Older slips that no ruling waits on:
 
-- `primer/30_this_one_only_this_one.md:29` puts `li` on a quantity (`li ta powhea mua tomi nai.`), which canon refuses and the same page says three lines on; line 30 has the preposition after its object (`wheo li thia seu nophi loa.`).
+- `primer/30_this_one_only_this_one.md:30` has the preposition after its object (`wheo li thia seu nophi loa.`).
 - `primer/24_the_news.md:47` and `:54` explain `sulae ti sano. wheo ke sano. phao ho sano.` as three other people's sources; by D157 each names the speaker's.
 - `primer/14_the_rules_of_the_house.md:57` translates `ruela` (path) as "rule"; `primer/27_the_wish.md:7` uses `whelao` (good) for "well"; `primer/15_at_the_market.md:55` asks about tomorrow with no `so`.
 - `short_road.md:124` and `texts/news_from_nowhere/chapter_02.md:779` have a period before `sho`. `short_road.md:151` and `texts/care_and_coercion.md:1` give a title with the question word `wheno`.
@@ -148,6 +148,16 @@ The primer was built to teach every particle and no longer does. The December 20
 - **A graded bridge from chapter 30 to the first text** carries what the ladder does not teach: the openers with their two reading rules, the clause relators (because, after, before, while, although, in order to, until), `hia`, `miso`, and `riso`. The assessment noted that *The Mended Wall* already opens with the primer's own storm, wall, parent, and cat in sentences under five words, and that the primer never mentions it.
 
 Not decided: where in the thirty chapters the question words and names go, whether the bridge is a new part of the primer or a separate page, and whether the primer gains exercises or a cumulative word list.
+
+### Text lines the parser checks of D208 report
+
+The checks added in D208 refuse shapes that canon already barred. They report these lines in a full `--docs` run. Each waits for the sweep, and a certified text needs fresh source-blind derivation under D102 when its line changes.
+
+- A tense inside a `lila` clause: `texts/babel_text.md:44` (`so`), `texts/velveteen_rabbit.md:2242` (`to`).
+- `li` on a quantity: `texts/gibran/on_love.md:119` (twice), `texts/news_from_nowhere/chapter_01.md:244`, `texts/news_from_nowhere/chapter_05.md:1153`, `texts/solarpunk_manifesto.md:130`, `texts/velveteen_rabbit.md:233`.
+- `miso` as a lone object with no `ku`, which reads as a subject: `texts/gibran/on_love.md:155`, `texts/news_from_nowhere/chapter_03.md:1147`.
+- `lo riso` for `riso lo`: `texts/news_from_nowhere/chapter_02.md:647`.
+- Advisory only: `texts/news_from_nowhere/chapter_03.md`, `shia mia lo haolu to la therua hasi.`, an object before intransitive `hasi`, which takes the awaited thing after `seu`.
 
 ### Text lines awaiting the ordinary-words sweep
 

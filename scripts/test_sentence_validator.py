@@ -991,6 +991,59 @@ class SentenceParserTest(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertValid(text)
 
+    def test_shapes_canon_bars_are_refused(self):
+        refused = {
+            "lila mia to shonela mia theo.": "PHS132",
+            "miso shua.": "PHS133",
+            "riso shua.": "PHS133",
+            "miso whomu whalo nai.": "PHS133",
+            "lo miona lo riso remo sheluo.": "PHS133",
+            "li ta lopia shua.": "PHS134",
+            "mia lipha nila.": "PHS135",
+            "himo melu shua.": "PHS135",
+            "misa thia nulae.": "PHS136",
+            "mia ko ri shelu rinu.": "PHS111",
+        }
+        for text, code in refused.items():
+            with self.subTest(text=text):
+                self.assertInvalid(text, code)
+        for text in (
+            "whu tu mia nulae miona shua.",
+            "whu tu mia ku shelu loa miona shua.",
+        ):
+            with self.subTest(text=text):
+                self.assertFalse(self.parser.parse(text).ok)
+        for text in (
+            "lila mia shonela mia theo.",
+            "shia miso whomu to nila.",
+            "no miso sawha.",
+            "whu miso sawha miona shua.",
+            "shia tha ku miso whethalu whori tho to hi mesatu.",
+            "lo miona riso lo remo sheluo.",
+            "li shia sano.",
+            "li nosa mia theo.",
+            "mia ri himo melu nila.",
+            "thia ria nophe torua phelu.",
+            "mia shao themo whiru phelu.",
+            "thia misa nulae.",
+            "misa thia nila.",
+            "mia ri ko shelu rinu.",
+            "whu tu mia nila miona shua.",
+            "whu tu mia mua to thalo shelira mioru nai.",
+            "whu mia roe ku wholea kati kiru tisole nai.",
+            "kona ni moli. mia thia lothea.",
+            "ne sa samira shua.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+
+    def test_a_pronoun_after_a_noun_before_an_intransitive_verb_is_advised(self):
+        self.assertAdvisories("lopia mia nulae.", [("PHL006", "mia")])
+        self.assertAdvisories("lopia seu mia hola.", [])
+        self.assertAdvisories("lo mia nulae.", [])
+        # a pronoun after an adjunct is the subject, not a second phrase
+        self.assertAdvisories("whekai mua thaeso mia ma nulae.", [("PHL004", "mua")])
+
     def test_a_quotation_before_its_noun_is_a_phrase(self):
         for text in (
             "sha shea sho phelui.",
