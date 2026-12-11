@@ -13,8 +13,8 @@
   "usage_notes": "A phrase can remove the plant-or-flower ambiguity: 'perola whotami' is a rose shrub and 'perola peloru' a rose flower. Exact cultivars keep their source names.",
   "examples": [
     {
-      "phi": "perola whinu loa.",
-      "translation": "The rose gives a scent."
+      "phi": "perola ku whinu leiro.",
+      "translation": "The rose gives off a scent."
     }
   ],
   "pillars": {

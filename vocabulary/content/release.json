@@ -11,11 +11,13 @@
   "valency": "transitive",
   "search_terms": [
     "let go",
-    "subtract"
+    "subtract",
+    "give off",
+    "emit"
   ],
   "description": "One hand opens; a bird leaves. 'leiro' lets someone or something leave a present hold or containment. Arithmetic uses the same verb for subtraction and names the quantity that remains after a selected amount is released.",
   "articulatory_notes": "The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into true-mid front unrounded 'e'. Stressed high front unrounded 'i' takes a syllable of its own, with no glide across the 'e.i' hiatus. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into true-mid back rounded 'o'.",
-  "usage_notes": "The released person, thing, substance, or constraint is the direct object, and the event-noun rule supplies release. 'renoa' (liberate) removes a person or group from imposed bondage or control. Arithmetic uses '[starting quantity] nela [quantity released] leiro' followed by the remainder with 'kelai'; both quantities remain commensurable.",
+  "usage_notes": "The released person, thing, substance, or constraint is the direct object, and the event-noun rule supplies release. 'renoa' (liberate) removes a person or group from imposed bondage or control. Arithmetic uses '[starting quantity] nela [quantity released] leiro' followed by the remainder with 'kelai'; both quantities remain commensurable. A scent, smoke, or heat that leaves its source with no one receiving it is released, which is English give off: 'perola ku whinu leiro' (the rose gives off a scent).",
   "examples": [
     {
       "phi": "mia pelare leiro.",

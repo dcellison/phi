@@ -433,6 +433,25 @@
           "finding": "`wheo ku lopia naphe phelona.` left open whether the child gives the help or receives it, since a noun before an event noun may be its doer or its object. The reader took the meant reading at 72 percent."
         }
       ]
+    },
+    {
+      "id": "english_habits_d204",
+      "label": "Sentences for the rulings on English habits",
+      "decision": "D204",
+      "units": 8,
+      "read": "Eight sentences that carry the rulings of D204 were read by one fresh reader from the Phi, a gloss line, and the compact lexicon alone. Six first readings matched at 78 to 93 percent. The two below did not hold: both were repaired, and the repaired forms were not read again.",
+      "findings": [
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "`wheo roa luphore to haolu.` was meant as the elder spoke about the river. The reader took about at 50 percent and only because the entry for `roa` mentions it; beside a river the spatial sense, spoke around the river, came as readily."
+        },
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "`mia ku whinone kelono kealo.` used `kealo` (create) for making a window frame, as the entry's example had. The reader took the sense at 72 percent and noted that the entry for `kealo` sends physical making to `pilewha` or `lorima`."
+        }
+      ]
     }
   ]
 }

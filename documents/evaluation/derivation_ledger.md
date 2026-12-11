@@ -47,7 +47,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | New dictionary examples | D188 | 95 |  |  |  |  | 2 | 1 |  | 3 | 3.2 |
 | Evidential dictionary examples | D198 | 49 |  | 1 |  |  | 3 |  |  | 4 | 8.2 |
 | Three sentences for the word-choice test | D200 | 3 |  |  | 1 |  |  |  |  | 1 | 33.3 |
-| **All runs** | | 2,249 | 15 | 71 | 15 | 6 | 51 | 35 | 10 | 203 | at least 9.0 |
+| Sentences for the rulings on English habits | D204 | 8 |  |  |  |  | 2 |  |  | 2 | 25.0 |
+| **All runs** | | 2,257 | 15 | 71 | 15 | 6 | 53 | 35 | 10 | 205 | at least 9.1 |
 
 ## The findings
 
@@ -233,3 +234,12 @@ D200. Three new sentences written after the word-choice test of D200 were read b
 | Cause | Count | Finding |
 |---|---:|---|
 | attachment | 1 | `wheo ku lopia naphe phelona.` left open whether the child gives the help or receives it, since a noun before an event noun may be its doer or its object. The reader took the meant reading at 72 percent. |
+
+### Sentences for the rulings on English habits
+
+D204. Eight sentences that carry the rulings of D204 were read by one fresh reader from the Phi, a gloss line, and the compact lexicon alone. Six first readings matched at 78 to 93 percent. The two below did not hold: both were repaired, and the repaired forms were not read again.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| word sense | 1 | `wheo roa luphore to haolu.` was meant as the elder spoke about the river. The reader took about at 50 percent and only because the entry for `roa` mentions it; beside a river the spatial sense, spoke around the river, came as readily. |
+| word sense | 1 | `mia ku whinone kelono kealo.` used `kealo` (create) for making a window frame, as the entry's example had. The reader took the sense at 72 percent and noted that the entry for `kealo` sends physical making to `pilewha` or `lorima`. |
