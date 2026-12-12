@@ -63,7 +63,6 @@ D213 brought thirty function-word and interjection entries level with canon, cor
 - `sowheri`'s example uses `kau`, which promises the arrival the verb leaves open; the entry itself allows `kau` or `tiu`. `korua`'s only example shows the anger compound.
 - Search terms: "expose" on `perawhi` (to reveal is `sirelu`); "microbe" on `tenuhi` is wider than the definition.
 - `thepalu` and `melu`: one string is read two ways in neighbouring entries, and nothing in either says that context supplies the owner. The December assessment's section 5.3.
-- Seven entries a reader reported in the December assessment's Appendix B.1 and nobody verified: `keloi` (`ru` dropped in the English), `helolu` (adjective `peloma` as a noun), `ruemi` (example lacks the `pa` its note requires), `sewharo` (example against definition), `whema` (usage says `seu`, example has `mua`), `whenuha` (definition a state, domain an act), `mipi` (place phrase before the subject).
 - Entries whose examples show one construction where canon gives the word a second use, lowest priority: `mo`, `ko`, `ru`, `me`, `li`, `lo`, `ha`, `ra`, `ni`, `sa`, `le`, `ne`, `kona`, `no`, `ka`, `se`, `hi`, `ho`, `ke`, `ti`, `ki`, `na`, `lao`, `lila`, `whu`, `miso`, `riso`, `hia`, `nela`, `hina`, `ria`, `himo`, `seu`, `lu`, `pi`, `tha`, `tho`, `phe`, `pho`.
 
 ### Reference pages behind canon

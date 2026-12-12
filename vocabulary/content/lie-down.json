@@ -19,6 +19,10 @@
   "examples": [
     {
       "phi": "mia nia nuwhera ruemi.",
+      "translation": "I am lying on the bed."
+    },
+    {
+      "phi": "mia nia nuwhera pa ruemi.",
       "translation": "I lie down on the bed."
     }
   ],
