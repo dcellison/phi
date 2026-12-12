@@ -21,7 +21,7 @@ After the ten leading recommendations of the December 2026 assessment were done 
 3. **The seventeen sentences that canon forbids and the parser accepts.** Done for the structural ones (D208): the parser now refuses a tense in a `lila` clause, `miso` or `riso` as a subject and `lo riso`, `li` on a quantity, a classifier with no numeral, `misa` ahead of an explicit subject, `ko` before a numeral, and a relative clause that leaves its head no role, and it advises on a pronoun standing as a second bare phrase before an intransitive verb. By the maintainer's ruling an honorific may stand without `ne`, so that case is lawful. The rest were enforced in D209 at the maintainer's word: malformed numerals and two quantities with no `nela`, `riso` with a lone singular pronoun as subject, `hi` beside `so`, a person predicated with `nai` on a noun that is felt, and an advisory for a noun after a fronted time phrase.
 4. **The sweep of texts and teaching pages**, which is his to open. The lists below are its scope, and *What the primer is for* is its plan for the primer.
 
-On 2026-12-12 the maintainer asked whether the language was ready for the sweep. A reading of the log found four items that D196 had left "for a ruling or a later pass" and that this ledger had never held. Three were ruled that day (D210): a person's living parts take `himo`, `he` is the speaker's stance, and the interjection entries say nothing about length. The fourth is *Reference pages for the class rules, valency, and the interjections*, below. Two further steps were proposed before the sweep. The first, a fresh reading of what changed in D192 to D210, was run on 2026-12-12 at his word, and *The independent check of 2026-12-12* below holds what it found. The second, opening the sweep with a pilot of one certified text and one manual chapter, waits for his word.
+On 2026-12-12 the maintainer asked whether the language was ready for the sweep. A reading of the log found four items that D196 had left "for a ruling or a later pass" and that this ledger had never held. Three were ruled that day (D210): a person's living parts take `himo`, `he` is the speaker's stance, and the interjection entries say nothing about length. The fourth is *Reference pages for the class rules, valency, and the interjections*, below. Two further steps were proposed before the sweep. The first, a fresh reading of what changed in D192 to D210, was run on 2026-12-12 at his word, and *The independent check of 2026-12-12* below holds what it found. The second, a pilot of one certified text and one manual chapter, was run on 2026-12-12 at his word (D216); *The pilot of 2026-12-12* below holds what it found, and D217 records his rulings on the four questions it raised.
 
 ## The independent check of 2026-12-12
 
@@ -78,7 +78,7 @@ D213 corrected the two errors the check found, brought the honorific ruling to t
 D214 records the rulings of 2026-12-12 on the first of these: `tha … tho` holds one statement; `ku` may open what the passive of a causative keeps; a command takes voice and `ma` and no modal; `shea` is a condition as well as a feeling; the references stand at rank 2 and the finding pages at 3. Two were settled without a question because practice already decided them: the quality noun of `siora` is joy, and a call with `kona` is an utterance of its own. What is left, each to be put singly with its evidence:
 
 1. **Whether a wish with `su` carries tense.** Canon is silent, the parser accepts `su mia to whepu.`, and no text has one.
-2. **Edges the parser test could not decide from canon:** `so` beside `hi` in a relative clause under a past verb; a `tei` clause, which carries its own tense, inside a `lila` clause, which carries none; `riso` pointing back to the one made to act or to a recipient; a name before a felt noun and `nai`; `kelu` with a felt noun; `ko` before `ru mo` or `la mo`; `misa thia nila.`; a bare noun or a singular possessed noun as the subject of `riso`; a numeral standing with no noun (`ha ri shua.`); `li` before a deictic and a count (`li ha ri shelu`); the one made to act as the head of a relative clause; a stranded preposition before a manner word with no Slot 1 particle; `sha lia sho remo` as a phrase; a command as the consequence of a condition inside `tha … tho`; `ko` before a quantifier or `ria`; a command inside `phe … pho`.
+2. **Edges the parser test could not decide from canon:** `so` beside `hi` in a relative clause under a past verb; a `tei` clause, which carries its own tense, inside a `lila` clause, which carries none; `riso` pointing back to the one made to act or to a recipient; a name before a felt noun and `nai`; `kelu` with a felt noun; `ko` before `ru mo` or `la mo`; `misa thia nila.`; a bare noun or a singular possessed noun as the subject of `riso`; a numeral standing with no noun (`ha ri shua.`); a classifier phrase standing with no noun (`ta shao himo`); `li` before a deictic and a count (`li ha ri shelu`); the one made to act as the head of a relative clause; a stranded preposition before a manner word with no Slot 1 particle; `sha lia sho remo` as a phrase; a command as the consequence of a condition inside `tha … tho`; `ko` before a quantifier or `ria`; a command inside `phe … pho`.
 3. **Judgement calls recorded as flagged and never confirmed:** the gloss "again" for `ture` (D131); the condition under which `hia` was added (D135); important, early and late, and the `no` sentence (D138); loose beside `ralu` (D141); `hi` with one's own feeling (D157); the "may have" row of the scope table (D158); a translation carrying the gender its source names (D173). Each stands in the files and was merged; none is an open task unless he reopens it.
 
 ### Work lost from earlier rows, needing the maintainer's word
@@ -89,6 +89,49 @@ D214 records the rulings of 2026-12-12 on the first of these: `tha … tho` hold
 ### What the source-blind readers found
 
 Two readers of one model took `phao ri himo manuwhe sawha.` as the two parents washing their hands, where the parent washing two hands was meant, and made the same error on `lohau ri lipha shonui phelu.` The two readers of the other model read both as meant and used the classifier to tell a person's part from an animal's. The sentences left the seam between subject and object open; `ku` closes it. The run is in `project/derivation_findings.json`.
+
+## The pilot of 2026-12-12
+
+At the maintainer's word the sweep was tried on one certified text and one manual chapter (D216): *A Solarpunk Manifesto*, 38 units, and chapter 20 of the manual, on relative clauses. The chapter is revised and published with D216. The text is not: its Phi was revised in a working view outside the repository, two source-blind contexts read the result, and what they found needed four rulings, which D217 records. The published text and its certification are unchanged. The working files are in `build/pilot/`, which is untracked.
+
+### What the pilot showed
+
+- **The openers work.** Where `ku`, `tu`, or `hu` was added, both readers read the marked division. Eight clauses that had divided in four to twenty ways were read one way.
+- **The new small words and ordinary words read as meant:** `to te`, `phoe nosa` with `ki`, `tasa`, `hanelo`, `tiliku`, `hosala`, `sute`.
+- **A text is not a list of lines.** The ledger named about a dozen lines of this text. Reading every unit against the rules changed 27 of 38, and the readers then found faults in sixteen more places that no list and no parser check had. For a certified text the sweep is close to a new derivation.
+- **The parser accepts shapes canon bars that only a reader caught:** a relative clause whose head has no role in it, where no `tu` stands (six in this text); an object before a `seu` or `phea` phrase, against S PP O V, where the subject is not a pronoun; and a prepositional phrase that opens a clause before a noun subject (ten in this text).
+
+### The rulings on the pilot's questions (2026-12-12, D217)
+
+The maintainer ruled on all four, and canon, the entries, the references, and the parser hold the rulings.
+
+1. **Not only.** The first thing is stated plainly and the further thing is added with `me` (`mia napa nuola nela me lureko nuola`). Alone is not enough is `henoi ma nai` with no `li`. `li` with a negated verb always says all but. Canon, *The small words compose*.
+2. **A prepositional phrase is an adjunct.** It does not stand inside a noun phrase; a relative clause with `nai` or an adjective describes the noun, and an event noun keeps the adjuncts of its verb. The parser refuses a preposition directly after `lo` (PHS143).
+3. **Each joined noun carries its own** particle and describers. What is meant of each is said on each.
+4. **A statement frame may give a noun its content.** `tha … tho` or `phe … pho` directly before a noun says what the noun holds.
+
+### What is left before the pilot's text is settled
+
+- The working view in `build/pilot/` is revised under these rulings and the points below, frozen, derived again by a fresh source-blind context, audited by a second, and recertified. Every finding is entered in `project/derivation_findings.json` before repair.
+- A relative clause on `keiro` or `punoa` keeps its preposition: the ways by which people love is `whu lo miona roe lothea keiro`, and the society in which … has a stranded `mua` with `ku` on the object.
+- The far future is `whuero whireo`. The entry for `heu` said `heu whireo` and is corrected with D217.
+- `se` is said again before a second joined verb.
+- A manner word beside a marked object takes `hu`.
+- `kamo` takes `mua`, and one sentence has `kau`.
+
+### Text lines the checks of D217 report
+
+A full `--docs` run reports these since D217. Each waits for the sweep, and a certified text needs fresh source-blind derivation under D102 when its line changes.
+
+- A preposition directly after `lo` (PHS143): `texts/news_from_nowhere/chapter_02.md:607` and `:612` (`lo tiu luphore thorui repha`); `chapter_04.md:163` (`lo tae lo lorima whemoa lokue`) and `:496` (`lo lue ra lokue miona`, `lo lue ha lokue miona`); `chapter_05.md:801` (`lo lue moriwhe phemi`); `chapter_06.md:578` (`lo phea lo shia miona`); `texts/solarpunk_manifesto.md:229` (`lo pai sila keiro`, `lo pai sila thewhaki`); `texts/velveteen_rabbit.md:656` (`ha lo phea whu …`).
+- A relative clause whose head has no role (PHS137): `texts/news_from_nowhere/chapter_02.md:182` (`whu mia hasi miona`, the person I wait for, which wants `seu`); `chapter_05.md:1368` (`whu lo mia pelio kiparu ralu po roke tholu`, the room my elbows move in, which wants its preposition); `chapter_06.md:178` (`whu thumiro ma whunei miona`, where `whunei` takes no object and `thumiro` reads as the subject).
+- The check sees a preposition only after `lo`. A prepositional phrase inside a noun phrase with no `lo` (`phea muila patoku muralo mioru` in the manifesto) is not reported and is found by reading.
+
+### For the parser
+
+- Advise on an object before a prepositional phrase and on a phrase before its subject where the subject is a noun, as PHL002 and PHL004 do for a pronoun.
+- PHS137 is a net and not a proof: where a clause joined with `thona` or `sola` follows, the parser may take a longer reading of the relative clause and report nothing (`texts/solarpunk_manifesto.md:38`, `lo whu miona meloa keiro po theama thona …`, where `meloa` takes no object and the ways have no role). Such a clause is found by reading.
+- A classifier phrase with no noun before a preposition (`ta shao himo mua …`) is neither ruled nor checked; it belongs with the numeral that stands alone in the list of edges above.
 
 ## Parked corpus and tooling work
 
@@ -202,7 +245,6 @@ Older slips that no ruling waits on:
 - `manual/part4_grammar/ch09_particle_system/05_slot_2_word_level.md:97` has the heading "we and li"; the particle is `me`.
 - `manual/part4_grammar/ch11_nouns/08_the_words_of_place.md:38` has `keruko kuri` with no `ne`, as canon did until D192.
 - `manual/part4_grammar/ch12_numbers/05_conscious_calculation.md:33` uses `therilu` (rest) for what remains; the word is `manolu`.
-- `manual/part5_complex/ch20_relative_clauses/03_headed_relative_clauses.md:90` relativizes the object of intransitive `thalo`, and `:96` glosses a clause that has its own subject `shia` as "The person who told"; `04_headless_relative_clauses.md:56` has "created" with no `to`.
 - `manual/part6_mastery/ch22_living_in_phi/01_daily_practice.md:15` uses `phelole` (light in weight) of a morning.
 - Translations that follow the entries D192 corrected: `siora` rendered "joyful" in `manual/part4_grammar/ch11_nouns/10_the_words_of_the_heart.md:36`.
 
@@ -238,9 +280,9 @@ The primer's path, for the plan of D202:
 
 The manual's Parts IV and V, where canon now says otherwise:
 
-- "Thirty-nine" particles in `ch09_particle_system/01_introduction` lines 13 and 23, `ch16_evidentiality/06` line 54, and `ch20_relative_clauses/04` line 65, while Part III already says forty-one.
+- "Thirty-nine" particles in `ch09_particle_system/01_introduction` lines 13 and 23, and `ch16_evidentiality/06` line 54, while Part III already says forty-one. (Chapter 20 was corrected in the pilot, D216.)
 - The closed Slot 1 list lacks `hu` (`ch09` `02` lines 23 to 30, `04` lines 9 to 11), and the Slot 2 nest lacks `tu` (`ch09` `05` line 153).
-- A source name "stays outside the Phi passage" (`ch09` `05` line 129) and "the original remains outside the Phi sentence" (`ch19` `03` line 39); both are now `she … sho`. `ch20` `02` line 39 lists three frames where there are four.
+- A source name "stays outside the Phi passage" (`ch09` `05` line 129) and "the original remains outside the Phi sentence" (`ch19` `03` line 39); both are now `she … sho`.
 - `ch09` `04` line 19 says embedded clauses carry their tense relative to the main clause, against canon's rule for adverbial clauses and against `ch19` `04` line 29.
 - `ch10` `04_building_sentences` line 78 says four places fall outside the lone-phrase rule; canon has five, and the fifth is at line 88 uncounted.
 - `ch13` `02` line 36, "Three singular forms"; `ch13` `03_reflexive_miso` line 35, "A plain shia in that place would point at someone else's home", which is now `hia`. `shia` is glossed "other friend" or "another being or thing" at `ch11` `06` line 26 and `ch13` `01` line 38 and `02` line 9.
