@@ -2121,7 +2121,7 @@ Section 2.4 of the November 2026 assessment found gender to be the costliest ref
 | Male, as a stated gender | new base `somo` and `CV-GENDER-02` | **IMPLEMENTED** | An adjective on the same terms. It shares no sound in any position with `hune`. |
 | Nonbinary, as a stated gender | new base `lahi` and `CV-GENDER-03` | **IMPLEMENTED** | Keeps anyone else from being described only by negating the other two. A more exact self-description stays in the person's own term. |
 | Woman, man, girl, boy, mother, father, sister, brother, daughter, son | `CV-GENDER-04` | **COMPOSITIONAL** | `hune miona`, `somo lopia`, `hune phao`, `somo lomea`, `hune phomila`. The nouns stay unmarked, and search terms lead to them. |
-| Bodily sex in animals and plants | `CV-GENDER-05` | **DEFERRED** | The three adjectives are not defined by a body. It returns with the anatomy effort or when a text turns on an animal's sex. |
+| Bodily sex in animals and plants | `CV-GENDER-05` | **IMPLEMENTED** | The three adjectives are not defined by a body. Deferred in this batch, the question returned on 2026-12-11, when `thinela` and `rohame` were coined (`CV-GAP-09`, D205). |
 
 The batch adds three base roots and search terms on `phao`, `lopia`, and `phomila`. Canon keeps its refusal of gendered person nouns and pronouns. No text changes: the lines whose source names a gender are listed in `project/deferred_questions.md`.
 

@@ -46,8 +46,8 @@ The [Module overlap assessment](module_overlap_assessment.md) accounts for the 2
 
 | Profile | Status | Module roots coined here | Current memberships | Base vocabulary established here | Purpose |
 |---|---|---:|---:|---|---|
-| [Household and Daily Life](household_and_daily_life.md) | **Established vocabulary module** | 30 | 46 | `mirewhu` private | Domestic relations, storage, cleaning, cloth, meals, food preparation, and household energy. |
-| [Medical and Bodily Care](medical_and_bodily_care.md) | **Established vocabulary module** | 30 | 54 | `lesawhi` consent | Symptoms, findings, health conditions, clinical evaluation, intervention effects, illness course, transmission, and public health. |
+| [Household and Daily Life](household_and_daily_life.md) | **Established vocabulary module** | 30 | 47 | `mirewhu` private | Domestic relations, storage, cleaning, cloth, meals, food preparation, and household energy. |
+| [Medical and Bodily Care](medical_and_bodily_care.md) | **Established vocabulary module** | 30 | 55 | `lesawhi` consent | Symptoms, findings, health conditions, clinical evaluation, intervention effects, illness course, transmission, and public health. |
 | [Systems and Shared Infrastructure](systems_and_shared_infrastructure.md) | **Established vocabulary module** | 32 | 49 | `phelure` store, `thewhaki` electricity | System structure, inputs and outputs, electricity, control, feedback, technical state, upkeep, reliability, hazards, and specifications. |
 | [Philosophical Reasoning](philosophical_reasoning.md) | **Established vocabulary module** | 27 | 30 | `sherewha` claim, `thesori` evidence, `remotha` reason, `kirema` criterion | Argument structure, evidence, hypotheses, inference, validity, definition, epistemic stance, rights, conscience, deservingness, reward, and competing values. |
 | [Accessibility and Participation](accessibility_and_participation.md) | **Established vocabulary module** | 29 | 45 | `sowhelu` disabled, `shoraku` interpret | Access relations, communication forms, timing, technical fit, support, exclusion, and advocacy. |

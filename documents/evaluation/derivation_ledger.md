@@ -51,7 +51,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | Sentences for five new words and seven compositions | D205 | 14 |  |  |  |  | 1 |  |  | 1 | 7.1 |
 | Sentences for the page on saying which you mean | D206 | 26 |  | 1 | 3 |  | 1 |  |  | 5 | 19.2 |
 | Sentences for the remaining rule edges | D207 | 6 |  |  |  |  | 1 |  |  | 1 | 16.7 |
-| **All runs** | | 2,303 | 15 | 72 | 18 | 6 | 56 | 35 | 10 | 212 | at least 9.2 |
+| The forms of D208 to D210 | D211 | 12 |  |  | 4 |  | 1 |  |  | 5 | 41.7 |
+| **All runs** | | 2,315 | 15 | 72 | 22 | 6 | 57 | 35 | 10 | 217 | at least 9.4 |
 
 ## The findings
 
@@ -273,3 +274,12 @@ D207. Six sentences that carry the rulings and wordings of D207 were read by one
 | Cause | Count | Finding |
 |---|---:|---|
 | word sense | 1 | `mia shao themo whiru phelu.` was meant as about three baskets. The reader took it so at 75 percent and noted that a classifier usually follows a full number expression, so exactly three is a real second meaning. |
+
+### The forms of D208 to D210
+
+D211. Two packets of six sentences, read by two fresh readers each from the Phi, a gloss line, and the compact lexicon alone. They carried the forms of D208 to D210 that no reader had seen: `himo` and `lipha` on a living part, `lu he` against plain `lu`, an honorific with no `ne`, `so ho`, and the corrected primer line. Neither packet showed both forms of one meaning. `lu he pheralu lepa. lo mia mua whomu manolu.` was read as if it were to rain, we would stay home (90 and 70 percent) and the plain `lu` form as if it rains, we stay (95 and 85). `pheralu so ho lepa.` and `ta powhea mua tomi nai.` were read as meant at 90 percent and above, and `mia ri himo shonui phelu.` as I have two ears at 85 and 65. The two readers of the stronger model used the classifier to tell a person's eye or hand from an animal's.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| attachment | 4 | `phao ri himo manuwhe sawha.` and `phao ri lipha manuwhe sawha.` were meant as the parent washes two hands, and `lohau ri lipha shonui phelu.` as the dog has two ears. Both readers of one model attached the numeral phrase to the noun before it and read two parents and two dogs, at 45 to 60 percent; the same two were unsure of `lopia ta himo mirae to nila.` at 35 percent. The sentences left the seam between subject and object open, and `ku` closes it. The readers of the other model read all of these as meant at 60 to 85 percent. |
+| word sense | 1 | `kona ni moli.` was meant as dear Moli. One reader took it so at 75 percent and one took `moli` as the adjective, dear gentle one, with the name as the second reading. The first reader also noted that the entry for `kona` requires `ne` before a name, which is the entry left behind by D208. |

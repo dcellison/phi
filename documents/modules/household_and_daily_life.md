@@ -1,6 +1,6 @@
 # Household and Daily Life
 
-**Status:** **Established vocabulary module** with 30 roots coined here, 46 current memberships, and shared-core `mirewhu` private.
+**Status:** **Established vocabulary module** with 30 roots coined here, 47 current memberships, and shared-core `mirewhu` private.
 
 ## Charter
 

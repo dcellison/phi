@@ -7908,10 +7908,19 @@
     {
       "id": "CV-GENDER-05",
       "concept": "bodily sex in animals and plants, as in ewe, hen, or bull",
-      "status": "deferred",
-      "placement": "base nature vocabulary or the queued anatomy effort",
-      "summary": "The three gender adjectives report what a person says and are not defined by a body, so they do not name the sex of an animal or a plant. Nothing in the present texts turns on one.",
-      "revisit_when": "the queued effort on sexual and reproductive anatomy takes it up, or a text turns on an animal's sex",
+      "status": "implemented",
+      "placement": "base adjectives, kept apart from `hune` and `somo`",
+      "summary": "The three gender adjectives report what a person says and are not defined by a body, so they do not name the sex of an animal or a plant. The question was deferred on 2026-12-09 and returned with the December assessment's gaps: the maintainer chose two new adjectives on 2026-12-11, `thinela` (female-bodied) and `rohame` (male-bodied), recorded under `CV-GAP-09`. They are not used of a person.",
+      "implementation": {
+        "words": [
+          "thinela",
+          "rohame"
+        ],
+        "files": [
+          "vocabulary/content/female-bodied.json",
+          "vocabulary/content/male-bodied.json"
+        ]
+      },
       "batches": [
         "gender-descriptions"
       ]
