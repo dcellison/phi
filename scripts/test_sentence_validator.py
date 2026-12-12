@@ -1289,6 +1289,80 @@ class SentenceParserTest(unittest.TestCase):
                 self.assertAdvisories(text, [])
         self.assertAdvisories("tei norawhi lopia whilie.", [("PHL004", "tei")])
 
+    def test_a_statement_frame_holds_one_statement(self):
+        for text in (
+            "shia tha pheralu so lepa. lo mia so thalo tho to haolu.",
+            "mia phe shia to whepu. hia to manolu pho ma sano.",
+            "thiku ne tupiwha tha hoi. lo mia so whepu tho to remo.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS141")
+        for text in (
+            "shia tha pheralu so lepa nela lo mia so thalo tho to haolu.",
+            # the lu pair stands whole inside a frame
+            "shia tha lu pheralu lepa. lo mia so thalo tho to haolu.",
+            "mia phe lu pheralu lepa. shia so shua pho ma sano.",
+            # several sentences are quoted, before a verb or the noun named
+            "shia sha pheralu so lepa. lo mia so thalo sho to haolu.",
+            "mia sha lia. mia so shua sho remo to phelu.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+
+    def test_ku_opens_what_a_passive_causative_keeps(self):
+        for text in (
+            "lopia ku shelu se ka theo.",
+            "ne lopia ku ralu to se ka kelu.",
+            "lopia shelu se ka theo.",
+            "lopia se ka nulae.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        # a plain passive has made its object the subject
+        self.assertInvalid("shelu ku lopia se theo.", "PHS119")
+
+    def test_a_command_takes_no_modal(self):
+        for text in (
+            "no ma whepu.",
+            "no wheshoru ma phaelo.",
+            "no lopia ka nulae.",
+            "no te thilou.",
+            "thia po whepu.",
+            "thia lila whepu ralu nai.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        for text in (
+            "no po whepu.",
+            "no na whepu.",
+            "no shelu theo nela po whepu.",
+            "pi no na shua.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS142")
+
+    def test_a_call_is_an_utterance_of_its_own(self):
+        for text in (
+            "kona melu. re thia towhe nai.",
+            "kona ne kulo. whekai mia to nila.",
+            # a call may end in the noun of an event
+            "kona nulo sano.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        for text in (
+            "whekai kona ne kulo mia to nila.",
+            "no whekai kona ne kulo ha nophi halemu.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS041")
+
+    def test_peace_is_a_condition_as_well_as_a_feeling(self):
+        for text in ("re thia shea nai.", "su sila shea nai.", "mia shea phaelo."):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        self.assertInvalid("mia nuhe nai.", "PHS140")
+
     def test_sentence_cli_fragment_mode(self):
         command = [
             sys.executable,

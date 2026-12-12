@@ -40,7 +40,7 @@ no lumani naphe.
 IMP family help.
 (Help the family.)
 ```
-**Tense**: a command carries none. Neither `to` nor `so` follows `no`, and a time phrase says when: `no pheo teku shemu whepu.` (Go soon.) Aspect particles and `hu` may stand.
+**Tense**: a command carries none. Neither `to` nor `so` follows `no`, and a time phrase says when: `no pheo teku shemu whepu.` (Go soon.) Aspect particles, `hu`, voice, and `ma` may stand: `no ma whepu.` (Do not go.) `no lopia ka nulae.` (Put the child to sleep.) A command takes no modal: permission and need are statements (`thia po whepu.`, you may go).
 
 **The one addressed**: usually unsaid, so a lone phrase before the verb is the object. It may be spoken, as `thia` or `lo thia` standing first, and is then the subject: `no thia theo.` (You, read.) `no lo thia whepu.` (Go, all of you.) An object who is the one addressed takes `ku` (canon: *A command's lone phrase is the object*).
 
@@ -230,7 +230,7 @@ Base:      thia nophi shelomu.      (You understand the story.)
 Causative: mia thia nophi ka shelomu. (I make you understand the story.)
 ```
 **Edges**: with three bare phrases before the verb, `ku` opens only the last. Where the causer and the one made to act are hard to tell apart, the caused event is said as a clause under `pilewha`: `phao tha lopia melu ku shelu theo tho pilewha.` (The parent has the child's friend read the book.) With a verb that takes no object, the one made to act takes `ku`: `wheo ku melu lopia ka nulae.` (The elder puts the friend's child to sleep.)
-**Combinations**: the voice pair is fixed `se ka` (`lopia se ka nulae.` — The child is made to sleep.); with modals, voice precedes modality (`ka na` must make, `ka po` can make); `ka ma` denies the causation itself.
+**Combinations**: the voice pair is fixed `se ka` (`lopia se ka nulae.`, the child is made to sleep). Under it the caused verb keeps its own object or complement, which `ku` may open (`lopia ku shelu se ka theo.`, the child is made to read the book); with modals, voice precedes modality (`ka na` must make, `ka po` can make); `ka ma` denies the causation itself.
 
 ### Evidentiality Particles
 
@@ -319,7 +319,7 @@ An evidential gives the source of a claim, so it does not stand where nothing is
 
 A future event has not yet been witnessed, so `hi` has no source to claim beside `so`. A prediction from present signs takes `ke`, a forecast received from someone takes `ti`, and an expectation from the usual pattern takes `ho`: `pheralu so ho lepa.` (Rain will fall, I expect.)
 
-A speaker's own feeling is ordinarily unmarked: `mia ku siora phaelo.` (I feel gladness.) An adjective state felt as its quality noun takes `ku`, since a bare adjective directly before the verb can be heard as manner (canon: *An adjective state may be felt as its quality noun*). `ke` or `ti` fits when the speaker reasons from bodily signs or repeats what someone else said about them. `hi` is possible and claims only that the feeling is felt at first hand, which the unmarked sentence seldom needs to add.
+A speaker's own feeling is ordinarily unmarked: `mia ku siora phaelo.` (I feel joy.) An adjective state felt as its quality noun takes `ku`, since a bare adjective directly before the verb can be heard as manner (canon: *An adjective state may be felt as its quality noun*). `ke` or `ti` fits when the speaker reasons from bodily signs or repeats what someone else said about them. `hi` is possible and claims only that the feeling is felt at first hand, which the unmarked sentence seldom needs to add.
 
 ### Modality Particles
 
@@ -484,7 +484,7 @@ ku lopia to nila.
 OBJ child PST see.
 (It saw the child.)
 ```
-**Note**: a passive clause has no object to mark, and `ku` never opens the object of a preposition. In a relative clause it may stand directly after a preposition whose own object is the gap, and it opens the direct object there as anywhere: `whu mia roe ku wholea kati kiru` (the chisel I cut the wood with). Before `nai` or `kelu` it opens the complement, as above. With no Slot 1 particle after it, a word directly before the verb belongs to the object (canon: *`ku` opens the object*).
+**Note**: a passive clause has no object to mark, apart from the passive of a causative (`se ka`), and `ku` never opens the object of a preposition. In a relative clause it may stand directly after a preposition whose own object is the gap, and it opens the direct object there as anywhere: `whu mia roe ku wholea kati kiru` (the chisel I cut the wood with). Before `nai` or `kelu` it opens the complement, as above. With no Slot 1 particle after it, a word directly before the verb belongs to the object (canon: *`ku` opens the object*).
 
 ### Subject
 

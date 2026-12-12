@@ -566,7 +566,8 @@ class PhiParser:
             ):
                 self._error(
                     "PHS041",
-                    "the standalone kona phrase must contain a valid name or noun phrase",
+                    "a call with kona is a name or a noun phrase, and ends with "
+                    "its period before the sentence begins",
                     start + 1,
                 )
             else:
@@ -663,6 +664,13 @@ class PhiParser:
                 self._error(
                     "PHS052",
                     f"Slot 0 word '{word}' must open its sentence",
+                    late,
+                )
+            if word == "kona" and late not in self.name_atoms:
+                self._error(
+                    "PHS041",
+                    "a call with kona is an utterance of its own, and ends with "
+                    "its period before the sentence begins",
                     late,
                 )
             if word in DISCOURSE_MARKERS:
@@ -1116,6 +1124,7 @@ class PhiParser:
             )
         if command:
             self._refuse_tense(slot1_indices)
+            self._refuse_modal(slot1_indices)
         self._validate_canon_bars(
             top_level,
             slot1_indices,
@@ -1410,6 +1419,26 @@ class PhiParser:
                     opener + 1, closer, allow_fragments=(kind == "sha")
                 )
             )
+            if kind in {"tha", "phe"}:
+                # The frame holds one statement or one question. A lu
+                # condition with its consequence is the one pair that
+                # stands whole inside it (canon, A conditional inside a
+                # frame); several sentences are someone's words and are
+                # quoted.
+                periods = [
+                    index
+                    for index in self._top_level_indices(opener + 1, closer)
+                    if self._word(index) == "."
+                ]
+                conditional = self._word(opener + 1) == "lu" and len(periods) == 1
+                if periods and not conditional:
+                    self._error(
+                        "PHS141",
+                        f"{kind} ... {self._word(closer)} holds one "
+                        + ("statement" if kind == "tha" else "question")
+                        + "; several sentences are quoted with sha ... sho",
+                        periods[0],
+                    )
             if kind == "phe":
                 inner_words = self._direct_frame_words(opener, closer)
                 if "re" in inner_words:
@@ -1983,6 +2012,18 @@ class PhiParser:
                 )
                 return
 
+    def _refuse_modal(self, indices: Sequence[int]) -> None:
+        """A command takes no modal (canon, What a command carries)."""
+        for index in indices:
+            if self.lexicon.slot1_rank.get(self._word(index)) == "modality":
+                self._error(
+                    "PHS142",
+                    "a command takes no modal; permission and need are "
+                    "statements with po, na, or the lila frame",
+                    index,
+                )
+                return
+
     def _refuse_evidential(self, indices: Sequence[int], reason: str) -> None:
         """An evidential gives the source of a claim (canon, Whose source)."""
         for index in indices:
@@ -2022,7 +2063,11 @@ class PhiParser:
         boundary = slot1_indices[0] if slot1_indices else predicate_index
         # Before nai or kelu the phrase ku opens is the complement, and the
         # same edge rules hold: canon, "ku opens the object", extended 2026-12-07.
-        if any(self._word(index) == "se" for index in slot1_indices):
+        voices = {self._word(index) for index in slot1_indices}
+        # A plain passive has made its object the subject. Under se ka the
+        # one made to act is the subject, and the caused verb's own object
+        # or complement is still what ku opens.
+        if "se" in voices and "ka" not in voices:
             self._error(
                 "PHS119",
                 "a passive clause has no direct object for ku to open",

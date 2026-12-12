@@ -263,7 +263,7 @@ texts/little_prince_excerpts.md	7	4	5	1	0	0	0	0	0
 texts/metta_sutta.md	37	11	21	2	0	25	2	0	0
 texts/news_from_nowhere/chapter_01.md	108	54	77	2	2	82	20	1	0
 texts/news_from_nowhere/chapter_02.md	401	156	265	29	7	87	11	0	0
-texts/news_from_nowhere/chapter_03.md	455	185	295	39	5	117	21	2	0
+texts/news_from_nowhere/chapter_03.md	451	184	294	39	5	117	21	2	0
 texts/news_from_nowhere/chapter_04.md	159	75	114	9	5	39	12	0	0
 texts/news_from_nowhere/chapter_05.md	306	133	208	36	5	118	30	4	0
 texts/news_from_nowhere/chapter_06.md	361	139	227	23	5	127	57	4	0
@@ -275,5 +275,5 @@ texts/tao_te_ching.md	66	21	47	0	2	22	9	0	0
 texts/the_mended_wall.md	57	25	45	2	0	1	1	0	0
 texts/the_report_at_dusk.md	56	30	47	3	0	2	2	0	0
 texts/the_worth_of_a_fallen_branch.md	56	26	42	0	0	1	1	0	0
-texts/velveteen_rabbit.md	528	222	321	28	5	374	157	24	0
+texts/velveteen_rabbit.md	527	221	320	28	5	374	157	24	0
 vocabulary/	1999	799	1218	103	3	0	0	0	0
