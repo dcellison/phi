@@ -22,7 +22,7 @@ Certified: 8 of 10.
 | Document | File | State | Record |
 |---|---|---|---|
 | lothea thole — The Practice of Love | [metta_sutta.md](../../texts/metta_sutta.md) | Certified | D105; [PR #693](https://github.com/dcellison/phi/pull/693); 36 units |
-| sileta kenua whireo moenu lo sherewha: A Solarpunk Manifesto | [solarpunk_manifesto.md](../../texts/solarpunk_manifesto.md) | Certified | D106; [PR #694](https://github.com/dcellison/phi/pull/694); 38 units |
+| sileta kenua whireo moenu lo sherewha: A Solarpunk Manifesto | [solarpunk_manifesto.md](../../texts/solarpunk_manifesto.md) | Certified | D218; [PR #808](https://github.com/dcellison/phi/pull/808); 38 units |
 | nitho howheli nela sileta — The North Wind and the Sun | [north_wind_and_sun.md](../../texts/north_wind_and_sun.md) | Certified | D127; [PR #725](https://github.com/dcellison/phi/pull/725); 17 units |
 | theula miona — Article 1 of the Universal Declaration of Human Rights | [human_rights_article_one.md](../../texts/human_rights_article_one.md) | Certified | D108; [PR #697](https://github.com/dcellison/phi/pull/697); 2 units |
 | ta haluma — The Babel Text | [babel_text.md](../../texts/babel_text.md) | Certified | D109; [PR #698](https://github.com/dcellison/phi/pull/698); 9 units |
@@ -76,18 +76,18 @@ dfa6f19dfd9c69f922d98bd9817528a9fcd609213683d84977674488d0cb3d3c
 
 ### sileta kenua whireo moenu lo sherewha: A Solarpunk Manifesto
 
-D106 certified this document in [PR #694](https://github.com/dcellison/phi/pull/694) on 2026-08-02. The freeze contains 38 aligned Phi units, and its `solarpunk` citations reconstruct 4,538 normalized source characters exactly. Anonymous derivation audits exposed source-side faults; every affected unit was repaired before the final freeze and derived again, with further source-blind passes replacing grouping and naturalness failures. D146 on 2026-12-07 renamed 10 word forms that occur in this text (`keru` to `kerui`, `kolua` to `kolame`, `lunai` to `lunale`, `naweri` to `rilano`, `pharomu` to `sulema`, `phenui` to `phenima`, `phiro` to `phirole`, `sena` to `senami`, `sheru` to `sheramu`, `wiroa` to `whirona`). The change is a rename only: both digests were frozen again over the renamed Phi, and the glosses and English, which give meanings and not forms, stand as derived. D148 on 2026-12-09 renamed 2 more word forms that occur in this text (`phena` to `phenale`, `thei` to `tae`), again a rename only, and both digests were frozen again on the same terms. D152 on 2026-12-09 moved the question opener from `pha` to `phe`, which occurs in this text. The change is again a rename only, and both digests were frozen again on the same terms. D154 on 2026-12-09 removed plain `w` from the language: every `w` in this text is now `wh`, and 8 words took a chosen form (`heloa` to `helone`, `woe` to `heu`, `we` to `me`, `wi` to `ri`, `wiso` to `riso`, `wei` to `seu`, `wea` to `tiu`, `welira` to `whenae`). The change is a respelling only: both digests were frozen again, and the glosses and the English meanings stand as derived. D156 on 2026-12-09 changed the gloss of 1 word that occurs in this text so that the gloss agrees with the word's part of speech (`reo` from meaning to mean). Only gloss labels on the gloss lines changed: the Phi digest is untouched, the aligned digest was frozen again, and the English stands as derived. D169 on 2026-12-09 renamed 2 word forms that occur in this text (`pukea` to `tanure`, `pukeri` to `harue`), because the old forms opened on an English word the maintainer did not want in the language. The change is a rename only: both digests were frozen again over the renamed Phi, and the glosses and English, which give meanings and not forms, stand as derived.
+D218 certified this document in [PR #808](https://github.com/dcellison/phi/pull/808) on 2026-12-12. The freeze contains 38 aligned Phi units, and its `solarpunk` citations reconstruct 4,538 normalized source characters exactly. D106 first certified this translation on 2026-08-02 in PR #694. D218 revised it as the pilot of the sweep, under the rulings of November and December 2026 and the four rulings of D217: 32 of the 38 units changed, and units 14, 15, 27, 28, 34, and 37 stand as D106 derived them. The Phi was frozen four times. After each freeze one fresh source-blind context derived English for the changed units and a second audited them from the Phi alone, eight contexts in all, and every finding was entered in the derivation ledger before its unit was repaired. The last pair found no breach of a rule and no reading that differed from the one meant. Two English lines were brought to one wording for the same Phi phrase, evidence-tested knowledge, which both the deriving and the auditing reader had given. The source citations are unchanged.
 
 Frozen Phi SHA-256:
 
 ```text
-257b86bd5f7e645c37086be2cd4bd7c6ef544b0f362447d8514d4ed277e214ce
+d791073155112ca6457b09ddb0c48bb3a4eab24414efe98f04d7d57321a9734a
 ```
 
 Published aligned-layer SHA-256:
 
 ```text
-725becb361391c130c18acee53cb92d36826029b6c481ca6a104f5ddf5720d30
+cd46fc960541273b26224168b64b40a59f6ed401b37ec160129e4242bf025bfe
 ```
 
 ### nitho howheli nela sileta — The North Wind and the Sun
