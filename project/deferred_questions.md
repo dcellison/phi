@@ -31,33 +31,15 @@ What the check found sound: canon's cross-references, inventory counts, and nume
 
 ### The parser
 
-Four structural causes, all verified. None needs a ruling.
+D212 repaired the four structural faults the check found (every check off under `lao` or `shai`; a Slot 0 word lost after a split; a coordination's fault hidden or misreported; the earliest split of a noun phrase), freed the lawful sentences it refused, and widened PHS133, PHS136, PHS139, and PHS140. What it left:
 
-- **Under `lao` or `shai` every check is off.** When the clause under either word fails to parse, the same words are retried as a noun phrase, and any span holding one nominal word passes. `lao mia ma to nila thia whepu.` is accepted with its Slot 1 particles out of order, as is `shai pheralu so hi lepa mia so thalo.` The same clause under `pheo`, `phoe`, `whau`, or `tei` is refused.
-- **A command, a wish, or a question keeps its bars only in the simplest sentence.** The Slot 0 word is read, and then each half of a coordination or each part after a fronted phrase or clause is parsed without it. `no pheo teku shemu so whepu.` is accepted, which is canon's own example with a barred tense added; so are an evidential or `tu` in such a command, and `re` with a gap-word after a fronted clause. The same cause refuses lawful commands: `no pheo teku shemu miso sawha.`
-- **An error in one half of a coordination vanishes or is misreported.** When a half fails, the split is dropped and the whole string is retried as one clause. With no Slot 1 particle the retry passes (`mia shua nela riso whepu.`, `lopia hola nela mia kipona nai.`); with one it fails as PHS101 or PHS102, which name the wrong fault (`shia to shua nela miso whomu to nila.`, a lawful sentence).
-- **The noun-phrase path takes the earliest split.** `lao whalo lohau mia whepu` is cut after `whalo`, which draws a false PHL006, and `pheo mia lopia thimu …` is cut after `lopia`.
-
-Lawful sentences refused:
-
-- Verified. PHS132 fires on a tense inside a relative clause that stands inside a `lila` clause (`lila mia whu thia to kealo shelu theo mia so shua.`). Canon lets a relative clause keep its own marking. `texts/velveteen_rabbit.md:2242` is such a line and is lawful; D208 listed it for repair in error, and it is taken off the list below.
-- Verified. A clause after `nela`, `thona`, or `sola` that shares its subject and opens with `miso` or `riso` is refused when the clauses are tensed.
-- Verified. PHS140 refuses `tu kipona nai.` and `lo kipona nai.`, which say that there is pain.
-- Verified. PHS136 refuses `misa nosa nulae.`, where a bare time noun follows `misa` and the subject is unsaid.
-- The fragment licence refuses canon's own `sha lia sho phelui nela sha mea sho phelui`, and `lo ha.`, `lo ra.`, and `riso lo remo.` as phrases.
-- PHS137 (reported as PHS090) refuses a relative clause with `tu` whose stranded preposition is followed by another adjunct (`whu tu mia mua nua melu to thalo shelira mioru nai.`); the same clause without `tu` is accepted.
-- False advisories. PHL004 fires in commands (`no mua sherome shelu theo.`) and on a time phrase of two nouns with the subject unsaid (`mua mia lopia thimu mua ha whomu to menui.`), which is about eight of the text sentences D209 added to the order ledger; the parser's set of time nouns also holds `lopia`, `wheo`, `lioru`, and `thalume`. PHL006 fires on `lao whalo lohau mia whepu.`
-
-Barred shapes accepted, beyond the four causes:
-
-- PHS117, PHS134, and PHS135 do not run on a fragment, in a vocative, in a sentence-opening `pheo` or `phoe` phrase, or on a `lao` or `shai` noun phrase (`pheo ta ri philo so shua.`, `himo melu.` as a fragment). After `kona` anything holding one nominal word passes (`kona to melu.`).
-- Verified. PHS140 is defeated by any word between the person and the felt noun: `mia ru nuhe nai.`, the likeliest real error, and `mia ku kipona nai.`
-- PHS136 sees only a bare noun or pronoun after `misa` (`misa lo mia whepu.`, `misa ne sulae ma shua.` pass).
-- PHS139 is defeated by an adjunct after the pronoun (`shia nosa riso lothea.`), by a command (`no thia riso naphe.`), and by a name.
-- PHS133 is defeated by a particle or describer before `miso` (`li miso shua.`).
-- The quotation fragment accepts a describer, a particle, or a name after `sho` (`sha lia sho mioru phelui.`, `sha lia sho ne lopia.`), each refused in a clause.
-- PHS137 misses a passive with a marked subject, and `whu mia to thalo shelira mioru nai.` passes with its preposition dropped.
-- Smaller: `mia ko shao shelu phelu.` (`ko` before a bare scale); `shia phe no whepu pho to thilou.` (a command inside `phe … pho`); `sa sa sulae shua.`; the parser reads `kona melu mia whepu.` as one vocative, so a missing period goes unseen.
+- PHS137 misses a passive with a marked subject (`whu tu shelu se theo miona shua.`), and `whu mia to thalo shelira mioru nai.` passes with its preposition dropped.
+- `shia phe no whepu pho to thilou.`, a command inside `phe … pho`, is accepted; canon names two ways to report a command and bars no third.
+- `sa sa sulae shua.` is accepted with an advisory, the second honorific taken as a name.
+- The parser reads `kona melu mia whepu.` as one call, so a missing period goes unseen. This waits on the question of whether a call is a sentence of its own.
+- `riso lo remo.` and `sha lia sho remo.` are refused as phrases because a verb ends them.
+- Where a coordinator may join phrases, a string whose second clause is barred can still pass as one clause when that reading is lawful (`lopia hola nela mia kipona nai.` is also the child's laughter and my pain existing).
+- The advisories stay silent on `lopia lo mia nulae.` (PHL006) and on a subject after a fronted time phrase that opens with a particle, an adjective, or a numeral (PHL004).
 
 ### Canon
 
@@ -329,13 +311,13 @@ Status: Parked with the rest of the sweep. Found by the records audit of 2026-12
 `documents/validation/sentence_order_baseline.txt` is generated, and continuous integration checks it. It lists every sentence that parses and has a reading against canon's order, by advisory code, and the sweep reads all of it. The lists in this ledger named only part:
 
 - **PHL003, a period before `sho`:** about thirty rows, nearly all in chapters 2 and 3 of *News from Nowhere*, with `short_road.md:124` and `book/00_the_boatman.md:24`. Every row is a fault: D128 rules one frame for one speech.
-- **PHL004, an adjunct before an explicit subject:** about ninety rows, most in chapters 3, 5, and 2 of the novel and in *The Velveteen Rabbit*. D128 says the texts are repaired as each is certified. Some rows are false: the check of 2026-12-12 found the advisory firing on a time phrase of two nouns with the subject unsaid and in commands, and the parser is to be corrected before these are read.
+- **PHL004, an adjunct before an explicit subject:** about ninety rows, most in chapters 3, 5, and 2 of the novel and in *The Velveteen Rabbit*. D128 says the texts are repaired as each is certified. D212 took out eight rows that were false, where the advisory fired in a command or on a time phrase of two nouns.
 - **PHL001, a manner word outside the Slot 1 block, and PHL002, an object before a prepositional phrase:** about eighty and about forty rows, most in chapters 2, 3, 5, and 6 of the novel and in *The Velveteen Rabbit*. Some are accepted readings, such as a quality noun that is the verb's object, and nobody has recorded which.
 - **PHL005, PHL006, and PHL007** are named in the sections above.
 
 Text errata that D187 said this ledger listed, and it did not:
 
-- `texts/news_from_nowhere/chapter_02.md` lines 250 and 265: `mia ru to whakomi` and `ru to ki tiwha`, a degree particle before the tense where every other line has `to ru`. The parser refuses the first when the sentence stands alone (PHS113); the full run does not report it.
+- `texts/news_from_nowhere/chapter_02.md` lines 250 and 265: `mia ru to whakomi` and `ru to ki tiwha`, a degree particle before the tense where every other line has `to ru`. The full run reports line 265 since D212. Line 250 is refused when its sentence stands alone (PHS113) and is not reported by the full run.
 - `texts/gibran/on_work.md` line 56: `thia shewho lioru lothea`, where the descriptor stands before the object and reads "you love true life".
 - Three reports of the November assessment's Appendix B that nobody has verified: a stray `to` in present-tense speech in chapter 4 of the novel; notes to *The Velveteen Rabbit* that cite forms no longer in the text; unframed speech in the *Heart Sutra*.
 
@@ -377,12 +359,13 @@ Not decided: where in the thirty chapters the question words and names go, wheth
 
 The checks added in D208 refuse shapes that canon already barred. They report these lines in a full `--docs` run. Each waits for the sweep, and a certified text needs fresh source-blind derivation under D102 when its line changes.
 
-- A tense inside a `lila` clause: `texts/babel_text.md:44` (`so`). `texts/velveteen_rabbit.md:2242` is reported too and is lawful: its `to ki` stands in a relative clause inside the `lila` clause, which canon allows, and the parser is wrong to refuse it. The line is not to be changed.
+- A tense inside a `lila` clause: `texts/babel_text.md:44` (`so`). `texts/velveteen_rabbit.md:2242` was reported too until D212 and is lawful: its `to ki` stands in a relative clause inside the `lila` clause, which canon allows. The line is not to be changed.
 - `li` on a quantity: `texts/gibran/on_love.md:119` (twice), `texts/news_from_nowhere/chapter_01.md:244`, `texts/news_from_nowhere/chapter_05.md:1153`, `texts/solarpunk_manifesto.md:130`, `texts/velveteen_rabbit.md:233`.
 - `miso` as a lone object with no `ku`, which reads as a subject: `texts/gibran/on_love.md:155`, `texts/news_from_nowhere/chapter_03.md:1147`.
 - `lo riso` for `riso lo`: `texts/news_from_nowhere/chapter_02.md:647`.
 - Advisory only: `texts/news_from_nowhere/chapter_03.md`, `shia mia lo haolu to la therua hasi.`, an object before intransitive `hasi`, which takes the awaited thing after `seu`.
 - `hi` beside `so` (D209): `texts/a_second_way_for_water.md:162`.
+- Hidden until D212 by the fault that left every check off under `lao`: `texts/solarpunk_manifesto.md:86` (`lao li ri keiro ra nai`, `li` on a quantity); `texts/news_from_nowhere/chapter_02.md:265` (`ru to ki tiwha`, a degree particle before the tense); and `texts/news_from_nowhere/chapter_03.md:599`, where `lo miona wheshoru ma nai` stands as a noun inside a `lao` clause with its own negation and wants a frame or a relative clause.
 - Advisory only (D209): twelve text sentences where a noun subject follows a time or place phrase that opens the clause; the order ledger lists them under `PHL004`.
 
 ### Text lines awaiting the ordinary-words sweep

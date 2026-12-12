@@ -15,7 +15,7 @@ speaker intent or semantic valency.
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 import json
 from pathlib import Path
 import re
@@ -59,6 +59,29 @@ NOMINAL_RELATORS = frozenset({"lao", "shai"})
 # A preposition that may also stand over a clause. The clause comes first,
 # as a relator's does, and ends at its own verb.
 CLAUSAL_PREPOSITIONS = frozenset({"tei"})
+# Faults of a clause that is whole in structure and that canon bars: a
+# particle out of its order or place, a barred pairing, a malformed count.
+# Words that fail only in these ways are a clause, and are not read again
+# as the noun of its event.
+CANON_BAR_CODES = frozenset(
+    {
+        "PHS055",
+        "PHS056",
+        "PHS100",
+        "PHS101",
+        "PHS116",
+        "PHS117",
+        "PHS122",
+        "PHS126",
+        "PHS133",
+        "PHS134",
+        "PHS135",
+        "PHS136",
+        "PHS138",
+        "PHS139",
+        "PHS140",
+    }
+)
 
 # The verb opener stands where a tense particle would and claims no time.
 VERB_OPENER = "hu"
@@ -159,6 +182,23 @@ class ParseResult:
 
 
 @dataclass(frozen=True)
+class ClauseFlags:
+    """What a clause inherits from the sentence it stands in.
+
+    A Slot 0 word frames the whole sentence, so the halves of a coordination
+    and a main clause after fronted material keep it. A clause after a
+    coordinator may share the subject of the clause before it."""
+
+    direct_question: bool = False
+    command: bool = False
+    wish: bool = False
+    shared_subject: bool = False
+
+
+NO_FLAGS = ClauseFlags()
+
+
+@dataclass(frozen=True)
 class Lexeme:
     word: str
     pos: str
@@ -166,6 +206,8 @@ class Lexeme:
     slot: int | None = None
     slot1_rank: str | None = None
     temporal: bool = False
+    # Whether the entry also has a community sense: a person or a social thing.
+    social: bool = False
     # What a verb takes: intransitive, transitive, both, or complement.
     valency: str | None = None
     # A noun whose own examples make it the object of phaelo and never the
@@ -204,6 +246,12 @@ class Lexicon:
             for word, entry in self.entries.items()
             if entry.pos == "noun" and entry.temporal
         )
+        # Time nouns that name a time and not a person or a social thing:
+        # dusk and year, and not child or elder, whose entries also carry a
+        # temporal sense for the stage of life.
+        self.calendar_nouns = frozenset(
+            word for word in self.temporal_nouns if not self.entries[word].social
+        )
         self.felt_nouns = frozenset(
             word for word, entry in self.entries.items() if entry.felt
         )
@@ -225,6 +273,7 @@ class Lexicon:
                     slot=data.get("slot"),
                     slot1_rank=data.get("slot1_rank"),
                     temporal="temporal" in data.get("semantic_domains", {}),
+                    social="community" in data.get("semantic_domains", {}),
                     valency=data.get("valency"),
                     felt=cls._felt_noun(data),
                 )
@@ -511,12 +560,17 @@ class PhiParser:
             if start + 1 >= end:
                 self._error("PHS040", "kona needs an addressee", start)
                 return None
-            if not self._valid_nominal_span(start + 1, end):
+            if (
+                not self._noun_phrase_span(start + 1, end)
+                or self._word(start + 1) in self.lexicon.prepositions
+            ):
                 self._error(
                     "PHS041",
                     "the standalone kona phrase must contain a valid name or noun phrase",
                     start + 1,
                 )
+            else:
+                self._validate_phrase(start + 1, end)
             return SyntaxNode("vocative", start, end)
 
         if allow_fragments and self._word(start) == "whu":
@@ -538,19 +592,31 @@ class PhiParser:
             del self.diagnostics[checkpoint:]
 
         if allow_fragments and self._is_licensed_fragment(start, end):
-            self._validate_slot2_and_quantity(start, end, set())
+            self._validate_phrase(start, end)
             return SyntaxNode("fragment", start, end)
 
         return self._parse_clause(start, end, allow_gap=False)
 
     def _parse_clause(
-        self, start: int, end: int, *, allow_gap: bool
+        self,
+        start: int,
+        end: int,
+        *,
+        allow_gap: bool,
+        flags: ClauseFlags = NO_FLAGS,
     ) -> SyntaxNode | None:
         if start >= end:
             self._error("PHS050", "clause is empty", start)
             return None
 
         index, frame_nodes = self._parse_sentence_frame(start, end)
+        own = {node.value for node in frame_nodes}
+        flags = replace(
+            flags,
+            direct_question=flags.direct_question or "re" in own,
+            command=flags.command or "no" in own,
+            wish=flags.wish or "su" in own,
+        )
         discourse_node = None
         if index < end and self._word(index) in DISCOURSE_MARKERS:
             discourse_node = SyntaxNode("discourse", index, index + 1, value=self._word(index))
@@ -606,7 +672,9 @@ class PhiParser:
                     late,
                 )
 
-        coordinate = self._try_clause_coordination(index, end, allow_gap)
+        coordinate, pending = self._try_clause_coordination(
+            index, end, allow_gap, flags
+        )
         if coordinate is not None:
             children = [*frame_nodes]
             if discourse_node:
@@ -614,8 +682,10 @@ class PhiParser:
             children.append(coordinate)
             return SyntaxNode("clause", start, end, children)
 
-        adverbial = self._try_adverbial_clause(index, end, allow_gap)
+        checkpoint = len(self.diagnostics)
+        adverbial = self._try_adverbial_clause(index, end, allow_gap, flags)
         if adverbial is not None:
+            self._prefer_split_diagnostics(checkpoint, pending)
             children = [*frame_nodes]
             if discourse_node:
                 children.append(discourse_node)
@@ -626,10 +696,12 @@ class PhiParser:
             index,
             end,
             allow_gap=allow_gap,
-            direct_question=any(node.value == "re" for node in frame_nodes),
-            command=any(node.value == "no" for node in frame_nodes),
-            wish=any(node.value == "su" for node in frame_nodes),
+            direct_question=flags.direct_question,
+            command=flags.command,
+            wish=flags.wish,
+            shared_subject=flags.shared_subject,
         )
+        self._prefer_split_diagnostics(checkpoint, pending)
         if core is None:
             return None
         children = [*frame_nodes]
@@ -673,60 +745,113 @@ class PhiParser:
             index += 1
         return index, nodes
 
+    def _prefer_split_diagnostics(
+        self, checkpoint: int, pending: Sequence[Diagnostic]
+    ) -> None:
+        """Report the fault of a failed coordination and not of its retry.
+
+        When the clause before a coordinator stands and the one after it does
+        not, the string is read again as one clause, since the coordinator may
+        join phrases. If that reading fails too, the fault found in the second
+        clause is the one a writer needs."""
+        if pending and len(self.diagnostics) > checkpoint:
+            del self.diagnostics[checkpoint:]
+            self.diagnostics.extend(pending)
+
     def _try_clause_coordination(
-        self, start: int, end: int, allow_gap: bool
-    ) -> SyntaxNode | None:
+        self,
+        start: int,
+        end: int,
+        allow_gap: bool,
+        flags: ClauseFlags = NO_FLAGS,
+    ) -> tuple[SyntaxNode | None, list[Diagnostic]]:
         candidates = [
             index
             for index in self._top_level_indices(start, end)
             if self._word(index) in COORDINATORS
         ]
+        pending: list[Diagnostic] = []
         for index in candidates:
             if index <= start or index + 1 >= end:
                 continue
             checkpoint = len(self.diagnostics)
-            left = self._parse_clause(start, index, allow_gap=allow_gap)
+            left = self._parse_clause(start, index, allow_gap=allow_gap, flags=flags)
             left_errors = len(self.diagnostics) - checkpoint
             if left_errors:
                 del self.diagnostics[checkpoint:]
                 continue
-            right = self._parse_clause(index + 1, end, allow_gap=allow_gap)
+            # A clause after a coordinator may share the subject of the one
+            # before it (canon, Where the lone-phrase rule does not reach).
+            right = self._parse_clause(
+                index + 1,
+                end,
+                allow_gap=allow_gap,
+                flags=replace(flags, shared_subject=True),
+            )
             right_errors = len(self.diagnostics) - checkpoint
             if right_errors:
+                if not pending:
+                    pending = list(self.diagnostics[checkpoint:])
                 del self.diagnostics[checkpoint:]
                 continue
-            return SyntaxNode(
-                "clause-coordination",
-                start,
-                end,
-                [left, right] if left and right else [],
-                self._word(index),
+            return (
+                SyntaxNode(
+                    "clause-coordination",
+                    start,
+                    end,
+                    [left, right] if left and right else [],
+                    self._word(index),
+                ),
+                [],
             )
-        return None
+        return None, pending
 
     def _try_adverbial_clause(
-        self, start: int, end: int, allow_gap: bool
+        self,
+        start: int,
+        end: int,
+        allow_gap: bool,
+        flags: ClauseFlags = NO_FLAGS,
     ) -> SyntaxNode | None:
         if start < end and self._word(start) in CLAUSAL_PREPOSITIONS:
-            return self._try_prepositional_clause(start, end, allow_gap)
+            return self._try_prepositional_clause(start, end, allow_gap, flags)
         if start >= end or self._word(start) not in ADVERBIAL_RELATORS:
             return None
         relator = self._word(start)
+        # A question reaches its whole sentence; a command or a wish frames
+        # the main clause and leaves the dependent clause an ordinary one.
+        dependent_flags = ClauseFlags(direct_question=flags.direct_question)
+        # The fault of dependent material that fails as a clause while the
+        # main clause after it stands. It is reported when no other reading
+        # of the sentence is found.
+        barred: dict[int, list[Diagnostic]] = {}
+        # The fault of a main clause that follows sound dependent material.
+        main_errors: list[Diagnostic] = []
 
         for split in self._candidate_clause_ends(start + 1, end):
             if split >= end:
                 continue
             checkpoint = len(self.diagnostics)
-            dependent = self._parse_clause(start + 1, split, allow_gap=False)
+            dependent = self._parse_clause(
+                start + 1, split, allow_gap=False, flags=dependent_flags
+            )
+            dependent_errors = list(self.diagnostics[checkpoint:])
+            del self.diagnostics[checkpoint:]
+            main = self._parse_clause(split, end, allow_gap=allow_gap, flags=flags)
             if len(self.diagnostics) != checkpoint:
+                if not dependent_errors and not main_errors:
+                    main_errors = list(self.diagnostics[checkpoint:])
                 del self.diagnostics[checkpoint:]
                 continue
-            main = self._parse_clause(split, end, allow_gap=allow_gap)
-            if len(self.diagnostics) != checkpoint:
-                del self.diagnostics[checkpoint:]
+            if dependent_errors:
+                barred[split] = dependent_errors
                 continue
             if relator == "lila":
+                # A frame or a relative clause inside the purpose clause
+                # keeps its own marking (canon, Adverbial clauses carry
+                # their own tense).
                 inner = self._nested_mask(start + 1, split)
+                inner |= self._relative_mask(start + 1, split, inner)
                 self._refuse_evidential(
                     [index for index in range(start + 1, split) if index not in inner],
                     "a purpose clause claims nothing",
@@ -747,21 +872,36 @@ class PhiParser:
                 relator,
             )
 
-        if relator in TEMPORAL_NP_RELATORS | NOMINAL_RELATORS:
+        whole_but_barred = any(
+            all(error.code in CANON_BAR_CODES for error in errors)
+            for errors in barred.values()
+        )
+        if relator in TEMPORAL_NP_RELATORS | NOMINAL_RELATORS and not whole_but_barred:
             needs_time = relator in TEMPORAL_NP_RELATORS
             other_noun_phrase = False
+            phrase_errors: list[Diagnostic] = []
             for split in range(start + 2, end):
-                if not self._valid_nominal_span(start + 1, split):
+                if not self._noun_phrase_span(start + 1, split, verbless=True):
+                    continue
+                if self._describes_next(split - 1, split, end):
                     continue
                 is_time_phrase = self._is_time_phrase(self._words(start + 1, split), start + 1)
                 checkpoint = len(self.diagnostics)
-                main = self._parse_clause(split, end, allow_gap=allow_gap)
+                main = self._parse_clause(split, end, allow_gap=allow_gap, flags=flags)
                 parsed = len(self.diagnostics) == checkpoint
+                if not parsed and not main_errors and (is_time_phrase or not needs_time):
+                    main_errors = list(self.diagnostics[checkpoint:])
                 del self.diagnostics[checkpoint:]
                 if not parsed:
                     continue
                 if needs_time and not is_time_phrase:
                     other_noun_phrase = True
+                    continue
+                self._validate_phrase(start + 1, split)
+                if len(self.diagnostics) != checkpoint:
+                    if not phrase_errors:
+                        phrase_errors = list(self.diagnostics[checkpoint:])
+                    del self.diagnostics[checkpoint:]
                     continue
                 return SyntaxNode(
                     "adverbial-nominal",
@@ -770,6 +910,11 @@ class PhiParser:
                     [main] if main else [],
                     relator,
                 )
+            if barred or phrase_errors:
+                self.diagnostics.extend(
+                    barred[min(barred)] if barred else phrase_errors
+                )
+                return SyntaxNode("invalid-adverbial", start, end, value=relator)
             if other_noun_phrase:
                 self._error(
                     "PHS062",
@@ -779,6 +924,20 @@ class PhiParser:
                 )
                 return SyntaxNode("invalid-adverbial", start, end, value=relator)
 
+        if barred or main_errors:
+            if barred:
+                chosen = next(
+                    (
+                        errors
+                        for _, errors in sorted(barred.items())
+                        if all(error.code in CANON_BAR_CODES for error in errors)
+                    ),
+                    barred[min(barred)],
+                )
+            else:
+                chosen = main_errors
+            self.diagnostics.extend(chosen)
+            return SyntaxNode("invalid-adverbial", start, end, value=relator)
         self._error(
             "PHS060",
             f"'{relator}' must open complete dependent material before a complete main clause",
@@ -787,7 +946,11 @@ class PhiParser:
         return SyntaxNode("invalid-adverbial", start, end, value=relator)
 
     def _try_prepositional_clause(
-        self, start: int, end: int, allow_gap: bool
+        self,
+        start: int,
+        end: int,
+        allow_gap: bool,
+        flags: ClauseFlags = NO_FLAGS,
     ) -> SyntaxNode | None:
         """A clause under tei, standing before its main clause.
 
@@ -795,15 +958,18 @@ class PhiParser:
         a phrase with its subject left unsaid (tei norawhi wile). When no
         clause reading parses, the caller falls back to the ordinary clause.
         """
+        dependent_flags = ClauseFlags(direct_question=flags.direct_question)
         for split in self._candidate_clause_ends(start + 1, end):
             if split >= end:
                 continue
             checkpoint = len(self.diagnostics)
-            dependent = self._parse_clause(start + 1, split, allow_gap=False)
+            dependent = self._parse_clause(
+                start + 1, split, allow_gap=False, flags=dependent_flags
+            )
             if len(self.diagnostics) != checkpoint:
                 del self.diagnostics[checkpoint:]
                 continue
-            main = self._parse_clause(split, end, allow_gap=allow_gap)
+            main = self._parse_clause(split, end, allow_gap=allow_gap, flags=flags)
             if len(self.diagnostics) != checkpoint:
                 del self.diagnostics[checkpoint:]
                 continue
@@ -816,6 +982,87 @@ class PhiParser:
             )
         return None
 
+    def _relative_mask(self, start: int, end: int, nested: set[int]) -> set[int]:
+        """The words inside relative clauses in a span, found without report."""
+        checkpoint = len(self.diagnostics)
+        _, mask = self._validate_relative_clauses(
+            start, end, set(nested), allow_terminal=True
+        )
+        del self.diagnostics[checkpoint:]
+        return mask
+
+    def _noun_phrase_span(
+        self, start: int, end: int, *, verbless: bool = False
+    ) -> bool:
+        """A span that can be a noun phrase and not a clause in disguise.
+
+        Outside a frame or a relative clause, a noun phrase holds no Slot 0
+        or Slot 1 particle, no opener, and no relator. A phrase under a
+        relator is ``verbless`` as well: words that hold a verb are tried as
+        the relator's clause, and a clause canon bars is no better for being
+        called the noun of its event. Such a phrase does not end in miso or
+        riso, which point back to a subject that has not yet been said."""
+        if not self._valid_nominal_span(start, end):
+            return False
+        nested = self._nested_mask(start, end)
+        nested |= self._relative_mask(start, end, nested)
+        barred = (
+            self.lexicon.slot1_words
+            | SLOT0_WORDS
+            | SLOT2_OBJECT
+            | SLOT2_SUBJECT
+            | ADVERBIAL_RELATORS
+            | DISCOURSE_MARKERS
+        )
+        visible = [
+            index
+            for index in range(start, end)
+            if index not in nested and index not in self.name_atoms
+        ]
+        if any(self._word(index) in barred for index in visible):
+            return False
+        if verbless and (
+            any(self.lexicon.pos(self._word(index)) == "verb" for index in visible)
+            or self._plain(end - 1) in {"miso", "riso"}
+        ):
+            return False
+        return True
+
+    def _describes_next(self, last: int, following: int, end: int) -> bool:
+        """Whether a phrase ending at ``last`` would cut a describer from its noun.
+
+        An adjective directly before a noun or another adjective describes
+        it, so the phrase does not end between them."""
+        if following >= end or last in self.name_atoms or following in self.name_atoms:
+            return False
+        word = self._word(last)
+        counts = (
+            self.lexicon.pos(word) == "numeral"
+            or word in NUMERAL_SCALES
+            or word in self.lexicon.quantifiers
+            or word in self.lexicon.classifiers
+        )
+        after = self.lexicon.pos(self._word(following))
+        if counts:
+            return after in {"noun", "adjective", "numeral"} or (
+                self._word(following) in NUMERAL_SCALES
+                or self._word(following) in self.lexicon.classifiers
+            )
+        return self.lexicon.pos(word) == "adjective" and after in {"noun", "adjective"}
+
+    def _validate_phrase(self, start: int, end: int) -> None:
+        """Run the phrase-level checks on a phrase that stands outside a clause."""
+        nested = self._nested_mask(start, end)
+        nested |= self._relative_mask(start, end, nested)
+        self._validate_slot2_and_quantity(start, end, nested)
+        self._validate_phrase_bars(
+            [
+                index
+                for index in range(start, end)
+                if index not in nested and self._word(index) != "."
+            ]
+        )
+
     def _parse_core_clause(
         self,
         start: int,
@@ -825,6 +1072,7 @@ class PhiParser:
         direct_question: bool = False,
         command: bool = False,
         wish: bool = False,
+        shared_subject: bool = False,
     ) -> SyntaxNode | None:
         if start >= end:
             self._error("PHS050", "clause has no predicate", start)
@@ -874,6 +1122,7 @@ class PhiParser:
             predicate_index,
             allow_gap=allow_gap,
             command=command,
+            shared_subject=shared_subject,
         )
         self._validate_interrogative_surface(
             start,
@@ -1424,40 +1673,17 @@ class PhiParser:
                     adjective_after[0],
                 )
 
-    def _validate_canon_bars(
-        self,
-        top_level: Sequence[int],
-        slot1_indices: Sequence[int],
-        predicate_index: int,
-        *,
-        allow_gap: bool,
-        command: bool,
-    ) -> None:
-        """Refuse a few shapes that canon bars and no other check catches."""
+    def _plain(self, index: int | None) -> str:
+        """The word at an index, or nothing for a name atom or no index."""
+        if index is None or index in self.name_atoms:
+            return ""
+        return self._word(index)
+
+    def _validate_phrase_bars(self, top_level: Sequence[int]) -> None:
+        """Refuse shapes canon bars inside a phrase, wherever the phrase stands."""
         lexicon = self.lexicon
-        boundary = slot1_indices[0] if slot1_indices else predicate_index
-        before = [index for index in top_level if index < boundary]
+        plain = self._plain
         numeral = NUMERAL_DIGITS | frozenset(NUMERAL_SCALES)
-
-        def plain(index: int | None) -> str:
-            if index is None or index in self.name_atoms:
-                return ""
-            return self._word(index)
-
-        # Neither miso nor riso ever supplies the subject (canon, miso and
-        # riso beyond the object). In a relative clause the gap may be the
-        # subject, and in a command the subject is the one addressed.
-        if before and not allow_gap and not command:
-            first = before[0]
-            if plain(first) == "tu" and len(before) > 1:
-                first = before[1]
-            if plain(first) in {"miso", "riso"}:
-                self._error(
-                    "PHS133",
-                    f"'{plain(first)}' never supplies the subject; it points "
-                    "back to one",
-                    first,
-                )
 
         for position, index in enumerate(top_level):
             word = plain(index)
@@ -1492,7 +1718,7 @@ class PhiParser:
                     f"classifier '{word}' follows a numeral or ria",
                     index,
                 )
-            if word == "ko" and (plain(following) in NUMERAL_DIGITS or plain(following) == "lo"):
+            if word == "ko" and (plain(following) in numeral or plain(following) == "lo"):
                 self._error(
                     "PHS111",
                     "Slot 2 nesting is ku > me/li > ha/ra > quantity > ko > degree > target",
@@ -1526,6 +1752,80 @@ class PhiParser:
                     top_level[run_start],
                 )
 
+    def _validate_canon_bars(
+        self,
+        top_level: Sequence[int],
+        slot1_indices: Sequence[int],
+        predicate_index: int,
+        *,
+        allow_gap: bool,
+        command: bool,
+        shared_subject: bool = False,
+    ) -> None:
+        """Refuse a few shapes that canon bars and no other check catches."""
+        lexicon = self.lexicon
+        plain = self._plain
+        boundary = slot1_indices[0] if slot1_indices else predicate_index
+        before = [index for index in top_level if index < boundary]
+        predicate = self._word(predicate_index)
+        intransitive = (
+            lexicon.valency(predicate) == "intransitive"
+            and "ka" not in {self._word(index) for index in slot1_indices}
+        )
+        # Words that may stand before the head of a phrase and are not it.
+        describers = (SLOT2_WORDS - SLOT2_OBJECT - SLOT2_SUBJECT - SLOT2_NAME) | {"misa"}
+
+        def describes(index: int) -> bool:
+            word = plain(index)
+            return bool(word) and (word in describers or lexicon.pos(word) == "adjective")
+
+        self._validate_phrase_bars(top_level)
+
+        # Neither miso nor riso ever supplies the subject (canon, miso and
+        # riso beyond the object). In a relative clause the gap may be the
+        # subject; in a command the subject is the one addressed; and a
+        # clause after a coordinator may share the subject before it, so
+        # that its first phrase is the object of a verb that takes one.
+        exempt = allow_gap or command or (shared_subject and not intransitive)
+        if before and not exempt:
+            position = 1 if plain(before[0]) == "tu" and len(before) > 1 else 0
+            while (
+                position + 1 < len(before)
+                and describes(before[position])
+                and not (
+                    plain(before[position]) == "lo"
+                    and plain(before[position + 1]) == "riso"
+                )
+            ):
+                position += 1
+            head = before[position]
+            if plain(head) in {"miso", "riso"}:
+                self._error(
+                    "PHS133",
+                    f"'{plain(head)}' never supplies the subject; it points "
+                    "back to one",
+                    head,
+                )
+        # Joined to the subject of a verb that takes no object, the word
+        # would supply half of it.
+        if intransitive and not allow_gap:
+            for position, index in enumerate(before):
+                if (
+                    position
+                    and plain(index) in {"miso", "riso"}
+                    and plain(before[position - 1]) in COORDINATORS
+                    and not any(
+                        plain(other) in lexicon.prepositions
+                        for other in before[:position]
+                    )
+                ):
+                    self._error(
+                        "PHS133",
+                        f"'{plain(index)}' never supplies the subject; it points "
+                        "back to one",
+                        index,
+                    )
+
         slot1_words = {self._word(index) for index in slot1_indices}
         # A future event has not been witnessed (canon, A future event has
         # no witness).
@@ -1537,40 +1837,70 @@ class PhiParser:
             )
 
         singular = {"mia", "thia", "shia", "hia"}
-        if before and not allow_gap and not command:
+        if before and not allow_gap:
             first_position = 1 if plain(before[0]) == "tu" and len(before) > 1 else 0
             first = plain(before[first_position])
-            after = (
-                plain(before[first_position + 1])
-                if first_position + 1 < len(before)
-                else ""
-            )
-            whole_subject = (
-                after in {"", "riso", "ku", "me", "li"}
-                or after in lexicon.prepositions
-            )
             # riso brings no plurality with it (canon, miso and riso beyond
-            # the object).
+            # the object). The subject is one person when nothing but an
+            # opener, an adjunct, or a time phrase stands between the
+            # pronoun and riso. In a command the one addressed, said first,
+            # is the subject.
             reciprocal = next(
-                (index for index in before if plain(index) == "riso"), None
+                (
+                    position
+                    for position, index in enumerate(before)
+                    if position > first_position and plain(index) == "riso"
+                ),
+                None,
             )
-            if first in singular and whole_subject and reciprocal is not None:
-                self._error(
-                    "PHS139",
-                    f"riso needs a plural subject, and '{first}' is one person; "
-                    f"say lo {first} or name both",
-                    reciprocal,
-                )
-            # A feeling that is a noun is felt, not been (canon, States are
-            # worn, sensations are felt).
-            named = {"tu", "lo", "ne", "sa", "ni", "le"} | singular
             if (
-                self._word(predicate_index) == "nai"
-                and len(before) >= 2
+                first in singular
+                and reciprocal is not None
+                and (not command or first == "thia")
+            ):
+                between = before[first_position + 1 : reciprocal]
+                words = [self._word(index) for index in between]
+                whole_subject = (
+                    not between
+                    or plain(between[0]) in {"ku", "me", "li", "misa"}
+                    or plain(between[0]) in lexicon.prepositions
+                    or plain(between[0]) in TEMPORAL_NP_RELATORS
+                    or (
+                        self._is_time_phrase(words, between[0])
+                        and words[-1] in lexicon.calendar_nouns
+                    )
+                )
+                if whole_subject:
+                    self._error(
+                        "PHS139",
+                        f"riso needs a plural subject, and '{first}' is one person; "
+                        f"say lo {first} or name both",
+                        before[reciprocal],
+                    )
+        if before and not allow_gap and not command:
+            # A feeling that is a noun is felt, not been (canon, States are
+            # worn, sensations are felt). The bar is on a person: a pronoun
+            # or a name, with or without an opener or a describer between
+            # it and the feeling.
+            named = {"lo", "ne", "sa", "ni", "le"} | singular
+            rest = list(before[:-1])
+            if rest and plain(rest[0]) == "tu":
+                rest = rest[1:]
+            person = 0
+            while person < len(rest) and (
+                rest[person] in self.name_atoms or plain(rest[person]) in named
+            ):
+                person += 1
+            is_person = any(
+                index in self.name_atoms or plain(index) in singular
+                for index in rest[:person]
+            )
+            if (
+                predicate == "nai"
                 and plain(before[-1]) in lexicon.felt_nouns
+                and is_person
                 and all(
-                    index in self.name_atoms or plain(index) in named
-                    for index in before[:-1]
+                    plain(index) == "ku" or describes(index) for index in rest[person:]
                 )
             ):
                 self._error(
@@ -1580,30 +1910,43 @@ class PhiParser:
                     before[-1],
                 )
 
-        predicate = self._word(predicate_index)
-        intransitive = (
-            lexicon.valency(predicate) == "intransitive"
-            and "ka" not in {self._word(index) for index in slot1_indices}
-        )
         # misa follows an explicit subject (canon, misa has a fixed place).
-        # With an intransitive verb a bare phrase after misa can only be
-        # that subject.
+        # With an intransitive verb, what stands after misa is the subject
+        # unless it is an adjunct: a prepositional phrase, a time phrase, or
+        # a manner word.
         if (
             intransitive
             and not allow_gap
             and len(before) > 1
             and plain(before[0]) == "misa"
-            and lexicon.pos(plain(before[1])) in {"noun", "pronoun"}
         ):
-            self._error(
-                "PHS136",
-                "misa follows an explicit subject and does not stand ahead of it",
-                before[0],
+            rest = before[1:]
+            words = [self._word(index) for index in rest]
+            first = plain(rest[0])
+            adjunct = (
+                first in lexicon.prepositions
+                or first in TEMPORAL_NP_RELATORS
+                or (
+                    self._is_time_phrase(words, rest[0])
+                    and words[-1] in lexicon.calendar_nouns
+                )
+                or all(
+                    index not in self.name_atoms
+                    and lexicon.pos(self._word(index)) == "adjective"
+                    for index in rest
+                )
             )
+            if not adjunct:
+                self._error(
+                    "PHS136",
+                    "misa follows an explicit subject and does not stand ahead of it",
+                    before[0],
+                )
 
         # A relative clause must leave its head a role. With the subject
         # marked by tu, an intransitive verb or a marked object leaves none
-        # unless a preposition is stranded.
+        # unless a preposition is stranded: one whose object is missing, so
+        # that the stack, the verb, ku, or another preposition follows it.
         if allow_gap and any(plain(index) == "tu" for index in before):
             marked_object = any(plain(index) == "ku" for index in before)
             stranded = False
@@ -1618,6 +1961,7 @@ class PhiParser:
                         following == predicate_index
                         or following in slot1_indices
                         or plain(following) == "ku"
+                        or plain(following) in lexicon.prepositions
                     ):
                         stranded = True
             if (intransitive or marked_object) and not stranded:
@@ -2159,13 +2503,18 @@ class PhiParser:
         """
         found: list[Diagnostic] = []
 
-        def visit(node: SyntaxNode, gapped: bool) -> None:
+        def visit(node: SyntaxNode, gapped: bool, command: bool = False) -> None:
+            if node.kind == "clause" and any(
+                child.kind == "sentence-frame" and child.value == "no"
+                for child in node.children
+            ):
+                command = True
             if node.kind == "core-clause":
-                found.extend(self._advise_core_clause(node, gapped))
+                found.extend(self._advise_core_clause(node, gapped, command))
                 for child in node.children:
                     visit(child, False)
                 return
-            if node.kind == "adverbial-nominal" and node.children:
+            if node.kind == "adverbial-nominal" and node.children and not command:
                 fronted = self._advise_fronted_time_phrase(node)
                 if fronted is not None:
                     found.append(fronted)
@@ -2174,8 +2523,15 @@ class PhiParser:
                 if past is not None:
                     found.append(past)
             inside_relative = gapped or node.kind == "relative-phrase"
-            for child in node.children:
-                visit(child, inside_relative)
+            for position, child in enumerate(node.children):
+                # A command frames its main clause and the halves of a
+                # coordination, and not a dependent clause before them.
+                dependent = (
+                    node.kind == "adverbial-clause"
+                    and len(node.children) == 2
+                    and position == 0
+                )
+                visit(child, inside_relative, command and not dependent)
 
         visit(tree, False)
         for opener, closer in self.frame_close.items():
@@ -2203,7 +2559,9 @@ class PhiParser:
                 )
         return self._deduplicate(sorted(found, key=lambda item: item.token_index))
 
-    def _advise_core_clause(self, node: SyntaxNode, gapped: bool) -> list[Diagnostic]:
+    def _advise_core_clause(
+        self, node: SyntaxNode, gapped: bool, command: bool = False
+    ) -> list[Diagnostic]:
         start, end = node.start, node.end
         predicate_index = end - 1
         predicative = self._word(predicate_index) in PREDICATIVE_VERBS
@@ -2235,7 +2593,9 @@ class PhiParser:
             order = None if predicative else self._advise_adjunct_order(start, before)
             if order is not None:
                 advisories.append(order)
-            fronted = self._advise_fronted_phrase(start, before)
+            # A command's subject is the one addressed, so a phrase that
+            # opens it stands before no subject.
+            fronted = None if command else self._advise_fronted_phrase(start, before)
             if fronted is not None:
                 advisories.append(fronted)
         return advisories
@@ -2374,10 +2734,15 @@ class PhiParser:
             if previous in self.lexicon.prepositions or previous in COORDINATORS:
                 continue
             words = [self._word(item) for item in before[position : position + 2]]
+            # A noun after a time noun may be the subject (tei norawhi lopia
+            # whilie). A second time noun belongs to the phrase (mia lopia
+            # thimu, my childhood), and a time noun here is one that names a
+            # time and not a person.
             after_time_noun = (
-                previous in self.lexicon.temporal_nouns
+                previous in self.lexicon.calendar_nouns
                 and before[position] not in self.name_atoms
                 and self.lexicon.pos(words[0]) == "noun"
+                and words[0] not in self.lexicon.calendar_nouns
             )
             if previous == "lo" or not (
                 self._opens_with_subject(words) or after_time_noun
@@ -2500,7 +2865,21 @@ class PhiParser:
             return False
         if len(words) == 1 and words[0] in self.lexicon.quantifiers:
             return True
-        if self._quoted_noun_fragment(start, end):
+        # lo ha and lo ra stand alone as noun phrases (canon).
+        if words in (["lo", "ha"], ["lo", "ra"]):
+            return True
+        # Quoted words that name their nouns, joined as nouns are.
+        parts = []
+        part_start = start
+        for index in self._top_level_indices(start, end):
+            if self._word(index) in COORDINATORS:
+                parts.append((part_start, index))
+                part_start = index + 1
+        parts.append((part_start, end))
+        if all(
+            part_end > part_begin and self._quoted_noun_fragment(part_begin, part_end)
+            for part_begin, part_end in parts
+        ):
             return True
         if any(word in self.lexicon.slot1_words for word in words):
             return False
@@ -2530,9 +2909,13 @@ class PhiParser:
                     for other in outside
                 ):
                     return False
-                if self.lexicon.pos(self._word(end - 1)) != "noun":
-                    return False
-                return self._valid_nominal_span(closer + 1, end)
+                # The frame stands directly before the noun it names; a
+                # describer of that noun stands before the opener.
+                return (
+                    closer + 2 == end
+                    and closer + 1 not in self.name_atoms
+                    and self.lexicon.pos(self._word(end - 1)) == "noun"
+                )
             if word in COMPLEMENT_PAIRS:
                 return False
         return False

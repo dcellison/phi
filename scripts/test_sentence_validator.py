@@ -1103,6 +1103,192 @@ class SentenceParserTest(unittest.TestCase):
                     self.parser.parse(text, allow_fragments=True).ok
                 )
 
+    def test_a_sentence_frame_reaches_past_a_split(self):
+        # A command, a wish, or a question frames its whole sentence: both
+        # halves of a coordination and the main clause after fronted
+        # material keep its bars and its exemptions.
+        for text, code in (
+            ("no pheo teku shemu so whepu.", "PHS125"),
+            ("no so whepu nela shelu theo.", "PHS125"),
+            ("no shelu theo nela so whepu.", "PHS125"),
+            ("no lao pheralu lepa so manolu.", "PHS125"),
+            ("no shelu theo nela hi whepu.", "PHS124"),
+            ("su shia shua nela ke hola.", "PHS124"),
+            ("no shelu theo nela tu thia whepu.", "PHS123"),
+            ("re thia hina nila nela shia whepu.", "PHS055"),
+            ("re lao pheralu lepa thia kua whepu.", "PHS055"),
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, code)
+        for text in (
+            "no pheo teku shemu whepu.",
+            "no pheo teku shemu miso sawha.",
+            "no whau mia nulae miso sawha.",
+            "no melu ma naphe thona miso naphe.",
+            "no pheo melu to kamo whepu.",
+            "re thia shua nela shia whepu.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+
+    def test_a_barred_clause_is_not_rescued_as_a_noun_phrase(self):
+        # Under lao or shai a clause that canon bars stays barred, and the
+        # report names its fault and not the relator.
+        for text, code in (
+            ("lao mia ma to nila thia whepu.", "PHS100"),
+            ("shai pheralu so hi lepa mia so thalo.", "PHS138"),
+            ("lao mia to so whepu thia manolu.", "PHS101"),
+            ("lao mia ta ri shelu phelu thia whepu.", "PHS117"),
+            ("lao mia riso lothea thia whepu.", "PHS139"),
+            ("lao mia kipona nai thia whepu.", "PHS140"),
+            ("lao misa thia nulae mia whepu.", "PHS136"),
+            ("lao mia sua hina nila thia whepu.", "PHS056"),
+            ("lao ha lohau ko mo whalo nai mia whepu.", "PHS126"),
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, code)
+        for text in (
+            "lao pheralu lepa mia manolu.",
+            "lao pheralu mia manolu.",
+            "shai pheralu lo peloru thuroa.",
+            "lao whalo lohau mia whepu.",
+            "lao thia shua mia siora nai.",
+            "shai laeno thalo mia ma shua.",
+            "lao whu to shua miona mia whepu.",
+            # a wrong split that fails does not hide the right one
+            "pheo teku shemu lo mia mua kamo lokue me to nai.",
+            "pheo teku shemu lo mia mua whu thue ha lokue whepu whalo ruela to whepu.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        self.assertAdvisories("lao whalo lohau mia whepu.", [])
+
+    def test_a_clause_after_a_coordinator_may_share_its_subject(self):
+        for text in (
+            "shia to shua nela miso whomu to nila.",
+            "shia melu ma theomi thona miso theomi.",
+            "lo lopia to whilie nela riso to naphe.",
+            "mia hasumi ma milau thona phialu milau.",
+            "mia lopia nela miso lothea.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        # with a verb that takes no object the word would be the subject,
+        # and the fault of the second clause is the one reported
+        for text in ("mia shua nela riso whepu.", "mia theo nela miso nulae."):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS133")
+        result = self.parser.parse("mia to shua nela riso to whepu.")
+        self.assertEqual({"PHS133"}, {item.code for item in result.diagnostics})
+
+    def test_phrase_checks_run_wherever_a_phrase_stands(self):
+        for text, code in (
+            ("pheo ta ri philo so shua.", "PHS117"),
+            ("pheo li ri philo so shua.", "PHS134"),
+            ("pheo nophe philo so shua.", "PHS135"),
+            ("lao ta ri lopia mia manolu.", "PHS117"),
+            ("lao himo lopia mia manolu.", "PHS135"),
+            ("kona ta ri melu.", "PHS117"),
+            ("kona himo melu.", "PHS135"),
+            ("kona to melu.", "PHS041"),
+            ("kona mua melu.", "PHS041"),
+            ("mia ko shao shelu phelu.", "PHS111"),
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, code)
+        for text, code in (
+            ("ta ri lopia.", "PHS117"),
+            ("himo melu.", "PHS135"),
+            ("li ta lopia.", "PHS134"),
+        ):
+            with self.subTest(text=text):
+                result = self.parser.parse(text, allow_fragments=True)
+                self.assertIn(code, {item.code for item in result.diagnostics})
+        for text in ("kona ni moli.", "kona ne sulae.", "kona melu.", "kona whelao melu."):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        for text in ("ri himo shonui.", "mua whomu.", "lo ha.", "lo ra."):
+            with self.subTest(text=text):
+                self.assertValid(text, fragments=True)
+
+    def test_a_relative_clause_in_a_purpose_clause_keeps_its_tense(self):
+        self.assertValid("lila mia whu thia to kealo shelu theo mia so shua.")
+        self.assertValid("lila mia tha shia to whepu tho sano mia theo.")
+        self.assertInvalid("lila mia to shonela mia to theo.", "PHS132")
+
+    def test_the_canon_bars_see_past_one_more_word(self):
+        for text, code in (
+            ("mia ku kipona nai.", "PHS140"),
+            ("mia ru nuhe nai.", "PHS140"),
+            ("lo mia kipona nai.", "PHS140"),
+            ("ne sulae nuhe nai.", "PHS140"),
+            ("misa lo mia whepu.", "PHS136"),
+            ("misa ne sulae ma shua.", "PHS136"),
+            ("misa ha lopia nulae.", "PHS136"),
+            ("misa lopia nulae.", "PHS136"),
+            ("shia nosa riso lothea.", "PHS139"),
+            ("shia theula thimu riso lothea.", "PHS139"),
+            ("no thia riso naphe.", "PHS139"),
+            ("li miso shua.", "PHS133"),
+            ("ha miso shua.", "PHS133"),
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, code)
+        for text in (
+            # there is pain, with or without an opener or a plural
+            "kipona nai.",
+            "tu kipona nai.",
+            "lo kipona nai.",
+            "lo nuhe mua mia nai.",
+            "thia shea ho nai.",
+            # an adjunct after misa, with the subject unsaid
+            "misa nosa nulae.",
+            "misa sherome thalo.",
+            "misa ha sherome ma nulae.",
+            "misa mua whomu manolu.",
+            "misa reshi thalo.",
+            "thia misa nosa nulae.",
+            # a bare noun may be plural, and several are commanded with lo thia
+            "shia melu riso lothea.",
+            "lo mia riso lothea.",
+            "no lo thia riso naphe.",
+            # a stranded preposition before another adjunct
+            "whu tu mia mua nua melu to thalo shelira mioru nai.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+
+    def test_joined_quotations_are_a_phrase(self):
+        for text in (
+            "sha lia sho phelui nela sha mea sho phelui.",
+            "mioru sha lia sho phelui.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text, fragments=True)
+        # a describer or a name after the closer breaks the link
+        for text in ("sha lia sho mioru phelui.", "sha lia sho ne lopia."):
+            with self.subTest(text=text):
+                self.assertFalse(self.parser.parse(text, allow_fragments=True).ok)
+
+    def test_the_fronted_phrase_advisory_stays_quiet(self):
+        # a command's subject is the one addressed
+        for text in (
+            "no mua sherome shelu theo.",
+            "pi no sui kelua hasumi milau.",
+            "no pheo teku shemu miso sawha.",
+        ):
+            with self.subTest(text=text):
+                self.assertAdvisories(text, [])
+        # a second time noun belongs to the phrase, and a noun for a person
+        # is not a time
+        for text in (
+            "mua mia lopia thimu mua ha whomu to menui.",
+            "sui sherome mosha nulae.",
+        ):
+            with self.subTest(text=text):
+                self.assertAdvisories(text, [])
+        self.assertAdvisories("tei norawhi lopia whilie.", [("PHL004", "tei")])
+
     def test_sentence_cli_fragment_mode(self):
         command = [
             sys.executable,
