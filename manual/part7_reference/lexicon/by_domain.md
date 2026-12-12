@@ -326,7 +326,7 @@
 | `whelura` | spread | an agent distributing or extending something |
 | `whemie` | ally | practical support committed within a shared undertaking |
 | `whenola` | collaborate | working jointly on one undertaking or result |
-| `whenuha` | wear | the daily act of dressing and undressing |
+| `whenuha` | wear | having a garment on, and with 'pa' or 'te' putting it on or taking it off |
 | `whepanu` | redundant | continued function through an alternate component, path, or method |
 | `wheparu` | discriminate | category-shaped treatment producing disadvantage |
 | `whepelo` | retaliate | imposing a disadvantage in response to a stated prior action |

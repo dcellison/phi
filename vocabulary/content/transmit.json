@@ -18,8 +18,8 @@
   "usage_notes": "Transitive use follows an agent passing something to a host; intransitive use keeps the process itself in view. A 'thue' phrase can introduce the pathway. The same form names the event, transmission.",
   "examples": [
     {
-      "phi": "peshiro thue phialu po sewharo.",
-      "translation": "The infection may transmit through water."
+      "phi": "tenuhi thue phialu po sewharo.",
+      "translation": "The germ may transmit through water."
     }
   ],
   "semantic_domains": {

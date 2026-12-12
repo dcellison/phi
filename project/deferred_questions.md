@@ -36,7 +36,7 @@ D212 repaired the four structural faults the check found (every check off under 
 - PHS137 misses a passive with a marked subject (`whu tu shelu se theo miona shua.`), and `whu mia to thalo shelira mioru nai.` passes with its preposition dropped.
 - `shia phe no whepu pho to thilou.`, a command inside `phe … pho`, is accepted; canon names two ways to report a command and bars no third.
 - `sa sa sulae shua.` is accepted with an advisory, the second honorific taken as a name.
-- The parser reads `kona melu mia whepu.` as one call, so a missing period goes unseen. This waits on the question of whether a call is a sentence of its own.
+- The parser reads `kona melu mia whepu.` as one call, so a missing period goes unseen. D214 says in canon that a call is an utterance of its own, and the parser refuses `kona` anywhere but first; it cannot tell a call that runs on from one that ends in the noun of an event (`kona nulo sano.`).
 - `riso lo remo.` and `sha lia sho remo.` are refused as phrases because a verb ends them.
 - Where a coordinator may join phrases, a string whose second clause is barred can still pass as one clause when that reading is lawful (`lopia hola nela mia kipona nai.` is also the child's laughter and my pain existing).
 - The advisories stay silent on `lopia lo mia nulae.` (PHL006) and on a subject after a fronted time phrase that opens with a particle, an adjective, or a numeral (PHL004).
@@ -51,7 +51,6 @@ D213 corrected the bullets that contradicted a later ruling or their own neighbo
 - *The seven gap-words* says `ria` stands before a classifier "as a quantifier does", and quantifiers take no classifier.
 - "The nouns-describe rule" is cited three times and is no bullet; several other rules are cited by description and not by title. Left by D197.
 - "A time noun" is not defined; the parser uses the `temporal` domain of the entry, and since D212 leaves out a noun that also has a community sense.
-- Canon never says that a call is a sentence of its own, though the entry for `kona` and the complementizer reference do, and *`tu` opens the subject* lets a vocative stand ahead of `tu`.
 - *Where `ku` does not stand* says a place complement begins with its preposition, and bare `ha` and `ra` are place complements without one.
 - The tense of embedded clauses is spread over three bullets. Left by D197.
 - Canon uses "stack", "block", and "cluster" for the Slot 1 particles and defines none; *sentence*, *describer* and *descriptor*, and the three slots are also undefined in canon. Left by D197; the December assessment's section 8.2.
@@ -61,12 +60,9 @@ D213 corrected the bullets that contradicted a later ruling or their own neighbo
 D213 brought thirty function-word and interjection entries level with canon, corrected `sulime`, `monelu`, `towhe`, `thiwhera`, `kokapi`, and `parelu`, and cut nine claims of kinship below the three-sound floor; the validator now checks every word a sound note names. What it left:
 
 - `henoi` says `henoi.` is a complete response, and the parser refuses every bare fragment answer outside fragment mode.
-- `kona` states the period after a call as a requirement; canon has no such rule. This is a question for the maintainer.
 - `sowheri`'s example uses `kau`, which promises the arrival the verb leaves open; the entry itself allows `kau` or `tiu`. `korua`'s only example shows the anger compound.
 - Search terms: "expose" on `perawhi` (to reveal is `sirelu`); "microbe" on `tenuhi` is wider than the definition.
-- `siora` and `phaelo` translate `mia ku siora phaelo.` as "I feel joy"; canon and the reference say gladness. A question for the maintainer.
 - `thepalu` and `melu`: one string is read two ways in neighbouring entries, and nothing in either says that context supplies the owner. The December assessment's section 5.3.
-- Seven entries a reader reported in the December assessment's Appendix B.1 and nobody verified: `keloi` (`ru` dropped in the English), `helolu` (adjective `peloma` as a noun), `ruemi` (example lacks the `pa` its note requires), `sewharo` (example against definition), `whema` (usage says `seu`, example has `mua`), `whenuha` (definition a state, domain an act), `mipi` (place phrase before the subject).
 - Entries whose examples show one construction where canon gives the word a second use, lowest priority: `mo`, `ko`, `ru`, `me`, `li`, `lo`, `ha`, `ra`, `ni`, `sa`, `le`, `ne`, `kona`, `no`, `ka`, `se`, `hi`, `ho`, `ke`, `ti`, `ki`, `na`, `lao`, `lila`, `whu`, `miso`, `riso`, `hia`, `nela`, `hina`, `ria`, `himo`, `seu`, `lu`, `pi`, `tha`, `tho`, `phe`, `pho`.
 
 ### Reference pages behind canon
@@ -79,16 +75,11 @@ D213 corrected the two errors the check found, brought the honorific ruling to t
 
 ### Questions for the maintainer
 
-Each needs a ruling and is to be put singly, with its evidence.
+D214 records the rulings of 2026-12-12 on the first of these: `tha … tho` holds one statement; `ku` may open what the passive of a causative keeps; a command takes voice and `ma` and no modal; `shea` is a condition as well as a feeling; the references stand at rank 2 and the finding pages at 3. Two were settled without a question because practice already decided them: the quality noun of `siora` is joy, and a call with `kona` is an utterance of its own. What is left, each to be put singly with its evidence:
 
-1. **Several sentences inside `tha … tho`.** Canon rules them only for `sha … sho` and for a `lu` pair inside any frame. The parser accepts `shia tha pheralu so lepa. lo mia so thalo tho to haolu.` Two reviewers found this independently; the December assessment's section 4.4 asked it.
-2. **The passive of a causative whose verb has an object.** `lopia shelu se ka theo.` (the child is made to read the book) sets two bare phrases before the verb, the parser refuses `ku` there (PHS119), and canon says a passive clause has no object to mark.
-3. **What a command may carry.** Canon says aspect particles and `hu` may stand and gives no negative command. The parser accepts `no ma whepu.`, `no po whepu.`, and a caused command. Whether a wish with `su` carries tense is also unsaid.
-4. **Which felt nouns take `nai`.** Canon refuses `mia kipona nai` and itself prints `thia shea ho nai`. The difference lives in the entries and in the rule PHS140 reads from them.
-5. **Where the registries stand in the authority order.** Canon names `phonology_rules.md`, `small_words.md`, the compound registry, and the modules README as the complete set or the registry for a rule, and none has a rank.
-6. **Joy or gladness for `siora` as a quality noun.** The entry says joy and canon says gladness.
-7. **Edges the parser test could not decide from canon:** `so` beside `hi` in a relative clause under a past verb; a `tei` clause, which carries its own tense, inside a `lila` clause, which carries none; `riso` pointing back to the one made to act or to a recipient; a name before a felt noun and `nai`; `kelu` with a felt noun; `ko` before `ru mo` or `la mo`; `misa thia nila.`; a bare noun or a singular possessed noun as the subject of `riso`; a numeral standing with no noun (`ha ri shua.`); `li` before a deictic and a count (`li ha ri shelu`); the one made to act as the head of a relative clause; a stranded preposition before a manner word with no Slot 1 particle; `sha lia sho remo` as a phrase; a command as the consequence of a condition inside `tha … tho`; `ko` before a quantifier or `ria`.
-8. **Judgement calls recorded as flagged and never confirmed:** the gloss "again" for `ture` (D131); the condition under which `hia` was added (D135); important, early and late, and the `no` sentence (D138); loose beside `ralu` (D141); `hi` with one's own feeling (D157); the "may have" row of the scope table (D158); a translation carrying the gender its source names (D173). Each stands in the files and was merged; none is an open task unless he reopens it.
+1. **Whether a wish with `su` carries tense.** Canon is silent, the parser accepts `su mia to whepu.`, and no text has one.
+2. **Edges the parser test could not decide from canon:** `so` beside `hi` in a relative clause under a past verb; a `tei` clause, which carries its own tense, inside a `lila` clause, which carries none; `riso` pointing back to the one made to act or to a recipient; a name before a felt noun and `nai`; `kelu` with a felt noun; `ko` before `ru mo` or `la mo`; `misa thia nila.`; a bare noun or a singular possessed noun as the subject of `riso`; a numeral standing with no noun (`ha ri shua.`); `li` before a deictic and a count (`li ha ri shelu`); the one made to act as the head of a relative clause; a stranded preposition before a manner word with no Slot 1 particle; `sha lia sho remo` as a phrase; a command as the consequence of a condition inside `tha … tho`; `ko` before a quantifier or `ria`; a command inside `phe … pho`.
+3. **Judgement calls recorded as flagged and never confirmed:** the gloss "again" for `ture` (D131); the condition under which `hia` was added (D135); important, early and late, and the `no` sentence (D138); loose beside `ralu` (D141); `hi` with one's own feeling (D157); the "may have" row of the scope table (D158); a translation carrying the gender its source names (D173). Each stands in the files and was merged; none is an open task unless he reopens it.
 
 ### Work lost from earlier rows, needing the maintainer's word
 
@@ -334,6 +325,9 @@ The checks added in D208 refuse shapes that canon already barred. They report th
 - `lo riso` for `riso lo`: `texts/news_from_nowhere/chapter_02.md:647`.
 - Advisory only: `texts/news_from_nowhere/chapter_03.md`, `shia mia lo haolu to la therua hasi.`, an object before intransitive `hasi`, which takes the awaited thing after `seu`.
 - `hi` beside `so` (D209): `texts/a_second_way_for_water.md:162`.
+- Several sentences inside `tha … tho` (D214): `texts/velveteen_rabbit.md:1613`, a quoted thought, and its copy in the full text at line 2282. The thought is quoted before the noun it names (`… sha hoi. lo mia … so whepu sho remo to phelu.`).
+- A call that does not stand first in its utterance (D214): `texts/news_from_nowhere/chapter_03.md:260` (`whekai kona ne kulo mia tha …`) and `:905` (`no whekai kona ne kulo …`). The call goes first with its period.
+- Not faults, and open to `ku` since D214: the four passives of a causative that keep an object or a complement, at `texts/velveteen_rabbit.md:1537` and `:1603`, `texts/news_from_nowhere/chapter_06.md:78`, and `texts/solarpunk_manifesto.md:185`.
 - Hidden until D212 by the fault that left every check off under `lao`: `texts/solarpunk_manifesto.md:86` (`lao li ri keiro ra nai`, `li` on a quantity); `texts/news_from_nowhere/chapter_02.md:265` (`ru to ki tiwha`, a degree particle before the tense); and `texts/news_from_nowhere/chapter_03.md:599`, where `lo miona wheshoru ma nai` stands as a noun inside a `lao` clause with its own negation and wants a frame or a relative clause.
 - Advisory only (D209): twelve text sentences where a noun subject follows a time or place phrase that opens the clause; the order ledger lists them under `PHL004`.
 
