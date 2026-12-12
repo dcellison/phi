@@ -90,7 +90,7 @@ Need not is the one that surprises people. It is not a particle at all; the free
 | is this so? | `re` | `re thia shua.` |
 | do this | `no` | `no shua.` |
 | if this, then that | `lu` | `lu pheralu lepa. mia so manolu.` |
-| if this were so, contrary to fact | `lu he` | `lu he mia pelare nai. mia whapi.` |
+| if this were so: imagined, or contrary to fact | `lu he` | `lu he mia pelare nai. mia whapi.` |
 | may it be so | `su` | `su thia whelao nai.` |
 | said with courtesy | `pi` | `pi re thia po shua.` |
 

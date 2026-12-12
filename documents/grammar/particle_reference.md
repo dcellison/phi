@@ -65,7 +65,7 @@ shia tha lu pheralu lepa. lo mia so thalo tho to haolu.
 ```
 
 ### `lu he` - Irrealis Conditional (COND.IRR)
-**Function**: Announces an unreal, hypothetical, or counterfactual conditional ("if only", "if it were that")
+**Function**: Announces a condition the speaker sets apart from what they take to be so: unreal, hypothetical, or counterfactual ("if only", "if it were that"). `he` is a stance and claims no knowledge; plain `lu` is for a condition the speaker treats as one that may be met
 **Position**: Sentence-initial only (two particles)
 **Example**:
 ```

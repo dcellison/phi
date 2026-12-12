@@ -21,6 +21,8 @@ After the ten leading recommendations of the December 2026 assessment were done 
 3. **The seventeen sentences that canon forbids and the parser accepts.** Done for the structural ones (D208): the parser now refuses a tense in a `lila` clause, `miso` or `riso` as a subject and `lo riso`, `li` on a quantity, a classifier with no numeral, `misa` ahead of an explicit subject, `ko` before a numeral, and a relative clause that leaves its head no role, and it advises on a pronoun standing as a second bare phrase before an intransitive verb. By the maintainer's ruling an honorific may stand without `ne`, so that case is lawful. The rest were enforced in D209 at the maintainer's word: malformed numerals and two quantities with no `nela`, `riso` with a lone singular pronoun as subject, `hi` beside `so`, a person predicated with `nai` on a noun that is felt, and an advisory for a noun after a fronted time phrase.
 4. **The sweep of texts and teaching pages**, which is his to open. The lists below are its scope, and *What the primer is for* is its plan for the primer.
 
+On 2026-12-12 the maintainer asked whether the language was ready for the sweep. A reading of the log found four items that D196 had left "for a ruling or a later pass" and that this ledger had never held. Three were ruled that day (D210): a person's living parts take `himo`, `he` is the speaker's stance, and the interjection entries say nothing about length. The fourth is *Reference pages for the class rules, valency, and the interjections*, below. Two further steps were proposed before the sweep and wait for his word: one fresh adversarial reading limited to what changed in D192 to D210, and opening the sweep with a pilot of one certified text and one manual chapter.
+
 ## Parked corpus and tooling work
 
 ### Teaching pages that do not yet know `ku`
@@ -138,6 +140,30 @@ Older slips that no ruling waits on:
 - Translations that follow the entries D192 corrected: `siora` rendered "joyful" in `manual/part4_grammar/ch11_nouns/10_the_words_of_the_heart.md:36`.
 
 The assessment's sections 6.1 and 6.2 hold the fuller count for the sweep's scope: eighteen statements and twenty-six untaught rulings in manual chapters 9 to 20, sixty-four lines in the primer and the entry pages, and six statements in manual chapter 23.
+
+### Teaching pages that state the classifier and the irrealis as they stood before D210
+
+Status: Parked with the rest of the sweep. D210 changed canon, the entries, and the references, and left these.
+
+A person's living parts take `himo`, and `lipha` is for non-human life:
+
+- `manual/part4_grammar/ch11_nouns/04_classifier_system.md`: the table row for `lipha`; "Animals, plants, fungi, living body parts, seeds, and eggs can take `lipha`"; and "A living ear takes `lipha`" under the nature-now rule.
+- `pamphlets/ternary_numerals/03_the_four_natures.md`: "Living parts of living beings take `lipha`" with `ri lipha shonui` as the ears of a living listener, and the scope given for `lipha` in the opening paragraph.
+- `pamphlets/ternary_numerals/10_appendix.md`: the row that gives `lipha` "living beings, living parts" with the ear among its examples.
+- `manual/part2_soul/ch03_five_pillars/05_pre_industrial_wisdom.md` and `manual/appendices/appendix_a_glossary.md`: "`lipha` for non-human living beings and living parts" is right as far as it goes and does not say where a person's parts belong.
+
+`he` is the speaker's stance, and an imagined condition takes `lu he`:
+
+- `primer/23_weather_plans.md`: "`lu he` marks conditions treated as counterfactual or impossible".
+- `manual/appendices/appendix_a_glossary.md`: "for a condition that did not or cannot hold".
+
+Noted and left: `pamphlets/spoken_punctuation/07_twenty_complete_utterances.md` says of `nuo` that either vowel may lengthen to match the wait. D210 took the sentences about length out of the entries and did not bar the practice, so the line is lawful. Whether a teaching page should say what the entries no longer say is the maintainer's to decide at the sweep.
+
+### Reference pages for the class rules, valency, and the interjections
+
+Status: Open, needing the maintainer's word. Left by D196 on 2026-12-10 and entered here on 2026-12-12.
+
+D196 brought the reference pages level with canon and noted three that do not exist: a page on the class rules (which words may stand as noun, verb, or adjective, and what each derives), a page on valency (the four values and what each verb takes), and a page on the interjections. Canon holds every rule concerned, so this is a gap in the references and not in the language. Five lexicon readers who had only the quick reference reported lawful sentences as errors for want of the first two.
 
 ### What the primer is for (decided 2026-12-11, D202)
 
