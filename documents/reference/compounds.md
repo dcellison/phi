@@ -10,10 +10,11 @@ This registry is machine-checked and machine-published: `python3 scripts/validat
 
 | Compound | Literal | Meaning | Why compositional |
 |---|---|---|---|
-| `korua therona` | heart-fire | anger | The image places anger in inward heat without assigning moral character to the person who feels it. |
+| `korua therona` | heart-fire | anger, and hatred with it | The image places anger in inward heat without assigning moral character to the person who feels it. |
 | `lothea korua` | love-heart | the loving heart; a friendly mind | The pair names the disposition the Metta Sutta cultivates. When the sutta declares its reach, `mawha norui`, no boundary, composes freely before it. |
 | `thiku nila` | see (as) small | to despise, contempt | Contempt appears as a manner of seeing rather than a property of the person seen. |
 | `remo kire` | thought-shape | a fixed view, an opinion held rigidly | The image treats a rigid view as a shape formed and held in thought. |
+| `sonu nuhe` | alone-sadness | loneliness | Being alone is a fact and loneliness is what may be felt in it, so the feeling is named apart from the state. |
 | `phelu pula` | holding-wish | envy, jealousy | The wish is directed towards what another holds. When that possession relation does not fit, direct `rinu` states wanting without adding it. |
 | `tholime sano` | profound knowing | wisdom | Wisdom is presented as knowing that reaches the grounds of a matter. A source tradition may give that depth a more exact account of its own. |
 | `remo tiwha` | thought-tying | puzzlement, confusion | The compound pictures thoughts caught together when a person cannot yet find a clear path through them. |

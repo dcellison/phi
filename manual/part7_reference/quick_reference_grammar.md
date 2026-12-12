@@ -19,7 +19,7 @@ Notation: the diagrams use square brackets to show the span of a slot, constitue
 | With manner | S O [Slot 1] [manner] V | `shia to shena haolu.` (They spoke calmly.) |
 | Question | re + statement | `re thia towhe nai.` (Are you well?) |
 | Imperative | no + predicate | `no lumani naphe.` (Help the family.) |
-| Conditional | lu A. B | `lu thia naphe. mia towhe phaelo.` (If you help, I feel well.) |
+| Conditional | lu A. B | `lu thia naphe. mia ku towhe phaelo.` (If you help, I feel well.) |
 | Wish | su + statement | `su sila towhe nai.` (May the community be well.) |
 | Need not | S lila V ralu nai | `thia lila whepu ralu nai.` (You need not go.) |
 | May not | tha [negated clause] tho po nai | `tha shia so ma shua tho po nai.` (They might not come.) |
@@ -48,9 +48,9 @@ Phi uses periods only: no commas, question marks, or exclamation marks. Punctuat
 | `whu …` + NOUN | [whu clause] NOUN | relative clause (no closer; the head noun bounds it) |
 | `whu …` alone | [whu clause] | headless relative: the one who, that which (`whu to lumeo`, the one who died) |
 | `ne NAME` | before one name atom | listed content word or productive two-, three-, or four-syllable onym |
-| `kona [ne] NAME` | extra-clausal | vocative address |
+| `kona [ne] [honorific] NAME` | extra-clausal | vocative address |
 
-Embedded clauses carry their own tense, and clause frames nest in matched pairs. `sha ... sho` quotes grammatical Phi speech, and `she ... sho` quotes spoken words of another language. A name with no Phi form is quoted the same way (`she Zhang Wei sho miona`, the person called "Zhang Wei"). Source-script text, source-form exact values and records, identifiers, formulas, and passages too long to quote remain outside Phi syntax in the surrounding medium; exact integers from 0 through 242 may also be rendered with internal Phi numerals when adequate.
+Embedded clauses carry their own tense, counted from the event of the clause around them in a frame or a relative clause and from the moment of speaking in an adverbial clause, and clause frames nest in matched pairs. `sha ... sho` quotes grammatical Phi speech, and `she ... sho` quotes spoken words of another language. A name with no Phi form is quoted the same way (`she Zhang Wei sho miona`, the person called "Zhang Wei"). Source-script text, source-form exact values and records, identifiers, formulas, and passages too long to quote remain outside Phi syntax in the surrounding medium; exact integers from 0 through 242 may also be rendered with internal Phi numerals when adequate.
 
 ## Noun phrase order
 
@@ -66,7 +66,7 @@ Word classes do not change shape. Every verb is also the noun of its event (`tha
 Base: `mu` 0 · `ta` 1 · `ri` 2. Scale units: `shao` 3 · `phoi` 9 · `lau` 27 · `rei` 81.
 Compose biggest-first: 5 = `ta shao ri`; 14 = `ta phoi ta shao ri`. Each scale appears at most once with `ta` or `ri`; omitted places are zero. Exact range: 0-242, ending at `ri rei ri lau ri phoi ri shao ri`; larger exact values remain source material outside the Phi passage. A bare scale unit marks approximate magnitude without a fixed rounding interval. Never `lo` with a number or quantifier.
 Quantifiers: `theula` all · `sheloi` many · `soli` some · `phina` few · `wheli` any · `theli` each · `henoi` enough · `shelami` most · `mawha` none. Ask quantity: `ria`.
-Classifiers after numerals or `ria`: `himo` people · `lipha` non-human living · `themo` detached or crafted objects · `nophe` abstractions, time, and events. Always optional; ordinary quantifiers do not take them.
+Classifiers after numerals or `ria`: `himo` people and their living parts · `lipha` other living beings and theirs · `themo` detached or crafted objects · `nophe` abstractions, time, and events. Always optional; ordinary quantifiers do not take them.
 Arithmetic: `[operand 1] nela [operand 2] [operation]. [result] kelai.` Operations: `sholei` + · `leiro` − · `whelura` × · `phanoi` ÷. Equality: `[quantity 1] nela [quantity 2] kelai.` Comparison uses the same mandatory `nela` boundary with `sharoi` > or `thenoi` <.
 
 ## Prepositions (always before their object)
@@ -75,7 +75,7 @@ Arithmetic: `[operand 1] nela [operand 2] [operation]. [result] kelai.` Operatio
 
 ## Conjunctions
 
-Coordinating: `nela` and · `thona` but · `sola` or. Subordinating: `pheo` after · `phoe` before · `whau` while · `lao` because · `shai` although · `lila` for (purpose). Every subordinator opens dependent material before the main clause: `[relator dependent clause] [main clause]`. `pheo` and `phoe` also stand over a time phrase, which follows the subject (`melu phoe ri philo to kamo.`, the friend arrived two days ago); `lao` and `shai` also stand over a noun and keep the opening place.
+Coordinating: `nela` and · `thona` but · `sola` or. Subordinating: `pheo` after · `phoe` before · `whau` while · `lao` because · `shai` although · `lila` for (purpose). Every subordinator opens dependent material before the main clause: `[relator dependent clause] [main clause]`. The preposition `tei` (until) stands over a clause in the same way. `pheo` and `phoe` also stand over a time phrase, which follows the subject (`melu phoe ri philo to kamo.`, the friend arrived two days ago); `lao` and `shai` also stand over a noun and keep the opening place.
 
 ## Pronouns and question words
 

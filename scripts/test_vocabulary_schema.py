@@ -561,7 +561,19 @@ class VocabularySchemaTests(unittest.TestCase):
             entry("herani", "Breathy 'he' recalls 'helui' (change)."),
             entry("helui"),
         ])
-        self.assertTrue(any("shares 3 sounds" in error for error in errors))
+        self.assertTrue(any("fewer than 3 sounds" in error for error in errors))
+        # every word a note names has to reach the floor, not only one
+        errors = validate_examples.sound_note_errors([
+            entry("tukiro", "Recalls 'turema' (return) and holds 'kiro' (precise)."),
+            entry("turema"), entry("kiro"),
+        ])
+        self.assertEqual(len(errors), 1)
+        self.assertIn("turema", errors[0])
+        # a quoted syllable that is also a short word is not a claim of kin
+        self.assertEqual(validate_examples.sound_note_errors([
+            entry("kirato", "'kira' (key) is heard before final 'to'."),
+            entry("kira"), entry("to"),
+        ]), [])
         # a particle heard inside the word is too little
         errors = validate_examples.sound_note_errors([
             entry("hasi", "The last syllable echoes 'si'."), entry("si"),

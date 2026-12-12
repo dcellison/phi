@@ -15,7 +15,7 @@
   ],
   "description": "Additive 'me' places the following constituent alongside an alternative already established in speech or context. It can add a participant, an object, an action, or another constituent. The conjunction 'nela' (COORD) joins grammatical equals within one expression; 'me' reaches back to what is already understood.",
   "articulatory_notes": "The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into true-mid front unrounded 'e'.",
-  "usage_notes": "At the outer edge of a Slot 2 phrase, 'me' precedes every narrower modifier. A phrase carries 'me' or 'li' (RESTR), not both. Position fixes the addition: 'me lohau whilie' adds the dog, while 'ne siora me shua' adds the act of coming. When the verb has Slot 1 particles, 'me' stands before all of them: 'shia me to pa nulae' (they also fell asleep). Followed directly by 'ko' (FOC), it becomes even: 'me ko lopia' is even a child. A second occurrence of the same act belongs to 'ture' (again).",
+  "usage_notes": "'me' stands at the outer edge of its phrase, after 'ku' (OBJ) or 'tu' (SBJ) when one of them opens it, and before every narrower modifier. A phrase carries 'me' or 'li' (RESTR), not both. Position fixes the addition: 'me lohau whilie' adds the dog, while 'ne siora me shua' adds the act of coming. When the verb has Slot 1 particles, 'me' stands before all of them: 'shia me to pa nulae' (they also fell asleep). Followed directly by 'ko' (FOC), it becomes even: 'me ko lopia' is even a child. A second occurrence of the same act belongs to 'ture' (again).",
   "examples": [
     {
       "phi": "me lohau whilie.",

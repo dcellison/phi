@@ -164,7 +164,7 @@ one three-group LIFE.CLF tree
 (three trees, classified as living beings)
 ```
 
-The nature-now rule governs the classifier chosen. A person's living ear takes `himo` and a hare's takes `lipha`; a carved wooden ear takes `themo`. A storm counted as an event takes `nophe`. Classifiers remain optional in every context: `ri melu` and `ri himo melu` are both complete. Choosing a classifier foregrounds a category and may carry a tone of acknowledgment, but it does not prove that the speaker is mindful or respectful.
+The nature-now rule governs the classifier chosen. A person's living ear takes `himo` and a hare's takes `lipha`; a carved wooden ear takes `themo`. The numeral counts the noun after the classifier, so `ri himo shonui` is two ears and not the ears of two people. A storm counted as an event takes `nophe`. Classifiers remain optional in every context: `ri melu` and `ri himo melu` are both complete. Choosing a classifier foregrounds a category and may carry a tone of acknowledgment, but it does not prove that the speaker is mindful or respectful.
 
 ## Ordinals
 

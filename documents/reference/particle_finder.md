@@ -26,7 +26,7 @@ Present time is unmarked. An unmarked verb is a complete claim, not an incomplet
 | it is stopping | `te` | `pheralu te lepa.` |
 | it happens as a rule | `ro` | `misheko ro nulae.` |
 
-One of these at a time. Ending and finishing are different claims: `te` says the rain stopped, `ki` says it completed.
+One of these at a time. Ending and finishing are different claims: `te` says the rain is stopping, `ki` says it has completed. Rain that no longer falls is `to te`.
 
 ## Turning the sentence around
 
@@ -147,6 +147,8 @@ A numeral or quantifier replaces `lo` rather than joining it.
 | and I hold them in respect | `sa` | `ne sa sulae` |
 | and I am close to them | `ni` | `ne ni sulae` |
 | and I regard the role they hold | `le` | `ne le sulae` |
+
+An honorific announces the name by itself and may stand without `ne`: `kona ni moli.`
 
 The three honorifics record how the speaker holds the relation. None of them ranks the person named, and a bearer keeps the same name under all three.
 

@@ -8,7 +8,7 @@
 # The ledger is a measurement. It blocks no coinage.
 #
 # content words: 1231
-# never used: 163 (base 150, module 13)
+# never used: 162 (base 149, module 13)
 #
 # Columns: word, gloss, part of speech, modules (or base).
 
@@ -65,7 +65,6 @@ muroa	fertile	adjective	base
 muthari	nausea	noun	base
 naremu	guilt	noun	base
 narine	blind	adjective	base
-naseme	obliged	adjective	base
 nesile	eyebrow	noun	base
 nirowhe	spider	noun	base
 nishoku	sneeze	verb	base

@@ -30,6 +30,10 @@ Complementizers are one-syllable function words that introduce subordinate claus
 (the path that is in the forest)
 ```
 
+**Whose**: a relative clause leaves its gap in a subject, an object, or a preposition's object, and never in a possessor. Whose is said with `phelu` in a relative clause of its own, with an opener between the two `whu`: `whu ku whu mia to nila lohau phelu miona` (the person whose dog I saw).
+
+**Tense**: the marking inside a relative clause, as inside `tha ... tho` or `phe ... pho`, is counted from the event of the clause around it. An adverbial clause is tensed as it would be standing alone, and one that stands inside a frame counts from the same moment as the framed clause (canon: *Embedded clauses*, *Adverbial clauses carry their own tense*).
+
 **Headless relative clauses** (when the noun is implicit):
 ```
 [whu thia to kealo]
@@ -50,14 +54,14 @@ The frame verb may be a verb of speaking (`haolu`, `shemui`, `thilou`), of signi
 
 **`sho` is required.** It marks where the quotation ends so the main verb can follow unambiguously.
 
-**A quotation before a noun**: a frame directly before a noun describes it by giving the noun's own wording or its name, and any verb may end the clause. A describer of the noun stands before `sha`.
+**A quotation before a noun**: a frame directly before a noun describes it by giving the noun's own wording or its name, and any verb may end the clause. A describer of the noun stands before `sha`. One quotation names one noun, so two quoted words are two phrases joined as nouns are (`sha lia sho phelui nela sha mea sho phelui`, the word "lia" and the word "mea"), and a quotation does not stand before a name after `ne`. The noun may be the event noun of a verb: `mia sha lia sho remo phelu.` (I have the thought "yes".) The word `sho` cannot be quoted, since it would close its own frame; a sentence points to it with `ha` and the word follows.
 ```
 lopia sha shea sho phelui to thekiro.
 child QUOT.COMP peace QUOT.COMP.CLOSE word PST write.
 (The child wrote the word "shea".)
 ```
 
-**A speech of several sentences**: one frame holds the whole speech. The sentences inside keep their periods, `sho` follows the last quoted word with no period before it, and no part of the speech stands outside the frame. A text that sets a long speech in several aligned units opens a new frame in each; the speaker may be left unsaid.
+**A speech of several sentences**: one frame holds the whole speech. The sentences inside keep their periods, `sho` follows the last quoted word with no period before it, and no part of the speech stands outside the frame. A text that sets a long speech in several aligned units opens a new frame in each; the speaker may be left unsaid. A sentence inside a quotation belongs to the one quoted: for an unsaid subject after the frame, the sentence before is the last sentence of the same telling, and inside the frame the quoted sentences follow one another in the same way.
 ```
 ne sulae sha mia so whepu. mia whireo philo so turema sho to shemui.
 NAME sulae QUOT.COMP 1SG FUT go. 1SG future day FUT return QUOT.COMP.CLOSE PST utter.
@@ -90,7 +94,11 @@ Nothing between `she` and `sho` is Phi. A speaker gives those words as their own
 
 **A foreign word is quoted and never used bare.** It stands before a speaking verb or before the noun it names, so a Phi noun always says what the thing is.
 
-**`sho` is required**, and the frame ends at the first one.
+**`sho` is required**, and the frame ends at the first one. At least one word stands inside the frame, and a period inside the quoted words is theirs and ends no Phi sentence. Aloud, quoted words that contain the sound of `sho` are left out of the frame: the sentence points to them with `ha` and they follow as an utterance of their own.
+
+**A person named this way** is addressed by the noun (`kona she Zhang Wei sho miona.`) and takes no honorific, which belongs to a Phi-form name. A later mention uses a pronoun, the noun, or the frame again. One frame names one noun, as with `sha`.
+
+**A clock time, a unit, or a price** can be quoted as the words of whoever said them.
 
 **Examples**:
 ```
@@ -173,7 +181,7 @@ shia phe mia to nila pho to thilou.
 
 lo mia phe sileta mioru nai pho ma shelomu.
 PL 1SG INT.COMP sun beautiful be INT.COMP.CLOSE NEG understand.
-(We don't know whether the sun is beautiful.)
+(We don't understand whether the sun is beautiful.)
 
 mia phe ne sulae kua nai pho ma sano.
 1SG INT.COMP NAME sulae where be INT.COMP.CLOSE NEG know.
@@ -191,7 +199,7 @@ An embedded content question contains one gap-word. A second unknown takes a coo
 **Comparison**:
 - `re thia whepu` = Are you going? (direct question)
 - `thia kua whepu` = Where are you going? (direct content question)
-- `lu thia whepu. mia so ma towhe phaelo` = If you go, I won't feel well. (conditional)
+- `lu thia whepu. mia ku towhe so ma phaelo` = If you go, I won't feel well. (conditional)
 - `mia phe thia whepu pho phaelo` = I wonder whether you're going. (embedded question)
 - `mia phe thia kua whepu pho ma sano` = I do not know where you are going. (embedded content question)
 
@@ -220,7 +228,7 @@ The vocative is a separate part of speech for direct address, existing outside t
 **Function**: Announces that someone is being directly addressed
 **IPA**: /ˈko̞.n̪ä/
 **Position**: Before the name/title of the addressee, outside the main clause
-**Structure**: `kona [ne] [Name/Title]. [Sentence]`
+**Structure**: `kona [ne] [honorific] [Name/Title]. [Sentence]`
 
 **Examples**:
 ```
@@ -237,7 +245,7 @@ VOC NAME HON.INTIM moli. 1SG 2SG love.
 (Dear moli, I love you.)
 ```
 
-**Note**: The vocative phrase is extra-clausal—it frames who is being addressed but does not participate in the main clause's subject-object-verb structure. When addressing someone by name, the proper name particle `ne` precedes the name (and any honorific). When addressing by role or common noun (e.g., `melu`, "friend"), `ne` is not used.
+**Note**: The vocative phrase is extra-clausal: it frames who is being addressed but does not participate in the main clause's subject-object-verb structure. When addressing someone by name, the proper name particle `ne` precedes the name and any honorific; an honorific may also stand before the name with no `ne` (`kona ni moli.`, dear Moli). When addressing by role or common noun (e.g., `melu`, "friend"), `ne` is not used. A person named by a `she ... sho` frame is addressed by the noun: `kona she Zhang Wei sho miona.`
 
 ---
 

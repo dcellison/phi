@@ -13,7 +13,7 @@
   ],
   "description": "The marker for direct address. A 'kona' phrase identifies who is being spoken to and remains outside the clause's subject, object, and verb relations. It is Phi's spoken equivalent of the comma that often follows a name or title in writing.",
   "articulatory_notes": "The back of the tongue closes against the soft palate for 'k', and the syllable opens into stressed true-mid back rounded 'o'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into open central unrounded 'a'.",
-  "usage_notes": "The marker precedes a common noun or role directly. A proper designation keeps 'ne' between 'kona' and the name, with any honorific after 'ne'. The call is an utterance of its own and ends with its period before the sentence begins: 'kona melu. re thia towhe nai.'",
+  "usage_notes": "The marker precedes a common noun or role directly. Before a name, 'ne' follows 'kona' and any honorific follows 'ne'. An honorific may also stand before the name with no 'ne', as in 'kona ni moli' (dear Moli). The call is an utterance of its own and ends with its period before the sentence begins: 'kona melu. re thia towhe nai.'",
   "examples": [
     {
       "phi": "kona ne sulae. thia towhe nai.",
