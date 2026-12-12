@@ -8,7 +8,7 @@
 # The ledger is a measurement. It blocks no coinage.
 #
 # content words: 1231
-# never used: 161 (base 149, module 12)
+# never used: 160 (base 148, module 12)
 #
 # Columns: word, gloss, part of speech, modules (or base).
 
@@ -138,7 +138,6 @@ tamosu	burdensome	adjective	base
 tariki	fox	noun	base
 temu	guild	noun	commons-and-collective-governance,work-craft-and-repair
 teneki	tight	adjective	base
-teoki	warn	verb	base
 teru	process	verb	base
 tesu	iron	noun	base
 tetaru	opposite	adjective	base
