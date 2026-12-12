@@ -12,13 +12,17 @@
     "counterfactual",
     "unreal condition"
   ],
-  "description": "Irrealis 'he' follows 'lu' (COND) when a condition is already known not to hold, or lies beyond possibility. Together they open a counterfactual or imagined condition; the next sentence gives its consequence.",
+  "description": "Irrealis 'he' follows 'lu' (COND) when the speaker sets a condition apart from what they take to be so: it did not happen, it cannot happen, or it is only imagined. Together they open a counterfactual or imagined condition; the next sentence gives its consequence.",
   "articulatory_notes": "Unvoiced breath passes through the open glottis for 'h', and the syllable opens into true-mid front unrounded 'e'.",
-  "usage_notes": "The irrealis frame begins 'lu he'. A supposition is the only thing that can be contrary to fact, and 'lu' is the Slot 0 frame that puts one forward. The framed condition fills one sentence, and its consequence follows in a second.",
+  "usage_notes": "The irrealis frame begins 'lu he'. A supposition is the only thing that can be contrary to fact, and 'lu' is the Slot 0 frame that puts one forward. The framed condition fills one sentence, and its consequence follows in a second. 'he' is the speaker's stance and claims no knowledge, so 'lu he' alone does not say that the condition is false.",
   "examples": [
     {
       "phi": "lu he mia pelare nai. mia whapi.",
       "translation": "If I were a bird, I would fly."
+    },
+    {
+      "phi": "lu he pheralu lepa. lo mia mua whomu manolu.",
+      "translation": "If it were to rain, we would stay at home."
     }
   ],
   "pillars": {

@@ -147,8 +147,8 @@ Phi has four optional classifiers:
 
 | Classifier | Gloss | Canonical scope |
 |---|---|---|
-| `himo` | HUM.CLF | people |
-| `lipha` | LIFE.CLF | living beings, living parts, and life in waiting |
+| `himo` | HUM.CLF | people and their living parts |
+| `lipha` | LIFE.CLF | non-human living beings, their living parts, and life in waiting |
 | `themo` | THING.CLF | detached or crafted physical objects |
 | `nophe` | ABST.CLF | concepts, time, events, and non-physical countables |
 
@@ -164,7 +164,7 @@ one three-group LIFE.CLF tree
 (three trees, classified as living beings)
 ```
 
-The nature-now rule governs the classifier chosen. A living ear takes `lipha`; a carved wooden ear takes `themo`. A storm counted as an event takes `nophe`. Classifiers remain optional in every context: `ri melu` and `ri himo melu` are both complete. Choosing a classifier foregrounds a category and may carry a tone of acknowledgment, but it does not prove that the speaker is mindful or respectful.
+The nature-now rule governs the classifier chosen. A person's living ear takes `himo` and a hare's takes `lipha`; a carved wooden ear takes `themo`. A storm counted as an event takes `nophe`. Classifiers remain optional in every context: `ri melu` and `ri himo melu` are both complete. Choosing a classifier foregrounds a category and may carry a tone of acknowledgment, but it does not prove that the speaker is mindful or respectful.
 
 ## Ordinals
 
@@ -298,7 +298,7 @@ The numeral system can make some exact counts longer and some approximate or suf
 - Exact range: 0-242; maximum `ri rei ri lau ri phoi ri shao ri`.
 - Exact form: descending scales, `ta` or `ri` before each scale, no repeated scale, omitted zero positions, optional final units.
 - Approximate form: bare scale, with no fixed rounding interval. It takes a classifier as an exact numeral does.
-- Classifiers: `himo` people, `lipha` living, `themo` detached or crafted objects, `nophe` abstract, time, or events; always optional.
+- Classifiers: `himo` people and their living parts, `lipha` other living beings and theirs, `themo` detached or crafted objects, `nophe` abstract, time, or events; always optional.
 - Ordinal: `nu [cardinal]`; position as a noun: `[cardinal] noa`.
 - Arithmetic: `[operand 1] nela [operand 2] [operation]. [result] kelai.`
 - Comparison: `[quantity 1] nela [quantity 2] sharoi|thenoi.`
