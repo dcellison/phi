@@ -120,6 +120,8 @@ mia she croissant sho napa to nuola.
 **Position**: `tha` opens the embedded statement; `tho` closes it. The main verb follows `tho`.
 **Structure**: `[Subject] tha [Embedded statement] tho [Main verb]`
 
+**Before a noun.** A frame directly before a noun says what that noun holds: `lo mia tha lo shia henoi ma nai tho sherewha ma panoru.` (We do not support the claim that they are not enough.) `mia tha pheralu so lepa tho sukima phaelo.` (I feel the fear that rain will fall.) `phe … pho` does the same for a question.
+
 **`tho` is required.** Because Phi's SOV word order places the main verb after the complement clause, `tho` is needed to mark where the embedded clause ends and the main verb begins. Without it, two adjacent verbs would be ambiguous.
 
 **One statement.** `tha` holds one statement, so `re`, `no`, and `su` do not stand inside it, and neither does a second sentence. A statement may be joined inside the frame with `nela`, and a `lu` condition with its consequence is the one pair that stands whole there. Several sentences are someone's words or thought and are quoted with `sha … sho`: before a verb of speaking, or before the noun they name (`mia sha lia. mia so shua sho remo to phelu.`, I had the thought "Yes. I will come."). `phe … pho` holds one question in the same way. A question is embedded with `phe … pho`. A command or a wish is reported in its own words with `sha … sho` (`shia sha no whepu sho to haolu.`, they said "go") or as what it laid on someone (`shia tha mia na whepu tho to haolu.`, they said that I must go).
