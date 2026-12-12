@@ -39,10 +39,12 @@ phrase with its own modifiers, as in ``thia shua`` (your coming).
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from typing import Iterator, Sequence
 
 from phi_sentence_validator import (
+    ClauseFlags,
+    NO_FLAGS,
     ADVERBIAL_RELATORS,
     CLAUSAL_PREPOSITIONS,
     COORDINATORS,
@@ -283,9 +285,16 @@ class ReadingCounter(PhiParser):
     # Clauses and their joins
     # ------------------------------------------------------------------
 
-    def _parses(self, start: int, end: int, *, allow_gap: bool) -> bool:
+    def _parses(
+        self,
+        start: int,
+        end: int,
+        *,
+        allow_gap: bool,
+        flags: ClauseFlags = NO_FLAGS,
+    ) -> bool:
         checkpoint = len(self.diagnostics)
-        self._parse_clause(start, end, allow_gap=allow_gap)
+        self._parse_clause(start, end, allow_gap=allow_gap, flags=flags)
         ok = len(self.diagnostics) == checkpoint
         del self.diagnostics[checkpoint:]
         return ok
@@ -297,11 +306,31 @@ class ReadingCounter(PhiParser):
         del self.diagnostics[checkpoint:]
         return ok
 
-    def _count_clause(self, start: int, end: int, *, allow_gap: bool) -> tuple[int, int]:
+    def _count_clause(
+        self,
+        start: int,
+        end: int,
+        *,
+        allow_gap: bool,
+        flags: ClauseFlags = NO_FLAGS,
+    ) -> tuple[int, int]:
         checkpoint = len(self.diagnostics)
         index, frame_nodes = self._parse_sentence_frame(start, end)
         del self.diagnostics[checkpoint:]
         slot0 = tuple(node.value for node in frame_nodes if node.value)
+        # A Slot 0 word frames its whole sentence, so the halves of a
+        # coordination and a main clause after fronted material keep it.
+        slot0 += tuple(
+            word
+            for word, held in (("no", flags.command), ("su", flags.wish))
+            if held and word not in slot0
+        )
+        flags = replace(
+            flags,
+            direct_question=flags.direct_question or "re" in slot0,
+            command=flags.command or "no" in slot0,
+            wish=flags.wish or "su" in slot0,
+        )
         if index < end and self._word(index) in DISCOURSE_MARKERS:
             index += 1
         if index >= end:
@@ -310,40 +339,56 @@ class ReadingCounter(PhiParser):
             return 1, 1
 
         checkpoint = len(self.diagnostics)
-        coordinate = self._try_clause_coordination(index, end, allow_gap)
+        coordinate, _ = self._try_clause_coordination(index, end, allow_gap, flags)
         del self.diagnostics[checkpoint:]
         if coordinate is not None and len(coordinate.children) == 2:
             left, right = coordinate.children
-            lc, lw = self._count_clause(left.start, left.end, allow_gap=allow_gap)
-            rc, rw = self._count_clause(right.start, right.end, allow_gap=allow_gap)
+            lc, lw = self._count_clause(
+                left.start, left.end, allow_gap=allow_gap, flags=flags
+            )
+            rc, rw = self._count_clause(
+                right.start,
+                right.end,
+                allow_gap=allow_gap,
+                flags=replace(flags, shared_subject=True),
+            )
             return lc * rc, lw * rw
 
         opener = self._word(index)
         if opener in ADVERBIAL_RELATORS or opener in CLAUSAL_PREPOSITIONS:
-            counted = self._count_adverbial(index, end, allow_gap)
+            counted = self._count_adverbial(index, end, allow_gap, flags)
             if counted is not None:
                 return counted
         return self._count_core(index, end, allow_gap=allow_gap, slot0=slot0)
 
     def _count_adverbial(
-        self, start: int, end: int, allow_gap: bool
+        self,
+        start: int,
+        end: int,
+        allow_gap: bool,
+        flags: ClauseFlags = NO_FLAGS,
     ) -> tuple[int, int] | None:
         """Sum over every place the dependent material could end."""
         relator = self._word(start)
+        dependent_flags = ClauseFlags(direct_question=flags.direct_question)
         cons_total, wide_total = 0, 0
         alternatives = 0
         parser_alternatives = 0
         for split in self._candidate_clause_ends(start + 1, end):
             if split >= end:
                 continue
-            if not self._parses(start + 1, split, allow_gap=False):
+            if not self._parses(
+                start + 1, split, allow_gap=False, flags=dependent_flags
+            ):
                 continue
-            if not self._parses(split, end, allow_gap=allow_gap):
+            if not self._parses(split, end, allow_gap=allow_gap, flags=flags):
                 continue
             parser_alternatives += 1
             mark = self._mark()
-            dc, dw = self._count_clause(start + 1, split, allow_gap=False)
-            mc, mw = self._count_clause(split, end, allow_gap=allow_gap)
+            dc, dw = self._count_clause(
+                start + 1, split, allow_gap=False, flags=dependent_flags
+            )
+            mc, mw = self._count_clause(split, end, allow_gap=allow_gap, flags=flags)
             if dw == 0 or mw == 0:
                 self._rollback(mark)
                 continue
@@ -353,17 +398,19 @@ class ReadingCounter(PhiParser):
         if relator in TEMPORAL_NP_RELATORS | NOMINAL_RELATORS:
             needs_time = relator in TEMPORAL_NP_RELATORS
             for split in range(start + 2, end):
-                if not self._valid_nominal_span(start + 1, split):
+                if not self._noun_phrase_span(start + 1, split, verbless=True):
+                    continue
+                if self._describes_next(split - 1, split, end):
                     continue
                 if needs_time and not self._is_time_phrase(self._words(start + 1, split), start + 1):
                     continue
-                if not self._parses(split, end, allow_gap=allow_gap):
+                if not self._parses(split, end, allow_gap=allow_gap, flags=flags):
                     continue
                 parser_alternatives += 1
                 if not self._is_noun_phrase(start + 1, split):
                     continue
                 mark = self._mark()
-                mc, mw = self._count_clause(split, end, allow_gap=allow_gap)
+                mc, mw = self._count_clause(split, end, allow_gap=allow_gap, flags=flags)
                 if mw == 0:
                     self._rollback(mark)
                     continue
