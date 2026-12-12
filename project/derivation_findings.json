@@ -528,6 +528,139 @@
           "finding": "`kona ni moli.` was meant as dear Moli. One reader took it so at 75 percent and one took `moli` as the adjective, dear gentle one, with the name as the second reading. The first reader also noted that the entry for `kona` requires `ne` before a name, which is the entry left behind by D208."
         }
       ]
+    },
+    {
+      "id": "pilot_manifesto_d216",
+      "label": "Pilot of the sweep on one certified text",
+      "decision": "D216",
+      "units": 38,
+      "read": "The pilot of the sweep revised 27 of the 38 units of one certified translation under the rulings of November and December 2026, in a working view outside the repository. A fresh source-blind context derived English for the 27 changed units, and a second read the audit queue of 23 units drawn from all 38. The two agreed on nearly every structure. Where an opener had been added the marked division was read as meant: eight clauses that had divided in four to twenty ways were read one way by both. `to te` was read as no longer, `phoe nosa` with `ki` as already, `tasa` as other, `hanelo`, `tiliku`, `hosala`, and `sute` as meant, and `ta theali keiro ma nai` as there is no single fitting way, with not even one as the weaker reading. What the readers found wrong is entered below; none of it is repaired yet, and the published text is unchanged.",
+      "findings": [
+        {
+          "cause": "other",
+          "count": 3,
+          "finding": "`li` with a negated verb. `li lo teoki henoi ma nai`, `shia li lo nophi ma reo`, and `ha molei li tha … tho ma sone` were meant as not only (warnings alone are not enough; it does not mean stories alone; it does not value that alone). By the ruled reading of `li X … ma V`, all but X, each says the opposite: X is the one thing that is not. Both readers gave the meant reading in English and flagged that the rule gives the other. Phi has no agreed form for not only."
+        },
+        {
+          "cause": "role",
+          "count": 6,
+          "finding": "A relative clause whose head has no role in it. `lo whu miona meloa keiro` (the ways in which people persevere), `whu lo miona miso thelima keiro`, `whu lo miona lothea keiro`, `lo whu roe … phue phoa keiro`, and two clauses on `punoa` (the society in which …) leave the head no subject, object, or preposition's object; the preposition canon says is never dropped is absent. `whu lo miona lothea keiro` by rule is the ways that people love. The readers took the meant sense and said it was by sense and not by rule. The parser accepts all six."
+        },
+        {
+          "cause": "attachment",
+          "count": 4,
+          "finding": "A bare word directly before the verb with no Slot 1 particle and no `hu`: `nuawhe pharune`, `phisoe howhela`, `phisoe hinolu`, `thua phanuli`. Each was read as manner, and each reader noted that the word could close the object instead (adapt their creativity; receive the creativity of new purposes)."
+        },
+        {
+          "cause": "attachment",
+          "count": 4,
+          "finding": "Four clauses of several nouns left bare where neighbouring clauses had `ku` were each given two or three divisions: `ha moenu phiora lo punoki karami rilano`, `ha moenu luera whireo wheni ma lomare`, `ha moenu whu se nila senalu lo newhu thena po pharune`, and the long object of `sone`."
+        },
+        {
+          "cause": "attachment",
+          "count": 2,
+          "finding": "A prepositional phrase inside a noun phrase. `lo pai sila keiro` (ways near the community, for local) and `phea muila patoku muralo mioru` were read by sense; both readers noted that the references give a prepositional phrase only the adjunct slot, and the second was given three divisions."
+        },
+        {
+          "cause": "attachment",
+          "count": 2,
+          "finding": "`ha moenu lo nophi moenu nela sila rinoka ku kolo nai` was meant as this culture is equally a culture of stories and a community movement. Both read it as two things of this culture being equal to each other. And `tiu mo whelao muila` before `lo whu miona meloa keiro` was meant inside the relative clause (persevering toward a better earth); it stands in the main clause, and both read it there."
+        },
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "`ha porua heu whireo ma nai` was meant as this purpose is not in the far future. `heu` is the preposition far from, so by rule it is not far from the future, the opposite; the entry for `heu` also gives the phrase as the distant future. One reader followed the entry and one gave both."
+        },
+        {
+          "cause": "other",
+          "count": 3,
+          "finding": "Reach left unsaid. `se noporu nela lorima` has `se` once, and neither reader could say by rule that it reaches the second verb. `ma` with `theula` in the object (`theula rolia nela soliru ma rilano`) was read as not all and as none. And a particle or describer before the first of several `nela` conjuncts (`lo`, `newhu`, `phisoe`, `lo phirae`) may reach the rest or stop; both readers raised it in six units."
+        },
+        {
+          "cause": "referent",
+          "count": 3,
+          "finding": "`lo shia` after a sentence about villages and people was the villages or the people. `miso` in `lo miso ketora terura kealo keiro` was the clause subject (its own control systems) or the systems (systems that control themselves). `shia` after `ha moenu korua ku whireo lunale nai` was the heart, the vision, or the culture."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "`tha … tho sherewha` sets a statement frame before an event noun as its content. One reader noted that a frame before a noun is documented only for `sha … sho`."
+        }
+      ]
+    },
+    {
+      "id": "pilot_manifesto_d218",
+      "label": "The pilot's text, second reading",
+      "decision": "D218",
+      "units": 38,
+      "read": "After the rulings of D217 the working view of the pilot's text was revised again, and 32 of its 38 units then differed from the published text. A fresh source-blind context derived English for the 32, and a second read an audit queue of 26 units drawn from all 38. The two gave the same participants, attachments, and antecedents in every unit they both read. Each ruling of D217 was read as ruled: a stranded `roe` or `mua` gave the head its role in six relative clauses, `me` before a phrase added that phrase, `henoi ma nai` with no `li` was alone is not enough, each joined noun kept its own `lo`, `theula`, `ru`, or `mo hosala`, a relative clause with `nai` stood where a prepositional phrase had described a noun, and a `tha … tho` or `phe … pho` frame directly before `sherewha`, `remole`, or `solae` was read as that noun's content. What the readers found wrong or open is entered below, and each entry was made before the unit was repaired. Noun stacks built on event nouns (`punoa karami`, `luera whireo wheni`, `keli ketora terura`) were reported as open in eleven units; they are the language's ordinary composition and are not counted as findings. Fifteen units were repaired and frozen again, and two further fresh contexts read them, one deriving and one auditing. They again agreed on every participant and attachment, found no breach of a rule, and read each repair as meant: the stranded preposition directly before `ku`, the frame under `no wheni`, the frame before `porua`, `mo tiliku`, and the relative clauses that replaced a quantifier before a noun stack. What they still found is in the last four entries below, entered before the six units concerned were repaired a last time. Six units were repaired and frozen a fourth time and read by a last pair of fresh contexts. Both gave the meant reading of every sentence and neither found a breach of a rule. The last entry below holds two seams the auditing reader reported that were left as they stand.",
+      "findings": [
+        {
+          "cause": "role",
+          "count": 1,
+          "finding": "`ku` on the one made to act where the caused verb takes an object. `whu ku lo miona ka remo thena` was meant as a thing that makes people think. By canon `ku` under `ka` opens the caused verb's own object when it has one, and `remo` has one, so the rule-given reading is a thing that makes someone think of people. Both readers gave the meant sense and reported the rule."
+        },
+        {
+          "cause": "attachment",
+          "count": 2,
+          "finding": "A quantifier before a noun stack. `sheloi panuri phelu miona` and `phina panuri phelu miona` were meant as people who hold many resources and people who hold few. Both readers reported the other division, many people who hold resources and few who do, which changes who stands on each side of the barrier."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "`mo` before a quantifier. `mo sheloi tiliku` was meant as more bicycles. Both readers reported that the entry for `mo` gives the comparison of amount as `mo` before the countable noun, `mo tiliku`, and that no example covers `mo` before `sheloi`."
+        },
+        {
+          "cause": "role",
+          "count": 3,
+          "finding": "An event noun or a bare relative clause that leaves the doer open. `lo terura kealo keiro` was read as ways of creating systems or the ways systems create (both readers). `lo whu nua phina panuri hu phisoe phoa norae` has nothing said inside its clause, so the methods act or are carried out (one reader). `ku riso to ka helui`: `helui` already works both ways, so `ka` opens a second reading, caused someone unsaid to change each other (one reader)."
+        },
+        {
+          "cause": "word sense",
+          "count": 5,
+          "finding": "A word used outside its entry. `nua` is company and stood where the means, `roe`, was meant. `reo` takes an expression or symbol as its subject and stood with a culture. `seu` marks a recipient or beneficiary and stood on a purpose. `ra nai` says the two ways are over there, where their existence was meant. `phea muila monaki nai` says likeness by the entry for `phea`, where being a part was meant. Each was read by its entry."
+        },
+        {
+          "cause": "attachment",
+          "count": 5,
+          "finding": "An edge that divides two ways. `whu ku lo keli ketora terura phelu whalo silawho` has two verbs, so the clause may end at either and the head changes with it. `sheramu` under `te ka` is slow damage or a slow stopping. `phenima whu … thena` and `mo ko whelao whu … thena` set a describer before the relative clause, and the first is heard as a joined noun until the clause ends. `mioru nela towhe kelitho` is two joined nouns or two describers of one. The purpose clause before `lo shia se po phoa` attaches to can be done, so the sentence says the doing is possible for the sake of arriving and not that the proposals aim at it."
+        },
+        {
+          "cause": "referent",
+          "count": 2,
+          "finding": "A noun with nothing to say whose it is. `ha nomei nela lo remole`: under *Each joined noun carries its own* the concepts have no `ha`, so they are concepts in general and not this culture's. `whemari` is a member of a group, and no group is said."
+        },
+        {
+          "cause": "other",
+          "count": 4,
+          "finding": "Shapes no rule states. `no wheni.` stands alone and nothing makes the two sentences after it what is imagined; the entry for `wheni` gives `tha … tho` for a scenario (both readers). A `tha … tho` frame as the complement of `nai` with a subject said. A stranded preposition directly before another preposition (`mua seu miona ku …`), where canon shows it before the verb stack or before `ku`. One preposition over two joined nouns (`roe lo phirae keli nela lo phirae norae`), where another unit of the same text repeats it."
+        },
+        {
+          "cause": "referent",
+          "count": 1,
+          "finding": "`lo shia ku tha … tho porua phelu` after a list of four things: `lo shia` is the proposals, the nearest plural, or all four. Both readers reported it; the proposals were meant."
+        },
+        {
+          "cause": "role",
+          "count": 1,
+          "finding": "`whu lo miona ka remo phenima thena` with no opener: the head is the causer and the people are made to think, or the head is what the people are made to think. One reader held both readings live. Canon gives the form that settles it, the caused event as a clause of its own under `pilewha`."
+        },
+        {
+          "cause": "word sense",
+          "count": 5,
+          "finding": "Words used past their entries, read by the entries. `towhe` is a state of wellbeing and stood twice as the manner well (`towhe kelitho`, `towhe noporu`). `phoa` is deliberate doing by someone and carried an act not yet named, with energy as its subject. `leo` marks placement and its entry says not rank, and it stood for rank between positions of authority. `liona` has a living thing as its subject and stood with a way."
+        },
+        {
+          "cause": "attachment",
+          "count": 2,
+          "finding": "A relative clause before a two-noun head, `lo whu ku lo terura shelomu whalo silawho whemari`: the clause describes the members or the large villages, and both readers reported it. An event noun inside a noun phrase, `lo phenori phelu punoki`, is heard as the end of a clause."
+        },
+        {
+          "cause": "attachment",
+          "count": 2,
+          "finding": "Two seams before `nai`, left unrepaired. `nu ri keiro whuo soliru liona nai`: the complement is the event noun with its adjunct, living without hope, or a prepositional complement, without a living of hope; an opener cannot mark the first, since `ku` does not stand before a preposition. Canon cites `whuo soliru liona` as living without hope, and both readers read it so. `theula karami noa kolo nai`: all positions of authority are equal, or all authority is equal in position; both readers gave the first, and the two come to the same claim."
+        }
+      ]
     }
   ]
 }

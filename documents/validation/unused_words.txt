@@ -8,18 +8,16 @@
 # The ledger is a measurement. It blocks no coinage.
 #
 # content words: 1231
-# never used: 161 (base 149, module 12)
+# never used: 156 (base 144, module 12)
 #
 # Columns: word, gloss, part of speech, modules (or base).
 
-hanelo	avoid	verb	base
 harisu	desert	noun	base
 hatura	urgent	adjective	base
 hinoma	forbid	verb	base
 hirune	intuit	verb	base
 hopu	hole	noun	base
 horuma	thunder	noun	base
-hosala	encompassing	adjective	base
 kaena	phase	noun	base
 kaeshu	bold	adjective	base
 kanomi	pelvis	noun	base
@@ -99,7 +97,6 @@ phuro	renew	verb	base
 phuwhai	lung	noun	base
 polenu	plastic	noun	base
 pumari	suck	verb	base
-pumi	use	verb	base
 puse	spit	verb	base
 relua	mirror	noun	base
 renoa	liberate	verb	base
@@ -138,7 +135,6 @@ tamosu	burdensome	adjective	base
 tariki	fox	noun	base
 temu	guild	noun	commons-and-collective-governance,work-craft-and-repair
 teneki	tight	adjective	base
-teoki	warn	verb	base
 teru	process	verb	base
 tesu	iron	noun	base
 tetaru	opposite	adjective	base
@@ -155,7 +151,6 @@ thorae	facilitator	noun	commons-and-collective-governance
 thuo	prosper	verb	base
 thuroi	resilient	adjective	base
 tilari	keen	adjective	base
-tiliku	bicycle	noun	base
 tipika	fingernail	noun	base
 tiroe	instant	noun	base
 tiroha	daytime	noun	base
