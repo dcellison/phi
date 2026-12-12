@@ -36,9 +36,9 @@ REL LOC forest be path beautiful be.
 
 ## Why there is no closer
 
-The complement frames **tha ... tho**, **phe ... pho**, and **sha ... sho** need an explicit closing word before the matrix predicate. A headed **whu** clause ends at its head noun. In **whu mia to theo shelu**, the relative predicate **theo** completes before **shelu** arrives as the book that was read.
+The complement frames **tha ... tho**, **phe ... pho**, **sha ... sho**, and **she ... sho** need an explicit closing word before the matrix predicate. A headed **whu** clause ends at its head noun. In **whu mia to theo shelu**, the relative predicate **theo** completes before **shelu** arrives as the book that was read. The noun a listener has been waiting for is itself the signal that the waiting is over.
 
-Headless relatives still keep **whu**, but context supplies the missing head. Their noun-phrase position marks where the construction ends; Chapter 20 closes with that pattern.
+Headless relatives still keep **whu**, but context supplies the missing head. Their noun-phrase position marks where the construction ends; this chapter closes with that pattern.
 
 ## The gap
 
@@ -69,3 +69,5 @@ mia whu mia mua to thalo shelira lothea.
 ```
 
 Inside the relative clause, **mua** still precedes the gap in its object position. The head **shelira** stands outside that clause and follows the whole description; it refers to the same place as the gap without becoming a postposed prepositional object.
+
+So the gap may be a subject, an object, or the object of a preposition. One role it never takes is the owner. English says "the person whose dog I saw" and leaves its gap in a possessor; Phi gives the owning a small clause of its own, built in the next section from pieces you already have.
