@@ -81,7 +81,7 @@ Privacy is a chosen limit on access or attention. It can belong to a room with a
 | `mukesi` | verb | spoil beyond the intended eating or use | `morume` describes decomposition; spoilage is the practical loss of use. |
 | `therapi` | verb | boil liquid to sustained bubbling | `pharelo` covers cooking broadly; boiling identifies the moving liquid state. |
 | `napako` | verb | bake food through surrounding dry heat | Boiling works through liquid; baking works through the heated space around food. |
-| `sulime` | noun | oven or kiln; a closed chamber that holds heat | A hearth is open; an oven closes the heat around what is inside. |
+| `sulime` | noun | oven or kiln; a closed chamber that holds heat | A hearth holds the fire; an oven closes the heat around what is inside. |
 | `whelotu` | verb | mix materials through one another | Inclusion is a relation within a set; mixing is a physical action. |
 | `seluto` | verb | pour material from a container | `selu` is the material's flow; pouring begins and directs it. |
 

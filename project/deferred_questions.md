@@ -43,70 +43,39 @@ D212 repaired the four structural faults the check found (every check off under 
 
 ### Canon
 
-- Verified. **The honorific ruling contradicts two older bullets.** *`ne` licenses a name atom* says since D208 that an honorific may stand without `ne` (`kona ni moli.`). *Name register and source names* still says that machine-validated Phi keeps `ne` at every mention, *Productive Phi-form onyms* names it as the bullet that governs omission, and *A person named by a `she` frame* still places an honorific after `ne`. D208 is the ruling; the three were not amended.
-- Verified. *Manner is a descriptor before the verb* glosses `thia ma mioru nila` as "see you as unbeautiful". By *The lone phrase is the subject* `thia` is the subject, and by *Slot 1 scope* `ma` denies the event.
-- Verified. *`ku` opens the object* says the particle "is needed in one place", and the next bullet gives a second. Left by D197.
-- Verified. *The same-rank particle pairs stand* gives `ku` before the one made to act as the remedy for `ka` against `ke` with no limit; it holds only for a verb with no object. The particle reference and the entry for `ka` state the limit. D194's row says canon carries it.
-- *Main-clause tense* cites *Adverbial clauses carry their own tense* for the opposite of that bullet's rule, and the tense of embedded clauses is spread over three bullets. Left by D197.
-- *A new word leans toward the sounds with room* says `t` and `h` have the most room at the front of a word. The neighbours command now reports `p`, `h`, `r`, and `sh` with fewer words than `t`.
-- *What stands in place of a doubled word* prints `whu tu whu mia lothea miona`, which is incomplete and has no gloss.
-- *Things do not name their deeds* gives `thema nai` as "is a guardian"; by *`ku` opens the complement of `nai` or `kelu`* the bare form says that there is one.
-- *`ku` opens the object* says everything from `ku` to the Slot 1 stack is the object, with no word on a verb-scoped `me` or `li` or on `mo`, which stand between.
+D213 corrected the bullets that contradicted a later ruling or their own neighbours: the honorific without `ne` in three bullets, the depictive example, where `ku` is needed, the limit on `ku` as the remedy for `ka` against `ke`, the citation in *Main-clause tense*, and five examples. What it left, each wanting the maintainer's word or new text:
+
+- *A new word leans toward the sounds with room* says `t` and `h` have the most room at the front of a word. The neighbours command now reports `p`, `h`, `r`, and `sh` with fewer words than `t`. The development protocol's Step 2 says the same.
 - *The bracketing words are fricative monosyllables* says `whu` opens what only a head noun can close, and canon uses headless relatives; no bullet licenses one, though the complementizer reference does.
 - *The function-word shape charter* uses "plain" in two senses, never lists the frame conjunctions, and does not mention the interjections.
 - *The seven gap-words* says `ria` stands before a classifier "as a quantifier does", and quantifiers take no classifier.
 - "The nouns-describe rule" is cited three times and is no bullet; several other rules are cited by description and not by title. Left by D197.
-- "A time noun" is not defined; the parser uses the `temporal` domain of the entry.
-- Canon never says that a call is a sentence of its own, though the entry for `kona` and the complementizer reference do.
+- "A time noun" is not defined; the parser uses the `temporal` domain of the entry, and since D212 leaves out a noun that also has a community sense.
+- Canon never says that a call is a sentence of its own, though the entry for `kona` and the complementizer reference do, and *`tu` opens the subject* lets a vocative stand ahead of `tu`.
 - *Where `ku` does not stand* says a place complement begins with its preposition, and bare `ha` and `ra` are place complements without one.
-- *The source in an embedded question, a condition, and a frame of no one's speech* prints the lone condition `lu shia to ke whepu.` as a sentence.
-- *Death is named plainly* glosses `shia to lumeo.` as "she died".
+- The tense of embedded clauses is spread over three bullets. Left by D197.
 - Canon uses "stack", "block", and "cluster" for the Slot 1 particles and defines none; *sentence*, *describer* and *descriptor*, and the three slots are also undefined in canon. Left by D197; the December assessment's section 8.2.
 
 ### Entries behind canon
 
-Function words and interjections:
+D213 brought thirty function-word and interjection entries level with canon, corrected `sulime`, `monelu`, `towhe`, `thiwhera`, `kokapi`, and `parelu`, and cut nine claims of kinship below the three-sound floor; the validator now checks every word a sound note names. What it left:
 
-- Verified. `kona` says a name after it keeps `ne`, against D208. `ni`, `sa`, and `le` let the honorific stand without `ne` only once conversation has established the referent, and `ne` says published Phi keeps it at every mention.
-- Verified. `me` says it stands at the outer edge of its phrase; `ku`, `li`, and canon put `ku` or `tu` outside it. D196 corrected `li` and not `me`.
-- `hi` says the source inside `phe … pho` is the one the question is put to; canon adds that with a verb of knowing or wondering nobody is asked and it is the subject's own.
-- `hia` says that before a noun the word is the adjective `tasa`, which reads as a bar on its own example `hia whomu`.
-- `whau`'s example translates `moloi nia phelasi sheraki` as "searches the shelf"; the Phi says on the shelf. `ho`'s example is translated "probably", which is a likelihood and not a source. `henoi` says `henoi.` is a complete response, and the parser refuses every bare fragment answer.
-- `kona` states the period after a call as a requirement; canon has no such rule and the parser accepts the call without it.
-- Rulings missing from the entry of the word they govern: `lila` (no tense, no evidential, the three modal adjectives, `kelu` closing the frame); `whu` (a possessor is not a gap; how whose is said); `su` (no evidential, not inside `tha … tho`, no `pi su`); `pi` (its two pairs are the only ones); `no` (no evidential, not inside `tha … tho`, `ku` on an object who is the one addressed); `sha`, `sho`, and `she` (one quotation names one noun, none before a name after `ne`, `sho` cannot be quoted, an event noun may be named, a `she` frame holds at least one word, no honorific on a quoted name); `so`, `ke`, and `ti` (a future event has no witness); `lu` (nothing between condition and consequence, no second `lu`); `lue` (a passive names no doer); `hia` (a subject at hand who is not a third person); `theula` (both is the numeral with a deictic); `lao` and `shai` (`tu` may mark where the main clause begins); and `tu`, `ku`, `hu`, `whu`, and `miso` (the repair for a doubled word).
-- `lia`, `mea`, and `hoi` recommend repetition without saying that each copy is an utterance of its own (`lia lia.` is barred, `lia. lia.` is not); `mea` and `pao` say a name may accompany them without the period that parts them.
-- Entries whose examples show one construction where canon gives the word a second use, lowest priority: `mo`, `ko`, `ru`, `me`, `li`, `lo`, `ha`, `ra`, `ni`, `sa`, `le`, `ne`, `kona`, `no`, `ka`, `se`, `hi`, `ho`, `ke`, `ti`, `ki`, `na`, `lao`, `lila`, `whu`, `miso`, `riso`, `hia`, `nela`, `hina`, `ria`, `himo`, `seu`, `lu`, `pi`, `tha`, `tho`, `phe`, `pho`.
-
-Content words:
-
-- Verified. `sulime` calls `moeli` "the open place where a fire burns"; the entry for `moeli` says a hearth may be an enclosure. The module chapter repeats it.
-- Verified. `monelu`'s usage note cites bare `mia monelu phaelo`, and `towhe`'s cites `mia towhe phaelo`; D204 gave these `ku`.
-- Verified. `siora` and `phaelo` translate `mia ku siora phaelo.` as "I feel joy"; canon and the usage note of `phaelo` say gladness. D192's row says the entry was corrected.
-- Verified. Four sound notes name a second word under the three-sound floor: `philima` with `phirae`, `whemura` with `wheiru`, `tukiro` with `turema`, `soneho` with `holume`. The validator passes a note when any one named word reaches the floor.
-- `parelu`'s example sets evidence from the case under `ho`; `sowheri`'s uses `kau`, which promises the arrival the verb leaves open; `thiwhera`'s renders `kerui` (bright) as "light"; `korua`'s only example shows the anger compound; `kokapi`'s renders the bare word as "The hen", which now names a sex the Phi does not.
+- `henoi` says `henoi.` is a complete response, and the parser refuses every bare fragment answer outside fragment mode.
+- `kona` states the period after a call as a requirement; canon has no such rule. This is a question for the maintainer.
+- `sowheri`'s example uses `kau`, which promises the arrival the verb leaves open; the entry itself allows `kau` or `tiu`. `korua`'s only example shows the anger compound.
 - Search terms: "expose" on `perawhi` (to reveal is `sirelu`); "microbe" on `tenuhi` is wider than the definition.
-- The sound notes of `sukaro` and `sumeri` name the thermal set without `sulime`.
+- `siora` and `phaelo` translate `mia ku siora phaelo.` as "I feel joy"; canon and the reference say gladness. A question for the maintainer.
 - `thepalu` and `melu`: one string is read two ways in neighbouring entries, and nothing in either says that context supplies the owner. The December assessment's section 5.3.
 - Seven entries a reader reported in the December assessment's Appendix B.1 and nobody verified: `keloi` (`ru` dropped in the English), `helolu` (adjective `peloma` as a noun), `ruemi` (example lacks the `pa` its note requires), `sewharo` (example against definition), `whema` (usage says `seu`, example has `mua`), `whenuha` (definition a state, domain an act), `mipi` (place phrase before the subject).
+- Entries whose examples show one construction where canon gives the word a second use, lowest priority: `mo`, `ko`, `ru`, `me`, `li`, `lo`, `ha`, `ra`, `ni`, `sa`, `le`, `ne`, `kona`, `no`, `ka`, `se`, `hi`, `ho`, `ke`, `ti`, `ki`, `na`, `lao`, `lila`, `whu`, `miso`, `riso`, `hia`, `nela`, `hina`, `ria`, `himo`, `seu`, `lu`, `pi`, `tha`, `tho`, `phe`, `pho`.
 
 ### Reference pages behind canon
 
-- Verified. Four examples put an adjective state bare before `phaelo`: `documents/grammar/particle_reference.md` lines 50 and 318, `documents/grammar/complementizer_reference.md` line 194, and `manual/part7_reference/quick_reference_grammar.md` line 22. No page states D204's rule.
-- Verified. `complementizer_reference.md` line 176 translates `shelomu` (understand) as "know".
-- Verified. `complementizer_reference.md` line 240 says a name in a call takes `ne` before any honorific; `particle_reference.md` line 730 lets the honorific stand alone only in the established conversational register; `documents/reference/particle_finder.md` shows the honorifics only after `ne`.
-- Verified. `particle_finder.md` line 29 says bare `te` means the rain stopped; canon, `small_words.md`, and the particle reference say it is the stopping while it happens.
-- Verified. `documents/reference/language_guide.md` line 53 renders `mia tiu whomu na turema` as "I must return home"; `tiu` promises no arrival.
-- Rules on no reference page: how whose is said (D207); the spoken one addressed in a command and `ku` on an object who is that one (D194); what may stand around a condition (D184, D195); the limits on a quotation before a noun (D195); five rules of the `she … sho` frame (at least one word, a period inside, the person so named, a clock time or price, the source after the sentence in speech); how tense is counted inside a frame; the sentence before, around a quotation (D195); that the numeral counts the noun after the classifier (D210); the modal adjective frame itself, which the particle reference uses and never defines; and the possessor moved into a relative clause as a repair for a doubled word.
-- `hia` has no section on any reference page.
-- `quick_reference_grammar.md` line 69 gives `himo` people and `lipha` non-human living with no word on living parts; line 78 omits `tei` over a clause.
-- `documents/reference/compounds.md` has no row for loneliness (`sonu` with `nuhe`), which canon says the registry settles, and its row for `korua therona` does not mention hatred.
-- `particle_reference.md` line 219 says the original subject becomes the object under `ka`, true only of a verb with no object; line 373 lists one particle for each rank but the evidentials.
-- `documents/grammar/preposition_reference.md` line 24 gives `roa` its about sense with speaking or knowing; canon adds asking and warning.
-- `documents/reference/phonology_rules.md` does not say that the duplicate-syllable rule binds names, and illustrates with forms that are not words without saying so. `documents/reference/phonetics.md` lists voiced [w] for `wh` among the habits to lose and not [hw].
-- `documents/reference/saying_which_you_mean.md` line 89 cites a canon bullet for the reach of `lu`, which the page does not treat.
-- The manual glossary explains most gloss labels and not FOREIGN.COMP, SBJ, or PRED. The December assessment's section 7.2.
-- The two module chapters of Part VII say their chapter table "introduces 30 roots", and the two module guides say "30 roots coined here"; D205 added `sulime` to one module and `tenuhi` to the other, and whether that figure should count them is unverified. The membership figures were corrected on 2026-12-12.
-- `site/app.js` lines 390 and 396 still read the retired fields `concept` and `grammatical_notes`; D192's row says the site script no longer reads them.
+D213 corrected the two errors the check found, brought the honorific ruling to three pages, and put on the reference pages the rules that were on none: how whose is said, the one addressed in a command, what may stand around a condition, the limits on a quotation before a noun, the rules of the `she … sho` frame, how tense is counted inside a frame, the sentence before a quotation, the numeral counting the noun after the classifier, the modal adjective frame, and a section for `hia`. The compound registry gained loneliness (`sonu nuhe`), which canon said it held. What it left:
+
+- The manual glossary explains most gloss labels and not FOREIGN.COMP, SBJ, or PRED, and the beginner's pages carry no key. The December assessment's section 7.2. This is a teaching page and waits for the sweep.
+- The two module chapters of Part VII say their chapter table "introduces 30 roots", and the two module guides say "30 roots coined here"; D205 added `sulime` to one module and `tenuhi` to the other, and whether that figure should count them is unverified.
+- `manual/part7_reference/quick_reference_grammar.md` gives the noun-phrase order with a quantifier before a demonstrative; canon's *Slot 2 nests* does not place a quantifier, and the parser accepts both orders.
 
 ### Questions for the maintainer
 

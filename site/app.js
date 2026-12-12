@@ -387,13 +387,12 @@
     div.className = "entry-body";
     const t = teng.words[e.word];
     let h = t ? `<p class="entry-teng">${tengSvg(t)}</p>` : "";
-    h += e.concept ? `<p class="concept">${esc(e.concept)}</p>` : "";
     h += `<p>${phiify(e.description)}</p>`;
     if (e.pos === "verb")
       h += `<p class="rule-note">Also its own noun, the act or its result, by the event-noun rule.</p>`;
     if (e.articulatory_notes) h += `<h3>Articulation</h3><p>${phiify(e.articulatory_notes)}</p>`;
     if (e.sound_symbolism) h += `<h3>Sound symbolism</h3><p>${phiify(e.sound_symbolism)}</p>`;
-    const usage = e.usage_notes || e.grammatical_notes;
+    const usage = e.usage_notes;
     if (usage) h += `<h3>Usage</h3><p>${phiify(usage)}</p>`;
     if ((e.examples || []).length) {
       h += `<h3>Examples</h3>`;

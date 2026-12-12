@@ -86,4 +86,4 @@ Give the caused event a clause of its own inside `tha ... tho`, under `pilewha`.
 
 ## Where the rules live
 
-The rulings behind these forms are in [`canon.md`](../../canon.md): *Slot 1 scope* for what `ma` denies, *A condition governs the next sentence* for the reach of `lu`, *The one made to act in a causative* for the clause under `pilewha`, and *`hia` is the other one* with *`miso` and `riso` beyond the object* for the two pronouns. [The particle reference](../grammar/particle_reference.md) has the table of what each pair of Slot 1 ranks means, and [Finding the small word](small_words.md) has the builds for unless, even if, and their kin.
+The rulings behind these forms are in [`canon.md`](../../canon.md): *Slot 1 scope* for what `ma` denies, *The one made to act in a causative* for the clause under `pilewha`, and *`hia` is the other one* with *`miso` and `riso` beyond the object* for the two pronouns. [The particle reference](../grammar/particle_reference.md) has the table of what each pair of Slot 1 ranks means, and [Finding the small word](small_words.md) has the builds for unless, even if, and their kin.

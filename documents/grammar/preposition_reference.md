@@ -21,7 +21,7 @@ Prepositions over clauses are the five hiatus-shaped clause relators `lao` (BECA
 | `sio` | BESIDE | beside, alongside | `lo peloru sio ruela thuroa.` (The flowers grow beside the path.) |
 | `tae` | BETWEEN | between (two) | `whomu tae ri shiro nai.` (The house stands between two trees.) |
 | `thoa` | AMONG | among (many) | `wheo thoa lo lopia nai.` (The elder is among the children.) |
-| `roa` | AROUND | around, encircling; about a topic, with a verb of speaking or knowing | `lo lopia roa therona rotiku.` (The children dance around the fire.) |
+| `roa` | AROUND | around, encircling; about a topic, with a verb of speaking, asking, knowing, or warning | `lo lopia roa therona rotiku.` (The children dance around the fire.) |
 
 ## Motion
 

@@ -66,7 +66,7 @@ Pace is free. Quick speech shortens durations and changes nothing else: each vow
 A habit carried over from another language is something to practise out of. It is not an alternative form. These are the ones an English speaker most often brings:
 
 - [f], with the lower lip against the upper teeth, for `ph`. `ph` is /ɸ/, made with the two lips alone.
-- Voiced [w] for `wh`. `wh` is /ʍ/, with the vocal folds quiet until the vowel.
+- Voiced [w] for `wh`, or [h] followed by [w]. `wh` is /ʍ/, one sound, with the vocal folds quiet until the vowel.
 - English [ɹ] for `r`. `r` is a trill or a tap.
 - `t` and `n` made on the ridge behind the teeth. Both are dental.
 - A puff of air after `p`, `t`, or `k`. The stops are unaspirated.

@@ -81,7 +81,7 @@ As stated in 1.4, all Vowel Pairs (`P`) are pronounced in hiatus. This means the
 ## 4. Word-Level Constraints
 
 ### 4.1. No Duplicate Syllables in Lexicon Words
-A lexicon word cannot contain the same syllable twice. Source material outside Phi is not a Phi word and therefore creates no lexical exception.
+A lexicon word cannot contain the same syllable twice, and neither can a name-form, for a syllable that has an onset. Source material outside Phi is not a Phi word and therefore creates no lexical exception. The forms below show shapes and are not words.
 - **Allowed:** `kala`
 - **Forbidden:** `kaka` 
 

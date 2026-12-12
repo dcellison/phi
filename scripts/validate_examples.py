@@ -671,6 +671,20 @@ def sound_note_errors(entries):
             other for other in re.findall(r"'([a-z]+)'", note)
             if other in words and other != word
         }
+        # Every word the note names as kin has to reach the floor. A quoted
+        # syllable that happens to be a short word is not such a claim.
+        weak = sorted(
+            other for other in named
+            if len(word_sounds(other)) >= SOUND_KINSHIP_FLOOR
+            and shared_sound_run(word, other) < SOUND_KINSHIP_FLOOR
+        )
+        if weak:
+            errors.append(
+                f"{rel}: sound_symbolism names '{weak[0]}', which shares fewer "
+                f"than {SOUND_KINSHIP_FLOOR} sounds in a row with '{word}'; "
+                "drop that claim or put the pair in a designed set"
+            )
+            continue
         if any(shared_sound_run(word, other) >= SOUND_KINSHIP_FLOOR
                for other in named):
             continue

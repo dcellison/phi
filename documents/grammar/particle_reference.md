@@ -42,18 +42,22 @@ IMP family help.
 ```
 **Tense**: a command carries none. Neither `to` nor `so` follows `no`, and a time phrase says when: `no pheo teku shemu whepu.` (Go soon.) Aspect particles and `hu` may stand.
 
+**The one addressed**: usually unsaid, so a lone phrase before the verb is the object. It may be spoken, as `thia` or `lo thia` standing first, and is then the subject: `no thia theo.` (You, read.) `no lo thia whepu.` (Go, all of you.) An object who is the one addressed takes `ku` (canon: *A command's lone phrase is the object*).
+
+**Source and frames**: a command claims nothing and takes no evidential. It does not stand inside `tha ... tho`: a reported command is quoted with `sha ... sho` or restated as what it laid on someone (canon: *A command is quoted or restated*).
+
 ### `lu` - Realis Conditional (COND)
 **Function**: Announces a real or likely conditional ("if")
 **Position**: Sentence-initial only
 **Example**:
 ```
-lu thia naphe. mia towhe phaelo.
-COND 2SG help. 1SG well feel.
+lu thia naphe. mia ku towhe phaelo.
+COND 2SG help. 1SG OBJ well feel.
 (If you help, I feel well.)
 ```
 **Note**: with `ro` on the consequence the pair states a habit, English whenever (`lu pheralu lepa. lo mia mua whomu ro manolu.`), and a negated condition is unless. One past occasion is not a condition; English when takes `pheo` or `whau` there (canon: *"When" is sorted, not coined*).
 
-**Reach**: the condition governs exactly the sentence after it, and the sentence after the pair stands on its own. A consequence in several parts joins them with `nela`, `thona`, or `sola`, and several conditions join the same way inside the `lu` sentence. Inside `tha ... tho`, `phe ... pho`, or `sha ... sho` the pair stands whole, with its period (canon: *A condition governs the next sentence*, *A consequence or a condition in several parts*, *A conditional inside a frame*).
+**Reach**: the condition governs exactly the sentence after it, and the sentence after the pair stands on its own. A consequence in several parts joins them with `nela`, `thona`, or `sola`, and several conditions join the same way inside the `lu` sentence. Inside `tha ... tho`, `phe ... pho`, or `sha ... sho` the pair stands whole, with its period. The consequence may be a statement, a question, or a command. Nothing stands between the two sentences: a call or an interjection comes before the condition (`kona melu. lu pheralu lepa. no whepu.`), and a second `lu` sentence cannot follow the first (canon: *A condition governs the next sentence*, *A consequence or a condition in several parts*, *A conditional inside a frame*, *Nothing stands between a condition and its consequence*).
 ```
 lu pheralu lepa. lo mia so thalo nela lo mia so hola.
 COND rain fall. PL 1SG FUT walk COORD PL 1SG FUT laugh.
@@ -216,7 +220,7 @@ Passive: nophi se kealo.     (The story is created.)
 
 #### `ka` - Causative Voice (CAUS)
 **Function**: Announces that the subject causes someone/something else to do the action — a voice particle: like `se`, it restructures who acts and claims nothing about certainty or obligation
-**Structure**: Changes sentence structure - the causer becomes subject, original subject becomes object
+**Structure**: Changes sentence structure. The causer becomes the subject and the one made to act stands after it: as the causative's object when the verb takes none, and as a bare phrase before the verb's own object when it takes one
 **Examples**:
 ```
 Base:      lopia nulae.           (The child sleeps.)
@@ -315,7 +319,7 @@ An evidential gives the source of a claim, so it does not stand where nothing is
 
 A future event has not yet been witnessed, so `hi` has no source to claim beside `so`. A prediction from present signs takes `ke`, a forecast received from someone takes `ti`, and an expectation from the usual pattern takes `ho`: `pheralu so ho lepa.` (Rain will fall, I expect.)
 
-A speaker's own feeling is ordinarily unmarked: `mia siora phaelo.` (I feel joy.) `ke` or `ti` fits when the speaker reasons from bodily signs or repeats what someone else said about them. `hi` is possible and claims only that the feeling is felt at first hand, which the unmarked sentence seldom needs to add.
+A speaker's own feeling is ordinarily unmarked: `mia ku siora phaelo.` (I feel gladness.) An adjective state felt as its quality noun takes `ku`, since a bare adjective directly before the verb can be heard as manner (canon: *An adjective state may be felt as its quality noun*). `ke` or `ti` fits when the speaker reasons from bodily signs or repeats what someone else said about them. `hi` is possible and claims only that the feeling is felt at first hand, which the unmarked sentence seldom needs to add.
 
 ### Modality Particles
 
@@ -370,7 +374,7 @@ mia to si ke po ma shelomu.
 1SG PST IPFV INFER POT NEG understand.
 (I was not able to be understanding [I infer].)
 ```
-Order: Tense (`to`) > Aspect (`si`) > Voice (`se`) > Evidentiality (`hi`/`ke`/`ti`/`ho`) > Modality (`po`) > Negation (`ma`)
+Order: Tense (`to`/`so`) > Aspect (`ki`/`si`/`pa`/`te`/`ro`) > Voice (`se`/`ka`) > Evidentiality (`hi`/`ke`/`ti`/`ho`) > Modality (`po`/`na`) > Negation (`ma`)
 
 ### Pairs that a mishearing reverses
 
@@ -439,6 +443,7 @@ Some meanings want a scope the stack does not give. Each has a settled way of be
 | need not | the freedom periphrasis: `thia lila whepu ralu nai.` (You need not go.) |
 | may not, not necessarily | the possibility frame: `tha shia so ma shua tho po nai.` (They may not come.) |
 | may have | the same frame over a past clause: `tha shia to whepu tho po nai.` (They may have left.) |
+| free, obliged, or able to act | the modal adjective frame, `S lila V` before `ralu` (free), `naseme` (obliged), or `tiale` (able) and `nai`: `mia lila whepu naseme nai.` (I am obliged to go.) With any other adjective a `lila` clause is a purpose and stands before a main clause |
 | begin to be able, become free or obliged | the modal adjective frame closed by `kelu`: `mia lila theo tiale kelu.` (I am becoming able to read.) |
 | used to be able, an aspect over a modality | the same frame with the aspect before `nai`: `mia lila thalo tiale to ro nai.` (I used to be able to walk.) |
 | make someone able, free, or obliged | the same frame with `ka nai`: `mia lopia lila nulae tiale ka nai.` (I made the child able to sleep.) |
@@ -521,7 +526,7 @@ mia remo hu remo.
 1SG think PRED think.
 (I think a thought.)
 ```
-A pronoun that would repeat takes `miso` or `hia` in its second place, and kinship uses `tenere` (grandparent) in place of a stacked `phao`. "This is here" names its thing: `ha thena ha nai.` Where the head of a relative clause would repeat the clause's own verb as its event noun, a possessor says it instead: `phao kimopa mioru nai.` (The parent's photograph is beautiful.) Words quoted inside `sha … sho` or `she … sho` are the quoted speaker's and stand as they were said.
+A pronoun that would repeat takes `miso` or `hia` in its second place, and kinship uses `tenere` (grandparent) in place of a stacked `phao`. Inside one phrase where no opener fits, the possessor moves into a relative clause with `phelu`: `whu mia melu phelu melu` (my friend's friend). "This is here" names its thing: `ha thena ha nai.` Where the head of a relative clause would repeat the clause's own verb as its event noun, a possessor says it instead: `phao kimopa mioru nai.` (The parent's photograph is beautiful.) Words quoted inside `sha … sho` or `she … sho` are the quoted speaker's and stand as they were said.
 
 ### Number
 
@@ -727,7 +732,7 @@ ne samira shua.
 NAME samira come.
 (samira comes.)
 ```
-**Note**: The atom may be a listed content word or a productive Phi-form onym absent from the current lexicon. A productive onym is one lowercase token with two, three, or four legal Phi syllables and no duplicated syllable with an onset; it is a name only under `ne` and gains no lexicon meaning. If the form matches a current lexicon entry, that entry must be a content word. Forms absent from the current lexicon follow the ordinary onym charter without a retirement or migration check. Formal and neutral speech keep `ne` at every mention. Conversational speech may omit it only after the referent is established and while reference remains unambiguous. An honorific may signal the same name expectation in the established conversational register. The marker applies to all proper designations, not only people. A preferred name with five or more syllables, multiple tokens, a non-Phi shape, or dependence on another script has no Phi form unless its bearer or naming community accepts a valid onym; without one it is quoted with `she … sho` before a noun (`she Zhang Wei sho miona`). Validate a proposed form with `python3 scripts/validate_examples.py name FORM`.
+**Note**: The atom may be a listed content word or a productive Phi-form onym absent from the current lexicon. A productive onym is one lowercase token with two, three, or four legal Phi syllables and no duplicated syllable with an onset; it is a name only under `ne` and gains no lexicon meaning. If the form matches a current lexicon entry, that entry must be a content word. Forms absent from the current lexicon follow the ordinary onym charter without a retirement or migration check. Formal and neutral speech keep `ne` at every mention. Conversational speech may omit it only after the referent is established and while reference remains unambiguous. An honorific announces a name as `ne` does and may stand without it in any register (`kona ni moli.`, dear Moli). The marker applies to all proper designations, not only people. A preferred name with five or more syllables, multiple tokens, a non-Phi shape, or dependence on another script has no Phi form unless its bearer or naming community accepts a valid onym; without one it is quoted with `she … sho` before a noun (`she Zhang Wei sho miona`). Validate a proposed form with `python3 scripts/validate_examples.py name FORM`.
 
 ### Honorifics
 
@@ -860,6 +865,18 @@ PL 1SG RECP love.
 (We love each other.)
 ```
 It also stands after a preposition (`lo miona lue riso to shonela.`, the people learned from each other) and as owner before the whole phrase it owns (`riso lo remo`, each other's thoughts). The subject must already be plural, by `lo`, a numeral, or coordination.
+
+### `hia` - The Other One (3ALT)
+**Function**: Names the third person or thing who is not the subject at hand
+**Example**:
+```
+phao lopia to nila. hia to hola.
+parent child PST see. 3ALT PST laugh.
+(The parent saw the child. The child laughed.)
+```
+Inside a clause with a third-person subject it is someone other than that subject, where `miso` would be the subject again: `shia hia whomu to nila.` (They saw the other one's home.) As a subject, or as the possessor inside the subject phrase, it is someone other than the subject of the sentence before, and the same holds in a dependent clause that stands before its main clause. As the subject of an embedded clause it is someone other than the subject of the clause around it: `ne sulae tha hia to whepu tho to haolu.` (Sulae said that the other one had left.)
+
+It is never required. `shia` stays the unmarked word and leans on context, and `hia` is said when a listener could take `shia` for the wrong one. Once `hia` has been a subject, an unsaid subject or the next `shia` goes on with that one. It tells two apart: with a third in the scene, or where the subject at hand is not a third person, a name does the work. It takes `lo` for the plural and marks neither gender nor animacy (canon: *`hia` is the other one*, *When `hia` is said*).
 
 ---
 

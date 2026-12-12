@@ -582,7 +582,7 @@
       "variant": "directory"
     },
     "manual/part7_reference/compounds.md": {
-      "shape": "h1,2,2,2,2,2,2,2,2,2,2;t4x8,4x3,4x11,4x1,4x3,4x4,4x13,4x1,4x20,4x32;f-;q-;u-;o-;r0",
+      "shape": "h1,2,2,2,2,2,2,2,2,2,2;t4x9,4x3,4x11,4x1,4x3,4x4,4x13,4x1,4x20,4x32;f-;q-;u-;o-;r0",
       "variant": "standard"
     },
     "manual/part7_reference/quick_reference_grammar.md": {

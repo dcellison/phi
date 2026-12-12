@@ -50,7 +50,7 @@ Phi's vocabulary is designed to reflect an interconnected worldview. Rather than
 
 - **Example: the word `whomu`**
   - In English, a "house" (the structure) and a "home" (the belonging) are two different ideas, and a person can have one without the other.
-  - In Phi, `whomu` is the dwelling-heart: shelter and belonging in a single word. To say `mia tiu whomu na turema` ("I must return home") is to name both the place and the bond at once.
+  - In Phi, `whomu` is the dwelling-heart: shelter and belonging in a single word. To say `mia kau whomu na turema` ("I must return home") is to name both the place and the bond at once.
   - This design choice offers an interconnected analysis of the physical and relational; speakers remain free to accept, question, or refine it.
 
 ### 2.5. Compositional elegance
