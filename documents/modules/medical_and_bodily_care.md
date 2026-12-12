@@ -1,6 +1,6 @@
 # Medical and Bodily Care
 
-**Status:** **Established vocabulary module** with 30 roots coined here, 54 current memberships, and shared-core `lesawhi` consent; ordinary Phi grammar.
+**Status:** **Established vocabulary module** with 30 roots coined here, 55 current memberships, and shared-core `lesawhi` consent; ordinary Phi grammar.
 
 ## Charter
 
