@@ -7,6 +7,7 @@ This part is the book you keep open while speaking. The teaching is done; what f
 | [Quick reference grammar](quick_reference_grammar.md) | The whole grammar on one page |
 | [Compound registry](compounds.md) | Every canonized compound idiom and why it stays compositional |
 | [Core words](core_words.md) | The five hundred words the lessons and the texts lean on most, with a study deck |
+| [The sounds, illustrated](sound_illustration.md) | The consonant and vowel charts, a word for every sound, and a fable in transcription |
 | [Alphabetical lexicon](lexicon/alphabetical.md) | Every word from A to Z |
 | [Lexicon by domain](lexicon/by_domain.md) | Content words by semantic domain |
 | [Lexicon by module](lexicon/by_module.md) | Optional vocabulary grouped by domain module |

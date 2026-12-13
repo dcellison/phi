@@ -78,6 +78,11 @@ jobs:
           python3 scripts/generate_core_words.py --check
           python3 scripts/test_core_words.py
 
+      - name: Check the sound illustration
+        run: |
+          python3 scripts/generate_sound_illustration.py --check
+          python3 scripts/test_sound_illustration.py
+
       - name: Check generated reference is in sync with vocabulary
         run: |
           python3 scripts/generate_reference.py
