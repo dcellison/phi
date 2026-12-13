@@ -616,7 +616,7 @@ me ko lopia ha shelu po theo.
 ALSO FOC child PROX book POT read.
 (Even a child can read this book.)
 ```
-`li` on the exception, with the verb negated, says all but: `li phao kau kowhela to ma shua.` is only the parent did not come to the council. Again is the adjective `ture`, not `me` (canon: *Again is `ture`* and *The small words compose*).
+`li` on the exception, with the verb negated, says all but: `li phao kau kowhela to ma shua.` is only the parent did not come to the council. It never says not only, which is the first thing stated plainly and the further thing added with `me`: `mia napa nuola nela me lureko nuola.` (I eat bread, and fruit too.) Again is the adjective `ture`, not `me` (canon: *Again is `ture`* and *The small words compose*).
 
 ### Degree
 

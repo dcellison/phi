@@ -1341,6 +1341,57 @@ class SentenceParserTest(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertInvalid(text, "PHS142")
 
+    def test_a_prepositional_phrase_stays_outside_the_noun_phrase(self):
+        for text in (
+            "lo whu pai sila nai keiro mioru nai.",
+            "lo noshi keiro mioru nai.",
+            "mia mua whomu shelu theo.",
+            "ha ri mua whomu nai.",
+            "soli mua whomu nai.",
+            "mia whuo soliru liona ma lothea.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        for text in (
+            "lo pai sila keiro mioru nai.",
+            "mia lo mua whomu shelu theo.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS143")
+
+    def test_a_relative_clause_with_its_own_subject_leaves_a_role(self):
+        for text in (
+            "whu thalo miona ha nai.",
+            "whu mia seu hasi miona ha nai.",
+            "whu nosa shua miona ha nai.",
+            "whu mua shelira thalo miona ha nai.",
+            "whu mia mua thalo shelira whalo nai.",
+            "whu lo lopia nia thalo ruela mioru nai.",
+            "whu shia nai whomu thiku nai.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        for text in (
+            "whu lopia hasi miona ha nai.",
+            "whu mia thalo shelira whalo nai.",
+            "whu lo lopia thalo ruela mioru nai.",
+            "whu tu lopia hasi miona ha nai.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS137")
+
+    def test_a_frame_before_a_noun_gives_its_content(self):
+        for text in (
+            "mia tha pheralu so lepa tho sukima phaelo.",
+            "mia phe shia so shua pho remo phelu.",
+            "lo mia tha lo shia henoi ma nai tho sherewha ma panoru.",
+            "mia tha pheralu so lepa tho sano.",
+            "mia napa nuola nela me lureko nuola.",
+            "lo phirae keli nela lo phirae norae mioru nai.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+
     def test_a_call_is_an_utterance_of_its_own(self):
         for text in (
             "kona melu. re thia towhe nai.",

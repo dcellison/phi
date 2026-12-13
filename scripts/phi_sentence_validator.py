@@ -1554,6 +1554,7 @@ class PhiParser:
             if whu in already_nested or whu in nested or self._word(whu) != "whu":
                 continue
             found = None
+            no_role = None
             for clause_end in reversed(self._candidate_clause_ends(whu + 1, end)):
                 if clause_end > end or (
                     clause_end == end and not allow_terminal
@@ -1562,16 +1563,24 @@ class PhiParser:
                 checkpoint = len(self.diagnostics)
                 clause = self._parse_clause(whu + 1, clause_end, allow_gap=True)
                 if len(self.diagnostics) != checkpoint:
+                    failed = self.diagnostics[checkpoint:]
+                    # A clause that is whole but leaves its head nothing to
+                    # be is the more exact report; the shortest one is kept.
+                    if all(item.code == "PHS137" for item in failed):
+                        no_role = failed[0]
                     del self.diagnostics[checkpoint:]
                     continue
                 found = (clause_end, clause)
                 break
             if found is None:
-                self._error(
-                    "PHS090",
-                    "whu must precede a complete gapped relative clause",
-                    whu,
-                )
+                if no_role is not None:
+                    self.diagnostics.append(no_role)
+                else:
+                    self._error(
+                        "PHS090",
+                        "whu must precede a complete gapped relative clause",
+                        whu,
+                    )
                 continue
             clause_end, clause = found
             nested.update(range(whu + 1, clause_end))
@@ -1746,6 +1755,20 @@ class PhiParser:
                     "PHS135",
                     f"classifier '{word}' follows a numeral or ria",
                     index,
+                )
+            # A prepositional phrase is an adjunct of its clause. It does not
+            # stand inside a noun phrase, after the word that has opened it;
+            # a relative clause with nai describes the noun (canon, A
+            # prepositional phrase is an adjunct).
+            # A numeral or a quantifier may stand alone, so only lo, which
+            # needs its noun, shows that the phrase is open.
+            if plain(following) in lexicon.prepositions and word == "lo":
+                self._error(
+                    "PHS143",
+                    f"the phrase opened by '{plain(following)}' stands inside a "
+                    "noun phrase; a prepositional phrase is an adjunct, and a "
+                    "relative clause with nai describes a noun",
+                    following,
                 )
             if word == "ko" and (plain(following) in numeral or plain(following) == "lo"):
                 self._error(
@@ -1976,7 +1999,26 @@ class PhiParser:
         # marked by tu, an intransitive verb or a marked object leaves none
         # unless a preposition is stranded: one whose object is missing, so
         # that the stack, the verb, ku, or another preposition follows it.
-        if allow_gap and any(plain(index) == "tu" for index in before):
+        subject_said = any(plain(index) == "tu" for index in before)
+        if allow_gap and intransitive and before and not subject_said:
+            # With no tu, the clause still says its own subject when a bare
+            # phrase opens it that is not an adjunct: a pronoun, a name, or
+            # a noun that does not name a time.
+            first = before[0]
+            opener = plain(first)
+            if opener in {"lo", "ha", "ra"} and len(before) > 1:
+                opener = plain(before[1])
+                first = before[1]
+            subject_said = (
+                first in self.name_atoms
+                or opener in SUBJECT_PRONOUNS
+                or opener in SLOT2_NAME
+                or (
+                    lexicon.pos(opener) == "noun"
+                    and opener not in lexicon.calendar_nouns
+                )
+            )
+        if allow_gap and subject_said:
             marked_object = any(plain(index) == "ku" for index in before)
             stranded = False
             for position, index in enumerate(top_level):

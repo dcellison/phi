@@ -70,6 +70,8 @@ Early and late measure against `theali thimu`, the fitting time: when the rain w
 | not even | `me ko` and a negated verb | `me ko phao ha shelu ma shelomu.` (Not even the parent understands this book.) |
 | everyone except, all but | `li` on the exception, verb negated | `li phao kau kowhela to ma shua.` (Only the parent did not come to the council.) |
 | no one except, none but | `li` on the exception | `li phao kau kowhela to shua.` (Only the parent came to the council.) |
+| not only, not just | the first thing plainly, then the further thing with `me` | `mia napa nuola nela me lureko nuola.` (I eat bread, and fruit too.) |
+| alone is not enough | `henoi ma nai`, with no `li` | `lo teoki henoi ma nai.` (Warnings are not enough.) |
 | instead | the refused thing negated, then `thona` | `mia hasumi ma milau thona phialu milau.` (I do not drink tea but water.) |
 
 Except has no word of its own because `li` already draws the fence. Only the parent did not come, so everyone else did; only the parent came, so no one else did. Across two sentences, instead takes `whekai` where one sentence takes `thona`.

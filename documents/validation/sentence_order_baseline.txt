@@ -67,7 +67,6 @@ PHL001	phirae	texts/news_from_nowhere/chapter_06.md	1	thia phirae po pilu.
 PHL001	phirae	texts/tao_te_ching.md	1	shia thorima phirae ma nila.
 PHL001	raelu	texts/velveteen_rabbit.md	1	mia sheo theula thena mo raelu po tupi sho to haolu.
 PHL001	raelu	texts/velveteen_rabbit.md	1	shia sheo theula thena mo raelu po tupi tho to reo.
-PHL001	ralu	texts/news_from_nowhere/chapter_05.md	1	muwhi whu lo mia pelio kiparu ralu po roke tholu seu mia ru nirelo nai.
 PHL001	reshi	texts/news_from_nowhere/chapter_05.md	1	lao lo shia wheo ra theula haluma sano lo lopia ra lo haluma reshi ro shonela.
 PHL001	serao	texts/news_from_nowhere/chapter_06.md	1	mia soli whu ra mokanu phelu miona serao to ki nila sho to haolu.
 PHL001	sheramu	texts/news_from_nowhere/chapter_05.md	1	whau serao kalora sheramu to whepu mia to wheni.
