@@ -270,7 +270,7 @@ texts/news_from_nowhere/chapter_06.md	355	136	223	23	5	122	56	4	0
 texts/north_wind_and_sun.md	25	11	14	5	1	13	7	0	0
 texts/ring_verse_refusal.md	4	2	2	0	0	2	2	0	0
 texts/schleicher_fable.md	17	9	10	0	0	0	0	0	0
-texts/solarpunk_manifesto.md	100	65	81	3	7	40	12	1	0
+texts/solarpunk_manifesto.md	112	34	54	2	5	39	21	0	0
 texts/tao_te_ching.md	66	21	47	0	2	22	9	0	0
 texts/the_mended_wall.md	57	25	45	2	0	1	1	0	0
 texts/the_report_at_dusk.md	56	30	47	3	0	2	2	0	0
