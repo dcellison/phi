@@ -1126,8 +1126,10 @@ class PhiParser:
                 "a command claims nothing" if command else "a wish claims nothing",
             )
         if command:
-            self._refuse_tense(slot1_indices)
+            self._refuse_tense(slot1_indices, "command")
             self._refuse_modal(slot1_indices)
+        elif wish:
+            self._refuse_tense(slot1_indices, "wish")
         self._validate_canon_bars(
             top_level,
             slot1_indices,
@@ -2152,13 +2154,13 @@ class PhiParser:
                     before[0],
                 )
 
-    def _refuse_tense(self, indices: Sequence[int]) -> None:
-        """A command carries no tense (canon, A command carries no tense)."""
+    def _refuse_tense(self, indices: Sequence[int], kind: str) -> None:
+        """A command and a wish carry no tense (canon, A command carries no tense)."""
         for index in indices:
             if self._word(index) in {"to", "so"}:
                 self._error(
                     "PHS125",
-                    "a command carries no tense; a time phrase says when",
+                    f"a {kind} carries no tense; a time phrase says when",
                     index,
                 )
                 return

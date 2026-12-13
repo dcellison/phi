@@ -959,6 +959,26 @@ class SentenceParserTest(unittest.TestCase):
         for text in ("no so whepu.", "no to whepu.", "pi no so shua."):
             with self.subTest(text=text):
                 self.assertInvalid(text, "PHS125")
+
+    def test_a_wish_carries_no_tense(self):
+        for text in (
+            "su shea shua.",
+            "su pheralu pheo teku shemu lepa.",
+            "su pheralu te lepa.",
+            "su pheralu ma lepa.",
+            "su whu mia to nila miona towhe nai.",
+            "su mia tha shia to shua tho sano.",
+            "su lao pheralu to lepa lo shiro thuroa.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        for text in (
+            "su mia to whepu.",
+            "su pheralu so lepa.",
+            "su shia shelu theo nela so whepu.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS125")
         for text in (
             "no si theo.",
             "no hu whepu.",
