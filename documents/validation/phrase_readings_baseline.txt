@@ -263,7 +263,7 @@ texts/little_prince_excerpts.md	7	4	5	1	0	0	0	0	0
 texts/metta_sutta.md	37	11	21	2	0	25	2	0	0
 texts/news_from_nowhere/chapter_01.md	108	54	77	2	2	82	20	1	0
 texts/news_from_nowhere/chapter_02.md	396	155	262	29	7	86	11	0	0
-texts/news_from_nowhere/chapter_03.md	451	184	294	39	5	117	21	2	0
+texts/news_from_nowhere/chapter_03.md	449	183	293	39	5	117	20	2	0
 texts/news_from_nowhere/chapter_04.md	155	74	112	9	5	39	12	0	0
 texts/news_from_nowhere/chapter_05.md	304	133	207	36	5	117	30	4	0
 texts/news_from_nowhere/chapter_06.md	355	136	223	23	5	122	56	4	0

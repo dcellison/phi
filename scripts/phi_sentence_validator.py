@@ -1451,6 +1451,13 @@ class PhiParser:
                         "yes-or-no questions",
                         opener,
                     )
+                if inner_words & {"no", "su"}:
+                    self._error(
+                        "PHS087",
+                        "phe ... pho embeds a question; a command or a wish is "
+                        "quoted with sha ... sho",
+                        opener,
+                    )
             if kind == "tha":
                 inner_words = self._direct_frame_words(opener, closer)
                 if "re" in inner_words:
@@ -1773,7 +1780,11 @@ class PhiParser:
                     "relative clause with nai describes a noun",
                     following,
                 )
-            if word == "ko" and (plain(following) in numeral or plain(following) == "lo"):
+            if word == "ko" and (
+                plain(following) in numeral
+                or plain(following) in {"lo", "ria"}
+                or lexicon.pos(plain(following)) == "quantifier"
+            ):
                 self._error(
                     "PHS111",
                     "Slot 2 nesting is ku > me/li > ha/ra > quantity > ko > degree > target",
@@ -1972,6 +1983,48 @@ class PhiParser:
                         before[reciprocal],
                     )
         if before and not allow_gap and not command:
+            # riso brings no plurality, so its subject shows its own: lo, a
+            # count above one, a quantifier, or joined nouns. A bare noun or
+            # a singular possessed noun does not take it.
+            start = 1 if plain(before[0]) == "tu" and len(before) > 1 else 0
+            opening = plain(before[start])
+            mutual = next(
+                (
+                    position
+                    for position, index in enumerate(before)
+                    if position > start and plain(index) == "riso"
+                ),
+                None,
+            )
+            if (
+                mutual is not None
+                and opening not in lexicon.prepositions
+                and opening not in TEMPORAL_NP_RELATORS
+                and opening != "misa"
+            ):
+                subject = []
+                for index in before[start:mutual]:
+                    word = plain(index)
+                    if word in {"ku", "misa"} or word in lexicon.prepositions:
+                        break
+                    subject.append(index)
+                words = [plain(index) for index in subject]
+                counted = [word for word in words if word in NUMERAL_DIGITS or word in NUMERAL_SCALES]
+                plural = (
+                    "lo" in words
+                    or any(word in COORDINATORS for word in words)
+                    or any(lexicon.pos(word) == "quantifier" for word in words)
+                    or len(counted) > 1
+                    or any(word not in {"ta", "mu"} for word in counted)
+                )
+                lone_pronoun = len(subject) == 1 and opening in singular
+                if subject and not plural and not lone_pronoun:
+                    self._error(
+                        "PHS139",
+                        "riso needs a subject that is said plural: lo, a count above "
+                        "one, a quantifier, or joined nouns",
+                        before[mutual],
+                    )
             # A feeling that is a noun is felt, not been (canon, States are
             # worn, sensations are felt). The bar is on a person: a pronoun
             # or a name, with or without an opener or a describer between
@@ -1990,7 +2043,8 @@ class PhiParser:
                 for index in rest[:person]
             )
             if (
-                predicate == "nai"
+                predicate in PREDICATIVE_VERBS
+                and "ka" not in slot1_words
                 and plain(before[-1]) in lexicon.felt_nouns
                 and is_person
                 and all(
@@ -1999,8 +2053,8 @@ class PhiParser:
             ):
                 self._error(
                     "PHS140",
-                    f"'{plain(before[-1])}' is felt with phaelo; a person is not "
-                    "their feeling",
+                    f"'{plain(before[-1])}' is felt with phaelo; a person neither is "
+                    "nor becomes their feeling",
                     before[-1],
                 )
 
@@ -2073,7 +2127,9 @@ class PhiParser:
                 )
             )
         if allow_gap and subject_said:
-            marked_object = any(plain(index) == "ku" for index in before)
+            marked_object = (
+                any(plain(index) == "ku" for index in before) and not causative
+            )
             stranded = False
             for position, index in enumerate(top_level):
                 if plain(index) in lexicon.prepositions:
@@ -2443,10 +2499,12 @@ class PhiParser:
         for offset in range(len(words) - 1):
             # ko mo would differ from the superlative mo ko by order alone
             # (canon, The superlative).
-            if words[offset : offset + 2] == ["ko", "mo"]:
+            if words[offset : offset + 2] == ["ko", "mo"] or words[
+                offset : offset + 3
+            ] in (["ko", "ru", "mo"], ["ko", "la", "mo"]):
                 self._error(
                     "PHS126",
-                    "ko does not stand directly before mo; the superlative "
+                    "ko does not stand before a comparison; the superlative "
                     "is mo ko, and focus goes on the thing compared",
                     run[offset],
                 )

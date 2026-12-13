@@ -1248,8 +1248,7 @@ class SentenceParserTest(unittest.TestCase):
             "misa mua whomu manolu.",
             "misa reshi thalo.",
             "thia misa nosa nulae.",
-            # a bare noun may be plural, and several are commanded with lo thia
-            "shia melu riso lothea.",
+            # several are commanded with lo thia
             "lo mia riso lothea.",
             "no lo thia riso naphe.",
             # a stranded preposition before another adjunct
@@ -1443,6 +1442,71 @@ class SentenceParserTest(unittest.TestCase):
                 codes = [item.code for item in result.advisories]
                 self.assertNotIn("PHL008", codes)
                 self.assertNotIn("PHL009", codes)
+
+    def test_the_rarer_edges_each_have_one_rule(self):
+        valid = (
+            # riso has a subject that is said plural
+            "lo miona riso lothea.",
+            "ri miona riso lothea.",
+            "ta shao miona riso lothea.",
+            "sheloi miona riso lothea.",
+            "phao nela lopia riso lothea.",
+            "mia lo melu riso lothea.",
+            "lo miona lue riso to shonela.",
+            "mia tha lo lopia ku riso nila tho pilewha.",
+            # a feeling begins with pa phaelo, and shea is a condition too
+            "mia kipona pa phaelo.",
+            "mia shea kelu.",
+            "ne siora kipona whalo nai.",
+            "phao kipona nai.",
+            # focus goes on the thing compared or counted
+            "ha ru mo whelao nai.",
+            "sheloi ko miona shua.",
+            "thia ria shelu phelu.",
+            # a count or a quantifier may stand with no noun
+            "ha ri shua.",
+            "soli shua.",
+            "ri himo shua.",
+            "mia li ha ri shelu theo.",
+            # under ka the head of a relative clause still has a role
+            "whu mia ka nulae lopia ha nai.",
+            "whu lopia ku shelu ka theo phao ha nai.",
+            "whu tu phao ku shelu ka theo lopia ha nai.",
+            # hu opens the verb phrase after a stranded preposition
+            "whu mia mua hu sheramu thalo shelira whalo nai.",
+            # a quotation names an event noun, and a question frame holds a question
+            "sha lia sho remo whelao nai.",
+            "mia phe shia so shua pho to thilou.",
+            "misa thia nila.",
+            "lila mia tei pheralu lumae mua whomu manolu mia nuola pilewha.",
+        )
+        for text in valid:
+            with self.subTest(text=text):
+                self.assertValid(text)
+        invalid = (
+            ("miona riso lothea.", "PHS139"),
+            ("sila riso panoru.", "PHS139"),
+            ("shia melu riso lothea.", "PHS139"),
+            ("ta miona riso lothea.", "PHS139"),
+            ("mia kipona kelu.", "PHS140"),
+            ("ne siora kipona kelu.", "PHS140"),
+            ("ha ko ru mo whelao nai.", "PHS126"),
+            ("ha ko la mo whelao nai.", "PHS126"),
+            ("ko sheloi miona shua.", "PHS111"),
+            ("lo miona ko sheloi nai.", "PHS111"),
+            ("thia ko ria shelu phelu.", "PHS111"),
+            ("mia phe no whepu pho to thilou.", "PHS087"),
+            ("mia phe su shia shua pho to thilou.", "PHS087"),
+            ("shia tha lu pheralu lepa. no whepu tho to haolu.", "PHS087"),
+            ("mia whu so hi shua miona to nila.", "PHS138"),
+            ("whu mia mua sheramu thalo shelira whalo nai.", "PHS137"),
+            ("lila mia tei pheralu to te lepa mua whomu manolu mia nuola pilewha.", "PHS132"),
+            ("himo shua.", "PHS135"),
+            ("mia li ri shelu theo.", "PHS134"),
+        )
+        for text, code in invalid:
+            with self.subTest(text=text):
+                self.assertInvalid(text, code)
 
     def test_a_frame_before_a_noun_gives_its_content(self):
         for text in (

@@ -173,7 +173,6 @@ PHL003	phaelo	texts/news_from_nowhere/chapter_02.md	1	mia sha mia tha lo miona l
 PHL003	phoa	texts/news_from_nowhere/chapter_03.md	1	re mia ha ho phoa.
 PHL003	phoa	texts/news_from_nowhere/chapter_03.md	1	seu lo mia me ha phoa.
 PHL003	remo	texts/news_from_nowhere/chapter_03.md	1	mia ha ke remo.
-PHL003	remo	texts/news_from_nowhere/chapter_03.md	1	ne kulo sha thia ha shewho remo.
 PHL003	remo	texts/news_from_nowhere/chapter_03.md	1	shia sha thia phe mia ria torua phelu pho remo.
 PHL003	ria	book/00_the_boatman.md	1	mia sha ria.
 PHL003	ria	short_road.md	1	mia sha ria.

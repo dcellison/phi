@@ -581,7 +581,7 @@ mia ko lothea shelomu.
 1SG FOC love understand.
 (I understand *love* [specifically, not other things].)
 ```
-**Note**: `ko` does not stand directly before `mo`, which would differ from the superlative `mo ko` by order alone. Focus on a comparison goes on the thing compared: `ha ko lohau sheo ra lohau mo whalo nai.` (It is this dog that is larger than that dog.)
+**Note**: `ko` does not stand before a comparison, with or without `ru` or `la`: `ko mo` would differ from the superlative `mo ko` by order alone. Nor does it stand on a quantity: before a numeral, a quantifier, or `ria` it is refused, and the focus falls on the noun (`sheloi ko miona shua.`, it is people who come in numbers). Focus on a comparison goes on the thing compared: `ha ko lohau sheo ra lohau mo whalo nai.` (It is this dog that is larger than that dog.)
 
 ### Addition and restriction
 
