@@ -89,6 +89,8 @@ Except has no word of its own because `li` already draws the fence. Only the par
 | only if | `lu` with both sentences negated | `lu thia ma naphe. mia ha so po ma phoa.` (If you do not help, I will not be able to do this.) |
 | even if | `shai`, with `po` in its clause | `shai pheralu po lepa lo mia so thalo.` (Even if it rains, we will walk.) |
 | whether or not | `lu`, the verb and its negation joined by `sola` | `lu pheralu lepa sola ma lepa. lo mia so thalo.` (Whether it rains or not, we will walk.) |
+| I wish it had, if only | `pula` with a `tha … tho` frame that keeps its tense | `mia tha mia to whepu tho pula.` (I wish I had gone.) |
+| if only, with what would have followed | the `lu he` pair | `lu he mia to whepu. mo whelao nai.` (Had I gone, it would be better.) |
 | as if | `phea` over a relative clause and its noun | `shia phea whu ha sano miona to haolu.` (They spoke like someone who knows this.) |
 | so much that | `ru` on the quality, then `thelao` | `peloru ru mioru to nai. thelao mia to seniku.` (The flower was very beautiful. So I smiled.) |
 | the more, the more | `mo` in both sentences of a `lu` pair | `lu thia mo riola. thia mo shonela.` (If you work more, you learn more.) |

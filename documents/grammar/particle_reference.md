@@ -81,7 +81,7 @@ COND IRR 1SG PST help. 3SG PST NEG go.
 ### `su` - Optative Marker (OPT)
 **Function**: Announces a wish, hope, or prayer
 **Position**: Sentence-initial only
-**Tense**: none. A wish carries no `to` or `so`, as a command carries none; a time phrase says when (`su pheralu pheo teku shemu lepa.`, may rain fall soon). Aspect, voice, and `ma` stand, and a wish takes no evidential.
+**Tense**: none. A wish carries no `to` or `so`, as a command carries none; a time phrase says when (`su pheralu pheo teku shemu lepa.`, may rain fall soon). Aspect, voice, and `ma` stand, and a wish takes no evidential. A wish that the past had been otherwise takes the verb `pula` with a tensed frame: `mia tha mia to whepu tho pula.` (I wish I had gone.)
 **Example**:
 ```
 su sila towhe nai.

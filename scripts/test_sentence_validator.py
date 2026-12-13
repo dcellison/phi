@@ -969,6 +969,10 @@ class SentenceParserTest(unittest.TestCase):
             "su whu mia to nila miona towhe nai.",
             "su mia tha shia to shua tho sano.",
             "su lao pheralu to lepa lo shiro thuroa.",
+            # a wish about the past is pula with a tensed frame
+            "mia tha mia to whepu tho pula.",
+            "mia tha pheralu to ma lepa tho pula.",
+            "lu he mia to whepu. mo whelao nai.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
