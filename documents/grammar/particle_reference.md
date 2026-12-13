@@ -321,7 +321,7 @@ An evidential gives the source of a claim, so it does not stand where nothing is
 
 A future event has not yet been witnessed, so `hi` has no source to claim beside `so`. A prediction from present signs takes `ke`, a forecast received from someone takes `ti`, and an expectation from the usual pattern takes `ho`: `pheralu so ho lepa.` (Rain will fall, I expect.)
 
-A speaker's own feeling is ordinarily unmarked: `mia ku siora phaelo.` (I feel joy.) An adjective state felt as its quality noun takes `ku`, since a bare adjective directly before the verb can be heard as manner (canon: *An adjective state may be felt as its quality noun*). `ke` or `ti` fits when the speaker reasons from bodily signs or repeats what someone else said about them. `hi` is possible and claims only that the feeling is felt at first hand, which the unmarked sentence seldom needs to add.
+A speaker's own feeling is ordinarily unmarked: `mia ku siora phaelo.` (I feel joy.) An adjective state felt as its quality noun takes `ku`, since a bare adjective directly before the verb can be heard as manner (canon: *An adjective state may be felt as its quality noun*). `ke` or `ti` fits when the speaker reasons from bodily signs or repeats what someone else said about them. `hi` does not stand there: a feeling of one's own is felt and not witnessed, and the plain sentence already speaks at first hand. The same holds in a question put to the one who feels (`re thia kipona phaelo.`, do you feel pain?). `hi` stands for what a speaker saw of someone else: `shia kipona hi phaelo.`
 
 ### Modality Particles
 

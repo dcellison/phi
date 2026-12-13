@@ -960,6 +960,29 @@ class SentenceParserTest(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertInvalid(text, "PHS125")
 
+    def test_a_feeling_of_ones_own_is_not_witnessed(self):
+        for text in (
+            "mia ku siora phaelo.",
+            "mia kipona ke phaelo.",
+            "mia kipona ti phaelo.",
+            "shia kipona hi phaelo.",
+            "re shia kipona hi phaelo.",
+            "re thia kipona phaelo.",
+            "ne sulae tha mia kipona hi phaelo tho to haolu.",
+            "mia pheralu to hi nila.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        for text in (
+            "mia kipona hi phaelo.",
+            "mia ku siora hi phaelo.",
+            "lo mia kipona to hi phaelo.",
+            "tu mia kipona hi phaelo.",
+            "re thia kipona hi phaelo.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS145")
+
     def test_a_wish_carries_no_tense(self):
         for text in (
             "su shea shua.",
