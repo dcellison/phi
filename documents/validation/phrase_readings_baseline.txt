@@ -108,8 +108,8 @@ manual/part5_complex/ch19_subordinate_clauses/03_speech.md	10	1	1	0	0	2	1	0	0
 manual/part5_complex/ch19_subordinate_clauses/04_adverbial_clauses.md	20	5	7	14	0	3	1	0	0
 manual/part5_complex/ch20_relative_clauses/01_introduction.md	2	0	0	0	0	0	0	0	0
 manual/part5_complex/ch20_relative_clauses/02_relativizer_whu.md	4	2	2	0	1	0	0	0	0
-manual/part5_complex/ch20_relative_clauses/03_headed_relative_clauses.md	11	7	7	0	3	2	0	0	0
-manual/part5_complex/ch20_relative_clauses/04_headless_relative_clauses.md	6	1	1	0	1	0	0	0	0
+manual/part5_complex/ch20_relative_clauses/03_headed_relative_clauses.md	17	9	9	0	3	1	0	0	0
+manual/part5_complex/ch20_relative_clauses/04_headless_relative_clauses.md	9	3	3	0	2	0	0	0	0
 manual/part6_mastery/ch21_social_context/01_the_vocative_kona.md	6	0	0	0	0	0	0	0	0
 manual/part6_mastery/ch21_social_context/02_politeness_pi.md	2	0	0	1	0	0	0	0	0
 manual/part6_mastery/ch21_social_context/03_the_honorific_system.md	5	0	0	0	0	0	0	0	0

@@ -1,8 +1,8 @@
 # Describing within
 
-A single adjective cannot identify everything a conversation may need. Sometimes the useful description is a whole event: the flower that I saw or the person who came yesterday. A relative clause lets that event modify a noun.
+A garden in early summer holds more flowers than anyone has adjectives for. Yesterday you stopped at one of them, by the wall, and today you want to say something about that flower and no other. "The beautiful flower" will not find it, because the garden is full of those. What picks it out is something that happened: you saw it.
 
-English usually puts the description after its noun. Phi puts the relative clause first and opens it with **whu**.
+A relative clause lets an event of that kind describe a noun: the flower that I saw, the person who came yesterday. English usually puts the description after its noun. Phi puts the relative clause first and opens it with **whu**.
 
 ## From adjective to clause
 
@@ -28,4 +28,4 @@ REL 1SG PST see flower beautiful be. grow.
 (The flower that I saw is beautiful. It grows.)
 ```
 
-The omitted subject of **thuroa** is recovered from context. This is the same topic-drop available after any established subject; the relative clause has merely supplied a particularly detailed one.
+The omitted subject of **thuroa** is the subject of the sentence before it, the flower, description and all. This is the same topic-drop available after any established subject; the relative clause has merely supplied a particularly detailed one. Having found the flower once, you do not have to find it again.

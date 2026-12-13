@@ -528,6 +528,65 @@
           "finding": "`kona ni moli.` was meant as dear Moli. One reader took it so at 75 percent and one took `moli` as the adjective, dear gentle one, with the name as the second reading. The first reader also noted that the entry for `kona` requires `ne` before a name, which is the entry left behind by D208."
         }
       ]
+    },
+    {
+      "id": "pilot_manifesto_d216",
+      "label": "Pilot of the sweep on one certified text",
+      "decision": "D216",
+      "units": 38,
+      "read": "The pilot of the sweep revised 27 of the 38 units of one certified translation under the rulings of November and December 2026, in a working view outside the repository. A fresh source-blind context derived English for the 27 changed units, and a second read the audit queue of 23 units drawn from all 38. The two agreed on nearly every structure. Where an opener had been added the marked division was read as meant: eight clauses that had divided in four to twenty ways were read one way by both. `to te` was read as no longer, `phoe nosa` with `ki` as already, `tasa` as other, `hanelo`, `tiliku`, `hosala`, and `sute` as meant, and `ta theali keiro ma nai` as there is no single fitting way, with not even one as the weaker reading. What the readers found wrong is entered below; none of it is repaired yet, and the published text is unchanged.",
+      "findings": [
+        {
+          "cause": "other",
+          "count": 3,
+          "finding": "`li` with a negated verb. `li lo teoki henoi ma nai`, `shia li lo nophi ma reo`, and `ha molei li tha … tho ma sone` were meant as not only (warnings alone are not enough; it does not mean stories alone; it does not value that alone). By the ruled reading of `li X … ma V`, all but X, each says the opposite: X is the one thing that is not. Both readers gave the meant reading in English and flagged that the rule gives the other. Phi has no agreed form for not only."
+        },
+        {
+          "cause": "role",
+          "count": 6,
+          "finding": "A relative clause whose head has no role in it. `lo whu miona meloa keiro` (the ways in which people persevere), `whu lo miona miso thelima keiro`, `whu lo miona lothea keiro`, `lo whu roe … phue phoa keiro`, and two clauses on `punoa` (the society in which …) leave the head no subject, object, or preposition's object; the preposition canon says is never dropped is absent. `whu lo miona lothea keiro` by rule is the ways that people love. The readers took the meant sense and said it was by sense and not by rule. The parser accepts all six."
+        },
+        {
+          "cause": "attachment",
+          "count": 4,
+          "finding": "A bare word directly before the verb with no Slot 1 particle and no `hu`: `nuawhe pharune`, `phisoe howhela`, `phisoe hinolu`, `thua phanuli`. Each was read as manner, and each reader noted that the word could close the object instead (adapt their creativity; receive the creativity of new purposes)."
+        },
+        {
+          "cause": "attachment",
+          "count": 4,
+          "finding": "Four clauses of several nouns left bare where neighbouring clauses had `ku` were each given two or three divisions: `ha moenu phiora lo punoki karami rilano`, `ha moenu luera whireo wheni ma lomare`, `ha moenu whu se nila senalu lo newhu thena po pharune`, and the long object of `sone`."
+        },
+        {
+          "cause": "attachment",
+          "count": 2,
+          "finding": "A prepositional phrase inside a noun phrase. `lo pai sila keiro` (ways near the community, for local) and `phea muila patoku muralo mioru` were read by sense; both readers noted that the references give a prepositional phrase only the adjunct slot, and the second was given three divisions."
+        },
+        {
+          "cause": "attachment",
+          "count": 2,
+          "finding": "`ha moenu lo nophi moenu nela sila rinoka ku kolo nai` was meant as this culture is equally a culture of stories and a community movement. Both read it as two things of this culture being equal to each other. And `tiu mo whelao muila` before `lo whu miona meloa keiro` was meant inside the relative clause (persevering toward a better earth); it stands in the main clause, and both read it there."
+        },
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "`ha porua heu whireo ma nai` was meant as this purpose is not in the far future. `heu` is the preposition far from, so by rule it is not far from the future, the opposite; the entry for `heu` also gives the phrase as the distant future. One reader followed the entry and one gave both."
+        },
+        {
+          "cause": "other",
+          "count": 3,
+          "finding": "Reach left unsaid. `se noporu nela lorima` has `se` once, and neither reader could say by rule that it reaches the second verb. `ma` with `theula` in the object (`theula rolia nela soliru ma rilano`) was read as not all and as none. And a particle or describer before the first of several `nela` conjuncts (`lo`, `newhu`, `phisoe`, `lo phirae`) may reach the rest or stop; both readers raised it in six units."
+        },
+        {
+          "cause": "referent",
+          "count": 3,
+          "finding": "`lo shia` after a sentence about villages and people was the villages or the people. `miso` in `lo miso ketora terura kealo keiro` was the clause subject (its own control systems) or the systems (systems that control themselves). `shia` after `ha moenu korua ku whireo lunale nai` was the heart, the vision, or the culture."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "`tha … tho sherewha` sets a statement frame before an event noun as its content. One reader noted that a frame before a noun is documented only for `sha … sho`."
+        }
+      ]
     }
   ]
 }
