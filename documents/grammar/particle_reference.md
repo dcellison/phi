@@ -230,6 +230,7 @@ Base:      thia nophi shelomu.      (You understand the story.)
 Causative: mia thia nophi ka shelomu. (I make you understand the story.)
 ```
 **Edges**: with three bare phrases before the verb, `ku` opens only the last. Where the causer and the one made to act are hard to tell apart, the caused event is said as a clause under `pilewha`: `phao tha lopia melu ku shelu theo tho pilewha.` (The parent has the child's friend read the book.) With a verb that takes no object, the one made to act takes `ku`: `wheo ku melu lopia ka nulae.` (The elder puts the friend's child to sleep.)
+**Manner**: a manner word after `ka` describes the verb it stands before, which is what the one made to act does: `mia ku lopia to ka sheramu whepu.` (I made the child go slowly.) How the causing was done goes outside the verb phrase: `mia roe sheramu keiro ku lopia to ka whepu.` (By a slow way I made the child go.)
 **Combinations**: the voice pair is fixed `se ka` (`lopia se ka nulae.`, the child is made to sleep). Under it the caused verb keeps its own object or complement, which `ku` may open (`lopia ku shelu se ka theo.`, the child is made to read the book); with modals, voice precedes modality (`ka na` must make, `ka po` can make); `ka ma` denies the causation itself.
 
 ### Evidentiality Particles

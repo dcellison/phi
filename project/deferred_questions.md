@@ -21,7 +21,7 @@ After the ten leading recommendations of the December 2026 assessment were done 
 3. **The seventeen sentences that canon forbids and the parser accepts.** Done for the structural ones (D208): the parser now refuses a tense in a `lila` clause, `miso` or `riso` as a subject and `lo riso`, `li` on a quantity, a classifier with no numeral, `misa` ahead of an explicit subject, `ko` before a numeral, and a relative clause that leaves its head no role, and it advises on a pronoun standing as a second bare phrase before an intransitive verb. By the maintainer's ruling an honorific may stand without `ne`, so that case is lawful. The rest were enforced in D209 at the maintainer's word: malformed numerals and two quantities with no `nela`, `riso` with a lone singular pronoun as subject, `hi` beside `so`, a person predicated with `nai` on a noun that is felt, and an advisory for a noun after a fronted time phrase.
 4. **The sweep of texts and teaching pages**, which is his to open. The lists below are its scope, and *What the primer is for* is its plan for the primer.
 
-On 2026-12-12 the maintainer asked whether the language was ready for the sweep. A reading of the log found four items that D196 had left "for a ruling or a later pass" and that this ledger had never held. Three were ruled that day (D210): a person's living parts take `himo`, `he` is the speaker's stance, and the interjection entries say nothing about length. The fourth is *Reference pages for the class rules, valency, and the interjections*, below. Two further steps were proposed before the sweep. The first, a fresh reading of what changed in D192 to D210, was run on 2026-12-12 at his word, and *The independent check of 2026-12-12* below holds what it found. The second, a pilot of one certified text and one manual chapter, was run on 2026-12-12 at his word (D216); *The pilot of 2026-12-12* below holds what it found, and D217 records his rulings on the four questions it raised, and D218 the finished text.
+On 2026-12-12 the maintainer asked whether the language was ready for the sweep. A reading of the log found four items that D196 had left "for a ruling or a later pass" and that this ledger had never held. Three were ruled that day (D210): a person's living parts take `himo`, `he` is the speaker's stance, and the interjection entries say nothing about length. The fourth is *Reference pages for the class rules, valency, and the interjections*, below. Two further steps were proposed before the sweep. The first, a fresh reading of what changed in D192 to D210, was run on 2026-12-12 at his word, and *The independent check of 2026-12-12* below holds what it found. The second, a pilot of one certified text and one manual chapter, was run on 2026-12-12 at his word (D216); *The pilot of 2026-12-12* below holds what it found, and D217 records his rulings on the four questions it raised, D218 the finished text, and D219 the rulings on the ten edges its readers raised.
 
 ## The independent check of 2026-12-12
 
@@ -121,18 +121,23 @@ What it showed for the sweep:
 - **Left as the language's ordinary composition:** noun stacks built on event nouns (`punoa karami`, `keli ketora terura`, `thesori somaki sano wheni nophi`), `shia` after a possessed subject, and `mo` with no standard said. The readers reported them in most units and read them by sense.
 - **The fixed forms that settled a reading each time:** a relative clause in place of a stack (`lo whu ku sheloi panuri phelu miona`), the caused event as a clause under `pilewha`, a frame before `porua` with `phelu` for a purpose, a frame under `no wheni` for a scene to imagine, and a stranded preposition directly before `ku`.
 
-Edges the readers raised that no rule states. None blocked the text, and each is to be put singly with the rest of the edges above:
+The ten edges the readers raised were ruled on 2026-12-13 (D219), and none is open. Six were put to the maintainer singly and he took the recommended answer on each; four were already decided by rules canon has and are now said there.
 
-- whether an adjective stands before a relative clause or between the clause and its head (the manual teaches the second, and the text now follows it);
-- a possessor before a `whu` clause (`ha moenu whu se nila senalu`);
-- `me` directly before a frame opener (`shia me phe … pho sone`);
-- whether nouns joined with `nela` may together describe a noun that follows the last of them;
-- what a manner word describes under `te ka`;
-- one preposition over two joined nouns (the text repeats it);
-- a stranded preposition directly before another preposition;
-- a `tha … tho` frame as the complement of `nai` with a subject said;
-- `li` on a predicate adjective beside `po`;
-- an event noun that keeps a prepositional phrase, standing as the complement of `nai`, which cannot be told from a prepositional complement and cannot take `ku` (`nu ri keiro whuo soliru liona nai`).
+- A prepositional phrase is an adjunct of its clause with no exception: the exception D217 made for an event noun is withdrawn, and an event with a circumstance of its own takes a describer, a relative clause, or a frame.
+- The joiners join whole phrases and never the describers inside one; two describers of one noun stack. Joined nouns do not together describe a noun that follows them.
+- A manner word under `ka` describes the caused event, the verb it stands before.
+- A frame directly before `nai` stands with no subject; to say what a thing is, the frame goes before the noun (PHS144).
+- A stranded preposition is the last adjunct, directly before `ku` or the verb phrase (PHS137).
+- The relative clause stands first in its noun phrase, before any adjective (PHL008).
+- Said as wording: a possessor stands before a `whu` clause as before any possessed phrase; `me` or `li` stands before a frame's opener; a preposition takes one object phrase, which may be joined; `li` leaves a modal on the verb alone.
+
+### Text lines the checks of D219 report
+
+The order ledger lists them under two new codes, and each waits for the sweep. A certified text needs fresh source-blind derivation under D102 when its line changes.
+
+- An adjective directly before `whu` (PHL008): `texts/news_from_nowhere/chapter_01.md` (`mua nirelo whu … lokue`), `chapter_02.md` (`laeno whu … haolu`), `chapter_03.md` (`roe ralu whu … miona`), `chapter_05.md` (`ta whalo whu … lorima`).
+- Two adjectives joined before a noun (PHL009): `texts/news_from_nowhere/chapter_01.md` (two lines), `chapter_02.md` (two), `chapter_03.md`, `chapter_04.md`; `texts/tao_te_ching.md` (two); `texts/velveteen_rabbit.md`.
+- Not seen by any check and found by reading: a prepositional phrase meant as the adjunct of an event noun, and two nouns joined before a third that both were meant to describe.
 
 ### Text lines the checks of D217 report
 

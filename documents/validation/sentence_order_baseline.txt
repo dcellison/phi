@@ -26,6 +26,12 @@
 #         entry's valency is wrong.
 # PHL007  a word stands directly beside itself. Canon bars it. Every line with
 #         this code is a known fault awaiting repair.
+# PHL008  an adjective stands directly before whu. A noun's relative clause
+#         comes first, then its adjectives, then the noun. The order stands
+#         when the adjective is a quality noun that ends the phrase before.
+# PHL009  two adjectives are joined before a noun. A joiner joins whole
+#         phrases, so the first adjective stands alone as a quality; two
+#         describers of one noun stack with no joiner.
 #
 # Columns: code, flagged word, file, occurrences in that file, sentence.
 
@@ -287,3 +293,16 @@ PHL007	shia	texts/velveteen_rabbit.md	1	shia shia to ru kema lothea.
 PHL007	thia	texts/gibran/on_giving.md	1	lu thia thia naseru mi thesue theonu.
 PHL007	thia	texts/velveteen_rabbit.md	1	shia sha thia thia serao ne tupiwha na phelu sho to haolu.
 PHL007	tupiwha	texts/velveteen_rabbit.md	1	lo shia phea ne tupiwha tupiwha to nai.
+PHL008	laeno	texts/news_from_nowhere/chapter_02.md	1	mia laeno whu kau mu thena whepu haolu to ma rinu.
+PHL008	nirelo	texts/news_from_nowhere/chapter_01.md	1	shia tha shia phea whu mua nirelo whu thoa lo kosha nai lokue nai miona nai tho to phaelo.
+PHL008	ralu	texts/news_from_nowhere/chapter_03.md	1	mia roe ralu whu nia kerou tomae sheramu thalo horae miona to nila.
+PHL008	whalo	texts/news_from_nowhere/chapter_05.md	1	sheno ta whalo whu phirae nomei phelu lorima nai.
+PHL009	laeno	texts/velveteen_rabbit.md	1	ha laeno nela shorui thimu to nai.
+PHL009	loshi	texts/news_from_nowhere/chapter_02.md	1	whekai ra loshi nela phenale menoa kire mua shia menoa me to nai.
+PHL009	nirelo	texts/news_from_nowhere/chapter_02.md	1	phirae nirelo nela phenale menoa kire mua shia lo mirae to nai.
+PHL009	nuelo	texts/news_from_nowhere/chapter_03.md	1	ta kire whalo nela theru nela nuelo nela kaelo telo whomu napa to nai.
+PHL009	seloi	texts/news_from_nowhere/chapter_01.md	1	whau shia ponu to tapu shia lo ru seloi nela kithela themone nela whireo nila to sahu.
+PHL009	tinako	texts/tao_te_ching.md	1	tinako nela kema noa mulu nai.
+PHL009	whaora	texts/news_from_nowhere/chapter_04.md	1	lona lokue mua whaora nela lorua senalu to se lorima.
+PHL009	whelao	texts/news_from_nowhere/chapter_01.md	1	whau shia nupira to phaelo shia sheloi ru whelao nela kithela themone to themio.
+PHL009	whuloe	texts/tao_te_ching.md	1	whuloe nela huwha noa raelu nai.

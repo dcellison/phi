@@ -27,19 +27,19 @@
       "path": "texts/solarpunk_manifesto.md",
       "status": "certified",
       "certification": {
-        "decision": "D218",
-        "pull_request": 808,
-        "certified_on": "2026-12-12",
+        "decision": "D219",
+        "pull_request": 809,
+        "certified_on": "2026-12-13",
         "unit_count": 38,
-        "phi_sha256": "d791073155112ca6457b09ddb0c48bb3a4eab24414efe98f04d7d57321a9734a",
-        "aligned_sha256": "cd46fc960541273b26224168b64b40a59f6ed401b37ec160129e4242bf025bfe",
+        "phi_sha256": "97dd929dde2bd6c3251f71985c251a5219f99e57714e94b0e7d8c22e76c18b5b",
+        "aligned_sha256": "56276ab085aab1020b9b4d40b441c775cf65da19e7b3233548a4dcf916b00321",
         "source_reconstruction": {
           "exact": true,
           "label": "solarpunk",
           "normalized_characters": 4538
         },
         "english_derivation": "fresh-source-blind-context",
-        "note": "D106 first certified this translation on 2026-08-02 in PR #694. D218 revised it as the pilot of the sweep, under the rulings of November and December 2026 and the four rulings of D217: 32 of the 38 units changed, and units 14, 15, 27, 28, 34, and 37 stand as D106 derived them. The Phi was frozen four times. After each freeze one fresh source-blind context derived English for the changed units and a second audited them from the Phi alone, eight contexts in all, and every finding was entered in the derivation ledger before its unit was repaired. The last pair found no breach of a rule and no reading that differed from the one meant. Two English lines were brought to one wording for the same Phi phrase, evidence-tested knowledge, which both the deriving and the auditing reader had given. The source citations are unchanged."
+        "note": "D106 first certified this translation on 2026-08-02 in PR #694. D218 revised it as the pilot of the sweep, under the rulings of November and December 2026 and the four rulings of D217: 32 of the 38 units changed, and units 14, 15, 27, 28, 34, and 37 stand as D106 derived them. The Phi was frozen four times. After each freeze one fresh source-blind context derived English for the changed units and a second audited them from the Phi alone, eight contexts in all, and every finding was entered in the derivation ledger before its unit was repaired. The last pair found no breach of a rule and no reading that differed from the one meant. Two English lines were brought to one wording for the same Phi phrase, evidence-tested knowledge, which both the deriving and the auditing reader had given. The source citations are unchanged. D219 on 2026-12-13 withdrew the exception that let an event noun keep a prepositional phrase, which unit 7 had used. That unit now says `nu ri keiro ku mawha soliru liona nai`; it was frozen again and read by two further fresh source-blind contexts, one deriving and one auditing, which gave the same reading and found no breach of a rule. The other 37 units stand as D218 and D106 derived them."
       }
     },
     {
