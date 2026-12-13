@@ -6,6 +6,8 @@ The Household and Daily Life module gives Phi speakers optional vocabulary for t
 
 The chapter table below introduces 30 roots. Current classifications and later source-led additions bring the learning list to 47 words; the complete list is under [Household and Daily Life in the module lexicon](../lexicon/by_module.md#household-and-daily-life).
 
+A short story set in such a house, [A Household's Day](../../../texts/small_stories/household_and_daily_life.md), puts about half of these words to work between one morning and the night that follows it.
+
 ## Core vocabulary used by the module
 
 The module words enter a crowded house. Phi already names the dwelling, its people and furnishings, the food on the table, and most of the work that makes those things last.

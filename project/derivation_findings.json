@@ -675,6 +675,40 @@
           "finding": "`mawha soliru liona` is a noun stack: living with no hope, where `mawha` belongs to `soliru` and the pair describes `liona`, or no life of hope, where `mawha` counts the whole. Both readers took the first, which the entry for `mawha` supports, and both reported the second as weaker. Left as it stands, as the ordinary composition of a stack."
         }
       ]
+    },
+    {
+      "id": "small_story_household_d226",
+      "label": "The first small story, Household and Daily Life",
+      "decision": "D226",
+      "units": 17,
+      "read": "An original Phi story of 31 sentences in 17 passages was frozen and read by two fresh source-blind contexts, one deriving English and one auditing. Both gave the same participants, attachments, and antecedents in every passage, and the auditing reader found no sentence that breaks a rule. Every `ku` was read as opening what it was meant to open, an object in fourteen clauses and the complement of `nai` in three, and `hu` before a describer and `manolu` was read as stays warm. What the readers reported is below, entered before the three passages concerned were changed. Three passages were repaired and frozen again, and a second pair of fresh contexts read them. Both gave the meant reading of every sentence and found no breach of a rule; the one thing both reported is the last entry below. That passage was frozen a third time and read by a last pair, who gave the same English, the grain that has been ground, and found nothing to report.",
+      "findings": [
+        {
+          "cause": "word sense",
+          "count": 2,
+          "finding": "Words used past their entries and repaired. `napuro` is whole grain, and the child sifting it before water, mixing, kneading, and baking read as flour that the Phi did not say; ground grain is `whu se kuremi napuro`. `phou` is defined as the lower position without contact, and a child under a blanket touches it; the blanket covers the child with `tawhemi`."
+        },
+        {
+          "cause": "word sense",
+          "count": 4,
+          "finding": "Words at the edge of their entries and left, each read as meant. `lerua` (exterior) stands with no possessor where its entry shows one, and context supplies the home. `ha whelotu` is the result noun of mix, the mixture, where the entry names only the act. `hasi` (wait) has the laundry as its subject, a figure. `temoe` (tend) takes hair as its object, which the entry for the comb expects and the verb's own entry does not list."
+        },
+        {
+          "cause": "attachment",
+          "count": 1,
+          "finding": "`whethate mua nosa kurathi nai` has no opener between the time phrase and the complement, where the three sentences like it have `ku`; a formal second division takes `nosa kurathi` as the place. `ku` is added."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "A seam between an entry and canon. The entry for `thinu` (put) gives the place where the thing comes to rest with `mua` or `nia`, while canon's *Motion and place* says `mua` is never a motion endpoint and the entry for `nia` says that with a motion verb it locates the movement. The auditing reader read the sentences as meant and reported the seam. Canon now says that a verb of coming to rest takes the place prepositions, as `kamo` does."
+        },
+        {
+          "cause": "time",
+          "count": 1,
+          "finding": "`whu se kuremi napuro` has no aspect in its relative clause, and an embedded clause counts its time from the sentence around it, so by rule the grain is being ground while the child sifts it. Both readers reported that ground grain, already ground, is `whu ki se kuremi napuro`. `ki` is added."
+        }
+      ]
     }
   ]
 }

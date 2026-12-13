@@ -8,7 +8,7 @@
 # The ledger is a measurement. It blocks no coinage.
 #
 # content words: 1231
-# never used: 156 (base 144, module 12)
+# never used: 153 (base 143, module 10)
 #
 # Columns: word, gloss, part of speech, modules (or base).
 
@@ -125,9 +125,7 @@ soaru	apologize	verb	base
 soki	settle	verb	base
 soleki	follow	verb	base
 soriu	yellow	adjective	base
-sotira	hang	verb	base
 suhari	saliva	noun	base
-sulime	oven	noun	household-and-daily-life
 sunoe	regenerate	verb	base
 supili	wrap	verb	base
 tamoha	thigh	noun	base
@@ -167,4 +165,3 @@ whenu	tonic	noun	medical-and-bodily-care
 whesho	locate	verb	base
 whesoma	mutual	adjective	base
 whilanu	dissolve	verb	base
-whilaru	comb	noun	household-and-daily-life
