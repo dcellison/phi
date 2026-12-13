@@ -14,7 +14,7 @@
   ],
   "description": "'misa' asks why something happens or holds. An answer may give a reason, cause, motive, or purpose. 'lao' (BECAUSE) can frame a causal reply; 'lila' (PURP) marks a purpose.",
   "articulatory_notes": "The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into stressed high front unrounded 'i'. Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into open central unrounded 'a'.",
-  "usage_notes": "'misa' follows an explicit subject and precedes every other adjunct or argument, any complement frame, the Slot 1 stack, and the predicate. If context permits topic-drop, it begins the remaining clause. It asks the question without 're' (Q). A content-question clause takes one gap-word.",
+  "usage_notes": "'misa' follows an explicit subject and precedes every other adjunct or argument, any complement frame, the Slot 1 stack, and the predicate. If context permits topic-drop, it begins the remaining clause. It asks the question without 're' (Q). A content-question clause takes one gap-word. No subject follows 'misa', so a bare phrase after it is the object: 'misa thia nila' asks why the one in view sees you, and 'thia misa nila' asks why you see.",
   "examples": [
     {
       "phi": "thia misa nuhemi.",
