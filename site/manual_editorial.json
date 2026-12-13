@@ -578,8 +578,12 @@
       "variant": "standard"
     },
     "manual/part7_reference/README.md": {
-      "shape": "h1;t2x9;f-;q-;u-;o-;r0",
+      "shape": "h1;t2x10;f-;q-;u-;o-;r0",
       "variant": "directory"
+    },
+    "manual/part7_reference/sound_illustration.md": {
+      "shape": "h1,2,2,2,2,2,2;t8x5,4x3,4x13,4x5,4x4,2x23;f-;q-;u-;o-;r0",
+      "variant": "standard"
     },
     "manual/part7_reference/core_words.md": {
       "shape": "h1,2,2,2;t3x100,3x150,3x250;f-;q-;u-;o-;r0",
