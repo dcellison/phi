@@ -73,6 +73,11 @@ jobs:
           python3 scripts/derivation_ledger.py --check
           python3 scripts/test_derivation_ledger.py
 
+      - name: Check the core word list and its deck
+        run: |
+          python3 scripts/generate_core_words.py --check
+          python3 scripts/test_core_words.py
+
       - name: Check generated reference is in sync with vocabulary
         run: |
           python3 scripts/generate_reference.py

@@ -146,6 +146,8 @@ Edit `project/content_vocabulary_decisions.json`, never the generated Markdown v
 
 `scripts/audit_attestation.py` writes `documents/validation/unused_words.txt`, the ledger of content words that no sentence has used outside their own entry (D168). `--output` rewrites it and `--check` runs in continuous integration; it is a measurement and blocks no coinage.
 
+`scripts/generate_core_words.py` writes `manual/part7_reference/core_words.md` and `core_words_deck.tsv`, the five hundred words used by the most works, in three bands that are alphabetical inside (D224). A work is counted once however many files it has, and the manual's reference part and the dictionary's own examples are not counted. Run it after any corpus or vocabulary change and commit the files when they move; `--check` is the form continuous integration runs.
+
 `scripts/derivation_ledger.py` writes `documents/evaluation/derivation_ledger.md` from `project/derivation_findings.json`: every finding a source-blind reader has exposed, sorted by cause, with a rate for every hundred units read (D176). Enter a finding before repairing it, in the pull request that certifies or repairs the text; `--write` regenerates the ledger and `--check` runs in continuous integration. It is a measurement and blocks nothing.
 
 `scripts/generate_reference.py` rebuilds:
