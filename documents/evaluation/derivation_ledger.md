@@ -54,7 +54,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | The forms of D208 to D210 | D211 | 12 |  |  | 4 |  | 1 |  |  | 5 | 41.7 |
 | Pilot of the sweep on one certified text | D216 | 38 | 6 | 3 | 12 |  | 1 | 7 |  | 29 | 76.3 |
 | The pilot's text, second reading | D218 | 38 | 5 | 3 | 11 |  | 10 | 5 |  | 34 | 89.5 |
-| **All runs** | | 2,391 | 26 | 78 | 45 | 6 | 68 | 47 | 10 | 280 | at least 11.7 |
+| One unit of the pilot's text after the edges were ruled | D219 | 1 |  |  | 1 |  |  |  |  | 1 | 100.0 |
+| **All runs** | | 2,392 | 26 | 78 | 46 | 6 | 68 | 47 | 10 | 281 | at least 11.7 |
 
 ## The findings
 
@@ -322,3 +323,11 @@ D218. After the rulings of D217 the working view of the pilot's text was revised
 | word sense | 5 | Words used past their entries, read by the entries. `towhe` is a state of wellbeing and stood twice as the manner well (`towhe kelitho`, `towhe noporu`). `phoa` is deliberate doing by someone and carried an act not yet named, with energy as its subject. `leo` marks placement and its entry says not rank, and it stood for rank between positions of authority. `liona` has a living thing as its subject and stood with a way. |
 | attachment | 2 | A relative clause before a two-noun head, `lo whu ku lo terura shelomu whalo silawho whemari`: the clause describes the members or the large villages, and both readers reported it. An event noun inside a noun phrase, `lo phenori phelu punoki`, is heard as the end of a clause. |
 | attachment | 2 | Two seams before `nai`, left unrepaired. `nu ri keiro whuo soliru liona nai`: the complement is the event noun with its adjunct, living without hope, or a prepositional complement, without a living of hope; an opener cannot mark the first, since `ku` does not stand before a preposition. Canon cites `whuo soliru liona` as living without hope, and both readers read it so. `theula karami noa kolo nai`: all positions of authority are equal, or all authority is equal in position; both readers gave the first, and the two come to the same claim. |
+
+### One unit of the pilot's text after the edges were ruled
+
+D219. D219 withdrew the exception that let an event noun keep a prepositional phrase, and unit 7 of *A Solarpunk Manifesto* had used it (`whuo soliru liona nai`). The unit was changed to `nu ri keiro ku mawha soliru liona nai`, frozen, and read by two fresh source-blind contexts, one deriving and one auditing. Both read the sentence as the second way is living with no hope, both took `ku` as opening the complement of `nai`, and neither found a breach of a rule.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| attachment | 1 | `mawha soliru liona` is a noun stack: living with no hope, where `mawha` belongs to `soliru` and the pair describes `liona`, or no life of hope, where `mawha` counts the whole. Both readers took the first, which the entry for `mawha` supports, and both reported the second as weaker. Left as it stands, as the ordinary composition of a stack. |

@@ -661,6 +661,20 @@
           "finding": "Two seams before `nai`, left unrepaired. `nu ri keiro whuo soliru liona nai`: the complement is the event noun with its adjunct, living without hope, or a prepositional complement, without a living of hope; an opener cannot mark the first, since `ku` does not stand before a preposition. Canon cites `whuo soliru liona` as living without hope, and both readers read it so. `theula karami noa kolo nai`: all positions of authority are equal, or all authority is equal in position; both readers gave the first, and the two come to the same claim."
         }
       ]
+    },
+    {
+      "id": "manifesto_unit7_d219",
+      "label": "One unit of the pilot's text after the edges were ruled",
+      "decision": "D219",
+      "units": 1,
+      "read": "D219 withdrew the exception that let an event noun keep a prepositional phrase, and unit 7 of *A Solarpunk Manifesto* had used it (`whuo soliru liona nai`). The unit was changed to `nu ri keiro ku mawha soliru liona nai`, frozen, and read by two fresh source-blind contexts, one deriving and one auditing. Both read the sentence as the second way is living with no hope, both took `ku` as opening the complement of `nai`, and neither found a breach of a rule.",
+      "findings": [
+        {
+          "cause": "attachment",
+          "count": 1,
+          "finding": "`mawha soliru liona` is a noun stack: living with no hope, where `mawha` belongs to `soliru` and the pair describes `liona`, or no life of hope, where `mawha` counts the whole. Both readers took the first, which the entry for `mawha` supports, and both reported the second as weaker. Left as it stands, as the ordinary composition of a stack."
+        }
+      ]
     }
   ]
 }

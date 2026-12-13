@@ -83,13 +83,13 @@ solarpunk: "We are solarpunks because optimism has been taken away from us and w
 ### 2. The other paths
 
 ```
-lao ri tasa keiro nai lo mia ha moenu whemari nai. ta keiro ku theloa rilano nai. nu ri keiro whuo soliru liona nai.
-BECAUSE two other way be PL 1SG PROX culture member be. one way OBJ truth refuse be. ORD two way WITHOUT hope live be.
-(Because there are two other ways, we are members of this culture. One way is the refusal of truth. The second way is living without hope.)
+lao ri tasa keiro nai lo mia ha moenu whemari nai. ta keiro ku theloa rilano nai. nu ri keiro ku mawha soliru liona nai.
+BECAUSE two other way be PL 1SG PROX culture member be. one way OBJ truth refuse be. ORD two way OBJ NONE hope live be.
+(Because there are two other ways, we are members of this culture. One way is the refusal of truth. The second is living with no hope.)
 solarpunk: "We are solarpunks because the only other options are denial or despair."
 ```
 
-**Notes:** Denial is a refusal of truth here. Despair is life without hope. Each phrase does the work this proposition asks of it; neither pretends to define the whole English concept.
+**Notes:** Denial is a refusal of truth here. Despair is living with no hope, where `mawha soliru` describes the living. Each phrase does the work this proposition asks of it; neither pretends to define the whole English concept.
 
 ### 3. The future at its core
 
@@ -407,7 +407,7 @@ ha moenu ku whireo lunale nela whu tha lo miona remo tho pilewha phenima thena n
 
 lao whirona lue lo mia to se pilu lo mia ha moenu whemari nai. lo mia tha lo mia ku ha whirona talome tho mesatu.
 
-lao ri tasa keiro nai lo mia ha moenu whemari nai. ta keiro ku theloa rilano nai. nu ri keiro whuo soliru liona nai.
+lao ri tasa keiro nai lo mia ha moenu whemari nai. ta keiro ku theloa rilano nai. nu ri keiro ku mawha soliru liona nai.
 
 ha moenu korua ku whireo lunale nai. shia ku whu theula miona po phoa mo ko whelao thena wheni. lo panuri mua ha whireo henoi nai. theula karami noa kolo nai. phenori seu miona ku pilora karami ma loa. theula miona phea whoeli lioru monaki ku miso nila. lo whu ku muila ma pesenu kenua se sephori. lo whu lue tholua lioru se phelure kenua te se sephori.
 

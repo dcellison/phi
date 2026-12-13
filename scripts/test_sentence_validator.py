@@ -1253,7 +1253,7 @@ class SentenceParserTest(unittest.TestCase):
             "lo mia riso lothea.",
             "no lo thia riso naphe.",
             # a stranded preposition before another adjunct
-            "whu tu mia mua nua melu to thalo shelira mioru nai.",
+            "whu tu mia nua melu mua to thalo shelira mioru nai.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
@@ -1379,6 +1379,70 @@ class SentenceParserTest(unittest.TestCase):
         ):
             with self.subTest(text=text):
                 self.assertInvalid(text, "PHS137")
+
+    def test_a_stranded_preposition_is_the_last_adjunct(self):
+        for text in (
+            "mia whu mia mua to thalo shelira lothea.",
+            "whu mia roe ku wholea kati kiru serao nai.",
+            "whu tu mia nua melu mua to thalo shelira mioru nai.",
+            "whu phenori seu miona mua ku karami loa punoa whalo nai.",
+            "whu lo miona ku mo sukima ka phaelo keiro whalo nai.",
+            "mia lue phou shoeka shua.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        for text in (
+            "whu tu mia mua nua melu to thalo shelira mioru nai.",
+            "whu phenori mua seu miona ku karami loa punoa whalo nai.",
+            "whu mia ku shelu theo miona ha nai.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS137")
+
+    def test_a_frame_before_nai_stands_with_no_subject(self):
+        for text in (
+            "tha pheralu ma lepa tho po nai.",
+            "mua nosa tha pheralu ma lepa tho po nai.",
+            "mia tha tu tha shia so ma shua tho po nai tho remo.",
+            "ha ku tha lo sila liona tho porua nai.",
+            "mia tha pheralu so lepa tho sano.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+        for text in (
+            "ha porua tha lo sila liona tho nai.",
+            "shia tha pheralu so lepa tho ma nai.",
+            "tu ha porua phe lo sila liona pho nai.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS144")
+
+    def test_describers_stand_after_the_clause_and_stack(self):
+        for text, code in (
+            ("mioru whu mia to nila peloru ha nai.", "PHL008"),
+            ("whalo nela theru whomu ha nai.", "PHL009"),
+            ("whalo nela ru theru whomu ha nai.", "PHL009"),
+        ):
+            with self.subTest(text=text):
+                result = self.assertValid(text)
+                self.assertIn(code, [item.code for item in result.advisories])
+        for text in (
+            "whu mia to nila mioru peloru ha nai.",
+            "whalo theru whomu ha nai.",
+            "shiro mioru nela whalo nai.",
+            "shia rashowhe nela kesu nai.",
+            "mia ku lopia to ka sheramu whepu.",
+            "nu ri keiro ku mawha soliru liona nai.",
+            "ha moenu whu se nila senalu mioru nai.",
+            "shia me tha pheralu so lepa tho sano.",
+            "mia roe kiru nela suro ku wholea kati.",
+            "shia li whirona po nai.",
+        ):
+            with self.subTest(text=text):
+                result = self.assertValid(text)
+                codes = [item.code for item in result.advisories]
+                self.assertNotIn("PHL008", codes)
+                self.assertNotIn("PHL009", codes)
 
     def test_a_frame_before_a_noun_gives_its_content(self):
         for text in (

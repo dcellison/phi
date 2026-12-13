@@ -134,6 +134,9 @@ ADVISORY_FRONTED_ADJUNCT = "PHL004"
 ADVISORY_PAST_CONDITION = "PHL005"
 ADVISORY_INTRANSITIVE_OBJECT = "PHL006"
 ADVISORY_REPEATED_WORD = "PHL007"
+ADVISORY_DESCRIBER_BEFORE_CLAUSE = "PHL008"
+ADVISORY_JOINED_DESCRIBERS = "PHL009"
+DEGREE_WORDS = frozenset({"ru", "la", "mi", "mo", "ko"})
 
 
 @dataclass(frozen=True)
@@ -1833,6 +1836,45 @@ class PhiParser:
 
         self._validate_phrase_bars(top_level)
 
+        # A tha or phe frame directly before nai is the possibility frame and
+        # stands with no subject. "X is that ..." puts the frame before the
+        # noun whose content it gives (canon, A statement frame may give a
+        # noun its content).
+        if predicate == "nai" and before and plain(before[-1]) in {"tho", "pho"}:
+            openers = [
+                opener
+                for opener, closer in self.frame_close.items()
+                if closer == before[-1]
+            ]
+            earlier = [index for index in before if openers and index < openers[0]]
+            # tu directly before the opener marks the frame itself as the
+            # subject, which is what the possibility frame is.
+            if earlier and plain(earlier[-1]) == "tu" and earlier[-1] == openers[0] - 1:
+                earlier = earlier[:-1]
+            if earlier:
+                first = earlier[0]
+                if plain(first) == "tu" and len(earlier) > 1:
+                    first = earlier[1]
+                head = first
+                if plain(head) in {"lo", "ha", "ra"} and head + 1 in earlier:
+                    head = head + 1
+                if (
+                    plain(earlier[0]) == "tu"
+                    or head in self.name_atoms
+                    or plain(head) in SUBJECT_PRONOUNS
+                    or plain(head) in SLOT2_NAME
+                    or (
+                        lexicon.pos(plain(head)) == "noun"
+                        and plain(head) not in lexicon.calendar_nouns
+                    )
+                ):
+                    self._error(
+                        "PHS144",
+                        "a frame directly before nai stands with no subject; to say what "
+                        "something is, the frame goes before the noun whose content it gives",
+                        openers[0],
+                    )
+
         # Neither miso nor riso ever supplies the subject (canon, miso and
         # riso beyond the object). In a relative clause the gap may be the
         # subject; in a command the subject is the one addressed; and a
@@ -2000,7 +2042,19 @@ class PhiParser:
         # unless a preposition is stranded: one whose object is missing, so
         # that the stack, the verb, ku, or another preposition follows it.
         subject_said = any(plain(index) == "tu" for index in before)
-        if allow_gap and intransitive and before and not subject_said:
+        causative = "ka" in {self._word(index) for index in slot1_indices}
+        object_marked = (
+            any(plain(index) == "ku" for index in before)
+            and not causative
+            and predicate not in PREDICATIVE_VERBS
+        )
+        if (
+            allow_gap
+            and (intransitive or object_marked)
+            and before
+            and plain(before[0]) != "ku"
+            and not subject_said
+        ):
             # With no tu, the clause still says its own subject when a bare
             # phrase opens it that is not an adjunct: a pronoun, a name, or
             # a noun that does not name a time.
@@ -2032,7 +2086,6 @@ class PhiParser:
                         following == predicate_index
                         or following in slot1_indices
                         or plain(following) == "ku"
-                        or plain(following) in lexicon.prepositions
                     ):
                         stranded = True
             if (intransitive or marked_object) and not stranded:
@@ -2644,6 +2697,42 @@ class PhiParser:
                         index,
                     )
                 )
+        # A relative clause stands first among a noun's describers (canon),
+        # so an adjective directly before whu is a noun in its own right or
+        # is out of place. And a joiner joins whole phrases, so two
+        # adjectives joined before a noun are a quality and a described
+        # noun, where two describers of one noun stack with no joiner.
+        pos = self.lexicon.pos
+        for index in range(len(self.tokens) - 1):
+            word = self._word(index)
+            if pos(word) != "adjective":
+                continue
+            if self._word(index + 1) == "whu":
+                found.append(
+                    Diagnostic(
+                        ADVISORY_DESCRIBER_BEFORE_CLAUSE,
+                        f"'{word}' stands directly before whu; a noun's relative clause "
+                        "comes first, then its adjectives, then the noun",
+                        index,
+                    )
+                )
+            if self._word(index + 1) in COORDINATORS:
+                cursor = index + 2
+                while cursor < len(self.tokens) and self._word(cursor) in DEGREE_WORDS:
+                    cursor += 1
+                if (
+                    cursor + 1 < len(self.tokens)
+                    and pos(self._word(cursor)) == "adjective"
+                    and pos(self._word(cursor + 1)) == "noun"
+                ):
+                    found.append(
+                        Diagnostic(
+                            ADVISORY_JOINED_DESCRIBERS,
+                            f"'{word}' is joined to a described noun and stands alone as a "
+                            "quality; two describers of one noun stack with no joiner",
+                            index,
+                        )
+                    )
         return self._deduplicate(sorted(found, key=lambda item: item.token_index))
 
     def _advise_core_clause(

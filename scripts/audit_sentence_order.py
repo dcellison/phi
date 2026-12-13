@@ -11,7 +11,9 @@ sentences are past with no ro, which reads as "if" and is wrong for a single
 past occasion. PHL006 marks ku or passive se on a verb whose entry says it is
 intransitive, where either the clause or the entry is wrong. PHL007 marks a word
 standing directly beside itself, which canon bars and which has no second
-reading.
+reading. PHL008 marks an adjective directly before whu, and PHL009 two
+adjectives joined before a noun; each is right only when the first adjective is
+a noun in its own right.
 
 The committed ledger records the candidates already seen. Continuous
 integration regenerates it and fails on any difference, so a new candidate
@@ -59,6 +61,12 @@ HEADER = """\
 #         entry's valency is wrong.
 # PHL007  a word stands directly beside itself. Canon bars it. Every line with
 #         this code is a known fault awaiting repair.
+# PHL008  an adjective stands directly before whu. A noun's relative clause
+#         comes first, then its adjectives, then the noun. The order stands
+#         when the adjective is a quality noun that ends the phrase before.
+# PHL009  two adjectives are joined before a noun. A joiner joins whole
+#         phrases, so the first adjective stands alone as a quality; two
+#         describers of one noun stack with no joiner.
 #
 # Columns: code, flagged word, file, occurrences in that file, sentence.
 """

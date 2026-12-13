@@ -120,6 +120,8 @@ mia she croissant sho napa to nuola.
 **Position**: `tha` opens the embedded statement; `tho` closes it. The main verb follows `tho`.
 **Structure**: `[Subject] tha [Embedded statement] tho [Main verb]`
 
+**`me` and `li` before a frame.** A frame is a phrase, and `me` or `li` that belongs to it stands before the opener: `shia me tha pheralu so lepa tho sano.` (They know, too, that rain will fall.)
+
 **Before a noun.** A frame directly before a noun says what that noun holds: `lo mia tha lo shia henoi ma nai tho sherewha ma panoru.` (We do not support the claim that they are not enough.) `mia tha pheralu so lepa tho sukima phaelo.` (I feel the fear that rain will fall.) `phe … pho` does the same for a question.
 
 **`tho` is required.** Because Phi's SOV word order places the main verb after the complement clause, `tho` is needed to mark where the embedded clause ends and the main verb begins. Without it, two adjacent verbs would be ambiguous.
@@ -148,7 +150,7 @@ mia tha thia tha shia to whepu tho phaelo tho shelomu.
 (I understand that you feel that they left.)
 ```
 
-**A frame before `nai`**: a frame may stand with no subject before `nai`, which then asserts that the framed condition holds. With `po` on that outer `nai` it is the possibility frame, the settled way to say "may not" when the negative is what is possible:
+**A frame before `nai`**: a frame may stand with no subject before `nai`, which then asserts that the framed condition holds. With a subject it does not: to say what a thing is, the frame goes before the noun whose content it gives (`ha ku tha lo sila liona tho porua nai.`, this is the purpose that communities live). With `po` on that outer `nai` it is the possibility frame, the settled way to say "may not" when the negative is what is possible:
 ```
 tha shia so ma shua tho po nai.
 DECL.COMP 3SG FUT NEG come DECL.COMP.CLOSE POT be.

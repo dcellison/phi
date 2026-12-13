@@ -22,7 +22,7 @@ Certified: 8 of 10.
 | Document | File | State | Record |
 |---|---|---|---|
 | lothea thole — The Practice of Love | [metta_sutta.md](../../texts/metta_sutta.md) | Certified | D105; [PR #693](https://github.com/dcellison/phi/pull/693); 36 units |
-| sileta kenua whireo moenu lo sherewha: A Solarpunk Manifesto | [solarpunk_manifesto.md](../../texts/solarpunk_manifesto.md) | Certified | D218; [PR #808](https://github.com/dcellison/phi/pull/808); 38 units |
+| sileta kenua whireo moenu lo sherewha: A Solarpunk Manifesto | [solarpunk_manifesto.md](../../texts/solarpunk_manifesto.md) | Certified | D219; [PR #809](https://github.com/dcellison/phi/pull/809); 38 units |
 | nitho howheli nela sileta — The North Wind and the Sun | [north_wind_and_sun.md](../../texts/north_wind_and_sun.md) | Certified | D127; [PR #725](https://github.com/dcellison/phi/pull/725); 17 units |
 | theula miona — Article 1 of the Universal Declaration of Human Rights | [human_rights_article_one.md](../../texts/human_rights_article_one.md) | Certified | D108; [PR #697](https://github.com/dcellison/phi/pull/697); 2 units |
 | ta haluma — The Babel Text | [babel_text.md](../../texts/babel_text.md) | Certified | D109; [PR #698](https://github.com/dcellison/phi/pull/698); 9 units |
@@ -76,18 +76,18 @@ dfa6f19dfd9c69f922d98bd9817528a9fcd609213683d84977674488d0cb3d3c
 
 ### sileta kenua whireo moenu lo sherewha: A Solarpunk Manifesto
 
-D218 certified this document in [PR #808](https://github.com/dcellison/phi/pull/808) on 2026-12-12. The freeze contains 38 aligned Phi units, and its `solarpunk` citations reconstruct 4,538 normalized source characters exactly. D106 first certified this translation on 2026-08-02 in PR #694. D218 revised it as the pilot of the sweep, under the rulings of November and December 2026 and the four rulings of D217: 32 of the 38 units changed, and units 14, 15, 27, 28, 34, and 37 stand as D106 derived them. The Phi was frozen four times. After each freeze one fresh source-blind context derived English for the changed units and a second audited them from the Phi alone, eight contexts in all, and every finding was entered in the derivation ledger before its unit was repaired. The last pair found no breach of a rule and no reading that differed from the one meant. Two English lines were brought to one wording for the same Phi phrase, evidence-tested knowledge, which both the deriving and the auditing reader had given. The source citations are unchanged.
+D219 certified this document in [PR #809](https://github.com/dcellison/phi/pull/809) on 2026-12-13. The freeze contains 38 aligned Phi units, and its `solarpunk` citations reconstruct 4,538 normalized source characters exactly. D106 first certified this translation on 2026-08-02 in PR #694. D218 revised it as the pilot of the sweep, under the rulings of November and December 2026 and the four rulings of D217: 32 of the 38 units changed, and units 14, 15, 27, 28, 34, and 37 stand as D106 derived them. The Phi was frozen four times. After each freeze one fresh source-blind context derived English for the changed units and a second audited them from the Phi alone, eight contexts in all, and every finding was entered in the derivation ledger before its unit was repaired. The last pair found no breach of a rule and no reading that differed from the one meant. Two English lines were brought to one wording for the same Phi phrase, evidence-tested knowledge, which both the deriving and the auditing reader had given. The source citations are unchanged. D219 on 2026-12-13 withdrew the exception that let an event noun keep a prepositional phrase, which unit 7 had used. That unit now says `nu ri keiro ku mawha soliru liona nai`; it was frozen again and read by two further fresh source-blind contexts, one deriving and one auditing, which gave the same reading and found no breach of a rule. The other 37 units stand as D218 and D106 derived them.
 
 Frozen Phi SHA-256:
 
 ```text
-d791073155112ca6457b09ddb0c48bb3a4eab24414efe98f04d7d57321a9734a
+97dd929dde2bd6c3251f71985c251a5219f99e57714e94b0e7d8c22e76c18b5b
 ```
 
 Published aligned-layer SHA-256:
 
 ```text
-cd46fc960541273b26224168b64b40a59f6ed401b37ec160129e4242bf025bfe
+56276ab085aab1020b9b4d40b441c775cf65da19e7b3233548a4dcf916b00321
 ```
 
 ### nitho howheli nela sileta — The North Wind and the Sun
