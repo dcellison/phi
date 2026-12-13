@@ -83,7 +83,7 @@ D214 records the rulings of 2026-12-12 on the first of these: `tha … tho` hold
 
 ### Work lost from earlier rows, needing the maintainer's word
 
-- From D187, three things "still possible without the sweep": a core word list by frequency with a study deck (the November assessment's recommendation 33); the illustration of the sound system that needs no recording, which is consonant and vowel charts, a word list for every sound, and *The North Wind and the Sun* transcribed (the second half of its recommendation 5); and new Phi-first writing, a graded reader and one Phi-first text for each module (recommendation 34 and the text half of 29). The bridge of D202 and "one more sustained original Phi work" hold part of the last.
+- From D187, three things "still possible without the sweep". The maintainer decided all three on 2026-12-13 (D224). The core word list and its study deck are built with that decision. The illustration of the sound system is to be built next as one reference page: a consonant chart and a vowel chart, a generated word list for every sound, the stress rule, and *The North Wind and the Sun* in IPA generated from the entries, standing beside the Phi and not inside the text file, with one pronunciation and word stress only. The graded reader is the bridge of D202 and is built with the primer when the sweep opens; no second reader is written. One Phi-first piece for each module is commissioned as a series, listed under *The eight module pieces* below.
 - From the December assessment's section 5, noted in passing and never taken up: usage notes that fence off an English homonym, near-synonyms found from the gloss list, a run of the reading test for the ledger, and a periodic reading of the dictionary.
 
 ### What the source-blind readers found
@@ -361,6 +361,23 @@ A person's living parts take `himo`, and `lipha` is for non-human life:
 
 Noted and left: `pamphlets/spoken_punctuation/07_twenty_complete_utterances.md` says of `nuo` that either vowel may lengthen to match the wait. D210 took the sentences about length out of the entries and did not bar the practice, so the line is lawful. Whether a teaching page should say what the entries no longer say is the maintainer's to decide at the sweep.
 
+### The eight module pieces (commissioned 2026-12-13, D224)
+
+Status: Open, in order. None is written yet.
+
+The five originals on the shelf each draw roots from six or seven modules, so no module has a text of its own. The maintainer commissioned a series of eight short Phi-first pieces, one for each module: a scene in that module's setting, some twenty to thirty sentences, using that module's learning path, written under the rules as they stand and read source-blind as the pilot's text was (one fresh context deriving English from the Phi alone and a second auditing, with every finding entered in `project/derivation_findings.json` before repair). Each is its own pull request. They follow the word list and the sound page.
+
+1. Household and Daily Life, first, as the nearest to the primer.
+2. Work, Craft, and Repair.
+3. Ecological Systems and Material Life.
+4. Medical and Bodily Care.
+5. Commons and Collective Governance.
+6. Accessibility and Participation.
+7. Systems and Shared Infrastructure.
+8. Philosophical Reasoning.
+
+The order after the first is a working order and the maintainer may change it. Each piece should put to work module words that the unused-word ledger still lists.
+
 ### Reference pages for the class rules, valency, and the interjections
 
 Status: Open, needing the maintainer's word. Left by D196 on 2026-12-10 and entered here on 2026-12-12.
@@ -373,9 +390,9 @@ The primer was built to teach every particle and no longer does. The December 20
 
 - **Into the ladder:** the question words (`sua`, `hina`, `wheno`, `kua`, `misa`, `thela`, `ria`) and names, with `she … sho` and how to say one's own name. A beginner needs these on the first day.
 - **The rest of the ladder stays as it is**, corrected by the sweep: the lines listed in this file, the four signposts that still say the course ends at chapter 24, and the four pointers to the wrong manual chapter.
-- **A graded bridge from chapter 30 to the first text** carries what the ladder does not teach: the openers with their two reading rules, the clause relators (because, after, before, while, although, in order to, until), `hia`, `miso`, and `riso`. The assessment noted that *The Mended Wall* already opens with the primer's own storm, wall, parent, and cat in sentences under five words, and that the primer never mentions it.
+- **A graded bridge from chapter 30 to the first text** is also the graded reader the November assessment asked for (D224), and carries what the ladder does not teach: the openers with their two reading rules, the clause relators (because, after, before, while, although, in order to, until), `hia`, `miso`, and `riso`. The assessment noted that *The Mended Wall* already opens with the primer's own storm, wall, parent, and cat in sentences under five words, and that the primer never mentions it.
 
-Not decided: where in the thirty chapters the question words and names go, whether the bridge is a new part of the primer or a separate page, and whether the primer gains exercises or a cumulative word list.
+Not decided: where in the thirty chapters the question words and names go, whether the bridge is a new part of the primer or a separate page, and whether the primer gains exercises. A cumulative word list now exists outside the primer, as the core words page of the manual's reference part (D224).
 
 ### Text lines the parser checks of D208 report
 

@@ -3094,6 +3094,10 @@ contents_entries = [
     (part, chapter, source, sec_titles[index])
     for index, (part, chapter, source) in enumerate(sections)
 ]
+shutil.copy2(
+    MANUAL_SRC / "part7_reference" / "core_words_deck.tsv",
+    MANUAL_OUT / "core_words_deck.tsv",
+)
 (MANUAL_OUT / "index.html").write_text(
     manual_page(
         manual_contents(contents_entries),
