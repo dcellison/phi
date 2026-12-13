@@ -1130,6 +1130,9 @@ class PhiParser:
             self._refuse_modal(slot1_indices)
         elif wish:
             self._refuse_tense(slot1_indices, "wish")
+        self._refuse_witnessed_feeling(
+            start, top_level, slot1_indices, predicate_index, direct_question, allow_gap
+        )
         self._validate_canon_bars(
             top_level,
             slot1_indices,
@@ -2176,6 +2179,40 @@ class PhiParser:
                     index,
                 )
                 return
+
+    def _refuse_witnessed_feeling(
+        self,
+        start: int,
+        top_level: Sequence[int],
+        slot1_indices: Sequence[int],
+        predicate_index: int,
+        direct_question: bool,
+        allow_gap: bool,
+    ) -> None:
+        """A feeling of one's own is felt, not witnessed (canon).
+
+        hi names the speaker's source in a statement and the hearer's in a
+        question. Inside a frame it names someone else's, so a framed clause
+        is left alone.
+        """
+        witnessed = [index for index in slot1_indices if self._word(index) == "hi"]
+        if not witnessed or allow_gap or self._word(predicate_index) != "phaelo":
+            return
+        if any(opener < start < closer for opener, closer in self.frame_close.items()):
+            return
+        before = [index for index in top_level if index < slot1_indices[0]]
+        if before and self._word(before[0]) == "tu":
+            before = before[1:]
+        if before and self._word(before[0]) == "lo":
+            before = before[1:]
+        feeler = "thia" if direct_question else "mia"
+        if before and self._word(before[0]) == feeler:
+            self._error(
+                "PHS145",
+                "a feeling of one's own is felt, not witnessed; the plain sentence "
+                "already speaks at first hand",
+                witnessed[0],
+            )
 
     def _refuse_evidential(self, indices: Sequence[int], reason: str) -> None:
         """An evidential gives the source of a claim (canon, Whose source)."""
