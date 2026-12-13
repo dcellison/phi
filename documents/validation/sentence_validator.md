@@ -65,7 +65,7 @@ Diagnostic codes begin with `PHS`. They are stable enough for regression tests a
 
 `PHS122` and `PHS123` hold the subject particle in its place. `tu` opens the subject, and the subject is the first phrase of its clause, so `PHS122` reports a `tu` with anything of its clause before it, a second `tu`, or a `tu` with no subject phrase after it. `PHS123` reports `tu` in a command, whose subject is unsaid.
 
-`PHS125` reports `to` or `so` in a command with `no`, which carries no tense. `PHS126` reports `ko` directly before `mo`, which would differ from the superlative `mo ko` by order alone.
+`PHS125` reports `to` or `so` in a command with `no` or a wish with `su`, neither of which carries tense; a clause inside either keeps its own. `PHS126` reports `ko` directly before `mo`, which would differ from the superlative `mo ko` by order alone.
 
 `PHS132` to `PHS137` refuse shapes that canon bars and that no structural check caught. `PHS132` reports a tense inside a `lila` clause. `PHS133` reports `miso` or `riso` as the first phrase of a clause, where it would be the subject, and `lo riso` for `riso lo`; a relative clause and a command are exempt, since the gap or the one addressed is the subject there. `PHS134` reports `li` before a numeral, a quantifier, or `ria`. `PHS135` reports a classifier with no numeral or `ria` before it. `PHS136` reports `misa` ahead of a bare phrase with an intransitive verb, where the phrase can only be the subject. `PHS137` is raised inside a relative clause that marks its own subject with `tu` and leaves its head no role; the sentence is then reported as `PHS090`. `ko` before a numeral or `lo` is reported as `PHS111`. The advisory `PHL006` also lists a pronoun that stands as a second bare phrase before an intransitive verb.
 

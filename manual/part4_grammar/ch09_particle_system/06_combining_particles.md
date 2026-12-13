@@ -62,9 +62,9 @@ The longer **mia to si ke po ma nila.** uses five ranks: past, ongoing, inferred
 
 **lu mia naphe. thia towhe so nai.** — If I help, you will be well.
 
-**su shea so shua.** — May peace come.
+**su shea shua.** — May peace come.
 
-The condition and its consequence are separate clauses, so each verb carries its own tense. Slot 0 supplies the frame, and ordinary tense grammar still applies.
+The condition and its consequence are separate clauses, so each verb carries its own tense, and a question keeps the tense its answer would have. A command and a wish carry none. Neither has happened yet, so there is no time of it to mark, and a time phrase says when: **su shea pheo teku shemu shua** asks that peace come soon.
 
 ## A full noun phrase
 
