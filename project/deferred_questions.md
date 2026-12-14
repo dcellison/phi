@@ -370,7 +370,7 @@ Noted and left: `pamphlets/spoken_punctuation/07_twenty_complete_utterances.md` 
 
 ### The eight module pieces (commissioned 2026-12-13, D224)
 
-Status: Open, in order. The first six are written (D226, D227, D229, D230, D231, D233); two remain.
+Status: Open, in order. The first seven are written (D226, D227, D229, D230, D231, D233, D234); one remains.
 
 The five originals on the shelf each draw roots from six or seven modules, so no module has a text of its own. The maintainer commissioned a series of eight short Phi-first pieces, one for each module: a scene in that module's setting, some twenty to thirty sentences, using that module's learning path, written under the rules as they stand and read source-blind as the pilot's text was (one fresh context deriving English from the Phi alone and a second auditing, with every finding entered in `project/derivation_findings.json` before repair). Each is its own pull request. The word list and the sound page are done (D224, D225), so the first piece is next.
 
@@ -380,10 +380,18 @@ The five originals on the shelf each draw roots from six or seven modules, so no
 4. Medical and Bodily Care: done (D230), `texts/small_stories/medical_and_bodily_care.md`, *The Tonic and the Balm*.
 5. Commons and Collective Governance: done (D231), `texts/small_stories/commons_and_collective_governance.md`, *The Village Well*.
 6. Accessibility and Participation: done (D233), `texts/small_stories/accessibility_and_participation.md`, *An Evening of Stories*.
-7. Systems and Shared Infrastructure.
+7. Systems and Shared Infrastructure: done (D234), `texts/small_stories/systems_and_shared_infrastructure.md`, *The Signal Lamp*.
 8. Philosophical Reasoning.
 
 The order after the first is a working order and the maintainer may change it. Each piece should put to work module words that the unused-word ledger still lists. The pieces live in one collection on the texts shelf, `texts/small_stories/`, in the shelf's story form, and each module's guide in the manual's reference part points to its story (the maintainer's choice of 2026-12-13). A new story needs a row in the collection's `README.md` and `catalogue.json`, an entry in `site/texts_editorial.json`, and a line in its module's guide. The first story took three frozen rounds and six readers; what its readers caught was words used a little past their entries and one missing aspect particle in a relative clause, so each later story should be checked for those before it is frozen. The second story took three frozen rounds and six readers as well. Its readers caught reference more than word sense: a body-part word with no owner said at its first mention, two like things under one phrase with no sentence saying that one had replaced the other, a hole with no owner, and a pronoun where a noun was wanted in the last line. They also caught `kire` (shape) with the thing made as its object, where the entry gives the material as the object and the form after `muo`. Check a draft for these too. By the maintainer's ruling of 2026-12-14 (D228) a story says `ku`, `tu`, and `hu` as canon's *An opener is said when the reading is in doubt* has it: where a reader could sensibly divide the sentence another way, and not to bring every sentence to one division by the phrase-reading count. The first two stories were lightened under that ruling and read again, and D228 lists where an opener stays. The third story was the first written that way from the start, and its readers found every `ku` in it doing work. What they caught was a speaker stating as plain fact what was only inferred (`ke` shows it), a describer that fit the weather rather than the ground, an event that could be heard as a habit, and a bare time phrase over a noun other than `shemu` or `thimu`.
+
+### Where Slot 1 stands with `kerui loa` (raised 2026-12-14, D234)
+
+Status: Open, needing the maintainer's word. Both readers of the seventh small story's second round raised it.
+
+The registered phrase `kerui loa` (give brightness, to shine) is ruled to stand as a fixed phrase (canon, *Giving off is `leiro`*), and nothing says where a Slot 1 particle goes with it. The corpus has both orders. The primer puts brightness in the object's place, before the stack: `therona kerui to loa`, `sileta kerui so loa`, `sileta kerui pa loa`, which the order ledger lists as PHL001 and records as right. The texts and one pamphlet put the stack before the whole phrase: `sileta to pa kerui loa` in *The North Wind and the Sun* (twice, and on the sound page generated from it), `sileta kerui to kerui loa` in chapter 2 of *News from Nowhere*, `to kerui loa` and `to te kerui loa` in *The Velveteen Rabbit*, and `sileta ti kerui loa` in two pages of the evidentiality pamphlet. Read by the ordinary rules, the second order makes `kerui` a manner word, give brightly, with what is given unsaid.
+
+Recommended: the phrase is ordinary syntax, so `kerui` is the object and the stack follows it (`sileta kerui to loa`, the sun shone). That is one rule with no exception, it is what the registry's own gloss pictures, and it is what the primer already teaches. The cost: about nine lines in the texts and the pamphlet change at the sweep, *The North Wind and the Sun* is certified and its changed lines need fresh source-blind derivation, and canon's bullet and the registry row gain one sentence each. The other answer, a fixed phrase that the stack precedes whole, would make `kerui loa` an exception to *Modifier-first syntax has no exceptions* and would move the three primer lines instead.
 
 ### Reference pages for the class rules, valency, and the interjections
 

@@ -399,7 +399,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `phou` | preposition | BELOW (below) |
 | `phowhe` | verb | share |
 | `phue` | adjective | wise |
-| `phuliro` | noun | stream |
 | `porua` | noun | purpose |
 | `powhea` | noun | egg |
 | `pula` | verb | wish |
@@ -459,6 +458,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `tapu` | verb | close |
 | `tawhemi` | verb | cover |
 | `telo` | noun | farmer |
+| `terura` | noun | system |
 | `thape` | verb | burn |
 | `theama` | verb | care |
 | `theare` | verb | heal |

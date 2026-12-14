@@ -41,6 +41,13 @@
       "source": "Accessibility and Participation",
       "method": "Original",
       "summary": "A storyteller asks a blind elder and a deaf friend what would help, and an evening of stories becomes one everyone can take part in."
+    },
+    {
+      "path": "systems_and_shared_infrastructure.md",
+      "title": "kirowhi luma: The Signal Lamp",
+      "source": "Systems and Shared Infrastructure",
+      "method": "Original",
+      "summary": "A pump and a mill share one electrical line until a hot afternoon puts out the lamps. The steward mends the fault, the day is divided between them, and a signal lamp keeps watch on the load."
     }
   ]
 }
