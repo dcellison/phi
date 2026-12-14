@@ -6,6 +6,13 @@
       "source": "Household and Daily Life",
       "method": "Original",
       "summary": "One room is a kitchen in the morning, a place to feed a neighbor by evening, and a child's bed at night, while the laundry waits out the rain beside the hearth."
+    },
+    {
+      "path": "work_craft_and_repair.md",
+      "title": "whelamu tolae: The Elm Leg",
+      "source": "Work, Craft, and Repair",
+      "method": "Original",
+      "summary": "A seat comes to the workshop with a broken leg. An apprentice shapes the new one twice from storm-felled elm, and the neighbor who brought the seat will not have the pale wood colored to match."
     }
   ]
 }

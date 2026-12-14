@@ -121,6 +121,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 
 | Word | Class | Meaning |
 |---|---|---|
+| `hamure` | verb | break |
 | `haoni` | noun | voice |
 | `he` | particle | IRR (irrealis) |
 | `hea` | verb | hear |
@@ -175,7 +176,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `meliho` | verb | sing |
 | `menui` | verb | dwell |
 | `mi` | particle | EXC (too) |
-| `milau` | verb | drink |
 | `miso` | pronoun | REFL (reflexive) |
 | `mo` | particle | CMPR (more) |
 | `moli` | adjective | gentle |
@@ -185,7 +185,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `na` | particle | NEC (necessity) |
 | `napa` | noun | bread |
 | `newhu` | adjective | new |
-| `nolika` | noun | animal |
 | `nomei` | noun | name |
 | `norawhi` | noun | dusk |
 | `norola` | noun | bowl |
@@ -194,9 +193,11 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `nu` | particle | ORD (ordinal) |
 | `nua` | preposition | COM (with) |
 | `nuawhe` | adjective | together |
+| `nuelo` | adjective | dark |
 | `nuhe` | noun | sadness |
 | `nuore` | noun | food |
 | `pai` | preposition | NEAR (near) |
+| `panoru` | verb | support |
 | `pelare` | noun | bird |
 | `phae` | verb | open |
 | `pharelo` | verb | cook |
@@ -249,9 +250,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `therona` | noun | fire |
 | `thilou` | verb | inquire |
 | `thinoe` | noun | seed |
-| `thola` | verb | bring |
 | `thole` | verb | practice |
-| `thona` | conjunction | ADVRS (but) |
 | `thorui` | noun | beginning |
 | `thue` | preposition | THROUGH (through) |
 | `thumela` | verb | teach |
@@ -260,6 +259,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `tomi` | noun | pot |
 | `torua` | noun | year |
 | `towhe` | adjective | well |
+| `tua` | interjection | no |
 | `tupeka` | noun | burden |
 | `turema` | verb | return |
 | `whaero` | noun | sky |
@@ -278,7 +278,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 |---|---|---|
 | `halemu` | verb | remember |
 | `haluma` | noun | language |
-| `hamure` | verb | break |
 | `hasi` | verb | wait |
 | `hasumi` | noun | tea |
 | `helui` | verb | change |
@@ -301,7 +300,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `keruko` | adjective | sturdy |
 | `kesho` | noun | middle |
 | `kethua` | adjective | hard |
-| `kiparu` | noun | joint |
 | `kiru` | noun | chisel |
 | `kolo` | adjective | equal |
 | `koma` | noun | head |
@@ -339,19 +337,21 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `meluna` | noun | season |
 | `menoa` | noun | face |
 | `mesatu` | verb | try |
+| `milau` | verb | drink |
 | `mirae` | noun | eye |
 | `mirulo` | noun | berry |
 | `misa` | interrogative | why |
 | `mokela` | adjective | sick |
+| `moloi` | noun | apprentice |
 | `molune` | noun | container |
 | `mophira` | noun | sheep |
 | `morae` | verb | sense |
 | `moriwhe` | noun | sea |
 | `mue` | preposition | OUT.OF (out of) |
 | `mueri` | noun | clay |
-| `muhena` | noun | dust |
 | `mulu` | adjective | low |
 | `muphia` | noun | mud |
+| `mureli` | adjective | brown |
 | `naseru` | noun | obligation |
 | `natu` | verb | pull |
 | `nawho` | verb | agree |
@@ -366,19 +366,18 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `noa` | noun | position |
 | `noe` | preposition | BEHIND (behind) |
 | `nohero` | verb | believe |
+| `nolika` | noun | animal |
 | `nophae` | noun | nose |
 | `nophe` | classifier | ABST.CLF (abstract classifier) |
+| `noraku` | adjective | blocked |
 | `norui` | noun | boundary |
 | `nowhane` | verb | awaken |
-| `nuelo` | adjective | dark |
-| `nuko` | adjective | black |
 | `nulo` | adjective | deep |
 | `nuloe` | adjective | content |
 | `nurome` | noun | meal |
 | `nuwhera` | noun | bed |
 | `palo` | verb | touch |
 | `paloi` | noun | foot |
-| `panoru` | verb | support |
 | `panuri` | noun | resource |
 | `pao` | interjection | goodbye |
 | `pe` | particle | SUFF (enough) |
@@ -388,9 +387,9 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `pesa` | verb | push |
 | `phanoi` | verb | portion |
 | `phea` | preposition | AS (as) |
-| `phei` | preposition | AWAY (away from) |
 | `phelasi` | noun | shelf |
 | `phelira` | adjective | mistaken |
+| `phelure` | verb | store |
 | `phemi` | noun | guest |
 | `phenale` | adjective | kind |
 | `pheno` | adjective | full |
@@ -404,7 +403,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `pula` | verb | wish |
 | `punoa` | noun | society |
 | `raelu` | adjective | tall |
-| `rashowhe` | adjective | excited |
 | `rato` | verb | turn |
 | `rei` | noun | eighty-one-group |
 | `remole` | noun | concept |
@@ -436,7 +434,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `sheraki` | verb | search |
 | `sheramu` | adjective | slow |
 | `sherewha` | verb | claim |
-| `shila` | noun | winter |
 | `shomelu` | noun | shadow |
 | `shonui` | noun | ear |
 | `shorela` | discourse | REPH (in other words) |
@@ -460,6 +457,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `tanure` | noun | danger |
 | `tapu` | verb | close |
 | `tawhemi` | verb | cover |
+| `telo` | noun | farmer |
 | `thape` | verb | burn |
 | `theama` | verb | care |
 | `theare` | verb | heal |
@@ -474,13 +472,16 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `theonu` | verb | attend |
 | `theru` | adjective | thick |
 | `thesa` | adjective | careful |
+| `thesani` | noun | skill |
 | `thesori` | noun | evidence |
 | `thilonu` | verb | prepare |
 | `thinu` | verb | put |
 | `thoa` | preposition | AMONG (among) |
+| `thola` | verb | bring |
 | `tholu` | noun | space |
 | `tholua` | adjective | ancient |
 | `tholupi` | noun | room |
+| `thona` | conjunction | ADVRS (but) |
 | `thorima` | verb | taste |
 | `thoruna` | adjective | proud |
 | `thowhia` | verb | be-born |
@@ -488,9 +489,9 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `tiripe` | verb | quiver |
 | `tisole` | adjective | sharp |
 | `tiwha` | verb | tie |
+| `tolae` | noun | leg |
 | `tomae` | noun | floor |
 | `tomora` | noun | mountain |
-| `tua` | interjection | no |
 | `tumeki` | noun | root |
 | `tumoa` | adjective | heavy |
 | `tupi` | verb | jump |
@@ -510,7 +511,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `whenuha` | verb | wear |
 | `whetha` | noun | cloth |
 | `whethalu` | noun | garment |
-| `whethamo` | noun | blanket |
 | `whila` | noun | hair |
 | `whilao` | verb | long-for |
 | `whilume` | adjective | white |

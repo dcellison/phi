@@ -7,3 +7,4 @@ Each of Phi's optional vocabulary modules gathers the words of one part of life:
 | Selection | Source | Method | Text |
 |---|---|---|---|
 | A Household's Day | Household and Daily Life | Original | [Read A Household's Day](household_and_daily_life.md) |
+| The Elm Leg | Work, Craft, and Repair | Original | [Read The Elm Leg](work_craft_and_repair.md) |
