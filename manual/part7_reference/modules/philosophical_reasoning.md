@@ -6,6 +6,8 @@ Like every module, the specialized words are optional and use ordinary Phi gramm
 
 The chapter table below introduces 27 module roots. Shared classification brings the optional learning list to 30 words; four base words are taught alongside it. The complete list is under [Philosophical Reasoning in the module lexicon](../lexicon/by_module.md#philosophical-reasoning).
 
+That path, and the argument over it, are the subject of [The Short Path](../../../texts/small_stories/philosophical_reasoning.md), where a counterexample sends the claim back for a better definition and a walk decides how much of it holds.
+
 ## Core vocabulary used by the module
 
 The module does not replace what Phi already says about thought and dialogue. It adds narrower distinctions around these familiar resources.

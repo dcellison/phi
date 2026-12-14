@@ -374,7 +374,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `noshi` | adjective | near (adj) |
 | `nowhane` | verb | awaken |
 | `nulo` | adjective | deep |
-| `nuloe` | adjective | content |
 | `nurome` | noun | meal |
 | `nuwhera` | noun | bed |
 | `palo` | verb | touch |
@@ -409,6 +408,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `rei` | noun | eighty-one-group |
 | `remole` | noun | concept |
 | `remotha` | noun | reason |
+| `remuma` | noun | conclusion |
 | `repha` | noun | bridge |
 | `ria` | interrogative | how many |
 | `rilano` | verb | refuse |
@@ -446,7 +446,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `sima` | noun | thread |
 | `sio` | preposition | BESIDE (beside) |
 | `sirami` | verb | record |
-| `solae` | verb | explain |
 | `soliru` | verb | hope |
 | `somela` | verb | observe |
 | `sone` | verb | value |
@@ -499,6 +498,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `tupi` | verb | jump |
 | `whakeru` | verb | object |
 | `whaline` | verb | thank |
+| `whamoi` | verb | doubt |
 | `whano` | verb | stand |
 | `whao` | interjection | wow |
 | `whaora` | adjective | wondrous |

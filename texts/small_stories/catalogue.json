@@ -48,6 +48,13 @@
       "source": "Systems and Shared Infrastructure",
       "method": "Original",
       "summary": "A pump and a mill share one electrical line until a hot afternoon puts out the lamps. The steward mends the fault, the day is divided between them, and a signal lamp keeps watch on the load."
+    },
+    {
+      "path": "philosophical_reasoning.md",
+      "title": "teku ruela: The Short Path",
+      "source": "Philosophical Reasoning",
+      "method": "Original",
+      "summary": "A student argues that a path is good, a scholar answers with a counterexample, and a walk along the river settles what the argument can claim."
     }
   ]
 }

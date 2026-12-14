@@ -864,6 +864,29 @@
       "inner_dividers": 4,
       "story_blocks": 5,
       "story_passages": 15
+    },
+    "texts/small_stories/philosophical_reasoning.md": {
+      "form": "story",
+      "phi_title": "teku ruela",
+      "motif": "lotus_circle",
+      "sections": [
+        {
+          "title": "The story",
+          "kind": "story"
+        }
+      ],
+      "opening_paragraphs": 2,
+      "interlinear_blocks": 0,
+      "interlinear_stanzas": 0,
+      "source_free_blocks": 0,
+      "source_free_stanzas": 0,
+      "complete_readings": 0,
+      "notes": 0,
+      "tables": 0,
+      "pillar_sections": 0,
+      "inner_dividers": 4,
+      "story_blocks": 5,
+      "story_passages": 13
     }
   }
 }
