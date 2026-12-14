@@ -803,6 +803,55 @@
           "finding": "Third round, by ear. Several one-vowel pairs carry weight in these passages: `muo` and `mue` (the leg goes into the hole and is pulled out of it, and `natu` makes sense with either), `ha` and `ra` (which leg is loose), `ki` and `si` (has broken, is breaking), and the content words `kiru` (chisel) and `kire` (shape) in one clause. Each pair is known to canon or grandfathered in the baseline; the passage is a place to say them with care. Nothing is changed."
         }
       ]
+    },
+    {
+      "id": "small_stories_ku_d228",
+      "label": "The two small stories with `ku` said by canon's habit",
+      "decision": "D228",
+      "units": 23,
+      "read": "By the maintainer's ruling of 2026-12-14 the two small stories say `ku` where a reader could sensibly divide the sentence another way and leave it out elsewhere. `ku` was taken out of eleven clauses of *A Household's Day* and seventeen of *The Elm Leg*, which changed nine passages of the first and fourteen of the second, and both texts were frozen (digests `334f184364a91ec5c2de71998ae71f698d6b888e8f95fad9c7a50349e3a7ef09` and `bf732c57e2fe5fb36e10c8e70abda81b7dba2c2800faa1894a837a03b228cf1b`). Two fresh source-blind contexts read the 23 changed passages, one deriving English and one auditing, and neither was told what had changed. Both gave the published reading of every passage: the same participants, attachments, and antecedents as the English already on the two pages. The auditing reader sorted every other division of every clause as ruled out, allowed but not sensible, or allowed and sensible, and found one of the last kind, which is the first entry below. The deriving reader reported no real doubt about any division. What they noted was entered before that one clause was changed back.",
+      "findings": [
+        {
+          "cause": "attachment",
+          "count": 1,
+          "finding": "To be repaired. In *The Elm Leg*, `nela lumishe riporu someru` after a clause whose subject is the apprentice can be taken as and supervises the mentor's task, with the subject carried over and the two nouns as one phrase. Both readers named it, and the auditing reader sorted it as allowed and sensible. `ku` goes back before `riporu`, so the passage stands as it was published and read under D227."
+        },
+        {
+          "cause": "attachment",
+          "count": 3,
+          "finding": "Openers the readers found light and that are kept. In *A Household's Day* the laundry is carried in a bare clause and hung in a marked one (`wheo pai moeli ku whethate sotira`); both readers said that by shape either both want `ku` or neither does, and both found the ground, that `sotira` (hang) works both ways, so that the bare clause can have the elder hanging. In *The Elm Leg*, `ku ha wholea` after `nela` and `tu meipa` after `nela` each do little, since `ha` already begins a phrase and `roke` takes no object; each spares a listener from having to know that."
+        },
+        {
+          "cause": "attachment",
+          "count": 2,
+          "finding": "Left bare, and noted. `whethamo lopia tawhemi` (a blanket covers the child) has two bare nouns in a row; neither reader needed `ku`, and both looked twice beside the marked sentences near it. Every clause of the shape subject, prepositional phrase, object, verb has the formal division in which the preposition takes both nouns; the auditing reader sorted each as not sensible, the nearest being a bucket of water and a jar of leftovers, which leave the verb with nothing to act on."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Left. The auditing reader wanted `hu` where a verb in noun position stands directly before the main verb with no particle between (`ha whelotu pumeli`, `ha shiroka rilowha`), since aloud the sentence sounds finished one word early. `ha` marks each as a noun phrase, and the deriving reader did not stumble."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "A seam in canon's wording, to be repaired there. *`ku` opens the object* says the object runs from `ku` to the Slot 1 stack, and in `lopia ku whu ki se kuremi napuro shireku` the first stack after `ku` is inside the object's own relative clause. The sentence is right and both readers read it so; the rule now says the stack of the clause's own verb."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "By ear, left. `nia meipa pa meilo` sets the particle `pa` directly after a word that ends in `pa`, so sits down is hard to tell from is seated. `napa napako` and `roe tapuri tapulo tapu` are runs of words that open alike. None is a doubled word and none is changed."
+        },
+        {
+          "cause": "time",
+          "count": 1,
+          "finding": "Left. `ture wholea masue` gave the deriving reader a moment's doubt between another piece of wood and the wood again, which the rule for `ture` removed. The same was noted under D227."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Isolation. Both readers reported that the harness had loaded the project's instructions, a memory index, and the git status, which showed a branch named for `ku` and the two stories' commits, so each could guess which stories these were and that the reading concerned `ku`. Neither was given the published English or told which clauses had changed."
+        }
+      ]
     }
   ]
 }
