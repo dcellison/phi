@@ -703,6 +703,29 @@
       "inner_dividers": 5,
       "story_blocks": 6,
       "story_passages": 96
+    },
+    "texts/small_stories/household_and_daily_life.md": {
+      "form": "story",
+      "phi_title": "whomuri philo",
+      "motif": "dwelling_garden",
+      "sections": [
+        {
+          "title": "The story",
+          "kind": "story"
+        }
+      ],
+      "opening_paragraphs": 2,
+      "interlinear_blocks": 0,
+      "interlinear_stanzas": 0,
+      "source_free_blocks": 0,
+      "source_free_stanzas": 0,
+      "complete_readings": 0,
+      "notes": 0,
+      "tables": 0,
+      "pillar_sections": 0,
+      "inner_dividers": 4,
+      "story_blocks": 5,
+      "story_passages": 17
     }
   }
 }

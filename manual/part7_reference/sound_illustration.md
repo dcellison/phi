@@ -39,7 +39,7 @@ Each vowel is one steady sound and none glides into another. `e` and `o` sit in 
 | Letter | Sound | Opening a word | Inside a word |
 |---|---|---|---|
 | p | /p/ | peloru /pe̞.ˈlo̞.ru/ flower | lepa /ˈle̞.pä/ fall |
-| t | /t̪/ | towhe /ˈt̪o̞.ʍe̞/ well | sileta /si.ˈle̞.t̪ä/ sun |
+| t | /t̪/ | teku /ˈt̪e̞.ku/ short | sileta /si.ˈle̞.t̪ä/ sun |
 | k | /k/ | kelu /ˈke̞.lu/ become | misheko /mi.ˈʃe̞.ko̞/ cat |
 | m | /m/ | maeli /mä.ˈe̞.li/ quiet | kolame /ko̞.ˈlä.me̞/ carry |
 | n | /n̪/ | nai /ˈn̪ä.i/ be | miona /mi.ˈo̞.n̪ä/ person |

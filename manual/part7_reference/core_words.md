@@ -22,7 +22,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `kau` | preposition | ALL (to) |
 | `kelu` | verb | become |
 | `ki` | particle | PFV (perfective aspect) |
-| `ko` | particle | FOC (focus) |
 | `kolame` | verb | carry |
 | `lepa` | verb | fall |
 | `lila` | conjunction | PURP (in order to) |
@@ -54,6 +53,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `nophi` | noun | story |
 | `nulae` | verb | sleep |
 | `nuola` | verb | eat |
+| `pa` | particle | INCH (inchoative aspect) |
 | `peloru` | noun | flower |
 | `phaelo` | verb | feel |
 | `phao` | noun | parent |
@@ -69,6 +69,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `remo` | verb | think |
 | `ri` | numeral | two |
 | `ro` | particle | HAB (habitual aspect) |
+| `roe` | preposition | INS (with) |
 | `ru` | particle | INTS (very) |
 | `ruela` | noun | path |
 | `sano` | verb | know |
@@ -81,6 +82,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `shelomu` | verb | understand |
 | `shelu` | noun | book |
 | `sheluo` | verb | listen |
+| `sherome` | noun | night |
 | `shia` | pronoun | 3SG (singular they) |
 | `shiro` | noun | tree |
 | `sho` | complementizer | QUOT.COMP.CLOSE (quotation closer) |
@@ -94,7 +96,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `sulae` | adjective | warm |
 | `sulopa` | noun | soup |
 | `ta` | numeral | one |
-| `te` | particle | CESS (cessative aspect) |
 | `tha` | complementizer | DECL.COMP (that clause) |
 | `thalo` | verb | walk |
 | `thena` | noun | thing |
@@ -107,7 +108,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `tho` | complementizer | DECL.COMP.CLOSE (that clause closer) |
 | `thuroa` | verb | grow |
 | `to` | particle | PST (past tense) |
-| `towhe` | adjective | well |
 | `whalo` | adjective | large |
 | `whekai` | discourse | CONTR (however) |
 | `whelao` | adjective | good |
@@ -132,6 +132,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `ho` | particle | ASSUM (assumptive evidence) |
 | `hola` | verb | laugh |
 | `horathe` | noun | dawn |
+| `howhai` | noun | evening |
 | `howhela` | verb | receive |
 | `howheli` | noun | wind |
 | `kamo` | verb | arrive |
@@ -147,6 +148,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `kia` | interjection | hello |
 | `kipona` | noun | pain |
 | `kire` | verb | shape |
+| `ko` | particle | FOC (focus) |
 | `kona` | vocative | VOC (direct address) |
 | `korua` | noun | heart |
 | `ku` | particle | OBJ (object marker) |
@@ -194,7 +196,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `nuawhe` | adjective | together |
 | `nuhe` | noun | sadness |
 | `nuore` | noun | food |
-| `pa` | particle | INCH (inchoative aspect) |
 | `pai` | preposition | NEAR (near) |
 | `pelare` | noun | bird |
 | `phae` | verb | open |
@@ -217,10 +218,8 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `rihe` | verb | rise |
 | `riso` | pronoun | RECP (reciprocal) |
 | `roa` | preposition | AROUND (around) |
-| `roe` | preposition | INS (with) |
 | `roke` | verb | move |
 | `rolia` | noun | worth |
-| `seniku` | verb | smile |
 | `serao` | adjective | old |
 | `shai` | conjunction | CONC (although) |
 | `shane` | verb | tell |
@@ -228,7 +227,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `shemu` | noun | moment |
 | `shena` | adjective | calm |
 | `sheo` | preposition | THAN (than) |
-| `sherome` | noun | night |
 | `shewho` | adjective | true |
 | `shiroka` | verb | repair |
 | `sholei` | verb | gather |
@@ -238,28 +236,30 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `silawho` | noun | village |
 | `sola` | conjunction | DISJ (or) |
 | `soli` | quantifier | SOME (several) |
-| `sorule` | noun | circle |
 | `sua` | interrogative | who |
 | `sukaro` | adjective | hot |
 | `sukima` | noun | fear |
+| `te` | particle | CESS (cessative aspect) |
 | `tei` | preposition | UNTIL (until) |
 | `teku` | adjective | short |
+| `temoe` | verb | tend |
 | `theali` | adjective | fitting |
 | `thelao` | discourse | CONS (therefore) |
 | `therilu` | verb | rest |
 | `therona` | noun | fire |
 | `thilou` | verb | inquire |
 | `thinoe` | noun | seed |
+| `thola` | verb | bring |
 | `thole` | verb | practice |
 | `thona` | conjunction | ADVRS (but) |
 | `thorui` | noun | beginning |
 | `thue` | preposition | THROUGH (through) |
-| `thumai` | noun | finger |
 | `thumela` | verb | teach |
 | `ti` | particle | REP (reportative evidence) |
 | `tiu` | preposition | TOWARD (toward) |
 | `tomi` | noun | pot |
 | `torua` | noun | year |
+| `towhe` | adjective | well |
 | `tupeka` | noun | burden |
 | `turema` | verb | return |
 | `whaero` | noun | sky |
@@ -279,10 +279,11 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `halemu` | verb | remember |
 | `haluma` | noun | language |
 | `hamure` | verb | break |
+| `hasi` | verb | wait |
 | `hasumi` | noun | tea |
 | `helui` | verb | change |
 | `hiso` | adjective | clean |
-| `howhai` | noun | evening |
+| `hu` | particle | PRED (verb marker) |
 | `kaeli` | verb | like |
 | `kaelo` | adjective | sweet |
 | `kalora` | noun | horse |
@@ -309,7 +310,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `kuewha` | adjective | strange |
 | `kulo` | verb | guide |
 | `kupe` | verb | hide |
-| `kupela` | noun | secret |
 | `kurathi` | adjective | dry |
 | `kurisha` | noun | storm |
 | `laniru` | verb | journey |
@@ -352,7 +352,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `muhena` | noun | dust |
 | `mulu` | adjective | low |
 | `muphia` | noun | mud |
-| `muralo` | noun | material |
 | `naseru` | noun | obligation |
 | `natu` | verb | pull |
 | `nawho` | verb | agree |
@@ -401,7 +400,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `phou` | preposition | BELOW (below) |
 | `phowhe` | verb | share |
 | `phue` | adjective | wise |
-| `pirumo` | noun | trader |
 | `powhea` | noun | egg |
 | `pula` | verb | wish |
 | `punoa` | noun | society |
@@ -423,10 +421,10 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `ruemi` | verb | lie down |
 | `rulo` | adjective | red |
 | `sa` | particle | HON.RESPECT (respect honorific) |
-| `sahu` | verb | forget |
 | `selomi` | verb | weave |
 | `selu` | verb | flow |
 | `senao` | adjective | same |
+| `seniku` | verb | smile |
 | `sepho` | verb | send |
 | `seroli` | adjective | mature |
 | `seruni` | verb | commit |
@@ -456,12 +454,12 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `sone` | verb | value |
 | `sonu` | adjective | alone |
 | `sorila` | verb | cultivate |
+| `sorule` | noun | circle |
 | `suliwha` | noun | snake |
 | `tae` | preposition | BETWEEN (between) |
 | `tanure` | noun | danger |
 | `tapu` | verb | close |
 | `tawhemi` | verb | cover |
-| `temoe` | verb | tend |
 | `thape` | verb | burn |
 | `theama` | verb | care |
 | `theare` | verb | heal |
@@ -480,16 +478,17 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `thilonu` | verb | prepare |
 | `thinu` | verb | put |
 | `thoa` | preposition | AMONG (among) |
-| `thola` | verb | bring |
 | `tholu` | noun | space |
 | `tholua` | adjective | ancient |
 | `tholupi` | noun | room |
 | `thorima` | verb | taste |
 | `thoruna` | adjective | proud |
 | `thowhia` | verb | be-born |
+| `thumai` | noun | finger |
 | `tiripe` | verb | quiver |
 | `tisole` | adjective | sharp |
 | `tiwha` | verb | tie |
+| `tomae` | noun | floor |
 | `tomora` | noun | mountain |
 | `tua` | interjection | no |
 | `tumeki` | noun | root |
@@ -511,6 +510,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `whenuha` | verb | wear |
 | `whetha` | noun | cloth |
 | `whethalu` | noun | garment |
+| `whethamo` | noun | blanket |
 | `whila` | noun | hair |
 | `whilao` | verb | long-for |
 | `whilume` | adjective | white |

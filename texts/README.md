@@ -6,7 +6,7 @@ The two directions are written at different times. First, the translator carries
 
 [What certified means](../documents/reference/translation_certification.md) explains the mark shown beside translations that have completed the process, including the plain fact that certified work can still contain errors. [How a Phi translation is made](../documents/reference/translation_process.md) gives the full working procedure. The [certification ledger](../documents/evaluation/translation_process_status.md) names every translation document and shows which ones have completed it. CI checks the ledger against the shelf. Adding a translation or changing a certified layer therefore requires an explicit status update.
 
-Short works each have one Markdown file. An author collection gets its own directory and catalogue, so separate source works can stay together without pretending to be chapters. A book also gets a directory, where its chapter sequence and shared source witness stay together. The `sources/` directory holds source witnesses for the ungrouped works.
+Short works each have one Markdown file. A collection gets its own directory and catalogue, so separate works can stay together without pretending to be chapters: one author's selections, or a set of short originals. A book also gets a directory, where its chapter sequence and shared source witness stay together. The `sources/` directory holds source witnesses for the ungrouped works.
 
 ## Short works
 
@@ -29,10 +29,11 @@ Short works each have one Markdown file. An author collection gets its own direc
 | Selections from the Tao Te Ching | Translation | Legge's chapters 8, 11, 17, 63, and 76 in full Phi translation. | [Read](tao_te_ching.md) |
 | The Heart Sutra | Translation | Müller's smaller Heart Sutra in full Phi translation. | [Read](heart_sutra.md) |
 
-## Author collections
+## Collections
 
 | Collection | Coverage | Text |
 |---|---|---|
+| Small Stories | Short original stories, one to a vocabulary module. | [Open the collection](small_stories/) |
 | Kahlil Gibran | Four complete teachings begin a translation of *The Prophet*. | [Open the collection](gibran/) |
 
 ## Book-length work
@@ -43,4 +44,4 @@ Short works each have one Markdown file. An author collection gets its own direc
 
 ## Maintaining the shelf
 
-The machine-readable [catalogue](catalogue.json) owns the website order, method labels, display titles, and summaries. Every short work, author collection, and book directory appears there once. A collection has its own member catalogue. The site build stops when a catalogue and its shelf disagree.
+The machine-readable [catalogue](catalogue.json) owns the website order, method labels, display titles, and summaries. Every short work, collection, and book directory appears there once. A collection has its own member catalogue. The site build stops when a catalogue and its shelf disagree.

@@ -363,11 +363,11 @@ Noted and left: `pamphlets/spoken_punctuation/07_twenty_complete_utterances.md` 
 
 ### The eight module pieces (commissioned 2026-12-13, D224)
 
-Status: Open, in order. None is written yet.
+Status: Open, in order. The first is written (D226); seven remain.
 
 The five originals on the shelf each draw roots from six or seven modules, so no module has a text of its own. The maintainer commissioned a series of eight short Phi-first pieces, one for each module: a scene in that module's setting, some twenty to thirty sentences, using that module's learning path, written under the rules as they stand and read source-blind as the pilot's text was (one fresh context deriving English from the Phi alone and a second auditing, with every finding entered in `project/derivation_findings.json` before repair). Each is its own pull request. The word list and the sound page are done (D224, D225), so the first piece is next.
 
-1. Household and Daily Life, first, as the nearest to the primer.
+1. Household and Daily Life: done (D226), `texts/small_stories/household_and_daily_life.md`, *A Household's Day*.
 2. Work, Craft, and Repair.
 3. Ecological Systems and Material Life.
 4. Medical and Bodily Care.
@@ -376,7 +376,7 @@ The five originals on the shelf each draw roots from six or seven modules, so no
 7. Systems and Shared Infrastructure.
 8. Philosophical Reasoning.
 
-The order after the first is a working order and the maintainer may change it. Each piece should put to work module words that the unused-word ledger still lists.
+The order after the first is a working order and the maintainer may change it. Each piece should put to work module words that the unused-word ledger still lists. The pieces live in one collection on the texts shelf, `texts/small_stories/`, in the shelf's story form, and each module's guide in the manual's reference part points to its story (the maintainer's choice of 2026-12-13). A new story needs a row in the collection's `README.md` and `catalogue.json`, an entry in `site/texts_editorial.json`, and a line in its module's guide. The first story took three frozen rounds and six readers; what its readers caught was words used a little past their entries and one missing aspect particle in a relative clause, so each later story should be checked for those before it is frozen.
 
 ### Reference pages for the class rules, valency, and the interjections
 

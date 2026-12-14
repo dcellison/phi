@@ -55,7 +55,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | Pilot of the sweep on one certified text | D216 | 38 | 6 | 3 | 12 |  | 1 | 7 |  | 29 | 76.3 |
 | The pilot's text, second reading | D218 | 38 | 5 | 3 | 11 |  | 10 | 5 |  | 34 | 89.5 |
 | One unit of the pilot's text after the edges were ruled | D219 | 1 |  |  | 1 |  |  |  |  | 1 | 100.0 |
-| **All runs** | | 2,392 | 26 | 78 | 46 | 6 | 68 | 47 | 10 | 281 | at least 11.7 |
+| The first small story, Household and Daily Life | D226 | 17 |  |  | 1 | 1 | 6 | 1 |  | 9 | 52.9 |
+| **All runs** | | 2,409 | 26 | 78 | 47 | 7 | 74 | 48 | 10 | 290 | at least 12.0 |
 
 ## The findings
 
@@ -331,3 +332,15 @@ D219. D219 withdrew the exception that let an event noun keep a prepositional ph
 | Cause | Count | Finding |
 |---|---:|---|
 | attachment | 1 | `mawha soliru liona` is a noun stack: living with no hope, where `mawha` belongs to `soliru` and the pair describes `liona`, or no life of hope, where `mawha` counts the whole. Both readers took the first, which the entry for `mawha` supports, and both reported the second as weaker. Left as it stands, as the ordinary composition of a stack. |
+
+### The first small story, Household and Daily Life
+
+D226. An original Phi story of 31 sentences in 17 passages was frozen and read by two fresh source-blind contexts, one deriving English and one auditing. Both gave the same participants, attachments, and antecedents in every passage, and the auditing reader found no sentence that breaks a rule. Every `ku` was read as opening what it was meant to open, an object in fourteen clauses and the complement of `nai` in three, and `hu` before a describer and `manolu` was read as stays warm. What the readers reported is below, entered before the three passages concerned were changed. Three passages were repaired and frozen again, and a second pair of fresh contexts read them. Both gave the meant reading of every sentence and found no breach of a rule; the one thing both reported is the last entry below. That passage was frozen a third time and read by a last pair, who gave the same English, the grain that has been ground, and found nothing to report.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| word sense | 2 | Words used past their entries and repaired. `napuro` is whole grain, and the child sifting it before water, mixing, kneading, and baking read as flour that the Phi did not say; ground grain is `whu se kuremi napuro`. `phou` is defined as the lower position without contact, and a child under a blanket touches it; the blanket covers the child with `tawhemi`. |
+| word sense | 4 | Words at the edge of their entries and left, each read as meant. `lerua` (exterior) stands with no possessor where its entry shows one, and context supplies the home. `ha whelotu` is the result noun of mix, the mixture, where the entry names only the act. `hasi` (wait) has the laundry as its subject, a figure. `temoe` (tend) takes hair as its object, which the entry for the comb expects and the verb's own entry does not list. |
+| attachment | 1 | `whethate mua nosa kurathi nai` has no opener between the time phrase and the complement, where the three sentences like it have `ku`; a formal second division takes `nosa kurathi` as the place. `ku` is added. |
+| other | 1 | A seam between an entry and canon. The entry for `thinu` (put) gives the place where the thing comes to rest with `mua` or `nia`, while canon's *Motion and place* says `mua` is never a motion endpoint and the entry for `nia` says that with a motion verb it locates the movement. The auditing reader read the sentences as meant and reported the seam. Canon now says that a verb of coming to rest takes the place prepositions, as `kamo` does. |
+| time | 1 | `whu se kuremi napuro` has no aspect in its relative clause, and an embedded clause counts its time from the sentence around it, so by rule the grain is being ground while the child sifts it. Both readers reported that ground grain, already ground, is `whu ki se kuremi napuro`. `ki` is added. |
