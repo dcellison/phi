@@ -6,6 +6,8 @@ Like every module, its specialized vocabulary is optional and uses ordinary Phi 
 
 The chapter table below introduces 28 module roots. Current classifications and later source-led additions bring the optional learning list to 76 words; base `whinora` plan and `hasoru` pending are taught alongside it. The complete list is under [Work, Craft, and Repair in the module lexicon](../lexicon/by_module.md#work-craft-and-repair).
 
+The chair has a story of its own: [The Elm Leg](../../../texts/small_stories/work_craft_and_repair.md) follows it through one day in a workshop, with close to a third of these words in use along the way.
+
 ## Core vocabulary used by the module
 
 The module does not replace what Phi already says about making and mending. It adds narrower work relations around these familiar resources.

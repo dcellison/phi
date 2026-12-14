@@ -726,6 +726,29 @@
       "inner_dividers": 4,
       "story_blocks": 5,
       "story_passages": 17
+    },
+    "texts/small_stories/work_craft_and_repair.md": {
+      "form": "story",
+      "phi_title": "whelamu tolae",
+      "motif": "dwelling_garden",
+      "sections": [
+        {
+          "title": "The story",
+          "kind": "story"
+        }
+      ],
+      "opening_paragraphs": 2,
+      "interlinear_blocks": 0,
+      "interlinear_stanzas": 0,
+      "source_free_blocks": 0,
+      "source_free_stanzas": 0,
+      "complete_readings": 0,
+      "notes": 0,
+      "tables": 0,
+      "pillar_sections": 0,
+      "inner_dividers": 4,
+      "story_blocks": 5,
+      "story_passages": 22
     }
   }
 }

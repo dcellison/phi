@@ -709,6 +709,100 @@
           "finding": "`whu se kuremi napuro` has no aspect in its relative clause, and an embedded clause counts its time from the sentence around it, so by rule the grain is being ground while the child sifts it. Both readers reported that ground grain, already ground, is `whu ki se kuremi napuro`. `ki` is added."
         }
       ]
+    },
+    {
+      "id": "small_story_work_d227",
+      "label": "The second small story, Work, Craft, and Repair",
+      "decision": "D227",
+      "units": 22,
+      "read": "An original Phi story of 35 sentences in 20 passages was frozen (digest `d2390c31f5e7e5df75e4fdd5578b5a1f17df68226c4ee95f356ae93e62c1fe74`) and read by two fresh source-blind contexts, one deriving English from all 20 passages and one auditing the seven that the risk queue selected. Both gave the same participants, attachments, and antecedents in every passage they shared, every scaffold token matched its entry, and neither found a sentence that breaks a rule. Both asked whether the telling is meant in the present, since no main verb carries `to`; it is. What the readers reported is below, entered before any passage was changed. Twelve passages were repaired, which made 22 passages and 36 sentences, and the text was frozen again (digest `de716f392dfa326edc91e5eb53e01b71de02a90a774133dff79f229775512fa3`). A second pair of fresh contexts read it, one deriving all 22 passages and one auditing the twelve that had changed. Both followed the three legs (the broken one, the loose one, and the one that fits) as meant, gave the same participants and antecedents in every shared passage, and found no breach of a rule. What they reported is in the entries marked second round, entered before the six passages concerned were changed. Six passages were repaired and the text was frozen a third time (digest `96cb06780c023d21c2e4bbc5a440cc198e7e007bcaa1578d7192ba5db4ac483b`). A last pair of fresh contexts read those six, one deriving and one auditing, and gave the same English for each, word for word but for one article. Neither found a breach of a rule or a second lawful division, and nothing was changed after them. What they noted is in the entries marked third round.",
+      "findings": [
+        {
+          "cause": "word sense",
+          "count": 4,
+          "finding": "Words used past their entries, to be repaired. `phelu` (hold) had a seat holding a leg as a part, which the entry's list of what is held does not reach. `nilaki` (inspect) is examination against criteria that ends in findings, and the text gave none. `thinu` (put) brings a thing to rest at a place, and spreading pigment over a leg is a looser fit; the leg is covered with `tawhemi` and the pigment takes `roe`. `whepuri` (progress) is movement toward a named stage, and none was named."
+        },
+        {
+          "cause": "word sense",
+          "count": 5,
+          "finding": "Words at the edge of their entries and left, each read as meant. `tolae` is a body's leg by its entry and is the leg of a seat throughout, a figure both readers reported. `shiroka` (repair) centres on devices and systems and names its result, and here it is a seat's repair still to be done; the entry for `whori` (mend) covers a tear or a modest break closed, which a replaced leg is not. `somaki` (test) asks for a defined procedure and a record, and the telling gives the sitting and what happened. `thoa muphera` puts stock, a mass noun, after a preposition that asks for a group of three or more. `shane` (tell) has a leg as the teller and no listener, inside a quoted speech."
+        },
+        {
+          "cause": "referent",
+          "count": 5,
+          "finding": "Reference left to the reader, to be repaired. In the mentor's question bare `tolae` after `thia` can be the addressee's own leg by *Context supplies the owner*. Two new legs go under three phrases (`newhu tolae`, `ture tolae`, `newhu tolae` again), and the telling never says that the loose leg comes out of the hole or that the further one goes in, so a reader may carry the loose leg forward to the coloring. In the last sentence `shia` is the neighbor or the seat. Bare `kolai` in the apprentice's question may be the brown pigment just named or any pigment, and nothing says who is asked. `turema` has no goal and `riporu` after `ha shiroka` is bare."
+        },
+        {
+          "cause": "referent",
+          "count": 4,
+          "finding": "Reference left to context and kept. `hopu` (hole) has no possessor where its entry shows one. Lone `ha` in the teller's sentence after the farmer's speech points at the event or at the account of it, and a listener could take the sentence for more of the farmer's words, though the frame's edge says it is not. `lo mia` in the apprentice's question does not say who we are. `whomu` at the end has no owner said."
+        },
+        {
+          "cause": "role",
+          "count": 1,
+          "finding": "After `nela` a lone phrase may be a new subject or an object, so `nela meipa ma roke` can be heard as and does not move the seat. The verb's entry settles it, and `tu` says it outright."
+        },
+        {
+          "cause": "time",
+          "count": 2,
+          "finding": "The apprentice's question had no tense and no modal, so it read as do we put and not as a proposal about what to do next; `so` carries that. Bare `meilo` is being seated, and a test by sitting is a sitting down, `pa meilo`."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Both readers noted that `ku` stands in every clause with an object or a complement, including clauses whose bare form has one sensible reading (`moloi ku riporu kelomi`, `lumishe ku riporu someru`, `lumishe ku meipa somaki`), where *An opener is said when the reading is in doubt* has the sentence stay bare. Nothing is unlawful. The text was written, like the first story, so that every sentence divides one way by the conservative count, and that habit is heavier than the one canon describes. Left for the maintainer."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Isolation. The deriving context reported that the harness had loaded the project's instructions, the handoff page, and a memory index before its task, the last of which says a story for this module was next, and that the voice guide it is required to read quotes the module guide's opening about a chair with one pale leg and the elm a storm took. Neither holds English for any passage, Phi is the source of this text, and the reader settled each reading from the Phi and the references. The auditing context read no voice guide."
+        },
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "Second round, to be repaired. `kire` (shape) takes the material as its object and gives the resulting form with `muo`; `ku ture tolae kire` had the thing made as the object, which by the entry reads as shaping a leg that already exists. The wood is the object and the leg takes `muo`, in both places where a leg is shaped, which also says that the wood becomes the leg."
+        },
+        {
+          "cause": "word sense",
+          "count": 4,
+          "finding": "Second round, at the edge of their entries and left, each read as meant. `whelamu tolae` puts the tree's name before the leg where the wood was `whelamu wholea`; a noun before a noun describes it as sense allows. `thilou` (inquire) has the one asked after `seu`, which its entry did not offer; the entry now says so, as the corpus and the verbs of telling already do. `natu` (pull) takes a source with `mue` where its entry names a path or a destination. `mohula` (loose) still names the first leg after it has left the hole, by the fit it had."
+        },
+        {
+          "cause": "referent",
+          "count": 4,
+          "finding": "Second round, to be repaired. Bare `ta tolae` after a sentence whose subject is the mentor starts as one of the mentor's legs until the count of the others rules it out; the inspection now has the seat's legs as its object. `hopu` (hole) had no owner in any of its three places, which three of the four readers reported; its first mention is now `meipa hopu`, after a preposition and before `ku`, where the phrase has one division. `wholea` in the second shaping did not say whether it was a further piece; it is `ture wholea`. `ha kolai` pointed with the near deictic at pigment said to be in the studio; it is `ra kolai`."
+        },
+        {
+          "cause": "time",
+          "count": 1,
+          "finding": "Second round, to be repaired. `re lo mia … so tawhemi` is a plain question about the future, and both readers wrote will we and declined shall we, since `so` gives a time and no proposal. The apprentice is asking leave of the one who brought the seat, which is `po`."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Second round, by ear, to be repaired here and reported. `ta shao tasa tolae` (three other legs) begins as the numeral four, `ta shao ta`, does, and the syllable left over is the particle `sa`. On the page `tasa` is one word. Aloud a listener has only the noun that follows to tell three other legs from a stumbled four. The story says `lo tasa tolae`. The same holds for `tasa` after any numeral that ends in a scale word, which is the order the entry for `tasa` gives; reported to the maintainer."
+        },
+        {
+          "cause": "referent",
+          "count": 3,
+          "finding": "Second round, left to context. `shia` continues the last subject in three places where leaving the subject unsaid would say so by rule. `seu phewhani` before the frame is the one asked or the one asked for, and the answer in the next passage settles it. `lo mia` in the question does not say whether the neighbor is among us."
+        },
+        {
+          "cause": "word sense",
+          "count": 3,
+          "finding": "Third round, at the edge of their entries and left, each read as meant. `tawhemi` (cover) has pigment over wood where its entry shows cloth over a bowl and soil over a seed. `ture` stands before the material noun `wholea`, so English supplies another piece of wood. `thinu` (put) takes `muo` for a leg going into its hole, which canon's *Motion and place* provides for and the verb's own entry does not name."
+        },
+        {
+          "cause": "referent",
+          "count": 2,
+          "finding": "Third round, left to context. `newhu tolae` names the first new leg where it is put in and the second after the first has been pulled out and stored; the readers who had the whole text followed it, and the two who had six passages of it noted that the wording alone does not mark the change. `po` in the apprentice's question is can or may, and both readers wrote can we."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Third round, by ear. Several one-vowel pairs carry weight in these passages: `muo` and `mue` (the leg goes into the hole and is pulled out of it, and `natu` makes sense with either), `ha` and `ra` (which leg is loose), `ki` and `si` (has broken, is breaking), and the content words `kiru` (chisel) and `kire` (shape) in one clause. Each pair is known to canon or grandfathered in the baseline; the passage is a place to say them with care. Nothing is changed."
+        }
+      ]
     }
   ]
 }
