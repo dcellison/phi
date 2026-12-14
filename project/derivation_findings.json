@@ -1103,6 +1103,70 @@
           "finding": "Third round, by ear, left. `phelu` and `kelu` (become) are one sound apart, and `lophae ku melu kelu` is a well-formed the storyteller becomes a friend; `melu phelu` rhymes."
         }
       ]
+    },
+    {
+      "id": "small_story_systems_d234",
+      "label": "The seventh small story, Systems and Shared Infrastructure",
+      "decision": "D234",
+      "units": 15,
+      "read": "An original Phi story of 22 sentences in 15 passages was frozen (digest `221f07d3c938fb8c779f29c6f3662624c9515a0956bd449641d353026843ad00`) and read by two fresh source-blind contexts, one deriving English from all 15 passages and one auditing all 15. Both gave the same participants, attachments, and antecedents in every passage, both read the composed `phialu keli` (water device) as a pump and `kuremi keli` (grinding device) as a mill from what the story has them do, and neither found a clear breach of a rule. What the readers reported is below, entered before any passage was changed. Six passages were repaired and the text was frozen again (digest `25b8a0e16baabe622fb83fa0b11360e322f1a8a4656403f81dd22152aa743f8b`). A second pair of fresh contexts read those six and gave the meant reading of each; both raised one question of order, entered below with one of word sense before the three passages concerned were changed again. The three were frozen a third time (digest `0cdc2a4839250b0a8ab11d84fe55dc66124b311fab103384ba0d870943f8179c`) and read by one fresh context that derived and audited them; it gave the meant reading of each, found every particle doing work, and found no breach. Nothing was changed after it.",
+      "findings": [
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "To be repaired. The condition `lu takori sheo henora mo whalo nai` compares load and capacity with `sheo … mo`, where an earlier passage compares them with `nela … sharoi`, the form the entries for `takori` and `sharoi` give when both are explicit quantities. It is `lu takori nela henora sharoi`, and the consequence takes `ro`, since the sentence states a standing rule (*\"When\" is sorted, not coined*)."
+        },
+        {
+          "cause": "word sense",
+          "count": 2,
+          "finding": "To be repaired. `lo luma nuelo kelu` has lamps become dark, where `nuelo` is a scene or place that little light reaches; the lamps stop shining, `te kerui loa`, with the registered `kerui loa`. `seu terura` marks the system as the beneficiary of the signal lamp, and `seu` is for a being; it is dropped, and the next sentence says what the lamp is for."
+        },
+        {
+          "cause": "time",
+          "count": 2,
+          "finding": "To be repaired. The farmer's and the elder's plans (`mua kelua`, `mua lorui`) are one day or a standing arrangement; they are `mua theula kelua` and `mua theula lorui`, every morning and every afternoon. The hot summer afternoon is a general truth or this one; it is `ha keloi lorui`."
+        },
+        {
+          "cause": "word sense",
+          "count": 4,
+          "finding": "At the edge and left, each read as meant. `kuremi` (grind) with the mill as subject, where the entry gives the tool `roe`. `kolame` (carry) with the pump as carrier, which the entry for `keli` shows. `pushali` (overload) of a component. `theluo` (steward) for the keeper of a shared electrical system, within shared resources."
+        },
+        {
+          "cause": "referent",
+          "count": 2,
+          "finding": "Left to context. `ha takori` points at the demand of the two machines running together. `lo luma` at the end are the village lamps, possibly with the signal lamp among them."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "By ear, left. `theluo` (steward) opening a sentence is one vowel from the discourse marker `thelao` (therefore), and the sentences would still parse. `telo` (farmer) and `theluo` share a frame. `ku kuremi` brings two `ku` syllables together. `so pumi` heard as `to` would turn the plans into reports."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Isolation. Both readers reported that the harness had loaded the project's instructions, a memory index, and the git status, which named the branch `module_piece_seven` and the series. Neither had any English for the passage."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Second round, to be repaired here and put to the maintainer. `lo luma te kerui loa` sets `te` before the registered phrase `kerui loa` (give brightness), which leaves `kerui` in the manner place when the registry pictures brightness as what is given, an object that would stand before the stack. Both readers raised it. The corpus has both orders: the primer has `kerui to loa`, `kerui so loa`, and `kerui pa loa`, and *The North Wind and the Sun*, *The Velveteen Rabbit*, *News from Nowhere*, and an evidentiality pamphlet have `to pa kerui loa`, `to kerui loa`, `te kerui loa`, and `ti kerui loa`; canon says only that the phrase stands as a fixed phrase. The story avoids the phrase: the lamps `kerui te nai`, stop being bright. Where Slot 1 stands with `kerui loa` is raised with the maintainer."
+        },
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "Second round, to be repaired. `mua theula kelua` takes all the mornings as one whole, where `theli` distributes member by member; every morning is `mua theli kelua`, and every afternoon `mua theli lorui`."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Second round, left. `phialu keli` is a device that handles water or one driven by water; the story has it carry water from the well. `te` heard as `to` would make the lamps shine. `ku kuremi` runs two `ku` syllables together."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Third round, by ear, left. `kerui te nai` heard as `to nai` is the lamps were bright, near the opposite; `ku kuremi` sounds like a stutter; `so pumi sho` sets two s-sounds close."
+        }
+      ]
     }
   ]
 }

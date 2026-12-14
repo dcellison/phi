@@ -6,6 +6,8 @@ Like every module, the specialized words are optional and use ordinary Phi gramm
 
 The chapter table below introduces 32 module roots. Shared classifications bring the optional learning list to 49 words; base `phelure` store and `thewhaki` electricity are taught alongside it. The complete list is under [Systems and Shared Infrastructure in the module lexicon](../lexicon/by_module.md#systems-and-shared-infrastructure).
 
+[The Signal Lamp](../../../texts/small_stories/systems_and_shared_infrastructure.md) tells that hottest afternoon from the moment the lamps go out to the evening they are bright again.
+
 ## Core vocabulary used by the module
 
 The module does not replace what Phi already says about devices, movement, and repair. It adds narrower technical relations around these familiar resources.

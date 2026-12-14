@@ -275,6 +275,7 @@ texts/small_stories/commons_and_collective_governance.md	27	13	14	0	0	0	0	0	0
 texts/small_stories/ecological_systems_and_material_life.md	32	9	13	2	0	0	0	0	0
 texts/small_stories/household_and_daily_life.md	33	10	13	0	0	2	2	0	0
 texts/small_stories/medical_and_bodily_care.md	36	13	16	1	0	1	0	0	0
+texts/small_stories/systems_and_shared_infrastructure.md	24	6	9	0	0	1	1	0	0
 texts/small_stories/work_craft_and_repair.md	42	14	19	1	0	3	2	0	0
 texts/solarpunk_manifesto.md	112	34	53	2	5	39	21	0	0
 texts/tao_te_ching.md	66	21	47	0	2	22	9	0	0

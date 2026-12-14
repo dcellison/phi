@@ -32,7 +32,7 @@ A registered compound can be used when its recorded analysis fits. Free composit
 |---|---|---|---|
 | `sileta thorui` | sun's beginning | east | The Sun's apparent daily beginning is the conventional eastward anchor. North and south remain atomic because their relation to the Sun changes by hemisphere. |
 | `sileta lumae` | sun's end | west | The Sun's apparent daily end marks westward direction and forms the counterpart to `sileta thorui`. |
-| `kerui loa` | give brightness | to shine | Shining is pictured as giving brightness, with the shining source as the giver. |
+| `kerui loa` | give brightness | to shine | Shining is pictured as giving brightness, with the shining source as the giver. Brightness is the object, so tense and aspect come between the two words: `sileta kerui to loa`, the sun shone. |
 
 ## Body
 

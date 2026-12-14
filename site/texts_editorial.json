@@ -841,6 +841,29 @@
       "inner_dividers": 4,
       "story_blocks": 5,
       "story_passages": 16
+    },
+    "texts/small_stories/systems_and_shared_infrastructure.md": {
+      "form": "story",
+      "phi_title": "kirowhi luma",
+      "motif": "window_water",
+      "sections": [
+        {
+          "title": "The story",
+          "kind": "story"
+        }
+      ],
+      "opening_paragraphs": 2,
+      "interlinear_blocks": 0,
+      "interlinear_stanzas": 0,
+      "source_free_blocks": 0,
+      "source_free_stanzas": 0,
+      "complete_readings": 0,
+      "notes": 0,
+      "tables": 0,
+      "pillar_sections": 0,
+      "inner_dividers": 4,
+      "story_blocks": 5,
+      "story_passages": 15
     }
   }
 }
