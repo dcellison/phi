@@ -8,7 +8,7 @@
 # The ledger is a measurement. It blocks no coinage.
 #
 # content words: 1231
-# never used: 142 (base 138, module 4)
+# never used: 139 (base 138, module 1)
 #
 # Columns: word, gloss, part of speech, modules (or base).
 
@@ -21,7 +21,6 @@ kaena	phase	noun	base
 kaeshu	bold	adjective	base
 kanomi	pelvis	noun	base
 kapenu	concrete	noun	base
-kathu	seal	noun	commons-and-collective-governance
 katiru	knife	noun	base
 kenoa	hemp	noun	base
 kepuno	shop	noun	base
@@ -132,11 +131,9 @@ thelane	dialogue	verb	base
 thelumo	ritual	noun	base
 thenari	deer	noun	base
 thenule	sanctuary	noun	base
-thereo	mediator	noun	commons-and-collective-governance
 thinela	female-bodied	adjective	base
 thokaru	volcano	noun	base
 thonai	responsible	adjective	base
-thorae	facilitator	noun	commons-and-collective-governance
 thuo	prosper	verb	base
 thuroi	resilient	adjective	base
 tilari	keen	adjective	base

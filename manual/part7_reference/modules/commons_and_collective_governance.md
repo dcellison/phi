@@ -6,6 +6,8 @@ Like every module, the specialized words are optional and use ordinary Phi gramm
 
 The chapter table below introduces 29 module roots. Current classifications bring the optional learning list to 55 words; base `sirami`, `kawhera`, and `whepelo` are taught alongside it. The complete list is under [Commons and Collective Governance in the module lexicon](../lexicon/by_module.md#commons-and-collective-governance).
 
+A council of this kind meets in [The Village Well](../../../texts/small_stories/commons_and_collective_governance.md), where a drought puts the well's water to a vote.
+
 ## Core vocabulary used by the module
 
 The module does not replace what Phi already says about community and shared life. It adds narrower institutional relations around these familiar resources.

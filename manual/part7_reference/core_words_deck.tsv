@@ -297,6 +297,7 @@ lipha	LIFE.CLF (living thing classifier)	classifier	ri lipha shiro ha nai.	Two t
 liro	green	adjective	whelina liro nai.	The grass is green.
 lirowha	leaf	noun	lirowha lue shiro lepa.	A leaf falls from the tree.
 lomare	embrace	verb	mia thia lomare.	I embrace you.
+lona	meeting	noun	ha lona mua whomu nai.	This meeting is at home.
 lonae	respond	verb	mia seu thia lonae.	I respond to you.
 lopha	vessel	noun	lopha phialu phelu.	The vessel holds water.
 lorea	connect	verb	repha lo kosha lorea.	The bridge connects the fields.
@@ -380,7 +381,6 @@ rato	turn	verb	mia rolu rato.	I turn the wheel.
 rei	eighty-one-group	noun	ta rei himo miona mua silawho nai.	Eighty-one people are in the village.
 remole	concept	noun	ha remole ruka nai.	This concept is complex.
 remotha	reason	noun	ha remotha ha sherewha panoru.	This reason supports this claim.
-reo	mean	verb	ha relo shea reo.	This symbol means peace.
 repha	bridge	noun	repha lo kosha lorea.	The bridge connects the fields.
 ria	how many	interrogative	thia ria torua phelu.	How old are you?
 rilano	refuse	verb	mia ha loami rilano.	I refuse this gift.
@@ -418,6 +418,7 @@ silero	star	noun	sileta silero nai.	The sun is a star.
 siloma	simple	adjective	whomu siloma nai.	The home is simple.
 sima	thread	noun	mia roe sima whetha pina.	I sew the cloth with thread.
 sio	BESIDE (beside)	preposition	lo peloru sio ruela thuroa.	The flowers grow beside the path.
+sirami	record	verb	mia nophi sirami.	I record a story.
 solae	explain	verb	mia seu thia norae solae.	I explain the method to you.
 soliru	hope	verb	mia tha sila towhe so nai tho soliru.	I hope that the community will be well.
 somela	observe	verb	mia pelare somela.	I observe a bird.
@@ -466,7 +467,6 @@ tiwha	tie	verb	mia seu tolena suro tiwha.	I tie the rope to the staff.
 tolae	leg	noun	mia tolae kema nai.	My legs are strong.
 tomae	floor	noun	tomae whirua nai.	The floor is wet.
 tomora	mountain	noun	tomora sheo molira mo raelu nai.	The mountain is taller than the hill.
-tumeki	root	noun	lo tumeki mua muila thuroa.	Roots grow in the soil.
 tumoa	heavy	adjective	whiru tumoa nai.	The basket is heavy.
 tupi	jump	verb	tupiwha mua whelina tupi.	The rabbit jumps in the grass.
 whakeru	object	verb	mia tha ha mothime shewho ma nai tho whakeru.	I object that this premise is not true.
