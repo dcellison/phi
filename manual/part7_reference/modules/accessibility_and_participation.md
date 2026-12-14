@@ -6,6 +6,8 @@ Accessibility and Participation gives Phi speakers optional words for that route
 
 The chapter table below introduces 29 roots. Shared classifications bring the current learning list to 45 words; the complete list is under [Accessibility and Participation in the module lexicon](../lexicon/by_module.md#accessibility-and-participation).
 
+[An Evening of Stories](../../../texts/small_stories/accessibility_and_participation.md) begins with the first of those facts, a notice that one person cannot read, and follows the evening until everyone in the hall is taking part.
+
 ## Core vocabulary used by the module
 
 The module begins with the words already in the room: a new access term does not replace the person, action, place, or choice that gives it sense.

@@ -8,7 +8,7 @@
 # The ledger is a measurement. It blocks no coinage.
 #
 # content words: 1231
-# never used: 139 (base 138, module 1)
+# never used: 136 (base 136, module 0)
 #
 # Columns: word, gloss, part of speech, modules (or base).
 
@@ -46,7 +46,6 @@ luwharo	rubber	noun	base
 malomi	balance	verb	base
 maruko	bear	noun	base
 menua	counselor	noun	base
-mihonu	deaf	adjective	base
 moesu	wax	noun	base
 monae	integral	adjective	base
 moreko	articulate	verb	base
@@ -57,7 +56,6 @@ muriwhe	worm	noun	base
 muroa	fertile	adjective	base
 muthari	nausea	noun	base
 naremu	guilt	noun	base
-narine	blind	adjective	base
 nesile	eyebrow	noun	base
 nirowhe	spider	noun	base
 nishoku	sneeze	verb	base
@@ -66,7 +64,6 @@ nomela	encourage	verb	base
 nomene	authentic	adjective	base
 nophei	loyal	adjective	base
 noruwha	generation	noun	base
-nowhiso	interface	noun	accessibility-and-participation,systems-and-shared-infrastructure
 nulomi	guts	noun	base
 numaro	numbness	noun	base
 numike	negotiate	verb	base

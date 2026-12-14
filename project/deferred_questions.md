@@ -370,7 +370,7 @@ Noted and left: `pamphlets/spoken_punctuation/07_twenty_complete_utterances.md` 
 
 ### The eight module pieces (commissioned 2026-12-13, D224)
 
-Status: Open, in order. The first five are written (D226, D227, D229, D230, D231); three remain.
+Status: Open, in order. The first six are written (D226, D227, D229, D230, D231, D233); two remain.
 
 The five originals on the shelf each draw roots from six or seven modules, so no module has a text of its own. The maintainer commissioned a series of eight short Phi-first pieces, one for each module: a scene in that module's setting, some twenty to thirty sentences, using that module's learning path, written under the rules as they stand and read source-blind as the pilot's text was (one fresh context deriving English from the Phi alone and a second auditing, with every finding entered in `project/derivation_findings.json` before repair). Each is its own pull request. The word list and the sound page are done (D224, D225), so the first piece is next.
 
@@ -379,7 +379,7 @@ The five originals on the shelf each draw roots from six or seven modules, so no
 3. Ecological Systems and Material Life: done (D229), `texts/small_stories/ecological_systems_and_material_life.md`, *Blue Water*.
 4. Medical and Bodily Care: done (D230), `texts/small_stories/medical_and_bodily_care.md`, *The Tonic and the Balm*.
 5. Commons and Collective Governance: done (D231), `texts/small_stories/commons_and_collective_governance.md`, *The Village Well*.
-6. Accessibility and Participation.
+6. Accessibility and Participation: done (D233), `texts/small_stories/accessibility_and_participation.md`, *An Evening of Stories*.
 7. Systems and Shared Infrastructure.
 8. Philosophical Reasoning.
 

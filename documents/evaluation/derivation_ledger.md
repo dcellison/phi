@@ -61,7 +61,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | The third small story, Ecological Systems and Material Life | D229 | 17 |  | 3 | 2 | 4 | 7 | 5 |  | 21 | 123.5 |
 | The fourth small story, Medical and Bodily Care | D230 | 20 |  | 6 | 1 | 1 | 7 | 5 |  | 20 | 100.0 |
 | The fifth small story, Commons and Collective Governance | D231 | 18 |  | 3 | 3 |  | 5 | 4 |  | 15 | 83.3 |
-| **All runs** | | 2,509 | 27 | 108 | 59 | 16 | 110 | 70 | 10 | 400 | at least 15.9 |
+| The sixth small story, Accessibility and Participation | D233 | 16 |  | 5 | 2 |  | 5 | 4 |  | 16 | 100.0 |
+| **All runs** | | 2,525 | 27 | 113 | 61 | 16 | 115 | 74 | 10 | 416 | at least 16.5 |
 
 ## The findings
 
@@ -442,3 +443,20 @@ D231. An original Phi story of 24 sentences in 18 passages was frozen (digest `6
 | other | 1 | Isolation. Both readers reported that the harness had loaded the project's instructions, a memory index, and the git status, which named the branch `module_piece_five` and the earlier stories, so each could guess this was the commons story. Neither had any English for it. |
 | word sense | 1 | Second round, at the edge and left. `phelona` (require) has trees as the ones that need, where its entry names a person, an activity, a result, or a situation; the entry's own thirsty person makes the step natural. `phanuli` names no criterion for the allocation, which its entry expects and does not require. |
 | other | 1 | Second round, by ear, left. `mo phelona` heard as `ma` reverses the elder's claim, and nothing in the sentence catches it. `theli` heard as `theula` turns two buckets for each household into two for all. `thorae` (facilitator) and `thorea` (ceremony) differ only in the order of their last two vowels; sense recovers it here. |
+
+### The sixth small story, Accessibility and Participation
+
+D233. An original Phi story of 22 sentences in 16 passages was frozen (digest `f80f7e4f44757afbf2838ed49eaef26ec63a956a4bbec93037414cf0376b4c2a`) and read by two fresh source-blind contexts, one deriving English from all 16 passages and one auditing all 16. Both gave the same participants, attachments, and antecedents in every passage, every scaffold token matched its entry, and neither found a sentence that breaks a rule. The auditing reader found every `ku` and both `hu` doing work. What the readers reported is below, entered before any passage was changed. Three passages were repaired and the text was frozen again (digest `4f80a4bdc2d8fd76383c220130d2111ae6dfd6be1aaa6097a50dd715505adbf3`). A second pair of fresh contexts read those three and gave the meant reading of each, with no breach of a rule. Both noted one bare seam that canon's habit marks, entered below before the one passage concerned was changed again. That passage was frozen a third time (digest `dfb134e634cccd7f4c92b7acd5e26ba047a1b072cb0ebd9020e93e12214ea9ed`) and read by one fresh context that derived and audited it; it gave the meant reading, found `ku` closing the seam, and found no breach. Nothing was changed after it.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| referent | 2 | To be repaired. `lophae melu mihonu nai` is the storyteller's friend or a friend who is a storyteller; both readers named it. It becomes two sentences, the storyteller has a friend and this friend is deaf. `ha nophi` at the end, which the storyteller tells the elder, is the friend's signed story or the storyteller's own told again; both readers named it. It is `melu nophi`, the friend's story. |
+| attachment | 1 | To be repaired. `… seu mia lokane nai` can be the formats are accessible to me or, with `seu mia lokane` as one phrase, the formats exist for my access; the auditing reader sorted it as allowed and sensible. `ku` opens the complement. |
+| word sense | 5 | At the edge and left, each read as meant. `thilonu` (prepare) with the gathering itself as object, where its entry readies something for an event. `seu` for the person a barrier or an accessibility holds for. `roa` with `shane`, a verb of speaking in substance. `kima` (scribe), whose entry is durable records, for a scribe who captions a told story. `hewhasu` (audible) of a format, which the entry for `phelime` provides. |
+| referent | 2 | Left to context. `ha phelona` is the friend's request, the nearest need, though the elder's is also in view. The second `keli` is the scribe's device by context. |
+| other | 1 | By ear, left. `hu` heard as `ho` would add an assumption to the storyteller's slower speaking. `ha lona lokane nai` comes after `lona lokue` (the hall) twice, and a listener may expect `lokue`. `me melu` sets the syllable `me` before `me-lu`. |
+| other | 1 | Isolation. Both readers reported that the harness had loaded the project's instructions, a memory index, and the git status, which named the branch `module_piece_six` and the earlier stories. Neither had any English for the passage. |
+| attachment | 1 | Second round, to be repaired. `lophae melu phelu` is the storyteller has a friend or the storyteller's friend holds something unsaid; both readers named it, and canon's own example (`phao lopia ku shelu theo`) takes `ku` where a possessed reading and a subject-object reading are both possible. `ku` opens the object. |
+| referent | 1 | Second round, left. `melu nophi` is the friend's story or a story about the friend, and whether it is the story just signed is read from the scene. `shane` names no channel, so the English says tells and not interprets. |
+| other | 1 | Second round, by ear, left. `me melu` sets `me` before `me-lu`; `melu phelu` rhymes; `ta nophi` stands where a classifier would, one vowel from `nophe`. |
+| other | 1 | Third round, by ear, left. `phelu` and `kelu` (become) are one sound apart, and `lophae ku melu kelu` is a well-formed the storyteller becomes a friend; `melu phelu` rhymes. |

@@ -270,6 +270,7 @@ texts/news_from_nowhere/chapter_06.md	355	136	223	23	5	122	56	4	0
 texts/north_wind_and_sun.md	25	11	14	5	1	13	7	0	0
 texts/ring_verse_refusal.md	4	2	2	0	0	2	2	0	0
 texts/schleicher_fable.md	17	9	10	0	0	0	0	0	0
+texts/small_stories/accessibility_and_participation.md	25	7	10	2	0	1	0	0	0
 texts/small_stories/commons_and_collective_governance.md	27	13	14	0	0	0	0	0	0
 texts/small_stories/ecological_systems_and_material_life.md	32	9	13	2	0	0	0	0	0
 texts/small_stories/household_and_daily_life.md	33	10	13	0	0	2	2	0	0
