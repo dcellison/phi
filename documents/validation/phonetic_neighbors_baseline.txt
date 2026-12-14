@@ -11,7 +11,7 @@
 0.47	1	ri	two	content	re	Q	function	447
 0.47	1	si	IPFV	function	se	PASS	function	416
 0.47	1	ke	INFER	function	ki	PFV	function	358
-0.47	1	ko	FOC	function	ku	OBJ	function	336
+0.47	1	ko	FOC	function	ku	OBJ	function	309
 0.47	1	mu	zero	content	mo	CMPR	function	285
 0.47	1	no	IMP	function	nu	ORD	function	241
 0.47	1	me	ALSO	function	mi	EXC	function	215
@@ -117,11 +117,11 @@
 0.50	1	shua	come	content	sua	who	function	300
 0.50	1	she	FOREIGN.COMP	function	se	PASS	function	280
 0.50	1	shea	peace	content	phea	AS	function	259
-0.50	1	ku	OBJ	function	tu	SBJ	function	249
 0.50	1	theo	read	content	sheo	THAN	function	238
 0.50	1	hea	hear	content	phea	AS	function	236
 0.50	1	pho	INT.COMP.CLOSE	function	ho	ASSUM	function	227
 0.50	1	hi	DIR	function	si	IPFV	function	225
+0.50	1	ku	OBJ	function	tu	SBJ	function	222
 0.50	1	phe	INT.COMP	function	he	IRR	function	196
 0.50	1	wheo	elder	content	pheo	POST	function	196
 0.50	1	te	CESS	function	ke	INFER	function	192
