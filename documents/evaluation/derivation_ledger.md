@@ -60,7 +60,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | The two small stories with `ku` said by canon's habit | D228 | 23 |  |  | 6 | 1 |  | 4 |  | 11 | 47.8 |
 | The third small story, Ecological Systems and Material Life | D229 | 17 |  | 3 | 2 | 4 | 7 | 5 |  | 21 | 123.5 |
 | The fourth small story, Medical and Bodily Care | D230 | 20 |  | 6 | 1 | 1 | 7 | 5 |  | 20 | 100.0 |
-| **All runs** | | 2,491 | 27 | 105 | 56 | 16 | 105 | 66 | 10 | 385 | at least 15.5 |
+| The fifth small story, Commons and Collective Governance | D231 | 18 |  | 3 | 3 |  | 5 | 4 |  | 15 | 83.3 |
+| **All runs** | | 2,509 | 27 | 108 | 59 | 16 | 110 | 70 | 10 | 400 | at least 15.9 |
 
 ## The findings
 
@@ -424,3 +425,20 @@ D230. An original Phi story of 33 sentences in 20 passages, written with `ku` sa
 | word sense | 2 | Second round, at the edge and left. `tawhemi` (cover) for balm spread on a chest, where the entry's covering shields what lies beneath; its form, the covering material with `roe`, is followed exactly. `lue` for the stuff a thing is made from, within its entry's source. |
 | referent | 2 | Second round, left to context. What the elder accepts reaches back to the healer's offer. Whose home the child returns to is the household's, by context. |
 | other | 1 | Second round, by ear, left. `ku wheo` after `nela` heard as `tu wheo` would have the elder embrace the child; `to te` heard as `so te` would put the end of the fever in the future. |
+
+### The fifth small story, Commons and Collective Governance
+
+D231. An original Phi story of 24 sentences in 18 passages was frozen (digest `626d3c28cb980e7d59de3a599542ce05d4fb47f5e57242725069034652b057c2`) and read by two fresh source-blind contexts, one deriving English from all 18 passages and one auditing all 18. Both gave the same participants, attachments, and antecedents in every passage, and every scaffold token matched its entry. Both found one sentence that breaks canon's order, which the parser had accepted and no advisory had flagged. What the readers reported is below, entered before any passage was changed. Five passages were repaired and the text was frozen again (digest `dd9e9c756c7cfc9f05e2b5167799e34871d642592af715488ebd9e1086f07909`). A second pair of fresh contexts read those five, one deriving and one auditing, both told to check word order against *Adjunct order*. Both gave the meant reading of each passage and found no breach of a rule, and nothing was changed after them. What they noted is in the entries marked second round.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| attachment | 1 | A breach, to be repaired. `telo mua howhai ta kolupe phialu kau koshira kolame` sets the object before the `kau` phrase, against *Adjunct order* (S PP O V) and the entry for `kau`. Both readers found it. The parser accepts the sentence and no advisory flags it, because PHL002 looks for an object before a prepositional phrase only after a subject pronoun; this is an instance of the first item under *For the parser* in the ledger, an advisory for the same order after a noun subject. The phrase moves before the object, and `ku` opens the object, since `kau koshira ta kolupe` could otherwise be the grove's one bucket. |
+| other | 1 | To be repaired. `lo lopia sheo lo shiro ku phialu mo phelona` compares two needings with a bare noun as the standard, where *`sheo` sets the standard and `mo` ranks* says that a standard that is an event is said whole as its event noun; with a transitive verb the bare standard can pair with the subject or with the object. The auditing reader raised it. The standard is `lo shiro phialu phelona`, the trees' need of water. |
+| referent | 1 | To be repaired. `lo mia` inside the elder's `tha … tho` frame is the teller's we, by canon, and puts the narrator in the village; both readers noted it. The council is the one that allocates: `tha kowhela seu theli whomuri ku ri kolupe phialu phanuli tho`. |
+| attachment | 2 | To be repaired. `me lo lureko shiro phialu phelona` has three nouns with no edge between subject and object, and the auditing reader found `[me lo lureko] [shiro phialu]` possible; `ku` opens the object. `thorae ku hasenu repora` has a `ku` that closes no sensible division, by canon's habit, and it is taken out. |
+| word sense | 4 | At the edge and left, each read as meant. `phelu` for a village in drought, for a council holding a meeting, and for a record bearing a seal. `koshira` (grove) alone for the orchard named once as `lureko shiro koshira`. `whakeru` (object) against a proposal, through its complement frame. `kasira` with the proposal as object is voting for it, which the next sentence, this is the council's decision, confirms. |
+| referent | 2 | Left to context. Passages 16 and 17, a child and the farmer carrying water, read as one morning and evening or as the new routine. Whose members vote is the council's, by place. |
+| other | 1 | By ear, left. `thorae` (facilitator) and `thereo` (mediator) share the shape th-V-r-V-V and stand in adjacent passages as two roles in one meeting. `kasira` (vote) and `koshira` (grove) are two sounds apart. `kolupe` and `kolame` share `kol` in one clause. |
+| other | 1 | Isolation. Both readers reported that the harness had loaded the project's instructions, a memory index, and the git status, which named the branch `module_piece_five` and the earlier stories, so each could guess this was the commons story. Neither had any English for it. |
+| word sense | 1 | Second round, at the edge and left. `phelona` (require) has trees as the ones that need, where its entry names a person, an activity, a result, or a situation; the entry's own thirsty person makes the step natural. `phanuli` names no criterion for the allocation, which its entry expects and does not require. |
+| other | 1 | Second round, by ear, left. `mo phelona` heard as `ma` reverses the elder's claim, and nothing in the sentence catches it. `theli` heard as `theula` turns two buckets for each household into two for all. `thorae` (facilitator) and `thorea` (ceremony) differ only in the order of their last two vowels; sense recovers it here. |

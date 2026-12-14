@@ -325,6 +325,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `liro` | adjective | green |
 | `lirowha` | noun | leaf |
 | `lomare` | verb | embrace |
+| `lona` | noun | meeting |
 | `lonae` | verb | respond |
 | `lopha` | noun | vessel |
 | `lorea` | verb | connect |
@@ -408,7 +409,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `rei` | noun | eighty-one-group |
 | `remole` | noun | concept |
 | `remotha` | noun | reason |
-| `reo` | verb | mean |
 | `repha` | noun | bridge |
 | `ria` | interrogative | how many |
 | `rilano` | verb | refuse |
@@ -446,6 +446,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `siloma` | adjective | simple |
 | `sima` | noun | thread |
 | `sio` | preposition | BESIDE (beside) |
+| `sirami` | verb | record |
 | `solae` | verb | explain |
 | `soliru` | verb | hope |
 | `somela` | verb | observe |
@@ -494,7 +495,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `tolae` | noun | leg |
 | `tomae` | noun | floor |
 | `tomora` | noun | mountain |
-| `tumeki` | noun | root |
 | `tumoa` | adjective | heavy |
 | `tupi` | verb | jump |
 | `whakeru` | verb | object |
