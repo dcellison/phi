@@ -8,7 +8,7 @@
 # The ledger is a measurement. It blocks no coinage.
 #
 # content words: 1231
-# never used: 147 (base 139, module 8)
+# never used: 146 (base 139, module 7)
 #
 # Columns: word, gloss, part of speech, modules (or base).
 
@@ -50,7 +50,6 @@ menua	counselor	noun	base
 mihonu	deaf	adjective	base
 moesu	wax	noun	base
 monae	integral	adjective	base
-moreke	mammal	noun	ecological-systems-and-material-life
 moreko	articulate	verb	base
 motha	foundation	noun	base
 mukowha	cow	noun	base

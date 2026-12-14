@@ -6,6 +6,8 @@ Like every module, the specialized words are optional and use ordinary Phi gramm
 
 The chapter table below introduces 29 module roots. Current classifications and later source-led additions bring the optional learning list to 57 words; base weather, material, and resource are taught alongside it. The complete list is under [Ecological Systems and Material Life in the module lexicon](../lexicon/by_module.md#ecological-systems-and-material-life).
 
+That stream has a story. In [Blue Water](../../../texts/small_stories/ecological_systems_and_material_life.md) a steward and a child walk it the morning after rain, and about a quarter of these words go with them.
+
 ## Core vocabulary used by the module
 
 The module does not replace what Phi already says about land, water, weather, and living things. It adds narrower ecological relations around these familiar resources.

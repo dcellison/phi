@@ -166,7 +166,6 @@ nomei	name	noun	mia nomei ne sulae nai.	My name is Sulae.
 norawhi	dusk	noun	lopia tei norawhi whilie.	The child plays until dusk.
 norola	bowl	noun	mia norola phelu.	I hold the bowl.
 nosa	now	noun	mia nosa thole.	I practice now.
-noshi	near (adj)	adjective	silawho noshi nai.	The village is near.
 nu	ORD (ordinal)	particle	ha nu ri philo nai.	This is the second day.
 nua	COM (with)	preposition	mia nua melu thalo.	I walk with the friend.
 nuawhe	together	adjective	lo mia nuawhe riola.	We work together.
@@ -190,7 +189,6 @@ phoi	nine-group	noun	ta phoi themo norola mua whomu nai.	Nine bowls are at home.
 pilewha	make	verb	mia norola pilewha.	I make a bowl.
 pilu	take	verb	lopia morisa pilu.	The child takes the salt.
 ponu	door	noun	no ponu tapu.	Close the door.
-porua	purpose	noun	ha keli porua nuwhi nai.	This device's purpose is clear.
 ralu	free	adjective	theula miona ralu thowhia.	All people are born free.
 reshi	fast	adjective	luphore reshi nai.	The river is fast.
 rihe	rise	verb	sileta rihe.	The sun rises.
@@ -200,6 +198,7 @@ roke	move	verb	tenoa mua mia manuwhe reshi roke.	The tool moves quickly in my ha
 rolia	worth	noun	mia thia rolia nila.	I see your worth.
 serao	old	adjective	ha shiro serao nai.	This tree is old.
 shai	CONC (although)	conjunction	shai pheralu to ma nai lo peloru thuroa.	Although it did not rain, the flowers grow.
+shalu	fish	noun	shalu thue phialu whepu.	The fish goes through the water.
 shane	tell	verb	shia seu mia nophi to shane.	They told me a story.
 shelira	forest	noun	lo shiro mua shelira thuroa.	Trees grow in the forest.
 shemu	moment	noun	mia ha shemu halemu.	I remember this moment.
@@ -242,6 +241,7 @@ turema	return	verb	mia kau whomu turema.	I return home.
 whaero	sky	noun	whaero lo neparu phelu.	The sky holds clouds.
 whau	SIMUL (while)	conjunction	whau mia lumoi phelu moloi nia phelasi sheraki.	While I hold the lantern, the apprentice searches on the shelf.
 whelani	welcome	verb	mia phemi whelani.	I welcome the guest.
+whelina	grass	noun	whelina liro nai.	The grass is green.
 whelisha	color	noun	ha hina whelisha nai.	What color is this?
 wheloni	body	noun	mia wheloni therilu.	My body rests.
 whireo	future	noun	mia whireo wheni.	I imagine the future.
@@ -277,6 +277,7 @@ kolo	equal	adjective	ha ri themo molupa ponalu kolo nai.	These two boxes are equ
 koma	head	noun	mia koma sukaro nai.	My head is hot.
 korei	fulfill	verb	mia pula korei.	I fulfill a wish.
 kosha	field	noun	napari mua kosha thuroa.	Rice grows in the field.
+koshira	grove	noun	mia mua koshira thalo.	I walk in the grove.
 kuewha	strange	adjective	ha shonuwha kuewha nai.	This sound is strange.
 kulo	guide	verb	mia thia kulo.	I guide you.
 kupe	hide	verb	mia kira kupe.	I hide the key.
@@ -308,13 +309,12 @@ masue	measure	verb	shia sheo pelio whetha masue.	They measure the cloth against 
 melira	song	noun	shia mioru melira meliho.	They sing a beautiful song.
 meluna	season	noun	lo meluna nuri nai.	The seasons form a cycle.
 menoa	face	noun	mia menoa whirua nai.	My face is wet.
+menuro	habitat	noun	ha koshira ha telame menuro nai.	This grove is a habitat for this amphibian.
 mesatu	try	verb	mia tha mia whethalu whori tho mesatu.	I try to mend my garment.
 milau	drink	verb	misheko phialu milau.	The cat drinks water.
 mirae	eye	noun	thia mirae kerui nai.	Your eyes are bright.
 mirulo	berry	noun	nunoa lo mirulo hekawhi.	The forager finds the berries.
 misa	why	interrogative	thia misa nuhemi.	Why do you grieve?
-mokela	sick	adjective	lopia mokela nai.	The child is sick.
-moloi	apprentice	noun	moloi theko shonela.	The apprentice learns the craft.
 molune	container	noun	ha molune whemoa nai.	This container is empty.
 mophira	sheep	noun	lo mophira mua kosha nai.	The sheep are in the field.
 morae	sense	verb	mia howheli morae.	I sense the wind.
@@ -322,7 +322,6 @@ moriwhe	sea	noun	moriwhe morisa phelu.	The sea contains salt.
 mue	OUT.OF (out of)	preposition	mia mue whomu whepu.	I go out of the house.
 mueri	clay	noun	mia mueri kire.	I shape the clay.
 mulu	low	adjective	sileta mulu nai.	The sun is low.
-muphia	mud	noun	muphia whirua nai.	Mud is wet.
 mureli	brown	adjective	muila mureli nai.	The soil is brown.
 naseru	obligation	noun	ha sithora ha naseru phelu.	This role has this obligation.
 natu	pull	verb	kalora rolutha natu.	The horse pulls the wagon.
@@ -343,6 +342,7 @@ nophae	nose	noun	mia nophae kurathi nai.	My nose is dry.
 nophe	ABST.CLF (abstract classifier)	classifier	mia ta nophe thalo halemu.	I remember one walk.
 noraku	blocked	adjective	lao muralo to ma shua ha riporu noraku nai.	Because the material did not come, this task is blocked.
 norui	boundary	noun	kosha norui kiro nai.	The field's boundary is precise.
+noshi	near (adj)	adjective	silawho noshi nai.	The village is near.
 nowhane	awaken	verb	mia nowhane.	I awaken.
 nulo	deep	adjective	thelomi nulo nai.	The lake is deep.
 nuloe	content	adjective	mia nuloe nai.	I am content.
@@ -356,7 +356,6 @@ pe	SUFF (enough)	particle	phialu pe sukaro nai.	The water is hot enough.
 pelio	arm	noun	mia pelio therilu.	My arm rests.
 peloma	harmful	adjective	ha phoa peloma nai.	This action is harmful.
 pelui	cold	adjective	howheli pelui nai.	The wind is cold.
-pesa	push	verb	mia ponu pesa.	I push the door.
 phanoi	portion	verb	phao seu lo lopia napa phanoi.	The parent portions bread among the children.
 phea	AS (as)	preposition	lopia phea pelare meliho.	The child sings like a bird.
 phelasi	shelf	noun	ha phelasi shelu phelu.	This shelf holds a book.
@@ -371,10 +370,13 @@ phitura	well (water)	noun	lopia lue phitura phialu kolame.	The child carries wat
 phou	BELOW (below)	preposition	lo shalu phou repha whepu.	The fish pass below the bridge.
 phowhe	share	verb	lo mia nuore phowhe.	We share food.
 phue	wise	adjective	ha kanu phue nai.	This choice is wise.
+phuliro	stream	noun	phuliro muo luphore koema.	The stream enters the river.
+porua	purpose	noun	ha keli porua nuwhi nai.	This device's purpose is clear.
 powhea	egg	noun	pelare ri powhea shorupo.	The bird protects two eggs.
 pula	wish	verb	mia towhe pula.	I wish for well-being.
 punoa	society	noun	punoa ru helui.	Society changes greatly.
 raelu	tall	adjective	shiro raelu nai.	The tree is tall.
+rashelo	run	verb	kalora reshi rashelo.	The horse runs quickly.
 rato	turn	verb	mia rolu rato.	I turn the wheel.
 rei	eighty-one-group	noun	ta rei himo miona mua silawho nai.	Eighty-one people are in the village.
 remole	concept	noun	ha remole ruka nai.	This concept is complex.
@@ -398,7 +400,6 @@ seniku	smile	verb	phao seniku.	The parent smiles.
 sepho	send	verb	mia seu melu shelu sepho.	I send a book to a friend.
 seroli	mature	adjective	lureko seroli kelu.	The fruit matures.
 seruni	commit	verb	mia tha mia so turema tho seruni.	I commit to returning.
-shalu	fish	noun	shalu thue phialu whepu.	The fish goes through the water.
 shareo	discuss	verb	lo mia nophi shareo.	We discuss the story.
 shelami	MOST (majority)	quantifier	shelami miona to nawho.	Most people agreed.
 shemui	utter	verb	thia tha mia towhe nai tho to shemui.	You said that I am well.
@@ -422,7 +423,6 @@ soliru	hope	verb	mia tha sila towhe so nai tho soliru.	I hope that the community
 somela	observe	verb	mia pelare somela.	I observe a bird.
 sone	value	verb	mia shea sone.	I value peace.
 sonu	alone	adjective	shia sonu nai.	They are alone.
-sorila	cultivate	verb	mia thepalu sorila.	I cultivate the garden.
 sorule	circle	noun	norola sorule kire nai.	The bowl has a round shape.
 suliwha	snake	noun	suliwha mua kirua nurima.	The snake wanders in the sand.
 tae	BETWEEN (between)	preposition	whomu tae ri shiro nai.	The house stands between two trees.
@@ -439,6 +439,7 @@ thekiro	write	verb	mia nophi thekiro.	I write a story.
 theko	craft	verb	mia norola theko.	I craft a bowl.
 thela	how	interrogative	thia thela kealo.	How do you create?
 theli	EACH (every one)	quantifier	theli phemi ta themo norola howhela.	Each guest receives one bowl.
+theluo	steward	noun	theluo muila temoe.	The steward tends the earth.
 themo	THING.CLF (object classifier)	classifier	mia ta shao themo shelu phelu.	I have three books.
 theomi	trust	verb	mia thia theomi.	I trust you.
 theonu	attend	verb	mia melira theonu.	I attend to the song.
@@ -474,7 +475,6 @@ whano	stand	verb	mia mua maewho whano.	I stand at the threshold.
 whao	wow	interjection	whao.	Wow.
 whaora	wondrous	adjective	ha kelua whaora nai.	This morning is wondrous.
 whapi	fly	verb	pelare whapi.	The bird flies.
-whelina	grass	noun	whelina liro nai.	The grass is green.
 whelura	spread	verb	mia nia whonepa whetha whelura.	I spread the cloth on the table.
 whemoa	empty	adjective	norola whemoa nai.	The bowl is empty.
 whemura	dream	verb	mia to whemura.	I dreamed.

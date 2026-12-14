@@ -46,7 +46,7 @@ Each vowel is one steady sound and none glides into another. `e` and `o` sit in 
 | ph | /ɸ/ | phaelo /ɸä.ˈe̞.lo̞/ feel | naphe /ˈn̪ä.ɸe̞/ help |
 | th | /θ/ | thalo /ˈθä.lo̞/ walk | lothea /lo̞.ˈθe̞.ä/ love |
 | s | /s/ | sano /ˈsä.n̪o̞/ know | nosa /ˈn̪o̞.sä/ now |
-| sh | /ʃ/ | shao /ˈʃä.o̞/ three-group | noshi /ˈn̪o̞.ʃi/ near |
+| sh | /ʃ/ | shao /ˈʃä.o̞/ three-group | reshi /ˈre̞.ʃi/ fast |
 | wh | /ʍ/ | whalo /ˈʍä.lo̞/ large | hekawhi /he̞.ˈkä.ʍi/ find |
 | h | /h/ | haolu /hä.ˈo̞.lu/ speak | lohau /lo̞.ˈhä.u/ dog |
 | r | /r/ | remo /ˈre̞.mo̞/ think | mioru /mi.ˈo̞.ru/ beautiful |

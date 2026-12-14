@@ -270,6 +270,7 @@ texts/news_from_nowhere/chapter_06.md	355	136	223	23	5	122	56	4	0
 texts/north_wind_and_sun.md	25	11	14	5	1	13	7	0	0
 texts/ring_verse_refusal.md	4	2	2	0	0	2	2	0	0
 texts/schleicher_fable.md	17	9	10	0	0	0	0	0	0
+texts/small_stories/ecological_systems_and_material_life.md	32	9	13	2	0	0	0	0	0
 texts/small_stories/household_and_daily_life.md	33	10	13	0	0	2	2	0	0
 texts/small_stories/work_craft_and_repair.md	42	14	19	1	0	3	2	0	0
 texts/solarpunk_manifesto.md	112	34	53	2	5	39	21	0	0
