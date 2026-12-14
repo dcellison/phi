@@ -1167,6 +1167,65 @@
           "finding": "Third round, by ear, left. `kerui te nai` heard as `to nai` is the lamps were bright, near the opposite; `ku kuremi` sounds like a stutter; `so pumi sho` sets two s-sounds close."
         }
       ]
+    },
+    {
+      "id": "small_story_philosophy_d236",
+      "label": "The eighth small story, Philosophical Reasoning",
+      "decision": "D236",
+      "units": 13,
+      "read": "An original Phi story of 23 sentences in 13 passages was frozen (digest `c15b6488ebcfa7a441f8f6f7971758b89ba77541942a089d37abc9c2a1bc470f`) and read by two fresh source-blind contexts, one deriving English from all 13 passages and one auditing all 13, both asked to check the reasoning as well as the grammar. Both gave the same participants, attachments, and antecedents in every passage, and neither found a sentence that breaks a rule. Both found that the argument the story tells does not hold at four points as the Phi states it. What they reported is below, entered before any passage was changed. Six passages were repaired and the text was frozen again (digest `a6d3153ed3b807101dc3ef6ffee7536917b064e69ba85d7784d211c1b4ee725b`); since the argument runs across the whole story, a second pair of fresh contexts read all 13 passages. Both found every step of the revised argument holding as stated and no breach of a rule, and both named one remaining gap, entered below before the last passage was changed. The last passage was changed and the whole story frozen a third time (digest `d9a17cc5654cf28e7c0dffdbb91861437070e19be3de30a428cc88e29e06fe3a`); one fresh context derived and audited all 13 passages, found every opener closing a real second division, found no breach, and judged that the final conclusion claims no more than its premises support. Nothing was changed after it.",
+      "findings": [
+        {
+          "cause": "other",
+          "count": 4,
+          "finding": "The reasoning, to be repaired. The counterexample path was steep and not safe, and the Phi never said it was not good, so it refuted every short path is good only through an unstated premise; it now says the path is not good. Bare `sherewha phiwheki` could be a counterexample to the student's first claim, which it does not touch; the scholar now doubts `nu ri mothime`, the second premise, and the path is that premise's counterexample. The definition said a good path is short and safe, the necessary direction, while the student then reasoned from short and safe to good; it is now a `lu` pair inside the frame, if a path is short and safe it is good. The scholar accepted the conclusion because the premises were consistent, which the entry for `letharo` says is no evidence of truth, and the path's safety was asserted and never checked; the scholar now grants consistency and validity, says they do not know whether the path is safe, and accepts the conclusion only after the walk shows the path safe today."
+        },
+        {
+          "cause": "attachment",
+          "count": 1,
+          "finding": "To be repaired. `ha ruela teku nai nela shurano nai` lets the second conjunct read as there is safety; both readers named it. The complements are joined, `teku nela shurano nai`, and the counterexample's `shurano ma nai` takes `ku`."
+        },
+        {
+          "cause": "word sense",
+          "count": 2,
+          "finding": "At the edge and left. `kirothe` (define) with the definition as a frame and no separate object naming the term. `thue` with `nai` for a path that runs through a forest."
+        },
+        {
+          "cause": "referent",
+          "count": 2,
+          "finding": "Left to context. `ha ruela` in the student's speech is the riverside path by continuity, which the walk confirms. `lo mothime` in the scholar's grant is the student's latest premises."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "By ear, left. `thunai` (student) and `thonua` (scholar) are the two speakers and share their frame; `thelao` (therefore) and `whelao` (good) stand in one sentence; `kethira` (infer) and `kithela` (valid) are close."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Isolation. Both readers reported that the harness had loaded the project's instructions, a memory index, and the git status, which named the branch `module_piece_eight` and the series. Neither had any English for the passage."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Second round, to be repaired. The scholar establishes that the path is safe today and then accepts the student's conclusion, this path is good, which carries no such limit; by the student's own definition the premises support only that the path is good today. Both readers named it. The scholar now draws the scoped conclusion: `thelao ha ruela mua ha philo ku whelao nai`, therefore this path is good today."
+        },
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "Second round, left. `whamoi` (doubt) stops short of refutation, and the scholar who doubts the second premise gives its counterexample in the next breath; the doubt reads as the opening of the refutation. `kirothe` takes the definition as a `lu` pair, a sufficient condition, which its entry's what lets it apply covers."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Second round, by ear, left. `theula` (every) and `thelao` (therefore) open adjacent sentences and differ in the order of their last syllables; a mishearing makes a premise a conclusion. `ri ruela ha nai` heard as `re` is a question."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Third round, left. The scholar's final `thelao` rests on the student's definition and the undisputed shortness, neither restated in the quotation, so by choosing it the scholar tacitly grants the definition. `thelao` (therefore) and `whelao` (good) rhyme in three sentences."
+        }
+      ]
     }
   ]
 }
