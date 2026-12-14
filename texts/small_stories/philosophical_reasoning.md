@@ -1,6 +1,6 @@
 # teku ruela: The Short Path
 
-Two paths lie between a student and the village, and the student claims the river path is good because it is short and every short path is good. The scholar walking alongside grants that the argument is valid and doubts the second premise, then offers a short path that is steep and unsafe and not good at all. The student tries again with a better definition. The scholar still does not know whether the path is safe, so they walk it, and the conclusion they reach holds for today.
+Two paths lie between a student and the village, and the student claims the river path is good because it is short and every short path is good. The scholar walking alongside grants that the argument is valid and doubts the second premise, then offers a short path that is steep and unsafe and not good. The student tries again with a new definition. The scholar still does not know whether the path is safe, so they walk it, and the conclusion they reach holds for today.
 
 This is an original Phi story, the Philosophical Reasoning piece among the small stories written one to a vocabulary module, and the last of the eight. Phi is the source text, and the English lines follow it as close readings. Nearly a third of that module's words walk the path, among them the premise, the conclusion, the counterexample, and the definition; all the remaining content vocabulary is base.
 
