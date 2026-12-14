@@ -2864,6 +2864,8 @@ class PhiParser:
         if not gapped:
             before = [index for index in top_level if index < boundary]
             order = None if predicative else self._advise_adjunct_order(start, before)
+            if order is None and not predicative:
+                order = self._advise_marked_object_order(before)
             if order is not None:
                 advisories.append(order)
             # A command's subject is the one addressed, so a phrase that
@@ -3131,6 +3133,77 @@ class PhiParser:
             "one possessed subject",
             index,
         )
+
+    def _advise_marked_object_order(self, before: Sequence[int]) -> Diagnostic | None:
+        """Flag a phrase that is marked as new and stands before an adjunct.
+
+        After a noun subject a bare noun proves nothing, since the two can
+        form one possessed subject, so this check looks only where the grammar
+        itself opens a phrase: at ku, or at a numeral, quantifier, lo, ha, or
+        ra standing directly after a content word, since those particles come
+        before their noun and cannot follow it inside one phrase. A phrase
+        opened so, that is not a time phrase, standing before a prepositional
+        phrase is an object before its adjunct (S PP O V), unless the word
+        before it is a possessor and the two make one phrase, which a reader
+        decides.
+        """
+        words = [self._word(index) for index in before]
+        if not words or words[0] in self.lexicon.prepositions or words[0] in TEMPORAL_NP_RELATORS:
+            return None
+        # A dependent clause before the main one is read on its own.
+        if any(word in {"lila", "lao", "shai", "whau"} for word in words):
+            return None
+        openers = (
+            NUMERAL_DIGITS
+            | frozenset(NUMERAL_SCALES)
+            | self.lexicon.quantifiers
+            | frozenset({"lo", "ha", "ra"})
+        )
+        # A verb before the particle may be the last word of a clause that
+        # ends there, so only a noun, a name, or an adjective counts as a head.
+        heads = {"noun", "adjective"}
+        segments: list[tuple[str, int, int]] = []  # (kind, first, last) positions in words
+        kind, first = ("object" if words[0] == "ku" else "subject"), 0
+        for position in range(1, len(words)):
+            word = words[position]
+            previous = before[position - 1]
+            after_head = self._word(previous) not in NUMERAL_SCALES and (
+                previous in self.name_atoms
+                or self.lexicon.pos(self._word(previous)) in heads
+            )
+            if word in self.lexicon.prepositions or word in TEMPORAL_NP_RELATORS:
+                new_kind = "adjunct"
+            elif word == "ku":
+                new_kind = "object"
+            elif word in openers and after_head:
+                new_kind = "phrase"
+            else:
+                continue
+            segments.append((kind, first, position - 1))
+            kind, first = new_kind, position
+        segments.append((kind, first, len(words) - 1))
+        for number, (kind, first, last) in enumerate(segments):
+            if kind not in {"object", "phrase"}:
+                continue
+            if not any(later[0] == "adjunct" for later in segments[number + 1:]):
+                continue
+            nominal = [
+                before[position]
+                for position in range(first, last + 1)
+                if before[position] in self.name_atoms
+                or self.lexicon.pos(words[position]) in {"noun", "verb", "adjective", "pronoun"}
+            ]
+            if not nominal or self._word(nominal[-1]) in self.lexicon.temporal_nouns:
+                continue
+            adjunct = next(later for later in segments[number + 1:] if later[0] == "adjunct")
+            index = nominal[-1]
+            return Diagnostic(
+                ADVISORY_ADJUNCT_ORDER,
+                f"the phrase ending at '{self._word(index)}' stands before the phrase opened by "
+                f"'{words[adjunct[1]]}'; a direct object follows its adjuncts (S PP O V)",
+                index,
+            )
+        return None
 
     def _is_licensed_fragment(self, start: int, end: int) -> bool:
         words = self._words(start, end)
