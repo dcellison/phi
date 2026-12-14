@@ -749,6 +749,29 @@
       "inner_dividers": 4,
       "story_blocks": 5,
       "story_passages": 22
+    },
+    "texts/small_stories/ecological_systems_and_material_life.md": {
+      "form": "story",
+      "phi_title": "shilu phialu",
+      "motif": "water_sprout",
+      "sections": [
+        {
+          "title": "The story",
+          "kind": "story"
+        }
+      ],
+      "opening_paragraphs": 2,
+      "interlinear_blocks": 0,
+      "interlinear_stanzas": 0,
+      "source_free_blocks": 0,
+      "source_free_stanzas": 0,
+      "complete_readings": 0,
+      "notes": 0,
+      "tables": 0,
+      "pillar_sections": 0,
+      "inner_dividers": 3,
+      "story_blocks": 4,
+      "story_passages": 17
     }
   }
 }

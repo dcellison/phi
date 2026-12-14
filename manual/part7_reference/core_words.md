@@ -189,7 +189,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `norawhi` | noun | dusk |
 | `norola` | noun | bowl |
 | `nosa` | noun | now |
-| `noshi` | adjective | near (adj) |
 | `nu` | particle | ORD (ordinal) |
 | `nua` | preposition | COM (with) |
 | `nuawhe` | adjective | together |
@@ -213,7 +212,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `pilewha` | verb | make |
 | `pilu` | verb | take |
 | `ponu` | noun | door |
-| `porua` | noun | purpose |
 | `ralu` | adjective | free |
 | `reshi` | adjective | fast |
 | `rihe` | verb | rise |
@@ -223,6 +221,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `rolia` | noun | worth |
 | `serao` | adjective | old |
 | `shai` | conjunction | CONC (although) |
+| `shalu` | noun | fish |
 | `shane` | verb | tell |
 | `shelira` | noun | forest |
 | `shemu` | noun | moment |
@@ -265,6 +264,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `whaero` | noun | sky |
 | `whau` | conjunction | SIMUL (while) |
 | `whelani` | verb | welcome |
+| `whelina` | noun | grass |
 | `whelisha` | noun | color |
 | `wheloni` | noun | body |
 | `whireo` | noun | future |
@@ -305,6 +305,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `koma` | noun | head |
 | `korei` | verb | fulfill |
 | `kosha` | noun | field |
+| `koshira` | noun | grove |
 | `kuewha` | adjective | strange |
 | `kulo` | verb | guide |
 | `kupe` | verb | hide |
@@ -336,13 +337,12 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `melira` | noun | song |
 | `meluna` | noun | season |
 | `menoa` | noun | face |
+| `menuro` | noun | habitat |
 | `mesatu` | verb | try |
 | `milau` | verb | drink |
 | `mirae` | noun | eye |
 | `mirulo` | noun | berry |
 | `misa` | interrogative | why |
-| `mokela` | adjective | sick |
-| `moloi` | noun | apprentice |
 | `molune` | noun | container |
 | `mophira` | noun | sheep |
 | `morae` | verb | sense |
@@ -350,7 +350,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `mue` | preposition | OUT.OF (out of) |
 | `mueri` | noun | clay |
 | `mulu` | adjective | low |
-| `muphia` | noun | mud |
 | `mureli` | adjective | brown |
 | `naseru` | noun | obligation |
 | `natu` | verb | pull |
@@ -371,6 +370,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `nophe` | classifier | ABST.CLF (abstract classifier) |
 | `noraku` | adjective | blocked |
 | `norui` | noun | boundary |
+| `noshi` | adjective | near (adj) |
 | `nowhane` | verb | awaken |
 | `nulo` | adjective | deep |
 | `nuloe` | adjective | content |
@@ -384,7 +384,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `pelio` | noun | arm |
 | `peloma` | adjective | harmful |
 | `pelui` | adjective | cold |
-| `pesa` | verb | push |
 | `phanoi` | verb | portion |
 | `phea` | preposition | AS (as) |
 | `phelasi` | noun | shelf |
@@ -399,10 +398,13 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `phou` | preposition | BELOW (below) |
 | `phowhe` | verb | share |
 | `phue` | adjective | wise |
+| `phuliro` | noun | stream |
+| `porua` | noun | purpose |
 | `powhea` | noun | egg |
 | `pula` | verb | wish |
 | `punoa` | noun | society |
 | `raelu` | adjective | tall |
+| `rashelo` | verb | run |
 | `rato` | verb | turn |
 | `rei` | noun | eighty-one-group |
 | `remole` | noun | concept |
@@ -426,7 +428,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `sepho` | verb | send |
 | `seroli` | adjective | mature |
 | `seruni` | verb | commit |
-| `shalu` | noun | fish |
 | `shareo` | verb | discuss |
 | `shelami` | quantifier | MOST (majority) |
 | `shemui` | verb | utter |
@@ -450,7 +451,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `somela` | verb | observe |
 | `sone` | verb | value |
 | `sonu` | adjective | alone |
-| `sorila` | verb | cultivate |
 | `sorule` | noun | circle |
 | `suliwha` | noun | snake |
 | `tae` | preposition | BETWEEN (between) |
@@ -467,6 +467,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `theko` | verb | craft |
 | `thela` | interrogative | how |
 | `theli` | quantifier | EACH (every one) |
+| `theluo` | noun | steward |
 | `themo` | classifier | THING.CLF (object classifier) |
 | `theomi` | verb | trust |
 | `theonu` | verb | attend |
@@ -502,7 +503,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `whao` | interjection | wow |
 | `whaora` | adjective | wondrous |
 | `whapi` | verb | fly |
-| `whelina` | noun | grass |
 | `whelura` | verb | spread |
 | `whemoa` | adjective | empty |
 | `whemura` | verb | dream |

@@ -8,3 +8,4 @@ Each of Phi's optional vocabulary modules gathers the words of one part of life:
 |---|---|---|---|
 | A Household's Day | Household and Daily Life | Original | [Read A Household's Day](household_and_daily_life.md) |
 | The Elm Leg | Work, Craft, and Repair | Original | [Read The Elm Leg](work_craft_and_repair.md) |
+| Blue Water | Ecological Systems and Material Life | Original | [Read Blue Water](ecological_systems_and_material_life.md) |
