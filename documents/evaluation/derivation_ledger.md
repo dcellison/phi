@@ -59,7 +59,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | The second small story, Work, Craft, and Repair | D227 | 22 | 1 | 18 |  | 3 | 17 | 4 |  | 43 | 195.5 |
 | The two small stories with `ku` said by canon's habit | D228 | 23 |  |  | 6 | 1 |  | 4 |  | 11 | 47.8 |
 | The third small story, Ecological Systems and Material Life | D229 | 17 |  | 3 | 2 | 4 | 7 | 5 |  | 21 | 123.5 |
-| **All runs** | | 2,471 | 27 | 99 | 55 | 15 | 98 | 61 | 10 | 365 | at least 14.8 |
+| The fourth small story, Medical and Bodily Care | D230 | 20 |  | 6 | 1 | 1 | 7 | 5 |  | 20 | 100.0 |
+| **All runs** | | 2,491 | 27 | 105 | 56 | 16 | 105 | 66 | 10 | 385 | at least 15.5 |
 
 ## The findings
 
@@ -405,3 +406,21 @@ D229. An original Phi story of 29 sentences in 17 passages, written with `ku` sa
 | time | 1 | Second round, left. `sui theli lunoa` can be monitoring through the whole of each month or once within it; `mua theli lunoa` would fix the second. Both readers wrote every month or each month, and monitoring is repeated watching either way. |
 | other | 1 | Second round, by ear, left. `to ke wheraku` with three bare phrases before it parses cleanly as a causative if `ke` is misheard as `ka`, the rain making the field erode the earth; canon names `ka` and `ke` as the pair to say with most care, and its remedy, `ku` before the object, is not said, since the bare sentence has one sensible reading. `ki ke selu` heard as `si` is is flowing. `muo phialu` heard as `mue` reverses the frog's jump. |
 | word sense | 1 | Second round, at the edge and left. `phaewhi` (studio) is a place of artistic work and a place that releases dye may be a workshop; the entry allows one place to be both. `lomathu` (manure) is land material, and here runoff washes it off the land. |
+
+### The fourth small story, Medical and Bodily Care
+
+D230. An original Phi story of 33 sentences in 20 passages, written with `ku` said by canon's habit, was frozen (digest `3a30334973a84c10a7c9ddd4e4829ab17b799a524dbdd3c8a5845a8274fbee68`) and read by two fresh source-blind contexts, one deriving English from all 20 passages and one auditing all 20. Both gave the same participants, attachments, and antecedents in every passage, every scaffold token matched its entry, neither found a sentence that breaks a rule, and the auditing reader found every `ku` doing work. What the readers reported is below, entered before any passage was changed. Six passages were repaired and the text was frozen again (digest `6d43b453254675a678ea8779041c5eb5bfa44b3e694784b20118242afa9cb439`). A second pair of fresh contexts read those six, one deriving and one auditing, and gave the same English for each but for an article and a synonym. Neither found a breach of a rule, and nothing was changed after them. What they noted is in the entries marked second round.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| word sense | 3 | To be repaired. `roe thelai` with `rohi` (rub): the entry gives `roe` for a hand, cloth, or tool and another phrase for material worked into a surface, and balm is that material; the chest is covered with `tawhemi`, whose entry gives the covering material `roe`. `roe hemilo` with `pilewha`: honey is an ingredient, not a tool or means; canon's *A passive names no doer* gives a `lue` phrase in a passive for where a thing comes from, so the tonic is `lue hemilo se pilewha`. `nawho` (agree) is sharing a position and the entry says it does not accept an offer, while the elder accepts the plan; it is `kelomi` (accept). |
+| attachment | 1 | To be repaired. `wheo whomu` (twice) can be the elder's home or an elders' home, since the entry for `wheo` gives an elder association for `wheo` before a noun (`wheo kowhela`). The neighbor now comes with the child (`shua` takes the scene as its goal), and the child returns home, the owner supplied by context. |
+| time | 1 | To be repaired. `suloru ma phelu` two days on is has no fever; the change is read from the opening. Canon's *The small words compose* gives no longer as `to te`, which is said. |
+| word sense | 2 | At the edge and left, each read as meant. `seu thia` with `nathoku` for the person a remedy is advised against; the entry names no preposition. `ri philo whepu` (two days go), a figure. |
+| referent | 4 | Left to context. Bare `whomu` in the healer's question is the elder's own home, just after the healer has said `mia whomu`. `shia` after the healer's speech is the healer. Which night the child sleeps away is not said. The child's relation to the elder is never said. |
+| other | 2 | Left. `po` in `whelathi po nai` is may or can. The present-tense telling made both readers look for `to` and keep the present. |
+| other | 1 | By ear, left. `ke phelu` heard as `ka` is nonsense a listener catches; `po palo` and `phaelo` are close in quick speech; `whenu` (tonic) and `whomu` (home) share their frame. |
+| other | 1 | Isolation. Both readers reported that the harness had loaded the project's instructions, a memory index, and the git status, which named a branch `module_piece_four` and a series of module stories. The scratch directory had a neutral name. Neither had any English for the passage. |
+| word sense | 2 | Second round, at the edge and left. `tawhemi` (cover) for balm spread on a chest, where the entry's covering shields what lies beneath; its form, the covering material with `roe`, is followed exactly. `lue` for the stuff a thing is made from, within its entry's source. |
+| referent | 2 | Second round, left to context. What the elder accepts reaches back to the healer's offer. Whose home the child returns to is the household's, by context. |
+| other | 1 | Second round, by ear, left. `ku wheo` after `nela` heard as `tu wheo` would have the elder embrace the child; `to te` heard as `so te` would put the end of the fever in the future. |

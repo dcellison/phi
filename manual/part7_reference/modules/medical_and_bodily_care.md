@@ -6,6 +6,8 @@ Like every module, these words are optional and use ordinary Phi grammar. Core P
 
 The chapter table below introduces 30 roots. Current classifications bring the learning list to 55 words; the complete list is under [Medical and Bodily Care in the module lexicon](../lexicon/by_module.md#medical-and-bodily-care).
 
+In [The Tonic and the Balm](../../../texts/small_stories/medical_and_bodily_care.md) a fever is tended this way at an elder's bedside, by a neighbor who asks before every touch.
+
 ## Core vocabulary used by the module
 
 The module does not replace what Phi already says about bodies and their care. It adds narrower medical distinctions around these familiar resources.
