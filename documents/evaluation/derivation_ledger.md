@@ -64,7 +64,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | The sixth small story, Accessibility and Participation | D233 | 16 |  | 5 | 2 |  | 5 | 4 |  | 16 | 100.0 |
 | The seventh small story, Systems and Shared Infrastructure | D234 | 15 |  | 2 |  | 2 | 7 | 6 |  | 17 | 113.3 |
 | The eighth small story, Philosophical Reasoning | D236 | 13 |  | 2 | 1 |  | 3 | 9 |  | 15 | 115.4 |
-| **All runs** | | 2,553 | 27 | 117 | 62 | 18 | 125 | 89 | 10 | 448 | at least 17.5 |
+| The reading test of the December 2026 assessment | D237 | 24 |  |  |  |  |  |  |  | 0 | 0.0 |
+| **All runs** | | 2,577 | 27 | 117 | 62 | 18 | 125 | 89 | 10 | 448 | at least 17.4 |
 
 ## The findings
 
@@ -497,3 +498,9 @@ D236. An original Phi story of 23 sentences in 13 passages was frozen (digest `c
 | word sense | 1 | Second round, left. `whamoi` (doubt) stops short of refutation, and the scholar who doubts the second premise gives its counterexample in the next breath; the doubt reads as the opening of the refutation. `kirothe` takes the definition as a `lu` pair, a sufficient condition, which its entry's what lets it apply covers. |
 | other | 1 | Second round, by ear, left. `theula` (every) and `thelao` (therefore) open adjacent sentences and differ in the order of their last syllables; a mishearing makes a premise a conclusion. `ri ruela ha nai` heard as `re` is a question. |
 | other | 1 | Third round, left. The scholar's final `thelao` rests on the student's definition and the undisputed shortness, neither restated in the quotation, so by choosing it the scholar tacitly grants the definition. `thelao` (therefore) and `whelao` (good) rhyme in three sentences. |
+
+### The reading test of the December 2026 assessment
+
+D237. Twenty-four Phi units, each built on a device added or ruled since November 2026 (the openers `ku`, `tu`, and `hu`, `hia`, `miso` as a possessor, a quotation before a noun, `she … sho`, and a condition that governs one sentence), were given without English to two fresh readers with the compact reference the certification process uses. Both read all twenty-four as intended. Five units drew a confidence under 80 percent from at least one reader, and the assessment (section 7.1) records what each was unsure of. Entered at the assessment's own suggestion as a run with no finding.
+
+No finding.
