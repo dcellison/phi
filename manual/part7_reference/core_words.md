@@ -53,7 +53,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `nophi` | noun | story |
 | `nulae` | verb | sleep |
 | `nuola` | verb | eat |
-| `pa` | particle | INCH (inchoative aspect) |
 | `peloru` | noun | flower |
 | `phaelo` | verb | feel |
 | `phao` | noun | parent |
@@ -96,6 +95,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `sulae` | adjective | warm |
 | `sulopa` | noun | soup |
 | `ta` | numeral | one |
+| `te` | particle | CESS (cessative aspect) |
 | `tha` | complementizer | DECL.COMP (that clause) |
 | `thalo` | verb | walk |
 | `thena` | noun | thing |
@@ -176,6 +176,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `meliho` | verb | sing |
 | `menui` | verb | dwell |
 | `mi` | particle | EXC (too) |
+| `milau` | verb | drink |
 | `miso` | pronoun | REFL (reflexive) |
 | `mo` | particle | CMPR (more) |
 | `moli` | adjective | gentle |
@@ -195,6 +196,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `nuelo` | adjective | dark |
 | `nuhe` | noun | sadness |
 | `nuore` | noun | food |
+| `pa` | particle | INCH (inchoative aspect) |
 | `pai` | preposition | NEAR (near) |
 | `panoru` | verb | support |
 | `pelare` | noun | bird |
@@ -230,7 +232,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `shewho` | adjective | true |
 | `shiroka` | verb | repair |
 | `sholei` | verb | gather |
-| `sholu` | adjective | complete |
 | `shonela` | verb | learn |
 | `sila` | noun | community |
 | `silawho` | noun | village |
@@ -239,7 +240,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `sua` | interrogative | who |
 | `sukaro` | adjective | hot |
 | `sukima` | noun | fear |
-| `te` | particle | CESS (cessative aspect) |
 | `tei` | preposition | UNTIL (until) |
 | `teku` | adjective | short |
 | `temoe` | verb | tend |
@@ -303,6 +303,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `kiru` | noun | chisel |
 | `kolo` | adjective | equal |
 | `koma` | noun | head |
+| `komeri` | noun | forehead |
 | `korei` | verb | fulfill |
 | `kosha` | noun | field |
 | `koshira` | noun | grove |
@@ -337,9 +338,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `melira` | noun | song |
 | `meluna` | noun | season |
 | `menoa` | noun | face |
-| `menuro` | noun | habitat |
 | `mesatu` | verb | try |
-| `milau` | verb | drink |
 | `mirae` | noun | eye |
 | `mirulo` | noun | berry |
 | `misa` | interrogative | why |
@@ -435,6 +434,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `sheraki` | verb | search |
 | `sheramu` | adjective | slow |
 | `sherewha` | verb | claim |
+| `sholu` | adjective | complete |
 | `shomelu` | noun | shadow |
 | `shonui` | noun | ear |
 | `shorela` | discourse | REPH (in other words) |
@@ -467,6 +467,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `theko` | verb | craft |
 | `thela` | interrogative | how |
 | `theli` | quantifier | EACH (every one) |
+| `thelima` | verb | describe |
 | `theluo` | noun | steward |
 | `themo` | classifier | THING.CLF (object classifier) |
 | `theomi` | verb | trust |
@@ -496,7 +497,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `tumeki` | noun | root |
 | `tumoa` | adjective | heavy |
 | `tupi` | verb | jump |
-| `whaene` | adjective | conscious |
 | `whakeru` | verb | object |
 | `whaline` | verb | thank |
 | `whano` | verb | stand |

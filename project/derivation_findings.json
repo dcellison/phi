@@ -921,6 +921,70 @@
           "finding": "Second round, at the edge and left. `phaewhi` (studio) is a place of artistic work and a place that releases dye may be a workshop; the entry allows one place to be both. `lomathu` (manure) is land material, and here runoff washes it off the land."
         }
       ]
+    },
+    {
+      "id": "small_story_medical_d230",
+      "label": "The fourth small story, Medical and Bodily Care",
+      "decision": "D230",
+      "units": 20,
+      "read": "An original Phi story of 33 sentences in 20 passages, written with `ku` said by canon's habit, was frozen (digest `3a30334973a84c10a7c9ddd4e4829ab17b799a524dbdd3c8a5845a8274fbee68`) and read by two fresh source-blind contexts, one deriving English from all 20 passages and one auditing all 20. Both gave the same participants, attachments, and antecedents in every passage, every scaffold token matched its entry, neither found a sentence that breaks a rule, and the auditing reader found every `ku` doing work. What the readers reported is below, entered before any passage was changed. Six passages were repaired and the text was frozen again (digest `6d43b453254675a678ea8779041c5eb5bfa44b3e694784b20118242afa9cb439`). A second pair of fresh contexts read those six, one deriving and one auditing, and gave the same English for each but for an article and a synonym. Neither found a breach of a rule, and nothing was changed after them. What they noted is in the entries marked second round.",
+      "findings": [
+        {
+          "cause": "word sense",
+          "count": 3,
+          "finding": "To be repaired. `roe thelai` with `rohi` (rub): the entry gives `roe` for a hand, cloth, or tool and another phrase for material worked into a surface, and balm is that material; the chest is covered with `tawhemi`, whose entry gives the covering material `roe`. `roe hemilo` with `pilewha`: honey is an ingredient, not a tool or means; canon's *A passive names no doer* gives a `lue` phrase in a passive for where a thing comes from, so the tonic is `lue hemilo se pilewha`. `nawho` (agree) is sharing a position and the entry says it does not accept an offer, while the elder accepts the plan; it is `kelomi` (accept)."
+        },
+        {
+          "cause": "attachment",
+          "count": 1,
+          "finding": "To be repaired. `wheo whomu` (twice) can be the elder's home or an elders' home, since the entry for `wheo` gives an elder association for `wheo` before a noun (`wheo kowhela`). The neighbor now comes with the child (`shua` takes the scene as its goal), and the child returns home, the owner supplied by context."
+        },
+        {
+          "cause": "time",
+          "count": 1,
+          "finding": "To be repaired. `suloru ma phelu` two days on is has no fever; the change is read from the opening. Canon's *The small words compose* gives no longer as `to te`, which is said."
+        },
+        {
+          "cause": "word sense",
+          "count": 2,
+          "finding": "At the edge and left, each read as meant. `seu thia` with `nathoku` for the person a remedy is advised against; the entry names no preposition. `ri philo whepu` (two days go), a figure."
+        },
+        {
+          "cause": "referent",
+          "count": 4,
+          "finding": "Left to context. Bare `whomu` in the healer's question is the elder's own home, just after the healer has said `mia whomu`. `shia` after the healer's speech is the healer. Which night the child sleeps away is not said. The child's relation to the elder is never said."
+        },
+        {
+          "cause": "other",
+          "count": 2,
+          "finding": "Left. `po` in `whelathi po nai` is may or can. The present-tense telling made both readers look for `to` and keep the present."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "By ear, left. `ke phelu` heard as `ka` is nonsense a listener catches; `po palo` and `phaelo` are close in quick speech; `whenu` (tonic) and `whomu` (home) share their frame."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Isolation. Both readers reported that the harness had loaded the project's instructions, a memory index, and the git status, which named a branch `module_piece_four` and a series of module stories. The scratch directory had a neutral name. Neither had any English for the passage."
+        },
+        {
+          "cause": "word sense",
+          "count": 2,
+          "finding": "Second round, at the edge and left. `tawhemi` (cover) for balm spread on a chest, where the entry's covering shields what lies beneath; its form, the covering material with `roe`, is followed exactly. `lue` for the stuff a thing is made from, within its entry's source."
+        },
+        {
+          "cause": "referent",
+          "count": 2,
+          "finding": "Second round, left to context. What the elder accepts reaches back to the healer's offer. Whose home the child returns to is the household's, by context."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Second round, by ear, left. `ku wheo` after `nela` heard as `tu wheo` would have the elder embrace the child; `to te` heard as `so te` would put the end of the fever in the future."
+        }
+      ]
     }
   ]
 }

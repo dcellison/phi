@@ -8,7 +8,7 @@
 # The ledger is a measurement. It blocks no coinage.
 #
 # content words: 1231
-# never used: 146 (base 139, module 7)
+# never used: 142 (base 138, module 4)
 #
 # Columns: word, gloss, part of speech, modules (or base).
 
@@ -119,7 +119,6 @@ sinaro	internet	noun	base
 soaru	apologize	verb	base
 soki	settle	verb	base
 soleki	follow	verb	base
-soriu	yellow	adjective	base
 suhari	saliva	noun	base
 sunoe	regenerate	verb	base
 supili	wrap	verb	base
@@ -129,7 +128,6 @@ tariki	fox	noun	base
 teru	process	verb	base
 tesu	iron	noun	base
 tetaru	opposite	adjective	base
-thelai	balm	noun	medical-and-bodily-care
 thelane	dialogue	verb	base
 thelumo	ritual	noun	base
 thenari	deer	noun	base
@@ -146,7 +144,6 @@ tipika	fingernail	noun	base
 tiroe	instant	noun	base
 tiroha	daytime	noun	base
 tisharu	puncture	verb	base
-tomewhu	urine	noun	medical-and-bodily-care
 tumana	bend	verb	base
 tumaru	difficult	adjective	base
 tunule	stopper	noun	base
@@ -154,7 +151,6 @@ wharosha	reconcile	verb	base
 wheiru	mist	noun	base
 whema	belong	verb	base
 whenola	collaborate	verb	base
-whenu	tonic	noun	medical-and-bodily-care
 whesho	locate	verb	base
 whesoma	mutual	adjective	base
 whilanu	dissolve	verb	base

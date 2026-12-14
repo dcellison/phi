@@ -35,7 +35,6 @@ no	IMP (imperative)	particle	no lumani naphe.	Help the family.
 nophi	story	noun	wheo nophi shane.	The elder tells a story.
 nulae	sleep	verb	misheko si nulae.	The cat is sleeping.
 nuola	eat	verb	lopia sulopa nuola.	The child eats soup.
-pa	INCH (inchoative aspect)	particle	mia pa theo.	I begin to read.
 peloru	flower	noun	rulo peloru mua thepalu thuroa.	A red flower grows in the garden.
 phaelo	feel	verb	mia ku sulae phaelo.	I feel warmth.
 phao	parent	noun	phao lopia numelo.	The parent nurtures the child.
@@ -78,6 +77,7 @@ sui	DUR (during)	preposition	mia sui kelua theo.	I read during the morning.
 sulae	warm	adjective	ha phialu sulae nai.	This water is warm.
 sulopa	soup	noun	sulopa sulae nai.	The soup is warm.
 ta	one	numeral	lopia ta lipha powhea phelu.	The child holds one egg.
+te	CESS (cessative aspect)	particle	mia te theo.	I stop reading.
 tha	DECL.COMP (that clause)	complementizer	mia tha shia to whepu tho shelomu.	I understand that they left.
 thalo	walk	verb	mia nua melu thalo.	I walk with the friend.
 thena	thing	noun	mawha thena manolu.	Nothing remains.
@@ -153,6 +153,7 @@ meilo	sit	verb	theula miona mua thepalu meilo.	Everyone sits in the garden.
 meliho	sing	verb	shia mioru melira meliho.	They sing a beautiful song.
 menui	dwell	verb	lo nireku mua wholea menui.	The insects dwell in the wood.
 mi	EXC (too)	particle	sulopa mi sukaro nai.	The soup is too hot.
+milau	drink	verb	misheko phialu milau.	The cat drinks water.
 miso	REFL (reflexive)	pronoun	mia miso nila.	I see myself.
 mo	CMPR (more)	particle	thepalu sheo shelira mo mioru nai.	The garden is more beautiful than the forest.
 moli	gentle	adjective	shia moli palo.	They touch gently.
@@ -172,6 +173,7 @@ nuawhe	together	adjective	lo mia nuawhe riola.	We work together.
 nuelo	dark	adjective	ha tholu nuelo nai.	This space is dark.
 nuhe	sadness	noun	mia nuhe phaelo.	I feel sadness.
 nuore	food	noun	phao nuore pilewha.	The parent makes food.
+pa	INCH (inchoative aspect)	particle	mia pa theo.	I begin to read.
 pai	NEAR (near)	preposition	shelira pai silawho nai.	The forest is near the village.
 panoru	support	verb	ha thesori ha sherewha panoru.	This evidence supports this claim.
 pelare	bird	noun	pelare mua shiro meliho.	A bird sings in the tree.
@@ -207,7 +209,6 @@ sheo	THAN (than)	preposition	tomora sheo shiro mo raelu nai.	The mountain is tal
 shewho	true	adjective	ha nophi shewho nai.	This story is true.
 shiroka	repair	verb	mia keli shiroka.	I repair the device.
 sholei	gather	verb	lo mia whelina sholei.	We gather grass.
-sholu	complete	adjective	ha riola sholu nai.	This work is complete.
 shonela	learn	verb	mia phelui shonela.	I learn words.
 sila	community	noun	su sila towhe nai.	May the community be well.
 silawho	village	noun	silawho whalo nai.	The village is large.
@@ -216,7 +217,6 @@ soli	SOME (several)	quantifier	soli miona to shua.	Some people came.
 sua	who	interrogative	sua shua.	Who comes?
 sukaro	hot	adjective	ha phialu sukaro nai.	This water is hot.
 sukima	fear	noun	mia sukima phaelo.	I feel fear.
-te	CESS (cessative aspect)	particle	mia te theo.	I stop reading.
 tei	UNTIL (until)	preposition	lopia tei norawhi whilie.	The child plays until dusk.
 teku	short	adjective	ruela teku nai.	The path is short.
 temoe	tend	verb	mia thepalu temoe.	I tend the garden.
@@ -275,6 +275,7 @@ kethua	hard	adjective	kerou kethua nai.	The stone is hard.
 kiru	chisel	noun	mia roe kiru wholea kati.	I cut the wood with the chisel.
 kolo	equal	adjective	ha ri themo molupa ponalu kolo nai.	These two boxes are equal in size.
 koma	head	noun	mia koma sukaro nai.	My head is hot.
+komeri	forehead	noun	mia komeri sukaro nai.	My forehead is hot.
 korei	fulfill	verb	mia pula korei.	I fulfill a wish.
 kosha	field	noun	napari mua kosha thuroa.	Rice grows in the field.
 koshira	grove	noun	mia mua koshira thalo.	I walk in the grove.
@@ -309,9 +310,7 @@ masue	measure	verb	shia sheo pelio whetha masue.	They measure the cloth against 
 melira	song	noun	shia mioru melira meliho.	They sing a beautiful song.
 meluna	season	noun	lo meluna nuri nai.	The seasons form a cycle.
 menoa	face	noun	mia menoa whirua nai.	My face is wet.
-menuro	habitat	noun	ha koshira ha telame menuro nai.	This grove is a habitat for this amphibian.
 mesatu	try	verb	mia tha mia whethalu whori tho mesatu.	I try to mend my garment.
-milau	drink	verb	misheko phialu milau.	The cat drinks water.
 mirae	eye	noun	thia mirae kerui nai.	Your eyes are bright.
 mirulo	berry	noun	nunoa lo mirulo hekawhi.	The forager finds the berries.
 misa	why	interrogative	thia misa nuhemi.	Why do you grieve?
@@ -407,6 +406,7 @@ sheno	ADD (furthermore)	discourse	mia shea phaelo. sheno mia lothea phaelo.	I fe
 sheraki	search	verb	mia kira sheraki.	I search for the key.
 sheramu	slow	adjective	miona sheramu whepu.	The person goes slowly.
 sherewha	claim	verb	mia tha ha ruela whelao nai tho sherewha.	I claim that this path is good.
+sholu	complete	adjective	ha riola sholu nai.	This work is complete.
 shomelu	shadow	noun	mia mua shomelu thalo.	I walk in the shadow.
 shonui	ear	noun	thia shonui thiku nai.	Your ears are small.
 shorela	REPH (in other words)	discourse	shia ma haolu. shorela shia maeli nai.	They do not speak. In other words, they are quiet.
@@ -439,6 +439,7 @@ thekiro	write	verb	mia nophi thekiro.	I write a story.
 theko	craft	verb	mia norola theko.	I craft a bowl.
 thela	how	interrogative	thia thela kealo.	How do you create?
 theli	EACH (every one)	quantifier	theli phemi ta themo norola howhela.	Each guest receives one bowl.
+thelima	describe	verb	mia shelira thelima.	I describe the forest.
 theluo	steward	noun	theluo muila temoe.	The steward tends the earth.
 themo	THING.CLF (object classifier)	classifier	mia ta shao themo shelu phelu.	I have three books.
 theomi	trust	verb	mia thia theomi.	I trust you.
@@ -468,7 +469,6 @@ tomora	mountain	noun	tomora sheo molira mo raelu nai.	The mountain is taller tha
 tumeki	root	noun	lo tumeki mua muila thuroa.	Roots grow in the soil.
 tumoa	heavy	adjective	whiru tumoa nai.	The basket is heavy.
 tupi	jump	verb	tupiwha mua whelina tupi.	The rabbit jumps in the grass.
-whaene	conscious	adjective	shia whaene nai.	They are conscious.
 whakeru	object	verb	mia tha ha mothime shewho ma nai tho whakeru.	I object that this premise is not true.
 whaline	thank	verb	mia thia whaline.	I thank you.
 whano	stand	verb	mia mua maewho whano.	I stand at the threshold.
