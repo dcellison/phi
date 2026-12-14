@@ -115,9 +115,9 @@ howhela	receive	verb	mia lue thia nophi howhela.	I receive a story from you.
 howheli	wind	noun	howheli lo neparu kolame.	The wind carries clouds.
 kamo	arrive	verb	mia mua whomu kamo.	I arrive home.
 kanu	choose	verb	mia ha ruela kanu.	I choose this path.
-karami	authority	noun	ha punoki karami phelu.	This institution holds authority.
 ke	INFER (inferential evidence)	particle	shia to ke whepu.	It appears that they left.
 kealo	create	verb	mia nophi kealo.	I create a story.
+keli	device	noun	mia ha keli thiranu.	I maintain this device.
 kelomi	accept	verb	mia ha loami kelomi.	I accept this gift.
 kelua	morning	noun	mia sui kelua theo.	I read during the morning.
 kema	strong	adjective	howheli kema nai.	The wind is strong.
@@ -137,7 +137,6 @@ lao	BECAUSE (because)	conjunction	lao pheralu to nai lo peloru thuroa.	Because i
 leiro	release	verb	mia pelare leiro.	I release the bird.
 li	RESTR (only)	particle	li shia sano.	Only they know.
 lia	yes	interjection	lia.	Yes.
-liona	live	verb	mia mua whomu liona.	I live at home.
 loami	gift	noun	mia seu thia loami loa.	I give you a gift.
 lokue	place	noun	ha lokue shurano nai.	This place is safe.
 lorima	build	verb	lo miona whomu lorima.	The people build a home.
@@ -198,6 +197,7 @@ riso	RECP (reciprocal)	pronoun	lo mia riso lothea.	We love each other.
 roa	AROUND (around)	preposition	lo lopia roa therona rotiku.	The children dance around the fire.
 roke	move	verb	tenoa mua mia manuwhe reshi roke.	The tool moves quickly in my hand.
 rolia	worth	noun	mia thia rolia nila.	I see your worth.
+seniku	smile	verb	phao seniku.	The parent smiles.
 serao	old	adjective	ha shiro serao nai.	This tree is old.
 shai	CONC (although)	conjunction	shai pheralu to ma nai lo peloru thuroa.	Although it did not rain, the flowers grow.
 shalu	fish	noun	shalu thue phialu whepu.	The fish goes through the water.
@@ -259,10 +259,10 @@ kaeli	like	verb	mia ha melira kaeli.	I like this song.
 kaelo	sweet	adjective	hemilo kaelo nai.	Honey is sweet.
 kalora	horse	noun	kalora mua kosha thalo.	The horse walks in the field.
 kapura	shout	verb	shia kapura.	They shout.
+karami	authority	noun	ha punoki karami phelu.	This institution holds authority.
 kati	cut	verb	mia roe kiru wholea kati.	I cut the wood with the chisel.
 kawhera	coerce	verb	ha miona thia kawhera.	This person coerces you.
 keiro	way	noun	mia ha keiro kanu.	I choose this way.
-keli	device	noun	mia ha keli thiranu.	I maintain this device.
 kelitho	function	verb	ha monaki kelitho.	This component functions.
 keloa	rough	adjective	kerou keloa nai.	The stone is rough.
 keloi	summer	noun	ha keloi ru whaora to nai.	This summer was very wonderful.
@@ -292,6 +292,7 @@ leo	ABOVE (above)	preposition	neparu leo tomora nai.	The cloud is above the moun
 lima	alive	adjective	ha shiro lima nai.	This tree is alive.
 limoe	creature	noun	ta limoe phou shiro roke.	A creature moves beneath the tree.
 limu	young	adjective	ha shiro limu nai.	This tree is young.
+liona	live	verb	mia mua whomu liona.	I live at home.
 lioru	life	noun	lioru thaemo nai.	Life is precious.
 lipha	LIFE.CLF (living thing classifier)	classifier	ri lipha shiro ha nai.	Two trees are here.
 liro	green	adjective	whelina liro nai.	The grass is green.
@@ -395,7 +396,6 @@ sa	HON.RESPECT (respect honorific)	particle	mia ne sa thinoe whaline.	I thank ho
 selomi	weave	verb	mia liru selomi.	I weave fabric.
 selu	flow	verb	phialu lue tomora tiu luphore selu.	Water flows from the mountain towards the river.
 senao	same	adjective	ha ri themo ruela senao nai.	These two paths are the same.
-seniku	smile	verb	phao seniku.	The parent smiles.
 sepho	send	verb	mia seu melu shelu sepho.	I send a book to a friend.
 seroli	mature	adjective	lureko seroli kelu.	The fruit matures.
 seruni	commit	verb	mia tha mia so turema tho seruni.	I commit to returning.

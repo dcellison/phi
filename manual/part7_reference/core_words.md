@@ -138,9 +138,9 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `howheli` | noun | wind |
 | `kamo` | verb | arrive |
 | `kanu` | verb | choose |
-| `karami` | noun | authority |
 | `ke` | particle | INFER (inferential evidence) |
 | `kealo` | verb | create |
+| `keli` | noun | device |
 | `kelomi` | verb | accept |
 | `kelua` | noun | morning |
 | `kema` | adjective | strong |
@@ -160,7 +160,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `leiro` | verb | release |
 | `li` | particle | RESTR (only) |
 | `lia` | interjection | yes |
-| `liona` | verb | live |
 | `loami` | noun | gift |
 | `lokue` | noun | place |
 | `lorima` | verb | build |
@@ -221,6 +220,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `roa` | preposition | AROUND (around) |
 | `roke` | verb | move |
 | `rolia` | noun | worth |
+| `seniku` | verb | smile |
 | `serao` | adjective | old |
 | `shai` | conjunction | CONC (although) |
 | `shalu` | noun | fish |
@@ -287,10 +287,10 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `kaelo` | adjective | sweet |
 | `kalora` | noun | horse |
 | `kapura` | verb | shout |
+| `karami` | noun | authority |
 | `kati` | verb | cut |
 | `kawhera` | verb | coerce |
 | `keiro` | noun | way |
-| `keli` | noun | device |
 | `kelitho` | verb | function |
 | `keloa` | adjective | rough |
 | `keloi` | noun | summer |
@@ -320,6 +320,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `lima` | adjective | alive |
 | `limoe` | noun | creature |
 | `limu` | adjective | young |
+| `liona` | verb | live |
 | `lioru` | noun | life |
 | `lipha` | classifier | LIFE.CLF (living thing classifier) |
 | `liro` | adjective | green |
@@ -423,7 +424,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `selomi` | verb | weave |
 | `selu` | verb | flow |
 | `senao` | adjective | same |
-| `seniku` | verb | smile |
 | `sepho` | verb | send |
 | `seroli` | adjective | mature |
 | `seruni` | verb | commit |
