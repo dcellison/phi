@@ -139,6 +139,13 @@ The order ledger lists them under two new codes, and each waits for the sweep. A
 - Two adjectives joined before a noun (PHL009): `texts/news_from_nowhere/chapter_01.md` (two lines), `chapter_02.md` (two), `chapter_03.md`, `chapter_04.md`; `texts/tao_te_ching.md` (two); `texts/velveteen_rabbit.md`.
 - Not seen by any check and found by reading: a prepositional phrase meant as the adjunct of an event noun, and two nouns joined before a third that both were meant to describe.
 
+### Text lines the check of D232 reports
+
+PHL002 now also advises where a phrase that a particle opens stands before a prepositional phrase after a noun subject. Of the ten lines it added to the order ledger, five have their order right (a possessed phrase, as `miona ri manuwhe`, a person's two hands) and stay in the ledger as reviewed. Five set an object before an adjunct and wait for the sweep; a certified text needs fresh source-blind derivation under D102 when its line changes.
+
+- `texts/news_from_nowhere/chapter_03.md`: `ru mioru ha kire seu theula miona ro loa.` (`ha kire` before `seu`), `whethalu lo miona phea miona to lomare.` (`lo miona` before `phea`), `mia roa mia lopia thimu ra shelira seu lo thia theula so shane.` (`ra shelira` before `seu`), and `raelu nela kema lo miona roe … po roke.`, where `lo miona` after two joined adjectives stands before `roe` and the adjectives cannot describe it (*Each joined noun carries its own*).
+- `texts/a_second_way_for_water.md`: `lo miona soli mueta nia shoeka shuna to thinu.` (`soli mueta` before `nia`).
+
 ### Text lines the checks of D217 report
 
 A full `--docs` run reports these since D217. Each waits for the sweep, and a certified text needs fresh source-blind derivation under D102 when its line changes.
@@ -149,7 +156,7 @@ A full `--docs` run reports these since D217. Each waits for the sweep, and a ce
 
 ### For the parser
 
-- Advise on an object before a prepositional phrase and on a phrase before its subject where the subject is a noun, as PHL002 and PHL004 do for a pronoun.
+- Advise on an object before a prepositional phrase where the subject is a noun: done (D232) for every phrase that a particle opens; a bare noun after a noun subject is still left to reading, since the two can be one possessed subject. PHL004 already advises on a phrase before a noun subject.
 - PHS137 is a net and not a proof: where a clause joined with `thona` or `sola` follows, the parser may take a longer reading of the relative clause and report nothing (`shia lo whu miona meloa keiro po theama thona shia …`, which stood in the manifesto until D218, where `meloa` takes no object and the ways have no role). Such a clause is found by reading.
 - A classifier phrase with no noun before a preposition (`ta shao himo mua …`) is neither ruled nor checked; it belongs with the numeral that stands alone in the list of edges above.
 

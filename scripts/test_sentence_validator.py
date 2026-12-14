@@ -557,6 +557,28 @@ class SentenceParserTest(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertAdvisories(text, [])
 
+    def test_adjunct_order_advisory_after_a_noun_subject(self):
+        # After a noun subject the check looks only where a particle opens
+        # a new phrase, so a possessed subject is never taken for an object.
+        for text, word in (
+            ("telo mua howhai ta kolupe phialu kau koshira kolame.", "phialu"),
+            ("telo ta kolupe phialu kau koshira kolame.", "phialu"),
+            ("lopia lo shelu seu melu loa.", "shelu"),
+            ("phao ha napa nia palu thinu.", "napa"),
+        ):
+            with self.subTest(text=text):
+                self.assertAdvisories(text, [("PHL002", word)])
+        for text in (
+            "telo mua howhai kau koshira ku ta kolupe phialu kolame.",
+            "telo theli philo kau koshira whepu.",
+            "phao lopia mua whomu shelu theo.",
+            "lopia lue phitura phialu kolame.",
+            "wheo tha kowhela seu theli whomuri ku ri kolupe phialu phanuli tho repora.",
+            "ri himo shonui mua koma nai.",
+        ):
+            with self.subTest(text=text):
+                self.assertAdvisories(text, [])
+
     def test_adjunct_order_advisory_skips_gapped_relatives(self):
         self.assertAdvisories("whu mia shelu seu loa melu shua.", [])
 

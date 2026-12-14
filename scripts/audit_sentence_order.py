@@ -44,9 +44,10 @@ HEADER = """\
 #         The order stands when the adjective is a quality noun and the verb's
 #         object.
 # PHL002  a noun stands between a clause-initial subject pronoun and a
-#         prepositional phrase. As a direct object it belongs after the phrase
-#         (S PP O V). The order stands when pronoun and noun form one possessed
-#         subject.
+#         prepositional phrase, or a phrase that a particle opens after a
+#         noun stands before a prepositional phrase. As a direct object it
+#         belongs after the phrase (S PP O V). The order stands when the words
+#         before it form one possessed phrase with it.
 # PHL003  a period stands before sho. The closer follows the last quoted word.
 #         Every line with this code is a known fault awaiting repair.
 # PHL004  a prepositional phrase, or a pheo or phoe time phrase, opens a
