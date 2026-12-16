@@ -1841,6 +1841,84 @@
           "finding": "Repaired. `whishela` sent quoted words to a frame its verb cannot close, as `kapura` did, and gains an example with an object; `losha` defined a dimension where it is an adjective; `lonai` did not parse and left its neighbours unglossed; `whapile` implied a classifier is expected and gave its ending a role; `shila` could include autumn and spring; `hewhe` gave no way to say what is wiped away; `lorahu` called the fox kin; `whaora` put a question inside `phaelo` where canon puts it in `phe ... pho`, and tied its sound to meaning; `mophi` described the mouth and credited the shared sounds in its pillar; `phelui` lacked the statement sense canon gives it; `supili` defined only enclosing; `soriu` and `helia` were unclear; `rolu` defined a bicycle by its rider; `howheli` described the mouth."
         }
       ]
+    },
+    {
+      "id": "dictionary_reading_slice_14",
+      "label": "The fourteenth reading of the dictionary, the particles, complementizers, classifiers, vocative, and pronouns",
+      "decision": "D243",
+      "units": 110,
+      "read": "Slice 14 of the first full pass of the dictionary (D239), the last set: the 60 entries of the particles, complementizers, classifiers, vocative, and pronouns, holding 110 examples. Read in parallel with the other slice of the set, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry, its slot, rank, and stated placement included, against canon. No example failed to parse. Between them they raised findings on 21 entries and none on the other 39. What they reported is below, entered with the decision on each, and the repairs were made in the same change.",
+      "findings": [
+        {
+          "cause": "role",
+          "count": 1,
+          "finding": "Repaired. `ka`'s own example, `mia lopia ka nulae`, left out the `ku` that D145 gives the one made to act in the causative of a verb with no object; it is now `mia ku lopia ka nulae`."
+        },
+        {
+          "cause": "attachment",
+          "count": 2,
+          "finding": "Repaired. `nu`'s `ha nu ri philo nai` can be read as this second day is there and now takes `ku`; `whu`'s `mia whu thia to kealo theo` is the sentence canon's *`hu` opens the verb phrase* gives with `hu`, and now has it."
+        },
+        {
+          "cause": "other",
+          "count": 11,
+          "finding": "Repaired. Entries behind canon: `ho`, `ke`, and `ti` gave a frame's source only for `tha ... tho`, and now give `phe ... pho` its own as D194 does; `no` and `su` barred only `tha ... tho`, where D220 bars `phe ... pho` too; `hi` did not say that it never stands on one's own feeling (D223); `mo` let `ko` stand before `ru mo`; `pi` called its two pairs the only Slot 0 pairs, where `lu he` is one; `tha` restated a wish as an obligation; `whu` put a stranded preposition in its ordinary position, against D219; `la` said position always separates it from `ra`, which is not so before a noun."
+        },
+        {
+          "cause": "other",
+          "count": 4,
+          "finding": "Repaired. Definitions: `si` held to the event now underway, against its own `to si`; `ro` said currently; `ne` said the next token, which may be an honorific; `se` said the agent may go unsaid, where it must."
+        },
+        {
+          "cause": "other",
+          "count": 3,
+          "finding": "Repaired. Translations: `ka` glossed `ne lopia` as the child, where `ne` makes it a name, and canon's *Where `ku` does not stand* carried the same slip; `le` had Siora come in their role, where the honorific honours the role; `kona`'s example was a statement where its pattern is the question `re thia towhe nai`."
+        },
+        {
+          "cause": "other",
+          "count": 2,
+          "finding": "Ruled. `mi` and `pe` teach a `lila` clause that names what a degree overshoots or meets (`lila mia sulopa milau sulopa mi sukaro nai`), which canon had not recorded: D054 gives `lila` the purpose of the main clause's action. The maintainer ruled it in on 2026-12-16 (D243): the purpose is the one the degree is measured against. Canon, the `lila` entry, and the particle reference say so, and `mi`, `pe`, and `mehalu` stand."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Repaired outside the slice. `thumela`'s usage note said the learner is the object and the subject matter comes from context, while canon's `shia whelao hu thumela` teaches goodness as the object; the note now allows both."
+        }
+      ]
+    },
+    {
+      "id": "dictionary_reading_slice_15",
+      "label": "The fifteenth reading of the dictionary, the prepositions, quantifiers, conjunctions, discourse markers, interrogatives, and interjections",
+      "decision": "D243",
+      "units": 120,
+      "read": "Slice 15 of the first full pass of the dictionary (D239), the last set: the 79 entries of the prepositions, quantifiers, conjunctions, discourse markers, interrogatives, and interjections, holding 120 examples. Read in parallel with the other slice of the set, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry, its slot, rank, and stated placement included, against canon. No example failed to parse. Between them they raised findings on 23 entries and none on the other 56. What they reported is below, entered with the decision on each, and the repairs were made in the same change. With this slice every entry in the lexicon has been read once.",
+      "findings": [
+        {
+          "cause": "word sense",
+          "count": 4,
+          "finding": "Repaired. `thue` had a fish go through the water it never leaves, which its note gives to `mua`, and the wind through `ponu`, the panel and not the opening; it now has a dog through the forest and the wind through the window. `lao` and `shai` said `pheralu nai` where rain is `pheralu lepa`. `theula`'s example `theula kelu` left `kelu` with no result and is now `theula helui` (everything changes). `shai`'s second example had rain as an obstacle to flowers; it is now the wind, and canon's *`lao` and `shai` keep the opening place* quotes the corrected sentence."
+        },
+        {
+          "cause": "attachment",
+          "count": 1,
+          "finding": "Repaired. `thona`'s `mia shelomu thona thia ma shelomu` can be read as but I do not understand you; `tu` now marks where the second clause's subject begins."
+        },
+        {
+          "cause": "other",
+          "count": 14,
+          "finding": "Repaired. Notes and definitions: `phei` gave the preposition a gradual pace; `seu` never named the one spoken to, which canon gives it often; `pai` did not name `noshi`; `wheli` did not send no members to `mawha`; `henoi` offered `henoi.` as a whole utterance, which no rule licenses, and now `henoi nai.`; `mawha` said members only, where canon also uses it for amount and time (`mawha thimu`, never); `sola` spoke of recurring habits; `pheo`'s translation read as a habit; `lila` listed as to, which belongs to the freedom frame; `thelao`'s sound note described the mouth and did not name `shelao`; `phisu` said normally of a fixed position and its example had no general statement to illustrate; `thela` gave two positions, and now the one the texts and the parser use, before the stack; `pao` and `mea` put a call after the interjection, where canon puts it first."
+        },
+        {
+          "cause": "other",
+          "count": 2,
+          "finding": "Repaired. `hina` before a noun stands one sound from `phina` (FEW) in the same place, and `wheno` opening a sentence one sound from the discourse marker `sheno`; function words are exempt from the collision rule, and each entry, `sheno` with them, gains a warning, and `hina` an example of its use before a noun."
+        },
+        {
+          "cause": "other",
+          "count": 2,
+          "finding": "Repaired in the references. `kua`'s entry keeps a destination's preposition (`kau kua`), while the complementizer reference wrote `thia kua whepu`; `neo`'s entry says nothing of facing, while the preposition reference glossed it facing. Both references now agree with the entries."
+        }
+      ]
     }
   ]
 }

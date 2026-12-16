@@ -16,8 +16,8 @@
   "usage_notes": "The marker precedes a common noun or role directly. Before a name, 'ne' follows 'kona' and any honorific follows 'ne'. An honorific may also stand before the name with no 'ne', as in 'kona ni moli' (dear Moli). The call is an utterance of its own and ends with its period before the sentence begins: 'kona melu. re thia towhe nai.'",
   "examples": [
     {
-      "phi": "kona ne sulae. thia towhe nai.",
-      "translation": "Sulae, you are well."
+      "phi": "kona ne sulae. re thia towhe nai.",
+      "translation": "Sulae, are you well?"
     }
   ]
 }

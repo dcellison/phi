@@ -202,10 +202,10 @@ An embedded content question contains one gap-word. A second unknown takes a coo
 
 **Comparison**:
 - `re thia whepu` = Are you going? (direct question)
-- `thia kua whepu` = Where are you going? (direct content question)
+- `thia kau kua whepu` = Where are you going? (direct content question)
 - `lu thia whepu. mia ku towhe so ma phaelo` = If you go, I won't feel well. (conditional)
 - `mia phe thia whepu pho phaelo` = I wonder whether you're going. (embedded question)
-- `mia phe thia kua whepu pho ma sano` = I do not know where you are going. (embedded content question)
+- `mia phe thia kau kua whepu pho ma sano` = I do not know where you are going. (embedded content question)
 
 ---
 

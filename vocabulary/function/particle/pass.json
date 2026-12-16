@@ -11,7 +11,7 @@
   "search_terms": [
     "passive voice"
   ],
-  "description": "In a passive clause, 'se' promotes the patient of an action to subject position and allows the agent to go unexpressed. Attention stays with the affected participant or the result.",
+  "description": "In a passive clause, 'se' promotes the patient of an action to subject position and leaves the agent unexpressed. Attention stays with the affected participant or the result.",
   "articulatory_notes": "Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into true-mid front unrounded 'e'.",
   "usage_notes": "Voice follows aspect and precedes evidentiality. Within that rank, 'se ka' is the only permitted pair and its order is fixed. Apart from this pairing, a clause uses a single voice particle. A passive clause names no doer; when the doer is said, the sentence is active. Under 'se ka' the one made to act is the subject, and the caused verb's own object or complement may take 'ku': 'lopia ku shelu se ka theo' (the child is made to read the book).",
   "examples": [
@@ -21,6 +21,6 @@
     }
   ],
   "pillars": {
-    "peace-linguistics-practices": "The passive can centre the person or thing affected before a conversation turns to who acted. Because it may leave the agent unsaid, responsibility sometimes needs its own next sentence."
+    "peace-linguistics-practices": "The passive can centre the person or thing affected before a conversation turns to who acted. Because it leaves the agent unsaid, responsibility sometimes needs its own next sentence."
   }
 }

@@ -18,12 +18,12 @@
   "usage_notes": "The traversed space or duration follows 'thue'. If the subject remains within it, 'mua' (LOC) gives location instead.",
   "examples": [
     {
-      "phi": "shalu thue phialu whepu.",
-      "translation": "The fish goes through the water."
+      "phi": "lohau thue shelira whepu.",
+      "translation": "The dog goes through the forest."
     },
     {
-      "phi": "howheli thue ponu to shua.",
-      "translation": "The wind came through the door."
+      "phi": "howheli thue whinone to shua.",
+      "translation": "The wind came through the window."
     }
   ]
 }

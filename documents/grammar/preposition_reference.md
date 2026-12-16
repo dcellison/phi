@@ -16,7 +16,7 @@ Prepositions over clauses are the five hiatus-shaped clause relators `lao` (BECA
 | `nia` | ON | on, upon, surface contact | `shumu nia kerou thuroa.` (The moss grows on the stone.) |
 | `leo` | ABOVE | above, over | `neparu leo tomora nai.` (The cloud is above the mountain.) |
 | `phou` | BELOW | under, below | `lo shalu phou repha whepu.` (The fish pass below the bridge.) |
-| `neo` | FRONT | in front of, facing | `wheo neo whomu nai.` (The elder is in front of the house.) |
+| `neo` | FRONT | in front of | `wheo neo whomu nai.` (The elder is in front of the house.) |
 | `noe` | BEHIND | behind, at the rear of | `misheko noe tomi nulae.` (The cat sleeps behind the pot.) |
 | `sio` | BESIDE | beside, alongside | `lo peloru sio ruela thuroa.` (The flowers grow beside the path.) |
 | `tae` | BETWEEN | between (two) | `whomu tae ri shiro nai.` (The house stands between two trees.) |

@@ -284,4 +284,4 @@ texts/the_mended_wall.md	57	25	45	2	0	1	1	0	0
 texts/the_report_at_dusk.md	56	30	47	3	0	2	2	0	0
 texts/the_worth_of_a_fallen_branch.md	56	26	42	0	0	1	1	0	0
 texts/velveteen_rabbit.md	525	221	320	28	5	374	157	24	0
-vocabulary/	2011	730	1143	106	3	0	0	0	0
+vocabulary/	2013	728	1142	105	3	0	0	0	0
