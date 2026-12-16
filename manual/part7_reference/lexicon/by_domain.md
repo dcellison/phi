@@ -215,7 +215,7 @@
 | `selomi` | weave | interlacing flexible strands through repeated crossings |
 | `selu` | flow | continuous movement treated as an ongoing process |
 | `seluto` | pour | directing material out of a container |
-| `seluwhe` | outage | cessation or inadequate provision of a technical function |
+| `seluwhe` | outage | cessation of a technical function |
 | `seme` | easy | how little effort a task or a route asks of the one doing it |
 | `sephaki` | current | movement of electric charge through a material or space |
 | `sepho` | send | causing someone or something to travel away towards a destination |
@@ -887,7 +887,7 @@
 | `kulo` | guide | an accompanying relation between a knowledgeable guide and another traveller |
 | `kupela` | secret | a confidence or withheld fact held within a social relationship |
 | `laenu` | commons | land, space, or resources held in a shared community relation |
-| `lahi` | nonbinary | a gender a person states for themselves that is neither of the other two |
+| `lahi` | nonbinary | a gender a person states for themselves outside, across, or between the other two |
 | `leini` | accord | participants maintaining a workable accord without becoming uniform |
 | `lesawhi` | consent | a permission relation among affected participants |
 | `limoe` | creature | a non-human participant encountered in story or shared life |

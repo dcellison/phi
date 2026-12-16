@@ -23,7 +23,7 @@
     }
   ],
   "semantic_domains": {
-    "activity": "cessation or inadequate provision of a technical function",
+    "activity": "cessation of a technical function",
     "community": "loss of a stated shared or infrastructure service for affected participants",
     "temporal": "a bounded period of unavailability or interruption"
   },

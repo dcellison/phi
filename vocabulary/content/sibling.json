@@ -17,12 +17,12 @@
   "usage_notes": "Possessor-first 'mia lomea' means my sibling. The noun may also describe a sibling relation before another noun. The surrounding account can say whether it comes by birth, adoption, or chosen family.",
   "examples": [
     {
-      "phi": "mia lomea nua mia whilie.",
-      "translation": "My sibling plays with me."
+      "phi": "mia nua lomea whilie.",
+      "translation": "I play with my sibling."
     }
   ],
   "pillars": {
-    "peace-linguistics-practices": "In Phi's Article 1 rendering, 'lomea' carries the kinship of brotherhood without making the relation male."
+    "peace-linguistics-practices": "In Phi's rendering of the first article of the Universal Declaration of Human Rights, 'lomea' carries the kinship of brotherhood without making the relation male."
   },
   "semantic_domains": {
     "community": "a close family relation between people of the same generation"

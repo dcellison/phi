@@ -15,10 +15,10 @@
   ],
   "description": "To 'sowheri' is to extend an arm or hand toward something in order to touch or take it. The verb reports the attempt and leaves the outcome open, so a hand may close on the cup or fall short of it. 'pilu' (take) claims the thing was got, 'palo' (touch) claims contact, and 'kamo' (arrive) belongs to a whole body completing a journey.",
   "articulatory_notes": "Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into true-mid back rounded 'o'. Unvoiced breath passes through rounded lips, with the back of the tongue raised, for 'wh', and the syllable opens into stressed true-mid front unrounded 'e'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into high front unrounded 'i'.",
-  "usage_notes": "The target takes 'kau' (ALL) or 'tiu' (TOWARD) before the verb, and 'roe' (INS) can name the reaching limb. Because the verb makes no claim about success, whether the hand arrived belongs to the following clause.",
+  "usage_notes": "The target takes 'tiu' (TOWARD) before the verb ('kau' would add that the hand arrives), and 'roe' (INS) can name the reaching limb. Because the verb makes no claim about success, whether the hand arrived belongs to the following clause.",
   "examples": [
     {
-      "phi": "lopia kau lureko sowheri.",
+      "phi": "lopia tiu lureko sowheri.",
       "translation": "The child reaches for the fruit."
     }
   ],
