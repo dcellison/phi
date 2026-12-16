@@ -15,11 +15,11 @@
   ],
   "description": "Lighting a lamp at the same point in a remembrance may be a 'thelumo' (ritual). A ritual is a patterned action whose form carries personal or shared significance. It may stand alone or form part of a 'thorea' (ceremony); repeated work intended to develop capacity is 'thole' (practice).",
   "articulatory_notes": "Unvoiced air passes between the tongue tip and the upper teeth for 'th', and the syllable opens into true-mid front unrounded 'e'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed high back rounded 'u'. The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into true-mid back rounded 'o'.",
-  "usage_notes": "A person or group may practise a ritual, and nearby language can say what it marks, how often it returns, and who participates. A tradition's own name, wording, and ritual roles accompany the Phi account when they establish identity.",
+  "usage_notes": "A person or group may perform a ritual ('phoa'), and nearby language can say what it marks, how often it returns, and who participates. A tradition's own name, wording, and ritual roles accompany the Phi account when they establish identity.",
   "examples": [
     {
-      "phi": "sila ha thelumo thole.",
-      "translation": "The community practises this ritual."
+      "phi": "sila ha thelumo phoa.",
+      "translation": "The community performs this ritual."
     }
   ],
   "pillars": {

@@ -17,8 +17,8 @@
   "usage_notes": "Possessor-first 'mia phewhani' identifies my neighbour. The setting supplies which places are near; an exact property boundary or legal adjacency remains part of its source record.",
   "examples": [
     {
-      "phi": "phewhani pai whomu menui.",
-      "translation": "The neighbour dwells near the home."
+      "phi": "phewhani pai mia whomu menui.",
+      "translation": "The neighbour dwells near my home."
     }
   ],
   "pillars": {

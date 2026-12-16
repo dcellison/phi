@@ -15,14 +15,14 @@
   ],
   "description": "A person 'thusemi' when they direct another's attention to a thing or place by gesture, usually with a hand or a finger. The verb names the indicating, not its success, so a pointed-at bird may still go unseen. Causative 'ka nila' instead reports that the other person did see, and 'kiroa' (sign) is a standing marker rather than an act.",
   "articulatory_notes": "Unvoiced air passes between the tongue tip and the upper teeth for 'th', and the syllable opens into high back rounded 'u'. Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into stressed true-mid front unrounded 'e'. The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into high front unrounded 'i'.",
-  "usage_notes": "What is indicated follows 'kau' (ALL) or 'tiu' (TOWARD), and the person whose attention is wanted takes 'seu' (DAT). When the means matters, 'thumai' (finger) or 'manuwhe' (hand) follows 'roe' (INS).",
+  "usage_notes": "What is indicated follows 'tiu' (TOWARD), and the person whose attention is wanted takes 'seu' (DAT). When the means matters, 'thumai' (finger) or 'manuwhe' (hand) follows 'roe' (INS).",
   "examples": [
     {
-      "phi": "moloi kau molupa thusemi.",
+      "phi": "moloi tiu molupa thusemi.",
       "translation": "The apprentice points at the box."
     },
     {
-      "phi": "moloi kau molupa to hi thusemi. wheo to ma nila.",
+      "phi": "moloi tiu molupa to hi thusemi. wheo to ma nila.",
       "translation": "The apprentice pointed at the box; I saw it. The elder did not see."
     }
   ],

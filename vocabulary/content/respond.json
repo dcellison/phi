@@ -15,14 +15,14 @@
   ],
   "description": "After an earlier question, statement, gesture, or event, 'lonae' supplies the reply. The response may answer, refuse, ask for time, or simply acknowledge what came before. It reports the return turn; agreement and complete understanding remain later questions.",
   "articulatory_notes": "The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into true-mid back rounded 'o'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into stressed open central unrounded 'a'. True-mid front unrounded 'e' takes a syllable of its own, with no glide across the 'a.e' hiatus.",
-  "usage_notes": "A recipient takes dative 'seu', and the earlier turn is often supplied by context. When that turn is a question, 'lonae' can translate answer. In noun position, it is a response or reply.",
+  "usage_notes": "A recipient takes dative 'seu', and the earlier turn is often supplied by context. When that turn is a question, 'lonae' can translate answer, and the reply's own words stand in 'sha ... sho' under 'haolu'. In noun position, it is a response or reply.",
   "examples": [
     {
       "phi": "mia seu thia lonae.",
       "translation": "I respond to you."
     },
     {
-      "phi": "shia seu kowhela to ti lonae. mia ku milaro ki ma theo.",
+      "phi": "shia seu kowhela to ti lonae. mia milaro ki ma theo.",
       "translation": "They reportedly responded to the council. I have not read the message."
     }
   ],

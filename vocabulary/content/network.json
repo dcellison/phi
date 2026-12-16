@@ -17,7 +17,7 @@
   "usage_notes": "A fuller account can name the participants, the connections between them, and the chosen boundary. Access, authority, and failures may need their own sentences. A network name, address, protocol, account, or identifier remains with its source. A metaphorical network still needs relations that can be stated, not merely a pleasing image of connection. The worldwide one that people go online to use is 'sinaro' (internet).",
   "examples": [
     {
-      "phi": "lo sila phaliso norelu.",
+      "phi": "lo sila ku phaliso norelu.",
       "translation": "The communities form a network."
     }
   ],

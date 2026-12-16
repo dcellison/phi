@@ -8,7 +8,7 @@
 # The ledger is a measurement. It blocks no coinage.
 #
 # content words: 1231
-# never used: 137 (base 137, module 0)
+# never used: 135 (base 135, module 0)
 #
 # Columns: word, gloss, part of speech, modules (or base).
 
@@ -21,7 +21,6 @@ kaena	phase	noun	base
 kaeshu	bold	adjective	base
 kanomi	pelvis	noun	base
 kapenu	concrete	noun	base
-katiru	knife	noun	base
 kenoa	hemp	noun	base
 kepuno	shop	noun	base
 kerone	peninsula	noun	base
@@ -115,7 +114,6 @@ sikuno	list	noun	base
 sinaro	internet	noun	base
 soaru	apologize	verb	base
 soki	settle	verb	base
-soleki	follow	verb	base
 suhari	saliva	noun	base
 sunoe	regenerate	verb	base
 supili	wrap	verb	base

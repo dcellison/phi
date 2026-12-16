@@ -18,15 +18,15 @@
   "examples": [
     {
       "phi": "thia hina rese hasumi rinu.",
-      "translation": "What sort of tea would you like?"
+      "translation": "What sort of tea do you want?"
     },
     {
       "phi": "mia ha rese riola kaeli.",
       "translation": "I like this sort of work."
     },
     {
-      "phi": "mua ha thepalu ri lureko rese nai.",
-      "translation": "There are two sorts of fruit in this garden."
+      "phi": "ri lureko rese mua ha thepalu nai.",
+      "translation": "Two sorts of fruit are in this garden."
     }
   ],
   "semantic_domains": {

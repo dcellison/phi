@@ -1597,6 +1597,148 @@
           "finding": "Left. `ruemi`'s gloss lie down keeps it apart from `peshu` (lie), and its examples teach the posture against `pa ruemi`. `reteru`'s model as the subject of `thelima` (describe) stays within what a model is for."
         }
       ]
+    },
+    {
+      "id": "dictionary_reading_slice_8",
+      "label": "The eighth reading of the dictionary, entries neck to prepare",
+      "decision": "D241",
+      "units": 147,
+      "read": "Slice 8 of the first full pass of the dictionary (D239): the hundred content entries whose files run from `neck.json` to `prepare.json` in alphabetical order, holding 147 examples. Read in parallel with two other slices, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry against canon. No example failed to parse. Between them they raised findings on 46 entries and none on the other 54. What they reported is below, entered with the decision on each, and the repairs were made in the same change.",
+      "findings": [
+        {
+          "cause": "attachment",
+          "count": 9,
+          "finding": "Repaired. Examples that divide two sensible ways now take `ku`: `phaliso` (since D240 `norelu` lets the network form by itself), `numelo`, `somela`, `pashenu`, `pesenu`, `phanoi`, `loesi`, `polenu`, and `thole`, where a bare time phrase before the verb read as its object."
+        },
+        {
+          "cause": "role",
+          "count": 1,
+          "finding": "Repaired. `whinora`'s frame left `ha whomu` as its lone phrase and so the subject of `talome`; it now takes `ku`."
+        },
+        {
+          "cause": "word sense",
+          "count": 5,
+          "finding": "Repaired. `ruela` had a path go to the river with `whepu`, a figure no entry states (now `pai luphore nai`); `thaluro` translated `shua` as arise (now `roke`, move); `thusemi` pointed with `kau`, which promises arrival (now `tiu`); `phanoi`'s frame said `napa to ma nai` for there was no bread, where absence in a noun phrase is `mawha`; `nosa` shared with `thole` the sentence `mia nosa thole` and now walks."
+        },
+        {
+          "cause": "other",
+          "count": 15,
+          "finding": "Repaired. Definitions and notes: `phewhani`'s translation left whose home; `luroi` said either without requiring both and claimed a bodily domain the description never mentioned; `kohura` gave a toy gladness; `lahi`'s domain said neither where the description says neither, both, or between; `whakeru` narrowed `rilano`; `naseru` never named `naseme`; `serao` made age the subject; `phae` spoke of a receptive gesture, the sense of `loetha`; `seluwhe`'s domain admitted a degraded service; `sulime` gave `mua` to the thing fired; `luera` called the past a subject; `mosha` gave `kaena` a cycle it need not have; `meloa` put a `lila` frame before the verb, which D159 keeps to three adjectives; `liloni` spoke of this module; `nirelo` quoted Phi in backticks."
+        },
+        {
+          "cause": "other",
+          "count": 3,
+          "finding": "Repaired. `naseme`, `tewhema`, and `saluhe` claimed kinship on a particle or one syllable; each now names a run of three sounds or more."
+        },
+        {
+          "cause": "other",
+          "count": 2,
+          "finding": "Repaired. `shanewhi` and `pemuki` said `ku` where the bare sentence has one reading."
+        },
+        {
+          "cause": "other",
+          "count": 11,
+          "finding": "Left with the baselines. `nophae`, `lumera`, `mera`, `katemu`, `thirulo`, `kanomi`, `whemo`, `palu`, `liroa`, `noa`, and `kiro` contain or are contained in another content word with no kinship recorded; every pair is in the contained-word baseline, which waits on the maintainer's question."
+        },
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "Left. `phoselu`'s example has a system transfer power, a rate, where energy is what moves; it is the ordinary phrase, and its containment of `selu` is in the baseline."
+        },
+        {
+          "cause": "role",
+          "count": 1,
+          "finding": "Left. `mia ponu phae` and the two sentences like it could be read with the door opening by itself, but a clause-initial pronoun is the subject unless structure forces otherwise."
+        }
+      ]
+    },
+    {
+      "id": "dictionary_reading_slice_9",
+      "label": "The ninth reading of the dictionary, entries present to rub",
+      "decision": "D241",
+      "units": 133,
+      "read": "Slice 9 of the first full pass of the dictionary (D239): the hundred content entries whose files run from `present.json` to `rub.json` in alphabetical order, holding 133 examples. Read in parallel with two other slices, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry against canon. No example failed to parse. Between them they raised findings on 26 entries and none on the other 74. What they reported is below, entered with the decision on each, and the repairs were made in the same change. The auditing reader also listed containments and one-sound pairs it could not check; every pair is in the baselines.",
+      "findings": [
+        {
+          "cause": "attachment",
+          "count": 4,
+          "finding": "Repaired. `howhela`'s two examples, `suro`, and `whepelo` now take `ku` where a preposition's phrase or a bare subject could run on; `serathi` before the verb takes `hu`."
+        },
+        {
+          "cause": "role",
+          "count": 3,
+          "finding": "Repaired. `nomi` was predicated of a person (`mia nomi nai`), which makes the person the present itself; it is now `mia mua nomi nai`. `remori` made reason the agent of assessing; it is now `mia roe remori ku ha themone kisome`. `morashi` had the person relapse where its entry has the condition do it."
+        },
+        {
+          "cause": "word sense",
+          "count": 5,
+          "finding": "Repaired. `sowheri` reached with `kau`, which promises arrival; `helolu` redressed a quality (`peloma`, harmfulness) and now redresses damage (`harue`); `thelumo` practised a ritual with `thole` and now performs it with `phoa`; `norathu`'s example said only that a procedure has actions; `teru`'s translation took the workshop for its people."
+        },
+        {
+          "cause": "other",
+          "count": 14,
+          "finding": "Repaired. Definitions and notes: `nelore` did not part from `shorupo`; `kothe` left `keiro hekawhi` unglossed and its translation moved the subject; `teshori` modelled self-quarantine without `miso` and gains an example; `nurako` put a prepositional phrase inside a noun phrase, against D217, and now uses a relative clause; `wharosha` never said what its object is; `wheoli` called grass broader than reed; `sunoe` drew its line against `theare` on tissue; `kela` did not say that a `lao` phrase opens the sentence; `phiremo` described a third party relating two things, which its two-place grammar cannot say; `leiro` read as if it named the remainder; `thuroi` stands one vowel from `thuroa` with no warning; `lonae` gave no way to quote an answer; `kuri` began on the other side of the body and offered the right path; `whepelo`'s sound note tied the shared sounds to the disadvantage."
+        },
+        {
+          "cause": "other",
+          "count": 2,
+          "finding": "Repaired. `lonae` and `tukiro` said `ku` where the bare sentence has one reading."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Left with the baselines. The containments and one-sound pairs the auditor listed (`poru` in `porua`, `napa` in `napari`, `theo` in `theomi`, `kuri` in `kurisha`, `kela` beside `kelai`, `kelu`, and `keloa`, `nelu` beside five words, `thuo` and `thua`, `theo` and `reo`, `nurawhi` and `norawhi`) all stand in the baselines."
+        }
+      ]
+    },
+    {
+      "id": "dictionary_reading_slice_10",
+      "label": "The tenth reading of the dictionary, entries rubber to sour",
+      "decision": "D241",
+      "units": 133,
+      "read": "Slice 10 of the first full pass of the dictionary (D239): the hundred content entries whose files run from `rubber.json` to `sour.json` in alphabetical order, holding 133 examples. Read in parallel with two other slices, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry against canon. No example failed to parse. Between them they raised findings on 35 entries and none on the other 65. What they reported is below, entered with the decision on each, and the repairs were made in the same change.",
+      "findings": [
+        {
+          "cause": "attachment",
+          "count": 9,
+          "finding": "Repaired. Examples that divide two sensible ways now take `ku`: `luwharo`, `meluna`, `sileo`, and `shioli` before a complement; `phewho`, `kathu`, and `kirowhi` before an object; and `thiwhera` and `morae`, where a bare adjective before the verb read as manner (D204)."
+        },
+        {
+          "cause": "role",
+          "count": 2,
+          "finding": "Repaired. `rese` opened an existential with a place ahead of its subject, against D128; `lomea`'s `mia lomea nua mia whilie` would be read as I play with my sibling, and now says that."
+        },
+        {
+          "cause": "word sense",
+          "count": 6,
+          "finding": "Repaired. `nasholu` had a rule require an act with `phelona`, a dependency, and now has members follow it; `senao` counted paths with `themo`; `siloma` called a home simple in the sense of `muene` and now a route; `morae` sensed warmth, `phaelo`'s ground, and a past departure with an unmarked present; `norea` asserted a soul's dwelling as plain fact and now carries its stance with `nohero`; `kire` set `kiru` beside it, a pair in the baseline, and now uses a knife."
+        },
+        {
+          "cause": "time",
+          "count": 1,
+          "finding": "Repaired. `morae`'s inference about the birds now says `to ke morae` (they sensed)."
+        },
+        {
+          "cause": "other",
+          "count": 18,
+          "finding": "Repaired. Definitions and notes: `nasholu`'s usage put `nasholu heno` as a lone phrase before its verb, and its sound note gave `sholu` a meaning; `shalumi` and `melira` described their endings as derivation; `luwharo` described the mouth; `phisuri`, `kima`, and `soki` stand close to `phisu ri`, `ki ma`, and `so ki` and gain warnings; `thinoe` gave saved seed `themo`, which canon gives to life in waiting; `phowhe` gave a partner `nua` and a borrower `seu` without saying when; `kapura` sent quoted words to a frame its verb cannot close; `nilua` and `mokela` defined their adjectives as nouns; `lomea`'s pillar pointed at an article it never named; `shelema` put the object immediately before the verb, against its example; `whuloe` pointed at the corpus; `soranu`'s and `rese`'s translations said more than the Phi; `patoku`'s rendered a noun as an adjective."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Repaired. `melira` shared its first example with `meliho` and now has its own."
+        },
+        {
+          "cause": "other",
+          "count": 5,
+          "finding": "Left with the baselines. `phora` beside `phoa`, `heno` in `henora`, `palo` in `palowhe`, `kiro` in `kiroa`, and `helu` in `helui` are in the baselines; `sileo` beside `silero`, `kima` beside `kira` and `kema`, `kire` beside `kiru`, and `nilua` beside `nila` are too, and those entries are repaired for their other findings."
+        },
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "Left. `shelema`'s `lo nuelo neparu` (dark clouds) stretches `nuelo`, which is light reaching a scene; it is the image the entry's description begins from."
+        }
+      ]
     }
   ]
 }
