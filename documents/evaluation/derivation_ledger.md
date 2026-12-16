@@ -75,7 +75,10 @@ A finding is entered before its repair, in the pull request that certifies or re
 | The eighth reading of the dictionary, entries neck to prepare | D241 | 147 | 2 |  | 9 |  | 6 | 31 |  | 48 | 32.7 |
 | The ninth reading of the dictionary, entries present to rub | D241 | 133 | 3 |  | 4 |  | 5 | 17 |  | 29 | 21.8 |
 | The tenth reading of the dictionary, entries rubber to sour | D241 | 133 | 2 |  | 9 | 1 | 7 | 24 |  | 43 | 32.3 |
-| **All runs** | | 3,952 | 43 | 117 | 131 | 25 | 196 | 268 | 10 | 790 | at least 20.0 |
+| The eleventh reading of the dictionary, entries south to threshold | D242 | 128 | 1 |  | 3 |  | 1 | 20 |  | 25 | 19.5 |
+| The twelfth reading of the dictionary, entries thrive to wet | D242 | 132 |  |  | 3 |  | 5 | 16 |  | 24 | 18.2 |
+| The thirteenth reading of the dictionary, entries wheel to zero | D242 | 41 | 1 |  | 3 |  | 4 | 15 |  | 23 | 56.1 |
+| **All runs** | | 4,253 | 45 | 117 | 140 | 25 | 206 | 319 | 10 | 862 | at least 20.3 |
 
 ## The findings
 
@@ -667,3 +670,39 @@ D241. Slice 10 of the first full pass of the dictionary (D239): the hundred cont
 | other | 1 | Repaired. `melira` shared its first example with `meliho` and now has its own. |
 | other | 5 | Left with the baselines. `phora` beside `phoa`, `heno` in `henora`, `palo` in `palowhe`, `kiro` in `kiroa`, and `helu` in `helui` are in the baselines; `sileo` beside `silero`, `kima` beside `kira` and `kema`, `kire` beside `kiru`, and `nilua` beside `nila` are too, and those entries are repaired for their other findings. |
 | word sense | 1 | Left. `shelema`'s `lo nuelo neparu` (dark clouds) stretches `nuelo`, which is light reaching a scene; it is the image the entry's description begins from. |
+
+### The eleventh reading of the dictionary, entries south to threshold
+
+D242. Slice 11 of the first full pass of the dictionary (D239): the hundred content entries whose files run from `south.json` to `threshold.json` in alphabetical order, holding 128 examples. Read in parallel with two other slices, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry against canon. No example failed to parse. Between them they raised findings on 23 entries and none on the other 77. What they reported is below, entered with the decision on each, and the repairs were made in the same change. The auditing reader also listed form neighbours it could not check; every pair is in the baselines.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| attachment | 3 | Repaired. `phaeli` and `phenima` before the verb take `hu`, since bare they read as the object; `terura`'s example could be divided two ways and also made the system a link between its own parts, and is now `lo monaki ku ha terura norelu` (the components form this system). |
+| role | 1 | Repaired. `phiora`'s example put `riso` as the object of `phoa`, whose object is the thing done, so the people did each other; it now says `seu riso phoa` (act toward one another), and the English, description, and pillar say siblinghood, which `lomea` is. The sentence is copied from *Human Rights, Article One*, whose two lines keep the old form and are listed for the sweep in `project/deferred_questions.md`. |
+| other | 16 | Repaired. Definitions and notes: `ronua` said opposite before naming what to; `likori`'s translation lost that the animals differ among themselves; `kisholu` named `heno` with no gloss; `tonothe` called `whaora` surprise, against that entry; `norupe` could be read as `roe` before the food; `mureo` put the adjective before the possessor; `manolu` gave only `mua` where its example uses `nia`; `tunule` said a lid never seals; `phelure` had a sentence about February; `tekari` ended on a circle; `keloi`'s translation said wonderful; `sephori` recorded `sepho` as kin and never named it; `panoru` and `thenoki` defined the verb as a noun; `whaline` did not say that a `lao` phrase opens the sentence (D194) and put the person directly before the verb; `temoe`'s pillar named the English manifesto for a Phi rendering. |
+| other | 3 | Repaired. `rokili`, `norupe`, and `palethu` claimed kinship on one syllable or described the mouth; each now names the run of three sounds it shares. |
+| word sense | 1 | Left. `senalu`'s `ha wheshapi` is the event noun of decorating, which its entry gives. |
+| other | 1 | Left with the baselines. The form neighbours the auditor listed (`keloi` beside `keloe` and `kelai`, `tholu` and `tholau`, `thena` and `thema`, `remo` and `reo`, `raelu` and `raeli`, `pilu` and `palu`, `kaelo` and `kuelo`, `phaeli` and `phaelo`, and five containments) are all in the baselines. |
+
+### The twelfth reading of the dictionary, entries thrive to wet
+
+D242. Slice 12 of the first full pass of the dictionary (D239): the hundred content entries whose files run from `thrive.json` to `wet.json` in alphabetical order, holding 132 examples. Read in parallel with two other slices, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry against canon. No example failed to parse. Between them they raised findings on 23 entries and none on the other 77. What they reported is below, entered with the decision on each, and the repairs were made in the same change.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| attachment | 3 | Repaired. `herani` and `theloa` now take `ku` (`ha ku theloa nai`, this is the truth, where bare `ha theloa nai` is this truth holds); `noeli` before the verb takes `hu`. |
+| word sense | 5 | Repaired. `horuma` had thunder felt with `phaelo`, now heard with `hea`; `lathoe` made the tongue the taster, against its note; `tiwha` gave the fastening point `seu`, a recipient's preposition, now `nia`; `shemui` showed only reported content, never the quotation its description is built on; `sitheku`'s first sentence, `mia ku penuwha ki ma nila`, sounds in speech like `... kima nila`, the confusion the `kima` entry warns of, and now says `to ma nila`. |
+| other | 9 | Repaired. Definitions and notes: `whenae`'s pillar named the English manifesto for a Phi rendering; `whenu`'s note read as a requirement; `pirumo`'s translation said goods for things; `sitheku` set a verb against a document; `sekaru` called `tiu` a goal and left a sentence unclear; `sewharo` used agent for both the germ and the one who passes it; `shewho` pointed at an unnamed corpus; `lopha` called a boat an English homonym; `sawha` made hands and cups the ones washing. |
+| other | 2 | Raised. `phaneo` (transit) and `phaeno` (week) hold the same sounds in another order, two steps apart by the collision count and close by ear, and both fit the same frames. Each entry gains a warning, and the pair goes to the maintainer with the baselines. |
+| other | 5 | Left with the baselines. `whenu` in `whenuha` and beside `wheni`, `palo` in `paloi` and `palowhe` and beside `palu`, `shiro` in `shiroka` and beside `thiro`, and `theo` in `theomi` with `theomi` beside `thelomi`; and `teoki` beside the interjection `teo`, which the containment rule does not reach. |
+
+### The thirteenth reading of the dictionary, entries wheel to zero
+
+D242. Slice 13 of the first full pass of the dictionary (D239): the 31 content entries whose files run from `wheel.json` to `zero.json` in alphabetical order, holding 41 examples. Read in parallel with two other slices, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry against canon. No example failed to parse. Between them they raised findings on 19 entries and none on the other 12. What they reported is below, entered with the decision on each, and the repairs were made in the same change. With this slice every content entry has been read once.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| attachment | 3 | Repaired. `whinone` and `whapile` now take `ku` before the object of `phae`, which works both ways; `pula`'s bare adjective before the verb takes `ku`, as its second example already did. |
+| role | 1 | Repaired. `howheli` had the wind carry clouds with `kolame`; it now moves them, `howheli ku lo neparu ka roke`. |
+| word sense | 4 | Repaired. `shila` gave the sky a temperature (now the air); `rolia` saw worth with `nila` (now `sano`); `mu` used zero for plain absence, which is `mawha`, and now shows arithmetic; `losha`'s route took a width that belongs to the path. |
+| other | 15 | Repaired. `whishela` sent quoted words to a frame its verb cannot close, as `kapura` did, and gains an example with an object; `losha` defined a dimension where it is an adjective; `lonai` did not parse and left its neighbours unglossed; `whapile` implied a classifier is expected and gave its ending a role; `shila` could include autumn and spring; `hewhe` gave no way to say what is wiped away; `lorahu` called the fox kin; `whaora` put a question inside `phaelo` where canon puts it in `phe ... pho`, and tied its sound to meaning; `mophi` described the mouth and credited the shared sounds in its pillar; `phelui` lacked the statement sense canon gives it; `supili` defined only enclosing; `soriu` and `helia` were unclear; `rolu` defined a bicycle by its rider; `howheli` described the mouth. |

@@ -15,10 +15,10 @@
   ],
   "description": "A rope fastens a boat to a post, a cord closes a bundle, or thread is secured in a knot. 'tiwha' is fastening with a flexible line drawn around, through, or between what it holds. 'lorea' (connect) names the broader resulting relation, and 'nolami' (bond) is a mutual connection rather than a physical restraint.",
   "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into stressed high front unrounded 'i'. Unvoiced breath passes through rounded lips, with the back of the tongue raised, for 'wh', and the syllable opens into open central unrounded 'a'.",
-  "usage_notes": "The thing secured by cord is the direct object, and the fastening point commonly takes dative 'seu'. When the object is a person, the verb reports literal restraint; consent or coercion belongs in the same account. Registered compounds extend the physical image, as in 'remo tiwha' (thought-tying), but the concrete fastening remains audible.",
+  "usage_notes": "The cord, or the thing it secures, is the direct object, and the fastening point takes 'nia' (ON). When the object is a person, the verb reports literal restraint; consent or coercion belongs in the same account. Registered compounds extend the physical image, as in 'remo tiwha' (thought-tying), but the concrete fastening remains audible.",
   "examples": [
     {
-      "phi": "mia seu tolena suro tiwha.",
+      "phi": "mia nia tolena ku suro tiwha.",
       "translation": "I tie the rope to the staff."
     }
   ],

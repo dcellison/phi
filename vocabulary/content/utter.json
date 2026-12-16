@@ -18,8 +18,8 @@
   "usage_notes": "A reported clause uses 'tha ... tho', and a direct quotation uses 'sha ... sho'. A word or other bounded content can also stand as the direct object. In noun position, 'shemui' is an utterance.",
   "examples": [
     {
-      "phi": "thia tha mia towhe nai tho to shemui.",
-      "translation": "You said that I am well."
+      "phi": "thia sha mia towhe nai sho to shemui.",
+      "translation": "You said, \"I am well.\""
     },
     {
       "phi": "shia tha mia towhe nai tho to hi shemui.",

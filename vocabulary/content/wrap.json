@@ -14,7 +14,7 @@
     "bundle",
     "swaddle"
   ],
-  "description": "Bread goes into a cloth, the cloth goes round it, and the ends are tucked under. 'supili' is that whole act: a soft covering put all the way round a thing so that it is held inside. 'tawhemi' (cover) lays something over the top, and 'lomare' (embrace) is arms, or a cloak, drawn round a body.",
+  "description": "Bread goes into a cloth, the cloth goes round it, and the ends are tucked under. 'supili' is that whole act: a soft covering put all the way round a thing so that it is held inside. Winding a cord round something is 'supili' too, and then the cord is the object. 'tawhemi' (cover) lays something over the top, and 'lomare' (embrace) is arms, or a cloak, drawn round a body.",
   "articulatory_notes": "Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into high back rounded 'u'. The lips close for unvoiced 'p', and the syllable opens into stressed high front unrounded 'i'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into high front unrounded 'i'.",
   "usage_notes": "The thing wrapped is the object and the wrapping takes 'roe' (INS). When a cord is wound round a post, the cord is the object and the post takes 'roa' (AROUND). Unwrapping is 'phae' (open).",
   "examples": [
@@ -32,6 +32,6 @@
     }
   ],
   "semantic_domains": {
-    "activity": "enclosing a thing in cloth, leaf, or paper to carry or keep it"
+    "activity": "enclosing a thing in cloth, leaf, or paper to carry or keep it, or winding a cord round something"
   }
 }

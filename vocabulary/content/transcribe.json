@@ -13,7 +13,7 @@
     "make a transcript",
     "textual transcription"
   ],
-  "description": "To render spoken, signed, or recorded language in writing or another stable textual form. A transcription may be verbatim or edited, complete or partial, certain or uncertain according to its stated method. 'thekasi' (caption) travels in time with an event; 'sitheku' can stand afterward as a document.",
+  "description": "To render spoken, signed, or recorded language in writing or another stable textual form. A transcription may be verbatim or edited, complete or partial, certain or uncertain according to its stated method. 'thekasi' (caption) travels in time with an event; a transcription ('sitheku' as a noun) can stand afterward as a document.",
   "articulatory_notes": "Unvoiced air passes through a narrow groove along the tongue for 's', and the syllable opens into high front unrounded 'i'. Unvoiced air passes between the tongue tip and the upper teeth for 'th', and the syllable opens into stressed true-mid front unrounded 'e'. The back of the tongue closes against the soft palate for 'k', and the syllable opens into high back rounded 'u'.",
   "usage_notes": "The object is the speech, signing, recording, or other language rendered as text. Noun use gives a transcription or the act of making one. Source and method matter, as do editing, completeness, and uncertainty. A transcription records expression; agreement, interpretation, and authorship remain separate.",
   "examples": [
@@ -22,8 +22,8 @@
       "translation": "They transcribe this speech."
     },
     {
-      "phi": "mia ku penuwha ki ma nila. kima ku ha haolu to ti sitheku.",
-      "translation": "I have not seen the page. The scribe reportedly transcribed this speech."
+      "phi": "mia ku penuwha to ma nila. kima ku ha haolu to ti sitheku.",
+      "translation": "I did not see the page. The scribe reportedly transcribed this speech."
     }
   ],
   "pillars": {
