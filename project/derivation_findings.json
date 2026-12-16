@@ -1303,6 +1303,138 @@
           "finding": "Left with the baseline. `whemaki` (allergy) contains `whema` (belong), and `naphelu` (assistive) contains `phelu` (hold), with no kinship recorded. Both pairs are in the contained-word baseline of D165; the maintainer has asked about the grandfathered pairs and set the question aside for now."
         }
       ]
+    },
+    {
+      "id": "dictionary_reading_slice_2",
+      "label": "The second reading of the dictionary, entries bless to competent",
+      "decision": "D239",
+      "units": 134,
+      "read": "Slice 2 of the first full pass of the dictionary (D239): the hundred content entries whose files run from `bless.json` to `competent.json` in alphabetical order, holding 134 examples. Read in parallel with two other slices, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry against canon. No example failed to parse. Between them they raised findings on 26 entries and none on the other 74. What they reported is below, entered with the decision on each, and the repairs were made in the same change.",
+      "findings": [
+        {
+          "cause": "attachment",
+          "count": 2,
+          "finding": "Repaired. `sorule`'s example is a noun complement after a noun and now takes `ku`; `mueri`'s example put clay under `roe` as a tool, and the phrase could end in two places. It is now `lopia muo norola ku mueri to kire` (the child shaped the clay into a bowl)."
+        },
+        {
+          "cause": "role",
+          "count": 1,
+          "finding": "Repaired. `mia wheloni therilu` read as possessive only because `therilu` takes no object; it is now `wheloni therilu` (the body rests), and the same sentence in the entry for `therilu`, outside the slice, is now `mia therilu`."
+        },
+        {
+          "cause": "word sense",
+          "count": 9,
+          "finding": "Repaired. Examples used a word beyond its entry: `phelu` for a bottle and a box holding their contents (now `mua` with `nai`), `wheshapi` (decorate) for painting a canvas in the shared example of `phuri` and `phanu` (now a brush that washes a pot and an elder who draws on the canvas), `loa` for a hen laying eggs with no one receiving them, a door having clearance that belongs to the opening, and `mirela`, a systems word, for the state of clay in two examples of `helui`. `tupeka` used the numeral `ta` twice where English has an article; `philu`'s translation gave the parts of `kerui loa` and not shine."
+        },
+        {
+          "cause": "time",
+          "count": 2,
+          "finding": "Repaired. The translations of `sheloa` and of one `kokapi` example were progressive with no `si`."
+        },
+        {
+          "cause": "other",
+          "count": 4,
+          "finding": "Repaired. Sound notes: `luphonu` tied its kinship with `lupho` to water, `meluri` gave the shared sounds a meaning, and `napa` named `napuro` while its recorded kin is `napako`; each now names the shared sounds only. `whesu`'s description said a source sends the air, which reads as an object for an intransitive verb."
+        },
+        {
+          "cause": "other",
+          "count": 6,
+          "finding": "Repaired. Notes against canon: `narine` glossed `po ma nila` as may not, which D121 gives to the possibility frame; `mehalu` licensed a `lila` frame that D159 keeps to three adjectives, now only with `mi`; `misheko` said `keloe misheko` names a companion cat, which reads as the companion's cat; `keloe`'s pillar set it beside `kulo` as if that were a role noun; `thape`'s usage note excluded the sunburn its description gives. `kokapi`'s command dropped a `ku` that D136 does not use for a command's object."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Repaired. `shorai` was marked transitive while nothing in it takes an object; it is intransitive, and `nua` names those the life is shared with."
+        },
+        {
+          "cause": "attachment",
+          "count": 2,
+          "finding": "Left. `sikanu`'s `ku` closes a reading with the institution as possessor, which canon's possessor-before-determiner order allows. `whelisha`'s `ha hina whelisha` could be read as one phrase, and that reading means nothing."
+        },
+        {
+          "cause": "other",
+          "count": 1,
+          "finding": "Left. `sila` and `phuri` name a neighbour with a capitalised module label (Commons 'whemari', Household 'phurilo'). The lexicon uses that style in about a hundred places, and a slice is the wrong place to change it."
+        }
+      ]
+    },
+    {
+      "id": "dictionary_reading_slice_3",
+      "label": "The third reading of the dictionary, entries complete to disclose",
+      "decision": "D239",
+      "units": 141,
+      "read": "Slice 3 of the first full pass of the dictionary (D239): the hundred content entries whose files run from `complete.json` to `disclose.json` in alphabetical order, holding 141 examples. Read in parallel with two other slices, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry against canon. No example failed to parse. Between them they raised findings on 27 entries and none on the other 73. What they reported is below, entered with the decision on each, and the repairs were made in the same change.",
+      "findings": [
+        {
+          "cause": "attachment",
+          "count": 4,
+          "finding": "Repaired. A noun complement after a noun divides either way, and `kapenu`, `roena`, and `sophae` now take `ku` (`sophae ku linua nai`, cotton is fibre); `menua ku thunai kulo` closes the reading the counsellor's student guides."
+        },
+        {
+          "cause": "word sense",
+          "count": 4,
+          "finding": "Repaired. `sharino`'s example had a conscience do `whakeru`, which is objecting in a discussion; it now warns (`teoki`). `philo`'s example put a span of two days as the object of `hasi`; it now takes `sui`. `kanuro`'s example used light `phoa` with a result noun; it is now `ha kanuro lue kowhela shua` (this decision comes from the council). `phirae`'s example counted paths with `themo`, the classifier for detached or crafted objects."
+        },
+        {
+          "cause": "other",
+          "count": 3,
+          "finding": "Repaired. `nawheso` and `lumethi` claimed kinship on one syllable, and each now names the three sounds it shares (`nawh` with `nawho`, `lum` with `lumae`); `sephaki`'s note recorded only that it shares no syllable with `rishonu`, neither a kinship nor a designed contrast, and is removed."
+        },
+        {
+          "cause": "other",
+          "count": 14,
+          "finding": "Repaired. Prose a learner would copy wrongly: `misharo` gave the matter of a consultation as a second object (now `roa`), and its solarpunk pillar did not mention consulting; `molawhi` put `riso` on an intransitive verb (now `nua riso`); `romishe` said the object stands immediately before the verb, against its own example; `thorelu`, `kehota` said may be or normally intransitive; `lorea` did not describe the arrangement both its examples use; `thomari` drew a line against `shaelo` that the quality-noun rule erases; `sharino` described `whaene` against that entry and pointed at a rendering it never named; `nomiki` spoke of the speaker's concentration; `thelane` set itself against `thorelu` on a point both share; `soeli` began with drinking from the hand; `kirae` said one sentence twice; `mukowha`'s domain was a double negative; `whurashi` listed greediness, a judgement its description disowns."
+        },
+        {
+          "cause": "word sense",
+          "count": 1,
+          "finding": "Repaired outside the slice. `nulo` names `theru` as thick, which is right, while canon's *Each joined noun carries its own* and the `nela` entry glossed `whalo theru whomu` as a large warm home. Both now say `whalo sulae whomu`; the parser's tests use the phrase without a gloss and stand."
+        },
+        {
+          "cause": "word sense",
+          "count": 2,
+          "finding": "Left. `nuri turema` (the cycle returns) fits `turema`'s condition sense closely enough. `tanure`'s description and usage note describe a threat and a hazard in two steps that do not contradict each other."
+        }
+      ]
+    },
+    {
+      "id": "dictionary_reading_slice_4",
+      "label": "The fourth reading of the dictionary, entries discriminate to finger",
+      "decision": "D239",
+      "units": 140,
+      "read": "Slice 4 of the first full pass of the dictionary (D239): the hundred content entries whose files run from `discriminate.json` to `finger.json` in alphabetical order, holding 140 examples. Read in parallel with two other slices, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry against canon. No example failed to parse. Between them they raised findings on 28 entries and none on the other 72. What they reported is below, entered with the decision on each, and the repairs were made in the same change.",
+      "findings": [
+        {
+          "cause": "attachment",
+          "count": 9,
+          "finding": "Repaired. Examples that divide two sensible ways now take an opener: `liwheso`, `litero`, `harusi`, `turelo`, and `naropu` before the object after a possessor-like subject; `wheo` (`lo lopia ku wheo to whaline`); `pilora`; `mishoa`, where a bare adjective state before the verb reads as manner (D204); and `thorae`, whose new object follows a phrase under `mua`."
+        },
+        {
+          "cause": "role",
+          "count": 1,
+          "finding": "Repaired. `lopia nesile to ka rihe` is the causative of a verb with no object, where D145 gives the one made to act `ku`, and D181 names this shape as the place `ka` and `ke` can be misheard. The example and the usage note now say `ku nesile ka rihe`."
+        },
+        {
+          "cause": "word sense",
+          "count": 10,
+          "finding": "Repaired. `hirawho` had a prepositional phrase describe a noun, which D217 forbids; `sharoi` compared a river with a threshold where its note wants two amounts (now the river's height); `muila` gave `nia` an endpoint, which its entry refuses (now `kau`); `kenua` and `hosala` used `loa` with no recipient; `kuramo` had a garden hold a drought; `mikasu` asked the meaning of a dose; `mirae` called eyes bright with `kerui`, strong light; `thonuki` called a lamp dark with `nuelo`, a scene's word (now `kerui ma loa`); `thorae` had `kulo` guide a meeting where its entry guides people; `hosala`'s first example also hung on reading an adjective as its quality noun."
+        },
+        {
+          "cause": "other",
+          "count": 4,
+          "finding": "Repaired. Sound notes: `whemura` and `kiphira` recorded an accidental likeness, and the fields are removed; `shereni` named `sherewha` and not `sherelo`, the pair canon gives, and now names both; `phisuwha` called its likeness to `phisu` a family."
+        },
+        {
+          "cause": "other",
+          "count": 6,
+          "finding": "Repaired. `pheruli` was transitive with no object anywhere, and gains one (`mia kipona pheruli`, I endure the pain); `kolo` offered `ponalu kolo` as a phrase, which an adjective after its noun cannot be; `kanelu` said normally intransitive; `kiphira`'s cognition domain was a usage sentence; `shereni`'s translation moved this onto the entitlement; `holia`'s translation said made for `kealo`."
+        },
+        {
+          "cause": "word sense",
+          "count": 2,
+          "finding": "Left. `phoa`'s example `mia riola phoa` is its plain transitive use and not the light verb. `harusi`'s `pherami` with an emergence as subject stays within systems talk."
+        }
+      ]
     }
   ]
 }

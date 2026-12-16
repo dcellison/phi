@@ -17,7 +17,7 @@
   "usage_notes": "'hirawho' names spatial separation before the speaker decides whether it is near or far. 'whaleru' gives the length of an object, path, or route; travel time is a different fact. A map or exact unit stays in the surrounding source material when its form matters.",
   "examples": [
     {
-      "phi": "shia tae ri silawho hirawho masue.",
+      "phi": "shia ri silawho hirawho masue.",
       "translation": "They measure the distance between the two villages."
     },
     {

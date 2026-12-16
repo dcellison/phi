@@ -8,7 +8,7 @@
 # The ledger is a measurement. It blocks no coinage.
 #
 # content words: 1231
-# never used: 136 (base 136, module 0)
+# never used: 137 (base 137, module 0)
 #
 # Columns: word, gloss, part of speech, modules (or base).
 
@@ -84,6 +84,7 @@ phirenu	snow	noun	base
 phoemu	midnight	noun	base
 phoka	lens	noun	base
 phunelo	sap	noun	base
+phuri	brush	noun	base
 phuro	renew	verb	base
 phuwhai	lung	noun	base
 polenu	plastic	noun	base

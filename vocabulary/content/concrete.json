@@ -17,7 +17,7 @@
   "usage_notes": "Concrete needs no classifier as poured material. A concrete object may be counted with optional 'themo'; an engineering account can then identify its age, condition, and test results.",
   "examples": [
     {
-      "phi": "ha moru kapenu nai.",
+      "phi": "ha moru ku kapenu nai.",
       "translation": "This wall is concrete."
     }
   ],

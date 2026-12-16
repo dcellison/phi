@@ -16,8 +16,8 @@
   "usage_notes": "Possessor-first order identifies the body being discussed, as in 'lopia wheloni' (the child's body). The grammar states a relation rather than ownership of a person.",
   "examples": [
     {
-      "phi": "mia wheloni therilu.",
-      "translation": "My body rests."
+      "phi": "wheloni therilu.",
+      "translation": "The body rests."
     },
     {
       "phi": "lopia wheloni kema nai.",

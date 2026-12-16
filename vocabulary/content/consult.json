@@ -15,7 +15,7 @@
   ],
   "description": "To seek a person's knowledge, experience, or view about a stated matter and give the response genuine consideration before acting. Consultation creates a place for an answer but does not assign final decision authority. 'thilou' (inquire) seeks understanding; 'misharo' also names the answer's relation to a pending action.",
   "articulatory_notes": "The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into high front unrounded 'i'. Unvoiced air passes over the tongue blade just behind the alveolar ridge for 'sh', and the syllable opens into stressed open central unrounded 'a'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into true-mid back rounded 'o'.",
-  "usage_notes": "The consulted person is the direct object, and the matter may appear as another object or a complement clause. The corresponding event noun is consultation. Someone may be consulted without receiving representative standing; their answer informs the pending action without deciding it.",
+  "usage_notes": "The consulted person is the direct object, and the matter takes 'roa' (about) or stands as a complement clause. The corresponding event noun is consultation. Someone may be consulted without receiving representative standing; their answer informs the pending action without deciding it.",
   "examples": [
     {
       "phi": "lo mia thia misharo.",
@@ -27,7 +27,7 @@
     }
   ],
   "pillars": {
-    "solarpunk-values": "Design for a shared place begins with the people who will move, work, rest, and communicate there rather than treating them as a later inspection.",
+    "solarpunk-values": "A shared place is designed better when the people who will move, work, and rest there are consulted while its form can still change.",
     "peace-linguistics-practices": "Consultation asks an affected person before a plan hardens, while leaving enough language to test whether anyone listened to the answer."
   },
   "semantic_domains": {

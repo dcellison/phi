@@ -38,10 +38,6 @@
 
 PHL001	keloa	texts/news_from_nowhere/chapter_03.md	1	mua mia punoa theula rolutha ha keloa to ro phelu.
 PHL001	kema	texts/velveteen_rabbit.md	1	whekai ne lopia shia senao kema to lothea.
-PHL001	kerui	primer/07_yesterday.md	1	therona kerui to loa.
-PHL001	kerui	primer/08_tomorrow.md	1	sileta kerui so loa.
-PHL001	kerui	primer/11_every_morning.md	1	sileta kerui pa loa.
-PHL001	kerui	texts/news_from_nowhere/chapter_02.md	1	sileta kerui to kerui loa.
 PHL001	kethua	texts/tao_te_ching.md	1	shai riola kethua se ma nila phewho riola kethua nila.
 PHL001	koluno	texts/a_second_way_for_water.md	1	wheoli koluno to manolu.
 PHL001	laeno	texts/news_from_nowhere/chapter_03.md	1	leo lo whinone roe whu se pharelo mueri lo miona kire laeno to whepu.

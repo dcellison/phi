@@ -128,6 +128,9 @@ PREDICATIVE_VERBS = frozenset({"nai", "kelu"})
 
 SUBJECT_PRONOUNS = frozenset({"mia", "thia", "shia", "hia"})
 ADVISORY_MANNER = "PHL001"
+# Registered phrases of a quality noun and its verb, where the first word is
+# the object and a Slot 1 stack stands between them.
+FIXED_OBJECT_PHRASES = frozenset({("kerui", "loa")})
 ADVISORY_ADJUNCT_ORDER = "PHL002"
 ADVISORY_QUOTE_PERIOD = "PHL003"
 ADVISORY_FRONTED_ADJUNCT = "PHL004"
@@ -2858,7 +2861,7 @@ class PhiParser:
         if object_on_intransitive is not None:
             advisories.append(object_on_intransitive)
         if slot1_indices and not predicative:
-            manner = self._advise_manner(start, boundary, nested)
+            manner = self._advise_manner(start, boundary, nested, predicate_index)
             if manner is not None:
                 advisories.append(manner)
         if not gapped:
@@ -3033,7 +3036,7 @@ class PhiParser:
         return None
 
     def _advise_manner(
-        self, start: int, stack_start: int, nested: set[int]
+        self, start: int, stack_start: int, nested: set[int], predicate_index: int
     ) -> Diagnostic | None:
         """Flag an adjective that stands directly before the Slot 1 stack."""
         index = stack_start - 1
@@ -3041,6 +3044,10 @@ class PhiParser:
             return None
         word = self._word(index)
         if self.lexicon.pos(word) != "adjective":
+            return None
+        # A registered phrase whose first word is the verb's object keeps its
+        # order around the stack: 'sileta kerui to loa' (canon, D235).
+        if (word, self._word(predicate_index)) in FIXED_OBJECT_PHRASES:
             return None
         # The verb opener is said for this purpose: a speaker who puts hu after
         # the adjective has placed it outside the verb phrase by choice.

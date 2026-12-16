@@ -1316,7 +1316,7 @@
 | `shiwholu` | integrate | a subject and an object |
 | `sholei` | gather | either way |
 | `shonela` | learn | a subject and an object |
-| `shorai` | commune | a subject and an object |
+| `shorai` | commune | a subject |
 | `shoraku` | interpret | a subject and an object |
 | `shorema` | contribute | a subject and an object |
 | `shorupo` | protect | a subject and an object |
