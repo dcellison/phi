@@ -14,7 +14,7 @@
   ],
   "description": "'sheno' adds another sentence to the same developing line of thought. It is Phi's furthermore or in addition. The new sentence contributes a further point; 'phisu' (EXMP) instead supplies a concrete case of the point already made.",
   "articulatory_notes": "Unvoiced air passes over the tongue blade just behind the alveolar ridge for 'sh', and the syllable opens into stressed true-mid front unrounded 'e'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into true-mid back rounded 'o'.",
-  "usage_notes": "If a Slot 0 particle is present, it comes first; 'sheno' follows and the subject comes next. Unlike 'nela' (COORD), the marker relates propositions across a sentence boundary rather than items inside one coordination.",
+  "usage_notes": "Opening a sentence whose subject is unsaid, 'sheno' stands one sound from the question word 'wheno' (when). If a Slot 0 particle is present, it comes first; 'sheno' follows and the subject comes next. Unlike 'nela' (COORD), the marker relates propositions across a sentence boundary rather than items inside one coordination.",
   "examples": [
     {
       "phi": "mia shea phaelo. sheno mia lothea phaelo.",

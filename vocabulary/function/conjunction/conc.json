@@ -18,12 +18,12 @@
   "usage_notes": "The conceded clause or noun phrase follows 'shai' and precedes the main clause. A full dependent clause ends with its own verb and takes no closer. 'po' (POT) in the conceded clause leaves the circumstance open, and the sentence reads as even if. After a noun phrase, 'tu' (SBJ) may mark where the main clause begins.",
   "examples": [
     {
-      "phi": "shai pheralu to ma nai lo peloru thuroa.",
+      "phi": "shai pheralu to ma lepa lo peloru thuroa.",
       "translation": "Although it did not rain, the flowers grow."
     },
     {
-      "phi": "shai pheralu lo peloru thuroa.",
-      "translation": "Despite the rain, the flowers grow."
+      "phi": "shai howheli tu lo peloru thuroa.",
+      "translation": "Despite the wind, the flowers grow."
     },
     {
       "phi": "shai pheralu po lepa lo mia so thalo.",

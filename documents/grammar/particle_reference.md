@@ -656,7 +656,7 @@ phialu pe sukaro nai.
 water SUFF hot be.
 (The water is hot enough.)
 ```
-**Note**: `henoi` (ENOUGH) does the same work for a quantity; `pe` judges a degree. Negation gives the other half: `pe sukaro ma nai` is not hot enough.
+**Note**: `henoi` (ENOUGH) does the same work for a quantity; `pe` judges a degree. Negation gives the other half: `pe sukaro ma nai` is not hot enough. A `lila` clause before the sentence names what the degree suffices for: `lila mia whishe phialu pe sulae nai.` (the water is warm enough for me to swim).
 
 #### `mi` - Excess (EXC)
 **Function**: Announces that the degree passes what the situation can take ("too")
@@ -666,7 +666,7 @@ sulopa mi sukaro nai.
 soup EXC hot be.
 (The soup is too hot.)
 ```
-**Note**: `ru` says only that a degree is high. `mi` says it has gone past what the purpose allows, which `ru` had been carrying by implication.
+**Note**: `ru` says only that a degree is high. `mi` says it has gone past what the purpose allows. A `lila` clause before the sentence names that purpose: `lila mia sulopa milau sulopa mi sukaro nai.` (the soup is too hot for me to drink).
 
 ### Comparison
 

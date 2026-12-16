@@ -18,7 +18,7 @@
   "usage_notes": "'thona' stands between the words, phrases, or clauses it coordinates. A contrast that begins after a period takes the discourse marker 'whekai' (CONTR) instead. When the first element is negated, the second replaces it, and that is how Phi says instead.",
   "examples": [
     {
-      "phi": "mia shelomu thona thia ma shelomu.",
+      "phi": "mia shelomu thona tu thia ma shelomu.",
       "translation": "I understand, but you do not."
     },
     {
