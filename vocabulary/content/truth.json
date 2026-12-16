@@ -18,7 +18,7 @@
   "usage_notes": "'theloa' is a noun. Predicate adjective 'shewho' is the usual way to say that a statement is true; 'theloa' is the truth being discussed or asserted. The quality noun of 'shewho' takes in genuineness as well, so 'theloa' is the word when the truth of a claim is meant and nothing else. A preceding possessor can identify whose account or which matter the truth concerns.",
   "examples": [
     {
-      "phi": "ha theloa nai.",
+      "phi": "ha ku theloa nai.",
       "translation": "This is the truth."
     }
   ],

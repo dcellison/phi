@@ -17,7 +17,7 @@
   "usage_notes": "The wished-for thing is the direct object of 'pula'; the 'tha ... tho' frame holds a complete outcome and keeps its own tense, so the frame can hold what did not happen: 'mia tha pheralu to ma lepa tho pula' is I wish it had not rained. Noun 'pula' is a wish or the act of wishing. The Slot 0 particle 'su' makes an utterance optative, so it can express a wish without using the content verb 'pula'. A wish with 'su' looks forward and carries no tense, which leaves a wish about the past to 'pula'.",
   "examples": [
     {
-      "phi": "mia towhe pula.",
+      "phi": "mia ku towhe pula.",
       "translation": "I wish for well-being."
     },
     {

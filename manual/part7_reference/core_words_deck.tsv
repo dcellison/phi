@@ -112,7 +112,7 @@ hola	laugh	verb	mia hola.	I laugh.
 horathe	dawn	noun	mia mua horathe nowhane.	I awaken at dawn.
 howhai	evening	noun	lo mia mua howhai nuola.	We eat in the evening.
 howhela	receive	verb	mia lue thia ku nophi howhela.	I receive a story from you.
-howheli	wind	noun	howheli lo neparu kolame.	The wind carries clouds.
+howheli	wind	noun	howheli ku lo neparu ka roke.	The wind moves the clouds.
 kamo	arrive	verb	mia mua whomu kamo.	I arrive home.
 kanu	choose	verb	mia ha ruela kanu.	I choose this path.
 ke	INFER (inferential evidence)	particle	shia to ke whepu.	It appears that they left.
@@ -157,7 +157,7 @@ miso	REFL (reflexive)	pronoun	mia miso nila.	I see myself.
 mo	CMPR (more)	particle	thepalu sheo shelira mo mioru nai.	The garden is more beautiful than the forest.
 moli	gentle	adjective	shia hu moli palo.	They touch gently.
 moru	wall	noun	phao moru ki shiroka.	The parent has repaired the wall.
-mu	zero	numeral	mu lureko ha nai.	There are zero fruits here.
+mu	zero	numeral	ri nela ri leiro. mu kelai.	Two minus two equals zero.
 muo	INTO (into)	preposition	mia muo shelira whepu.	I go into the forest.
 na	NEC (necessity)	particle	mia na nulae.	I need to sleep.
 napa	bread	noun	phao napa phowhe.	The parent shares bread.
@@ -196,7 +196,7 @@ rihe	rise	verb	sileta rihe.	The sun rises.
 riso	RECP (reciprocal)	pronoun	lo mia riso lothea.	We love each other.
 roa	AROUND (around)	preposition	lo lopia roa therona rotiku.	The children dance around the fire.
 roke	move	verb	tenoa mua mia manuwhe reshi roke.	The tool moves quickly in my hand.
-rolia	worth	noun	mia thia rolia nila.	I see your worth.
+rolia	worth	noun	mia thia rolia sano.	I know your worth.
 seniku	smile	verb	phao seniku.	The parent smiles.
 serao	old	adjective	ha shiro serao nai.	This tree is old.
 shai	CONC (although)	conjunction	shai pheralu to ma nai lo peloru thuroa.	Although it did not rain, the flowers grow.
@@ -265,7 +265,7 @@ kawhera	coerce	verb	ha miona thia kawhera.	This person coerces you.
 keiro	way	noun	mia ha keiro kanu.	I choose this way.
 kelitho	function	verb	ha monaki kelitho.	This component functions.
 keloa	rough	adjective	kerou keloa nai.	The stone is rough.
-keloi	summer	noun	ha keloi ru whaora to nai.	This summer was very wonderful.
+keloi	summer	noun	ha keloi ru whaora to nai.	This summer was very wondrous.
 keluo	metal	noun	mia keluo kire.	I shape the metal.
 kenua	energy	noun	sileta seu muila ku kenua loa.	The sun gives energy to the earth.
 kerime	shore	noun	lo morilu mua kerime kamo.	Waves arrive at the shore.
@@ -365,14 +365,14 @@ phemi	guest	noun	theli phemi ta norola howhela.	Each guest receives a bowl.
 phenale	kind	adjective	shia hu phenale lonae.	They respond kindly.
 pheno	full	adjective	norola pheno nai.	The bowl is full.
 phenori	ownership	noun	ha miona ha muralo phenori sherewha.	This person claims ownership of this material.
-phiora	spirit	noun	ha naseru tha lo miona roe lomea phiora riso phoa tho phelona.	This obligation requires people to act toward one another in a spirit of kinship.
+phiora	spirit	noun	ha naseru tha lo miona roe lomea phiora seu riso phoa tho phelona.	This obligation requires people to act toward one another in a spirit of siblinghood.
 phitura	well (water)	noun	lopia lue phitura phialu kolame.	The child carries water from the well.
 phou	BELOW (below)	preposition	lo shalu phou repha whepu.	The fish pass below the bridge.
 phowhe	share	verb	lo mia nuore phowhe.	We share food.
 phue	wise	adjective	ha kanu phue nai.	This choice is wise.
 porua	purpose	noun	ha keli porua nuwhi nai.	This device's purpose is clear.
 powhea	egg	noun	pelare ri powhea shorupo.	The bird protects two eggs.
-pula	wish	verb	mia towhe pula.	I wish for well-being.
+pula	wish	verb	mia ku towhe pula.	I wish for well-being.
 punoa	society	noun	punoa ru helui.	Society changes greatly.
 raelu	tall	adjective	shiro raelu nai.	The tree is tall.
 rashelo	run	verb	kalora reshi rashelo.	The horse runs quickly.
@@ -400,7 +400,7 @@ seroli	mature	adjective	lureko seroli kelu.	The fruit matures.
 seruni	commit	verb	mia tha mia so turema tho seruni.	I commit to returning.
 shareo	discuss	verb	lo mia nophi shareo.	We discuss the story.
 shelami	MOST (majority)	quantifier	shelami miona to nawho.	Most people agreed.
-shemui	utter	verb	thia tha mia towhe nai tho to shemui.	You said that I am well.
+shemui	utter	verb	thia sha mia towhe nai sho to shemui.	You said, "I am well."
 sheno	ADD (furthermore)	discourse	mia shea phaelo. sheno mia lothea phaelo.	I feel peace. Furthermore, I feel love.
 sheraki	search	verb	mia kira sheraki.	I search for the key.
 sheramu	slow	adjective	miona sheramu whepu.	The person goes slowly.
@@ -429,7 +429,7 @@ tanure	danger	noun	tanure ha nai.	Danger is here.
 tapu	close	verb	no ponu tapu.	Close the door.
 tawhemi	cover	verb	mia roe whetha norola tawhemi.	I cover the bowl with cloth.
 telo	farmer	noun	telo lo thinoe thophe.	The farmer sows seeds.
-terura	system	noun	ha terura lo monaki lorea.	This system connects the components.
+terura	system	noun	lo monaki ku ha terura norelu.	The components form this system.
 thape	burn	verb	philu thape.	The candle burns.
 theama	care	verb	mia lopia theama.	I care for the child.
 theare	heal	verb	helone mia theare.	The remedy heals me.
@@ -462,7 +462,7 @@ thowhia	be-born	verb	lopia to thowhia.	The child was born.
 thumai	finger	noun	lopia thumai thiku nai.	The child's fingers are small.
 tiripe	quiver	verb	tupiwha nophae tiripe.	The rabbit's nose quivers.
 tisole	sharp	adjective	kiru tisole nai.	The chisel is sharp.
-tiwha	tie	verb	mia seu tolena suro tiwha.	I tie the rope to the staff.
+tiwha	tie	verb	mia nia tolena ku suro tiwha.	I tie the rope to the staff.
 tolae	leg	noun	mia tolae kema nai.	My legs are strong.
 tomae	floor	noun	tomae whirua nai.	The floor is wet.
 tomora	mountain	noun	tomora sheo molira mo raelu nai.	The mountain is taller than the hill.
@@ -486,7 +486,7 @@ whethalu	garment	noun	whethalu sulae nai.	The garment is warm.
 whila	hair	noun	mia whila nuko nai.	My hair is black.
 whilao	long-for	verb	mia shea whilao.	I long for peace.
 whilume	white	adjective	kerou whilume nai.	The stone is white.
-whinone	window	noun	miona whinone phae.	The person opens the window.
+whinone	window	noun	miona ku whinone phae.	The person opens the window.
 whinu	smell	verb	mia peloru whinu.	I smell the flower.
 whireme	spring (season)	noun	lo peloru mua whireme thuroa.	The flowers grow in spring.
 whiru	basket	noun	mia whiru phelu.	I hold the basket.

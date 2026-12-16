@@ -252,7 +252,7 @@
 | `sowheri` | reach | an attempt to touch or take within arm's range |
 | `sulema` | exclude | preventing or omitting participation in a stated action |
 | `sulopa` | soup | a dish prepared, served, and eaten as food |
-| `supili` | wrap | enclosing a thing in cloth, leaf, or paper to carry or keep it |
+| `supili` | wrap | enclosing a thing in cloth, leaf, or paper to carry or keep it, or winding a cord round something |
 | `takori` | load | required work or throughput relative to a technical function |
 | `talome` | restore | work directed towards a stated earlier or reference condition |
 | `tamosu` | burdensome | work or duty considered as it weighs on the one who does it |

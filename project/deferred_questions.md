@@ -84,7 +84,7 @@ D214 records the rulings of 2026-12-12 on the first of these: `tha … tho` hold
 ### Work lost from earlier rows, needing the maintainer's word
 
 - From D187, three things "still possible without the sweep". The maintainer decided all three on 2026-12-13 (D224). The core word list and its study deck are built with that decision. The illustration of the sound system is built (D225) as one page of the manual's reference part: a consonant chart and a vowel chart, a generated word for every sound, the stress rule, and *The North Wind and the Sun* in IPA generated from the entries, standing beside the Phi and not inside the text file, with one pronunciation and word stress only. When the sweep changes the fable, the page is regenerated, and if the fable gains or loses a sentence the page's pin in `site/manual_editorial.json` changes with it. The graded reader is the bridge of D202 and is built with the primer when the sweep opens; no second reader is written. One Phi-first piece for each module was commissioned as a series and is complete: the eight small stories of `texts/small_stories/` (D226 to D236).
-- From the December assessment's section 5, noted in passing: the near-synonyms found from the gloss list, a run of the reading test for the ledger, and a periodic reading of the dictionary are done or set up (D237). Usage notes that fence off an English homonym are counted (D237), and the rewrite waits for the maintainer's word. The dictionary's first full pass runs as a campaign of three slices to a pull request (D239): slices 1 to 10 are read and repaired (D238 to D241), and the next starts at `south.json`.
+- From the December assessment's section 5, noted in passing: the near-synonyms found from the gloss list, a run of the reading test for the ledger, and a periodic reading of the dictionary are done or set up (D237). Usage notes that fence off an English homonym are counted (D237), and the rewrite waits for the maintainer's word. The dictionary's first full pass runs as a campaign of three slices to a pull request (D239): every content entry is read and repaired (D238 to D242), and the function words and interjections are the last set.
 
 ### What the source-blind readers found
 
@@ -392,6 +392,12 @@ The primer was built to teach every particle and no longer does. The December 20
 - **A graded bridge from chapter 30 to the first text** is also the graded reader the November assessment asked for (D224), and carries what the ladder does not teach: the openers with their two reading rules, the clause relators (because, after, before, while, although, in order to, until), `hia`, `miso`, and `riso`. The assessment noted that *The Mended Wall* already opens with the primer's own storm, wall, parent, and cat in sentences under five words, and that the primer never mentions it.
 
 Not decided: where in the thirty chapters the question words and names go, whether the bridge is a new part of the primer or a separate page, and whether the primer gains exercises. A cumulative word list now exists outside the primer, as the core words page of the manual's reference part (D224).
+
+### Text lines the dictionary reading of D242 reports
+
+The entry for `phiora` carried a sentence of *Human Rights, Article One* in which `riso` stood as the object of `phoa`, whose object is the thing done, so that the people did each other. The entry now says `seu riso phoa` (act toward one another), and its English says siblinghood, which `lomea` is. The text keeps the old form and waits for the sweep:
+
+- `texts/human_rights_article_one.md`: `ha naseru tha lo shia roe lomea phiora riso phoa tho phelona`, in the text and again in its complete reading.
 
 ### Text lines the parser checks of D208 report
 

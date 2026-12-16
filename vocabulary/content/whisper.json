@@ -15,7 +15,7 @@
   ],
   "description": "At a sickbed or across a dark room, someone may 'whishela': speak with little or no regular vocal-fold vibration and keep the voice at limited reach. A whisper can carry comfort, warning, secrecy, or ordinary words meant for nearby ears. 'maeli haolu' (speak quietly) describes low volume in ordinary voiced speech; 'whishela' names the breath-led manner itself.",
   "articulatory_notes": "Unvoiced breath passes through rounded lips, with the back of the tongue raised, for 'wh', and the syllable opens into high front unrounded 'i'. Unvoiced air passes over the tongue blade just behind the alveolar ridge for 'sh', and the syllable opens into stressed true-mid front unrounded 'e'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into open central unrounded 'a'.",
-  "usage_notes": "'whishela' follows the general speech pattern. A hearer appears in a 'seu' phrase, direct words use 'sha ... sho', and a reported clause uses 'tha ... tho'. Noun 'whishela' is a whisper or the activity of whispering.",
+  "usage_notes": "What is whispered can be the direct object, and a hearer appears in a 'seu' phrase. Words quoted exactly stand in 'sha ... sho' under 'haolu' in a clause of their own, and a reported clause uses 'tha ... tho'. Noun 'whishela' is a whisper or the activity of whispering.",
   "examples": [
     {
       "phi": "shia seu lopia whishela.",
@@ -24,6 +24,10 @@
     {
       "phi": "wheo tha phao to kapura tho to haolu. phao seu lopia to hi whishela.",
       "translation": "The elder said that the parent had shouted. The parent whispered to the child; I saw it."
+    },
+    {
+      "phi": "shia seu lopia ha phelui whishela.",
+      "translation": "They whisper this word to the child."
     }
   ],
   "pillars": {
