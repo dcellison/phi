@@ -458,7 +458,7 @@
 | `kelomi` | accept | adopting something presented for consideration |
 | `kethira` | infer | deriving a conclusion from premises |
 | `ketora` | control | control depends on a selected state or range rather than an unspecified desire |
-| `kiphira` | fault | a fault claim remains distinct from its evidence and proposed cause |
+| `kiphira` | fault | a claimed abnormal condition, distinct from its evidence and proposed cause |
 | `kira` | key | an established extension for a specific means of making a problem accessible |
 | `kiranu` | qualified | a comparison with prerequisites named by a source |
 | `kirema` | criterion | a standard applied in classification, assessment, or choice |
@@ -1558,7 +1558,7 @@
 | `muhena` | dust | fine particles carried or deposited by air and ordinary environmental processes |
 | `muholi` | dig | working soil in gardens, fields, and water access |
 | `muila` | earth | soil, ground, dry land, and Earth as the terrestrial world |
-| `mukowha` | cow | domestic cattle considered without an unmarked sex or age distinction |
+| `mukowha` | cow | domestic cattle, unmarked for sex or age |
 | `munari` | sediment | particulate material moved or deposited by environmental processes |
 | `muphia` | mud | earth softened or mobilised by water in a landscape |
 | `muraki` | harvest | cultivated growth gathered at maturity |

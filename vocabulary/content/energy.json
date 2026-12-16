@@ -17,8 +17,8 @@
   "usage_notes": "The surrounding account can identify where the energy comes from, what carries it, and how it moves or is used. Physical quantities, units, ratings, tariffs, and named products remain in their source notation. 'kenua' says nothing by itself about motivation, permission, ownership, or power over people.",
   "examples": [
     {
-      "phi": "sileta kenua loa.",
-      "translation": "The sun gives energy."
+      "phi": "sileta seu muila ku kenua loa.",
+      "translation": "The sun gives energy to the earth."
     }
   ],
   "pillars": {

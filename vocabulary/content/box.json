@@ -17,8 +17,8 @@
   "usage_notes": "A box takes ordinary number marking. Material and lid can be named alongside owner and contents. Opening or closing the box changes its state without changing the noun.",
   "examples": [
     {
-      "phi": "ha molupa lo tenoa phelu.",
-      "translation": "This box holds tools."
+      "phi": "lo tenoa mua ha molupa nai.",
+      "translation": "The tools are in this box."
     }
   ],
   "pillars": {

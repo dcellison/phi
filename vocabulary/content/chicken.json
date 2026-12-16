@@ -20,14 +20,14 @@
   "examples": [
     {
       "phi": "lo kokapi mua thepalu nuola.",
-      "translation": "The chickens are eating in the garden."
+      "translation": "The chickens eat in the garden."
     },
     {
-      "phi": "kokapi mua ha kelua ku ri powhea to loa.",
-      "translation": "The chicken gave two eggs this morning."
+      "phi": "mia mua ha kelua lue kokapi ku ri powhea to pilu.",
+      "translation": "This morning I took two eggs from the chicken."
     },
     {
-      "phi": "no ku kokapi whomu tapu.",
+      "phi": "no kokapi whomu tapu.",
       "translation": "Close the henhouse."
     }
   ],

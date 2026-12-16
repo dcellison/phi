@@ -17,8 +17,8 @@
   "usage_notes": "One administration or specified amount is countable. The preserved record keeps product identity and formulation with the amount and unit. Route, timing, and the source instruction stay there too; 'mikasu' lets a Phi speaker discuss the record without reconstructing it.",
   "examples": [
     {
-      "phi": "mia ha mikasu reo ma shelomu.",
-      "translation": "I do not understand the meaning of this dose."
+      "phi": "mia ha mikasu ma sano.",
+      "translation": "I do not know this dose."
     }
   ],
   "semantic_domains": {

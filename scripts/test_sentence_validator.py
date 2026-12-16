@@ -525,6 +525,8 @@ class SentenceParserTest(unittest.TestCase):
             "mia whiloru nela kuewha to phaelo.",
             "ne sulae so shua.",
             "mia shea to phaelo.",
+            "sileta kerui to loa.",
+            "luma kerui ma loa.",
         ):
             with self.subTest(text=text):
                 self.assertAdvisories(text, [])

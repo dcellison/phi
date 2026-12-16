@@ -18,16 +18,16 @@
   "usage_notes": "The changing thing may be the subject, or an agent may take the changed thing as an object. 'lue' (from) and 'muo' (into) can state endpoints. 'moluki' (transform) suits extensive reorganisation; 'kelu' (become) centres the resulting predicate.",
   "examples": [
     {
-      "phi": "ha muralo mirela helui.",
-      "translation": "This material's state changes."
+      "phi": "ha muralo helui.",
+      "translation": "This material changes."
     },
     {
       "phi": "mia nohero to helui.",
       "translation": "I changed my belief."
     },
     {
-      "phi": "ha mueri kethua nai. ha mueri mirela to ke helui.",
-      "translation": "This clay is hard. This clay's state changed, I infer."
+      "phi": "ha mueri kethua nai. ha mueri to ke helui.",
+      "translation": "This clay is hard. This clay changed, I infer."
     }
   ],
   "pillars": {

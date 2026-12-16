@@ -16,7 +16,7 @@
   "usage_notes": "Phi forms 'ha philo' (today), 'luera philo' (yesterday), 'whireo philo' (tomorrow), and 'theula philo' (every day). Counted days take a numeral directly, with optional classifier 'nophe'.",
   "examples": [
     {
-      "phi": "mia ri philo to hasi.",
+      "phi": "mia sui ri philo to hasi.",
       "translation": "I waited two days."
     }
   ],
