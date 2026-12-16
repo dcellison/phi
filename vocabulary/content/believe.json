@@ -13,9 +13,9 @@
     "belief",
     "hold as true"
   ],
-  "description": "When someone takes a proposition to be true, Phi uses 'nohero'. An evidential identifies witness, inference, report, or assumption as the belief's source. English 'I believe you' divides by meaning: 'nohero' accepts what the person said; 'theomi' (trust) describes reliance on the person.",
+  "description": "When someone takes a proposition to be true, Phi uses 'nohero'. An evidential before 'nohero' gives the speaker's ground for saying that someone believes, which is the belief's own source only when the believer is 'mia'. An evidential inside 'tha ... tho' gives the believer's ground. English 'I believe you' divides by meaning: 'nohero' accepts what the person said; 'theomi' (trust) describes reliance on the person.",
   "articulatory_notes": "The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into true-mid back rounded 'o'. Unvoiced breath passes through the open glottis for 'h', and the syllable opens into stressed true-mid front unrounded 'e'. The tongue tip taps or trills at the alveolar ridge for 'r', and the syllable opens into true-mid back rounded 'o'.",
-  "usage_notes": "'nohero' takes a proposition directly or receives it through 'tha ... tho'. Evidentials mark the speaker's claimed route to the belief. In noun position, 'nohero' is a belief; 'themuna' (have-faith) is sustained confidence in a person or unfolding process.",
+  "usage_notes": "'nohero' takes a proposition directly or receives it through 'tha ... tho'. In noun position, 'nohero' is a belief; 'themuna' (have-faith) is sustained confidence in a person or unfolding process.",
   "examples": [
     {
       "phi": "mia tha thia so shua tho nohero.",

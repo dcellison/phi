@@ -13,13 +13,13 @@
     "grant permission",
     "grant authority"
   ],
-  "description": "To 'kanuwha' is to grant a person or group bounded permission or power for a stated action. The grant says what the recipient may do and under which source. Their practical ability and the consent of anyone affected remain separate relations.",
+  "description": "To 'kanuwha' is to grant a person or group bounded permission or power for a stated action. The grant says what the recipient may do and under which source. Their practical ability and the consent of anyone affected remain separate relations. 'saluhe' (permit) is everyday leave from whoever can give it; 'kanuwha' is a formal grant under a stated source.",
   "articulatory_notes": "The back of the tongue closes against the soft palate for 'k', and the syllable opens into open central unrounded 'a'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into stressed high back rounded 'u'. Unvoiced breath passes through rounded lips, with the back of the tongue raised, for 'wh', and the syllable opens into open central unrounded 'a'.",
   "sound_symbolism": "The word opens with audible 'kanu' (choose).",
   "usage_notes": "The authorising source is the subject, the recipient takes 'seu', and the permitted action or role is the direct object. All three come before 'kanuwha'. Authorisation is the regular event-noun use. 'loatho' (delegate) entrusts the matter to another person, while 'rilowha' (assign) designates an expected performer.",
   "examples": [
     {
-      "phi": "punoki seu whemari terura nilaki kanuwha.",
+      "phi": "punoki seu whemari ku terura nilaki kanuwha.",
       "translation": "The institution authorizes the member to inspect the system."
     }
   ],

@@ -65,7 +65,8 @@ A finding is entered before its repair, in the pull request that certifies or re
 | The seventh small story, Systems and Shared Infrastructure | D234 | 15 |  | 2 |  | 2 | 7 | 6 |  | 17 | 113.3 |
 | The eighth small story, Philosophical Reasoning | D236 | 13 |  | 2 | 1 |  | 3 | 9 |  | 15 | 115.4 |
 | The reading test of the December 2026 assessment | D237 | 24 |  |  |  |  |  |  |  | 0 | 0.0 |
-| **All runs** | | 2,577 | 27 | 117 | 62 | 18 | 125 | 89 | 10 | 448 | at least 17.4 |
+| The first reading of the dictionary, entries able to blanket | D238 | 147 | 1 |  | 8 | 2 | 7 | 17 |  | 35 | 23.8 |
+| **All runs** | | 2,724 | 28 | 117 | 70 | 20 | 132 | 106 | 10 | 483 | at least 17.7 |
 
 ## The findings
 
@@ -504,3 +505,22 @@ D236. An original Phi story of 23 sentences in 13 passages was frozen (digest `c
 D237. Twenty-four Phi units, each built on a device added or ruled since November 2026 (the openers `ku`, `tu`, and `hu`, `hia`, `miso` as a possessor, a quotation before a noun, `she … sho`, and a condition that governs one sentence), were given without English to two fresh readers with the compact reference the certification process uses. Both read all twenty-four as intended. Five units drew a confidence under 80 percent from at least one reader, and the assessment (section 7.1) records what each was unsure of. Entered at the assessment's own suggestion as a run with no finding.
 
 No finding.
+
+### The first reading of the dictionary, entries able to blanket
+
+D238. The first slice of the periodic reading of the dictionary (D237): the hundred content entries whose files run from `able.json` to `blanket.json` in alphabetical order, holding 147 examples. Two fresh contexts that had never seen the project's English for these entries read them with the compact reference, canon, and the grammar references. One derived English for every example from the Phi alone, giving its division, its doubts, and any problem; the other audited all hundred entries, their definitions, notes, neighbours, and examples, against canon. Neither found a sentence that fails to parse. Between them they raised findings on 27 entries and none on the other 73. What they reported is below, entered with the decision on each; 26 entries were repaired in the same change. The next slice starts at `bless.json`.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| attachment | 8 | Repaired. Seven examples could be divided another way that also made sense, and an opener settles each: `muila ku phialu si whosanu` (`muila phialu` is groundwater), `lo shia ku norae to ke hinolu`, `pharea ku lo lopia thumela`, `punoki seu whemari ku terura nilaki kanuwha`, `ha ponu ku kopharu nai`, `shela mioru hu mishoa`, and `shia hu nomene haolu`. In `rulami`'s example plural `lo` stood between the relative clause and its head; it now opens the phrase, `lo whu ru whakomi rulami`, as canon's examples do. |
+| role | 1 | Repaired. `mia pelio therilu` (my arm rests) read as possessive only because `therilu` takes no object, while canon's `mia talua rohi` gives the same surface the other reading; a learner copying it with a transitive verb reverses the roles. It is now `mia pelio neri nai` (my arm is cool). |
+| word sense | 6 | Repaired. `malomi`'s example used `takori`, which its own entry keeps for a system's demand and refuses for a carried load; it is now `mia ha whiru malomi` (I balance this basket). `teli`'s example had the bell as subject of `kealo` (create), a figure in an entry; it is now `shonuwha lue teli shua` (a sound comes from the bell). `whema`'s example put a community under `mua`, which its usage note keeps for a place; it now takes `seu`. `pholui`'s translation said hollow where `whemoa` says empty. `leini`'s translation and note said harmonize, the gloss of transitive `shemoli`; they now say are in accord. `rulami`'s translation said truly where `ru` is very. |
+| time | 2 | Repaired. The examples of `ture` and `tiliku` carry no `si`, and their translations were progressive (the rain is falling, I am repairing); they are now Rain falls again and I repair the bicycle's wheel. |
+| other | 6 | Repaired. Six sound notes claimed a kinship on one syllable or gave the sounds a meaning, against canon's *Resemblance is recorded* and D162. `whemie`, `helaki`, and `toreku` now name the run of three sounds they share (`whem` with `tewhema`, `hel` with `helui`, `tor` with `toruni` and `torali`); `ture` names `turelo`, which it records as kin and never mentioned; `thalume` and `kelai` lose the sentence that tied the kinship to meaning. |
+| other | 3 | Repaired. Three definitions left a neighbour or a ruling out. `leini` (accord) did not part from `nawho` (agree), which lists accord as a search term; `kanuwha` (authorize) did not part from `saluhe` (permit), the everyday verb for leave; and `nohero` (believe) said the evidential names the belief's source, which by D157 holds only when the believer is `mia`. Each gains or corrects one sentence. |
+| other | 2 | Repaired. The usage notes of `sekuna` (accuse) and `soaru` (apologize) said the person stands directly before the verb, while their examples put Slot 1 particles between; they now say the person is the direct object, before the verb and its particles. |
+| other | 2 | Repaired. `makelu` (abstain) runs close to `ma kelu` (does not become) and `naphelu` (assistive) to `na phelu` (must hold). The protocol asks for a warning where a content word stands near function words in running speech, and each usage note gains one. |
+| other | 1 | Repaired. `hinolu` (adapt) has the valency `both`, and no example showed the intransitive use; `lo silawho to hinolu` (the villages adapted) is added. |
+| word sense | 1 | At the edge and left. `sekuna` takes the matter with `roa`, and canon licenses that sense of `roa` with verbs of speaking, asking, knowing, or warning, while `sekuna` may be silent. The entry licenses it for the matter of the blame, and blame is near enough to speaking of a fault. |
+| other | 1 | Outside the rule and left. `soaru` (apologize) opens with `soa` (sorry), and the reader asked whether the pair needs a recorded kinship. `soa` is an interjection, and the containment rule governs content words. |
+| other | 2 | Left with the baseline. `whemaki` (allergy) contains `whema` (belong), and `naphelu` (assistive) contains `phelu` (hold), with no kinship recorded. Both pairs are in the contained-word baseline of D165; the maintainer has asked about the grandfathered pairs and set the question aside for now. |
