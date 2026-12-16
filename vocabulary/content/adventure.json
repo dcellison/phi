@@ -17,8 +17,8 @@
   "usage_notes": "A speaker may call an experience 'rulami' before setting out or after looking back on it. Choice, danger, pleasure, and transformation remain separate claims, so an unplanned adventure is no contradiction and a difficult one need not be praised.",
   "examples": [
     {
-      "phi": "shia thue whu ru whakomi lo rulami to whepu.",
-      "translation": "They went through truly surprising adventures."
+      "phi": "shia thue lo whu ru whakomi rulami to whepu.",
+      "translation": "They went through very surprising adventures."
     }
   ],
   "semantic_domains": {

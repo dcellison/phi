@@ -31,6 +31,7 @@ DOC_ROOTS = (
 )
 SKIPPED_PARTS = (
     ("documents", "validation"),
+    ("documents", "evaluation", "derivation_ledger.md"),
     ("manual", "part7_reference", "lexicon"),
 )
 SPAN_RE = re.compile(r"\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|`([^`\n]+)`")

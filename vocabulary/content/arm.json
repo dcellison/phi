@@ -16,8 +16,8 @@
   "usage_notes": "'pelio' covers only the body part. An English source using 'arm' for a weapon or for equipping with weapons keeps that separate sense explicit.",
   "examples": [
     {
-      "phi": "mia pelio therilu.",
-      "translation": "My arm rests."
+      "phi": "mia pelio neri nai.",
+      "translation": "My arm is cool."
     }
   ],
   "semantic_domains": {
