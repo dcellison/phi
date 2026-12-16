@@ -69,7 +69,10 @@ A finding is entered before its repair, in the pull request that certifies or re
 | The second reading of the dictionary, entries bless to competent | D239 | 134 | 1 |  | 4 | 2 | 9 | 12 |  | 28 | 20.9 |
 | The third reading of the dictionary, entries complete to disclose | D239 | 141 |  |  | 4 |  | 7 | 17 |  | 28 | 19.9 |
 | The fourth reading of the dictionary, entries discriminate to finger | D239 | 140 | 1 |  | 9 |  | 12 | 10 |  | 32 | 22.9 |
-| **All runs** | | 3,139 | 30 | 117 | 87 | 22 | 160 | 145 | 10 | 571 | at least 18.2 |
+| The fifth reading of the dictionary, entries fingernail to hearth | D240 | 135 | 1 |  | 9 |  | 6 | 21 |  | 37 | 27.4 |
+| The sixth reading of the dictionary, entries heavy to learn | D240 | 130 | 4 |  | 4 |  | 8 | 21 |  | 37 | 28.5 |
+| The seventh reading of the dictionary, entries leather to near | D240 | 135 | 1 |  | 9 | 2 | 4 | 9 |  | 25 | 18.5 |
+| **All runs** | | 3,539 | 36 | 117 | 109 | 24 | 178 | 196 | 10 | 670 | at least 18.9 |
 
 ## The findings
 
@@ -569,3 +572,51 @@ D239. Slice 4 of the first full pass of the dictionary (D239): the hundred conte
 | other | 4 | Repaired. Sound notes: `whemura` and `kiphira` recorded an accidental likeness, and the fields are removed; `shereni` named `sherewha` and not `sherelo`, the pair canon gives, and now names both; `phisuwha` called its likeness to `phisu` a family. |
 | other | 6 | Repaired. `pheruli` was transitive with no object anywhere, and gains one (`mia kipona pheruli`, I endure the pain); `kolo` offered `ponalu kolo` as a phrase, which an adjective after its noun cannot be; `kanelu` said normally intransitive; `kiphira`'s cognition domain was a usage sentence; `shereni`'s translation moved this onto the entitlement; `holia`'s translation said made for `kealo`. |
 | word sense | 2 | Left. `phoa`'s example `mia riola phoa` is its plain transitive use and not the light verb. `harusi`'s `pherami` with an emergence as subject stays within systems talk. |
+
+### The fifth reading of the dictionary, entries fingernail to hearth
+
+D240. Slice 5 of the first full pass of the dictionary (D239): the hundred content entries whose files run from `fingernail.json` to `hearth.json` in alphabetical order, holding 135 examples. Read in parallel with two other slices, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry against canon. No example failed to parse. Between them they raised findings on 32 entries and none on the other 68. What they reported is below, entered with the decision on each, and the repairs were made in the same change.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| attachment | 9 | Repaired. Examples that divide two sensible ways now take an opener: `phaluwhe`, `heshowha`, `phielo`, `solai`, `thema`, `pemaru`, and `tenere` before the object or complement; `sute` names its subject (`ha thena`) so the count does not join it; and `moli` before the verb takes `hu`, since bare it is the argument by canon's `hu` ruling. |
+| role | 1 | Repaired. `ha laenu kowhanu si helui` left who changes what open, since `helui` works both ways; it is now `lo whemari ku kowhanu si helui` (the members are changing the governance). |
+| word sense | 6 | Repaired. `seroha`'s example gave words to `haolu`, which leaves bounded words to `shemui`; `mashuri` used `phou` (below, without contact) for flesh under skin, now `hisae ku mashuri tawhemi`; `motha` had a foundation hold a wall with `phelu`, now `moru nia motha nai`; `sotira` hung an indoor lamp from the outer roof, now the ceiling (`muwhi toruni`); `lureko`'s translation said bears; `sholei`'s glossed the registered `whelina sholei` word by word and not as making hay. |
+| other | 8 | Repaired. Definitions and notes: `tipika` had the whole nail grow past the fingertip; `shalu`'s pillar said knowledge was added; `seroha` defined flattery by its motive and then set the motive aside; `whapi` described a verb as if it were an adjective; `ralu` pictured a coat hanging loose, which D223 gives to `mohula`; `tenuhi` defined a contaminant as a state; `siora` and `sotira` described their neighbours `loshi` and `ruemi` too narrowly or wrongly. |
+| other | 2 | Repaired. `phaluwhe` and `norelu` were marked transitive while their usage notes and descriptions also have the flooded place or the structure as subject; both are now `both`, and `norelu` gains `kerithe nia phialu norelu` (ice forms on the water). |
+| other | 2 | Repaired. `kowhanu` claimed kinship with `kowhela` on one syllable and now names `kowh`; `whethalu` called its last syllable added, which is derivation. |
+| other | 3 | Repaired. `soleki`, `kelono`, and `tenuhi` said `ku` where the bare sentence has one reading. |
+| other | 1 | Repaired. `toka` sounds like `to ka` (PST CAUS) in the place before the verb, and gains the usage warning the protocol asks for. |
+| other | 4 | Repaired. `luwhi` and `paloi` set their near neighbours `lowhi` and `palo` side by side in their examples; the examples now use other words, and the pairs stay in the baselines while the maintainer's question on them is set aside. `liro` shared its example with `whelina` and now has its own; `tawhimo`'s example said I was foolish with no act, against its own note. |
+| other | 1 | Repaired. `thuroa`'s example drew a conclusion from the rain stated before it with `ho` (assumption), where `ke` (inference) is the evidential for specific evidence. |
+
+### The sixth reading of the dictionary, entries heavy to learn
+
+D240. Slice 6 of the first full pass of the dictionary (D239): the hundred content entries whose files run from `heavy.json` to `learn.json` in alphabetical order, holding 130 examples. Read in parallel with two other slices, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry against canon. No example failed to parse. Between them they raised findings on 31 entries and none on the other 69. What they reported is below, entered with the decision on each, and the repairs were made in the same change.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| attachment | 3 | Repaired. `norulo` and `phimela` now take `ku` before the object, and `phenale` before the verb takes `hu`. |
+| role | 4 | Repaired. `hopu`'s two existentials put a `mua` phrase before their subject, against *An adjunct that is not a clause follows the subject*; the hole now comes first. `thueli`'s frame left the pot as the lone phrase and so the subject; it now takes `ku`. `mia kathone roke` and `mia kiparu roke` could only mean that the jaw or the joint moves: `kathone` is now `mia ku kathone ka roke` (I move my jaw), and `kiparu` locates pain (`mia mua kiparu kipona phaelo`). |
+| word sense | 7 | Repaired. `phelu` did not state the senses its neighbours lean on, a vessel holding its contents and a person having a relative; its usage note now does, which also covers `tapulo`'s jar and `somo`'s brother. `kenoa` had hemp give fibre with `loa`; `theloma` paired justice with `thole`, practice as repetition; `ripati` and `nathelo` leant with `sio`, which excludes contact; `sinaro` had a home hold the internet where its note says `mua sinaro`; `luma`'s translation gave the parts of `kerui loa`. |
+| other | 5 | Repaired. Sound notes described the mouth's movement or claimed one syllable: `naphe`, `shorenu`, `ralemi`, `luma`, and `lumoi` now name the shared run of sounds only. |
+| other | 11 | Repaired. Definitions and notes: `kupe` modelled hiding oneself without `miso`; `phelu` said canon uses the verb; `kerithe` had ice lie on a glacier; `whiame`'s pillar used the noun for the possibility; `kumoli` defined the quality noun; `shoraku` gave no way to say interpreter; `tesu` named ore, which is `keluo kerou`; `kiparu` read as if nouns caused pain; `katiru` set itself against the chisel on a point both share; `phenale` had two domains saying the same. `loshi` was limited to what gives joy, while canon's *The heart names and composes* lists it among the states a person wears with `nai` and the texts use it of people; it is now joy that shows, in a person or a day, beside `siora`, gladness felt. |
+| other | 2 | Repaired. `riola` was transitive with no object anywhere, and every use in the texts has none; it is intransitive. `thekamu` showed only its event noun and gains `shia ha peshiro thekamu`. |
+| other | 3 | Repaired. `phelu`, `pharune`, and `shoraku` said `ku` where the bare sentence has one reading. |
+| attachment | 1 | Left. `koewhi`'s `phialu ha terura koewhi nai` can be divided with the water as possessor of this system, a reading that means nothing. |
+| word sense | 1 | Left. `shorenu`'s example names no agent or outcome; the usage note says context supplies them. |
+
+### The seventh reading of the dictionary, entries leather to near
+
+D240. Slice 7 of the first full pass of the dictionary (D239): the hundred content entries whose files run from `leather.json` to `near-adj.json` in alphabetical order, holding 135 examples. Read in parallel with two other slices, by its own two fresh contexts with the compact reference, canon, and the grammar references: one derived English for every example from the Phi alone, and one audited every entry against canon. No example failed to parse. Between them they raised findings on 22 entries and none on the other 78. What they reported is below, entered with the decision on each, and the repairs were made in the same change. The auditing reader also listed close pairs and contained words it could not check against the baselines; all stand in the baselines, which wait on the maintainer's question.
+
+| Cause | Count | Finding |
+|---|---:|---|
+| attachment | 9 | Repaired. Examples that divide two sensible ways now take `ku`: `kori`, `larewhu`, and `muralo` before a complement; `siru`, `lumishe`, `reteru`, `thereo`, and `tapuri` before an object; and `nomei`, the sentence a learner copies to give a name (`mia nomei ku ne sulae nai`). |
+| role | 1 | Repaired. `whekelu whilemo shewho ka kelu` left the edge between the one causing and the one made to act unmarked, the case of D145, and `whekelu whilemo` is the entry's own pattern; it is now `whekelu tha whilemo lima kelu tho pilewha` (magic makes the toy come alive), which also matches the description. |
+| word sense | 2 | Repaired. `lomathu` had manure `panoru` (support) a field, now `mia nia kosha ku lomathu to thinu`; `tapuri` had the lid close the pot, an instrument as subject, now `mia roe ha tapuri ku tomi tapu`. |
+| time | 2 | Repaired. `lunoa`'s example put a finished span of two months on an unmarked verb, now `to theo`; `thiranu`'s translation dropped the habitual `ro`. |
+| other | 1 | Repaired. `whaleru`'s translation joined two Phi sentences with but and said different for not equal. |
+| other | 7 | Repaired. `peshu` sent direct words to `sha ... sho` without the verb of speaking canon requires; `lioru` described `liona` as dwelling, against that entry; `mohula` folded `to` into its pattern; `somo` said a man where the entry also means a boy; `phelira` called its opposite corresponding; `whekelu`'s sound note tied the echo of `kelu` to magic and its description and example disagreed; `meliphe`'s note gave its ending a meaning. |
+| other | 1 | Left with the baseline. `kirethu` opens with the content word `kire` (shape) and records no kinship; the pair is in the contained-word baseline. |
+| word sense | 2 | Left. `ruemi`'s gloss lie down keeps it apart from `peshu` (lie), and its examples teach the posture against `pa ruemi`. `reteru`'s model as the subject of `thelima` (describe) stays within what a model is for. |

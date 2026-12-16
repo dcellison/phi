@@ -19,7 +19,7 @@
   "usage_notes": "The one followed is the object: 'mia thia soleki' (I follow you). With a path, a guide's words, or a method as object, it means keeping to it. The verb says nothing of being made to follow.",
   "examples": [
     {
-      "phi": "no ku mia soleki.",
+      "phi": "no mia soleki.",
       "translation": "Follow me."
     },
     {

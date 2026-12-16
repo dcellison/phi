@@ -17,8 +17,8 @@
   "usage_notes": "'mashuri' can locate a cut, bruise, pressure, or other bodily change without claiming which tissue is involved. Exact anatomy uses its narrower term when the distinction affects care or evidence.",
   "examples": [
     {
-      "phi": "mashuri phou hisae nai.",
-      "translation": "Flesh is beneath the skin."
+      "phi": "hisae ku mashuri tawhemi.",
+      "translation": "The skin covers the flesh."
     }
   ],
   "semantic_domains": {

@@ -13,7 +13,7 @@
     "microbe",
     "infectious agent"
   ],
-  "description": "Unwashed hands can carry a 'tenuhi' from one person's food to another's. The word is an infectious agent taken as a thing, too small to see, before it has entered any host or apart from one. Once it has established itself in a body the condition is 'peshiro' (infection). A 'hisophi' (contaminant) is anything outside a sample's expected state, living or otherwise.",
+  "description": "Unwashed hands can carry a 'tenuhi' from one person's food to another's. The word is an infectious agent taken as a thing, too small to see, before it has entered any host or apart from one. Once it has established itself in a body the condition is 'peshiro' (infection). A 'hisophi' (contaminant) is anything in a sample that does not belong there, living or otherwise.",
   "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into true-mid front unrounded 'e'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into stressed high back rounded 'u'. Unvoiced breath passes through the open glottis for 'h', and the syllable opens into high front unrounded 'i'.",
   "usage_notes": "Germs are countable, though a speaker usually means many. A person who meets one is the subject of 'perawhi' (be-exposed-to).",
   "examples": [
@@ -22,7 +22,7 @@
       "translation": "Germs are on the hands."
     },
     {
-      "phi": "mia ku lo tenuhi ma nila.",
+      "phi": "mia lo tenuhi ma nila.",
       "translation": "I do not see the germs."
     }
   ],

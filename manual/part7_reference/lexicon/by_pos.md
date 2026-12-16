@@ -1197,7 +1197,7 @@
 | `nomela` | encourage | a subject and an object |
 | `nomira` | collect | a subject and an object |
 | `noporu` | design | a subject and an object |
-| `norelu` | form | a subject and an object |
+| `norelu` | form | either way |
 | `nosheku` | retract | a subject and an object |
 | `nowhane` | awaken | a subject |
 | `nuhemi` | grieve | a subject |
@@ -1220,7 +1220,7 @@
 | `peshu` | lie | a subject |
 | `phae` | open | either way |
 | `phaelo` | feel | a subject and an object |
-| `phaluwhe` | flood | a subject and an object |
+| `phaluwhe` | flood | either way |
 | `phamo` | console | a subject |
 | `phanoi` | portion | a subject and an object |
 | `phanuli` | allocate | a subject and an object |
@@ -1268,7 +1268,7 @@
 | `rilano` | refuse | a subject and an object |
 | `rilowha` | assign | a subject and an object |
 | `rinu` | want | a subject and an object |
-| `riola` | labor | a subject and an object |
+| `riola` | labor | a subject |
 | `rohemi` | wear down | a subject |
 | `rohi` | rub | a subject and an object |
 | `roke` | move | a subject |
