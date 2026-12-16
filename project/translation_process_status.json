@@ -6,6 +6,7 @@
   "documents": [
     {
       "path": "texts/metta_sutta.md",
+      "grammar": "D243",
       "status": "certified",
       "certification": {
         "decision": "D105",
@@ -25,6 +26,7 @@
     },
     {
       "path": "texts/solarpunk_manifesto.md",
+      "grammar": "D243",
       "status": "certified",
       "certification": {
         "decision": "D219",
@@ -44,6 +46,7 @@
     },
     {
       "path": "texts/north_wind_and_sun.md",
+      "grammar": "D243",
       "status": "certified",
       "certification": {
         "decision": "D127",
@@ -63,6 +66,7 @@
     },
     {
       "path": "texts/human_rights_article_one.md",
+      "grammar": "D243",
       "status": "certified",
       "certification": {
         "decision": "D108",
@@ -82,6 +86,7 @@
     },
     {
       "path": "texts/babel_text.md",
+      "grammar": "D243",
       "status": "certified",
       "certification": {
         "decision": "D109",
@@ -101,6 +106,7 @@
     },
     {
       "path": "texts/schleicher_fable.md",
+      "grammar": "D243",
       "status": "certified",
       "certification": {
         "decision": "D107",
@@ -120,6 +126,7 @@
     },
     {
       "path": "texts/little_prince_excerpts.md",
+      "grammar": "D243",
       "status": "certified",
       "certification": {
         "decision": "D110",
@@ -139,6 +146,7 @@
     },
     {
       "path": "texts/velveteen_rabbit.md",
+      "grammar": "D243",
       "status": "certified",
       "certification": {
         "decision": "D127",
@@ -158,6 +166,7 @@
     },
     {
       "path": "texts/gibran/on_love.md",
+      "grammar": "D243",
       "status": "certified",
       "certification": {
         "decision": "D112",
@@ -177,6 +186,7 @@
     },
     {
       "path": "texts/gibran/on_children.md",
+      "grammar": "D243",
       "status": "certified",
       "certification": {
         "decision": "D113",
@@ -196,6 +206,7 @@
     },
     {
       "path": "texts/gibran/on_giving.md",
+      "grammar": "D243",
       "status": "certified",
       "certification": {
         "decision": "D119",
@@ -215,18 +226,22 @@
     },
     {
       "path": "texts/gibran/on_work.md",
+      "grammar": "D243",
       "status": "pending"
     },
     {
       "path": "texts/tao_te_ching.md",
+      "grammar": "D243",
       "status": "pending"
     },
     {
       "path": "texts/heart_sutra.md",
+      "grammar": "D243",
       "status": "pending"
     },
     {
       "path": "texts/news_from_nowhere/chapter_01.md",
+      "grammar": "D243",
       "status": "certified",
       "certification": {
         "decision": "D129",
@@ -246,22 +261,27 @@
     },
     {
       "path": "texts/news_from_nowhere/chapter_02.md",
+      "grammar": "D243",
       "status": "pending"
     },
     {
       "path": "texts/news_from_nowhere/chapter_03.md",
+      "grammar": "D243",
       "status": "pending"
     },
     {
       "path": "texts/news_from_nowhere/chapter_04.md",
+      "grammar": "D243",
       "status": "pending"
     },
     {
       "path": "texts/news_from_nowhere/chapter_05.md",
+      "grammar": "D243",
       "status": "pending"
     },
     {
       "path": "texts/news_from_nowhere/chapter_06.md",
+      "grammar": "D243",
       "status": "pending"
     }
   ]

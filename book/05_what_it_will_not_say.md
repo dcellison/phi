@@ -57,8 +57,8 @@ Consider `ne sulae`. In the lexicon, `sulae` is the adjective *warm*. After `ne`
 A speaker may instead choose a new Phi-form name:
 
 ```
-mia nomei ne samira nai.
-1SG name NAME samira be.
+mia lea nomei ne samira nai.
+1SG GEN name NAME samira be.
 (My name is samira.)
 ```
 

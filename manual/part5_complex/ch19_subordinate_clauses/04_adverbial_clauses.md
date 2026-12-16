@@ -65,7 +65,7 @@ PL child UNTIL evening play.
 Evening names the endpoint. When the endpoint is an event instead, with a subject and a tense of its own, **tei** takes the whole clause, and the clause moves to the front as a relator's frame does:
 
 ```
-tei pheralu to te lepa lo mia mua whomu to manolu.
+tei pheralu to tu lepa lo mia mua whomu to manolu.
 UNTIL rain PST CESS fall PL 1SG LOC home PST stay.
 (Until the rain stopped falling, we stayed at home.)
 ```
@@ -82,10 +82,10 @@ SIMUL parent lantern hold apprentice ON shelf search.
 (While the parent holds the lantern, the apprentice searches the shelf.)
 ```
 
-Neither event is earlier and neither causes the other. Aspect is free on both verbs, and **si** on the framing verb adds that its event was already under way:
+Neither event is earlier and neither causes the other. Aspect is free on both verbs, and **hu** on the framing verb adds that its event was already under way:
 
 ```
-whau pheralu to si lepa lo mia mua keritha to manolu.
+whau pheralu to hu lepa lo mia mua keritha to manolu.
 SIMUL rain PST IPFV fall PL 1SG LOC workshop PST stay.
 (While the rain was falling, we stayed in the workshop.)
 ```
@@ -97,7 +97,7 @@ SIMUL rain PST IPFV fall PL 1SG LOC workshop PST stay.
 Phi has no single word for *when*, because the English word hides a choice. *When the friend arrived, we ate* puts one event after the other and takes **pheo**. *When the friend arrived, we were eating* puts the arrival inside the meal and takes **whau**:
 
 ```
-whau melu to kamo lo mia to si nuola.
+whau melu to kamo lo mia to hu nuola.
 SIMUL friend PST arrive PL 1SG PST IPFV eat.
 (When the friend arrived, we were eating.)
 ```

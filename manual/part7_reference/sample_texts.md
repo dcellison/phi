@@ -17,12 +17,12 @@ B: mia towhe nai. nemo. re thia towhe nai.
    1SG well be. grateful. Q 2SG well be.
    (I am well. Grateful. Are you well?)
 
-A: mia towhe nai. su thia philo whelao nai.
-   1SG well be. OPT 2SG day good be.
+A: mia towhe nai. su thia lea philo whelao nai.
+   1SG well be. OPT 2SG GEN day good be.
    (I am well. May your day be good.)
 ```
 
-*Notice:* the honorific `ni` marks an established intimate bond; `nemo` stands alone as a one-word answer of gratitude; the possessor-first `thia philo` makes "your day."
+*Notice:* the honorific `ni` marks an established intimate bond; `nemo` stands alone as a one-word answer of gratitude; `lea` joins `thia` to `philo` in the wish for a good day.
 
 ### Asking for help
 
@@ -49,8 +49,8 @@ B: howhai whelao nai. mia kau thia so shua.
 ### Consolation
 
 ```
-A: kona melu. mia nuhe phaelo. mia phao to lumeo.
-   VOC friend. 1SG sadness feel. 1SG parent PST die.
+A: kona melu. mia nuhe phaelo. mia lea phao to lumeo.
+   VOC friend. 1SG sadness feel. 1SG GEN parent PST die.
    (Friend — I feel sadness. My parent died.)
 
 B: mia seu thia phamo. mia ha nai.

@@ -23,24 +23,24 @@ A main clause translated as past or future carries its tense particle. Embedded 
 Aspect chooses a view of the event:
 
 - **ki** presents it as complete at the tense's reference time: **ki** "have done," **to ki** "had done," **so ki** "will have done."
-- **si** presents it in progress, in mid-flow.
+- **hu** presents it in progress, in mid-flow.
 - **pa** presents its beginning.
-- **te** presents its ending.
+- **tu** presents its ending.
 - **ro** presents a recurring or characteristic pattern.
 
 **thia ki shonela.** — You have learned.
 
 **mia to ki nila.** — I had seen.
 
-**shia si thalo.** — They are walking.
+**shia hu thalo.** — They are walking.
 
 **mia pa shonela.** — I begin to learn.
 
-**mia te shonela.** — I stop learning.
+**mia tu shonela.** — I stop learning.
 
 **shia ro thalo.** — They walk regularly.
 
-An ongoing event takes **si**; a habit takes **ro**. They are different views and never share the aspect rank.
+An ongoing event takes **hu**; a habit takes **ro**. They are different views and never share the aspect rank.
 
 ## Voice
 
@@ -64,7 +64,7 @@ The voice pair and surrounding ranks keep their fixed order:
 
 **lopia se ka nulae.** — The child is made to sleep.
 
-**mia lopia ka na nulae.** — I must cause the child to sleep.
+**mia lopia ka ku nulae.** — I must cause the child to sleep.
 
 **mia lopia to ka ma nulae.** — I did not cause the child to sleep.
 
@@ -91,11 +91,11 @@ Source is unmarked in an ordinary assertion. Evidentials do not grade truth or c
 
 ## Modality
 
-**po** marks possibility or ability. **na** marks necessity or obligation.
+**po** marks possibility or ability. **ku** marks necessity or obligation.
 
 **mia po shonela.** — I can learn.
 
-**mia na naphe.** — I must help.
+**mia ku naphe.** — I must help.
 
 Neither particle says who created the possibility or necessity. Capacity, permission, pressure, and practical conditions may need their own words.
 
@@ -107,7 +107,7 @@ Neither particle says who created the possibility or necessity. Capacity, permis
 
 **thia to ma shua.** — You did not come.
 
-With a modal, the fixed order carries settled meanings: **po ma** is "cannot," and **na ma** is "must not." Absence of obligation uses the freedom construction instead of moving particles:
+With a modal, the fixed order carries settled meanings: **po ma** is "cannot," and **ku ma** is "must not." Absence of obligation uses the freedom construction instead of moving particles:
 
 **thia lila whepu ralu nai.** — You need not go. Literally, you are free with regard to going.
 
@@ -117,6 +117,6 @@ The possibility of a negative leaves the particles in place too. It takes two cl
 
 ## Reading a stack
 
-**mia to si ke po ma nila.** — I infer that I was unable to see while the event was in progress.
+**mia to hu ke po ma nila.** — I infer that I was unable to see while the event was in progress.
 
-The fixed ranks yield past **to**, ongoing **si**, inferred **ke**, possibility **po**, negation **ma**, and finally **nila**. A long stack is legal when every distinction belongs to one event. It is not automatically clearer than two shorter clauses.
+The fixed ranks yield past **to**, ongoing **hu**, inferred **ke**, possibility **po**, negation **ma**, and finally **nila**. A long stack is legal when every distinction belongs to one event. It is not automatically clearer than two shorter clauses.

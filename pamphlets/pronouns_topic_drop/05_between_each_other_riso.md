@@ -63,8 +63,8 @@ PL person ABL RECP PST learn.
 ```
 
 ```
-lo miona riso lo remo sheluo.
-PL person RECP PL think listen.
+lo miona riso lea lo remo sheluo.
+PL person RECP GEN PL think listen.
 (The people listen to each other's thoughts.)
 ```
 

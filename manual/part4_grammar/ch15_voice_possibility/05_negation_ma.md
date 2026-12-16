@@ -18,7 +18,7 @@ Tense, aspect, voice, evidentiality, and modality all precede **ma**:
 |---|---|
 | **mia so ma whepu.** | I will not go. |
 | **mia to ma theo.** | I did not read. |
-| **mia si ma theo.** | I am not reading. |
+| **mia hu ma theo.** | I am not reading. |
 | **mia to ki ma theo.** | I had not read. |
 
 The order never changes to move the scope of negation. If a different distinction is needed, Phi uses another clause or a lexical expression.
@@ -45,10 +45,10 @@ mia po ma thalo.
 (I cannot walk.)
 ```
 
-**na ma** presents refraining as necessary:
+**ku ma** presents refraining as necessary:
 
 ```
-thia na ma whepu.
+thia ku ma whepu.
 2SG NEC NEG go.
 (You must not go.)
 ```
@@ -57,7 +57,7 @@ These forms may describe capacity, prohibition, safety, or another circumstance.
 
 ## Need not
 
-Absence of obligation is not expressed by reordering **ma** and **na**. Phi states the corresponding freedom:
+Absence of obligation is not expressed by reordering **ma** and **ku**. Phi states the corresponding freedom:
 
 ```
 thia lila whepu ralu nai.

@@ -7,16 +7,16 @@ No word in the passage is invented. Where Phi has no term, the passage says the 
 ## 1. The workshop at dusk
 
 ```
-pheralu si lepa. norawhi to shua. phao nela moloi mua keritha to nai.
+pheralu hu lepa. norawhi to shua. phao nela moloi mua keritha to nai.
 rain IPFV fall. dusk PST come. parent COORD apprentice LOC workshop PST be.
 (Rain is falling. Dusk came. The parent and the apprentice were in the workshop.)
 
-moloi whethalu whirua nai. moloi pelui nai.
-apprentice garment wet be. apprentice cold be.
+moloi lea whethalu whirua nai. moloi pelui nai.
+apprentice GEN garment wet be. apprentice cold be.
 (The apprentice's garment is wet. The apprentice is cold.)
 
-phao lumoi phelu. sui phao lumoi phelu moloi phelasi sheraki.
-parent lantern hold. DUR parent lantern hold apprentice shelf search.
+phao lumoi phelu. sui phao lea lumoi phelu moloi phelasi sheraki.
+parent lantern hold. DUR parent GEN lantern hold apprentice shelf search.
 (The parent holds the lantern. During the parent's holding of the lantern, the apprentice searches the shelf.)
 
 phelasi mulu nai. moloi nia tomae kunoa thinu.
@@ -43,7 +43,7 @@ molupa tumoa nai. phao molupa ka rihe.
 box heavy be. parent box CAUS rise.
 (The box is heavy. The parent makes the box rise.)
 
-keritha nuelo to kelu. lumoi te pholuo nai.
+keritha nuelo to kelu. lumoi tu pholuo nai.
 workshop dark PST become. lantern CESS luminous be.
 (The workshop became dark. The lantern stopped being luminous.)
 
@@ -51,7 +51,7 @@ phao kau whomu to whepu. moloi noe phao to whepu.
 parent ALL home PST go. apprentice BEHIND parent PST go.
 (The parent went to the house. The apprentice went behind the parent.)
 
-lo shia to maeli thalo. pheralu si lepa.
+lo shia to maeli thalo. pheralu hu lepa.
 PL 3SG PST quiet walk. rain IPFV fall.
 (They walked quietly. The rain is falling.)
 ```
@@ -60,13 +60,13 @@ The passage holds together and none of it is ungrammatical, which is the first u
 
 ### Gap log
 
-- **Simultaneity works, and it costs a nominalization.** `sui phao lumoi phelu` puts one event inside another's span, and it is the only device available: the clause relators cover before, after, reason, concession, and purpose, with no relator for while. The price is that the simultaneous clause becomes an event noun and its subject becomes a possessor, so `phao` stops being an agent and starts being an owner of holding. In a passage with several simultaneous actions this would repeat, and each repetition demotes another actor. The construction is attested once in the corpus, in the Schleicher fable, and no taught pattern indexes it.
+- **Simultaneity works, and it costs a nominalization.** `sui phao lea lumoi phelu` puts one event inside another's span, and it is the only device available: the clause relators cover before, after, reason, concession, and purpose, with no relator for while. The price is that the simultaneous clause becomes an event noun and its subject becomes a possessor, so `phao` stops being an agent and starts being an owner of holding. In a passage with several simultaneous actions this would repeat, and each repetition demotes another actor. The construction is attested once in the corpus, in the Schleicher fable, and no taught pattern indexes it.
 - **The causative is doing more work than its documentation suggests.** `ka rihe` supplies lifting and `ka nila` supplies pointing, both without a root. Neither is a workaround in the pejorative sense: making a box rise is a fair description of lifting it, and making someone see a thing is close to what pointing is for. Whether Phi should keep paying two words for these, or coin them, is a judgment about frequency rather than about expressiveness.
 - **Wearing cannot be said at all.** `whethalu` names the garment and `whirua` calls it wet, but no verb puts it on a body. The passage states that the apprentice's garment is wet and separately that the apprentice is cold, which is two facts where the original thought was one. Possession is doing a job it was not built for, since a garment someone is carrying and a garment someone has on are not distinguishable.
 - **Kneeling is composed from the knee and the floor.** `nia tomae kunoa thinu` is legal and reads as deliberate placement rather than posture. It says what a kneeling person's knee does without saying that the person knelt. Leaning is worse: `nia ponu manolu` reports only that the parent stays against the door, and the whole sense of resting weight on something is absent.
 - **Reaching is a moved arm.** `kau phelasi pelio roke` describes the arm's motion accurately and loses the purpose that makes it reaching, which is the attempt to touch or take something not yet within grasp.
 - **Following is adequate as it stands.** `noe phao to whepu` says the apprentice went behind the parent, which is what following looks like from outside. It leaves the dependence of one path on the other unstated, so a dedicated root would add little.
-- **Abruptness has no expression.** The lantern going out is the passage's one sudden event and it is written as an ordinary change of state, `nuelo to kelu`, indistinguishable from the light fading over an hour. `te` marks that a state ceased and leaves its speed open. This is the gap that most affects narrative, because a story turns on its surprises and interruptions, and Phi currently narrates them at the same pace as everything else.
+- **Abruptness has no expression.** The lantern going out is the passage's one sudden event and it is written as an ordinary change of state, `nuelo to kelu`, indistinguishable from the light fading over an hour. `tu` marks that a state ceased and leaves its speed open. This is the gap that most affects narrative, because a story turns on its surprises and interruptions, and Phi currently narrates them at the same pace as everything else.
 - **Manner and nesting behaved.** `maeli thalo` and `sheramu haolu` sat where P24 says they sit. One `tha` clause reported a claim without difficulty. Neither is a limitation, and an earlier impression that both were weak points is not supported here.
 
 ## 2. The same room, after the coinage
@@ -74,7 +74,7 @@ The passage holds together and none of it is ungrammatical, which is the first u
 The passage above stays as first written so the before-state remains examinable. This is the same scene with six roots the log asked for: `whenuha` (wear), `nathelo` (lean), `kuneshi` (kneel), `sowheri` (reach), `pakiro` (sudden), and `thusemi` (point). Nothing else changed, and the simultaneity construction is deliberately left alone.
 
 ```
-pheralu si lepa. norawhi to shua. phao nela moloi mua keritha to nai.
+pheralu hu lepa. norawhi to shua. phao nela moloi mua keritha to nai.
 rain IPFV fall. dusk PST come. parent COORD apprentice LOC workshop PST be.
 (Rain is falling. Dusk came. The parent and the apprentice were in the workshop.)
 
@@ -82,8 +82,8 @@ moloi whirua whethalu whenuha. moloi pelui nai.
 apprentice wet garment wear. apprentice cold be.
 (The apprentice wears a wet garment. The apprentice is cold.)
 
-phao lumoi phelu. sui phao lumoi phelu moloi phelasi sheraki.
-parent lantern hold. DUR parent lantern hold apprentice shelf search.
+phao lumoi phelu. sui phao lea lumoi phelu moloi phelasi sheraki.
+parent lantern hold. DUR parent GEN lantern hold apprentice shelf search.
 (The parent holds the lantern. During the parent's holding of the lantern, the apprentice searches the shelf.)
 
 phelasi mulu nai. moloi kuneshi.
@@ -114,7 +114,7 @@ phao kau whomu to whepu. moloi noe phao to whepu.
 parent ALL home PST go. apprentice BEHIND parent PST go.
 (The parent went to the house. The apprentice went behind the parent.)
 
-lo shia to maeli thalo. pheralu si lepa.
+lo shia to maeli thalo. pheralu hu lepa.
 PL 3SG PST quiet walk. rain IPFV fall.
 (They walked quietly. The rain is falling.)
 ```
@@ -128,8 +128,8 @@ Two things stayed as they were on purpose. `ka rihe` still lifts the box, becaus
 Sections 1 and 2 both left one construction alone. The gap log called it the passage's one real cost: with no relator for while, an overlapping event had to become an event noun after `sui`, and its subject had to become a possessor. `whau` (SIMUL) closes that. Only the affected clause is shown, in both forms.
 
 ```
-sui phao lumoi phelu moloi phelasi sheraki.
-DUR parent lantern hold apprentice shelf search.
+sui phao lea lumoi phelu moloi phelasi sheraki.
+DUR parent GEN lantern hold apprentice shelf search.
 (During the parent's holding of the lantern, the apprentice searches the shelf.)
 
 whau phao lumoi phelu moloi phelasi sheraki.
@@ -137,7 +137,7 @@ SIMUL parent lantern hold apprentice shelf search.
 (While the parent holds the lantern, the apprentice searches the shelf.)
 ```
 
-The two are the same length and mean nearly the same thing, so the gain is easy to miss. It sits in what happens to `phao`. In the first, the parent owns an act of holding; in the second, the parent holds a lantern. Only the second can take aspect, negation, or its own evidential, because only the second is a clause. That difference compounds: a passage with three overlapping actions demoted three actors under `sui` and demotes none under `whau`.
+The `whau` version saves one word. The larger difference is what happens to `phao`. In the first, the parent owns an act of holding; in the second, the parent holds a lantern. Only the second can take aspect, negation, or its own evidential, because only the second is a clause. That difference compounds: a passage with three overlapping actions demoted three actors under `sui` and demotes none under `whau`.
 
 What the relator does not do is give Phi a way to say that two events merely happened around the same time without either framing the other. `whau` always makes one clause the span and the other its content, which is a choice the speaker has to make even when the events are equals.
 
@@ -186,8 +186,8 @@ nea. mia ki shelomu. mia nawho.
 aha. 1SG PFV understand. 1SG agree.
 (Aha. I understand now. I agree.)
 
-whekai mia ta thilou phelu. mia melu haolu ma lilea.
-CONTR 1SG one inquire hold. 1SG friend speak NEG clarify.
+whekai mia ta thilou phelu. mia melu lea haolu ma lilea.
+CONTR 1SG one inquire hold. 1SG friend GEN speak NEG clarify.
 (However, I hold one question. I do not clarify the friend's speaking.)
 ```
 
@@ -195,7 +195,7 @@ Repair turns out to be the best-supported thing in this corpus. `hao` asks for a
 
 ### Gap log
 
-- **Interruption cannot be said as one act.** The passage has to write it as two facts: I speak, and the friend does not finish speaking. Stacking will not help, because Slot 1 puts aspect before voice, so `te ka haolu` makes the causing cease rather than the speaking. A verb for cutting into another's turn would be a real addition, and it is the one thing this passage genuinely could not say.
+- **Interruption cannot be said as one act.** The passage has to write it as two facts: I speak, and the friend does not finish speaking. Stacking will not help, because Slot 1 puts aspect before voice, so `tu ka haolu` makes the causing cease rather than the speaking. A verb for cutting into another's turn would be a real addition, and it is the one thing this passage genuinely could not say.
 - **Repeating has no verb.** `hao` asks for a repetition and nothing performs one. Saying it again, doing it again, and going over a step again all reach for the same missing word, and it is wanted in teaching and procedure as much as in talk.
 - **The quotative frame is doing well under pressure.** Two nested speech reports, one of them corrected mid-passage, stayed legible because `sha` and `sho` close explicitly. Nothing here argues for a change.
 - **Asking and answering are covered.** `thilou` takes a `phe` frame with an in-situ question word, and `lonae` responds. Neither needed a workaround.
@@ -258,12 +258,12 @@ mia mua ponu whano. mia kau keritha menoa.
 1SG LOC door stand. 1SG ALL workshop face.
 (I stand at the door. I face the workshop.)
 
-whonepa mua keritha kesho nai. sheloi tenoa nia whonepa leko nai.
-table LOC workshop middle be. MANY tool ON table surface be.
+whonepa mua keritha lea kesho nai. sheloi tenoa nia whonepa lea leko nai.
+table LOC workshop GEN middle be. MANY tool ON table GEN surface be.
 (The table is in the middle of the workshop. Many tools are on the table's surface.)
 
-mia lawhe mua whonepa phelasi nai. mia kuri mua whonepa whinone nai.
-1SG left LOC table shelf be. 1SG right LOC table window be.
+mia lea lawhe mua whonepa phelasi nai. mia lea kuri mua whonepa whinone nai.
+1SG GEN left LOC table shelf be. 1SG GEN right LOC table window be.
 (To my left is a shelf beside the table. To my right is a window beside the table.)
 
 lumoi leo whonepa nai. molupa phou whonepa nai.
@@ -278,8 +278,8 @@ mia roa whonepa thalo. mia noe whonepa whano.
 1SG AROUND table walk. 1SG BEHIND table stand.
 (I walk around the table. I stand behind the table.)
 
-nosa ponu neo mia nai. keritha shuna heu mia nai.
-now door FRONT 1SG be. workshop edge FAR 1SG be.
+nosa ponu neo mia nai. keritha lea shuna heu mia nai.
+now door FRONT 1SG be. workshop GEN edge FAR 1SG be.
 (Now the door is in front of me. The workshop's edge is far from me.)
 
 shiro pai whinone nai. shiro whonepa sheo raelu nai.

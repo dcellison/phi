@@ -75,8 +75,8 @@ If the contact drives something away, `pesa` (push) states that movement. If it 
 Applause also composes without that root:
 
 ```
-miona ri manuwhe roe telui riso palo.
-person two hand INS rhythm RECP touch.
+miona lea ri manuwhe roe telui riso palo.
+person GEN two hand INS rhythm RECP touch.
 (A person's two hands touch each other in rhythm.)
 ```
 

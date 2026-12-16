@@ -19,7 +19,7 @@ The module does not replace what Phi already says about land, water, weather, an
 | Living beings and places | `lima` alive, `lioru` life, `limoe` creature, `nolika` animal, `keshoa` reptile, `phiene` plant, `shiro` tree, `shelira` forest, `koshira` grove, `thepalu` garden, `tokemi` fungus |
 | Relations and transformations | `menui` dwell, `nuola` eat, `lumera` nourish, `panoru` support, `lorea` connect, `selu` flow, `kelu` become, `thuroa` grow, `lumeo` die, `morume` decompose, `nuri` cycle, `turema` return |
 | Care and renewal | `theama` care, `shorupo` protect, `thenoki` sustain, `talome` restore, `sunoe` regenerate, `thiranu` maintain, `shiroka` repair |
-| Evidence and decisions | `masue` measure, `somela` observe, `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `na` necessity, `sone` value, `soneho` tradeoff |
+| Evidence and decisions | `masue` measure, `somela` observe, `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `ku` necessity, `sone` value, `soneho` tradeoff |
 | Matter and use | `muralo` material, `panuri` resource |
 
 Systems lends its own vocabulary for the mechanics underneath: `terura` system, `mirela` state, `pherami` dependency, `koewhi` input, `thirulo` output, `sekaru` transfer, `turelo` feedback, `henora` capacity, `pemaru` hazard, `kisholu` specification. Borrowing a technical word does not by itself hand over an ecological conclusion.
@@ -303,7 +303,7 @@ PROX manure PROX field support.
 Core `morume` is the breakdown itself, biological or chemical; `lurepa` names a material by the biological function it serves. Decomposition can release nutrients, bind them, or carry them elsewhere, and the two words track different things even when they meet in the same pile of leaves.
 
 ```
-ha wholea si morume.
+ha wholea hu morume.
 PROX wood IPFV decompose.
 (The wood is decomposing.)
 ```

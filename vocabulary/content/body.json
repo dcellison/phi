@@ -13,14 +13,14 @@
   ],
   "description": "A 'wheloni' is a being's physical whole. Its parts move and sense; the whole body can rest, hurt, or receive care. It remains the body when discussed after death. 'miona' (person) is a human participant, 'lioru' (life) the living condition, and 'lima' (alive) the corresponding quality.",
   "articulatory_notes": "Unvoiced breath passes through rounded lips, with the back of the tongue raised, for 'wh', and the syllable opens into true-mid front unrounded 'e'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed true-mid back rounded 'o'. The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into high front unrounded 'i'.",
-  "usage_notes": "Possessor-first order identifies the body being discussed, as in 'lopia wheloni' (the child's body). The grammar states a relation rather than ownership of a person.",
+  "usage_notes": "In 'lopia lea wheloni kema nai' the child's body is strong. The child is the one whose strength we are describing.",
   "examples": [
     {
       "phi": "wheloni therilu.",
       "translation": "The body rests."
     },
     {
-      "phi": "lopia wheloni kema nai.",
+      "phi": "lopia lea wheloni kema nai.",
       "translation": "The child's body is strong."
     }
   ],

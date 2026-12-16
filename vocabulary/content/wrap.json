@@ -19,15 +19,15 @@
   "usage_notes": "The thing wrapped is the object and the wrapping takes 'roe' (INS). When a cord is wound round a post, the cord is the object and the post takes 'roa' (AROUND). Unwrapping is 'phae' (open).",
   "examples": [
     {
-      "phi": "mia roe whetha ku napa to supili.",
+      "phi": "mia roe whetha na napa to supili.",
       "translation": "I wrapped the bread in a cloth."
     },
     {
-      "phi": "phao roe sulae whetha ku mipi supili.",
+      "phi": "phao roe sulae whetha na mipi supili.",
       "translation": "The parent wraps the baby in a warm cloth."
     },
     {
-      "phi": "no roa manuwhe ku nirame supili.",
+      "phi": "no roa manuwhe na nirame supili.",
       "translation": "Wind the cord around your hand."
     }
   ],

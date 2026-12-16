@@ -30,7 +30,7 @@ Complementizers are one-syllable function words that introduce subordinate claus
 (the path that is in the forest)
 ```
 
-**Whose**: a relative clause leaves its gap in a subject, an object, or a preposition's object, and never in a possessor. Whose is said with `phelu` in a relative clause of its own, with an opener between the two `whu`: `whu ku whu mia to nila lohau phelu miona` (the person whose dog I saw).
+**Whose**: a relative clause leaves its gap in a subject, an object, or a preposition's object, and never in a possessor. Whose is said with `phelu` in a relative clause of its own, with an opener between the two `whu`: `whu na whu mia to nila lohau phelu miona` (the person whose dog I saw).
 
 **Tense**: the marking inside a relative clause, as inside `tha ... tho` or `phe ... pho`, is counted from the event of the clause around it. An adverbial clause is tensed as it would be standing alone, and one that stands inside a frame counts from the same moment as the framed clause (canon: *Embedded clauses*, *Adverbial clauses carry their own tense*).
 
@@ -126,7 +126,7 @@ mia she croissant sho napa to nuola.
 
 **`tho` is required.** Because Phi's SOV word order places the main verb after the complement clause, `tho` is needed to mark where the embedded clause ends and the main verb begins. Without it, two adjacent verbs would be ambiguous.
 
-**One statement.** `tha` holds one statement, so `re`, `no`, and `su` do not stand inside it, and neither does a second sentence. A statement may be joined inside the frame with `nela`, and a `lu` condition with its consequence is the one pair that stands whole there. Several sentences are someone's words or thought and are quoted with `sha … sho`: before a verb of speaking, or before the noun they name (`mia sha lia. mia so shua sho remo to phelu.`, I had the thought "Yes. I will come."). `phe … pho` holds one question in the same way. A question is embedded with `phe … pho`. A command or a wish is reported in its own words with `sha … sho` (`shia sha no whepu sho to haolu.`, they said "go") or as what it laid on someone (`shia tha mia na whepu tho to haolu.`, they said that I must go). A command or a wish stands in neither frame, as the consequence of a condition or otherwise: `no` and `su` are refused inside `phe … pho` as inside `tha … tho`.
+**One statement.** `tha` holds one statement, so `re`, `no`, and `su` do not stand inside it, and neither does a second sentence. A statement may be joined inside the frame with `nela`, and a `lu` condition with its consequence is the one pair that stands whole there. Several sentences are someone's words or thought and are quoted with `sha … sho`: before a verb of speaking, or before the noun they name (`mia sha lia. mia so shua sho remo to phelu.`, I had the thought "Yes. I will come."). `phe … pho` holds one question in the same way. A question is embedded with `phe … pho`. A command or a wish is reported in its own words with `sha … sho` (`shia sha no whepu sho to haolu.`, they said "go") or as what it laid on someone (`shia tha mia ku whepu tho to haolu.`, they said that I must go). A command or a wish stands in neither frame, as the consequence of a condition or otherwise: `no` and `su` are refused inside `phe … pho` as inside `tha … tho`.
 
 **Examples**:
 ```
@@ -150,7 +150,7 @@ mia tha thia tha shia to whepu tho phaelo tho shelomu.
 (I understand that you feel that they left.)
 ```
 
-**A frame before `nai`**: a frame may stand with no subject before `nai`, which then asserts that the framed condition holds. With a subject it does not: to say what a thing is, the frame goes before the noun whose content it gives (`ha ku tha lo sila liona tho porua nai.`, this is the purpose that communities live). With `po` on that outer `nai` it is the possibility frame, the settled way to say "may not" when the negative is what is possible:
+**A frame before `nai`**: a frame may stand with no subject before `nai`, which then asserts that the framed condition holds. With a subject it does not: to say what a thing is, the frame goes before the noun whose content it gives (`ha na tha lo sila liona tho porua nai.`, this is the purpose that communities live). With `po` on that outer `nai` it is the possibility frame, the settled way to say "may not" when the negative is what is possible:
 ```
 tha shia so ma shua tho po nai.
 DECL.COMP 3SG FUT NEG come DECL.COMP.CLOSE POT be.
@@ -203,7 +203,7 @@ An embedded content question contains one gap-word. A second unknown takes a coo
 **Comparison**:
 - `re thia whepu` = Are you going? (direct question)
 - `thia kau kua whepu` = Where are you going? (direct content question)
-- `lu thia whepu. mia ku towhe so ma phaelo` = If you go, I won't feel well. (conditional)
+- `lu thia whepu. mia na towhe so ma phaelo` = If you go, I won't feel well. (conditional)
 - `mia phe thia whepu pho phaelo` = I wonder whether you're going. (embedded question)
 - `mia phe thia kau kua whepu pho ma sano` = I do not know where you are going. (embedded content question)
 

@@ -18,7 +18,7 @@
   "usage_notes": "'lumishe' is the continuing role. 'kulo' (guide) and 'thumela' (teach) describe acts a mentor may perform, but either verb can occur without a continuing mentorship. The person receiving guidance may be a 'thunai' (student), 'moloi' (apprentice), colleague, or neighbour.",
   "examples": [
     {
-      "phi": "lumishe ku moloi kulo.",
+      "phi": "lumishe na moloi kulo.",
       "translation": "The mentor guides the apprentice."
     }
   ],

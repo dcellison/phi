@@ -14,10 +14,10 @@
 
 - Call by name: `kona [ne] [honorific] [name].` By role: `kona [role].` (no `ne`, ever, on a role)
 - The chain order: `kona`, then `ne`, then the honorific, then the name; an honorific present makes `ne` optional.
-- Introduce a content-word name: `[whose] nomei ne [content word] nai.` Example: `mia nomei ne keruko nai.`
-- Introduce a productive name: `[whose] nomei ne [onym of two to four syllables] nai.` Example: `mia nomei ne samira nai.`
+- Introduce a content-word name: `[whose] lea nomei ne [content word] nai.` Example: `mia lea nomei ne keruko nai.`
+- Introduce a productive name: `[whose] lea nomei ne [onym of two to four syllables] nai.` Example: `mia lea nomei ne samira nai.`
 - Preserve a preferred name with five or more syllables, multiple tokens, a non-Phi shape, or dependence on another script outside the Phi passage unless its bearer or naming community accepts a valid onym.
-- Ask: `thia nomei hina nai.` More politely: `pi thia nomei hina nai.`
+- Ask: `thia lea nomei hina nai.` More politely: `pi thia lea nomei hina nai.`
 - The call alone is a complete utterance: `kona ni moli.`
 
 ### The register rules, one line each

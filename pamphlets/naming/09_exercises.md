@@ -54,7 +54,7 @@ For each corpus line, say why `ne` is present or absent.
 
 ## Part F: Build a Phi-form name
 
-Assemble a lowercase name of two, three, or four Phi syllables. Check its onset, open syllables, vowel sequence, and duplicate syllables; then run `python3 scripts/validate_examples.py name FORM` and say `mia nomei ne … nai.` It needs no dictionary meaning. The form should be yours or accepted by the person it represents, not assigned because someone else thinks its sound or meaning fits.
+Assemble a lowercase name of two, three, or four Phi syllables. Check its onset, open syllables, vowel sequence, and duplicate syllables; then run `python3 scripts/validate_examples.py name FORM` and say `mia lea nomei ne … nai.` It needs no dictionary meaning. The form should be yours or accepted by the person it represents, not assigned because someone else thinks its sound or meaning fits.
 
 Then classify these candidates for direct use after `ne`:
 
@@ -82,8 +82,8 @@ Then classify these candidates for direct use after `ne`:
 6. `kona melu.`
 7. `kona ne sa sulae.`
 8. `kona ni moli.` The honorific carries the announcement, and intimacy takes the shorter road.
-9. `mia nomei ne … nai.` The blank may be a listed content word or a valid productive onym; only the former has a dictionary meaning.
-10. `pi thia lopia nomei hina nai.` Politeness first of everything, the possessor chain before the name-word, `hina` standing where the answer will.
+9. `mia lea nomei ne … nai.` The blank may be a listed content word or a valid productive onym; only the former has a dictionary meaning.
+10. `pi thia lea lopia lea nomei hina nai.` Politeness first of everything, the possessor chain before the name-word, `hina` standing where the answer will.
 
 **Part C.**
 
@@ -113,7 +113,7 @@ Then classify these candidates for direct use after `ne`:
 
 26. Valid: `sa.mi.ra`, three distinct open syllables.
 27. Invalid as a productive onym: one syllable, and `sa` is a reserved honorific.
-28. Valid: `sa.me.ri.ko`, four distinct open syllables. The lexical ceiling does not apply to a productive name.
-29. Invalid as a productive onym: `sa.me.ri.ko.na` has five syllables.
+28. Valid: `sa.whe.ri.ko`, four distinct open syllables. The lexical ceiling does not apply to a productive name.
+29. Invalid as a productive onym: `sa.whe.ri.ko.na` has five syllables.
 30. Invalid as a productive onym: it duplicates `ma`.
 31. Invalid as a Phi-form onym because it begins with a vowel. The source form may remain outside Phi, or its bearer may accept an adaptation such as `ne hamina`.

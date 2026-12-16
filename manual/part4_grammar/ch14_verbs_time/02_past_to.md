@@ -13,10 +13,10 @@ A past event may be complete, ongoing at a past reference point, beginning, endi
 | Phi | Gloss | English |
 |---|---|---|
 | **mia to theo.** | 1SG PST read | I read in the past. |
-| **mia to si theo.** | 1SG PST IPFV read | I was reading. |
+| **mia to hu theo.** | 1SG PST IPFV read | I was reading. |
 | **mia to ki theo.** | 1SG PST PFV read | I had read. |
 | **mia to pa theo.** | 1SG PST INCH read | I began to read. |
-| **mia to te theo.** | 1SG PST CESS read | I stopped reading. |
+| **mia to tu theo.** | 1SG PST CESS read | I stopped reading. |
 | **mia to ro theo.** | 1SG PST HAB read | I read habitually then. |
 
 **to** comes before aspect because tense is the first Slot 1 rank.

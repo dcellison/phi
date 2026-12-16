@@ -66,7 +66,7 @@ For each line, name every Slot 1 rank before the verb.
 ```
 1. mia to hi nila.
 2. lo mia so ho kamo.
-3. shia to si ke thalo.
+3. shia to hu ke thalo.
 4. thia to ti ma whepu.
 ```
 

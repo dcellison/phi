@@ -1,6 +1,6 @@
 # 14 · no ponu tapu
 
-*Three particles help a household say what is requested, possible, or necessary.* **no** *at the front makes the clause a directive, which may be a request or a command.* **po** *before the verb says may or can;* **na** *says must. With* ma, *the two combinations differ:* po ma *means cannot, while* na ma *means must not. The rules of the house:*
+*Three particles help a household say what is requested, possible, or necessary.* **no** *at the front makes the clause a directive, which may be a request or a command.* **po** *before the verb says may or can;* **ku** *says must. With* ma, *the two combinations differ:* po ma *means cannot, while* ku ma *means must not. The rules of the house:*
 
 ## I
 
@@ -21,13 +21,13 @@
 > **thia ponu po phae.**
 > **lopia mua thepalu po whilie.**
 > **lohau mua thepalu po whilie.**
-> **lopia na nulae.**
-> **lohau mua whomu na nulae.**
+> **lopia ku nulae.**
+> **lohau mua whomu ku nulae.**
 
 | new word | say it | it means |
 |---|---|---|
 | po | po | (before the verb: may, can) |
-| na | na | (before the verb: must) |
+| ku | ku | (before the verb: must) |
 
 *You may open the door; the child and the dog may play in the garden; the child must sleep (it is that hour), and the dog must sleep indoors, a rule the dog regards as a personal triumph.*
 
@@ -37,7 +37,7 @@
 > phao: **no nia whonepa ma thalo.**
 > **lohau nekuma po pilu.**
 > phao: **no nekuma ma pilu.**
-> **lopia mua luphore na ma sonu whishe.**
+> **lopia mua luphore ku ma sonu whishe.**
 
 | new word | say it | it means |
 |---|---|---|
@@ -45,7 +45,7 @@
 | pilu | pi · lu | take |
 | sonu | so · nu | alone |
 
-*The cat can walk on the table; the parent directs it not to. The dog can take the meat; the parent says not to. Ability and permission are separate facts. The final line uses* na ma*: swimming alone must not occur. Calling all three situations "cannot" would hide the very distinction this chapter needs.*
+*The cat can walk on the table; the parent directs it not to. The dog can take the meat; the parent says not to. Ability and permission are separate facts. The final line uses* ku ma*: swimming alone must not occur. Calling all three situations "cannot" would hide the very distinction this chapter needs.*
 
 ## IV
 
@@ -65,6 +65,6 @@
 
 ---
 
-*The particles do not make a rule caring. They make its force easier to inspect:* po *presents possibility,* na *necessity,* ma *negation, and* no *addresses a listener. Care still lives in the reason, the relationship, and the room left for an answer.*
+*The particles do not make a rule caring. They make its force easier to inspect:* po *presents possibility,* ku *necessity,* ma *negation, and* no *addresses a listener. Care still lives in the reason, the relationship, and the room left for an answer.*
 
 *The machinery, when you want it: possibility and necessity are the manual's Part IV, chapter 15; the imperative lives with the Slot 0 particles in chapter 9.*

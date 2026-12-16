@@ -18,11 +18,11 @@
   "usage_notes": "The thought, feeling, or quality expressed is a direct object; context can supply the medium. In noun position, 'mishoa' is expression.",
   "examples": [
     {
-      "phi": "mia ku siora mishoa.",
+      "phi": "mia na siora mishoa.",
       "translation": "I express joy."
     },
     {
-      "phi": "shia ku siora to hi mishoa.",
+      "phi": "shia na siora to hi mishoa.",
       "translation": "They expressed joy; I witnessed it."
     }
   ],

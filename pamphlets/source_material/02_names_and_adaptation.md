@@ -3,8 +3,8 @@
 A Phi sentence can name a referent with `ne` plus one valid Phi token. The token may be a listed content word or a productive onym with two, three, or four legal syllables and no duplicated syllable with an onset.
 
 ```
-mia nomei ne samira nai.
-1SG name NAME samira be.
+mia lea nomei ne samira nai.
+1SG GEN name NAME samira be.
 (My name is samira.)
 ```
 

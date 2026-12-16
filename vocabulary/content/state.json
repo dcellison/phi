@@ -17,7 +17,7 @@
   "usage_notes": "The noun is often possessed by the system or component described. Time expressions and evidentials identify when and how the state is known. A state is purpose-bounded; another question may give the same system a different state description.",
   "examples": [
     {
-      "phi": "ha terura mirela mureo nai.",
+      "phi": "ha terura lea mirela mureo nai.",
       "translation": "This system's state is stable."
     }
   ],

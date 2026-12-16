@@ -13,7 +13,7 @@
   "usage_notes": "Context distinguishes muscle tissue in general from one named or located muscle. A preceding body-part noun narrows the location.",
   "examples": [
     {
-      "phi": "mia kuroi kema nai.",
+      "phi": "mia lea kuroi kema nai.",
       "translation": "My muscles are strong."
     }
   ],

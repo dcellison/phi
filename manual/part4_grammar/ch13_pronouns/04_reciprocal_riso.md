@@ -36,7 +36,7 @@ The contrast matters most when the plural subject is already established and onl
 
 **lo miona lue riso to shonela.** — The people learned from each other.
 
-**lo miona riso lo remo sheluo.** — The people listen to each other's thoughts.
+**lo miona riso lea lo remo sheluo.** — The people listen to each other's thoughts.
 
 ## Sound family and use
 

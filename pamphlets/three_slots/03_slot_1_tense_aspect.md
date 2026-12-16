@@ -21,15 +21,15 @@ mia so nila.
 | Particle | Gloss | View of the event |
 |---|---|---|
 | `ki` | PFV | complete at the reference time |
-| `si` | IPFV | ongoing or in progress |
+| `hu` | IPFV | ongoing or in progress |
 | `pa` | INCH | beginning |
-| `te` | CESS | ending |
+| `tu` | CESS | ending |
 | `ro` | HAB | recurring or characteristic |
 
-`si` and `ro` are easy to confuse because English often leaves the distinction to context. `si` looks inside one occasion while it is unfolding. `ro` looks across occasions and presents a pattern.
+`hu` and `ro` are easy to confuse because English often leaves the distinction to context. `hu` looks inside one occasion while it is unfolding. `ro` looks across occasions and presents a pattern.
 
 ```
-shia to si ke thalo.
+shia to hu ke thalo.
 3SG PST IPFV INFER walk.
 (They were walking, as I infer from evidence.)
 
@@ -38,7 +38,7 @@ cat HAB sleep.
 (The cat sleeps habitually.)
 ```
 
-The evidential in the first sentence matters. Nothing about `si` says the speaker watched the walking. Aspect and source remain separate ranks.
+The evidential in the first sentence matters. Nothing about `hu` says the speaker watched the walking. Aspect and source remain separate ranks.
 
 ### Completion at a reference time
 
@@ -62,7 +62,7 @@ The tense supplies the reference time, and `ki` presents the event as complete a
 
 ### Combining tense and aspect
 
-The same composition gives `to si` for an event that was in progress, `so si` for one that will be in progress, `to ro` for a past recurring pattern, and `so ro` for a future recurring pattern. `te` presents an ending.
+The same composition gives `to hu` for an event that was in progress, `so hu` for one that will be in progress, `to ro` for a past recurring pattern, and `so ro` for a future recurring pattern. `tu` presents an ending.
 
 ### Practice: choose the time and view
 
@@ -75,4 +75,4 @@ Translate with subject `lopia` and verb `whilie`.
 5. The child will have played.
 6. The child stopped playing.
 
-Answers: 1 `lopia si whilie.` 2 `lopia ro whilie.` 3 `lopia to pa whilie.` 4 `lopia to ki whilie.` 5 `lopia so ki whilie.` 6 `lopia to te whilie.` For 1 and 2, ask whether the sentence looks inside one occasion or across a pattern of occasions.
+Answers: 1 `lopia hu whilie.` 2 `lopia ro whilie.` 3 `lopia to pa whilie.` 4 `lopia to ki whilie.` 5 `lopia so ki whilie.` 6 `lopia to tu whilie.` For 1 and 2, ask whether the sentence looks inside one occasion or across a pattern of occasions.

@@ -28,12 +28,12 @@ Phi's particle grammar is closed. Its combinations follow the inventories and or
 | `se ka` | the sole same-rank pair, in that order |
 | `ka se` | not licensed |
 | `po ma` | cannot; possibility or ability denied |
-| `na ma` | must not; necessity applies to refraining |
+| `ku ma` | must not; necessity applies to refraining |
 | `ka ma` | causation denied; the caused event remains open |
 | need not | expressed with the freedom construction, not reordered particles |
 | may not | `po` on an outer `nai`, over a negated clause framed by `tha ... tho`; `ma po` is not licensed |
 
-Tense and aspect combine compositionally: `to ki`, `so ki`, `to si`, `so si`, `to ro`, and `so ro` all follow the same order. The same rule extends across the remaining ranks. A sequence such as `to si ke po ma` is legal if one event truly needs every distinction.
+Tense and aspect combine compositionally: `to ki`, `so ki`, `to hu`, `so hu`, `to ro`, and `so ro` all follow the same order. The same rule extends across the remaining ranks. A sequence such as `to hu ke po ma` is legal if one event truly needs every distinction.
 
 ### Table 3: Slot 0 over Slot 1
 

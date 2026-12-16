@@ -18,7 +18,7 @@ Rebuild each scrambled particle set into a correct sentence. All three concern t
 
 6. `wheo / whepu / hi / to / kau phitura`
 7. `wheo / whepu / ma / ti / to / kau phitura`
-8. `wheo / whepu / ke / to / si / kau phitura`
+8. `wheo / whepu / ke / to / hu / kau phitura`
 
 ## Part C: Translate into Phi
 
@@ -55,7 +55,7 @@ Choose one event from your day. Write one clause using the source you actually h
 ### Part A
 
 1. `ne sulae sui kelua to hi shua.` Direct perception is explicit.
-2. `ne sulae to ke shua. mia shia whiru mua ponu nila.` The basket is evidence specific to this arrival.
+2. `ne sulae to ke shua. mia mua ponu shia lea whiru nila.` The basket is evidence specific to this arrival.
 3. `ne sulae to ti shua. ne siora mia shane.` The source is a report, and the second clause names it.
 4. `ne sulae so ho shua.` Habit supplies a background expectation.
 5. `pheralu lepa.` The assertion leaves source unstated. `pheralu hi lepa.` would also be grammatical, but it would make direct perception part of the message.
@@ -64,7 +64,7 @@ Choose one event from your day. Write one clause using the source you actually h
 
 6. `wheo kau phitura to hi whepu.`
 7. `wheo kau phitura to ti ma whepu.`
-8. `wheo kau phitura to si ke whepu.`
+8. `wheo kau phitura to hu ke whepu.`
 
 The verb-phrase particles in the last answer follow tense, aspect, then evidentiality. The prepositional phrase remains before the Slot 1 cluster and predicate.
 

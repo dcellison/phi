@@ -1,9 +1,9 @@
-# Part 4: Within and whole: `si` and `ki`
+# Part 4: Within and whole: `hu` and `ki`
 
 The storm knocked a garden wall down, and the household rebuilt it. Two sentences from that morning, same wall, same verb:
 
 ```
-phao moru si shiroka.
+phao moru hu shiroka.
 parent wall IPFV repair.
 (The parent is repairing the wall.)
 ```
@@ -14,19 +14,19 @@ parent wall PFV repair.
 (The parent has repaired the wall.)
 ```
 
-One particle moves the work from underway to done. These are the two central views: `si` stands inside the event while it flows, and `ki` holds the event up whole, complete at the reference time.
+One particle moves the work from underway to done. These are the two central views: `hu` stands inside the event while it flows, and `ki` holds the event up whole, complete at the reference time.
 
-### `si`: caught in the current
+### `hu`: caught in the current
 
-`si` presents the event from within, still unfolding:
+`hu` presents the event from within, still unfolding:
 
 ```
-shia si meliho.
+shia hu meliho.
 3SG IPFV sing.
 (They are singing.)
 ```
 
-The sustained `s` can last as long as the breath does, a small mnemonic for a view that refuses to close. `si` claims one stretch of one occasion, the song as it pours. How long it lasts and how it ends are other sentences' business.
+Say `hu` and then `ki`. Feel where the breath meets a closure in `ki`. In `hu` you can let it run straight into the vowel, a way to remember the song still in progress.
 
 ### `ki`: the work stands finished
 
@@ -60,4 +60,4 @@ Bare `ki` completes at the present, `to ki` at a past reference point, `so ki` a
 2. The guests have eaten.
 3. I will have repaired the wall. Give the promise its finish line.
 
-Answers: 1 `lopia si whilie.` One occasion, caught flowing. 2 `lo phemi ki nuola.` The eating stands complete as of now. 3 `mia moru so ki shiroka.` Future reference point, event whole at it: `so` sets the moment and `ki` closes the work there.
+Answers: 1 `lopia hu whilie.` One occasion, caught flowing. 2 `lo phemi ki nuola.` The eating stands complete as of now. 3 `mia moru so ki shiroka.` Future reference point, event whole at it: `so` sets the moment and `ki` closes the work there.

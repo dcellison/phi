@@ -231,7 +231,7 @@ def render(entries: dict[str, dict]) -> str:
         "",
         "## A connected text",
         "",
-        f"The fable of the North Wind and the Sun ({title}) is the passage that phoneticians use to show a language's sounds at work. It stands on the texts shelf with its gloss and its English. Here each sentence is followed by its sounds, word by word. The transcription marks the stress of each word and nothing above the word, since Phi leaves phrasing to the speaker.",
+        f"The fable of the North Wind and the Sun ({title}) is the passage that phoneticians use to show a language's sounds at work. The reading follows the D243 edition on the texts shelf, with its own particle forms and bare possessors. Here each sentence is followed by its sounds, word by word. The transcription marks the stress of each word and nothing above the word, since Phi leaves phrasing to the speaker.",
         "",
         "| Phi | Sounds |",
         "|---|---|",

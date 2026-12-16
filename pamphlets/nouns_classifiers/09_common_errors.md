@@ -22,9 +22,9 @@ The number expression finishes before the classifier begins: `ta shao himo melu.
 
 ### Error 4: the scrambled possessor
 
-**Wrong:** `*serao mia shelu` intended as "my old book."
+**Wrong:** `*serao mia lea shelu` intended as "my old book."
 
-The possessor leads the phrase: `mia serao shelu.` The canonical order is not a style preference; each position means something, and a possessor placed mid-phrase reads as a different structure, not an elegant emphasis. Emphasis belongs to the focus particle or a clause of its own.
+The possessor leads the phrase: `mia lea serao shelu.` The canonical order is not a style preference; each position means something, and a possessor placed mid-phrase reads as a different structure, not an elegant emphasis. Emphasis belongs to the focus particle or a clause of its own.
 
 ### Error 5: the approximate count read as exact
 
@@ -36,7 +36,7 @@ Bare `shao` claims a scale, roughly a three-group. The tally licenses the exact 
 
 **Wrong for the meaning:** `ha shelu` for every definite book, near or far, present or absent.
 
-`ha` points at what is near or current; it is not an article with a Phi accent. The book across the room takes `ra shelu`; the book identified by ownership takes `mia shelu`; the book already under discussion is usually just `shelu`, context doing what context does. Point when pointing is true, and let the bare noun carry the rest.
+`ha` points at what is near or current; it is not an article with a Phi accent. The book across the room takes `ra shelu`; the book identified by ownership takes `mia lea shelu`; the book already under discussion is usually just `shelu`, context doing what context does. Point when pointing is true, and let the bare noun carry the rest.
 
 ### Error 7: `themo` for everything physical
 

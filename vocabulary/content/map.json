@@ -17,11 +17,11 @@
   "usage_notes": "'silawho lakari' is a map of the village. A map is drawn with 'kire' (shape). Exact coordinates and grid references stay in the map's own notation.",
   "examples": [
     {
-      "phi": "re thia tomora lakari phelu.",
+      "phi": "re thia tomora lea lakari phelu.",
       "translation": "Do you have a map of the mountain?"
     },
     {
-      "phi": "wheo mua muila ku lakari to kire.",
+      "phi": "wheo mua muila na lakari to kire.",
       "translation": "The elder drew a map on the ground."
     },
     {

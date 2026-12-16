@@ -13,7 +13,7 @@
   "usage_notes": "Phi's named temperate sequence is 'whireme' (spring), 'keloi' (summer), 'muero' (autumn), and 'shila' (winter). Another community's seasonal names and boundaries retain their own source and may be described with 'meluna'.",
   "examples": [
     {
-      "phi": "lo meluna ku nuri nai.",
+      "phi": "lo meluna na nuri nai.",
       "translation": "The seasons are a cycle."
     }
   ],

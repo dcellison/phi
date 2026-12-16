@@ -25,8 +25,8 @@ The first example changes only the way the same person is identified. The second
 **shekoi** narrows a preceding statement to the case or detail now at issue: "specifically" or "in particular."
 
 ```
-mia lo shiro lothea. shekoi mia ha serao shiro lothea.
-1SG PL tree love. SPEC 1SG PROX old tree love.
+mia lo shiro lothea. shekoi mia lea ha serao shiro lothea.
+1SG PL tree love. SPEC 1SG GEN PROX old tree love.
 (I love trees. Specifically I love this old tree.)
 ```
 

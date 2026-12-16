@@ -2,7 +2,7 @@
 
 `theula miona to ma shua.` All the people did not come. Was the room empty, or were a few chairs empty? The sentence allows both, and so does its English.
 
-The openers `ku`, `tu`, and `hu` settle which phrase is which. They do not settle how far a negation, a reason, or an "or" reaches. For that Phi has no extra particle. It uses a different quantifier, a verb said twice, a second sentence, or a clause of its own. This page lists the sentences that divide in this way and gives, for each reading, the form that says it.
+The openers `na`, `si`, and `te` settle which phrase is which. They do not settle how far a negation, a reason, or an "or" reaches. For that Phi has no extra particle. It uses a different quantifier, a verb said twice, a second sentence, or a clause of its own. This page lists the sentences that divide in this way and gives, for each reading, the form that says it.
 
 ## All, and not
 
@@ -31,7 +31,7 @@ Say the verb twice. Each `rinu` closes the group before it.
 | You mean | Say |
 |---|---|
 | the rain keeps you home | `pheralu lepa. thelao mia ma whepu.` (Rain is falling. So I am not going.) |
-| you are going, and the rain is not why | `mia whepu. pheralu ku ha whepu remotha ma nai.` (I am going. The rain is not the reason for this going.) |
+| you are going, and the rain is not why | `mia whepu. pheralu na ha whepu remotha ma nai.` (I am going. The rain is not the reason for this going.) |
 
 In the first, `ma` stands on the going. In the second the going is stated plainly, and `ma` stands on being the reason.
 
@@ -53,14 +53,14 @@ A period ends the reach of `lao`. `thelao` presents the whole next sentence as w
 | You mean | Say |
 |---|---|
 | the child sees | `mia tha lopia nila tho pilewha.` (I make the child see.) |
-| the child is seen | `mia tha miona ku lopia nila tho pilewha.` (I have someone see the child.) |
+| the child is seen | `mia tha miona na lopia nila tho pilewha.` (I have someone see the child.) |
 
-`phao lopia ku miso ka sawha.` has the same trouble with `miso`, which could point to either of the two.
+`phao lopia na miso ka sawha.` has the same trouble with `miso`, which could point to either of the two.
 
 | You mean | Say |
 |---|---|
-| the child washes the child | `phao tha lopia ku miso sawha tho pilewha.` (The parent has the child wash themself.) |
-| the child washes the parent | `phao tha lopia ku hia sawha tho pilewha.` (The parent has the child wash the other one.) |
+| the child washes the child | `phao tha lopia na miso sawha tho pilewha.` (The parent has the child wash themself.) |
+| the child washes the parent | `phao tha lopia na hia sawha tho pilewha.` (The parent has the child wash the other one.) |
 
 Give the caused event a clause of its own inside `tha ... tho`, under `pilewha`. Each verb then has one subject, `miso` is that clause's subject again, and `hia` is the other of the two. With a third person in the scene, name the one who is washed.
 
@@ -79,10 +79,10 @@ Give the caused event a clause of its own inside `tha ... tho`, under `pilewha`.
 
 | You mean | Say |
 |---|---|
-| more than you love the child | `mia sheo thia lopia lothea ku lopia mo lothea.` (I love the child more than you love the child.) |
-| more than I love you | `mia sheo mia thia lothea ku lopia mo lothea.` (I love the child more than I love you.) |
+| more than you love the child | `mia sheo thia lopia lothea na lopia mo lothea.` (I love the child more than you love the child.) |
+| more than I love you | `mia sheo mia thia lothea na lopia mo lothea.` (I love the child more than I love you.) |
 
-`ku` opens the object, and `mo` stands directly before the verb, where it measures the loving. Before `lopia` it would count children. In the first form `thia lopia` can still be heard as your child, and a name or `ha` on the child settles that: `thia ha lopia lothea`.
+`na` opens the object, and `mo` stands directly before the verb, where it measures the loving. Before `lopia` it would count children. In the first comparison, you are the one who loves the child. To say "your child" you would need `thia lea lopia`.
 
 ## Where the rules live
 

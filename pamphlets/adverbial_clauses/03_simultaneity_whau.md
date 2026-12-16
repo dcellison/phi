@@ -10,15 +10,15 @@ SIMUL parent lantern hold apprentice ON shelf search.
 
 Neither event is earlier. Neither causes the other. The frame says only that the searching happened somewhere inside the holding, and it finishes at its own verb like every other frame in this pamphlet.
 
-Aspect is free on both sides, and it is worth knowing what it adds rather than reaching for it by reflex. `si` on the framing verb says the event was already under way:
+Aspect is free on both sides, and it is worth knowing what it adds rather than reaching for it by reflex. `hu` on the framing verb says the event was already under way:
 
 ```
-whau pheralu to si lepa lo mia mua keritha to manolu.
+whau pheralu to hu lepa lo mia mua keritha to manolu.
 SIMUL rain PST IPFV fall PL 1SG LOC workshop PST stay.
 (While the rain was falling, we stayed in the workshop.)
 ```
 
-Drop `si` and the sentence still means that the two overlapped. The imperfective adds that the rain had started before the staying did, which is often what English "while" implies and never what it states.
+Drop `hu` and the sentence still means that the two overlapped. The imperfective adds that the rain had started before the staying did, which is often what English "while" implies and never what it states.
 
 ### `whau` over a clause, `sui` over a noun
 
@@ -37,7 +37,7 @@ Both sentences put the staying inside the rain. The difference shows when the fr
 So far the frame has held the longer event. It does not have to. English *when* covers two relations that Phi keeps apart. If one thing happened and then the other, the word is `pheo`. If the two overlapped, the word is `whau`, whichever of them was brief.
 
 ```
-whau melu to kamo lo mia to si nuola.
+whau melu to kamo lo mia to hu nuola.
 SIMUL friend PST arrive PL 1SG PST IPFV eat.
 (When the friend arrived, we were eating.)
 ```
@@ -52,4 +52,4 @@ For each item, build the sentence, and decide whether the span wants a clause or
 2. Say that you walked during the night, with the night as a plain span.
 3. While I was already reading, my friend arrived.
 
-Answers: 1 `whau lopia nulae phao moru shiroka.` The sleeping has its own subject, so it wants a clause and `whau`. 2 `mia sui sherome to thalo.` The night is a stretch, not somebody's deed, so `sui` over the noun is right and no relator is needed. 3 `whau mia si theo melu to kamo.` The imperfective on the framing verb is doing real work here, since the point is that the reading was already going when the arrival happened.
+Answers: 1 `whau lopia nulae phao moru shiroka.` The sleeping has its own subject, so it wants a clause and `whau`. 2 `mia sui sherome to thalo.` The night is a stretch, not somebody's deed, so `sui` over the noun is right and no relator is needed. 3 `whau mia hu theo melu to kamo.` The imperfective on the framing verb is doing real work here, since the point is that the reading was already going when the arrival happened.

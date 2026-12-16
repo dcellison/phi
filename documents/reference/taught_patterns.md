@@ -48,11 +48,11 @@ small bird sing.
 (A small bird sings.)
 ```
 
-**P06 · Possession.** `[owner] [owned]` — the owner stands before the owned; position is the whole grammar, for pronouns and nouns alike. Taught in ch. 5.
+**P06 · Possession.** `[possessor] lea [possessed phrase]`. `mia lea nuwhera` is my bed. A kind such as `pelare whomu`, a nest, can be a bare compound. Taught in ch. 5.
 
 ```
-lopia nuwhera whelao nai.
-child bed good be.
+lopia lea nuwhera whelao nai.
+child GEN bed good be.
 (The child's bed is good.)
 ```
 
@@ -105,8 +105,8 @@ VOC NAME sulae. welcome.
 **P13 · Naming.** `[bearer] nomei ne [name] nai.` — a name is announced by `ne` and glossed as itself, never translated. Taught in ch. 16.
 
 ```
-melu nomei ne sulae nai.
-friend name NAME sulae be.
+melu lea nomei ne sulae nai.
+friend GEN name NAME sulae be.
 (The friend's name is sulae.)
 ```
 
@@ -194,7 +194,7 @@ friend FUT come.
 (The friend will come.)
 ```
 
-**P23 · Aspect.** `si` ongoing · `ki` complete · `te` ceasing · `pa` beginning · `ro` habitual — one rank, one at a time, after tense if both appear. Taught in ch. 9–11.
+**P23 · Aspect.** `hu` ongoing · `ki` complete · `tu` ceasing · `pa` beginning · `ro` habitual — one rank, one at a time, after tense if both appear. Taught in ch. 9–11.
 
 ```
 phao moru ki shiroka.
@@ -236,10 +236,10 @@ IMP door close.
 (Close the door.)
 ```
 
-**P28 · May and must.** `po [verb]` may, can · `na [verb]` must — and stacked with negation: `po ma` cannot, `na ma` must not. Taught in ch. 14.
+**P28 · May and must.** `po [verb]` may, can · `ku [verb]` must — and stacked with negation: `po ma` cannot, `ku ma` must not. Taught in ch. 14.
 
 ```
-lopia mua luphore na ma sonu whishe.
+lopia mua luphore ku ma sonu whishe.
 child LOC river NEC NEG alone swim.
 (The child must not swim in the river alone.)
 ```
@@ -398,4 +398,4 @@ cat RESTR food want.
 
 ## Coverage notes
 
-The primer also teaches, without needing patterns of their own: the pronouns `mia`, `thia`, and the many-I `lo mia` (we); nested announcements (`mua mia nuwhera` — whose-grammar inside where-grammar, ch. 5); embedded `sola` choices inside `phe … pho` (ch. 20); and the stacking of everything above, since every pattern composes with every other by the one law — announce, then deliver. Source fidelity is likewise not a grammatical pattern. It is a judgement tested against each source, and no inventory can make it automatic.
+The primer also teaches, without needing patterns of their own: the pronouns `mia`, `thia`, and the many-I `lo mia` (we); nested announcements (`mua mia lea nuwhera` — whose-grammar inside where-grammar, ch. 5); embedded `sola` choices inside `phe … pho` (ch. 20); and the stacking of everything above, since every pattern composes with every other by the one law — announce, then deliver. Source fidelity is likewise not a grammatical pattern. It is a judgement tested against each source, and no inventory can make it automatic.

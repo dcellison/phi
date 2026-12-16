@@ -43,7 +43,7 @@ Second person has one form across formal and informal settings. Politeness, when
 
 **mia shia sano.** — I know them. I know it.
 
-**shia whomu mioru nai.** — Their home is beautiful.
+**shia lea whomu mioru nai.** — Their home is beautiful.
 
 The pronoun marks neither gender nor animacy. English may render it as singular *they*, *he*, *she*, or *it* according to the referent. A noun or productive name can identify someone more specifically when it matters; the pronoun's whole ambition is to let a person be mentioned without being categorized.
 
@@ -67,15 +67,15 @@ elder DAT child PST speak. 3ALT PST laugh.
 
 Inside a single clause the reference point is that clause's own subject. **miso** is the subject again; **hia** is someone else:
 
-**shia miso whomu to nila.** — They saw their own home.
+**shia miso lea whomu to nila.** — They saw their own home.
 
-**shia hia whomu to nila.** — They saw the other one's home.
+**shia hia lea whomu to nila.** — They saw the other one's home.
 
 When **hia** owns the subject, the clause has no subject of its own yet for it to differ from, so it looks back one sentence, as a subject does:
 
 ```
-phao nua lopia to thalo. hia manuwhe neri to nai.
-parent COM child PST walk. 3ALT hand cool PST be.
+phao nua lopia to thalo. hia lea manuwhe neri to nai.
+parent COM child PST walk. 3ALT GEN hand cool PST be.
 (The parent walked with the child. The child's hand was cool.)
 ```
 
@@ -92,7 +92,7 @@ The forms do not change as subject, object, possessor, or prepositional object:
 | subject | **mia thia nila.** | I see you. |
 | object | **thia mia nila.** | You see me. |
 | prepositional object | **thia seu mia shua.** | You come to me. |
-| possessor | **mia shelu whelao nai.** | My book is good. |
+| possessor | **mia lea shelu whelao nai.** | My book is good. |
 
 A bare pronoun at the start of a predicate clause is the subject. Predicative possession uses **phelu**, as chapter 11 explains.
 

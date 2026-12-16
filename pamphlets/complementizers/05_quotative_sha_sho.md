@@ -206,7 +206,7 @@ The `phe`/`pho` version reports the question's content. The `sha`/`sho` version 
 Quotations can be as long as needed. Everything between `sha` and `sho` is quoted material:
 
 ```
-shia sha mia so whepu. mia kau whomu na turema. no thia towhe nai sho to haolu
+shia sha mia so whepu. mia kau whomu ku turema. no thia towhe nai sho to haolu
 3SG QUOT.COMP 1SG FUT go. 1SG ALL home NEC return. IMP 2SG well be QUOT.COMP.CLOSE PST speak
 (They said: "I will leave. I must return home. Be well.")
 ```
@@ -333,8 +333,8 @@ Neither is "better." They serve different communicative purposes.
 ### Teaching speech
 
 ```
-no sha mia thia melu nai sho haolu. mia thia melu nai
-IMP QUOT.COMP 1SG 2SG friend be QUOT.COMP.CLOSE speak. 1SG 2SG friend be
+no sha mia thia lea melu nai sho haolu. mia thia lea melu nai
+IMP QUOT.COMP 1SG 2SG GEN friend be QUOT.COMP.CLOSE speak. 1SG 2SG GEN friend be
 (Say: "I am your friend." I am your friend.)
 ```
 

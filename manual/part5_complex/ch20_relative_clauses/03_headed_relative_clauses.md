@@ -40,21 +40,21 @@ REL ON mountain be home beautiful be.
 
 The phrase **whu lopia thumela miona** hides a question. Its clause holds one bare phrase, **lopia**, and a verb with two parties, a teacher and a learner. In an ordinary sentence a lone phrase before the verb is its subject. A relative clause is different, because the head noun waiting outside is always one of the two parties, and nothing yet says which. The person may teach the child, or the child may teach the person.
 
-Often the words settle it. In **whu mia sano luphore** nobody takes the river for the one who knows. When they do not, two small openers do. **ku** opens an object and **tu** opens a subject, and inside a relative clause each says what the phrase left behind is, which leaves the other role to the head.
+Often the words settle it. In **whu mia sano luphore** nobody takes the river for the one who knows. When they do not, two small openers do. **na** opens an object and **si** opens a subject, and inside a relative clause each says what the phrase left behind is, which leaves the other role to the head.
 
 ```
-whu ku lopia thumela miona ha nai.
+whu na lopia thumela miona ha nai.
 REL OBJ child teach person PROX be.
 (The person who teaches the child is here.)
 ```
 
 ```
-whu tu lopia thumela miona ha nai.
+whu si lopia thumela miona ha nai.
 REL SBJ child teach person PROX be.
 (The person whom the child teaches is here.)
 ```
 
-With **ku** the child is taught, so the person is the teacher. With **tu** the child does the teaching, and the person is the one who learns. Neither opener is required. A speaker reaches for one when a listener could fairly go either way and the difference matters.
+With **na** the child is taught, so the person is the teacher. With **si** the child does the teaching, and the person is the one who learns. Neither opener is required. A speaker reaches for one when a listener could fairly go either way and the difference matters.
 
 ## The complete noun phrase
 
@@ -102,15 +102,15 @@ mia whu mia mua to thalo shelira lothea.
 
 The relative clause keeps **mua** before its object gap. **shelira** is the head outside the clause, not an object moved past the relative predicate; the complete description precedes the noun it identifies.
 
-When the clause has an object of its own as well, **ku** opens it after the stranded preposition:
+When the clause has an object of its own as well, **na** opens it after the stranded preposition:
 
 ```
-whu mia roe ku wholea kati kiru serao nai.
+whu mia roe na wholea kati kiru serao nai.
 REL 1SG INS OBJ wood cut chisel old be.
 (The chisel I cut the wood with is old.)
 ```
 
-**roe** has given its object to the head, so the phrase after it cannot be that object, and **ku** says what it is instead: the wood, the thing cut.
+**roe** has given its object to the head, so the phrase after it cannot be that object, and **na** says what it is instead: the wood, the thing cut.
 
 ## Time inside the description
 
@@ -153,12 +153,12 @@ However long it grows, the description leaves its head a place to stand. In the 
 English lets a gap be an owner: the person whose dog I saw. Phi says what the person has instead, which is the dog that I saw.
 
 ```
-whu ku whu mia to nila lohau phelu miona ha nai.
+whu na whu mia to nila lohau phelu miona ha nai.
 REL OBJ REL 1SG PST see dog hold person PROX be.
 (The person whose dog I saw is here.)
 ```
 
-The sentence reads from the inside out. **whu mia to nila lohau** is the dog that I saw. That whole phrase is what someone holds, so it is the object of **phelu**, and the someone is **miona**. The **ku** between the two **whu** opens that object, and it earns its place twice over, because Phi never sets a word directly beside itself. When the inner phrase is the subject, **tu** stands there: **whu tu whu mia lothea miona to nila lohau** is the dog that the person I love saw.
+The sentence reads from the inside out. **whu mia to nila lohau** is the dog that I saw. That whole phrase is what someone holds, so it is the object of **phelu**, and the someone is **miona**. The **na** between the two **whu** opens that object, and it earns its place twice over, because Phi never sets a word directly beside itself. When the inner phrase is the subject, **si** stands there: **whu si whu mia lothea miona to nila lohau** is the dog that the person I love saw.
 
 ## Stacking descriptions
 

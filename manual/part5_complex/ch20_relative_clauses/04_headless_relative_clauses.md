@@ -20,15 +20,15 @@ mia whu thia to kealo theo.
 
 Here **whu thia to kealo** is the object of **theo**. English supplies "what"; Phi leaves the category open.
 
-With no head noun to end the description, its verb and the sentence's verb stand side by side: **kealo theo**. A listener usually sorts them out. When a clearer edge is wanted, **hu** opens the main verb phrase and the two come apart:
+With no head noun to end the description, its verb and the sentence's verb stand side by side: **kealo theo**. A listener usually sorts them out. When a clearer edge is wanted, **te** opens the main verb phrase and the two come apart:
 
 ```
-mia whu thia to kealo hu theo.
+mia whu thia to kealo te theo.
 1SG REL 2SG PST create PRED read.
 (I read what you created.)
 ```
 
-**hu** adds no meaning and claims no time. It marks where the verb phrase begins, which a tense particle would do just as well: in **mia whu thia to kealo to theo**, the second **to** is already the edge.
+**te** adds no meaning and claims no time. It marks where the verb phrase begins, which a tense particle would do just as well: in **mia whu thia to kealo to theo**, the second **to** is already the edge.
 
 ## Specific and general reference
 

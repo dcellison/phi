@@ -306,10 +306,10 @@
     "manual/part4_grammar/ch11_nouns/05_descriptors_and_quantifiers.md": {
       "shape": "h1,2,2,2,2,2,2;t3x3,3x10,3x2;f3,3;q-;u-;o-;r0",
       "variant": "ordered_reference",
-      "pattern": "[Possessor] [Quantifier] [Deictic] [Number or lo] [Classifier] [Descriptors] [Noun]"
+      "pattern": "[Possessor lea] [Quantifier] [Deictic] [Number or lo] [Classifier] [Descriptors] [Noun]"
     },
     "manual/part4_grammar/ch11_nouns/06_expressing_possession.md": {
-      "shape": "h1,2,2,2,2;t3x4,3x3;f3,3;q-;u-;o-;r0",
+      "shape": "h1,2,2,2,2,2;t3x5;f7,3,3;q-;u-;o-;r0",
       "variant": "standard"
     },
     "manual/part4_grammar/ch11_nouns/07_the_words_of_color.md": {
@@ -425,7 +425,7 @@
       "shape": "h1,2,2,2;t2x4;f-;q-;u-;o-;r0",
       "variant": "standard"
     },
-    "manual/part4_grammar/ch15_voice_possibility/04_necessity_na.md": {
+    "manual/part4_grammar/ch15_voice_possibility/04_necessity_ku.md": {
       "shape": "h1,2,2,2;t2x4;f-;q-;u-;o-;r0",
       "variant": "standard"
     },
@@ -638,7 +638,7 @@
       "variant": "module_guide"
     },
     "manual/appendices/appendix_a_glossary.md": {
-      "shape": "h1,2;t4x72;f-;q-;u-;o-;r0",
+      "shape": "h1,2;t4x73;f-;q-;u-;o-;r0",
       "variant": "glossary",
       "definition_count": 27
     },

@@ -44,7 +44,7 @@ PROX PL friend
 (these friends)
 ```
 
-With no noun after it, either word does the pointing by itself: `ha mia kupela nai.` says this is my secret. When there is more than one thing to point at, `lo` goes in front, exactly the way it does with the pronouns, and the phrase names no class. With a group of bricks already in view, one speaker might say:
+With no noun after it, either word does the pointing by itself: `ha na mia lea kupela nai.` says this is my secret. When there is more than one thing to point at, `lo` goes in front, exactly the way it does with the pronouns, and the phrase names no class. With a group of bricks already in view, one speaker might say:
 
 ```
 su lo mia lo ha ru thape.

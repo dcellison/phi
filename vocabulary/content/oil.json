@@ -18,7 +18,7 @@
   "usage_notes": "Source and intended use can come before 'loesi'. A product label supplies formulation or safety information when the broad noun cannot.",
   "examples": [
     {
-      "phi": "ha loesi ku larewhu nai.",
+      "phi": "ha loesi na larewhu nai.",
       "translation": "This oil is liquid."
     }
   ],

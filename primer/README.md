@@ -26,7 +26,7 @@ The chapters add sentence shapes in a fixed order, usually with a small set of w
 | 2 | Subject-object-verb | The day begins |
 | 3 | Plural *lo*; adjective before noun | Big and small |
 | 4 | Questions with *re*; yes and no; greetings | At the door |
-| 5 | Possessor before possessed; place with *mua* and *nia* | Whose and where |
+| 5 | Possessor, *lea*, then the possessed phrase; place with *mua* and *nia* | Whose and where |
 | 6 | *lue* (from) and *seu* (to, for) | Around the village |
 
 **Part II: Time**
@@ -35,8 +35,8 @@ The chapters add sentence shapes in a fixed order, usually with a small set of w
 |---|---|---|
 | 7 | Past *to* | Yesterday |
 | 8 | Future *so* | Tomorrow |
-| 9 | Ongoing *si* | Meanwhile |
-| 10 | Complete *ki*; ceasing *te* | Finished work |
+| 9 | Ongoing *hu* | Meanwhile |
+| 10 | Complete *ki*; ceasing *tu* | Finished work |
 | 11 | Beginning *pa*; habit *ro* | Every morning |
 | 12 | The time words: now, today, always | The year turns |
 
@@ -45,7 +45,7 @@ The chapters add sentence shapes in a fixed order, usually with a small set of w
 | Ch. | New | Story |
 |---|---|---|
 | 13 | Negation *ma* | What is not |
-| 14 | Can *po*; must *na* | The rules of the house |
+| 14 | Can *po*; must *ku* | The rules of the house |
 | 15 | Counting: *ta*, *ri*, *shao*, the classifiers, and ordinal *nu* | At the market |
 | 16 | Names with *ne* and the honorifics *sa*, *ni*, *le*; calling with *kona*; politeness *pi* | Visitors |
 | 17 | The gift noun *loami*; sharing *phowhe* | The gift |

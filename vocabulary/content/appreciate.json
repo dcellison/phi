@@ -18,11 +18,11 @@
   "usage_notes": "Whatever receives the appreciation appears before 'whoraka'. The response can remain unspoken. 'whaline' addresses someone with thanks, while 'whoraka' states the speaker's recognition of value.",
   "examples": [
     {
-      "phi": "mia thia naphe whoraka.",
+      "phi": "mia thia lea naphe whoraka.",
       "translation": "I appreciate your help."
     },
     {
-      "phi": "wheo thia naphe ho whoraka.",
+      "phi": "wheo thia lea naphe ho whoraka.",
       "translation": "The elder appreciates your help, I assume."
     }
   ],

@@ -13,12 +13,12 @@ person ALL home come. PL 1SG person NEG know.
 The parent opens the door. There is no name yet, and the door has a word for exactly that state:
 
 ```
-kona melu. whelani. thia nomei hina nai.
-VOC friend. welcome. 2SG name what be.
+kona melu. whelani. thia lea nomei hina nai.
+VOC friend. welcome. 2SG GEN name what be.
 (Friend — welcome. What is your name?)
 
-mia nomei ne keruko nai. mia kau silawho thalo.
-1SG name NAME keruko be. 1SG ALL village walk.
+mia lea nomei ne keruko nai. mia kau silawho thalo.
+1SG GEN name NAME keruko be. 1SG ALL village walk.
 (My name is keruko. I am walking to the village.)
 ```
 
@@ -53,8 +53,8 @@ Notice what the whole table declines to spend: honorifics. No one has earned `ni
 Night settles; the elder tells the story the household never tires of, and the guest hears it the way every guest does, one particle at a time:
 
 ```
-ne thinoe mia wheo to nai.
-NAME thinoe 1SG elder PST be.
+ne thinoe mia lea wheo to nai.
+NAME thinoe 1SG GEN elder PST be.
 (thinoe was my elder.)
 
 ne thinoe sha no seu muila thinoe loa. no seu muila phialu loa. muila theula howhela sho to haolu.

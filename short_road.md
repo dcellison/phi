@@ -35,7 +35,7 @@ misheko to nulae.
 cat PST sleep.
 (The cat slept.)
 
-misheko to si nulae.
+misheko to hu nulae.
 cat PST IPFV sleep.
 (The cat was sleeping.)
 

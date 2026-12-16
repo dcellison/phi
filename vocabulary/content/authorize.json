@@ -19,7 +19,7 @@
   "usage_notes": "The authorising source is the subject, the recipient takes 'seu', and the permitted action or role is the direct object. All three come before 'kanuwha'. Authorisation is the regular event-noun use. 'loatho' (delegate) entrusts the matter to another person, while 'rilowha' (assign) designates an expected performer.",
   "examples": [
     {
-      "phi": "punoki seu whemari ku terura nilaki kanuwha.",
+      "phi": "punoki seu whemari na terura nilaki kanuwha.",
       "translation": "The institution authorizes the member to inspect the system."
     }
   ],

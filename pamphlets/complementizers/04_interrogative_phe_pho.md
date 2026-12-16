@@ -236,10 +236,10 @@ mia phe shia po shua pho phaelo
 (I wonder whether they might come.)
 ```
 
-### Necessity (`na`)
+### Necessity (`ku`)
 
 ```
-shia phe lo mia na whepu pho to thilou
+shia phe lo mia ku whepu pho to thilou
 3SG INT.COMP PL 1SG NEC go INT.COMP.CLOSE PST inquire
 (They asked whether we must leave.)
 ```

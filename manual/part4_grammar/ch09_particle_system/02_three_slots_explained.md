@@ -23,10 +23,10 @@ Slot 1 stands before the verb, with any manner descriptor between the particle b
 The inventory is closed:
 
 - Tense: past **to**, future **so**; present is unmarked.
-- Aspect: complete **ki**, ongoing **si**, beginning **pa**, ending **te**, habitual **ro**.
+- Aspect: complete **ki**, ongoing **hu**, beginning **pa**, ending **tu**, habitual **ro**.
 - Voice: passive **se**, causative **ka**; the one permitted same-rank pair is **se ka**.
 - Evidentiality: witnessed **hi**, inferred **ke**, reported **ti**, assumed **ho**.
-- Modality: possible or able **po**, necessary **na**.
+- Modality: possible or able **po**, necessary **ku**.
 - Negation: **ma**.
 
 Each rank admits at most one choice in a clause, apart from **se ka**. Two sources need two clauses, and two aspects need two views of the event. The order gives the listener a stable parse without ranking tense as more objective than source or negation as more subjective than voice.

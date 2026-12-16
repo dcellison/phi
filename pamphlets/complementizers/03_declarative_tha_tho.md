@@ -217,10 +217,10 @@ mia tha shia po shua tho remo
 (I think that they might come.)
 ```
 
-### Necessity (`na`)
+### Necessity (`ku`)
 
 ```
-shia tha lo mia na whepu tho to haolu
+shia tha lo mia ku whepu tho to haolu
 3SG DECL.COMP PL 1SG NEC go DECL.COMP.CLOSE PST speak
 (They said that we must leave.)
 ```

@@ -24,9 +24,9 @@ The documented combined forms are `pi re`, `pi no`, and `lu he`. Other multiple 
 | tense | `to` | PST | past; present is unmarked |
 | tense | `so` | FUT | future |
 | aspect | `ki` | PFV | complete at the reference time |
-| aspect | `si` | IPFV | ongoing or in progress |
+| aspect | `hu` | IPFV | ongoing or in progress |
 | aspect | `pa` | INCH | beginning |
-| aspect | `te` | CESS | ending |
+| aspect | `tu` | CESS | ending |
 | aspect | `ro` | HAB | recurring or characteristic pattern |
 | voice | `se` | PASS | patient as subject, actor unstated |
 | voice | `ka` | CAUS | causer added, original actor placed in the object sequence |
@@ -35,7 +35,7 @@ The documented combined forms are `pi re`, `pi no`, and `lu he`. Other multiple 
 | evidentiality | `ti` | REP | a received report claimed as source |
 | evidentiality | `ho` | ASSUM | assumption or supposition claimed as source |
 | modality | `po` | POT | possibility or ability; `po ma` means cannot |
-| modality | `na` | NEC | necessity or obligation; `na ma` means must not |
+| modality | `ku` | NEC | necessity or obligation; `ku ma` means must not |
 | negation | `ma` | NEG | negates the verb phrase and follows every other rank |
 
 Each rank permits one particle. The sole same-rank pair is `se ka`, in that order. `ka ma` denies causation without asserting or denying the caused event. Need not takes the corresponding freedom construction, such as `thia lila whepu ralu nai.` May not, when the negative is what is possible, takes a framed clause with `po` outside it: `tha melu ma shua tho po nai.`

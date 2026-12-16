@@ -54,17 +54,17 @@ class RoleTests(unittest.TestCase):
                 self.assertIsNone(open_role(clause, verbs))
 
     def test_the_object_particle_settles_a_role_and_witnesses_the_verb(self):
-        (clause,) = self.sentences("ku lopia to nila.")[0].clauses
+        (clause,) = self.sentences("na lopia to nila.")[0].clauses
         self.assertIsNone(open_role(clause, {"nila"}))
-        clauses = self.sentences("whu ku mia nila miona shua.")[0].clauses
+        clauses = self.sentences("whu na mia nila miona shua.")[0].clauses
         self.assertNotIn("relative", [open_role(clause, {"nila"}) for clause in clauses])
-        self.assertEqual({"somela"}, set(object_taking_verbs(self.sentences("ku lopia somela."))))
+        self.assertEqual({"somela"}, set(object_taking_verbs(self.sentences("na lopia somela."))))
 
     def test_the_subject_particle_settles_a_role_without_witnessing_the_verb(self):
-        clauses = self.sentences("whu tu mia nila miona shua.")[0].clauses
+        clauses = self.sentences("whu si mia nila miona shua.")[0].clauses
         self.assertNotIn("relative", [open_role(clause, {"nila"}) for clause in clauses])
         # A marked subject says nothing about whether the verb takes an object.
-        self.assertEqual(set(), set(object_taking_verbs(self.sentences("tu lopia somela."))))
+        self.assertEqual(set(), set(object_taking_verbs(self.sentences("si lopia somela."))))
 
     def test_a_relative_clause_with_one_phrase_leaves_its_head_open(self):
         verbs = {"nila"}

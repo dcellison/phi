@@ -303,6 +303,12 @@
 | `thelao` | CONS |
 | `whekai` | CONTR |
 
+## genitive (1)
+
+| Word | Gloss |
+|---|---|
+| `lea` | GEN |
+
 ## interjection (20)
 
 | Word | Gloss |
@@ -965,12 +971,12 @@
 | `he` | IRR |
 | `hi` | DIR |
 | `ho` | ASSUM |
-| `hu` | PRED |
+| `hu` | IPFV |
 | `ka` | CAUS |
 | `ke` | INFER |
 | `ki` | PFV |
 | `ko` | FOC |
-| `ku` | OBJ |
+| `ku` | NEC |
 | `la` | ATTEN |
 | `le` | HON.ROLE |
 | `li` | RESTR |
@@ -980,7 +986,7 @@
 | `me` | ALSO |
 | `mi` | EXC |
 | `mo` | CMPR |
-| `na` | NEC |
+| `na` | OBJ |
 | `ne` | NAME |
 | `ni` | HON.INTIM |
 | `no` | IMP |
@@ -995,13 +1001,13 @@
 | `ru` | INTS |
 | `sa` | HON.RESPECT |
 | `se` | PASS |
-| `si` | IPFV |
+| `si` | SBJ |
 | `so` | FUT |
 | `su` | OPT |
-| `te` | CESS |
+| `te` | PRED |
 | `ti` | REP |
 | `to` | PST |
-| `tu` | SBJ |
+| `tu` | CESS |
 
 ## preposition (27)
 

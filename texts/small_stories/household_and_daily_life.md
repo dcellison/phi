@@ -11,11 +11,11 @@ kelua shua. wheo lue phitura roe kolupe phialu thola.
 morning come. elder ABL well INS bucket water bring.
 (Morning comes. The elder brings water from the well with a bucket.)
 
-ha tholupi mua kelua ku nuroa nai.
+ha tholupi mua kelua na nuroa nai.
 PROX room LOC morning OBJ kitchen be.
 (In the morning this room is a kitchen.)
 
-lopia ku whu ki se kuremi napuro shireku. wheo phialu seluto nela ku lo phareme whelotu.
+lopia na whu ki se kuremi napuro shireku. wheo phialu seluto nela na lo phareme whelotu.
 child OBJ REL PFV PASS grind grain sift. elder water pour COORD OBJ PL ingredient mix.
 (The child sifts the grain that has been ground. The elder pours water and mixes the ingredients.)
 
@@ -31,7 +31,7 @@ pheralu pa lepa. whethate mua lerua sotira.
 rain INCH fall. laundry LOC exterior hang.
 (Rain begins to fall. The laundry hangs outside.)
 
-lopia kau tholupi whethate kolame. wheo pai moeli ku whethate sotira.
+lopia kau tholupi whethate kolame. wheo pai moeli na whethate sotira.
 child ALL room laundry carry. elder NEAR hearth OBJ laundry hang.
 (The child carries the laundry to the room. The elder hangs the laundry near the hearth.)
 
@@ -43,11 +43,11 @@ laundry DUR rain wait.
 ---
 
 ```
-phewhani shua. shia ku whomuri phemiru.
+phewhani shua. shia na whomuri phemiru.
 neighbor come. 3SG OBJ household visit.
 (A neighbor comes. They visit the household.)
 
-ha tholupi mua howhai ku nurome lokue nai.
+ha tholupi mua howhai na nurome lokue nai.
 PROX room LOC evening OBJ meal place be.
 (In the evening this room is a place for the meal.)
 
@@ -79,15 +79,15 @@ phewhani pholeni. lopia roe phurilo tomae phurewha.
 neighbor depart. child INS broom floor sweep.
 (The neighbor leaves. The child sweeps the floor with a broom.)
 
-whethate mua nosa ku kurathi nai. wheo ku lo whethaki nela ta whethamo lupaki.
+whethate mua nosa na kurathi nai. wheo na lo whethaki nela ta whethamo lupaki.
 laundry LOC now OBJ dry be. elder OBJ PL towel COORD one blanket fold.
 (The laundry is dry now. The elder folds the towels and one blanket.)
 
-wheo roe whilaru ku lopia whila temoe.
-elder INS comb OBJ child hair tend.
+wheo roe whilaru na lopia lea whila temoe.
+elder INS comb OBJ child GEN hair tend.
 (The elder tends the child's hair with a comb.)
 
-ha tholupi mua sherome ku nulae lokue nai. whethamo lopia tawhemi. lopia nulae. moeli hu sulae manolu.
+ha tholupi mua sherome na nulae lokue nai. whethamo lopia tawhemi. lopia nulae. moeli te sulae manolu.
 PROX room LOC night OBJ sleep place be. blanket child cover. child sleep. hearth PRED warm stay.
 (At night this room is a place for sleeping. A blanket covers the child. The child sleeps. The hearth stays warm.)
 ```

@@ -20,12 +20,12 @@ The verb's particles and manner descriptors precede it too:
 
 - **phao shelu to theo** — the parent read the book
 - **phao shelu so theo** — the parent will read the book
-- **phao shelu to si theo** — the parent was reading the book
+- **phao shelu to hu theo** — the parent was reading the book
 
 The verb remains **theo** in all three. Tense and aspect are separate words, and their fixed position makes the contrast audible before the action arrives.
 
 ## What the principle does
 
-Modifier-first order gives many relationships an early cue. **mua shelira** identifies a location before the forest enters the sentence; **to si theo** establishes past ongoing time before the act of reading. A listener can build those pieces in one familiar direction.
+Modifier-first order gives many relationships an early cue. **mua shelira** identifies a location before the forest enters the sentence; **to hu theo** establishes past ongoing time before the act of reading. A listener can build those pieces in one familiar direction.
 
 Ambiguity and revision remain. A noun can have several plausible roles until more of the clause arrives, words can have contextual senses, and a mistaken expectation may still need repair. The principle offers a stable route through the sentence. Learning to walk that route is simpler than being promised that it has no corners.

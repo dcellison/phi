@@ -11,8 +11,8 @@ kurisha to shua. moru to lepa. phao roe kerou moru to shiroka.
 storm PST come. wall PST fall. parent INS stone wall PST repair.
 (A storm came. The wall fell. The parent repaired the wall with stones.)
 
-misheko ha philo nia moru leko thalo.
-cat PROX day ON wall surface walk.
+misheko ha philo nia moru lea leko thalo.
+cat PROX day ON wall GEN surface walk.
 (Today the cat walks on the wall's surface.)
 
 re ha moru senao nai.
@@ -31,20 +31,20 @@ lu kirema kerou nai. moru phirae nai. lo newhu kerou mua moru nai.
 COND criterion stone be. wall different be. PL new stone LOC wall be.
 (If the criterion is stone, the wall is different. New stones are in the wall.)
 
-lu kirema moru kelitho nai. moru senao nai. moru mua senao lokue manolu. moru thepalu norui nai.
-COND criterion wall function be. wall same be. wall LOC same place stay. wall garden boundary be.
+lu kirema moru lea kelitho nai. moru senao nai. moru mua senao lokue manolu. moru thepalu lea norui nai.
+COND criterion wall GEN function be. wall same be. wall LOC same place stay. wall garden GEN boundary be.
 (If the criterion is the wall's function, the wall is the same. The wall stays in the same place. The wall is the garden's boundary.)
 
 ha ri sherewha telua nai. ha ri sherewha riso ma phiketu. senao mua kirema nai.
 PROX two claim accurate be. PROX two claim RECP NEG contradict. same LOC criterion be.
 (These two claims are accurate. These two claims do not contradict each other. Sameness is in a criterion.)
 
-lo miona nia moru leko ro thalo. kerou rohemi. ha rohemi harue ma nai.
-PL person ON wall surface HAB walk. stone wear down. PROX wear down damage NEG be.
+lo miona nia moru lea leko ro thalo. kerou rohemi. ha rohemi harue ma nai.
+PL person ON wall GEN surface HAB walk. stone wear down. PROX wear down damage NEG be.
 (People walk on the wall's surface habitually. The stone wears down. This wearing down is not damage.)
 
-rohemi thena luera thesori nai.
-wear down thing past evidence be.
+rohemi thena lea luera thesori nai.
+wear down thing GEN past evidence be.
 (Wearing down is evidence of the thing's past.)
 
 lu miona thena talome. thena tiu luera kire roke. whekai ha luera kire noetha ma nai.
@@ -59,8 +59,8 @@ thena whori phelu.
 thing mend hold.
 (The thing holds its mending.)
 
-whori mua thena luera nai. luera lue thena ma whepu.
-mend LOC thing past be. past ABL thing NEG go.
+whori mua thena lea luera nai. luera lue thena ma whepu.
+mend LOC thing GEN past be. past ABL thing NEG go.
 (The mending is in the thing's past. The past does not leave the thing.)
 
 moru roe whori ma harue.
@@ -71,8 +71,8 @@ thena rolia phelu. miona ha rolia ma loa.
 thing worth hold. person PROX worth NEG give.
 (The thing holds worth. A person does not give this worth.)
 
-soli miona whori ma sone. whekai ha sone thena rolia ma helui.
-SOME person mend NEG value. CONTR PROX value thing worth NEG change.
+soli miona whori ma sone. whekai ha sone thena lea rolia ma helui.
+SOME person mend NEG value. CONTR PROX value thing GEN worth NEG change.
 (Some people do not value the mending. However, this valuing does not change the thing's worth.)
 
 ha sherewha whakeru phelona.
@@ -99,36 +99,36 @@ whori nela pilewha senao ma nai.
 mend COORD make same NEG be.
 (Mending and making are not the same.)
 
-lu thena kelitho manolu. whori mua thena luera nai.
-COND thing function stay. mend LOC thing past be.
+lu thena lea kelitho manolu. whori mua thena lea luera nai.
+COND thing GEN function stay. mend LOC thing GEN past be.
 (If the thing's function remains, the mending is in the thing's past.)
 
 whekai ta thilou manolu. sua kirema kanu.
 CONTR one inquire stay. who criterion choose.
 (However, one question stays. Who chooses the criterion?)
 
-phao kerou kirema po kanu. sila moru kelitho kirema po kanu. lopia misheko lokue kirema po kanu.
-parent stone criterion POT choose. community wall function criterion POT choose. child cat place criterion POT choose.
+phao kerou kirema po kanu. sila moru lea kelitho kirema po kanu. lopia misheko lea lokue kirema po kanu.
+parent stone criterion POT choose. community wall GEN function criterion POT choose. child cat GEN place criterion POT choose.
 (The parent may choose the criterion of stone. The community may choose the criterion of the wall's function. The child may choose the criterion of the cat's place.)
 
-lo shia sherewha telua nai. moru mawha kirema loa.
-PL 3SG claim accurate be. wall NONE criterion give.
+lo shia lea lo sherewha telua nai. moru mawha kirema loa.
+PL 3SG GEN PL claim accurate be. wall NONE criterion give.
 (Their claims are accurate. The wall gives no criterion.)
 
 senao mua kirema nai. whekai rolia mua thena nai.
 same LOC criterion be. CONTR worth LOC thing be.
 (Sameness is in a criterion. However, worth is in the thing.)
 
-lao ha lo mia seu moru rolia kirema ma phelona.
-BECAUSE PROX PL 1SG DAT wall worth criterion NEG require.
+lao ha lo mia seu moru lea rolia kirema ma phelona.
+BECAUSE PROX PL 1SG DAT wall GEN worth criterion NEG require.
 (Because of this, we require no criterion for the wall's worth.)
 
 ta thilou manolu. lu lo miona riso ma nawho. sua kanu.
 one inquire stay. COND PL person RECP NEG agree. who choose.
 (One question stays. If people do not agree with each other, who chooses?)
 
-misheko ha thilou ma phelu. misheko nia moru leko thalo. moru misheko panoru.
-cat PROX inquire NEG hold. cat ON wall surface walk. wall cat support.
+misheko ha thilou ma phelu. misheko nia moru lea leko thalo. moru misheko panoru.
+cat PROX inquire NEG hold. cat ON wall GEN surface walk. wall cat support.
 (The cat holds no such question. The cat walks on the wall's surface. The wall supports the cat.)
 ```
 

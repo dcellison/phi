@@ -19,7 +19,7 @@ The module does not replace what Phi already says about community and shared lif
 | Participation and stance | `pawhela` participate, `shorema` contribute, `lesawhi` consent, `kanu` choose, `nawho` agree, `rilano` refuse, `kelomi` accept, `thekao` acknowledge, `ralu` free, `nawhea` respect |
 | Resources and distribution | `phelu` hold, `phowhe` share, `phanoi` portion, `loa` give, `howhela` receive, `phelona` require, `henoi` enough, `panuri` resource, `theula` all, `theli` each |
 | Values and reasoning | `thua` fair, `theloma` justice, `kolo` equal, `sone` value, `peloma` harmful, `serathi` principled, `sherewha` claim, `thesori` evidence, `remotha` reason, `kirema` criterion, `soneho` tradeoff, `manawhi` compromise |
-| Commitment and response | `seruni` commit, `thonai` responsible, `kanelu` err, `shiroka` repair, `talome` restore, `wharosha` reconcile, `tholira` forgive, `ka` cause, `na` necessity, `po` possibility |
+| Commitment and response | `seruni` commit, `thonai` responsible, `kanelu` err, `shiroka` repair, `talome` restore, `wharosha` reconcile, `tholira` forgive, `ka` cause, `ku` necessity, `po` possibility |
 | Information and change | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `shane` tell, `thekiro` write, `sirami` record, `siru` marker, `sano` know, `helui` change, and separately preserved source material |
 | Power and safety | `kawhera` coerce, `whepelo` retaliate |
 
@@ -131,7 +131,7 @@ mia seu thia ha sithora loatho.
 `kowhanu` is the continuing arrangement through which a group makes decisions, carries them into practice, and returns to them later. A council can take part in it; so can a neighbourhood assembly, rotating roles, or an informal custom. The noun saves a speaker from reciting the whole arrangement whenever the arrangement itself matters. Legitimacy remains a judgement. Representation and kindness need their own evidence.
 
 ```
-ha laenu kowhanu si helui.
+ha laenu kowhanu hu helui.
 PROX commons governance IPFV change.
 (The governance of this commons is changing.)
 ```

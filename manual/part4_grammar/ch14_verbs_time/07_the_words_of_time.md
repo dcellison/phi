@@ -150,7 +150,7 @@ A child asleep past sunrise raises three small questions in the house: are they 
 *tei nosa* is until now. Over an activity in progress it says still, and over a negated verb it says not yet.
 
 ```
-lopia tei nosa si nulae.
+lopia tei nosa hu nulae.
 child UNTIL now IPFV sleep.
 (The child is still sleeping.)
 ```
@@ -161,7 +161,7 @@ friend UNTIL now NEG arrive.
 (The friend has not arrived yet.)
 ```
 
-*phoe nosa* is before now, and with *ki* on the verb it says already. No longer looks back at a stop, so it is *te* placed in the past.
+*phoe nosa* is before now, and with *ki* on the verb it says already. No longer looks back at a stop, so it is *tu* placed in the past.
 
 ```
 mia phoe nosa ki nuola.
@@ -170,7 +170,7 @@ mia phoe nosa ki nuola.
 ```
 
 ```
-lopia mua ha whomu to te menui.
+lopia mua ha whomu to tu menui.
 child LOC PROX home PST CESS dwell.
 (The child no longer lives in this home.)
 ```

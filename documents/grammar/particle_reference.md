@@ -40,9 +40,9 @@ no lumani naphe.
 IMP family help.
 (Help the family.)
 ```
-**Tense**: a command carries none. Neither `to` nor `so` follows `no`, and a time phrase says when: `no pheo teku shemu whepu.` (Go soon.) Aspect particles, `hu`, voice, and `ma` may stand: `no ma whepu.` (Do not go.) `no lopia ka nulae.` (Put the child to sleep.) A command takes no modal: permission and need are statements (`thia po whepu.`, you may go).
+**Tense**: a command carries none. Neither `to` nor `so` follows `no`, and a time phrase says when: `no pheo teku shemu whepu.` (Go soon.) Aspect particles, `te`, voice, and `ma` may stand: `no ma whepu.` (Do not go.) `no lopia ka nulae.` (Put the child to sleep.) A command takes no modal: permission and need are statements (`thia po whepu.`, you may go).
 
-**The one addressed**: usually unsaid, so a lone phrase before the verb is the object. It may be spoken, as `thia` or `lo thia` standing first, and is then the subject: `no thia theo.` (You, read.) `no lo thia whepu.` (Go, all of you.) An object who is the one addressed takes `ku` (canon: *A command's lone phrase is the object*).
+**The one addressed**: usually unsaid, so a lone phrase before the verb is the object. It may be spoken, as `thia` or `lo thia` standing first, and is then the subject: `no thia theo.` (You, read.) `no lo thia whepu.` (Go, all of you.) An object who is the one addressed takes `na` (canon: *A command's lone phrase is the object*).
 
 **Source and frames**: a command claims nothing and takes no evidential. It does not stand inside `tha ... tho`: a reported command is quoted with `sha ... sho` or restated as what it laid on someone (canon: *A command is quoted or restated*).
 
@@ -51,7 +51,7 @@ IMP family help.
 **Position**: Sentence-initial only
 **Example**:
 ```
-lu thia naphe. mia ku towhe phaelo.
+lu thia naphe. mia na towhe phaelo.
 COND 2SG help. 1SG OBJ well feel.
 (If you help, I feel well.)
 ```
@@ -111,31 +111,31 @@ These particles appear **before the verb** and announce temporal, aspectual, evi
 
 **Tense > Aspect > Voice > Evidentiality > Modality > Negation**
 
-Each rank admits at most one particle per clause; the single ruled pairing is voice's `se ka`, the passive of a causative (canon, *One per rank*). The optional opener `hu` may take the tense place instead of `to` or `so`.
+Each rank admits at most one particle per clause; the single ruled pairing is voice's `se ka`, the passive of a causative (canon, *One per rank*). The optional opener `te` may take the tense place instead of `to` or `so`.
 
 ### The verb opener
 
-#### `hu` - Verb Phrase Opener (PRED)
+#### `te` - Verb Phrase Opener (PRED)
 **Function**: Announces that the verb phrase begins here; claims no time
-**Usage**: Optional. `hu` takes the first place in the Slot 1 stack, where `to` or `so` would stand, and never stands with either. Other Slot 1 particles follow it in their ranks. A word before it is an argument or an adjunct; an adjective after it gives the manner of the act.
+**Usage**: Optional. `te` takes the first place in the Slot 1 stack, where `to` or `so` would stand, and never stands with either. Other Slot 1 particles follow it in their ranks. A word before it is an argument or an adjunct; an adjective after it gives the manner of the act.
 **Example**:
 ```
-shia whelao hu thumela.
+shia whelao te thumela.
 3SG good PRED teach.
 (They teach goodness.)
 ```
 ```
-shia hu whelao thumela.
+shia te whelao thumela.
 3SG PRED good teach.
 (They teach well.)
 ```
 After a relative clause it keeps two verbs apart, and because it claims no time it also stands in a command or a purpose clause:
 ```
-mia whu thia to kealo hu theo.
+mia whu thia to kealo te theo.
 1SG REL 2SG PST create PRED read.
 (I read what you created.)
 ```
-**Note**: by sound `hu` is one vowel from `hi` and `ho`, later in the same stack, and one breath from `whu` (canon: *`hu` opens the verb phrase*).
+Listen for the vowel in `te` beside past `to`. Only `to` places the event in the past.
 
 ### Tense Particles
 
@@ -170,11 +170,11 @@ mia to ki shelomu.
 (I had understood.)
 ```
 
-#### `si` - Imperfective Aspect (IPFV)
+#### `hu` - Imperfective Aspect (IPFV)
 **Function**: Announces ongoing, progressive action — in mid-flow; habits take `ro`
 **Example**:
 ```
-mia si shelomu.
+mia hu shelomu.
 1SG IPFV understand.
 (I am understanding.)
 ```
@@ -188,15 +188,15 @@ mia pa shelomu.
 (I begin to understand / I am starting to understand.)
 ```
 
-#### `te` - Cessative Aspect (CESS)
+#### `tu` - Cessative Aspect (CESS)
 **Function**: Announces the ending of an action
 **Example**:
 ```
-mia te shelomu.
+mia tu shelomu.
 1SG CESS understand.
 (I stop understanding / I cease to understand.)
 ```
-**Note**: unmarked `te` is the stopping itself. A state that has ended, English no longer, has its stop in the past and takes `to te`: `lopia mua ha whomu to te menui.` (canon: *The small words compose*).
+**Note**: unmarked `tu` is the stopping itself. A state that has ended, English no longer, has its stop in the past and takes `to tu`: `lopia mua ha whomu to tu menui.` (canon: *The small words compose*).
 
 #### `ro` - Habitual Aspect (HAB)
 **Function**: Announces that the action recurs regularly or characteristically
@@ -230,9 +230,9 @@ Causative: mia lopia ka nulae.    (I make the child sleep.)
 Base:      thia nophi shelomu.      (You understand the story.)
 Causative: mia thia nophi ka shelomu. (I make you understand the story.)
 ```
-**Edges**: with three bare phrases before the verb, `ku` opens only the last. Where the causer and the one made to act are hard to tell apart, the caused event is said as a clause under `pilewha`: `phao tha lopia melu ku shelu theo tho pilewha.` (The parent has the child's friend read the book.) With a verb that takes no object, the one made to act takes `ku`: `wheo ku melu lopia ka nulae.` (The elder puts the friend's child to sleep.)
-**Manner**: a manner word after `ka` describes the verb it stands before, which is what the one made to act does: `mia ku lopia to ka sheramu whepu.` (I made the child go slowly.) How the causing was done goes outside the verb phrase: `mia roe sheramu keiro ku lopia to ka whepu.` (By a slow way I made the child go.)
-**Combinations**: the voice pair is fixed `se ka` (`lopia se ka nulae.`, the child is made to sleep). Under it the caused verb keeps its own object or complement, which `ku` may open (`lopia ku shelu se ka theo.`, the child is made to read the book); with modals, voice precedes modality (`ka na` must make, `ka po` can make); `ka ma` denies the causation itself.
+**Edges**: with three bare phrases before the verb, `na` opens only the last. Where the causer and the one made to act are hard to tell apart, the caused event is said as a clause under `pilewha`: `phao tha lopia lea melu na shelu theo tho pilewha.` (The parent has the child's friend read the book.) With a verb that takes no object, the one made to act takes `na`: `wheo na melu lea lopia ka nulae.` (The elder puts the friend's child to sleep.)
+**Manner**: a manner word after `ka` describes the verb it stands before, which is what the one made to act does: `mia na lopia to ka sheramu whepu.` (I made the child go slowly.) How the causing was done goes outside the verb phrase: `mia roe sheramu keiro na lopia to ka whepu.` (By a slow way I made the child go.)
+**Combinations**: the voice pair is fixed `se ka` (`lopia se ka nulae.`, the child is made to sleep). Under it the caused verb keeps its own object or complement, which `na` may open (`lopia na shelu se ka theo.`, the child is made to read the book); with modals, voice precedes modality (`ka ku` must make, `ka po` can make); `ka ma` denies the causation itself.
 
 ### Evidentiality Particles
 
@@ -321,7 +321,7 @@ An evidential gives the source of a claim, so it does not stand where nothing is
 
 A future event has not yet been witnessed, so `hi` has no source to claim beside `so`. A prediction from present signs takes `ke`, a forecast received from someone takes `ti`, and an expectation from the usual pattern takes `ho`: `pheralu so ho lepa.` (Rain will fall, I expect.)
 
-A speaker's own feeling is ordinarily unmarked: `mia ku siora phaelo.` (I feel joy.) An adjective state felt as its quality noun takes `ku`, since a bare adjective directly before the verb can be heard as manner (canon: *An adjective state may be felt as its quality noun*). `ke` or `ti` fits when the speaker reasons from bodily signs or repeats what someone else said about them. `hi` does not stand there: a feeling of one's own is felt and not witnessed, and the plain sentence already speaks at first hand. The same holds in a question put to the one who feels (`re thia kipona phaelo.`, do you feel pain?). `hi` stands for what a speaker saw of someone else: `shia kipona hi phaelo.`
+A speaker's own feeling is ordinarily unmarked: `mia na siora phaelo.` (I feel joy.) An adjective state felt as its quality noun takes `na`, since a bare adjective directly before the verb can be heard as manner (canon: *An adjective state may be felt as its quality noun*). `ke` or `ti` fits when the speaker reasons from bodily signs or repeats what someone else said about them. `hi` does not stand there: a feeling of one's own is felt and not witnessed, and the plain sentence already speaks at first hand. The same holds in a question put to the one who feels (`re thia kipona phaelo.`, do you feel pain?). `hi` stands for what a speaker saw of someone else: `shia kipona hi phaelo.`
 
 ### Modality Particles
 
@@ -334,11 +334,11 @@ mia po shelomu.
 (I can understand / I am able to understand.)
 ```
 
-#### `na` - Necessity Modal (NEC)
+#### `ku` - Necessity Modal (NEC)
 **Function**: Announces that the action is necessary or obligatory
 **Example**:
 ```
-mia na naphe.
+mia ku naphe.
 1SG NEC help.
 (I must help / I have to help.)
 ```
@@ -363,7 +363,7 @@ mia so ki po ma shelomu.
 
 **Modal negation conventions** (order is always modal-then-`ma`):
 - `po ma V` — cannot (the possibility is denied)
-- `na ma V` — must not (the necessity is to refrain)
+- `ku ma V` — must not (the necessity is to refrain)
 - `ka ma V` — the causation is denied (I did not make them V); making someone refrain takes its own verb or two clauses.
 - "Need not" (absence of obligation) is never expressed by reordering. Use the freedom periphrasis: `S lila V ralu nai` — "S is free as to V-ing": `thia lila whepu ralu nai` (you need not go).
 - "May not" (the negative is possible; also "not necessarily") is never expressed by reordering, and `ma po` is not licensed. Use the possibility frame: the negated clause inside `tha ... tho`, with `po` on the outer `nai`: `tha shia so ma shua tho po nai` (they may not come). English "may not" as refused permission is `po ma`.
@@ -372,11 +372,11 @@ mia so ki po ma shelomu.
 
 When multiple Slot 1 particles combine, they follow strict ordering:
 ```
-mia to si ke po ma shelomu.
+mia to hu ke po ma shelomu.
 1SG PST IPFV INFER POT NEG understand.
 (I was not able to be understanding [I infer].)
 ```
-Order: Tense (`to`/`so`) > Aspect (`ki`/`si`/`pa`/`te`/`ro`) > Voice (`se`/`ka`) > Evidentiality (`hi`/`ke`/`ti`/`ho`) > Modality (`po`/`na`) > Negation (`ma`)
+Order: Tense (`to`/`so`) > Aspect (`ki`/`hu`/`pa`/`tu`/`ro`) > Voice (`se`/`ka`) > Evidentiality (`hi`/`ke`/`ti`/`ho`) > Modality (`po`/`ku`) > Negation (`ma`)
 
 ### Pairs that a mishearing reverses
 
@@ -385,23 +385,23 @@ Four pairs of Slot 1 particles can make opposite claims from the same place, so 
 | Pair | Claims | What tells them apart |
 |---|---|---|
 | `to` / `so` | past / future | the first sound: a stop against a hiss |
-| `ki` / `si` | complete / in progress | the first sound: a stop against a hiss |
+| `ki` / `hu` | complete / in progress | both the onset and the vowel |
 | `hi` / `ho` | witnessed / assumed | the vowel: front and unrounded against back and rounded |
 | `ka` / `ke` | causative / inferential | the vowel: `a` against `e` |
 
-The opener `hu` adds one more pair to say with care: it is one vowel from `hi` and `ho`, so a mishearing adds or drops a source claim.
+The three forms at the head of the stack are `te`, `to` and `so`. Only one can appear there.
 
-`ka` and `ke` are the closest, and both can fit the same words. With a verb that takes no object, `ku` before the caused participant leaves only the causative reading:
+The difference between `ka` and `ke` is one vowel. In the next three sentences listen for the child. With `lea` the child is part of the subject. With `na` the child is the one I put to sleep.
 ```
 mia lopia to ka nulae.
 1SG child PST CAUS sleep.
 (I made the child sleep.)
 
-mia lopia to ke nulae.
-1SG child PST INFER sleep.
+mia lea lopia to ke nulae.
+1SG GEN child PST INFER sleep.
 (My child evidently slept.)
 
-mia ku lopia to ka nulae.
+mia na lopia to ka nulae.
 1SG OBJ child PST CAUS sleep.
 (I made the child sleep.)
 ```
@@ -417,25 +417,25 @@ The order of Slot 1 is fixed, and it is not a map of scope. Scope runs in three 
 | tense, evidential | `shia to ke whepu.` | They left, I infer. | evidential |
 | tense, modal | `mia to po naphe.` | I was able to help. | tense |
 | tense, negation | `mia to ma theo.` | I did not read. | tense |
-| aspect, voice | `mia ku lopia ro ka nulae.` | I regularly put the child to sleep. | aspect |
-| aspect, evidential | `shia to si ke whepu.` | They were leaving, I infer. | evidential |
-| aspect, modal | `thia te po hola.` | You can stop laughing. | modal |
+| aspect, voice | `mia na lopia ro ka nulae.` | I regularly put the child to sleep. | aspect |
+| aspect, evidential | `shia to hu ke whepu.` | They were leaving, I infer. | evidential |
+| aspect, modal | `thia tu po hola.` | You can stop laughing. | modal |
 | aspect, negation | `mia ki ma theo.` | I have not read. | negation |
 | voice, evidential | `shelu to se ti theo.` | The book was read, by report. | evidential |
-| voice, modal | `mia ku lopia ka na nulae.` | I must put the child to sleep. | modal |
-| voice, negation | `mia ku lopia ka ma nulae.` | I do not make the child sleep. | negation |
+| voice, modal | `mia na lopia ka ku nulae.` | I must put the child to sleep. | modal |
+| voice, negation | `mia na lopia ka ma nulae.` | I do not make the child sleep. | negation |
 | evidential, modal | `thia ho po naphe.` | You can help, I assume. | evidential |
 | evidential, negation | `shia to hi ma whepu.` | They did not leave, and I saw as much. | evidential |
-| modal, negation | `mia po ma thalo.` `thia na ma whepu.` | I cannot walk. You must not go. | negation over `po`, `na` over negation |
+| modal, negation | `mia po ma thalo.` `thia ku ma whepu.` | I cannot walk. You must not go. | negation over `po`, `ku` over negation |
 
 `ma` denies the event as the aspect before it has shaped it. That holds for all five aspects:
 
 | Form | Reading |
 |---|---|
 | `ki ma V` | has not done |
-| `si ma V` | is not doing |
+| `hu ma V` | is not doing |
 | `pa ma V` | does not begin to |
-| `te ma V` | does not stop |
+| `tu ma V` | does not stop |
 | `ro ma V` | it is not the habit to |
 
 Some meanings want a scope the stack does not give. Each has a settled way of being said:
@@ -452,83 +452,87 @@ Some meanings want a scope the stack does not give. Each has a settled way of be
 | make someone not do | a verb of its own, or two clauses |
 | a habit that belongs to the ones made to act | the aspect goes into a clause of its own (canon, *Aspect under `ka` describes the causing*) |
 | never or seldom, as a habit of not doing | a quantifier over time with the plain verb: `mia mawha thimu ha shane.` (I never tell this.) |
-| begin not to | `te`, since beginning not to do is stopping |
+| begin not to | `tu`, since beginning not to do is stopping |
 | stop not doing | `pa`, since that is beginning |
 | not yet | `tei nosa` with `ma`: `melu tei nosa ma kamo.` (The friend has not yet arrived.) |
-| no longer | `to te`: `lopia mua ha whomu to te menui.` (The child no longer lives in this house.) |
+| no longer | `to tu`: `lopia mua ha whomu to tu menui.` (The child no longer lives in this house.) |
 | a source denied | a clause of its own with a verb of perceiving: `mia ha to ma nila.` (I did not see this.) |
 
 ---
 
 ## Slot 2: Word-Level Particles
 
-These particles appear **immediately before** the specific word they modify (noun, verb, or adjective). When several modify the same word, wider relations stand earlier — `ku` or `tu` > `me`/`li` > `ha`/`ra` > `lo`/numerals > `ko` > `ru`/`la`/`pe`/`mi`/`mo` > word — modifier-first inside the phrase (canon, *Slot 2 nests*).
+These particles appear **immediately before** the specific word they modify (noun, verb, or adjective). When several modify the same word, wider relations stand earlier — `na` or `si` > `me`/`li` > `ha`/`ra` > `lo`/numerals > `ko` > `ru`/`la`/`pe`/`mi`/`mo` > word — modifier-first inside the phrase (canon, *Slot 2 nests*).
+
+### The genitive link
+
+`lea` (GEN) is a two-syllable relator inside a noun phrase. It follows a spoken possessor. A role opener comes before the whole group, as in `na mia lea ha serao shelu` (this old book of mine, as object). A first mention of a new kind can be a bare compound. See [Expressing possession](../../manual/part4_grammar/ch11_nouns/06_expressing_possession.md).
 
 ### Object
 
-#### `ku` - Object Opener (OBJ)
+#### `na` - Object Opener (OBJ)
 **Function**: Announces that the direct object begins here, or the complement before `nai` and `kelu`
-**Usage**: Optional wherever a subject is said, and needed when an object stands alone (canon: *The lone phrase is the subject*). `ku` stands at the outer edge of the object phrase, before `me` or `li` and before any possessor. Everything from `ku` to the Slot 1 stack, or to the verb when there is no stack, is the object; the subject, every adjunct, and in a causative the one made to act stand before it. Before `nai` or `kelu` the phrase it opens is the complement: `mia phao ku wherule nai` (my parent is a poet). One per clause.
+**Usage**: Optional wherever a subject is said, and needed when an object stands alone (canon: *The lone phrase is the subject*). `na` stands at the outer edge of the object phrase, before `me` or `li` and before any possessor. Everything from `na` to the Slot 1 stack, or to the verb when there is no stack, is the object; the subject, every adjunct, and in a causative the one made to act stand before it. Before `nai` or `kelu` the phrase it opens is the complement: `mia lea phao na wherule nai` (my parent is a poet). One per clause.
 **Example**:
 ```
-phao lopia ku shelu theo.
-parent child OBJ book read.
+phao lea lopia na shelu theo.
+parent GEN child OBJ book read.
 (The parent's child reads the book.)
 ```
 ```
-phao ku lopia shelu theo.
-parent OBJ child book read.
+phao na lopia lea shelu theo.
+parent OBJ child GEN book read.
 (The parent reads the child's book.)
 ```
 Before a clause's only phrase it marks an object whose subject is unsaid, and it works the same inside a relative clause:
 ```
-ku lopia to nila.
+na lopia to nila.
 OBJ child PST see.
 (It saw the child.)
 ```
-**Note**: a passive clause has no object to mark, apart from the passive of a causative (`se ka`), and `ku` never opens the object of a preposition. In a relative clause it may stand directly after a preposition whose own object is the gap, and it opens the direct object there as anywhere: `whu mia roe ku wholea kati kiru` (the chisel I cut the wood with). Before `nai` or `kelu` it opens the complement, as above. With no Slot 1 particle after it, a word directly before the verb belongs to the object (canon: *`ku` opens the object*).
+**Note**: a passive clause has no object to mark, apart from the passive of a causative (`se ka`), and `na` never opens the object of a preposition. In a relative clause it may stand directly after a preposition whose own object is the gap, and it opens the direct object there as anywhere: `whu mia roe na wholea kati kiru` (the chisel I cut the wood with). Before `nai` or `kelu` it opens the complement, as above. With no Slot 1 particle after it, a word directly before the verb belongs to the object (canon: *`na` opens the object*).
 
 ### Subject
 
-#### `tu` - Subject Opener (SBJ)
+#### `si` - Subject Opener (SBJ)
 **Function**: Announces that the subject begins here, and with it the clause
-**Usage**: Optional wherever a subject is said. `tu` stands before the first word of the subject phrase, at its outer edge. The subject is the first phrase of its clause, so only what opens that clause or stands ahead of it may come before `tu`: a Slot 0 word, a discourse marker, a vocative, a dependent clause or a `lao` or `shai` phrase, and the coordinator, relator, `whu`, or frame opener of a clause that is joined or embedded. It shows where the subject begins; `ku` or the Slot 1 stack shows where it ends. One per clause, and none in a command.
+**Usage**: Optional wherever a subject is said. `si` stands before the first word of the subject phrase, at its outer edge. The subject is the first phrase of its clause, so only what opens that clause or stands ahead of it may come before `si`: a Slot 0 word, a discourse marker, a vocative, a dependent clause or a `lao` or `shai` phrase, and the coordinator, relator, `whu`, or frame opener of a clause that is joined or embedded. It shows where the subject begins; `na` or the Slot 1 stack shows where it ends. One per clause, and none in a command.
 **Example**: after a dependent clause it shows where the main clause begins.
 ```
-pheo melu to kamo tu lo mia to nuola.
+pheo melu to kamo si lo mia to nuola.
 POST friend PST arrive SBJ PL 1SG PST eat.
 (After the friend arrived, we ate.)
 ```
 ```
-lao pheralu tu ruela whirua nai.
+lao pheralu si ruela whirua nai.
 BECAUSE rain SBJ path wet be.
 (Because of the rain, the path is wet.)
 ```
 Inside a relative clause it shows that the phrase left there is the subject, so the head is the object:
 ```
-whu tu mia nila miona shua.
+whu si mia nila miona shua.
 REL SBJ 1SG see person come.
 (The person I see is coming.)
 ```
-**Note**: `tu` and `ku` may stand in one clause: `tu phao ku lopia shelu theo.` (The parent reads the child's book.) By sound `tu` is one step from `ku` and from `ta` (canon: *`tu` opens the subject*).
+The two openers can share a clause. `si phao na lopia lea shelu theo.` (The parent reads the child's book.)
 
 ### Keeping a word from itself
 
-No Phi word stands directly beside itself (canon: *No word stands beside itself*). Where two phrases would bring the same word together, the opener of the second phrase stands between them: `tu` before a subject, `ku` before an object or complement, `hu` before the verb.
+No Phi word stands directly beside itself (canon: *No word stands beside itself*). Where two phrases would bring the same word together, the opener of the second phrase stands between them: `si` before a subject, `na` before an object or complement, `te` before the verb.
 ```
-whu naphe ku naphe howhela.
+whu naphe na naphe howhela.
 REL help OBJ help receive.
 (One who helps receives help.)
 
-whu tu whu mia lothea miona to kealo nophi mioru nai.
+whu si whu mia lothea miona to kealo nophi mioru nai.
 REL SBJ REL 1SG love person PST create story beautiful be.
 (The story that the person whom I love created is beautiful.)
 
-mia remo hu remo.
+mia remo te remo.
 1SG think PRED think.
 (I think a thought.)
 ```
-A pronoun that would repeat takes `miso` or `hia` in its second place, and kinship uses `tenere` (grandparent) in place of a stacked `phao`. Inside one phrase where no opener fits, the possessor moves into a relative clause with `phelu`: `whu mia melu phelu melu` (my friend's friend). "This is here" names its thing: `ha thena ha nai.` Where the head of a relative clause would repeat the clause's own verb as its event noun, a possessor says it instead: `phao kimopa mioru nai.` (The parent's photograph is beautiful.) Words quoted inside `sha … sho` or `she … sho` are the quoted speaker's and stand as they were said.
+A pronoun that would repeat takes `miso` or `hia` in its second place, and kinship uses `tenere` (grandparent) in place of a stacked `phao`. My friend's friend is `mia lea melu lea melu`. Each link tells us whose friend we mean. "This is here" names its thing: `ha thena ha nai.` Where the head of a relative clause would repeat the clause's own verb as its event noun, a possessor says it instead: `phao lea kimopa mioru nai.` (The parent's photograph is beautiful.) Words quoted inside `sha … sho` or `she … sho` are the quoted speaker's and stand as they were said.
 
 ### Number
 
@@ -714,7 +718,7 @@ DIST friend.
 (that friend)
 ```
 
-**Standing alone**: with no noun after them, `ha` and `ra` are this and that in any noun position (`ha mia kupela nai.`, this is my secret), `lo` makes the plural (`lo ha`, these), and before `nai` they are here and there (`mia ha nai.`, I am here). They are not the device for telling two people apart; that is `hia` (canon: *Predicative deictics*, *`ha` and `ra` stand alone as this and that*, *Lone `ha` and `ra` are not the device for two persons*).
+**Standing alone**: with no noun after them, `ha` and `ra` are this and that in any noun position (`ha na mia lea kupela nai.`, this is my secret), `lo` makes the plural (`lo ha`, these), and before `nai` they are here and there (`mia ha nai.`, I am here). They are not the device for telling two people apart; that is `hia` (canon: *Predicative deictics*, *`ha` and `ra` stand alone as this and that*, *Lone `ha` and `ra` are not the device for two persons*).
 
 Both also stand alone, with no noun after them: `ha` (this), `ra` (that), and with `lo` the plurals `lo ha` (these) and `lo ra` (those).
 
@@ -856,7 +860,7 @@ mia miso nila.
 1SG REFL see.
 (I see myself.)
 ```
-Beside the object position it stands after a preposition (`shia neo miso to nila.`, they looked in front of themself) and before a noun as its owner (`shia miso whomu to nila.`, they saw their own home). It never supplies the subject.
+Beside the object position it stands after a preposition (`shia neo miso to nila.`, they looked in front of themself) and before a noun as its owner (`shia miso lea whomu to nila.`, they saw their own home). It never supplies the subject.
 
 ### `riso` - Reciprocal Pronoun (RECP)
 **Function**: Announces mutual action between plural subjects
@@ -866,7 +870,7 @@ lo mia riso lothea.
 PL 1SG RECP love.
 (We love each other.)
 ```
-It also stands after a preposition (`lo miona lue riso to shonela.`, the people learned from each other) and as owner before the whole phrase it owns (`riso lo remo`, each other's thoughts). The subject must already be plural, by `lo`, a numeral, or coordination.
+It also stands after a preposition (`lo miona lue riso to shonela.`, the people learned from each other) and as owner before the whole phrase it owns (`riso lea lo remo`, each other's thoughts). The subject must already be plural, by `lo`, a numeral, or coordination.
 
 ### `hia` - The Other One (3ALT)
 **Function**: Names the third person or thing who is not the subject at hand
@@ -876,7 +880,7 @@ phao lopia to nila. hia to hola.
 parent child PST see. 3ALT PST laugh.
 (The parent saw the child. The child laughed.)
 ```
-Inside a clause with a third-person subject it is someone other than that subject, where `miso` would be the subject again: `shia hia whomu to nila.` (They saw the other one's home.) As a subject, or as the possessor inside the subject phrase, it is someone other than the subject of the sentence before, and the same holds in a dependent clause that stands before its main clause. As the subject of an embedded clause it is someone other than the subject of the clause around it: `ne sulae tha hia to whepu tho to haolu.` (Sulae said that the other one had left.)
+Inside a clause with a third-person subject it is someone other than that subject, where `miso` would be the subject again: `shia hia lea whomu to nila.` (They saw the other one's home.) As a subject, or as the possessor inside the subject phrase, it is someone other than the subject of the sentence before, and the same holds in a dependent clause that stands before its main clause. As the subject of an embedded clause it is someone other than the subject of the clause around it: `ne sulae tha hia to whepu tho to haolu.` (Sulae said that the other one had left.)
 
 It is never required. `shia` stays the unmarked word and leans on context, and `hia` is said when a listener could take `shia` for the wrong one. Once `hia` has been a subject, an unsaid subject or the next `shia` goes on with that one. It tells two apart: with a third in the scene, or where the subject at hand is not a third person, a name does the work. It takes `lo` for the plural and marks neither gender nor animacy (canon: *`hia` is the other one*, *When `hia` is said*).
 
@@ -887,8 +891,8 @@ It is never required. `shia` stays the unmarked word and leans on context, and `
 | Slot | Function | Examples |
 |------|----------|----------|
 | **0** | Sentence frame | `re`, `no`, `lu`, `lu he`, `su`, `pi` |
-| **1** | Verb phrase (Tense > Aspect > Voice > Evid > Modal > Neg) | `hu`, `to`, `so`, `ki`, `si`, `pa`, `te`, `ro`, `se`, `hi`, `ke`, `ti`, `ho`, `po`, `na`, `ka`, `ma` |
-| **2** | Word-level | `ku`, `tu`, `lo`, `nu`, `ko`, `mo`, `ha`, `ra`, `ne`, `sa`, `ni`, `le`, `ru`, `la`, `pe`, `mi`, `me`, `li` |
+| **1** | Verb phrase (Tense > Aspect > Voice > Evid > Modal > Neg) | `te`, `to`, `so`, `ki`, `hu`, `pa`, `tu`, `ro`, `se`, `hi`, `ke`, `ti`, `ho`, `po`, `ku`, `ka`, `ma` |
+| **2** | Word-level | `na`, `si`, `lo`, `nu`, `ko`, `mo`, `ha`, `ra`, `ne`, `sa`, `ni`, `le`, `ru`, `la`, `pe`, `mi`, `me`, `li` |
 
 **Note**: Complementizers (`whu`, `sha`/`sho`, `she`/`sho`, `tha`/`tho`, `phe`/`pho`) and vocative (`kona`) are not particles—see `complementizer_reference.md`.
 

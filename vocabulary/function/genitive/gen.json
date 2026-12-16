@@ -1,0 +1,32 @@
+{
+  "word": "lea",
+  "gloss": "GEN",
+  "ipa": "/ˈle̞.ä/",
+  "syllables": [
+    "le",
+    "a"
+  ],
+  "pos": "genitive",
+  "search_terms": [
+    "whose",
+    "possessive link",
+    "of"
+  ],
+  "description": "A friend hands you a book. In 'melu lea shelu', the friend's book, 'lea' ties the book to the friend. Whether the friend wrote it or borrowed it is still open.",
+  "articulatory_notes": "The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed true-mid front unrounded 'e'. Open central unrounded 'a' takes a syllable of its own, with no glide across the 'e.a' hiatus.",
+  "usage_notes": "Keep the description together after the link. In 'mia lea ha serao shelu' I point out an old book of mine. We can call any nest 'pelare whomu'. Say 'pelare lea whomu' when it matters whose home this is.",
+  "examples": [
+    {
+      "phi": "mia thia lea rilano thekao.",
+      "translation": "I acknowledge your refusal."
+    },
+    {
+      "phi": "phao na lopia lea shelu theo.",
+      "translation": "The parent reads the child's book."
+    },
+    {
+      "phi": "mia lea melu shua.",
+      "translation": "My friend comes."
+    }
+  ]
+}

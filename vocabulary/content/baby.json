@@ -20,7 +20,7 @@
       "translation": "The baby is asleep."
     },
     {
-      "phi": "phao ku mipi kolame.",
+      "phi": "phao na mipi kolame.",
       "translation": "The parent carries the baby."
     },
     {
@@ -28,7 +28,7 @@
       "translation": "This baby does not walk yet."
     },
     {
-      "phi": "newhu mipi mua lo mia whomu nai.",
+      "phi": "newhu mipi mua lo mia lea whomu nai.",
       "translation": "There is a newborn in our home."
     }
   ],

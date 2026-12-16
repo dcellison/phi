@@ -3,8 +3,8 @@
 `ne` introduces one Phi name token. The token may be a listed content word borne as a name or a productive lowercase onym of two, three, or four legal Phi syllables. Productive onyms duplicate no syllable that has an onset and gain no dictionary meaning merely by being chosen.
 
 ```
-mia nomei ne samira nai.
-1SG name NAME samira be.
+mia lea nomei ne samira nai.
+1SG GEN name NAME samira be.
 (My name is samira.)
 ```
 

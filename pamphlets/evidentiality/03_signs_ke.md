@@ -19,8 +19,8 @@ The first clause carries `ke`. The two observations stay unmarked because their 
 An observed absence can support an inference when the missing thing would ordinarily be present.
 
 ```
-melu to ke whepu. mia shia whiru ma nila.
-friend PST INFER go. 1SG 3SG basket NEG see.
+melu to ke whepu. mia shia lea whiru ma nila.
+friend PST INFER go. 1SG 3SG GEN basket NEG see.
 (I infer that the friend left. I do not see their basket.)
 ```
 

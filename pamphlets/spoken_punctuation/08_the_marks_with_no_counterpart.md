@@ -23,8 +23,8 @@ PL tree alive be. EXMP PROX tree grow.
 `shekoi` narrows to the case the speaker means:
 
 ```
-mia lo shiro lothea. shekoi mia ha serao shiro lothea.
-1SG PL tree love. SPEC 1SG PROX old tree love.
+mia lo shiro lothea. shekoi mia lea ha serao shiro lothea.
+1SG PL tree love. SPEC 1SG GEN PROX old tree love.
 (I love trees. Specifically I love this old tree.)
 ```
 

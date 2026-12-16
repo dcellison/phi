@@ -1,9 +1,9 @@
 {
-  "word": "hu",
+  "word": "te",
   "gloss": "PRED",
-  "ipa": "/ˈhu/",
+  "ipa": "/ˈt̪e̞/",
   "syllables": [
-    "hu"
+    "te"
   ],
   "slot": 1,
   "slot1_rank": "tense",
@@ -13,24 +13,24 @@
     "predicate marker",
     "verb phrase opener"
   ],
-  "description": "In 'shia whelao thumela' nothing says whether 'whelao' is what is taught or how the teaching goes. Predicate 'hu' says where the verb phrase begins: 'shia whelao hu thumela' is they teach goodness, and 'shia hu whelao thumela' is they teach well. It stands where 'to' (PST) or 'so' (FUT) would and claims no time of its own, so the present stays the unmarked reading. It is optional, and a speaker reaches for it when no other Slot 1 particle is there to show the edge.",
-  "articulatory_notes": "Unvoiced breath passes through the open glottis for 'h', and the syllable opens into high back rounded 'u'.",
-  "usage_notes": "'hu' is the first word of the Slot 1 stack and never stands with 'to' or 'so', which already open it. Aspect, voice, source, modal, and negative particles may follow it. Whatever stands before it is an argument or an adjunct, and an adjective after it gives the manner of the act. After a relative clause it keeps two verbs apart: 'mia whu thia to kealo hu theo' is I read what you created. Because it claims no time it also serves in a command and in a purpose clause after 'lila'. By sound it is one vowel from the source particles 'hi' (DIR) and 'ho' (ASSUM), which stand later in the same stack, and one breath from 'whu' (REL). It also parts a verb from the same word before it: 'mia remo hu remo' is I think a thought.",
+  "description": "How well do they teach? 'shia te whelao thumela' says they teach well. Move 'te' one word to the right and goodness is what they teach. The opener locates the start of the predicate without saying when the teaching happens.",
+  "articulatory_notes": "The tongue tip closes against the backs of the upper teeth for dental 't', and the syllable opens into true-mid front unrounded 'e'.",
+  "usage_notes": "Past 'to' and future 'so' already open the predicate. Where neither occurs, 'te' can precede the rest of the stack, even in a command. It also gives the ear a break between identical words in 'mia remo te remo', I think a thought.",
   "examples": [
     {
-      "phi": "shia hu whelao thumela.",
+      "phi": "shia te whelao thumela.",
       "translation": "They teach well."
     },
     {
-      "phi": "shia whelao hu thumela.",
+      "phi": "shia whelao te thumela.",
       "translation": "They teach goodness."
     },
     {
-      "phi": "mia whu thia to kealo hu theo.",
+      "phi": "mia whu thia to kealo te theo.",
       "translation": "I read what you created."
     },
     {
-      "phi": "no hu whelao thumela.",
+      "phi": "no te whelao thumela.",
       "translation": "Teach well."
     }
   ]

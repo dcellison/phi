@@ -99,10 +99,10 @@ The number-related alternatives are `[numeral] ([classifier]) [noun]`, `[quantif
 |---|---|---|
 | `shelu` | N | book or books |
 | `mioru shelu` | ADJ + N | beautiful book |
-| `mia shelu` | POSS + N | my book |
+| `mia lea shelu` | POSS + N | my book |
 | `ri shelu` | NUM + N | two books |
 | `ri themo shelu` | NUM + CLF + N | two books, classified as objects |
-| `mia ha serao shelu` | POSS + DEM + ADJ + N | this old book of mine |
+| `mia lea ha serao shelu` | POSS + DEM + ADJ + N | this old book of mine |
 | `theula melu` | QUANT + N | all friends |
 
 Modifiers precede what they modify, and only unquantified plurality uses `lo`.

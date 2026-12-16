@@ -32,11 +32,11 @@ An unmarked assertion names no source. It is not hidden `hi`, and it is not weak
 
 ### Error 5: confusing an ongoing event with a habit
 
-**Wrong for a recurring pattern:** `misheko si nulae.`
+**Wrong for a recurring pattern:** `misheko hu nulae.`
 
 **Right:** `misheko ro nulae.`
 
-`si` presents one sleeping event in progress. `ro` presents sleep as a recurring pattern. Neither says that sleeping is the cat's permanent nature, and `ro` does not mean always.
+`hu` presents one sleeping event in progress. `ro` presents sleep as a recurring pattern. Neither says that sleeping is the cat's permanent nature, and `ro` does not mean always.
 
 ### Error 6: treating passive voice as proof of evasion
 

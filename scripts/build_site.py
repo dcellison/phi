@@ -11,6 +11,7 @@ import re
 import shutil
 from pathlib import Path
 
+import phi_editions
 import name_forms
 import tengwar
 
@@ -4303,6 +4304,16 @@ def text_certification_mark(href=None):
     )
 
 
+def edition_note(repo_path):
+    if str(repo_path) not in phi_editions.EARLIER:
+        return ""
+    return (
+        '<p class="text-edition">In this edition possessors stand beside their nouns. '
+        'Read <b>tu</b> as subject, <b>ku</b> as object and <b>hu</b> as predicate. '
+        '<b>si</b> means in progress, <b>te</b> means stopping and <b>na</b> means must.</p>'
+    )
+
+
 def certified_text_mark(repo_path, href=None):
     """Return a mark only when the process register certifies this document."""
     if not is_certified_translation(repo_path):
@@ -5044,6 +5055,7 @@ def apply_text_editorial(body, source, repo_path, treatment):
     {texts_motif(treatment["motif"])}
   </div>
   <div class="text-title-tengwar" aria-hidden="true">{tengwar_title}</div>
+  {edition_note(repo_path)}
 </header>""".strip()
     body = body[:heading.start()] + header + body[heading.end():]
 
@@ -5374,7 +5386,7 @@ for work_index, work in enumerate(TEXTS):
         )
         rendered = rendered.replace(
             "</h1>",
-            f'</h1>\n<p class="text-method">{work["method"]}{certification}</p>',
+            f'</h1>\n<p class="text-method">{work["method"]}{certification}</p>{edition_note(repo_path)}',
             1,
         )
     (TEXTS_OUT / f"{stem}.html").write_text(
@@ -5536,6 +5548,7 @@ def apply_news_chapter_editorial(body, source, chapter, book):
     {texts_motif(book["motif"])}
   </div>
   <div class="text-title-tengwar" aria-hidden="true">{tengwar_title}</div>
+  {edition_note(repo_path)}
 </header>""".strip()
     body = body[:heading.start()] + header + body[heading.end():]
 

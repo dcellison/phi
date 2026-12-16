@@ -108,8 +108,8 @@ The gap is in subject position: the story is what does the saying. `tho` closes 
 ### Containing `sha`/`sho`
 
 ```
-whu sha mia so shua sho to haolu miona mia melu nai
-REL QUOT.COMP 1SG FUT come QUOT.COMP.CLOSE PST speak person 1SG friend be
+whu sha mia so shua sho to haolu miona mia lea melu nai
+REL QUOT.COMP 1SG FUT come QUOT.COMP.CLOSE PST speak person 1SG GEN friend be
 (The person who said "I will come" is my friend.)
 ```
 
@@ -118,7 +118,7 @@ The quotation sits inside the relative clause. The quoted words are preserved ex
 ### Containing `phe`/`pho`
 
 ```
-whu phe shia so shua pho ma sano miona si remo
+whu phe shia so shua pho ma sano miona hu remo
 REL INT.COMP 3SG FUT come INT.COMP.CLOSE NEG know person IPFV think
 (The person who doesn't know whether they will come is still thinking.)
 ```
@@ -195,23 +195,23 @@ Note the pronoun shift: inside indirect speech, "I" becomes "they."
 
 ## Possessed nouns inside relative clauses
 
-Possession is bare juxtaposition, the possessor standing directly before the possessed noun. Inside a relative clause, nothing changes:
+Inside a relative clause the link `lea` follows its possessor just as it does in the main clause.
 
 ```
-whu mia shelu to theo miona ha nai
-REL 1SG book PST read person PROX be
+whu na mia lea shelu to theo miona ha nai
+REL OBJ 1SG GEN book PST read person PROX be
 (The person who read my book is here.)
 ```
 
-"My book" (`mia shelu`) is the clause's object; the head `miona` is the one who read it.
+"My book" (`mia lea shelu`) is the clause's object; the head `miona` is the one who read it.
 
 ```
-mia whu mia mua shia peloru to nila thepalu sano
-1SG REL 1SG LOC 3SG flower PST see garden know
+mia whu mia mua na shia lea peloru to nila thepalu sano
+1SG REL 1SG LOC OBJ 3SG GEN flower PST see garden know
 (I know the garden where I saw their flower.)
 ```
 
-Here the possessed phrase `shia peloru` ("their flower") is the object, and the `mua` whose object never arrives marks the oblique gap that the head `thepalu` fills.
+Here the possessed phrase `shia lea peloru` ("their flower") is the object, and the `mua` whose object never arrives marks the oblique gap that the head `thepalu` fills.
 
 ## Complex real-world example
 

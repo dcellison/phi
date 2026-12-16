@@ -4,7 +4,7 @@ The technical vocabulary used in this manual, in plain language, with the Phi fe
 
 **analytic language**: A language in which words never change form: no conjugations, no declensions, no endings. All grammatical meaning comes from word order and separate particles. Phi is strictly analytic; a word learned once is learned whole.
 
-**aspect**: How an action unfolds in time, as distinct from *when* it happens (tense). Phi's five aspects: perfective `ki` (completed whole), imperfective `si` (ongoing), inchoative `pa` (beginning), cessative `te` (ending), habitual `ro` (recurring).
+**aspect**: How an action unfolds in time, as distinct from *when* it happens (tense). Phi's five aspects: perfective `ki` (completed whole), imperfective `hu` (ongoing), inchoative `pa` (beginning), cessative `tu` (ending), habitual `ro` (recurring).
 
 **causative**: A construction meaning *to make someone do something*. Phi's `ka`: the causer becomes subject, the one caused to act becomes object (`mia lopia ka nulae` — I make the child sleep).
 
@@ -75,7 +75,7 @@ Click or hover on a row for a longer explanation of that gloss.
 | ASSUM | ho | assumed | Marks that the speaker is assuming or supposing something rather than knowing it, one of Phi's four evidentials alongside `hi` (witnessed), `ke` (inferred), and `ti` (told). |
 | ATTEN | la | attenuator | The attenuator: slightly, a little. `la sulae` is slightly warm. Denying the quality outright is `ma`. |
 | CAUS | ka | causative | The causative: the one who causes an action becomes the subject, and the original subject becomes the object. `lopia nulae` (the child sleeps) becomes `mia lopia ka nulae` (I make the child sleep). |
-| CESS | te | cessative | The aspect for an action's ending: `mia te shelomu` is I stop understanding. |
+| CESS | tu | cessative | The aspect for an action's ending: `mia tu shelomu` is I stop understanding. |
 | CMPR | mo | comparative | The comparative marker, paired with `sheo` (than): `tomora sheo shiro mo raelu nai` is the mountain is taller than the tree. |
 | COM | nua | with (company) | Accompaniment: shared presence rather than tool. `nua melu` is with a friend; the chisel you cut with takes `roe` instead. |
 | CONC | shai | although | The concessive relator: the clause it introduces runs contrary to what follows, and the main clause delivers what happened anyway. |
@@ -93,7 +93,7 @@ Click or hover on a row for a longer explanation of that gloss.
 | EXMP | phisu | for example | The discourse marker that steps from the general to a concrete case: what follows illustrates what was just said. |
 | FOC | ko | focus | Marks emphatic focus on one element of the sentence: `mia ko lothea shelomu` singles out love, not other things, as what is understood. |
 | FUT | so | future | The future tense particle. Present tense carries no particle at all. |
-| HAB | ro | habitual | The aspect for a recurring or characteristic action, distinct from `si` (mid-flow, happening now): `mia ro theo` is I read regularly. |
+| HAB | ro | habitual | The aspect for a recurring or characteristic action, distinct from `hu` (mid-flow, happening now): `mia ro theo` is I read regularly. |
 | HON.INTIM / HON.RESPECT / HON.ROLE | ni, sa, le | honorifics | Three word-level particles standing between `ne` and a name. `ni` marks deep personal bonds of love, family, or friendship; `sa` marks respect for mentors, elders, and wisdom holders; `le` acknowledges a current service role. They announce relationship, never rank. |
 | HUM.CLF | himo | people classifier | The optional classifier for people: `ta himo melu` is one friend explicitly classified as a person. The category is audible, but respect depends on use and context. |
 | IMP | no | imperative | The imperative marker, announcing a command or request. |
@@ -103,14 +103,15 @@ Click or hover on a row for a longer explanation of that gloss.
 | INT.COMP | phe | embedded question (opener) | Opens any embedded question, whether yes/no or content. It always closes with `pho`. |
 | INT.COMP.CLOSE | pho | embedded question (closer) | Closes a `phe` clause, marking where the embedded question ends so the main verb can follow without ambiguity. |
 | INTS | ru | intensifier | The intensifier: very, truly. `ru whelao` is very good. |
-| IPFV | si | imperfective | The aspect for action in progress, mid-flow, right now, distinct from `ro` (habitual). |
+| IPFV | hu | imperfective | The aspect for action in progress, mid-flow, right now, distinct from `ro` (habitual). |
 | IRR | he | irrealis | Paired with `lu` as `lu he`, an unreal or counterfactual conditional, for a condition that did not or cannot hold. |
 | LIFE.CLF | lipha | living-thing classifier | The optional classifier for non-human living beings, living parts, and forms treated as life in waiting. |
 | LOC | mua | in/at | In, at, inside, marking where an action happens. It is never a motion endpoint itself; going toward a destination uses `kau`. |
 | NAME | ne | proper-name token | Announces that the following Phi token is a proper designation. The token may be a content word or a productive Phi-form onym of two, three, or four syllables with no lexicon meaning. |
-| NEC | na | necessity | Marks that an action is necessary or obligatory: `mia na naphe` is I must help. |
+| NEC | ku | necessity | Marks that an action is necessary or obligatory: `mia ku naphe` is I must help. |
 | NEG | ma | negation | Negation. It always comes last in a stack of Slot 1 particles, after tense, aspect, voice, evidentiality, and modality. |
-| OBJ | ku | object opener | Opens the direct object phrase. Optional where a subject is said, and needed when an object stands alone: `phao lopia ku shelu theo` is the parent's child reads the book, and `phao ku lopia shelu theo` is the parent reads the child's book. |
+| GEN | lea | genitive link | Joins a possessor to the whole phrase that follows. |
+| OBJ | na | object opener | Opens the direct object phrase. Optional where a subject is said, and needed when an object stands alone: `phao lea lopia na shelu theo` is the parent's child reads the book, and `phao na lopia lea shelu theo` is the parent reads the child's book. |
 | OPT | su | optative | Announces a wish, hope, or prayer: `su sila towhe nai` is may the community be well. |
 | ORD | nu | ordinal | Marks that the numeral before a noun gives its position, not its quantity: `nu ta lopia` is the first child, not one child. |
 | PASS | se | passive | The passive voice, promoting the object of an action to subject: `mia nophi kealo` (I create the story) becomes `nophi se kealo` (the story is created). |

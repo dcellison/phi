@@ -1,11 +1,11 @@
 {
   "contract": "lexicon-prose-v1",
-  "total": 1370,
+  "total": 1371,
   "states": {
     "legacy": 0,
     "partial": 0,
     "dual": 0,
-    "target": 1370
+    "target": 1371
   },
   "by_kind": {
     "content": {
@@ -18,12 +18,12 @@
       }
     },
     "function": {
-      "total": 119,
+      "total": 120,
       "states": {
         "legacy": 0,
         "partial": 0,
         "dual": 0,
-        "target": 119
+        "target": 120
       }
     },
     "interjection": {
@@ -37,10 +37,10 @@
     }
   },
   "fields": {
-    "articulatory_notes": 1370,
-    "examples": 1370,
-    "search_terms": 1251,
-    "usage_notes": 1201,
+    "articulatory_notes": 1371,
+    "examples": 1371,
+    "search_terms": 1252,
+    "usage_notes": 1202,
     "sound_symbolism": 195,
     "pillars": 775,
     "concept": 0,

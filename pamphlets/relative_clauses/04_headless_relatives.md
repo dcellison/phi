@@ -261,7 +261,7 @@ mia whu thia to haolu shelomu.
 1SG REL 2SG PST speak understand.
 (I understand what you said.)
 
-whu thia to haolu ruka nai. mia si shelomu.
+whu thia to haolu ruka nai. mia hu shelomu.
 REL 2SG PST speak complex be. 1SG IPFV understand.
 (What you said is complex. I am coming to understand.)
 ```

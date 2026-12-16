@@ -50,7 +50,7 @@ They do not change for number. The surrounding noun phrase supplies singular or 
 
 Either word can stand alone, with no noun after it, as *this* or *that*:
 
-**ha mia themoka nai.** — This is my treasure.
+**ha na mia lea themoka nai.** — This is my treasure.
 
 For more than one, the lone deictic takes **lo** the way the pronouns do: **lo ha** (these), **lo ra** (those), a plural pointing that names no class. Once the conversation has established a group of bricks, a speaker could say:
 

@@ -4,15 +4,15 @@ Two tenses, five views, and one fixed order: tense first, aspect second. That is
 
 | Combination | Gloss | Ordinary English |
 |---|---|---|
-| `to si` | PST IPFV | was doing |
+| `to hu` | PST IPFV | was doing |
 | `to ki` | PST PFV | had done |
 | `to pa` | PST INCH | began doing |
-| `to te` | PST CESS | stopped doing |
+| `to tu` | PST CESS | stopped doing |
 | `to ro` | PST HAB | did habitually then |
-| `so si` | FUT IPFV | will be doing |
+| `so hu` | FUT IPFV | will be doing |
 | `so ki` | FUT PFV | will have done |
 | `so pa` | FUT INCH | will begin doing |
-| `so te` | FUT CESS | will stop doing |
+| `so tu` | FUT CESS | will stop doing |
 | `so ro` | FUT HAB | will do habitually |
 
 Read the left column aloud once. Every pair is two syllables, and the rhythm never changes: the pointing word, then the focusing word, then the verb. English needs auxiliaries, participles, and a drawer of irregular forms to cover this table. Phi covers it with seven sounds and one rule of order.
@@ -28,7 +28,7 @@ PL bird PST INCH sing.
 ```
 
 ```
-phao moru to si shiroka.
+phao moru to hu shiroka.
 parent wall PST IPFV repair.
 (The parent was repairing the wall.)
 ```
@@ -40,7 +40,7 @@ mia napa to ki pharelo.
 ```
 
 ```
-lopia to te whilie.
+lopia to tu whilie.
 child PST CESS play.
 (The child stopped playing.)
 ```
@@ -52,7 +52,7 @@ Dawn's onset, midmorning's flow, the loaf already done by the time the story loo
 Each clause takes one tense at most and one view at most. An account that needs two views, the singing began and then flowed on, takes two clauses, each one clean:
 
 ```
-shia to pa meliho. shia to si meliho.
+shia to pa meliho. shia to hu meliho.
 3SG PST INCH sing. 3SG PST IPFV sing.
 (They began to sing. They were singing.)
 ```
@@ -63,4 +63,4 @@ Two small sentences, each making exactly one claim, and the sequence between the
 
 Build all ten combinations with `shia` and `meliho`, and speak each one aloud.
 
-Answers: `shia to si meliho.` `shia to ki meliho.` `shia to pa meliho.` `shia to te meliho.` `shia to ro meliho.` `shia so si meliho.` `shia so ki meliho.` `shia so pa meliho.` `shia so te meliho.` `shia so ro meliho.` Ten sentences, one unchanged verb. When the row and the meaning arrive together without translation, the table is yours.
+Answers: `shia to hu meliho.` `shia to ki meliho.` `shia to pa meliho.` `shia to tu meliho.` `shia to ro meliho.` `shia so hu meliho.` `shia so ki meliho.` `shia so pa meliho.` `shia so tu meliho.` `shia so ro meliho.` Ten sentences, one unchanged verb. When the row and the meaning arrive together without translation, the table is yours.

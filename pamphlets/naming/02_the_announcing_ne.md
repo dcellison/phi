@@ -19,46 +19,46 @@ NAME sulae PROX NEG be.
 That is the first name in the book, spoken about an absence, which is a quiet proof of what `ne` does: it can summon a person into a sentence who is not even in the room. When she finally arrives, the introduction formula does the honors:
 
 ```
-melu shua. melu nomei ne sulae nai.
-friend come. friend name NAME sulae be.
+melu shua. melu lea nomei ne sulae nai.
+friend come. friend GEN name NAME sulae be.
 (A friend comes. The friend's name is sulae.)
 ```
 
 ### Introducing and asking
 
-The formula generalizes the way everything in Phi generalizes: swap the possessor, keep the shape. `[whose] nomei ne [name atom] nai.`
+The formula generalizes the way everything in Phi generalizes: swap the possessor, keep the shape. `[whose] lea nomei ne [name atom] nai.`
 
 ```
-mia nomei ne keruko nai.
-1SG name NAME keruko be.
+mia lea nomei ne keruko nai.
+1SG GEN name NAME keruko be.
 (My name is keruko.)
 
-mia nomei ne samira nai.
-1SG name NAME samira be.
+mia lea nomei ne samira nai.
+1SG GEN name NAME samira be.
 (My name is samira.)
 
-thia nomei hina nai.
-2SG name what be.
+thia lea nomei hina nai.
+2SG GEN name what be.
 (What is your name?)
 ```
 
-The question puts `hina` exactly where the answer will stand, as chapter 10 §5 teaches: the shape of the question already sketches the shape of the reply. Soften it with `pi` at the front when the person is a stranger: `pi thia nomei hina nai.`
+The question puts `hina` exactly where the answer will stand, as chapter 10 §5 teaches: the shape of the question already sketches the shape of the reply. Soften it with `pi` at the front when the person is a stranger: `pi thia lea nomei hina nai.`
 
 ### A name owns things
 
-Phi's possessor stands before the possessed (`mia lohau`, my dog), and names take their turn in that pattern like any word. This means `ne` sometimes settles more than proper reference:
+In `mia lea lohau`, my dog, a name can take the place of `mia`. The link comes after the complete name.
 
 ```
 keruko lopha
 sturdy vessel
 (a sturdy vessel)
 
-ne keruko lopha
-NAME keruko vessel
+ne keruko lea lopha
+NAME keruko GEN vessel
 (keruko's vessel)
 ```
 
-One particle is the whole distance between a well-made pot and somebody's property. When you read formal Phi, this is why the announcements never lapse: with adjectives walking around as names, `ne` is what keeps every phrase honest about whether it describes or belongs.
+`ne` tells us that `keruko` is a name. `lea` connects that name with the vessel. We still have to ask who made it.
 
 ### The words keep working
 
@@ -100,7 +100,7 @@ For each pair, say both meanings aloud, then name what the particle settled.
 
 ```
 1. moli haolu.          /  ne moli haolu.
-2. keruko lopha nai.    /  ne keruko lopha nai.
+2. keruko lopha nai.    /  ne keruko lea lopha nai.
 3. mia thinoe nila.     /  mia ne thinoe nila.
 ```
 

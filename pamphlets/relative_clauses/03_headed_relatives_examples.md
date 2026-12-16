@@ -21,8 +21,8 @@ REL LOC forest be path beautiful be
 ```
 
 ```
-whu to shua miona mia melu nai
-REL PST come person 1SG friend be
+whu to shua miona mia lea melu nai
+REL PST come person 1SG GEN friend be
 (The person who came is my friend.)
 ```
 
@@ -39,16 +39,16 @@ REL grow flower beautiful be
 ```
 
 ```
-whu mioru nai whomu mia whomu nai
-REL beautiful be home 1SG home be
+whu mioru nai whomu mia lea whomu nai
+REL beautiful be home 1SG GEN home be
 (The home that is beautiful is my home.)
 ```
 
 ### With tense particles
 
 ```
-whu to naphe miona mia melu nai
-REL PST help person 1SG friend be
+whu to naphe miona mia lea melu nai
+REL PST help person 1SG GEN friend be
 (The person who helped is my friend.)
 ```
 
@@ -73,7 +73,7 @@ REL HAB teach person wise be
 ```
 
 ```
-whu si thuroa shiro whalo nai
+whu hu thuroa shiro whalo nai
 REL IPFV grow tree large be
 (The tree that is growing is large.)
 ```
@@ -189,8 +189,8 @@ REL 3SG LOC be home large be
 ```
 
 ```
-whu mia mua to nulae whomu mia whomu nai
-REL 1SG LOC PST sleep home 1SG home be
+whu mia mua to nulae whomu mia lea whomu nai
+REL 1SG LOC PST sleep home 1SG GEN home be
 (The home that I slept in is my home.)
 ```
 
@@ -205,8 +205,8 @@ REL 1SG DAT PST speak person PROX be
 ```
 
 ```
-whu shia seu peloru to loa miona mia melu nai
-REL 3SG DAT flower PST give person 1SG friend be
+whu shia seu peloru to loa miona mia lea melu nai
+REL 3SG DAT flower PST give person 1SG GEN friend be
 (The person to whom they gave a flower is my friend.)
 ```
 
@@ -313,8 +313,8 @@ mia whu mia to nila mioru serao shelu lothea
 The order is: [relative clause] + [adjectives] + [noun]
 
 ```
-whu thuroa whalo mioru shiro mia shiro nai
-REL grow large beautiful tree 1SG tree be
+whu thuroa whalo mioru shiro mia lea shiro nai
+REL grow large beautiful tree 1SG GEN tree be
 (The large beautiful tree that grows is my tree.)
 ```
 

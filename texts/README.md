@@ -8,6 +8,10 @@ The two directions are written at different times. First, the translator carries
 
 Short works each have one Markdown file. A collection gets its own directory and catalogue, so separate works can stay together without pretending to be chapters: one author's selections, or a set of short originals. A book also gets a directory, where its chapter sequence and shared source witness stay together. The `sources/` directory holds source witnesses for the ungrouped works.
 
+## Reading the translations
+
+In the translations marked D243 in the [register](../project/translation_process_status.json), the possessor sits next to its noun. The three openers are `tu` for a subject, `ku` for an object and `hu` for a predicate. In those editions `si` gives an action in progress, `te` its stopping and `na` a necessity. The gloss under each line follows the edition you are reading.
+
 ## Short works
 
 | Work | Method | Coverage | Text |
