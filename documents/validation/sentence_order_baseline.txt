@@ -22,7 +22,7 @@
 # PHL005  a lu condition and its consequence are both past and neither carries
 #         ro. lu states an open condition or a habit; one past occasion takes
 #         pheo or whau. The sentence stands when the condition is truly open.
-# PHL006  ku or passive se stands with a verb entered as intransitive, which
+# PHL006  na or passive se stands with a verb entered as intransitive, which
 #         takes an object only through ka. Either the clause needs ka or the
 #         entry's valency is wrong.
 # PHL007  a word stands directly beside itself. Canon bars it. Every line with
@@ -114,9 +114,7 @@ PHL002	koma	texts/news_from_nowhere/chapter_06.md	1	shia menoa pheo teku shemu r
 PHL002	koma	texts/velveteen_rabbit.md	1	shia koma thue phae to whepu.
 PHL002	korua	texts/velveteen_rabbit.md	1	lo shia lo keli korua pheo soli thimu to hamure.
 PHL002	kulo	texts/news_from_nowhere/chapter_05.md	1	mia tha mia ne kulo seu ra phelui luseri ma lilea tho to kanu.
-PHL002	manuwhe	documents/evaluation/peace_linguistics_vocabulary_audit.md	1	miona ri manuwhe roe telui riso palo.
 PHL002	manuwhe	texts/news_from_nowhere/chapter_06.md	1	shai theula thena to ki nai mia manuwhe muo mia whethalu lirupa to whepu.
-PHL002	manuwhe	vocabulary/content/rhythm.json	1	miona ri manuwhe roe telui riso palo.
 PHL002	melu	texts/news_from_nowhere/chapter_02.md	1	mia newhu melu mua ra shemu roe nulo remo to haolu.
 PHL002	mia	texts/news_from_nowhere/chapter_03.md	1	lu thia mia tari remo ka ma sano nela thia mia muo thia newhu mioru sano ka ma whepu.
 PHL002	mia	texts/news_from_nowhere/chapter_03.md	1	mia tha shia mia phea la shelu riola miona nila tho sano.
@@ -127,7 +125,7 @@ PHL002	miona	texts/news_from_nowhere/chapter_05.md	1	shia phirae miona seu phe r
 PHL002	miona	texts/news_from_nowhere/chapter_05.md	1	whekai mia lumani miona seu thia ha so mo solae.
 PHL002	mirae	texts/gibran/on_giving.md	1	thoepa phiora noe ha lo miona lo mirae tiu muila seniku.
 PHL002	mirae	texts/news_from_nowhere/chapter_04.md	1	shai mia lo mirae lue shia to rato mia shia to hea.
-PHL002	mueta	texts/a_second_way_for_water.md	1	lo miona soli mueta nia shoeka shuna to thinu.
+PHL002	mueta	texts/a_second_way_for_water.md	1	lo miona soli mueta nia shoeka lea shuna to thinu.
 PHL002	mueta	texts/a_second_way_for_water.md	1	lo shia soli mueta leo phialu to thinu.
 PHL002	nomei	texts/news_from_nowhere/chapter_05.md	1	mia ra lorima nomei roe kapura to haolu.
 PHL002	nophae	texts/velveteen_rabbit.md	1	lo shia nophae sui theula ha shemu to tiripe.
@@ -142,13 +140,11 @@ PHL002	phemi	texts/news_from_nowhere/chapter_03.md	1	lo mia phemi seu thia nela 
 PHL002	phewhani	texts/news_from_nowhere/chapter_02.md	1	mia phewhani mua ha lokue kamo lokue to ki lorima.
 PHL002	remo	texts/news_from_nowhere/chapter_05.md	1	lo shia lo remo seu sheloi riola loa.
 PHL002	rokai	texts/velveteen_rabbit.md	1	shia rokai phea tisu molune lue ta thena to se pilewha.
-PHL002	seruni	documents/evaluation/philosophical_test_corpus.md	1	thia seruni seu thia kiru norae ma loa.
 PHL002	shao	texts/news_from_nowhere/chapter_02.md	1	lo mia ta shao himo tiu phemi whomu ponu to rato.
 PHL002	shelira	texts/news_from_nowhere/chapter_03.md	1	mia roa mia lopia thimu ra shelira seu lo thia theula so shane.
 PHL002	shelu	texts/news_from_nowhere/chapter_05.md	1	lila mia lo shelu theo mia serao lumani miona lo shelu seu mia to ki loa.
 PHL002	shiro	texts/news_from_nowhere/chapter_05.md	1	me ri shiro likori lo shiro mua ra to whelao thuroa.
 PHL002	shonui	texts/velveteen_rabbit.md	1	shia lo shonui roe horathe whelisha whetha to se tawhemi.
-PHL002	thaluni	vocabulary/content/kin.json	1	mia thaluni mua whomu menui.
 PHL002	thena	texts/news_from_nowhere/chapter_02.md	1	mia tha lu mia lo thiku keluo thena seu whu mua raelu punoa noa nai miona loa.
 PHL002	thena	texts/news_from_nowhere/chapter_02.md	1	mia tha mia sha lu thia lo thiku keluo thena phea whu theali nai kelomi.
 PHL002	thena	texts/news_from_nowhere/chapter_02.md	1	thia lo thena seu whu phina thena phelu halemu whomu po loa.
@@ -256,7 +252,7 @@ PHL004	phou	texts/news_from_nowhere/chapter_03.md	1	phou mia nila shia menoa la 
 PHL004	seu	texts/news_from_nowhere/chapter_03.md	1	seu ha thia mu haolu po phelu.
 PHL004	seu	texts/news_from_nowhere/chapter_05.md	1	whekai seu sheloi phirae riola mia tha norui po nai tho nila.
 PHL004	sio	texts/news_from_nowhere/chapter_06.md	1	lopia lirupa pheno ka kelu nela sio mia shia to thinu.
-PHL004	sui	texts/care_and_coercion.md	1	sui sukaro lorui ne sanuwhe mua ne telari whomu kamo.
+PHL004	sui	texts/care_and_coercion.md	1	sui sukaro lorui ne sanuwhe mua ne telari lea whomu kamo.
 PHL004	sui	texts/news_from_nowhere/chapter_02.md	1	sui lo mia whepu mia muo phialu to nila.
 PHL004	sui	texts/news_from_nowhere/chapter_03.md	1	sui mia nu ta nuore muo phulae sepho mia nia wholea moru whu se kati nela solai phelu lo thekiro to nila.
 PHL004	sui	texts/news_from_nowhere/chapter_03.md	1	sui shia whepu shia lue lo mia whonepa sileta kerui phanoi to pilu.

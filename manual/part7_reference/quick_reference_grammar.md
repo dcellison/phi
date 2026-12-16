@@ -19,12 +19,12 @@ Notation: the diagrams use square brackets to show the span of a slot, constitue
 | With manner | S O [Slot 1] [manner] V | `shia to shena haolu.` (They spoke calmly.) |
 | Question | re + statement | `re thia towhe nai.` (Are you well?) |
 | Imperative | no + predicate | `no lumani naphe.` (Help the family.) |
-| Conditional | lu A. B | `lu thia naphe. mia ku towhe phaelo.` (If you help, I feel well.) |
+| Conditional | lu A. B | `lu thia naphe. mia na towhe phaelo.` (If you help, I feel well.) |
 | Wish | su + statement | `su sila towhe nai.` (May the community be well.) |
 | Need not | S lila V ralu nai | `thia lila whepu ralu nai.` (You need not go.) |
 | May not | tha [negated clause] tho po nai | `tha shia so ma shua tho po nai.` (They might not come.) |
 
-Phi uses periods only: no commas, question marks, or exclamation marks. Punctuation is spoken (`re`, `sha…sho`, `kona`, the closers, `ne`), and pauses are free. Source material outside a Phi passage retains the script, punctuation, and case of its own medium. Topic-drop: an established subject may be omitted, and an unsaid subject is the subject of the sentence before. One bare phrase before a verb is its subject, so an object standing alone takes `ku`.
+Phi uses periods only: no commas, question marks, or exclamation marks. Punctuation is spoken (`re`, `sha…sho`, `kona`, the closers, `ne`), and pauses are free. Source material outside a Phi passage retains the script, punctuation, and case of its own medium. Topic-drop: an established subject may be omitted, and an unsaid subject is the subject of the sentence before. One bare phrase before a verb is its subject, so an object standing alone takes `na`.
 
 ## The three slots
 
@@ -33,8 +33,8 @@ Phi uses periods only: no commas, question marks, or exclamation marks. Punctuat
 | Slot | Function | Particles |
 |---|---|---|
 | 0 | Sentence frame (first) | `re` Q · `no` IMP · `lu`/`lu he` COND/IRR · `su` OPT · `pi` POL (pi comes first when combined) |
-| 1 | Before the verb, fixed order **T > A > V > E > M > N**, one per rank (voice may pair as `se ka`) | Opener `hu` PRED (in the tense place, claims no time) · Tense `to` PST, `so` FUT · Aspect `ki` PFV, `si` IPFV, `pa` INCH, `te` CESS, `ro` HAB · Voice `se` PASS, `ka` CAUS · Evidential `hi` DIR, `ke` INFER, `ti` REP, `ho` ASSUM · Modal `po` POT, `na` NEC · Negation `ma` |
-| 2 | Before the word modified | `ku` OBJ, `tu` SBJ (each opens its phrase) · `lo` PL · `nu` ORD · `ko` FOC · `mo` CMPR (`mo ko` SUPL) · `ru` INTS · `la` ATTEN · `pe` SUFF · `mi` EXC · `me` ALSO · `li` RESTR · `ha` PROX, `ra` DIST · `ne` NAME · honorifics `sa`/`ni`/`le` |
+| 1 | Before the verb, fixed order **T > A > V > E > M > N**, one per rank (voice may pair as `se ka`) | Opener `te` PRED (in the tense place, claims no time) · Tense `to` PST, `so` FUT · Aspect `ki` PFV, `hu` IPFV, `pa` INCH, `tu` CESS, `ro` HAB · Voice `se` PASS, `ka` CAUS · Evidential `hi` DIR, `ke` INFER, `ti` REP, `ho` ASSUM · Modal `po` POT, `ku` NEC · Negation `ma` |
+| 2 | Before the word modified | `na` OBJ, `si` SBJ (each opens its phrase) · `lo` PL · `nu` ORD · `ko` FOC · `mo` CMPR (`mo ko` SUPL) · `ru` INTS · `la` ATTEN · `pe` SUFF · `mi` EXC · `me` ALSO · `li` RESTR · `ha` PROX, `ra` DIST · `ne` NAME · honorifics `sa`/`ni`/`le` |
 
 ## Clause frames (openers need their closers)
 
@@ -57,7 +57,7 @@ Embedded clauses carry their own tense, counted from the event of the clause aro
 Slot order: **[Quantifier] [Demonstrative] [Number or `lo`] [Classifier] [Adjective] [Noun]**. Quantity strategies are alternatives: an ordinary quantifier does not combine with a number, `lo`, or classifier; a numeral may take an optional classifier; `lo` marks only unquantified plurality.
 `ha ri himo mioru melu`: these two beautiful friends (as humans).
 
-Possessor first: `sila nophi` (the community's story). No articles. `ha` and `ra` also stand alone: as this and that in any noun position (`ha mia kupela nai.`, this is my secret; `lo ha`, these) and as here and there before `nai` (`mia ha nai.`, I am here).
+Put `lea` after an expressed possessor, as in `sila lea nophi` (the community's story). No articles. `ha` and `ra` also stand alone: as this and that in any noun position (`ha na mia lea kupela nai.`, this is my secret; `lo ha`, these) and as here and there before `nai` (`mia ha nai.`, I am here).
 
 Word classes do not change shape. Every verb is also the noun of its event (`thalo`, to walk and a walk), and every adjective is also the noun of its quality (`mioru`, beautiful and beauty). Entering a state is `kelu` with the quality before it; causing one is `ka` on `nai` or `kelu`.
 

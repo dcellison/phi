@@ -1,20 +1,21 @@
-# 5 · mia nuwhera
+# 5 · mia lea nuwhera
 
-*Two questions get their grammar in this chapter: whose, and where. Whose costs nothing. Put the owner directly before the owned, and you are done:* mia nuwhera, *my bed;* lopia nuwhera, *the child's bed. Where costs two small words:* **mua**, *in or at, and* **nia**, *on. Each stands before its place the way every describing thing in Phi stands before what it describes. And the little* **ha** *from last chapter's door finally gets its name.*
+*The child has a bed. So does the cat, in a manner of speaking. Listen for* **lea** *between the person and the bed.*
 
 ## I
 
-> **lopia nuwhera thiku nai.**
-> **phao nuwhera whalo nai.**
-> **wheo nuwhera whelao nai.**
-> **lopia nuwhera whelao nai.**
-> **phao nuwhera whelao nai.**
+> **lopia lea nuwhera thiku nai.**
+> **phao lea nuwhera whalo nai.**
+> **wheo lea nuwhera whelao nai.**
+> **lopia lea nuwhera whelao nai.**
+> **phao lea nuwhera whelao nai.**
 
 | new word | say it | it means |
 |---|---|---|
+| lea | le · a | links a possessor to what follows |
 | nuwhera | nu · whe · ra | bed |
 
-*Three beds, three sizes of person, and all three beds good, because this is that kind of house. No word for "of," no marker, no apostrophe: the owner stands before the owned, and standing there is the whole grammar.*
+*Change the first word and you move from bed to bed.* lea *stays where it is. Give each vowel a beat, a little more weight on the first.*
 
 ## II
 
@@ -57,17 +58,17 @@
 > phao: **tua. misheko ra nai.**
 > lopia: **re misheko mua thepalu nai.**
 > phao: **tua. misheko mua whomu nai.**
-> lopia: **misheko mua mia nuwhera nulae.**
+> lopia: **misheko mua mia lea nuwhera nulae.**
 
 | new word | say it | it means |
 |---|---|---|
 | ha | ha | here |
 | ra | ra | there |
 
-*Is the cat here? No, there. In the garden? No, in the house. The last line the child speaks with the flat voice of someone who has lived with a cat before: in* my *bed. Look at how the sentence builds:* mua *opens a place phrase, and that place is* mia nuwhera*: possessor before possessed inside preposition before object. It is the deepest nesting in the primer so far, and every part keeps the order you already know.*
+*In the garden? In the house? The last line comes from someone who has lived with a cat before. In* my *bed.* mua *gives us the place and* mia lea nuwhera *tells us whose bed it is.*
 
 ---
 
-*Once more aloud, at the pace that keeps the nested phrase clear. Whose and where are yours now, and they cost two small words and a habit you already had.*
+*Read the last line again. How much of the complaint can you put into the word **mia**?*
 
 *The machinery, when you want it: possession is the manual's Part IV, chapter 11; here and there are chapter 13's deixis; place phrases are with the prepositions in Part IV.*

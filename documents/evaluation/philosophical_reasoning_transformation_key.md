@@ -64,8 +64,8 @@ The key states intended readings so the transformation controls can be audited a
 | 2A-P4 | C did not contribute labor to the grain harvest but still needs a portion. | `to ma shorema`; `whekai`; `phelona` | Changed premise family; need remains while contribution is negated. |
 | 2A-P5 | Hungry people require enough grain. | `henoi ... phelona` | Sufficiency premise. |
 | 2A-P6 | If all grain is given away, the future garden cannot be harvested. | `lu`; `po ma muraki` | Conditional future-cost premise. |
-| 2A-R1 | Hunger is given as a reason that grain must be given to hungry people. | `lao`; `na loa` | Competing necessity claim. |
-| 2A-R2 | Seed need is given as a reason that grain must be retained. | `lao`; `na phelu` | Competing necessity claim. |
+| 2A-R1 | Hunger is given as a reason that grain must be given to hungry people. | `lao`; `ku loa` | Competing necessity claim. |
+| 2A-R2 | Seed need is given as a reason that grain must be retained. | `lao`; `ku phelu` | Competing necessity claim. |
 | 2A-Q1 | C asks whether the emerging choice is fair. | direct question | Evaluation without a stated criterion. |
 | 2A-G1 | One person cannot make the commons' choice; the choice is discussed in council. | `po ma phoa`; plural futureless action | Governance boundary, not proof of legitimate procedure. |
 | 2A-R3 | C requests clarification of the choice's meaning. | polite imperative; `lilea` | Authored clarification probe. |

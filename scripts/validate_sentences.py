@@ -11,6 +11,7 @@ import re
 import sys
 from typing import Iterable, Iterator
 
+import phi_editions
 import phi_foreign
 from phi_sentence_validator import Lexicon, ParseResult, PhiParser, SyntaxNode
 
@@ -66,6 +67,18 @@ class SentenceSource:
     label: str
     text: str
     allow_fragments: bool
+
+    @property
+    def path(self) -> str:
+        return self.label.split(":", 1)[0]
+
+    @property
+    def earlier(self) -> bool:
+        return self.path in phi_editions.EARLIER
+
+    @property
+    def parser_text(self) -> str:
+        return phi_editions.validation_text(Path(self.path), self.text)
 
 
 def _known_ratio(text: str, lexicon: Lexicon) -> float:
@@ -296,6 +309,7 @@ def main() -> int:
     args = parse_args()
     lexicon = Lexicon.load()
     parser = PhiParser(lexicon)
+    earlier = PhiParser(lexicon, bare_possessors=True)
 
     if args.sentence is not None:
         result = parser.parse(args.sentence, allow_fragments=args.fragment)
@@ -334,7 +348,8 @@ def main() -> int:
             continue
         seen.add(key)
         checked += 1
-        result = parser.parse(source.text, allow_fragments=source.allow_fragments)
+        reader = earlier if source.earlier else parser
+        result = reader.parse(source.parser_text, allow_fragments=source.allow_fragments)
         errors.extend(render_errors(source, result))
         if args.lint:
             advisories.extend(render_advisories(source, result))

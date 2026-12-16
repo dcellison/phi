@@ -2,7 +2,7 @@
 
 ## The canonical order
 
-`[Possessor] [Quantifier] [Deictic] [Number or lo] [Classifier] [Descriptors] [Noun]`
+`[Possessor lea] [Quantifier] [Deictic] [Number or lo] [Classifier] [Descriptors] [Noun]`
 
 The quantity positions are alternatives; a classifier appears only after a numeral or `ria`; no phrase fills every position.
 
@@ -54,7 +54,7 @@ Always optional; placed after the complete number expression; the counting pamph
 - `ta shao` counts an exact three; bare `shao` claims a scale. Say what you counted, estimate what you gauged.
 - Classifiers ride on counts and on `ria`, never on ordinary quantifiers.
 - Descriptors stack in the order that groups them; every adjective is also its quality noun.
-- A noun before a noun modifies by association: owner, source, direction, kind, or character, resolved by context.
+- Bare nouns can form a new compound. An expressed possessor takes `lea`.
 - The possessor leads its phrase; the having claim takes `phelu` with the possessed thing as object.
 
 ## Vocabulary in this pamphlet

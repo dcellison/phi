@@ -35,7 +35,7 @@ home LOC left be.
 (The house is on my left.)
 ```
 
-A possessor re-anchors them: *thia lawhe* is your left, *keruko kuri* is keruko's right. There is no unmarked absolute left in Phi. When the reference body is not obvious, the possessor says whose orientation governs the scene.
+If you and the elder face each other, *thia lea lawhe*, your left, is *wheo lea kuri*, the elder's right. Say whose side you mean when it matters.
 
 ## The household of relations
 
@@ -152,8 +152,8 @@ shia sheo pelio whetha masue.
 Weight has a neutral noun too. *pamolu* names what is compared before either container is judged *tumoa* (heavy) or *phelole* (light):
 
 ```
-shia ha molune pamolu masue.
-3SG PROX container weight measure.
+shia ha molune lea pamolu masue.
+3SG PROX container GEN weight measure.
 (They measure this container's weight.)
 ```
 

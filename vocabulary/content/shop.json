@@ -17,7 +17,7 @@
   "usage_notes": "What the place keeps goes before it: 'napa kepuno' is a bread shop and 'whethalu kepuno' a clothes shop. Whoever looks after it is the 'kepuno whoru'. A visitor's part is 'howhela' (receive) or 'pilu' (take).",
   "examples": [
     {
-      "phi": "mia mua kepuno ku napa nela hemilo to howhela.",
+      "phi": "mia mua kepuno na napa nela hemilo to howhela.",
       "translation": "I got bread and honey at the shop."
     },
     {
@@ -25,7 +25,7 @@
       "translation": "This village has two shops."
     },
     {
-      "phi": "kepuno whoru seu lopia ku lureko loa.",
+      "phi": "kepuno whoru seu lopia na lureko loa.",
       "translation": "The shopkeeper gives the child a piece of fruit."
     }
   ],

@@ -21,12 +21,12 @@ mia to theo.
 ```
 
 ```
-mia to si theo.
+mia to hu theo.
 1SG PST IPFV read.
 (I was reading.)
 ```
 
-The first sentence is past and nothing more; the view stays open. The second adds `si`, and now the reading is caught mid-flow. Whenever an English past tense arrives with a shape attached, was reading, had read, used to read, the shape belongs to the aspect rank, and `to` supplies only the direction of the look.
+The first sentence is past and nothing more; the view stays open. The second adds `hu`, and now the reading is caught mid-flow. Whenever an English past tense arrives with a shape attached, was reading, had read, used to read, the shape belongs to the aspect rank, and `to` supplies only the direction of the look.
 
 ### When, not how you know
 
@@ -48,4 +48,4 @@ Translate, and mark only what each sentence actually claims.
 2. I saw the sun.
 3. I was reading. Mark the flow.
 
-Answers: 1 `howheli to shua.` 2 `mia sileta to nila.` The object stands before the particle and verb, and `to` stays beside the verb it serves. 3 `mia to si theo.` Tense first, then the view: the order inside Slot 1 never varies.
+Answers: 1 `howheli to shua.` 2 `mia sileta to nila.` The object stands before the particle and verb, and `to` stays beside the verb it serves. 3 `mia to hu theo.` Tense first, then the view: the order inside Slot 1 never varies.

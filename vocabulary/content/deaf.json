@@ -17,7 +17,7 @@
   "usage_notes": "'mihonu miona' is a deaf person. Using a signed language is 'manushi' (sign). The quality noun is deafness. Not listening is 'ma sheluo', which is another matter.",
   "examples": [
     {
-      "phi": "mia melu mihonu nai. lo mia manushi.",
+      "phi": "mia lea melu mihonu nai. lo mia manushi.",
       "translation": "My friend is deaf. We sign."
     },
     {

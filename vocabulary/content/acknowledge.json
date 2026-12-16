@@ -17,11 +17,11 @@
   "usage_notes": "The acknowledged person, message, act, or matter is the direct object. A complete proposition takes the 'tha ... tho' frame. The event-noun rule supplies acknowledgement. When a speaker acknowledges a report, they say that it has been received and brought into the conversation; 'nawho' (agree) and 'shewho' (true) require separate claims.",
   "examples": [
     {
-      "phi": "mia thia rilano thekao.",
+      "phi": "mia thia lea rilano thekao.",
       "translation": "I acknowledge your refusal."
     },
     {
-      "phi": "shia mia rilano to hi thekao.",
+      "phi": "shia mia lea rilano to hi thekao.",
       "translation": "They acknowledged my refusal; I witnessed it."
     }
   ],

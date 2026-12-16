@@ -92,6 +92,7 @@ except ModuleNotFoundError as error:
 import compound_registry
 import content_catalogues
 import generate_reference
+import phi_editions
 import name_forms
 import phi_foreign
 import vocabulary_prose_coverage
@@ -482,7 +483,7 @@ def load_lexicon():
         if cls in ("particle", "numeral"):
             if n != 1 or len(syls[0]) != 2:
                 charter_violation = "bare CV monosyllable (the grammar's atoms)"
-        elif cls == "preposition":
+        elif cls in ("preposition", "genitive"):
             if not hiatus2:
                 charter_violation = "hiatus disyllable (C)V.V (the relator shape)"
         elif cls == "pronoun":
@@ -2095,6 +2096,7 @@ def check_docs(lexicon_words, paths=None, gloss_of=None, prepositions=None,
         except OSError as e:
             errors.append(f"{rel}: unreadable: {e}")
             continue
+        text = phi_editions.validation_text(rel, text)
         if gloss_of:
             errors.extend(check_gloss_lines(rel, text, lexicon_words, gloss_of))
         errors.extend(syllable_breakdown_errors(rel, text))

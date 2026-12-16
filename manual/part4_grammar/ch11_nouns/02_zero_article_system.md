@@ -26,12 +26,12 @@ Further descriptors can do that work:
 
 **ha serao shelu** — this old book
 
-**mia ha serao shelu** — this old book of mine
+**mia lea ha serao shelu** — this old book of mine
 
 A name, relative clause, place phrase, or second sentence can supply still more context when needed.
 
 ## Discourse, not hidden grammar
 
-An established topic often receives a definite reading, while a newly introduced object often receives an indefinite one. Possession and description narrow the possibilities without necessarily identifying one unique thing: **mia shelu** can still refer to any one of several books associated with me.
+An established topic often receives a definite reading, while a newly introduced object often receives an indefinite one. Possession and description narrow the possibilities without necessarily identifying one unique thing: **mia lea shelu** can still refer to any one of several books associated with me.
 
 The zero-article system saves a learner from memorizing article forms and transfers work to discourse. Sometimes that makes a sentence lighter. Sometimes the speaker has to say more. **ha serao shelu** is available for exactly that morning when "the book" turns out to mean two different books on the same table.

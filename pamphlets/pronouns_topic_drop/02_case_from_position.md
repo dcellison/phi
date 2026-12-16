@@ -23,37 +23,27 @@ Same two words, traded places, opposite meaning. Where English swaps I for me, P
 | subject | `mia thia nila.` | I see you. |
 | object | `thia mia nila.` | You see me. |
 | prepositional object | `thia seu mia shua.` | You come to me. |
-| possessor | `mia shelu whelao nai.` | My book is good. |
+| possessor | `mia lea shelu whelao nai.` | My book is good. |
 
-The third row puts `mia` after a preposition, and the fourth puts it before a noun it possesses. Four grammatical relationships, one form, position doing all the work.
+The pronoun stays the same. In the third row the preposition comes before it. In the fourth, `lea` follows it and the two words together tell you whose book it is.
 
-### The possessor needs company
-
-The possessor row rewards a careful ear. A bare pronoun opening a predicate clause is the subject, so:
+### A dog of my own
 
 ```
 mia lohau nai.
 1SG dog be.
 (I am a dog.)
-```
 
-That sentence says what it says. The possessive reading arrives only when the structure forces it, and two structures do. Ownership as a claim of its own uses `phelu`:
-
-```
 mia lohau phelu.
 1SG dog hold.
 (I have a dog.)
-```
 
-And a possessor inside a larger phrase reads cleanly because the sentence has somewhere else to put the subject meaning:
-
-```
-mia lohau whelao nai.
-1SG dog good be.
+mia lea lohau whelao nai.
+1SG GEN dog good be.
 (My dog is good.)
 ```
 
-No ambiguity survives: "I am a good dog" would order the words `mia whelao lohau nai.`, so the grammar has already separated the readings for you. Hear the two shapes a few times and the right one starts arriving unbidden.
+In the first two lines I am the subject. In the last line `mia lea lohau`, my dog, is the subject.
 
 ### Practice: trade the seats
 
@@ -62,4 +52,4 @@ No ambiguity survives: "I am a good dog" would order the words `mia whelao lohau
 3. You come to me.
 4. My book is good. Then say what `mia shelu nai.` claims instead.
 
-Answers: 1 `mia shia sano.` 2 `shia mia sano.` 3 `thia seu mia shua.` 4 `mia shelu whelao nai.` And `mia shelu nai.` is the subject reading, "I am a book": a fine sentence for a story, and a reminder that the first bare pronoun of a predicate clause has claimed the subject's seat.
+Answers: 1 `mia shia sano.` 2 `shia mia sano.` 3 `thia seu mia shua.` 4 `mia lea shelu whelao nai.` And `mia shelu nai.` is the subject reading, "I am a book": a fine sentence for a story, and a reminder that the first bare pronoun of a predicate clause has claimed the subject's seat.

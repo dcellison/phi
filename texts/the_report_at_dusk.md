@@ -59,8 +59,8 @@ lu repha whoane nai nela mia repha nilaki. mia sui sherome thalo. mia ta thalo t
 COND bridge whole be COORD 1SG bridge inspect. 1SG DUR night walk. 1SG one walk burden carry.
 (If the bridge is whole and I inspect it, I walk during the night. I bear the burden of one walk.)
 
-ta thalo tupeka nela lopia kawhoru senao ma nai.
-one walk burden COORD child injury same NEG be.
+ta thalo tupeka nela lopia lea kawhoru senao ma nai.
+one walk burden COORD child GEN injury same NEG be.
 (The burden of one walk and a child's injury are not the same.)
 
 lopia whu tulawhe ma nai kawhoru po phelu. whekai ta thalo thimu ma turema.

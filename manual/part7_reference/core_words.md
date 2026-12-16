@@ -18,11 +18,13 @@ The same five hundred are also a study deck: [one line for each word](core_words
 |---|---|---|
 | `ha` | particle | PROX (this) |
 | `haolu` | verb | speak |
+| `hu` | particle | IPFV (imperfective aspect) |
 | `ka` | particle | CAUS (causative voice) |
 | `kau` | preposition | ALL (to) |
 | `kelu` | verb | become |
 | `ki` | particle | PFV (perfective aspect) |
 | `kolame` | verb | carry |
+| `lea` | genitive | GEN (whose) |
 | `lepa` | verb | fall |
 | `lila` | conjunction | PURP (in order to) |
 | `lo` | particle | PL (plural) |
@@ -68,7 +70,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `remo` | verb | think |
 | `ri` | numeral | two |
 | `ro` | particle | HAB (habitual aspect) |
-| `roe` | preposition | INS (with) |
 | `ru` | particle | INTS (very) |
 | `ruela` | noun | path |
 | `sano` | verb | know |
@@ -86,7 +87,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `shiro` | noun | tree |
 | `sho` | complementizer | QUOT.COMP.CLOSE (quotation closer) |
 | `shua` | verb | come |
-| `si` | particle | IPFV (imperfective aspect) |
 | `sileta` | noun | sun |
 | `siora` | adjective | glad |
 | `so` | particle | FUT (future tense) |
@@ -95,7 +95,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `sulae` | adjective | warm |
 | `sulopa` | noun | soup |
 | `ta` | numeral | one |
-| `te` | particle | CESS (cessative aspect) |
 | `tha` | complementizer | DECL.COMP (that clause) |
 | `thalo` | verb | walk |
 | `thena` | noun | thing |
@@ -108,6 +107,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `tho` | complementizer | DECL.COMP.CLOSE (that clause closer) |
 | `thuroa` | verb | grow |
 | `to` | particle | PST (past tense) |
+| `tu` | particle | CESS (cessative aspect) |
 | `whalo` | adjective | large |
 | `whekai` | discourse | CONTR (however) |
 | `whelao` | adjective | good |
@@ -133,7 +133,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `ho` | particle | ASSUM (assumptive evidence) |
 | `hola` | verb | laugh |
 | `horathe` | noun | dawn |
-| `howhai` | noun | evening |
 | `howhela` | verb | receive |
 | `howheli` | noun | wind |
 | `kamo` | verb | arrive |
@@ -152,7 +151,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `ko` | particle | FOC (focus) |
 | `kona` | vocative | VOC (direct address) |
 | `korua` | noun | heart |
-| `ku` | particle | OBJ (object marker) |
+| `ku` | particle | NEC (necessity) |
 | `kua` | interrogative | where |
 | `la` | particle | ATTEN (slightly) |
 | `laeno` | adjective | long |
@@ -182,7 +181,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `moru` | noun | wall |
 | `mu` | numeral | zero |
 | `muo` | preposition | INTO (into) |
-| `na` | particle | NEC (necessity) |
+| `na` | particle | OBJ (object marker) |
 | `napa` | noun | bread |
 | `newhu` | adjective | new |
 | `nomei` | noun | name |
@@ -218,6 +217,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `rihe` | verb | rise |
 | `riso` | pronoun | RECP (reciprocal) |
 | `roa` | preposition | AROUND (around) |
+| `roe` | preposition | INS (with) |
 | `roke` | verb | move |
 | `rolia` | noun | worth |
 | `seniku` | verb | smile |
@@ -282,7 +282,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `hasumi` | noun | tea |
 | `helui` | verb | change |
 | `hiso` | adjective | clean |
-| `hu` | particle | PRED (verb marker) |
+| `howhai` | noun | evening |
 | `kaeli` | verb | like |
 | `kaelo` | adjective | sweet |
 | `kalora` | noun | horse |
@@ -307,6 +307,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `korei` | verb | fulfill |
 | `kosha` | noun | field |
 | `koshira` | noun | grove |
+| `kowhela` | noun | council |
 | `kuewha` | adjective | strange |
 | `kulo` | verb | guide |
 | `kupe` | verb | hide |
@@ -344,7 +345,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `mirae` | noun | eye |
 | `mirulo` | noun | berry |
 | `misa` | interrogative | why |
-| `molune` | noun | container |
 | `mophira` | noun | sheep |
 | `morae` | verb | sense |
 | `moriwhe` | noun | sea |
@@ -441,6 +441,7 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `shorupo` | verb | protect |
 | `shuna` | noun | edge |
 | `shurano` | adjective | safe |
+| `si` | particle | SBJ (subject marker) |
 | `silero` | noun | star |
 | `siloma` | adjective | simple |
 | `sima` | noun | thread |
@@ -453,9 +454,9 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `sorule` | noun | circle |
 | `suliwha` | noun | snake |
 | `tae` | preposition | BETWEEN (between) |
-| `tanure` | noun | danger |
 | `tapu` | verb | close |
 | `tawhemi` | verb | cover |
+| `te` | particle | PRED (verb marker) |
 | `telo` | noun | farmer |
 | `terura` | noun | system |
 | `thape` | verb | burn |
@@ -489,7 +490,6 @@ The same five hundred are also a study deck: [one line for each word](core_words
 | `thowhia` | verb | be-born |
 | `thumai` | noun | finger |
 | `tiripe` | verb | quiver |
-| `tisole` | adjective | sharp |
 | `tiwha` | verb | tie |
 | `tolae` | noun | leg |
 | `tomae` | noun | floor |

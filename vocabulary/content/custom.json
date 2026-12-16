@@ -17,7 +17,7 @@
   "usage_notes": "Phi places the relevant person or community before the noun, shown by 'sila keno' (community custom). A custom may be recent, disputed, changing, or harmful; calling it usual does not grant it authority. A source label may identify the particular custom when a translation would blur it.",
   "examples": [
     {
-      "phi": "sila keno molei.",
+      "phi": "sila lea keno molei.",
       "translation": "The community's custom evolves."
     }
   ],

@@ -15,8 +15,8 @@ wheo seu lopia sha mia mua koma kipona phaelo sho haolu.
 elder DAT child QUOT.COMP 1SG LOC head pain feel QUOT.COMP.CLOSE speak.
 (The elder says to the child, "I feel pain in my head.")
 
-lopia kau phewhani whomu rashelo. phewhani ku whu theare miona nai.
-child ALL neighbor home run. neighbor OBJ REL heal person be.
+lopia kau phewhani lea whomu rashelo. phewhani na whu theare miona nai.
+child ALL neighbor GEN home run. neighbor OBJ REL heal person be.
 (The child runs to the neighbor's home. The neighbor is a healer.)
 ```
 
@@ -35,12 +35,12 @@ wheo sha mia mua koma nela mua pharoe kipona phaelo. mia kumoli ma nai sho haolu
 elder QUOT.COMP 1SG LOC head COORD LOC chest pain feel. 1SG hungry NEG be QUOT.COMP.CLOSE speak.
 (The elder says, "I feel pain in my head and in my chest. I'm not hungry.")
 
-phewhani sha re mia thia komeri po palo sho thilou. wheo sha lia sho haolu.
-neighbor QUOT.COMP Q 1SG 2SG forehead POT touch QUOT.COMP.CLOSE inquire. elder QUOT.COMP yes QUOT.COMP.CLOSE speak.
+phewhani sha re mia thia lea komeri po palo sho thilou. wheo sha lia sho haolu.
+neighbor QUOT.COMP Q 1SG 2SG GEN forehead POT touch QUOT.COMP.CLOSE inquire. elder QUOT.COMP yes QUOT.COMP.CLOSE speak.
 (The neighbor asks, "May I touch your forehead?" The elder says, "Yes.")
 
-phewhani ku wheo komeri palo nela ku wheo sumeri masue.
-neighbor OBJ elder forehead touch COORD OBJ elder temperature measure.
+phewhani na wheo lea komeri palo nela na wheo lea sumeri masue.
+neighbor OBJ elder GEN forehead touch COORD OBJ elder GEN temperature measure.
 (The neighbor touches the elder's forehead and takes the elder's temperature.)
 ```
 
@@ -51,8 +51,8 @@ phewhani sha thia peshiro ke phelu. ha peshiro whelathi po nai sho haolu.
 neighbor QUOT.COMP 2SG infection INFER hold. PROX infection contagious POT be QUOT.COMP.CLOSE speak.
 (The neighbor says, "From the signs, you have an infection. This infection may be contagious.")
 
-phewhani sha lopia mua mia whomu po nulae. re thia sui ri philo mua whomu miso po sonari sho thilou.
-neighbor QUOT.COMP child LOC 1SG home POT sleep. Q 2SG DUR two day LOC home REFL POT isolate QUOT.COMP.CLOSE inquire.
+phewhani sha lopia mua mia lea whomu po nulae. re thia sui ri philo mua whomu miso po sonari sho thilou.
+neighbor QUOT.COMP child LOC 1SG GEN home POT sleep. Q 2SG DUR two day LOC home REFL POT isolate QUOT.COMP.CLOSE inquire.
 (The neighbor asks, "The child can sleep at my home. Can you isolate yourself at home for two days?")
 
 wheo kelomi.
@@ -79,12 +79,12 @@ neighbor QUOT.COMP PROX tonic DAT 2SG contraindicated be QUOT.COMP.CLOSE speak. 
 ---
 
 ```
-phewhani sha re mia roe thelai ku thia pharoe po tawhemi sho thilou. wheo sha lia sho haolu.
-neighbor QUOT.COMP Q 1SG INS balm OBJ 2SG chest POT cover QUOT.COMP.CLOSE inquire. elder QUOT.COMP yes QUOT.COMP.CLOSE speak.
+phewhani sha re mia roe thelai na thia lea pharoe po tawhemi sho thilou. wheo sha lia sho haolu.
+neighbor QUOT.COMP Q 1SG INS balm OBJ 2SG GEN chest POT cover QUOT.COMP.CLOSE inquire. elder QUOT.COMP yes QUOT.COMP.CLOSE speak.
 (The neighbor asks, "May I cover your chest with balm?" The elder says, "Yes.")
 
-phewhani sha re thia tomewhu nuelo soriu nai sho thilou. wheo sha tua sho haolu.
-neighbor QUOT.COMP Q 2SG urine dark yellow be QUOT.COMP.CLOSE inquire. elder QUOT.COMP no QUOT.COMP.CLOSE speak.
+phewhani sha re thia lea tomewhu nuelo soriu nai sho thilou. wheo sha tua sho haolu.
+neighbor QUOT.COMP Q 2SG GEN urine dark yellow be QUOT.COMP.CLOSE inquire. elder QUOT.COMP no QUOT.COMP.CLOSE speak.
 (The neighbor asks, "Is your urine dark yellow?" The elder says, "No.")
 
 phewhani sha no sheloi phialu milau. thia pheo ri philo so ho helanu sho haolu.
@@ -95,15 +95,15 @@ neighbor QUOT.COMP IMP MANY water drink. 2SG POST two day FUT ASSUM recover QUOT
 ---
 
 ```
-lopia sui sherome mua phewhani whomu nulae.
-child DUR night LOC neighbor home sleep.
+lopia sui sherome mua phewhani lea whomu nulae.
+child DUR night LOC neighbor GEN home sleep.
 (The child sleeps through the night at the neighbor's home.)
 
-ri philo whepu. wheo suloru to te phelu nela tei nosa si la kehota.
+ri philo whepu. wheo suloru to tu phelu nela tei nosa hu la kehota.
 two day go. elder fever PST CESS hold COORD UNTIL now IPFV ATTEN cough.
 (Two days go by. The elder no longer has a fever and is still coughing a little.)
 
-lopia kau whomu turema nela ku wheo lomare.
+lopia kau whomu turema nela na wheo lomare.
 child ALL home return COORD OBJ elder embrace.
 (The child returns home and hugs the elder.)
 ```

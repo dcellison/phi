@@ -22,14 +22,14 @@ phrase open, an intransitive verb does not, and with a verb entered as
 
 Canon now settles the open role in a main or dependent clause: one bare
 phrase before the verb is the subject, and an object standing alone is
-opened by ``ku``. The count stays as the list of clauses that rule decides.
+opened by ``na``. The count stays as the list of clauses that rule decides.
 Inside a relative clause the role stays open.
 
 The corpus is still asked, as a check on the entries, which verbs it shows
 with an object. A verb counts as a witness when the corpus shows it at least
 once
 
-* with its object opened by ``ku`` (``phao ku shelu theo``),
+* with its object opened by ``na`` (``phao na shelu theo``),
 * in the passive (``shelu se theo``),
 * with two bare phrases that cannot be read as one, each headed by a noun,
   pronoun, name, or complement frame (``mia thia nila``,

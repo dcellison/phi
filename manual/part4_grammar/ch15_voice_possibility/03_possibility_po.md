@@ -30,7 +30,7 @@ The modal rank follows evidentiality and precedes negation:
 |---|---|
 | **mia to po naphe.** | I was able to help. |
 | **shia so po kamo.** | They may arrive. They will be able to arrive. |
-| **mia si po shonela.** | I may be learning. |
+| **mia hu po shonela.** | I may be learning. |
 | **thinoe ki po thuroa.** | The seeds may have grown. |
 
 Only one modal belongs in a clause. **po ma** denies possibility:

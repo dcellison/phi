@@ -16,14 +16,14 @@
   ],
   "description": "A parent holds a small device up to a child's first steps, and the steps are kept. 'kimopa' takes an image of something by its light with a device, so that it can be looked at later as it stood. 'kire' (shape) is drawing, where a hand decides every line, and in a photograph the light does that work.",
   "articulatory_notes": "The back of the tongue closes against the soft palate for 'k', and the syllable opens into high front unrounded 'i'. The lips close for voiced 'm' while the voice passes through the nose, and the syllable opens into stressed true-mid back rounded 'o'. The lips close for unvoiced 'p', and the syllable opens into open central unrounded 'a'.",
-  "usage_notes": "The thing photographed is the direct object. The device is a 'kimopa keli' and takes instrumental 'roe'. In noun position 'kimopa' is the act or the photograph itself, with whoever it shows in front: 'mia phao kimopa' (a photograph of my parent). A moving picture is 'roke kimopa'.",
+  "usage_notes": "The thing photographed is the direct object. The device is a 'kimopa keli' and takes instrumental 'roe'. In noun position 'kimopa' is the act or the photograph itself. The phrase 'mia lea phao lea kimopa' can mean a photograph of my parent. If it matters who took it, say who took it. A moving picture is 'roke kimopa'.",
   "examples": [
     {
       "phi": "mia lo peloru kimopa.",
       "translation": "I photograph the flowers."
     },
     {
-      "phi": "ha mia phao kimopa nai. phao mua ha kimopa limu nai.",
+      "phi": "ha na mia lea phao lea kimopa nai. phao mua ha kimopa limu nai.",
       "translation": "This is a photograph of my parent. In this photograph my parent is young."
     },
     {
@@ -31,7 +31,7 @@
       "translation": "The elder photographed the children with an old camera."
     },
     {
-      "phi": "lo lopia mua whomu ku roke kimopa nila.",
+      "phi": "lo lopia mua whomu na roke kimopa nila.",
       "translation": "The children watch a film at home."
     },
     {

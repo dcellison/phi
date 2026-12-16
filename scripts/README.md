@@ -135,7 +135,7 @@ python3 scripts/test_phi_roles.py
 
 ## audit_sentence_order.py
 
-Lists every sentence in the lexicon and the active Markdown that parses and still has a reading under which canon's order is broken: a manner word outside the Slot 1 block (`PHL001`), a direct object before a prepositional phrase (`PHL002`), a period before `sho` (`PHL003`), an adjunct before the subject (`PHL004`), a past `lu` condition with no habit marked (`PHL005`), or `ku` or a passive on a verb entered as intransitive (`PHL006`). The parser cannot choose between the readings, so the list is for a person. CI regenerates the committed ledger and fails on any difference.
+Lists every sentence in the lexicon and the active Markdown that parses and still has a reading under which canon's order is broken: a manner word outside the Slot 1 block (`PHL001`), a direct object before a prepositional phrase (`PHL002`), a period before `sho` (`PHL003`), an adjunct before the subject (`PHL004`), a past `lu` condition with no habit marked (`PHL005`), or `na` or a passive on a verb entered as intransitive (`PHL006`). The parser cannot choose between the readings, so the list is for a person. CI regenerates the committed ledger and fails on any difference.
 
 ```bash
 python3 scripts/audit_sentence_order.py --output documents/validation/sentence_order_baseline.txt

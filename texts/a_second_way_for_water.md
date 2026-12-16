@@ -19,44 +19,44 @@ ne samira ha koshira to ro temoe. shia seu limu shiro phialu to ro loa.
 NAME samira PROX grove PST HAB tend. 3SG DAT young tree water PST HAB give.
 (samira regularly tended this grove. They regularly gave water to the young trees.)
 
-ne samira theli shiro kire to sano. shia mua muila theli tumeki to sano.
-NAME samira EACH tree shape PST know. 3SG LOC earth EACH root PST know.
+ne samira theli shiro lea kire to sano. shia mua muila theli tumeki to sano.
+NAME samira EACH tree GEN shape PST know. 3SG LOC earth EACH root PST know.
 (samira knew the shape of every tree. They knew every root in the earth.)
 
 serao mueri phialu selu shoeka lue thula tiu koshira to nai. ne samira ta kelua ha shoeka to nilaki.
 old clay water flow route ABL spring TOWARD grove PST be. NAME samira one morning PROX route PST inspect.
 (An old clay water channel ran from the spring towards the grove. One morning, samira inspected it.)
 
-phialu kau limu shiro to ma kamo. muila mua shiro tumeki kurathi to nai.
-water ALL young tree PST NEG arrive. earth LOC tree root dry PST be.
+phialu kau limu shiro to ma kamo. muila mua shiro lea tumeki kurathi to nai.
+water ALL young tree PST NEG arrive. earth LOC tree GEN root dry PST be.
 (The water did not reach the young trees. The earth around their roots was dry.)
 
 shoeka mua koshira muhena to phelu. muila pai hamure whirua to pa kelu.
 route LOC grove dust PST hold. earth NEAR break wet PST INCH become.
 (The channel through the grove held dust. Near the break, the earth had begun to grow wet.)
 
-ne samira lue koshira tiu thula shoeka to thalo. shia mua shoeka phialu to somela.
-NAME samira ABL grove TOWARD spring route PST walk. 3SG LOC route water PST observe.
+ne samira lue koshira tiu thula mua shoeka to thalo. shia mua shoeka phialu to somela.
+NAME samira ABL grove TOWARD spring LOC route PST walk. 3SG LOC route water PST observe.
 (samira followed the channel from the grove towards the spring. They watched the water inside it.)
 
-shoeka shuna to hamure. phialu thue ha hamure mue shoeka to selu.
-route edge PST break. water THROUGH PROX break OUT.OF route PST flow.
+shoeka lea shuna to hamure. phialu thue ha hamure mue shoeka to selu.
+route GEN edge PST break. water THROUGH PROX break OUT.OF route PST flow.
 (One edge of the channel had broken. Water flowed through the break and out of the channel.)
 
 muila phou shoeka whirua to nai. wheoli mua ha muila to thuroa.
 earth BELOW route wet PST be. reed LOC PROX earth PST grow.
 (The earth below the channel was wet. Reeds grew there.)
 
-hamure newhu to ma nai. shumu nia shoeka shuna to thuroa.
-break new PST NEG be. moss ON route edge PST grow.
+hamure newhu to ma nai. shumu nia shoeka lea shuna to thuroa.
+break new PST NEG be. moss ON route GEN edge PST grow.
 (The break was not new. Moss grew along the channel's broken edge.)
 
 tuleno lue muphia to tupi. nireku leo phialu to whapi.
 frog ABL mud PST jump. insect ABOVE water PST fly.
 (A frog jumped from the mud. An insect flew above the water.)
 
-ne samira tuleno haoni to hea. ha haoni lue phou shoeka to shua.
-NAME samira frog voice PST hear. PROX voice ABL BELOW route PST come.
+ne samira tuleno lea haoni to hea. ha haoni lue phou shoeka to shua.
+NAME samira frog GEN voice PST hear. PROX voice ABL BELOW route PST come.
 (samira heard the frog's voice. It came from below the channel.)
 
 ne samira ha whirua menuro to somela. shia tha phialu phirae menuro to lumera tho to sano.
@@ -67,8 +67,8 @@ NAME samira PROX wet habitat PST observe. 3SG DECL.COMP water different habitat 
 ---
 
 ```
-ne samira mua whirua muila phialu shoeka to somela. shia ha shoeka to thalo.
-NAME samira LOC wet earth water route PST observe. 3SG PROX route PST walk.
+ne samira mua whirua muila phialu lea shoeka to somela. shia mua ha shoeka to thalo.
+NAME samira LOC wet earth water GEN route PST observe. 3SG LOC PROX route PST walk.
 (samira traced the water's route through the wet earth. They followed it on foot.)
 
 phialu kau saphei melothe to kamo. lo wheoli roa ha melothe to thuroa.
@@ -87,8 +87,8 @@ pelare phialu to milau. tuleno sio wheoli to manolu. nireku leo melothe to whapi
 bird water PST drink. frog BESIDE reed PST stay. insect ABOVE pond PST fly.
 (A bird drank from the water. The frog stayed beside the reeds. An insect flew over the pond.)
 
-pheo ne samira ha to somela shia shoeka to thalo. shoeka lue hamure tiu koshira kurathi to nai.
-POST NAME samira PROX PST observe 3SG route PST walk. route ABL break TOWARD grove dry PST be.
+pheo ne samira ha to somela shia mua shoeka to thalo. shoeka lue hamure tiu koshira kurathi to nai.
+POST NAME samira PROX PST observe 3SG LOC route PST walk. route ABL break TOWARD grove dry PST be.
 (After samira had observed this, they walked the route. From the break toward the grove, the route was dry.)
 
 phialu mua shoeka to ma selu. ne samira mua limu shiro tumeki muila to palo.
@@ -135,12 +135,12 @@ lo miona howhai mua whelamu shomelu to sholei. ne thinoe karume to nai. shia sio
 PL person evening LOC elm shadow PST gather. NAME thinoe goat PST be. 3SG BESIDE child PST stay.
 (That evening, people gathered in the shade of an elm. thinoe was a goat. The goat stayed beside the child.)
 
-ne samira seu sila tha shoeka shuna to hamure tho to shane. shia tha phialu mue shoeka to selu tho to shane.
-NAME samira DAT community DECL.COMP route edge PST break DECL.COMP.CLOSE PST tell. 3SG DECL.COMP water OUT.OF route PST flow DECL.COMP.CLOSE PST tell.
+ne samira seu sila tha shoeka lea shuna to hamure tho to shane. shia tha phialu mue shoeka to selu tho to shane.
+NAME samira DAT community DECL.COMP route GEN edge PST break DECL.COMP.CLOSE PST tell. 3SG DECL.COMP water OUT.OF route PST flow DECL.COMP.CLOSE PST tell.
 (samira told the community that the channel's edge had broken. They said that water was flowing out of it.)
 
-shia tha limu shiro muila kurathi to nai tho to shane. shia tha phialu whirua menuro to lumera tho to shane.
-3SG DECL.COMP young tree earth dry PST be DECL.COMP.CLOSE PST tell. 3SG DECL.COMP water wet habitat PST nourish DECL.COMP.CLOSE PST tell.
+shia tha limu shiro lea muila kurathi to nai tho to shane. shia tha phialu whirua menuro to lumera tho to shane.
+3SG DECL.COMP young tree GEN earth dry PST be DECL.COMP.CLOSE PST tell. 3SG DECL.COMP water wet habitat PST nourish DECL.COMP.CLOSE PST tell.
 (They reported that the earth at the young trees was dry. They also said that the water was nourishing a wet habitat.)
 
 lo miona ne samira to sheluo. mawha miona to haolu.
@@ -183,16 +183,16 @@ lo miona tha lo shia newhu kelua shoeka so nuawhe nilaki tho to nawho. ne samira
 PL person DECL.COMP PL 3SG new morning route FUT together inspect DECL.COMP.CLOSE PST agree. NAME samira relieved PST become.
 (They agreed to inspect the channel together the next morning. samira was relieved.)
 
-sila ha shane to phelu. ne samira tupeka mulu to kelu.
-community PROX tell PST hold. NAME samira burden low PST become.
+sila ha shane to phelu. ne samira lea tupeka mulu to kelu.
+community PROX tell PST hold. NAME samira GEN burden low PST become.
 (The community now held the report. samira's burden eased.)
 ```
 
 ---
 
 ```
-sila newhu kelua lue thula tiu koshira shoeka to thalo.
-community new morning ABL spring TOWARD grove route PST walk.
+sila newhu kelua lue thula tiu koshira mua shoeka to thalo.
+community new morning ABL spring TOWARD grove LOC route PST walk.
 (The next morning, the community walked the channel from the spring towards the grove.)
 
 lopia neo ne thinoe to thalo. lo phirae miona noe lopia nela ne thinoe to thalo.
@@ -223,7 +223,7 @@ shia sha phialu thue ta shoeka tiu menuro po selu. phialu thue phirae shoeka tiu
 3SG QUOT.COMP water THROUGH one route TOWARD habitat POT flow. water THROUGH different route TOWARD grove POT flow QUOT.COMP.CLOSE PST speak.
 (They said, "Water can flow through one channel towards the habitat. It can flow through the other towards the grove.")
 
-ne samira sha lu menuro tuleno phelu. henoi phialu mua thiku shoeka na manolu sho to haolu.
+ne samira sha lu menuro tuleno phelu. henoi phialu mua thiku shoeka ku manolu sho to haolu.
 NAME samira QUOT.COMP COND habitat frog hold. ENOUGH water LOC small route NEC stay QUOT.COMP.CLOSE PST speak.
 (samira said, "If the habitat is to hold the frog, enough water must remain in the smaller channel.")
 
@@ -235,8 +235,8 @@ lopia mueta leo muphia to thinu. shomelu nia muphia to nai.
 child ceramic ABOVE mud PST put. shadow ON mud PST be.
 (The child placed a tile above the mud. Its shadow lay across the surface.)
 
-wheo sha lo mia lue serao toruni mueta po thola. ha mueta seu menuro shoeka shomelu po loa sho to haolu.
-elder QUOT.COMP PL 1SG ABL old roof ceramic POT bring. PROX ceramic DAT habitat route shadow POT give QUOT.COMP.CLOSE PST speak.
+wheo sha lo mia lue serao toruni mueta po thola. ha mueta seu menuro lea shoeka shomelu po loa sho to haolu.
+elder QUOT.COMP PL 1SG ABL old roof ceramic POT bring. PROX ceramic DAT habitat GEN route shadow POT give QUOT.COMP.CLOSE PST speak.
 (The elder said, "We can bring tiles from the old roof. This tile can give shade to the habitat's channel.")
 
 lo miona tha lo shia tulawhe mesatu so phoa tho to nawho. lo shia tha lo shia pheo soli philo ri shoeka so somela tho to nawho.
@@ -271,16 +271,16 @@ lo miona whirua mueri to pumeli. lo shia roe ha mueri hamure to whori.
 PL person wet clay PST knead. PL 3SG INS PROX clay break PST mend.
 (They kneaded wet clay. With it, they mended the break.)
 
-pheo mueri to se pumeli mueri sulae to kelu. muphia nia lo miona manuwhe to nai.
-POST clay PST PASS knead clay warm PST become. mud ON PL person hand PST be.
+pheo mueri to se pumeli mueri sulae to kelu. muphia nia lo miona lea manuwhe to nai.
+POST clay PST PASS knead clay warm PST become. mud ON PL person GEN hand PST be.
 (After the clay had been kneaded, the clay became warm. Mud was on the people's hands.)
 
 toruni whori miona lue serao toruni mueta to thola. lopia thiku mueta to kolame.
 roof mend person ABL old roof ceramic PST bring. child small ceramic PST carry.
 (The roof mender brought tiles from the old roof. The child carried the small ones.)
 
-ne samira mua mueri ri shoeka to kire. wheo mueta nia shoeka shuna to thinu.
-NAME samira LOC clay two route PST shape. elder ceramic ON route edge PST put.
+ne samira mua mueri ri shoeka to kire. wheo mueta nia shoeka lea shuna to thinu.
+NAME samira LOC clay two route PST shape. elder ceramic ON route GEN edge PST put.
 (samira shaped two channels in the clay. The elder set tiles along their edges.)
 
 lila phialu thue ri shoeka selu lo miona shoeka to pisha.
@@ -327,8 +327,8 @@ lo miona li ha paloi kire to phelu. lo shia phirae paloi kire helu to ka kelu.
 PL person RESTR PROX foot shape PST hold. PL 3SG different foot shape smooth PST CAUS become.
 (The people kept only this hoofprint. They smoothed the other hoofprints.)
 
-lo miona soli mueta nia shoeka shuna to thinu. lo shia soli mueta leo phialu to thinu.
-PL person SOME ceramic ON route edge PST put. PL 3SG SOME ceramic ABOVE water PST put.
+lo miona soli mueta nia shoeka lea shuna to thinu. lo shia soli mueta leo phialu to thinu.
+PL person SOME ceramic ON route GEN edge PST put. PL 3SG SOME ceramic ABOVE water PST put.
 (They placed some tiles along the channel edges. They set others above the water.)
 
 shomelu nia phialu to nai. phialu phou mueta neri to nai.
@@ -339,8 +339,8 @@ phialu lorui mua ri shoeka to koluno selu. lo miona tenoa to nomira.
 water afternoon LOC two route PST steady flow. PL person tool PST collect.
 (By afternoon, water flowed steadily through both channels. The people gathered their tools.)
 
-lopia ne thinoe paloi to sawha. ne thinoe sio shoeka mua muphia phirae paloi to thinu. lo miona to hola.
-child NAME thinoe foot PST wash. NAME thinoe BESIDE route LOC mud different foot PST put. PL person PST laugh.
+lopia ne thinoe lea paloi to sawha. ne thinoe sio shoeka mua muphia phirae paloi to thinu. lo miona to hola.
+child NAME thinoe GEN foot PST wash. NAME thinoe BESIDE route LOC mud different foot PST put. PL person PST laugh.
 (The child washed thinoe's foot. Beside the channel, thinoe put another foot in the mud. The people laughed.)
 ```
 
@@ -355,8 +355,8 @@ whirua menuro phialu to phelu. wheoli koluno to manolu. tuleno mua shomelu to ma
 wet habitat water PST hold. reed steady PST stay. frog LOC shadow PST stay.
 (The wet habitat held water. The reeds remained steady. The frog stayed in the shade.)
 
-ne samira tuleno haoni to hea. soli lirowha to te kureno.
-NAME samira frog voice PST hear. SOME leaf PST CESS wither.
+ne samira tuleno lea haoni to hea. soli lirowha to tu kureno.
+NAME samira frog GEN voice PST hear. SOME leaf PST CESS wither.
 (samira heard the frog's voice. Some leaves had stopped withering.)
 
 muila mua koshira whirua to nai. limu shiro lirowha to rihe.

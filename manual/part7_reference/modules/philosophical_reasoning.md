@@ -17,7 +17,7 @@ The module does not replace what Phi already says about thought and dialogue. It
 | Thought and stance | `remo` think, `nohero` believe, `sano` know, `shelomu` understand, `hirune` intuit, `kanelu` err |
 | Truth and accuracy | `shewho` true, `theloa` truth, `telua` accurate, `phelira` mistaken |
 | Meaning and explanation | `reo` mean, `relo` symbol, `shelema` signify, `lilea` clarify, `solae` explain, `thelima` describe |
-| Sources and modality | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `na` necessity, `ma` negation |
+| Sources and modality | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `po` possibility, `ku` necessity, `ma` negation |
 | Dialogue and repair | `shareo` discuss, `nawho` agree, `rilano` refuse, `thekao` acknowledge, `shorela` rephrase, `shekoi` specify, `shelao` summarize |
 | Values and choice | `sone` value, `rolia` worth, `noetha` essential, `kanu` choose, `kelomi` accept, `numike` negotiate, `seruni` commit, `thonai` responsible |
 | Claims and judgment | `sherewha` claim, `thesori` evidence, `remotha` reason, `kirema` criterion |

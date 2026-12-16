@@ -338,7 +338,7 @@
       "variant": "lesson"
     },
     "pamphlets/pronouns_topic_drop/02_case_from_position.md": {
-      "shape": "h1,3,3,3;t3x4;f3,3,3,3,3;q-;u-;o4;r0;s1",
+      "shape": "h1,3,3,3;t3x4;f3,3,11;q-;u-;o4;r0;s1",
       "variant": "lesson"
     },
     "pamphlets/pronouns_topic_drop/03_building_we.md": {
@@ -586,11 +586,11 @@
       "shape": "h1,3,3,3;t-;f3,3,3,3;q-;u-;o3;r0;s1",
       "variant": "lesson"
     },
-    "pamphlets/tense_aspect/04_within_and_whole_si_ki.md": {
+    "pamphlets/tense_aspect/04_within_and_whole_hu_ki.md": {
       "shape": "h1,3,3,3;t-;f3,3,3,3,3,3;q-;u-;o3;r0;s1",
       "variant": "lesson"
     },
-    "pamphlets/tense_aspect/05_the_edges_pa_te.md": {
+    "pamphlets/tense_aspect/05_the_edges_pa_tu.md": {
       "shape": "h1,3,3,3;t-;f3,3,3,3;q-;u-;o3;r0;s1",
       "variant": "lesson"
     },

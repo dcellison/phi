@@ -12,7 +12,7 @@ The contrast appears in two clauses:
 
 **mia to theo.** — I read in the past.
 
-**mia to si theo.** — I was reading.
+**mia to hu theo.** — I was reading.
 
 The first clause is past and neutral in aspect. The second is past and explicitly in progress. **to** alone never means that an event was completed.
 

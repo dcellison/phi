@@ -1,9 +1,9 @@
 {
-  "word": "ku",
+  "word": "na",
   "gloss": "OBJ",
-  "ipa": "/ˈku/",
+  "ipa": "/ˈn̪ä/",
   "syllables": [
-    "ku"
+    "na"
   ],
   "slot": 2,
   "pos": "particle",
@@ -12,32 +12,32 @@
     "direct object",
     "accusative"
   ],
-  "description": "In 'phao lopia shelu theo' three nouns stand in a row, and nothing says where the reader ends and the thing read begins. Object 'ku' says it: the direct object starts at 'ku' and runs to the verb's own particles. Before 'nai' (be) and 'kelu' (become) it does the same for the complement. Where a subject is said it is optional, and a speaker reaches for it when the edge would otherwise be a guess. An object standing alone needs it, because a lone phrase before a verb is read as the subject. 'ko' (FOC) points at a word for contrast and leaves its role alone.",
-  "articulatory_notes": "The back of the tongue closes against the soft palate for 'k', and the syllable opens into high back rounded 'u'.",
-  "usage_notes": "'ku' stands at the outer edge of the object phrase, before 'me' (ALSO) or 'li' (RESTR) and before any possessor. Everything between it and the Slot 1 particles, or the verb when there are none, is the object, so adjuncts stand before 'ku' and a manner word after it needs a Slot 1 particle in front. Before a clause's only phrase it marks an object whose subject is unsaid, and inside a relative clause it works the same way. There it may follow a preposition whose own object is the missing head: 'whu mia roe ku wholea kati kiru' is the chisel I cut the wood with. In a causative the one made to act stands bare before it: 'phao lopia ku shelu ka theo'. With a verb that takes no object the one made to act is the object itself: 'wheo ku melu lopia ka nulae' (the elder puts the friend's child to sleep). Before 'nai' or 'kelu' the phrase it opens is the complement: 'mia phao ku wherule nai' is my parent is a poet, and 'mia ku phao wherule nai' is I am the parent's poet. A place complement already begins with its preposition and needs nothing more, and a passive clause has no object to mark. The passive of a causative is the exception: under 'se ka' the caused verb keeps its own object or complement, and 'ku' may open it, as in 'lopia ku shelu se ka theo' (the child is made to read the book). Its partner 'tu' (SBJ) opens the subject from the other side, and the two may stand in one clause. Where an object or a complement would repeat the word before it, 'ku' keeps the two apart: 'ne tupiwha ku tupiwha nai' is Tupiwha is a rabbit.",
+  "description": "In 'lopia na kowhela misharo', the child consults a council. Without 'na' a listener might hear a children's council doing the consulting. Before 'nai' (be) and 'kelu' (become), the same marker opens the complement.",
+  "articulatory_notes": "The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into open central unrounded 'a'.",
+  "usage_notes": "In 'phao na lopia lea shelu theo' the parent reads the child's book. The object begins with the child, so 'na' comes just before 'lopia'. Where the subject goes unsaid, a lone object takes 'na' to keep it from being read as the subject. Commands have their own default. A preposition introduces its own object. Under 'se ka' the caused verb can still take a marked object.",
   "examples": [
     {
-      "phi": "phao ku lopia shelu theo.",
+      "phi": "phao na lopia lea shelu theo.",
       "translation": "The parent reads the child's book."
     },
     {
-      "phi": "phao lopia ku shelu theo.",
+      "phi": "phao lea lopia na shelu theo.",
       "translation": "The parent's child reads the book."
     },
     {
-      "phi": "lohau mua thepalu to nai. ku lopia to nila.",
+      "phi": "lohau mua thepalu to nai. na lopia to nila.",
       "translation": "The dog was in the garden. It saw the child."
     },
     {
-      "phi": "whu ku mia nila miona shua.",
+      "phi": "whu na mia nila miona shua.",
       "translation": "The person who sees me is coming."
     },
     {
-      "phi": "mia phao ku wherule nai.",
+      "phi": "mia lea phao na wherule nai.",
       "translation": "My parent is a poet."
     }
   ],
   "pillars": {
-    "peace-linguistics-practices": "When an account of who acted on whom will be relied on, 'ku' lets the speaker fix the roles in the sentence itself instead of leaving them to a hearer's guess."
+    "peace-linguistics-practices": "When an account of who acted on whom will be relied on, 'na' lets the speaker fix the roles in the sentence itself instead of leaving them to a hearer's guess."
   }
 }

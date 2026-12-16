@@ -20,7 +20,7 @@ The module does not replace what Phi already says about making and mending. It a
 | Learning and knowledge | `norae` method, `thole` practice, `thumela` teach, `shonela` learn, `thunai` student, `solae` explain, `somela` observe, `shelomu` understand, `sano` know |
 | Choice and responsibility | `lesawhi` consent, `kanu` choose, `nawho` agree, `rilano` refuse, `kelomi` accept, `thekao` acknowledge, `seruni` commit, `thonai` willingly responsible, `ralu` free |
 | Shared activity | `shorema` contribute, `whenola` collaborate, `molawhi` cooperate, `naphe` help, `panoru` support, `phowhe` share, `phelamo` serve |
-| Evidence and conditions | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `masue` measure, `somela` observe, `siru` marker, `kiro` precise, `lu` condition, `po` possibility, `na` necessity, `ma` negation |
+| Evidence and conditions | `hi` direct evidence, `ke` inference, `ti` report, `ho` assumption, `masue` measure, `somela` observe, `siru` marker, `kiro` precise, `lu` condition, `po` possibility, `ku` necessity, `ma` negation |
 | Planning and open status | `whinora` plan, `hasoru` pending |
 
 The sibling modules lend their own tools when work touches their ground: Systems for the technical object under repair, Commons for authority and its limits, Ecological for materials and what becomes of them, Philosophical Reasoning for the argument about whether the work is good.

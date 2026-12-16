@@ -6,10 +6,10 @@ Answers follow at the end. Before checking any form, read the phrase left to rig
 
 Name the job of every word.
 
-1. `mia ha serao shelu`
+1. `mia lea ha serao shelu`
 2. `ta shao themo kerou`
 3. `sheloi whelao melu`
-4. `sila nophi`
+4. `sila lea nophi`
 5. `lo shiro`
 
 ## Part B: Build the phrase
@@ -30,7 +30,7 @@ Some items are ungrammatical, some claim the wrong thing for the stated intent, 
 12. `*sheloi lo melu` intended as "many friends."
 13. `*ta himo shao melu` intended as "exactly three friends, classified."
 14. `shao whiru` reported after counting the baskets one by one: three.
-15. `*serao mia shelu` intended as "my old book."
+15. `*serao mia lea shelu` intended as "my old book."
 16. `ta nophe nophi` intended as "one story."
 
 ## Part D: Choose the honest claim
@@ -59,11 +59,11 @@ Pick the phrase each situation supports, and say why.
 
 ### Part B
 
-6. `lo melu.` 7. `ri lipha shiro.` 8. `phina shiro.` 9. `shiro whomu.` 10. `mia melu shelu.` 11. `mia ri themo whiru phelu.`
+6. `lo melu.` 7. `ri lipha shiro.` 8. `phina shiro.` 9. `shiro whomu.` 10. `mia lea melu lea shelu.` 11. `mia ri themo whiru phelu.`
 
 ### Part C
 
-12. Ungrammatical: two quantity markers. `sheloi melu.` 13. Ungrammatical: the classifier interrupted the number. The count completes first: `ta shao himo melu.` 14. Wrong for the claim: the tally supports exactness, so say `ta shao whiru.` Bare `shao` claims a scale you did better than. 15. Ungrammatical for the meaning: the possessor leads. `mia serao shelu.` 16. Fine, defend it: the classifier is optional, correctly placed after the numeral, and `ta nophi` would be equally correct.
+12. Ungrammatical: two quantity markers. `sheloi melu.` 13. Ungrammatical: the classifier interrupted the number. The count completes first: `ta shao himo melu.` 14. Wrong for the claim: the tally supports exactness, so say `ta shao whiru.` Bare `shao` claims a scale you did better than. 15. Ungrammatical for the meaning: the possessor leads. `mia lea serao shelu.` 16. Fine, defend it: the classifier is optional, correctly placed after the numeral, and `ta nophi` would be equally correct.
 
 ### Part D
 

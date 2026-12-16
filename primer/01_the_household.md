@@ -63,7 +63,7 @@
 
 > lopia: **mia lopia nai. thia phao nai.**
 > phao: **mia phao nai. thia lopia nai.**
-> lopia: **thia lohau nai. thia melu nai.**
+> lopia: **thia lohau nai. thia lea melu nai.**
 
 | new word | say it | it means |
 |---|---|---|

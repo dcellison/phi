@@ -77,7 +77,7 @@ LEDGER_HEADER = """\
 #             only nouns, pronouns, and names as free phrase ends
 # full        the same, also letting an event or quality noun head a phrase
 # roles       clauses with one bare phrase before a transitive verb; by
-#             canon the phrase is the subject, and a lone object takes ku
+#             canon the phrase is the subject, and a lone object takes na
 # relroles    relative clauses whose head may be subject or object
 # shia        uses of shia
 # contested   uses of shia while two or more third persons are live
@@ -121,6 +121,7 @@ def collect(openers: frozenset[str] = frozenset()) -> tuple[list[Row], Counter[s
     """Measure the whole corpus, in document order."""
     lexicon = Lexicon.load()
     counter = ReadingCounter(lexicon, openers=openers)
+    earlier = ReadingCounter(lexicon, openers=openers, bare_possessors=True)
     sources = list(validate_sentences.iter_lexicon_examples(PROJECT_ROOT))
     sources.extend(
         validate_sentences.iter_markdown_examples(
@@ -130,8 +131,9 @@ def collect(openers: frozenset[str] = frozenset()) -> tuple[list[Row], Counter[s
     seen = set()
     rows: list[Row] = []
     for source in sources:
-        path = source.label.split(":", 1)[0]
-        parts = counter.analyse_sentences(source.text, allow_fragments=source.allow_fragments)
+        path = source.path
+        reader = earlier if source.earlier else counter
+        parts = reader.analyse_sentences(source.parser_text, allow_fragments=source.allow_fragments)
         if parts is None:
             continue
         for part in parts:

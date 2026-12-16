@@ -84,7 +84,7 @@ CANON_BAR_CODES = frozenset(
 )
 
 # The verb opener stands where a tense particle would and claims no time.
-VERB_OPENER = "hu"
+VERB_OPENER = "te"
 
 SLOT2_OUTER = frozenset({"me", "li"})
 SLOT2_DEIXIS = frozenset({"ha", "ra"})
@@ -94,10 +94,10 @@ SLOT2_DEGREE = frozenset({"ru", "la", "pe", "mi", "mo"})
 SLOT2_NAME = frozenset({"ne", "sa", "ni", "le"})
 # The optional object particle opens the direct object phrase and stands at
 # its outermost edge, before me or li and before any possessor.
-SLOT2_OBJECT = frozenset({"ku"})
+SLOT2_OBJECT = frozenset({"na"})
 # The optional subject particle opens the subject phrase, which is the first
 # phrase of its clause, and stands at the same outer edge.
-SLOT2_SUBJECT = frozenset({"tu"})
+SLOT2_SUBJECT = frozenset({"si"})
 SLOT2_WORDS = (
     SLOT2_OBJECT
     | SLOT2_SUBJECT
@@ -293,7 +293,7 @@ class Lexicon:
         if data.get("pos") != "noun" or "nature" in data.get("semantic_domains", {}):
             return False
         word = data.get("word", "")
-        stack = r"(?: (?:to|so|hu|ki|si|pa|te|ro|se|ka|hi|ho|ti|ke|po|na|ma))*"
+        stack = r"(?: (?:to|so|te|ki|hu|pa|tu|ro|se|ka|hi|ho|ti|ke|po|ku|ma))*"
         felt = been = False
         for example in data.get("examples") or []:
             phi = example.get("phi", "") if isinstance(example, dict) else ""
@@ -326,7 +326,8 @@ class Lexicon:
 class PhiParser:
     """Parse and validate complete Phi utterance sequences."""
 
-    def __init__(self, lexicon: Lexicon | None = None):
+    def __init__(self, lexicon: Lexicon | None = None, *, bare_possessors: bool = False):
+        self.bare_possessors = bare_possessors
         self.lexicon = lexicon or Lexicon.load()
         rank_names = ("tense", "aspect", "voice", "evidentiality", "modality", "negation")
         self.rank_order = {rank: index for index, rank in enumerate(rank_names)}
@@ -1069,6 +1070,7 @@ class PhiParser:
         nested = self._nested_mask(start, end)
         nested |= self._relative_mask(start, end, nested)
         self._validate_slot2_and_quantity(start, end, nested)
+        self._validate_genitives(start, end, nested)
         self._validate_phrase_bars(
             [
                 index
@@ -1122,6 +1124,7 @@ class PhiParser:
         slot1_indices = [
             index for index in top_level if self._word(index) in self.lexicon.slot1_words
         ]
+        self._validate_genitives(start, end, nested, predicate_index, slot1_indices)
         self._validate_slot1(slot1_indices)
         if command or wish:
             self._refuse_evidential(
@@ -1342,6 +1345,20 @@ class PhiParser:
             return False
         if words[0] == "whu":
             return True
+        if "lea" in words:
+            offset = len(words) - words[::-1].index("lea")
+            if offset == 1 or offset >= len(words):
+                return False
+            if any(
+                word != "lea" and not self._time_owner_word(word)
+                and not self._time_phrase_word(word, pos)
+                and not (first is not None and first + pos in self.name_atoms)
+                for pos, word in enumerate(words[:offset - 1])
+            ):
+                return False
+            words = words[offset:]
+            if first is not None:
+                first += offset
         owner_may_stand = True
         for position, word in enumerate(words[:-1]):
             atom = first is not None and first + position in self.name_atoms
@@ -1351,6 +1368,12 @@ class PhiParser:
             ):
                 owner_may_stand = False
                 continue
+            if not self.bare_possessors:
+                # A noun may still form a compound such as lopia thimu
+                # (childhood). A personal pronoun or name needs lea.
+                if not atom and self.lexicon.pos(word) == "noun":
+                    continue
+                return False
             if atom or self._time_owner_word(word):
                 # The owner stands first, as any possessor does. After a
                 # count, a measure, or a deictic it would be another phrase:
@@ -1387,6 +1410,7 @@ class PhiParser:
                     word = self._word(other)
                     if other in nested or not (
                         other in self.name_atoms
+                        or word == "lea"
                         or self._time_owner_word(word)
                         or self._time_phrase_word(word, len(words))
                     ):
@@ -1646,7 +1670,7 @@ class PhiParser:
                 if rank == "tense" and VERB_OPENER in words:
                     self._error(
                         "PHS101",
-                        "hu takes the place of to or so at the head of the Slot 1 "
+                        "te takes the place of to or so at the head of the Slot 1 "
                         "stack, so it stands with neither",
                         members[1][1],
                     )
@@ -1750,7 +1774,7 @@ class PhiParser:
             if word == "lo" and plain(following) == "riso":
                 self._error(
                     "PHS133",
-                    "riso stands before the whole possessed phrase, so riso lo, "
+                    "riso stands before the whole possessed phrase, so riso lea lo, "
                     "not lo riso",
                     following,
                 )
@@ -1795,7 +1819,7 @@ class PhiParser:
             ):
                 self._error(
                     "PHS111",
-                    "Slot 2 nesting is ku > me/li > ha/ra > quantity > ko > degree > target",
+                    "Slot 2 nesting is na > me/li > ha/ra > quantity > ko > degree > target",
                     index,
                 )
 
@@ -1866,19 +1890,19 @@ class PhiParser:
                 if closer == before[-1]
             ]
             earlier = [index for index in before if openers and index < openers[0]]
-            # tu directly before the opener marks the frame itself as the
+            # si directly before the opener marks the frame itself as the
             # subject, which is what the possibility frame is.
-            if earlier and plain(earlier[-1]) == "tu" and earlier[-1] == openers[0] - 1:
+            if earlier and plain(earlier[-1]) == "si" and earlier[-1] == openers[0] - 1:
                 earlier = earlier[:-1]
             if earlier:
                 first = earlier[0]
-                if plain(first) == "tu" and len(earlier) > 1:
+                if plain(first) == "si" and len(earlier) > 1:
                     first = earlier[1]
                 head = first
                 if plain(head) in {"lo", "ha", "ra"} and head + 1 in earlier:
                     head = head + 1
                 if (
-                    plain(earlier[0]) == "tu"
+                    plain(earlier[0]) == "si"
                     or head in self.name_atoms
                     or plain(head) in SUBJECT_PRONOUNS
                     or plain(head) in SLOT2_NAME
@@ -1901,7 +1925,7 @@ class PhiParser:
         # that its first phrase is the object of a verb that takes one.
         exempt = allow_gap or command or (shared_subject and not intransitive)
         if before and not exempt:
-            position = 1 if plain(before[0]) == "tu" and len(before) > 1 else 0
+            position = 1 if plain(before[0]) == "si" and len(before) > 1 else 0
             while (
                 position + 1 < len(before)
                 and describes(before[position])
@@ -1951,7 +1975,7 @@ class PhiParser:
 
         singular = {"mia", "thia", "shia", "hia"}
         if before and not allow_gap:
-            first_position = 1 if plain(before[0]) == "tu" and len(before) > 1 else 0
+            first_position = 1 if plain(before[0]) == "si" and len(before) > 1 else 0
             first = plain(before[first_position])
             # riso brings no plurality with it (canon, miso and riso beyond
             # the object). The subject is one person when nothing but an
@@ -1975,7 +1999,7 @@ class PhiParser:
                 words = [self._word(index) for index in between]
                 whole_subject = (
                     not between
-                    or plain(between[0]) in {"ku", "me", "li", "misa"}
+                    or plain(between[0]) in {"na", "me", "li", "misa"}
                     or plain(between[0]) in lexicon.prepositions
                     or plain(between[0]) in TEMPORAL_NP_RELATORS
                     or (
@@ -1994,7 +2018,7 @@ class PhiParser:
             # riso brings no plurality, so its subject shows its own: lo, a
             # count above one, a quantifier, or joined nouns. A bare noun or
             # a singular possessed noun does not take it.
-            start = 1 if plain(before[0]) == "tu" and len(before) > 1 else 0
+            start = 1 if plain(before[0]) == "si" and len(before) > 1 else 0
             opening = plain(before[start])
             mutual = next(
                 (
@@ -2013,10 +2037,12 @@ class PhiParser:
                 subject = []
                 for index in before[start:mutual]:
                     word = plain(index)
-                    if word in {"ku", "misa"} or word in lexicon.prepositions:
+                    if word in {"na", "misa"} or word in lexicon.prepositions:
                         break
                     subject.append(index)
                 words = [plain(index) for index in subject]
+                if "lea" in words:
+                    words = words[len(words) - words[::-1].index("lea"):]
                 counted = [word for word in words if word in NUMERAL_DIGITS or word in NUMERAL_SCALES]
                 plural = (
                     "lo" in words
@@ -2039,7 +2065,7 @@ class PhiParser:
             # it and the feeling.
             named = {"lo", "ne", "sa", "ni", "le"} | singular
             rest = list(before[:-1])
-            if rest and plain(rest[0]) == "tu":
+            if rest and plain(rest[0]) == "si":
                 rest = rest[1:]
             person = 0
             while person < len(rest) and (
@@ -2056,7 +2082,7 @@ class PhiParser:
                 and plain(before[-1]) in lexicon.felt_nouns
                 and is_person
                 and all(
-                    plain(index) == "ku" or describes(index) for index in rest[person:]
+                    plain(index) == "na" or describes(index) for index in rest[person:]
                 )
             ):
                 self._error(
@@ -2100,13 +2126,13 @@ class PhiParser:
                 )
 
         # A relative clause must leave its head a role. With the subject
-        # marked by tu, an intransitive verb or a marked object leaves none
+        # marked by si, an intransitive verb or a marked object leaves none
         # unless a preposition is stranded: one whose object is missing, so
-        # that the stack, the verb, ku, or another preposition follows it.
-        subject_said = any(plain(index) == "tu" for index in before)
+        # that the stack, the verb, na, or another preposition follows it.
+        subject_said = any(plain(index) == "si" for index in before)
         causative = "ka" in {self._word(index) for index in slot1_indices}
         object_marked = (
-            any(plain(index) == "ku" for index in before)
+            any(plain(index) == "na" for index in before)
             and not causative
             and predicate not in PREDICATIVE_VERBS
         )
@@ -2114,10 +2140,10 @@ class PhiParser:
             allow_gap
             and (intransitive or object_marked)
             and before
-            and plain(before[0]) != "ku"
+            and plain(before[0]) != "na"
             and not subject_said
         ):
-            # With no tu, the clause still says its own subject when a bare
+            # With no si, the clause still says its own subject when a bare
             # phrase opens it that is not an adjunct: a pronoun, a name, or
             # a noun that does not name a time.
             first = before[0]
@@ -2136,7 +2162,7 @@ class PhiParser:
             )
         if allow_gap and subject_said:
             marked_object = (
-                any(plain(index) == "ku" for index in before) and not causative
+                any(plain(index) == "na" for index in before) and not causative
             )
             stranded = False
             for position, index in enumerate(top_level):
@@ -2149,7 +2175,7 @@ class PhiParser:
                     if (
                         following == predicate_index
                         or following in slot1_indices
-                        or plain(following) == "ku"
+                        or plain(following) == "na"
                     ):
                         stranded = True
             if (intransitive or marked_object) and not stranded:
@@ -2178,7 +2204,7 @@ class PhiParser:
                 self._error(
                     "PHS142",
                     "a command takes no modal; permission and need are "
-                    "statements with po, na, or the lila frame",
+                    "statements with po, ku, or the lila frame",
                     index,
                 )
                 return
@@ -2204,7 +2230,7 @@ class PhiParser:
         if any(opener < start < closer for opener, closer in self.frame_close.items()):
             return
         before = [index for index in top_level if index < slot1_indices[0]]
-        if before and self._word(before[0]) == "tu":
+        if before and self._word(before[0]) == "si":
             before = before[1:]
         if before and self._word(before[0]) == "lo":
             before = before[1:]
@@ -2228,6 +2254,82 @@ class PhiParser:
                 )
                 return
 
+    def _validate_genitives(
+        self, start: int, end: int, nested: set[int],
+        predicate: int | None = None, stack: Sequence[int] = (),
+    ) -> None:
+        """A genitive joins two nominals inside one argument.
+
+        An ordinary noun pair can always name a new kind. Only report a
+        missing link when a pronoun is forced to share a phrase with a noun.
+        """
+        limit = end if predicate is None else predicate
+        if stack:
+            limit = stack[0]
+        for i in range(start, end):
+            if i in nested or self._plain(i) != "lea":
+                continue
+            if self.bare_possessors:
+                self._error("PHS146", "lea is outside this edition's grammar", i)
+                continue
+            left = self._plain(i - 1) if i > start else None
+            owner = i > start and (
+                i - 1 in self.name_atoms or left in SLOT2_DEIXIS
+                or left in COMPLEMENT_CLOSERS or i - 1 in nested
+                or self.lexicon.is_nominal(left)
+            )
+            j = i + 1
+            while j < limit and self._word(j) in SLOT2_WORDS - SLOT2_OBJECT - SLOT2_SUBJECT:
+                j += 1
+            head = j < limit and (
+                j in self.name_atoms or self.lexicon.is_nominal(self._word(j))
+                or self._word(j) in {"whu", "sha", "she", "tha", "phe"}
+                or self._word(j) in self.lexicon.quantifiers
+                or self.lexicon.pos(self._word(j)) == "numeral"
+            )
+            if not owner or not head:
+                self._error("PHS146", "lea needs a possessor and a following nominal in the same phrase", i)
+
+        if self.bare_possessors:
+            return
+        # In a marked object there is no second argument left. An
+        # intransitive predicate likewise leaves no direct object.
+        verb = self._plain(predicate)
+        causative = any(self._word(i) == "ka" for i in stack)
+        marked_object = any(
+            i not in nested and self._plain(i) in SLOT2_OBJECT for i in range(start, limit)
+        )
+        single = predicate is None or (not causative and (
+            self.lexicon.valency(verb) == "intransitive" or marked_object
+        ))
+        for i in range(start, limit - 1):
+            if i in nested or i + 1 in nested:
+                continue
+            word = self._plain(i)
+            if word in SLOT2_OBJECT:
+                single = True
+            elif word in self.lexicon.prepositions or word in ADVERBIAL_RELATORS:
+                single = False
+            elif word in self.lexicon.pronouns:
+                following = self._plain(i + 1)
+                # Adjacent personal pronouns already fill both roles in
+                # an ordinary transitive clause. A causative may have three.
+                second = (not causative and i > start and i - 1 not in nested
+                          and self._plain(i - 1) in self.lexicon.pronouns)
+                if self.lexicon.pos(following) not in {"noun", "verb"}:
+                    continue
+                if following in self.lexicon.calendar_nouns:
+                    continue
+                # With a quality or place as complement, the preceding
+                # noun belongs to the subject (my dog is good / at home).
+                copular_subject = (
+                    verb in {"nai", "kelu"} and not causative and i + 2 < limit
+                    and (self._plain(i + 2) in self.lexicon.prepositions
+                         or (i + 3 == limit and self.lexicon.pos(self._plain(i + 2)) == "adjective"))
+                )
+                if single or second or copular_subject:
+                    self._error("PHS147", "a pronoun modifying a noun needs lea", i)
+
     def _validate_object_particle(
         self,
         start: int,
@@ -2236,7 +2338,7 @@ class PhiParser:
         nested: set[int],
         allow_gap: bool = False,
     ) -> None:
-        """ku opens the direct object, or the complement of nai or kelu, and the phrase runs to the verb group."""
+        """na opens the direct object, or the complement of nai or kelu, and the phrase runs to the verb group."""
         marks = [
             index
             for index in range(start, predicate_index)
@@ -2249,28 +2351,28 @@ class PhiParser:
         if len(marks) > 1:
             self._error(
                 "PHS118",
-                "a clause has one direct object, so ku stands once",
+                "a clause has one direct object, so na stands once",
                 marks[1],
             )
         mark = marks[0]
         boundary = slot1_indices[0] if slot1_indices else predicate_index
-        # Before nai or kelu the phrase ku opens is the complement, and the
-        # same edge rules hold: canon, "ku opens the object", extended 2026-12-07.
+        # Before nai or kelu the phrase na opens is the complement, and the
+        # same edge rules hold: canon, "na opens the object", extended 2026-12-07.
         voices = {self._word(index) for index in slot1_indices}
         # A plain passive has made its object the subject. Under se ka the
         # one made to act is the subject, and the caused verb's own object
-        # or complement is still what ku opens.
+        # or complement is still what na opens.
         if "se" in voices and "ka" not in voices:
             self._error(
                 "PHS119",
-                "a passive clause has no direct object for ku to open",
+                "a passive clause has no direct object for na to open",
                 mark,
             )
             return
         if mark >= boundary:
             self._error(
                 "PHS118",
-                "ku opens the object or complement phrase, which stands before the Slot 1 stack",
+                "na opens the object or complement phrase, which stands before the Slot 1 stack",
                 mark,
             )
             return
@@ -2283,11 +2385,11 @@ class PhiParser:
             and not allow_gap
         ):
             # In a relative clause the preposition's object may be the gap
-            # (canon, Oblique relative gaps), and ku then opens the object
-            # that follows: whu mia roe ku wholea kati kiru.
+            # (canon, Oblique relative gaps), and na then opens the object
+            # that follows: whu mia roe na wholea kati kiru.
             self._error(
                 "PHS118",
-                "ku opens the direct object, never the object of a preposition",
+                "na opens the direct object, never the object of a preposition",
                 mark,
             )
         object_words = [
@@ -2305,8 +2407,11 @@ class PhiParser:
             for index in object_words
         ) and not lone_deictic and not any(
             mark < opener < boundary for opener in self.frame_close
+        ) and not any(
+            self._word(index) == "whu"
+            for index in range(mark + 1, boundary)
         ):
-            self._error("PHS118", "ku needs an object or complement phrase after it", mark)
+            self._error("PHS118", "na needs an object or complement phrase after it", mark)
         for index in object_words:
             word = self._word(index)
             if index in self.name_atoms:
@@ -2318,8 +2423,8 @@ class PhiParser:
             ):
                 self._error(
                     "PHS118",
-                    f"everything from ku to the verb is one phrase; the adjunct opened by "
-                    f"'{word}' stands before ku",
+                    f"everything from na to the verb is one phrase; the adjunct opened by "
+                    f"'{word}' stands before na",
                     index,
                 )
                 break
@@ -2332,7 +2437,7 @@ class PhiParser:
         nested: set[int],
         command: bool,
     ) -> None:
-        """tu opens the subject, which is the first phrase of its clause."""
+        """si opens the subject, which is the first phrase of its clause."""
         marks = [
             index
             for index in range(start, predicate_index)
@@ -2345,21 +2450,21 @@ class PhiParser:
         if len(marks) > 1:
             self._error(
                 "PHS122",
-                "a clause has one subject, so tu stands once",
+                "a clause has one subject, so si stands once",
                 marks[1],
             )
         mark = marks[0]
         if command:
             self._error(
                 "PHS123",
-                "a command leaves its subject unsaid, so it has no subject for tu to open",
+                "a command leaves its subject unsaid, so it has no subject for si to open",
                 mark,
             )
             return
         if mark != start:
             self._error(
                 "PHS122",
-                "tu opens the subject, which is the first phrase of its clause; "
+                "si opens the subject, which is the first phrase of its clause; "
                 "nothing of the clause stands before it",
                 mark,
             )
@@ -2390,7 +2495,7 @@ class PhiParser:
         ) and not any(
             self._word(index) == "whu" for index in range(mark + 1, boundary)
         ):
-            self._error("PHS122", "tu needs a subject phrase after it", mark)
+            self._error("PHS122", "si needs a subject phrase after it", mark)
 
     def _validate_predicative_order(
         self,
@@ -2464,7 +2569,7 @@ class PhiParser:
         words = [self._word(index) for index in run]
         # A deictic standing alone is a whole phrase. A Slot 2 word of its own
         # rank or wider cannot nest inside it, so it opens the next phrase:
-        # ha ku lopia nila, ha ra nila, ra we lopia nila.
+        # ha na lopia nila, ha ra nila, ra we lopia nila.
         if (
             len(words) > 1
             and words[0] in SLOT2_DEIXIS
@@ -2472,8 +2577,8 @@ class PhiParser:
         ):
             self._validate_slot2_run(run[1:], target)
             return
-        # ku, tu, me, and li stand at the outer edge of the phrase they open,
-        # and that phrase may be the bare plural: ku lo ha, me lo ra.
+        # na, si, me, and li stand at the outer edge of the phrase they open,
+        # and that phrase may be the bare plural: na lo ha, me lo ra.
         lead = 0
         while lead < len(words) and words[lead] in (
             SLOT2_OBJECT | SLOT2_SUBJECT | SLOT2_OUTER
@@ -2484,7 +2589,7 @@ class PhiParser:
                 if SLOT2_RANK[self._word(later)] < SLOT2_RANK[self._word(earlier)]:
                     self._error(
                         "PHS111",
-                        "Slot 2 nesting is ku > me/li > ha/ra > quantity > ko > degree > target",
+                        "Slot 2 nesting is na > me/li > ha/ra > quantity > ko > degree > target",
                         later,
                     )
             outer = [index for index in run[:lead] if self._word(index) in SLOT2_OUTER]
@@ -2564,7 +2669,7 @@ class PhiParser:
             if current[0] < previous[0]:
                 self._error(
                     "PHS111",
-                    "Slot 2 nesting is ku > me/li > ha/ra > quantity > ko > degree > target",
+                    "Slot 2 nesting is na > me/li > ha/ra > quantity > ko > degree > target",
                     current[2],
                 )
 
@@ -2792,7 +2897,7 @@ class PhiParser:
                 found.append(
                     Diagnostic(
                         ADVISORY_REPEATED_WORD,
-                        f"'{word}' stands directly beside itself; an opener (tu, ku, hu), "
+                        f"'{word}' stands directly beside itself; an opener (si, na, te), "
                         "miso or hia, a kinship word, or a recast sentence keeps the two apart",
                         index,
                     )
@@ -2884,7 +2989,7 @@ class PhiParser:
         top_level: Sequence[int],
         slot1_indices: Sequence[int],
     ) -> Diagnostic | None:
-        """Flag ku or passive se on a verb whose entry gives it no object.
+        """Flag na or passive se on a verb whose entry gives it no object.
 
         An intransitive verb takes an object only through causative ka. The
         entry may be what is wrong, so this advises and does not reject.
@@ -3049,7 +3154,7 @@ class PhiParser:
         # order around the stack: 'sileta kerui to loa' (canon, D235).
         if (word, self._word(predicate_index)) in FIXED_OBJECT_PHRASES:
             return None
-        # The verb opener is said for this purpose: a speaker who puts hu after
+        # The verb opener is said for this purpose: a speaker who puts te after
         # the adjective has placed it outside the verb phrase by choice.
         if self._word(stack_start) == VERB_OPENER:
             return None
@@ -3116,7 +3221,7 @@ class PhiParser:
         )
         if adjunct is None or adjunct == subject_end:
             return None
-        if words[subject_end] in COORDINATORS:
+        if words[subject_end] == "lea" or words[subject_end] in COORDINATORS:
             return None
         nominal = [
             index
@@ -3137,7 +3242,7 @@ class PhiParser:
             f"'{self._word(index)}' stands between subject '{subject}' and the phrase "
             f"opened by '{words[adjunct]}'; a direct object follows its adjuncts "
             "(S PP O V). The order stands only if the words before the phrase form "
-            "one possessed subject",
+            "one subject",
             index,
         )
 
@@ -3145,14 +3250,13 @@ class PhiParser:
         """Flag a phrase that is marked as new and stands before an adjunct.
 
         After a noun subject a bare noun proves nothing, since the two can
-        form one possessed subject, so this check looks only where the grammar
-        itself opens a phrase: at ku, or at a numeral, quantifier, lo, ha, or
+        form a compound, so this check looks only where the grammar
+        itself opens a phrase: at na, or at a numeral, quantifier, lo, ha, or
         ra standing directly after a content word, since those particles come
         before their noun and cannot follow it inside one phrase. A phrase
         opened so, that is not a time phrase, standing before a prepositional
-        phrase is an object before its adjunct (S PP O V), unless the word
-        before it is a possessor and the two make one phrase, which a reader
-        decides.
+        phrase suggests an object before its adjunct (S PP O V). A linked
+        possessor ends in lea, which does not count as a head here.
         """
         words = [self._word(index) for index in before]
         if not words or words[0] in self.lexicon.prepositions or words[0] in TEMPORAL_NP_RELATORS:
@@ -3170,7 +3274,7 @@ class PhiParser:
         # ends there, so only a noun, a name, or an adjective counts as a head.
         heads = {"noun", "adjective"}
         segments: list[tuple[str, int, int]] = []  # (kind, first, last) positions in words
-        kind, first = ("object" if words[0] == "ku" else "subject"), 0
+        kind, first = ("object" if words[0] == "na" else "subject"), 0
         for position in range(1, len(words)):
             word = words[position]
             previous = before[position - 1]
@@ -3180,7 +3284,7 @@ class PhiParser:
             )
             if word in self.lexicon.prepositions or word in TEMPORAL_NP_RELATORS:
                 new_kind = "adjunct"
-            elif word == "ku":
+            elif word == "na":
                 new_kind = "object"
             elif word in openers and after_head:
                 new_kind = "phrase"
@@ -3238,8 +3342,10 @@ class PhiParser:
             return False
         if any(word in COMPLEMENT_PAIRS or word in COMPLEMENT_CLOSERS for word in words):
             return False
-        if self.lexicon.pos(words[-1]) == "verb":
+        if self.lexicon.pos(words[-1]) == "verb" and words[-2:-1] != ["lea"]:
             return False
+        # A verb immediately following lea heads an event noun. This
+        # reading is available only when fragments are permitted.
         return self._valid_nominal_span(start, end)
 
     def _quoted_noun_fragment(self, start: int, end: int) -> bool:
@@ -3277,7 +3383,7 @@ class PhiParser:
         if start >= end:
             return False
         words = self._words(start, end)
-        if "." in words:
+        if "." in words or words[0] == "lea" or words[-1] == "lea":
             return False
         if words[0] == "ne":
             atom_index = 2 if len(words) > 1 and words[1] in {"sa", "ni", "le"} else 1

@@ -16,7 +16,7 @@
   "usage_notes": "The noun reports a judgement made by a person or community. The source of that judgement, the field in which the person is wise, and the acts they perform can be stated separately. Exact religious titles, lineage roles, and honorifics retain their source identity.",
   "examples": [
     {
-      "phi": "phewho ku lo thunai thumela.",
+      "phi": "phewho na lo thunai thumela.",
       "translation": "The sage teaches the students."
     }
   ],

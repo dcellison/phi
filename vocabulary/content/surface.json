@@ -16,7 +16,7 @@
   "usage_notes": "The object comes first: 'whonepa leko' is a table's surface. 'leko ponalu' names surface size or area without supplying an exact value or unit.",
   "examples": [
     {
-      "phi": "whonepa leko helu nai.",
+      "phi": "whonepa lea leko helu nai.",
       "translation": "The table's surface is smooth."
     }
   ],

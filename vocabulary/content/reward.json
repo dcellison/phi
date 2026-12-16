@@ -18,7 +18,7 @@
   "usage_notes": "A particular reward is countable; reward as a general relation can be mass-like. Surrounding clauses identify who receives it, where it comes from, and what it answers. When the source wording carries practical or legal force, keep it beside the Phi analysis.",
   "examples": [
     {
-      "phi": "ha siora shia thawheno nai.",
+      "phi": "ha siora shia lea thawheno nai.",
       "translation": "This joy is their reward."
     }
   ],

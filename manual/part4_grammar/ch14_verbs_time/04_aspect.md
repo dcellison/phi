@@ -4,23 +4,23 @@ Tense locates an event. Aspect chooses the view a clause takes of it.
 
 | Particle | Gloss | View | Example |
 |---|---|---|---|
-| **si** | IPFV | in progress | **mia si theo.** I am reading. |
+| **hu** | IPFV | in progress | **mia hu theo.** I am reading. |
 | **ki** | PFV | complete at the reference time | **mia ki theo.** I have read. |
 | **pa** | INCH | beginning | **mia pa theo.** I begin to read. |
-| **te** | CESS | ending | **mia te theo.** I stop reading. |
+| **tu** | CESS | ending | **mia tu theo.** I stop reading. |
 | **ro** | HAB | customary across occasions | **mia ro theo.** I read regularly. |
 
 Only one aspect may appear in a clause. If an account needs two views, it needs two clauses.
 
-## si: in progress
+## hu: in progress
 
-**si** presents the event from within while it is underway:
+**hu** presents the event from within while it is underway:
 
-**shia si meliho.** — They are singing.
+**shia hu meliho.** — They are singing.
 
-The sustained **s** can continue as long as the breath does, a physical mnemonic for the progressive view. The particle says neither that the action is temporary nor that it will finish. It simply catches the present stretch.
+In **hu** the breath flows straight into a rounded **u**. We hear the singer in mid-song. The singer may go on for hours or stop at the next word.
 
-Habit does not use **si**. An action occurring now and an action characteristic across many occasions are different claims.
+Habit does not use **hu**. An action occurring now and an action characteristic across many occasions are different claims.
 
 ## ki: complete at the reference time
 
@@ -40,13 +40,13 @@ Bare **ki** means "have done," **to ki** "had done," and **so ki** "will have do
 
 The lips close and open abruptly, an embodied mnemonic for onset. **pa** does not say whether the beginning was deliberate, sudden, or successful.
 
-## te: ending
+## tu: ending
 
-**te** presents an action or state as it ceases:
+**tu** presents an action or state as it ceases:
 
-**shia te meliho.** — They stop singing.
+**shia tu meliho.** — They stop singing.
 
-Ending differs from completion. A person can stop reading halfway through a book, so **te theo** need not imply **ki theo**. The particle also leaves cause open: someone may choose to stop, be interrupted, or simply reach a point where the event ceases.
+Ending differs from completion. A person can stop reading halfway through a book, so **tu theo** need not imply **ki theo**. The particle also leaves cause open: someone may choose to stop, be interrupted, or simply reach a point where the event ceases.
 
 ## ro: habit or characteristic pattern
 

@@ -5,8 +5,8 @@ This is an original regression corpus for philosophical Phi. It is deliberately 
 ## 1. Water for the garden
 
 ```
-A: lo mia thepalu phialu phelona.
-PL 1SG garden water require.
+A: lo mia lea thepalu phialu phelona.
+PL 1SG GEN garden water require.
 (Our garden requires water.)
 
 B: lo mia henoi phialu ma phelu.
@@ -77,8 +77,8 @@ B: mia ma sano. phisu serao keli peloma po nai.
 1SG NEG know. EXMP old device harmful POT be.
 (I do not know. For example, an old device may be harmful.)
 
-A: mia to kanelu. mia nohero to helui.
-1SG PST err. 1SG believe PST change.
+A: mia to kanelu. mia lea nohero to helui.
+1SG PST err. 1SG GEN believe PST change.
 (I erred. My belief changed.)
 ```
 
@@ -109,7 +109,7 @@ A: muila phialu nela theama phelona.
 earth water COORD care require.
 (The earth requires water and care.)
 
-B: thelao lo mia muila na shorupo.
+B: thelao lo mia muila ku shorupo.
 CONS PL 1SG earth NEC protect.
 (Therefore, we must protect the earth.)
 ```
@@ -173,16 +173,16 @@ A: lo mia ha masue phelona.
 PL 1SG PROX measure require.
 (We require this measurement.)
 
-B: mia shelomu. whekai miona sone po ma masue.
-1SG understand. CONTR person value POT NEG measure.
+B: mia shelomu. whekai miona lea sone po ma masue.
+1SG understand. CONTR person GEN value POT NEG measure.
 (I understand. However, a person's value cannot be measured.)
 
 A: mia nawho.
 1SG agree.
 (I agree.)
 
-A: ha keli phelona miona sone ma nai.
-PROX device require person value NEG be.
+A: ha keli lea phelona miona lea sone ma nai.
+PROX device GEN require person GEN value NEG be.
 (This device's requirement is not a person's value.)
 
 A: lu lo mia ha keli shiroka. lo mia seu thepalu phialu loa.
@@ -193,7 +193,7 @@ B: lu lo mia seu thepalu phialu loa. luphore hiso po ma kelu.
 COND PL 1SG DAT garden water give. river clean POT NEG become.
 (If we give water to the garden, the river cannot become clean.)
 
-A: thelao lo mia ha keli na shiroka.
+A: thelao lo mia ha keli ku shiroka.
 CONS PL 1SG PROX device NEC repair.
 (Therefore, we must repair this device.)
 
@@ -269,12 +269,12 @@ B: phisu ha sileta kenua keli ha masue phelu. whekai ha sileta kenua keli whelao
 EXMP PROX sun energy device PROX measure hold. CONTR PROX sun energy device good POT NEG be.
 (For example, this solar-energy device has this measurement and yet cannot be functioning well.)
 
-A: mia to kanelu. mia nohero to helui.
-1SG PST err. 1SG believe PST change.
+A: mia to kanelu. mia lea nohero to helui.
+1SG PST err. 1SG GEN believe PST change.
 (I erred. My belief changed.)
 
-B: ha masue miona sone ma nai.
-PROX measure person value NEG be.
+B: ha masue miona lea sone ma nai.
+PROX measure person GEN value NEG be.
 (This measurement is not a person's value.)
 
 A: mia nawho.
@@ -328,24 +328,24 @@ A: mia mokela nai. mia mokura kipona phaelo.
 1SG sick be. 1SG belly pain feel.
 (I am sick. I feel pain in my belly.)
 
-B: halu. pi re mia thia wheloni po palo.
-aww. POL Q 1SG 2SG body POT touch.
+B: halu. pi re mia thia lea wheloni po palo.
+aww. POL Q 1SG 2SG GEN body POT touch.
 (I hear you. May I touch your body?)
 
 A: mia ma nawho.
 1SG NEG agree.
 (I do not agree.)
 
-B: mia thia rilano thekao. mia thia wheloni ma palo.
-1SG 2SG refuse acknowledge. 1SG 2SG body NEG touch.
+B: mia thia lea rilano thekao. mia thia lea wheloni ma palo.
+1SG 2SG GEN refuse acknowledge. 1SG 2SG GEN body NEG touch.
 (I acknowledge your refusal. I do not touch your body.)
 
 A: ha sirami ha masue thelima.
 PROX record PROX measure describe.
 (This record describes this measurement.)
 
-B: mia ha masue hi nila. mia ha masue reo ma sano.
-1SG PROX measure DIR see. 1SG PROX measure mean NEG know.
+B: mia ha masue hi nila. mia ha masue lea reo ma sano.
+1SG PROX measure DIR see. 1SG PROX measure GEN mean NEG know.
 (I see this measurement directly. I do not know its meaning.)
 
 B: ha masue tanure po shelema. whekai mia ma sano.
@@ -372,8 +372,8 @@ A: mia ma nawho. mia ha nepha reo ma shelomu.
 1SG NEG agree. 1SG PROX medicine mean NEG understand.
 (I do not agree. I do not understand the meaning of this medicine.)
 
-B: mia thia rilano thekao. mia ha nepha reo po lilea.
-1SG 2SG refuse acknowledge. 1SG PROX medicine mean POT clarify.
+B: mia thia lea rilano thekao. mia ha nepha reo po lilea.
+1SG 2SG GEN refuse acknowledge. 1SG PROX medicine mean POT clarify.
 (I acknowledge your refusal. I can clarify the meaning of this medicine.)
 
 A: mia ha nepha reo lilea phelona. lo mia therilu.
@@ -412,8 +412,8 @@ A: mia rilano. mia roe ha keli koema phelona.
 1SG refuse. 1SG INS PROX device enter require.
 (I refuse. I need to enter using this device.)
 
-B: mia thia rilano thekao. lo mia losha shoeka kanu.
-1SG 2SG refuse acknowledge. PL 1SG wide route choose.
+B: mia thia lea rilano thekao. lo mia losha shoeka kanu.
+1SG 2SG GEN refuse acknowledge. PL 1SG wide route choose.
 (I acknowledge your refusal. We choose a wide route.)
 
 A: lu ha shoeka shurano nai. mia mua lona po pawhela.
@@ -473,16 +473,16 @@ A: lo mia ha thimu thepalu phialu so shareo.
 PL 1SG PROX time garden water FUT discuss.
 (We will now discuss water for the garden.)
 
-B: phoe lo mia lona phoa mia lona lo phelui theo phelona.
-ANT PL 1SG meeting do 1SG meeting PL word read require.
+B: phoe lo mia lona phoa mia lona lea lo phelui theo phelona.
+ANT PL 1SG meeting do 1SG meeting GEN PL word read require.
 (Before we hold the meeting, I need to read the meeting's words.)
 
-A: lo mia seu thia lona lo phelui to ma loa. lo mia to kanelu.
-PL 1SG DAT 2SG meeting PL word PST NEG give. PL 1SG PST err.
+A: lo mia seu thia lona lea lo phelui to ma loa. lo mia to kanelu.
+PL 1SG DAT 2SG meeting GEN PL word PST NEG give. PL 1SG PST err.
 (We did not give you the meeting's words. We erred.)
 
-A: lo mia ha thimu lona lo phelui so thekiro. lona po hasi.
-PL 1SG PROX time meeting PL word FUT write. meeting POT wait.
+A: lo mia ha thimu lona lea lo phelui so thekiro. lona po hasi.
+PL 1SG PROX time meeting GEN PL word FUT write. meeting POT wait.
 (We will write the meeting's words now. The meeting can wait.)
 
 B: mia lo phelui theo phelona. mia remo phelona.
@@ -521,28 +521,28 @@ A: pi re shia seu thia po haolu.
 POL Q 3SG DAT 2SG POT speak.
 (May they speak for you?)
 
-B: mia rilano. shia mia remo ma sano.
-1SG refuse. 3SG 1SG think NEG know.
+B: mia rilano. shia mia lea remo ma sano.
+1SG refuse. 3SG 1SG GEN think NEG know.
 (I refuse. They do not know what I think.)
 
 B: mia lo phelui so thekiro. mia seu lona lo shia so shorema.
 1SG PL word FUT write. 1SG DAT meeting PL 3SG FUT contribute.
 (I will write the words. I will contribute them to the meeting.)
 
-B: pi no phoe lo thia mia lo phelui howhela hasi.
-POL IMP ANT PL 2SG 1SG PL word receive wait.
+B: pi no phoe lo thia mia lea lo phelui howhela hasi.
+POL IMP ANT PL 2SG 1SG GEN PL word receive wait.
 (Please wait until you receive my words.)
 
-A: lo mia thia rilano thekao. lo mia so hasi.
-PL 1SG 2SG refuse acknowledge. PL 1SG FUT wait.
+A: lo mia thia lea rilano thekao. lo mia so hasi.
+PL 1SG 2SG GEN refuse acknowledge. PL 1SG FUT wait.
 (We acknowledge your refusal. We will wait.)
 
 B: mia lo phelui to thekiro. mia seu lona lo shia to shorema.
 1SG PL word PST write. 1SG DAT meeting PL 3SG PST contribute.
 (I wrote the words. I contributed them to the meeting.)
 
-A: lo mia thia lo phelui to howhela. lo mia ha reo shelomu.
-PL 1SG 2SG PL word PST receive. PL 1SG PROX mean understand.
+A: lo mia thia lea lo phelui to howhela. lo mia ha reo shelomu.
+PL 1SG 2SG GEN PL word PST receive. PL 1SG PROX mean understand.
 (We received your words. We understand this meaning.)
 
 B: mia tha lo mia seu thepalu phina phialu so loa tho ma nawho. whekai mia mua lona pawhela.
@@ -553,8 +553,8 @@ A: lo mia tha thia ma nawho tho thekao. lo mia ha thimu ma kanu. lo mia so hasi.
 PL 1SG DECL.COMP 2SG NEG agree DECL.COMP.CLOSE acknowledge. PL 1SG PROX time NEG choose. PL 1SG FUT wait.
 (We acknowledge that you do not agree. We do not choose now. We will wait.)
 
-A: phoe lo mia whireo lona phoa lo mia lona lo phelui so thekiro.
-ANT PL 1SG future meeting do PL 1SG meeting PL word FUT write.
+A: phoe lo mia whireo lona phoa lo mia lona lea lo phelui so thekiro.
+ANT PL 1SG future meeting do PL 1SG meeting GEN PL word FUT write.
 (Before we hold a future meeting, we will write the meeting's words.)
 
 B: thelao mia po thilonu. mia po pawhela.
@@ -624,11 +624,11 @@ C: lao mia riola to shorema mia mo whalo phanoi phelona.
 BECAUSE 1SG labor PST contribute 1SG CMPR large portion require.
 (Because I contributed labor, I need a larger portion.)
 
-A: mia ma nawho. lao sila kumoli nai lo mia seu lo kumoli miona napuro na loa.
+A: mia ma nawho. lao sila kumoli nai lo mia seu lo kumoli miona napuro ku loa.
 1SG NEG agree. BECAUSE community hungry be PL 1SG DAT PL hungry person grain NEC give.
 (I do not agree. Because the community is hungry, we must give grain to the hungry people.)
 
-B: mia ma nawho. lao whireo thepalu napuro thinoe phelona lo mia napuro na phelu.
+B: mia ma nawho. lao whireo thepalu napuro thinoe phelona lo mia napuro ku phelu.
 1SG NEG agree. BECAUSE future garden grain seed require PL 1SG grain NEC hold.
 (I do not agree. Because the future garden requires grain as seed, we must hold grain.)
 
@@ -744,7 +744,7 @@ B: mia ha to sano. whekai mia to ma shane.
 1SG PROX PST know. CONTR 1SG PST NEG tell.
 (I knew this. However, I did not tell.)
 
-A: thelao thia ha keli na shiroka.
+A: thelao thia ha keli ku shiroka.
 CONS 2SG PROX device NEC repair.
 (Therefore, you must repair this device.)
 
@@ -752,8 +752,8 @@ B: mia rilano. mia shiroka norae ma sano.
 1SG refuse. 1SG repair method NEG know.
 (I refuse. I do not know the repair method.)
 
-C: mia thia rilano thekao. lo mia shiroka riola na phowhe.
-1SG 2SG refuse acknowledge. PL 1SG repair labor NEC share.
+C: mia thia lea rilano thekao. lo mia shiroka riola ku phowhe.
+1SG 2SG GEN refuse acknowledge. PL 1SG repair labor NEC share.
 (I acknowledge your refusal. We must share the repair labor.)
 
 B: mia shiroka riola so shorema. mia lo whireo siru so shane.
@@ -791,7 +791,7 @@ PL 1SG INT.COMP UNIV person responsible be INT.COMP.CLOSE NEG know.
 - **`thonai` leaves its scope unresolved.** B and C can each say they are responsible, and A can propose collective responsibility, but the adjective does not state whether responsibility is causal, moral, role-based, contractual, collective, or responsibility to perform a remedy.
 - **A commitment is not an assigned office.** `seruni` and `thiranu` record what C accepted, but Phi has no conventional terms for mandate, role, term, handoff, oversight, conflict of interest, or who was responsible when a commitment was impossible to fulfill.
 - **Information access changes accountability.** The separate source instruction is available to B and unavailable to C. `sano`, `shane`, and reference to `ha siru` preserve that difference, but the language has no established terms for notice, record delivery, disclosure duty, or whether the source instruction was authoritative and accessible.
-- **Necessity does not identify authority.** `thia ha keli na shiroka` imposes an obligation grammatically, but it does not say who is entitled to impose it or why repair follows from B's omission. B's refusal forces the group to negotiate a feasible response rather than treating `na` as governance.
+- **Necessity does not identify authority.** `thia ha keli ku shiroka` imposes an obligation grammatically, but it does not say who is entitled to impose it or why repair follows from B's omission. B's refusal forces the group to negotiate a feasible response rather than treating `ku` as governance.
 - **Repair is not the whole of accountability.** Sharing labor and writing commitments may restore the device and reduce recurrence, but they do not by themselves answer for lost water, evaluate the prior commitments, repair trust, or establish what consequence is fair.
 - **A council supplies a forum, not a procedure.** The speakers can discuss the process in `kowhela`, but current Phi does not conventionalize investigation, finding, response, review, appeal, enforcement, or authority to close the matter.
 
@@ -896,7 +896,7 @@ C: mia phe hina lo shalu to ka lumeo pho ma sano.
 1SG INT.COMP what PL fish PST CAUS die INT.COMP.CLOSE NEG know.
 (I do not know what caused the fish to die.)
 
-A: whekai lo mia luphore na shorupo.
+A: whekai lo mia luphore ku shorupo.
 CONTR PL 1SG river NEC protect.
 (However, we must protect the river.)
 
@@ -952,7 +952,7 @@ A: ruela shurano ma nai.
 path safe NEG be.
 (The path is not safe.)
 
-A: lo mia mue koshira theula ha wholea na kolame.
+A: lo mia mue koshira theula ha wholea ku kolame.
 PL 1SG OUT.OF grove UNIV PROX wood NEC carry.
 (We must carry all this wood out of the grove.)
 
@@ -1016,7 +1016,7 @@ B: lo mia lila mue koshira theula ha wholea kolame ralu nai.
 PL 1SG PURP OUT.OF grove UNIV PROX wood carry free be.
 (We need not carry all this wood out of the grove.)
 
-C: lo mia whu nia ruela nai li wholea na kolame.
+C: lo mia whu nia ruela nai li wholea ku kolame.
 PL 1SG REL ON path be RESTR wood NEC carry.
 (We must carry only the wood that is on the path.)
 
@@ -1076,8 +1076,8 @@ This scenario tests work-sharing after a promised repair. A shared workshop's wh
 Source records outside Phi: specification `axle opening: 24 mm`; warning `DO NOT MOVE UNTIL INSPECTED`; technical term `inspection`.
 
 ```
-A: laenu keritha rolu to hamure.
-commons workshop wheel PST break.
+A: laenu keritha lea rolu to hamure.
+commons workshop GEN wheel PST break.
 (The commons workshop's wheel broke.)
 
 A: whu phialu kolame keli ha rolu phelona.
@@ -1104,7 +1104,7 @@ B: mia moloi nai. mia kiru norae ma sano.
 1SG apprentice be. 1SG chisel method NEG know.
 (I am an apprentice. I do not know the chisel method.)
 
-A: thelao thia roe kiru wholea na kire.
+A: thelao thia roe kiru wholea ku kire.
 CONS 2SG INS chisel wood NEC shape.
 (Therefore, you must shape the wood with the chisel.)
 
@@ -1116,16 +1116,16 @@ B: mia ha norae ma sano.
 1SG PROX method NEG know.
 (I do not know this method.)
 
-C: mia me kiru norae ma sano. mia manuwhe kipona nai.
-1SG ALSO chisel method NEG know. 1SG hand pain be.
+C: mia me kiru norae ma sano. mia lea manuwhe kipona nai.
+1SG ALSO chisel method NEG know. 1SG GEN hand pain be.
 (I also do not know the chisel method. My hand is painful.)
 
 C: mia tumoa toka kolame rilano. mia tumoa toka po ma kolame.
 1SG heavy hammer carry refuse. 1SG heavy hammer POT NEG carry.
 (I refuse to carry the heavy hammer. I cannot carry it.)
 
-A: mia lo thia ri rilano thekao.
-1SG PL 2SG two refuse acknowledge.
+A: mia lo thia lea ri rilano thekao.
+1SG PL 2SG GEN two refuse acknowledge.
 (I acknowledge both of your refusals.)
 
 A: thia misa to seruni.
@@ -1136,16 +1136,16 @@ C: lao sila whu phialu kolame keli phelona mia to seruni.
 BECAUSE community REL water carry device require 1SG PST commit.
 (Because the community needs the water-carrying device, I committed.)
 
-A: thia seruni seu thia kiru norae ma loa. mia to kanelu.
-2SG commit DAT 2SG chisel method NEG give. 1SG PST err.
+A: thia lea seruni seu thia kiru norae ma loa. mia to kanelu.
+2SG GEN commit DAT 2SG chisel method NEG give. 1SG PST err.
 (Your commitment does not give you the chisel method. I erred.)
 
-A: lo mia lo riola na kanu.
+A: lo mia lo riola ku kanu.
 PL 1SG PL labor NEC choose.
 (We must choose the work.)
 
-B: pi re mia thia theko po somela.
-POL Q 1SG 2SG craft POT observe.
+B: pi re mia thia lea theko po somela.
+POL Q 1SG 2SG GEN craft POT observe.
 (May I observe you crafting?)
 
 A: mia nawho. phoe thia kiru palo mia shiroka norae so solae.
@@ -1156,8 +1156,8 @@ B: mia somela nela shonela kelomi. whekai mia nosa kiru palo rilano.
 1SG observe COORD learn accept. CONTR 1SG now chisel touch refuse.
 (I accept observing and learning. However, I refuse to touch the chisel now.)
 
-A: mia thia rilano thekao.
-1SG 2SG refuse acknowledge.
+A: mia thia lea rilano thekao.
+1SG 2SG GEN refuse acknowledge.
 (I acknowledge your refusal.)
 
 A: mia kire nela shiroka riola kanu.
@@ -1176,8 +1176,8 @@ A: lo mia lo kanu so thekiro.
 PL 1SG PL choose FUT write.
 (We will write the choices.)
 
-C: lu rolu shurano ma nai. lo mia keli so ma roke.
-COND wheel safe NEG be. PL 1SG device FUT NEG move.
+C: lu rolu shurano ma nai. lo mia na keli so ka ma roke.
+COND wheel safe NEG be. PL 1SG OBJ device FUT CAUS NEG move.
 (If the wheel is not safe, we will not move the device.)
 
 B: sua tha rolu shurano nai tho so sano.
@@ -1202,7 +1202,7 @@ B: mia ha kanu kelomi. whekai mia tha ha rolu shurano nai tho ma sano.
 - **Concrete craft vocabulary is strong.** The passage names a workshop, wheel, water-carrying device, wood, chisel, hammer, method, craft practice, shaping, repair, measurement, writing, observation, and learning without new roots. Tool and material coverage is not the primary obstacle.
 - **`lo riola` is only a provisional way to retrieve task-like work units.** The participants can choose concrete actions and pluralize labor, but current Phi does not conventionalize task, work package, dependency, assignment, coverage, progress, handoff, or who ensures that unchosen work is completed.
 - **Method knowledge, practiced craft, apprenticeship, and qualification remain distinct.** A states knowledge and past practice; B states an apprentice role and lack of method knowledge. None of those clauses establishes skill level, demonstrated competence, certification, authorization, or competence for this particular repair.
-- **Necessity does not assign labor or establish command.** A's `na` attempts to impose sharp-tool work on B without stating authority or securing agreement. B's refusal remains valid, and A's error acknowledgement repairs the interaction without creating a general assignment convention.
+- **Necessity does not assign labor or establish command.** A's `ku` attempts to impose sharp-tool work on B without stating authority or securing agreement. B's refusal remains valid, and A's error acknowledgement repairs the interaction without creating a general assignment convention.
 - **Consent to learning is bounded and compositional.** B asks to observe, accepts observation and learning, and separately refuses touching the chisel now. The clauses distinguish practical possibility, a polite request, acceptance, and refusal, but Phi has no conventional term for training consent, supervised use, revocation, or scope of permission.
 - **A prior commitment does not create capacity.** C committed under community need but lacks the method, reports hand pain, refuses the heavy hammer, and cannot carry it. `seruni`, `phelona`, `kipona`, `po ma`, and `rilano` preserve those facts without defining workload, fatigue, accommodation, urgency pressure, or whether the original commitment should be revised.
 - **Self-selected work is possible without a role system.** Each person chooses a different contribution and the group writes the choices. This does not establish coordination authority, order, dependencies, supervision, substitution, accountability for omission, or a handoff between learning, shaping, measuring, and repair.

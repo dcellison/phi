@@ -1,6 +1,6 @@
 # Nouns and their phrases
 
-**shelu**, a book, is the starting point. With **serao** before it, the book is old: **serao shelu**. A possessor comes first, and **ha** points to the one nearby: **mia ha serao shelu**, this old book of mine.
+**shelu**, a book, is the starting point. With **serao** before it, the book is old: **serao shelu**. A possessor comes first, and **ha** points to the one nearby: **mia lea ha serao shelu**, this old book of mine.
 
 The noun closes the phrase. Under the modifier-first principle already familiar from the verb phrase, everything before it narrows, counts, locates, or describes the referent. A noun can also stand alone when context supplies the rest.
 

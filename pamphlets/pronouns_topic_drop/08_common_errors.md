@@ -6,7 +6,7 @@ Each of these is an English reflex meeting a Phi rule. The rule wins, and every 
 
 **Wrong for the meaning:** `mia lohau nai.` intended as "my dog."
 
-A bare pronoun opening a predicate clause is the subject, so that sentence means "I am a dog." Ownership as its own claim takes `phelu`: `mia lohau phelu.` A possessor inside a larger phrase reads cleanly: `mia lohau whelao nai.`, my dog is good. Give the possessive reading structure, and it is unmistakable.
+A bare pronoun opening a predicate clause is the subject, so that sentence means "I am a dog." Ownership as its own claim takes `phelu`: `mia lohau phelu.` A possessor inside a larger phrase reads cleanly: `mia lea lohau whelao nai.`, my dog is good. Give the possessive reading structure, and it is unmistakable.
 
 ### Error 2: the lonely reciprocal
 

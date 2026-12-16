@@ -36,7 +36,7 @@ Voice follows tense and aspect:
 |---|---|
 | **whomu to se lorima.** | The house was built. |
 | **whomu so se lorima.** | The house will be built. |
-| **whomu to si se lorima.** | The house was being built. |
+| **whomu to hu se lorima.** | The house was being built. |
 | **whomu so ki se lorima.** | The house will have been built. |
 
 The one permitted voice pair is **se ka**, the passive of a causative:

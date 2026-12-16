@@ -54,7 +54,7 @@ I love you.
 
 I love peace.
 
-**thia melu nai.**
+**thia lea melu nai.**
 
 You are a friend.
 

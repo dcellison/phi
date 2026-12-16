@@ -16,7 +16,7 @@
   "usage_notes": "The particle comes immediately before a complete cardinal expression. This includes a multiword ternary numeral. The resulting ordinal phrase precedes its noun and may retain an optional classifier after the numeral, as in 'nu ta himo miona' (the first person, explicitly classified as human).",
   "examples": [
     {
-      "phi": "ha ku nu ri philo nai.",
+      "phi": "ha na nu ri philo nai.",
       "translation": "This is the second day."
     }
   ]

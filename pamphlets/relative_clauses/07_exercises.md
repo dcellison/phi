@@ -44,7 +44,7 @@ Translate these sentences into Phi. All use relative clauses.
 
 Translate these sentences into natural English.
 
-1. `whu to shua miona mia melu nai`
+1. `whu to shua miona mia lea melu nai`
 
 2. `mia whu thia to kealo nophi theo`
 
@@ -106,7 +106,7 @@ Combine each pair into a single sentence using a relative clause.
 
 Break each complex sentence into two simpler sentences. Maintain the meaning.
 
-1. `whu mia to nila miona mia melu nai`
+1. `whu mia to nila miona mia lea melu nai`
    → ?
 
 2. `mia whu shia to kealo nophi lothea`
@@ -257,7 +257,7 @@ Write a 5-sentence story that uses at least 3 relative clauses.
 
 ### Two to one (Phi answers)
 
-1. `whu to shua miona mia melu nai`
+1. `whu to shua miona mia lea melu nai`
 2. `whu mia to theo shelu serao nai`
 3. `mia whu shia to kealo nophi lothea`
 4. `whu mua thepalu thuroa peloru mioru nai`
@@ -270,7 +270,7 @@ Write a 5-sentence story that uses at least 3 relative clauses.
 
 ### One to two (sample answers; several splits are possible)
 
-1. `mia miona to nila. ha miona mia melu nai.` ("I saw a person. This person is my friend.")
+1. `mia miona to nila. ha miona mia lea melu nai.` ("I saw a person. This person is my friend.")
 2. `shia nophi to kealo. mia ha nophi lothea.` ("They created a story. I love this story.")
 3. `shiro mua shelira thuroa. ha shiro whalo nai.` ("A tree grows in the forest. This tree is large.")
 4. `miona nophi kealo. mia whu ha miona to thumela lopia sano.` ("A person creates stories. I know the child whom this person taught.")

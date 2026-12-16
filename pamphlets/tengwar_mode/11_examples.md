@@ -45,7 +45,7 @@ rain PST DIR fall.
 ```
 
 ```
-shia to si ke thalo.
+shia to hu ke thalo.
 3SG PST IPFV INFER walk.
 (They were walking.)
 ```

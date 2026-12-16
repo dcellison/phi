@@ -18,11 +18,11 @@
   "usage_notes": "Whatever is received is the direct object, and its source can take ablative 'lue'. The event-noun rule supplies reception or an act of receiving. 'whelani' (welcome) receives an arrival as wanted, while 'howhela' makes no claim about the recipient's response.",
   "examples": [
     {
-      "phi": "mia lue thia ku nophi howhela.",
+      "phi": "mia lue thia na nophi howhela.",
       "translation": "I receive a story from you."
     },
     {
-      "phi": "shia lue thia ku nophi to ti howhela.",
+      "phi": "shia lue thia na nophi to ti howhela.",
       "translation": "They reportedly received a story from you."
     }
   ],

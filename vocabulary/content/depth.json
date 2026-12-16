@@ -16,7 +16,7 @@
   "usage_notes": "The thing being gauged comes first, as in 'thelomi nusho' (the lake's depth). An exact reference point, value, and unit remain with the measurement record when they matter.",
   "examples": [
     {
-      "phi": "mia thelomi nusho masue.",
+      "phi": "mia thelomi lea nusho masue.",
       "translation": "I measure the lake's depth."
     }
   ],

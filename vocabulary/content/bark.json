@@ -17,7 +17,7 @@
   "usage_notes": "A plant or tree precedes the noun: 'shiro koremu' is tree bark and 'pilomu koremu' sycamore bark. Once removed and treated as material, ordinary object classification can replace the living classifier.",
   "examples": [
     {
-      "phi": "ha shiro koremu keloa nai.",
+      "phi": "ha shiro lea koremu keloa nai.",
       "translation": "This tree's bark is rough."
     }
   ],

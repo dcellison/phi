@@ -23,18 +23,17 @@ clauses of one sentence.
 What the count does not do:
 
 * It has no verb valency and no meanings, so it cannot discard a reading
-  that is grammatical and absurd. ``mia nosa thole`` counts two divisions,
-  "I practice now" and "my now practices". The figure is an upper bound on
+  that is grammatical and absurd. The figure is an upper bound on
   structural choice, never an estimate of how often a reader is confused.
 * It does not count bracketing inside a phrase. ``phao lopia shelu`` as one
-  phrase is one reading, whichever noun owns which.
+  phrase is one reading, however the compound is understood.
 * It follows the parser's own choice for clause coordination.
 
 Two strictness levels are reported. The conservative count lets a noun,
 pronoun, or name end a phrase anywhere, and lets an adjective or verb stand
 as a phrase by itself only where nothing else can end the phrase. The full
 count also lets an adjective (quality noun) or a verb (event noun) head a
-phrase with its own modifiers, as in ``thia shua`` (your coming).
+phrase with its own modifiers, as in ``thia lea shua`` (your coming).
 """
 
 from __future__ import annotations
@@ -164,16 +163,17 @@ class ReadingCounter(PhiParser):
     """
 
     def __init__(
-        self, lexicon: Lexicon | None = None, *, openers: frozenset[str] = frozenset()
+        self, lexicon: Lexicon | None = None, *, openers: frozenset[str] = frozenset(),
+        bare_possessors: bool = False,
     ):
         """``openers`` is a what-if: Slot 2 words assumed always to begin a phrase.
 
         Canon lets a possessor stand before a phrase that opens with ``ha`` or
-        ``lo`` (``lo mia lo manuwhe``, our hands). Passing those words here
+        ``lo`` (``lo mia lea lo manuwhe``, our hands). Passing those words here
         counts the readings that would remain if such a word always began a
         new phrase.
         """
-        super().__init__(lexicon)
+        super().__init__(lexicon, bare_possessors=bare_possessors)
         self.openers = openers
         self.time_heads = frozenset(
             word
@@ -688,6 +688,8 @@ class ReadingCounter(PhiParser):
             return unit("PREP")
         if word in COORDINATORS:
             return unit("COORD")
+        if word == "lea":
+            return unit("GEN")
         if word in lexicon.pronouns:
             return unit("PRON")
         if word in ADJUNCT_INTERROGATIVES:
@@ -872,6 +874,16 @@ class ReadingCounter(PhiParser):
         full: bool,
     ) -> str | None:
         """Whether body[start:stop] is one noun phrase; returns its head kind."""
+        # Neither edge of a link can be a role boundary. Each side
+        # has its own determiner stack. A chain is read from the left.
+        for i in range(stop - 1, start - 1, -1):
+            if body[i].cls != "GEN":
+                continue
+            if i == start or i + 1 == stop:
+                return None
+            if not self._noun_phrase(body, start, i, None, full):
+                return None
+            return self._noun_phrase(body, i + 1, stop, following, full)
         conjuncts: list[list[Unit]] = [[]]
         for unit in body[start:stop]:
             if unit.cls == "COORD":
@@ -901,7 +913,9 @@ class ReadingCounter(PhiParser):
                     earlier.cls != "S2" for earlier in conjunct[:offset]
                 ):
                     return None
-                # tu opens its phrase and its clause; it never stands inside one.
+                if unit.cls == "PRON" and not self.bare_possessors and offset + 1 < len(conjunct):
+                    return None
+                # si opens its phrase and its clause; it never stands inside one.
                 if unit.cls == "S2" and unit.word in SLOT2_SUBJECT and offset > 0:
                     return None
                 if (
@@ -910,7 +924,7 @@ class ReadingCounter(PhiParser):
                     and any(earlier.cls != "S2" for earlier in conjunct[:offset])
                 ):
                     return None
-                # ku, me, li, and a deictic are wider than a deictic, so none
+                # na, me, li, and a deictic are wider than a deictic, so none
                 # of them can nest under one. Directly after a deictic, with
                 # no noun between, such a word shows the deictic stood alone
                 # and its phrase has ended.
@@ -960,7 +974,7 @@ class ReadingCounter(PhiParser):
             if count == 0:
                 return False
             content = [unit for unit in body if unit.cls != "S2"]
-            if count == 1 and len(content) > 1 and content[0].cls == "PRON":
+            if count == 1 and len(content) > 1 and content[0].cls == "PRON" and content[1].cls != "GEN":
                 return False
         if relaxed:
             return True

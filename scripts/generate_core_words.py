@@ -28,6 +28,8 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+import phi_editions
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "manual" / "part7_reference"
 PAGE = OUT_DIR / "core_words.md"
@@ -101,7 +103,8 @@ def measure(words: set[str]) -> tuple[dict[str, set[str]], Counter]:
     uses: Counter = Counter()
     for path in markdown_paths():
         work = work_of(path)
-        for line in path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        text = phi_editions.validation_text(path.relative_to(ROOT), path.read_text(encoding="utf-8"))
+        for line in text.splitlines():
             found = phrase_tokens(line, words)
             if not found:
                 for match in SPAN_RE.finditer(line):

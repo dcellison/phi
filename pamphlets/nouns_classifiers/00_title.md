@@ -2,7 +2,7 @@
 
 ## A practice companion to the manual
 
-A friend at your table asks for the book. The table holds two. English solves this morning with a pointed finger or a longer sentence; Phi solves it with the phrase itself, one word at a time: `shelu`, a book; `serao shelu`, the old one; `mia serao shelu`, the old one that is mine; `mia ha serao shelu`, this old book of mine, and now exactly one book on the table answers to the words. Everything in a Phi noun phrase stands before its noun, and every added word narrows the field, so building a reference is the same act as finding the thing.
+A friend at your table asks for the book. The table holds two. English solves this morning with a pointed finger or a longer sentence; Phi solves it with the phrase itself, one word at a time: `shelu`, a book; `serao shelu`, the old one; `mia lea serao shelu`, the old one that is mine; `mia lea ha serao shelu`, this old book of mine, and now exactly one book on the table answers to the words. Everything in a Phi noun phrase stands before its noun, and every added word narrows the field, so building a reference is the same act as finding the thing.
 
 Manual chapter 11 owns the doctrine; this pamphlet is the practice ground. The skills are assembly and honesty: putting each word in its one position, and choosing the quantity claim you can actually stand behind, from a bare noun that trusts the context to an exact count you tallied yourself.
 

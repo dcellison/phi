@@ -49,33 +49,33 @@ The same position can describe how the object is perceived rather than how the a
 
 ## Where one phrase ends
 
-**phao lopia shelu theo.** has three nouns before its verb and two honest readings. A noun before a noun may own it, so the parent may be reading the child's book, or the parent's child may be reading a book. Nothing in the word order marks the last word of the subject. Most of the time the situation says it for you, and the sentence can stay as it is.
+**lopia kowhela misharo.** A child consults a council. In a village with a children's council you might hear that council doing the consulting. **lopia na kowhela misharo.** puts the council on the receiving end.
 
-When the edge matters, the particle **ku** opens the object:
+A different question arises with a parent, a child and a book. **lea** tells you whose child or whose book. **na** marks the beginning of what gets read.
 
-**phao ku lopia shelu theo.** — The parent reads the child's book.
+**phao na lopia lea shelu theo.** — The parent reads the child's book.
 
-**phao lopia ku shelu theo.** — The parent's child reads the book.
+**phao lea lopia na shelu theo.** — The parent's child reads the book.
 
-Everything from **ku** to the verb's own particles is the object, and everything before it is not. That one rule does more than split a row of nouns. It separates an object from the manner word it could be mistaken for: **shia whelao thumela** is "they teach well" or "they teach goodness," and **shia ku whelao thumela** is only the second. It gives a role to a phrase standing alone: **ku lopia to nila** is "it saw the child," where plain **lopia to nila** is the child seeing. And inside a relative clause, **whu ku mia nila miona** is the person who sees me, not the person I see.
+Everything from **na** to the verb's own particles is the object, and everything before it is not. That one rule does more than split a row of nouns. It separates an object from the manner word it could be mistaken for: **shia whelao thumela** is "they teach well" or "they teach goodness," and **shia na whelao thumela** is only the second. It gives a role to a phrase standing alone: **na lopia to nila** is "it saw the child," where plain **lopia to nila** is the child seeing. And inside a relative clause, **whu na mia nila miona** is the person who sees me, not the person I see.
 
-Wherever a subject is said, **ku** is a choice. A speaker reaches for it as a source particle is chosen, on judging that this edge is part of what needs saying. Three other tools do neighboring work and cost no particle. A possessor can move into a clause of its own: **whu phao phelu shelu**, the book the parent holds. A bare time phrase after a subject can take **mua** or **sui**, so that **ne lopia mua ta howhai** cannot be heard as Lopia's evening. A main clause that follows a dependent one can begin with a pronoun or a name, which nothing before it can own.
+In **mia thia lothea.**, I love you, the two pronouns already give us both roles. There is no need to slip a word between them.
 
 ## One phrase alone
 
 **lopia to nila.** has one phrase and a verb that could take two. Phi reads it one way: a single bare phrase before the verb is the subject. The child saw. Whoever or whatever was seen is left to the story.
 
-To say the other thing, that someone already in view saw the child, the lone object takes **ku**:
+To say the other thing, that someone already in view saw the child, the lone object takes **na**:
 
 ```
-lohau mua thepalu to nai. ku lopia to nila.
+lohau mua thepalu to nai. na lopia to nila.
 dog LOC garden PST be. OBJ child PST see.
 (The dog was in the garden. It saw the child.)
 ```
 
-Here **ku** is not a choice. Without it the child does the seeing.
+Here **na** is not a choice. Without it the child does the seeing.
 
-Four places fall outside the rule. A command already has its subject, the one addressed, so **no shelu theo** is "read the book." A quotation before a verb of speaking cannot be mistaken for the speaker. Inside a relative clause the head noun is one of the two parties, so **whu mia sano luphore** (the river I know) and **whu shelu kealo miona** (people who make books) both stand as they are. And after **nela**, **thona**, or **sola** a clause may be borrowing the subject before it: **mia hasumi ma milau thona phialu milau** is "I do not drink tea but water," while **mia theo nela thia sheluo** is "I read and you listen." In those last two places **ku** is on hand whenever a pair could be confused.
+Four places fall outside the rule. A command already has its subject, the one addressed, so **no shelu theo** is "read the book." A quotation before a verb of speaking cannot be mistaken for the speaker. Inside a relative clause the head noun is one of the two parties, so **whu mia sano luphore** (the river I know) and **whu shelu kealo miona** (people who make books) both stand as they are. And after **nela**, **thona**, or **sola** a clause may be borrowing the subject before it: **mia hasumi ma milau thona phialu milau** is "I do not drink tea but water," while **mia theo nela thia sheluo** is "I read and you listen." In those last two places **na** is on hand whenever a pair could be confused.
 
 ## What a verb takes
 
@@ -87,6 +87,6 @@ Most verbs take a subject and an object, and let the object go unsaid when it is
 
 A smaller group works either way round. **wholea to thape** is "the wood burned," and **mia wholea to thape** is "I burned the wood": the thing affected is the subject when it stands alone and the object when someone acts on it. With these verbs a lone phrase is the affected thing on either reading, so nothing needs marking.
 
-**nai** and **kelu** stand apart. What comes before them is a complement, what the subject is or becomes, and never an object. Its edge can be just as hard to hear. **mia phao wherule nai** is "my parent is a poet" to one listener and "I am the parent's poet" to the next, because **phao wherule** is a perfectly good phrase. So **ku** opens a complement as it opens an object: **mia phao ku wherule nai** says the first, and **mia ku phao wherule nai** the second.
+With **nai** and **kelu**, **na** can open a complement. Compare **mia lea phao na wherule nai.** (My parent is a poet.) with **mia na phao lea wherule nai.** (I am the parent's poet.)
 
 Word order supplies the ordinary roles, particles mark a departure, and the final verb completes the relation. When those cues are still not enough, a second sentence is better than pretending the first one could never be misunderstood.

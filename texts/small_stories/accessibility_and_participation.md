@@ -7,12 +7,12 @@ This is an original Phi story, the Accessibility and Participation piece among t
 ## The story
 
 ```
-lophae ku nophi lona thilonu.
+lophae na nophi lona thilonu.
 storyteller OBJ story meeting prepare.
 (A storyteller prepares a story gathering.)
 
-shia nia lona lokue ponu ku thekiro pelua thinu.
-3SG ON meeting place door OBJ write paper put.
+shia nia lona lokue lea ponu na thekiro pelua thinu.
+3SG ON meeting place GEN door OBJ write paper put.
 (They put a sheet of writing on the door of the hall.)
 
 narine wheo ha pelua po ma theo.
@@ -27,11 +27,11 @@ elder QUOT.COMP PROX format DAT 1SG barrier be QUOT.COMP.CLOSE speak.
 ---
 
 ```
-lophae ku wheo misharo.
+lophae na wheo misharo.
 storyteller OBJ elder consult.
 (The storyteller consults the elder.)
 
-wheo sha hewhasu phelime nela palethu phelime seu mia ku lokane nai sho haolu.
+wheo sha hewhasu phelime nela palethu phelime seu mia na lokane nai sho haolu.
 elder QUOT.COMP audible format COORD tactile format DAT 1SG OBJ accessible be QUOT.COMP.CLOSE speak.
 (The elder says, "An audible format and a tactile format are accessible to me.")
 
@@ -43,7 +43,7 @@ storyteller DAT elder AROUND meeting tell.
 ---
 
 ```
-lophae ku melu phelu. ha melu mihonu nai.
+lophae na melu phelu. ha melu mihonu nai.
 storyteller OBJ friend hold. PROX friend deaf be.
 (The storyteller has a friend. This friend is deaf.)
 
@@ -63,15 +63,15 @@ howhai shua. wheo roe lo palethu siru kau lona lokue runaki.
 evening come. elder INS PL tactile marker ALL meeting place wayfind.
 (Evening comes. The elder finds the way to the hall by tactile markers.)
 
-kima roe keli ku nophi thekasi. melu nia keli nowhiso ku thekasi theo.
-scribe INS device OBJ story caption. friend ON device interface OBJ caption read.
+kima roe keli na nophi thekasi. melu nia keli lea nowhiso na thekasi theo.
+scribe INS device OBJ story caption. friend ON device GEN interface OBJ caption read.
 (A scribe captions the story with a device. The friend reads the captions on the device's interface.)
 
 lophae nophi shane.
 storyteller story tell.
 (The storyteller tells the story.)
 
-melu sha pi no hu la mo sheramu haolu sho manushi. lophae hu la mo sheramu haolu.
+melu sha pi no te la mo sheramu haolu sho manushi. lophae te la mo sheramu haolu.
 friend QUOT.COMP POL IMP PRED ATTEN CMPR slow speak QUOT.COMP.CLOSE sign. storyteller PRED ATTEN CMPR slow speak.
 (The friend signs, "Please speak a little more slowly." The storyteller speaks a little more slowly.)
 ```
@@ -79,8 +79,8 @@ friend QUOT.COMP POL IMP PRED ATTEN CMPR slow speak QUOT.COMP.CLOSE sign. storyt
 ---
 
 ```
-me melu ta nophi manushi. lophae seu wheo ku melu nophi shane.
-ALSO friend one story sign. storyteller DAT elder OBJ friend story tell.
+me melu ta nophi manushi. lophae seu wheo na melu lea nophi shane.
+ALSO friend one story sign. storyteller DAT elder OBJ friend GEN story tell.
 (The friend, too, signs a story. The storyteller tells the elder the friend's story.)
 
 wheo seniku. ha lona lokane nai. theula miona mua ha lona pawhela.

@@ -1,9 +1,9 @@
 {
-  "word": "na",
+  "word": "ku",
   "gloss": "NEC",
-  "ipa": "/ˈn̪ä/",
+  "ipa": "/ˈku/",
   "syllables": [
-    "na"
+    "ku"
   ],
   "slot": 1,
   "slot1_rank": "modality",
@@ -13,16 +13,16 @@
     "must",
     "need"
   ],
-  "description": "Modal 'na' presents a predicate as necessary. The source may be a physical constraint, logical conclusion, stated obligation, or practical need; context supplies the reading. A speaker who wants to be exact has 'naseme' (obliged) for a person bound to an act and 'hinoma' (forbid) for the one who set a limit. The modal 'po' (POT) concerns possibility instead.",
-  "articulatory_notes": "The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into open central unrounded 'a'.",
-  "usage_notes": "Evidentiality precedes the modal rank, and negation follows it. 'na ma' means must not, with the necessity applied to refraining. Absence of obligation uses the freedom expression 'thia lila whepu ralu nai' (you need not go), not a reordered particle stack.",
+  "description": "Modal 'ku' presents a predicate as necessary. The source may be a physical constraint, logical conclusion, stated obligation, or practical need; context supplies the reading. A speaker who wants to be exact has 'naseme' (obliged) for a person bound to an act and 'hinoma' (forbid) for the one who set a limit. The modal 'po' (POT) concerns possibility instead.",
+  "articulatory_notes": "The back of the tongue closes against the soft palate for 'k', and the syllable opens into high back rounded 'u'.",
+  "usage_notes": "Evidentiality precedes the modal rank, and negation follows it. 'ku ma' means must not, with the necessity applied to refraining. Absence of obligation uses the freedom expression 'thia lila whepu ralu nai' (you need not go), not a reordered particle stack.",
   "examples": [
     {
-      "phi": "mia na nulae.",
+      "phi": "mia ku nulae.",
       "translation": "I need to sleep."
     }
   ],
   "pillars": {
-    "peace-linguistics-practices": "Because 'na' makes necessity audible, a listener can ask what creates it. In an instruction, the particle records the necessity claim without turning it into consent."
+    "peace-linguistics-practices": "Because 'ku' makes necessity audible, a listener can ask what creates it. In an instruction, the particle records the necessity claim without turning it into consent."
   }
 }

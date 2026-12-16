@@ -5,7 +5,7 @@
 
 # The Phi Lexicon: Alphabetical
 
-*1370 words.*
+*1371 words.*
 
 | Word | Gloss | IPA | Part of speech |
 |---|---|---|---|
@@ -82,7 +82,7 @@
 | `howhela` | receive | /ho̞.ˈʍe̞.lä/ | verb |
 | `howheli` | wind | /ho̞.ˈʍe̞.li/ | noun |
 | `howhenu` | weather | /ho̞.ˈʍe̞.n̪u/ | noun |
-| `hu` | PRED | /ˈhu/ | particle |
+| `hu` | IPFV | /ˈhu/ | particle |
 | `hune` | female | /ˈhu.n̪e̞/ | adjective |
 | `hurao` | patient | /hu.ˈrä.o̞/ | adjective |
 | `hureki` | dirty | /hu.ˈre̞.ki/ | adjective |
@@ -213,7 +213,7 @@
 | `kothe` | problem | /ˈko̞.θe̞/ | noun |
 | `kowhanu` | governance | /ko̞.ˈʍä.n̪u/ | noun |
 | `kowhela` | council | /ko̞.ˈʍe̞.lä/ | noun |
-| `ku` | OBJ | /ˈku/ | particle |
+| `ku` | NEC | /ˈku/ | particle |
 | `kua` | where | /ˈku.ä/ | interrogative |
 | `kuelo` | curious | /ku.ˈe̞.lo̞/ | adjective |
 | `kuewha` | strange | /ku.ˈe̞.ʍä/ | adjective |
@@ -246,6 +246,7 @@
 | `lau` | twenty-seven-group | /ˈlä.u/ | noun |
 | `lawhe` | left | /ˈlä.ʍe̞/ | noun |
 | `le` | HON.ROLE | /ˈle̞/ | particle |
+| `lea` | GEN | /ˈle̞.ä/ | genitive |
 | `leini` | accord | /le̞.ˈi.n̪i/ | verb |
 | `leiro` | release | /le̞.ˈi.ro̞/ | verb |
 | `leko` | surface | /ˈle̞.ko̞/ | noun |
@@ -480,7 +481,7 @@
 | `muroa` | fertile | /mu.ˈro̞.ä/ | adjective |
 | `muthari` | nausea | /mu.ˈθä.ri/ | noun |
 | `muwhi` | interior | /ˈmu.ʍi/ | noun |
-| `na` | NEC | /ˈn̪ä/ | particle |
+| `na` | OBJ | /ˈn̪ä/ | particle |
 | `nai` | be | /ˈn̪ä.i/ | verb |
 | `napa` | bread | /ˈn̪ä.pä/ | noun |
 | `napako` | bake | /n̪ä.ˈpä.ko̞/ | verb |
@@ -967,7 +968,7 @@
 | `shupi` | plateau | /ˈʃu.pi/ | noun |
 | `shurano` | safe | /ʃu.ˈrä.n̪o̞/ | adjective |
 | `shuroa` | shelter | /ʃu.ˈro̞.ä/ | noun |
-| `si` | IPFV | /ˈsi/ | particle |
+| `si` | SBJ | /ˈsi/ | particle |
 | `sihewha` | breeze | /si.ˈhe̞.ʍä/ | noun |
 | `sikanu` | certify | /si.ˈkä.n̪u/ | verb |
 | `sikoru` | itch | /si.ˈko̞.ru/ | noun |
@@ -1056,7 +1057,7 @@
 | `tasa` | other | /ˈt̪ä.sä/ | adjective |
 | `tawhemi` | cover | /t̪ä.ˈʍe̞.mi/ | verb |
 | `tawhimo` | foolish | /t̪ä.ˈʍi.mo̞/ | adjective |
-| `te` | CESS | /ˈt̪e̞/ | particle |
+| `te` | PRED | /ˈt̪e̞/ | particle |
 | `tei` | UNTIL | /ˈt̪e̞.i/ | preposition |
 | `tekari` | straight | /t̪e̞.ˈkä.ri/ | adjective |
 | `teku` | short | /ˈt̪e̞.ku/ | adjective |
@@ -1239,7 +1240,7 @@
 | `torua` | year | /t̪o̞.ˈru.ä/ | noun |
 | `toruni` | roof | /t̪o̞.ˈru.n̪i/ | noun |
 | `towhe` | well | /ˈt̪o̞.ʍe̞/ | adjective |
-| `tu` | SBJ | /ˈt̪u/ | particle |
+| `tu` | CESS | /ˈt̪u/ | particle |
 | `tua` | no | /ˈt̪u.ä/ | interjection |
 | `tukelu` | recycle | /t̪u.ˈke̞.lu/ | verb |
 | `tukiro` | review | /t̪u.ˈki.ro̞/ | verb |

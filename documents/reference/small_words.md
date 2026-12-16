@@ -32,12 +32,12 @@ English "another" is three words in Phi. One more of the same is `ture`, one unl
 
 | You want to say | Reach for | Example |
 |---|---|---|
-| still | `tei nosa`, with `si` on an activity | `lopia tei nosa si nulae.` (The child is still sleeping.) |
+| still | `tei nosa`, with `hu` on an activity | `lopia tei nosa hu nulae.` (The child is still sleeping.) |
 | not yet | `tei nosa` and a negated verb | `melu tei nosa ma kamo.` (The friend has not arrived yet.) |
 | already | `phoe nosa`, with `ki` | `mia phoe nosa ki nuola.` (I have already eaten.) |
-| no longer | `to te` | `lopia mua ha whomu to te menui.` (The child no longer lives in this home.) |
+| no longer | `to tu` | `lopia mua ha whomu to tu menui.` (The child no longer lives in this home.) |
 
-Three of the four measure against `nosa`, now: until now, until now and not, before now. The fourth looks back at a stop, which is why it carries `to`. Bare `te` catches the stopping while it happens, so `pheralu te lepa` is rain easing off, and `pheralu to te lepa` is rain that no longer falls. When the story is in the past, `ra shemu` (that moment) takes over from `nosa`: `lopia tei ra shemu to si nulae.` (The child was still sleeping.)
+Three of the four measure against `nosa`, now: until now, until now and not, before now. The fourth looks back at a stop, which is why it carries `to`. Bare `tu` catches the stopping while it happens, so `pheralu tu lepa` is rain easing off, and `pheralu to tu lepa` is rain that no longer falls. When the story is in the past, `ra shemu` (that moment) takes over from `nosa`: `lopia tei ra shemu to hu nulae.` (The child was still sleeping.)
 
 ## Saying how soon
 
@@ -81,9 +81,9 @@ Except has no word of its own because `li` already draws the fence. Only the par
 | You want to say | Reach for | Example |
 |---|---|---|
 | when, one thing and then the next | `pheo` | `pheo melu to kamo lo mia to nuola.` (When the friend arrived, we ate.) |
-| when, two things at once | `whau` | `whau melu to kamo lo mia to si nuola.` (When the friend arrived, we were eating.) |
+| when, two things at once | `whau` | `whau melu to kamo lo mia to hu nuola.` (When the friend arrived, we were eating.) |
 | whenever | `lu`, with `ro` on the consequence | `lu pheralu lepa. lo mia mua whomu ro manolu.` (Whenever it rains, we stay at home.) |
-| until something happens | `tei` over a clause, standing first | `tei pheralu to te lepa lo mia mua whomu to manolu.` (Until the rain stopped falling, we stayed at home.) |
+| until something happens | `tei` over a clause, standing first | `tei pheralu to tu lepa lo mia mua whomu to manolu.` (Until the rain stopped falling, we stayed at home.) |
 | unless | `lu` and a negated condition | `lu pheralu ma lepa. lo mia so thalo.` (Unless it rains, we will walk.) |
 | it depends on | `lu` and the condition it hangs on | `lu pheralu lepa. holia ma sute.` (If rain falls, the festival does not happen.) |
 | only if | `lu` with both sentences negated | `lu thia ma naphe. mia ha so po ma phoa.` (If you do not help, I will not be able to do this.) |

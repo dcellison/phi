@@ -24,10 +24,10 @@ One is not automatically more reliable. Direct perception can be brief or obstru
 
 ## Inference and necessity
 
-**ke** is an evidential; necessity belongs to modal **na**, after the evidential rank, while probability remains unstated:
+**ke** is an evidential; necessity belongs to modal **ku**, after the evidential rank, while probability remains unstated:
 
-**whomu ki se ke na lorima.** — From the evidence, I infer that the house must have been built.
+**whomu ki se ke ku lorima.** — From the evidence, I infer that the house must have been built.
 
-Here **ke** names inference and **na** presents the conclusion as necessary. A listener may still challenge either step.
+Here **ke** names inference and **ku** presents the conclusion as necessary. A listener may still challenge either step.
 
 The back of the tongue closes and releases into **e** in **ke**. That crisp gesture may help a learner distinguish the particle, but deduction does not live in the consonant. The reasoning lives in the evidence and the path from it to the claim.

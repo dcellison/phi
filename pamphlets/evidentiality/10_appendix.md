@@ -16,7 +16,7 @@ An unmarked assertion names no source. There is no fifth, silent member of the s
 Slot 1 has one fixed order: Tense > Aspect > Voice > Evidentiality > Modality > Negation.
 
 ```
-shia to si ke ma whepu.
+shia to hu ke ma whepu.
 3SG PST IPFV INFER NEG go.
 (I infer that they were not leaving.)
 ```

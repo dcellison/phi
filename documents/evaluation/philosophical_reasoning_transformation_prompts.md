@@ -66,9 +66,9 @@ A: lo kumoli miona henoi napuro phelona.
 
 B: lu lo mia theula napuro loa. lo mia whireo thepalu po ma muraki.
 
-A: lao sila kumoli nai lo mia seu lo kumoli miona napuro na loa.
+A: lao sila kumoli nai lo mia seu lo kumoli miona napuro ku loa.
 
-B: lao whireo thepalu napuro thinoe phelona lo mia napuro na phelu.
+B: lao whireo thepalu napuro thinoe phelona lo mia napuro ku phelu.
 
 C: re ha thua nai.
 
@@ -110,9 +110,9 @@ B: lu lo mia theula napuro loa. lo mia whireo thepalu po ma muraki.
 
 C: lao mia riola to shorema mia mo whalo phanoi phelona.
 
-A: lao sila kumoli nai lo mia seu lo kumoli miona napuro na loa.
+A: lao sila kumoli nai lo mia seu lo kumoli miona napuro ku loa.
 
-B: lao whireo thepalu napuro thinoe phelona lo mia napuro na phelu.
+B: lao whireo thepalu napuro thinoe phelona lo mia napuro ku phelu.
 
 C: re ha thua nai.
 

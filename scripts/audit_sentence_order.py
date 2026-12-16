@@ -8,7 +8,7 @@ before the subject (PHL004). The parser cannot choose between the readings;
 a person can. PHL003 marks a period before sho,
 which is a fault with no second reading. PHL005 marks a lu condition whose two
 sentences are past with no ro, which reads as "if" and is wrong for a single
-past occasion. PHL006 marks ku or passive se on a verb whose entry says it is
+past occasion. PHL006 marks na or passive se on a verb whose entry says it is
 intransitive, where either the clause or the entry is wrong. PHL007 marks a word
 standing directly beside itself, which canon bars and which has no second
 reading. PHL008 marks an adjective directly before whu, and PHL009 two
@@ -57,7 +57,7 @@ HEADER = """\
 # PHL005  a lu condition and its consequence are both past and neither carries
 #         ro. lu states an open condition or a habit; one past occasion takes
 #         pheo or whau. The sentence stands when the condition is truly open.
-# PHL006  ku or passive se stands with a verb entered as intransitive, which
+# PHL006  na or passive se stands with a verb entered as intransitive, which
 #         takes an object only through ka. Either the clause needs ka or the
 #         entry's valency is wrong.
 # PHL007  a word stands directly beside itself. Canon bars it. Every line with
@@ -76,6 +76,7 @@ HEADER = """\
 def collect() -> list[tuple[str, str, str, int, str]]:
     lexicon = Lexicon.load()
     parser = PhiParser(lexicon)
+    earlier = PhiParser(lexicon, bare_possessors=True)
     sources = list(validate_sentences.iter_lexicon_examples(PROJECT_ROOT))
     sources.extend(
         validate_sentences.iter_markdown_examples(
@@ -89,10 +90,11 @@ def collect() -> list[tuple[str, str, str, int, str]]:
         if key in seen:
             continue
         seen.add(key)
-        result = parser.parse(source.text, allow_fragments=source.allow_fragments)
+        reader = earlier if source.earlier else parser
+        result = reader.parse(source.parser_text, allow_fragments=source.allow_fragments)
         if not result.ok:
             continue
-        path = source.label.split(":", 1)[0]
+        path = source.path
         for advisory in result.advisories:
             start = advisory.token_index
             while start > 0 and result.tokens[start - 1].text != ".":
@@ -100,8 +102,13 @@ def collect() -> list[tuple[str, str, str, int, str]]:
             end = advisory.token_index
             while end < len(result.tokens) and result.tokens[end].text != ".":
                 end += 1
-            sentence = " ".join(token.text for token in result.tokens[start:end]) + "."
-            word = result.tokens[advisory.token_index].text
+            # All six substitutions preserve character offsets. Quote the
+            # actual edition so the reader can find a line in its source.
+            sentence = " ".join(
+                source.text[token.char_start:token.char_end] for token in result.tokens[start:end]
+            ) + "."
+            focus = result.tokens[advisory.token_index]
+            word = source.text[focus.char_start:focus.char_end]
             counts[(advisory.code, word, path, sentence)] += 1
     return sorted(
         (code, word, path, count, sentence)

@@ -4,7 +4,7 @@
 
 ## I
 
-> **melu shua. melu nomei ne sulae nai.**
+> **melu shua. melu lea nomei ne sulae nai.**
 > **me thiku miona shua.**
 > **thiku miona nomei ne siora nai.**
 

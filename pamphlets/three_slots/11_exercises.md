@@ -6,7 +6,7 @@ Answers follow the exercises. Where context permits more than one sensible sente
 
 Assign each particle to Slot 0, 1, or 2.
 
-1. `te`
+1. `tu`
 2. `su`
 3. `li`
 4. `ka`
@@ -37,11 +37,11 @@ Translate with the supplied content words.
 
 For each form, decide whether it is licensed and give the rule.
 
-19. `to te`
+19. `to tu`
 20. `ka se`
 21. `pi no`
 22. `ho po ma`
-23. `si ro`
+23. `hu ro`
 24. `se ka ma`
 25. `pi su`
 26. `no ponu ma tapu.`
@@ -51,7 +51,7 @@ For each form, decide whether it is licensed and give the rule.
 Each sentence has a context. Decide whether the grammar expresses the intended meaning and revise only when needed.
 
 27. `phialu to se ma loa.` Said in answer to, "Did you give water to the garden?"
-28. `misheko si nulae.` Said as a general observation about a recurring pattern.
+28. `misheko hu nulae.` Said as a general observation about a recurring pattern.
 29. `mia li ri lipha powhea phelu.` Intended to mean, "I have two eggs, and that is not enough."
 30. `mia hi remo.` Said of one's present thought, with no contrast of sources intended.
 
@@ -88,9 +88,9 @@ The parts above tell you where to look. These do not. Each item needs a particle
 ### Part B
 
 9. `mia ruela to ki nila.`
-10. `nophi si se kealo.` Aspect precedes voice.
+10. `nophi hu se kealo.` Aspect precedes voice.
 11. `thia so ho po naphe.` Tense precedes evidentiality, which precedes modality.
-12. `mia lopia ka na shonela.` Voice precedes modality.
+12. `mia lopia ka ku shonela.` Voice precedes modality.
 13. `lo mia lohau to ka ma nulae.` The sentence denies causation and leaves the dog's sleeping open.
 14. `su shia seu thepalu phialu ro loa.` The wish frames a habitual giving of water.
 
@@ -103,11 +103,11 @@ The parts above tell you where to look. These do not. Each item needs a particle
 
 ### Part D
 
-19. Licensed. `to te` presents an ending in the past.
+19. Licensed. `to tu` presents an ending in the past.
 20. Not licensed. The voice pair is `se ka`, in that order.
 21. Licensed. `pi no` is a polite directive.
 22. Licensed. It marks an assumed source, followed by denied possibility or ability.
-23. Not licensed. `si` and `ro` compete for the aspect rank.
+23. Not licensed. `hu` and `ro` compete for the aspect rank.
 24. Licensed. The passive-causative voice pair precedes negation.
 25. Not licensed. `pi su` is not a documented Slot 0 combination.
 26. Licensed. Slot 0 frames a directive whose Slot 1 predicate is negated.
@@ -115,7 +115,7 @@ The parts above tell you where to look. These do not. Each item needs a particle
 ### Part E
 
 27. The sentence is grammatical but does not say who gave the water. If the speaker is answering about their own act, `mia seu thepalu phialu to ma loa.` responds more directly. If no one can identify the giver and only the water matters, the passive may be appropriate.
-28. Use `misheko ro nulae.` for a recurring pattern. Keep `si` for one nap in progress.
+28. Use `misheko ro nulae.` for a recurring pattern. Keep `hu` for one nap in progress.
 29. Use two claims: `mia ri lipha powhea phelu. henoi ma nai.` The numeral supplies quantity, and the second sentence states insufficiency.
 30. `mia hi remo.` is grammatical if direct perception of the thought is deliberately contrasted with another source. With no such contrast, `mia remo.` says what the context requires without adding an evidential claim.
 

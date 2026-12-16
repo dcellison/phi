@@ -33,7 +33,7 @@ Before a noun the deictic leads; standing alone, `lo` leads.
 
 ## Working rules
 
-- A bare pronoun opening a predicate clause is the subject; ownership as its own claim takes `phelu`, and a possessor inside a larger phrase reads cleanly.
+- Inside a noun phrase, the possessor takes `lea`. The verb `phelu` makes a claim of holding.
 - Two plurals in one clause keep their seats: the first `lo` phrase is the subject, the second the object.
 - `lo mia` gathers the speaker and others; membership is said aloud when it matters, by `nela` coordination or a contrast clause.
 - Topic-drop needs a subject established and recoverable; the drop is always optional, and `shia` stands ready when a third person needs saying.

@@ -21,12 +21,12 @@ Present time is unmarked. An unmarked verb is a complete claim, not an incomplet
 | You want to say | Reach for | Example |
 |---|---|---|
 | it is finished | `ki` | `mia ruela to ki nila.` |
-| it is going on | `si` | `pheralu si lepa.` |
+| it is going on | `hu` | `pheralu hu lepa.` |
 | it is starting | `pa` | `pheralu pa lepa.` |
-| it is stopping | `te` | `pheralu te lepa.` |
+| it is stopping | `tu` | `pheralu tu lepa.` |
 | it happens as a rule | `ro` | `misheko ro nulae.` |
 
-One of these at a time. Ending and finishing are different claims: `te` says the rain is stopping, `ki` says it has completed. Rain that no longer falls is `to te`.
+One of these at a time. Ending and finishing are different claims: `tu` says the rain is stopping, `ki` says it has completed. Rain that no longer falls is `to tu`.
 
 ## Turning the sentence around
 
@@ -41,15 +41,15 @@ These two are the only particles of one rank that stand together, and their orde
 
 | You want to say | Reach for | Example |
 |---|---|---|
-| the object starts here | `ku` | `phao lopia ku shelu theo.` |
-| the subject starts here | `tu` | `pheo melu to kamo tu lo mia to nuola.` |
-| the verb phrase starts here | `hu` | `shia whelao hu thumela.` |
+| the object starts here | `na` | `phao lea lopia na shelu theo.` |
+| the subject starts here | `si` | `pheo melu to kamo si lo mia to nuola.` |
+| the verb phrase starts here | `te` | `shia whelao te thumela.` |
 
-Without `ku` that sentence is the parent's child reading a book or the parent reading the child's book, and the listener chooses. With it, the object is `shelu` and the two nouns before it are one subject. Where a subject is said it is optional, like the four source particles below: said when a reader could divide the sentence another way and the difference matters, and left out of a sentence with one sensible reading. An object standing alone takes it, since a lone phrase before a verb is the subject; canon's *The lone phrase is the subject* names the five places where it need not. Before `nai` or `kelu` it opens the complement in the same way: `mia phao ku wherule nai` is my parent is a poet, and `mia ku phao wherule nai` is I am the parent's poet.
+`na` opens the whole object, even when it begins with a possessor. `lea` ties the parent to the child. The two words answer different questions. Before `nai` or `kelu`, `na` can also open a complement. In an ordinary statement a single bare phrase is the subject, so an object left on its own needs `na`.
 
-`tu` does for the subject what `ku` does for the object. After a dependent clause nothing says where the main clause begins, and `tu` says it: the friend's arriving ends, and `lo mia` starts the eating. Inside a relative clause it settles which of the two the head is: `whu tu mia nila miona` is the person I see.
+`si` does for the subject what `na` does for the object. After a dependent clause nothing says where the main clause begins, and `si` says it: the friend's arriving ends, and `lo mia` starts the eating. Inside a relative clause it settles which of the two the head is: `whu si mia nila miona` is the person I see.
 
-`hu` marks the third edge, where the verb phrase begins, for a clause that has no `to`, `so`, or other Slot 1 particle to mark it. In `shia whelao hu thumela` the good is what they teach; move `hu` one word left and it is how they teach. It claims no time.
+`te` marks the third edge, where the verb phrase begins, for a clause that has no `to`, `so`, or other Slot 1 particle to mark it. In `shia whelao te thumela` the good is what they teach; move `te` one word left and it is how they teach. It claims no time.
 
 ## Naming where your claim comes from
 
@@ -67,9 +67,9 @@ Leaving all four out is not evasion. It is the ordinary way to state something y
 | You want to say | Reach for | Example |
 |---|---|---|
 | it can happen, or someone is able | `po` | `thia po shua.` |
-| it has to happen | `na` | `thia na shua.` |
+| it has to happen | `ku` | `thia ku shua.` |
 | it cannot | `po ma` | `thia po ma shua.` |
-| it must not | `na ma` | `thia na ma shua.` |
+| it must not | `ku ma` | `thia ku ma shua.` |
 | there is no need | the `lila` freedom frame | `thia lila whepu ralu nai.` |
 | it might not | a `tha ... tho` frame with `po` outside | `tha thia ma shua tho po nai.` |
 

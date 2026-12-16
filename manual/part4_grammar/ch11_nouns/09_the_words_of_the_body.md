@@ -77,7 +77,7 @@ When a care report needs to name the substance itself, Medical and Bodily Care h
 
 The registry carries *whalo thumai* (big finger, thumb), *mokura kesho* (belly-middle, navel), *paloi thumai* (foot-finger, toe), *mirae hisae* (eye-skin, eyelid), and *nophae phae* (nose-opening, nostril). Once *kiparu* supplies the joint, three more landmarks settle into place: *pelio kesho kiparu* (arm-middle joint, elbow), *manuwhe kiparu* (hand-joint, wrist), and *paloi kiparu* (foot-joint, ankle). The pattern is useful, and the wrist and ankle have the courtesy to remember it together.
 
-The registry also keeps *nolika whila* (animal hair, fur) and *mirae phialu* (eye-water, tears). A breath is *whunei*'s event noun, a cut is *kati*'s, and possession is bare juxtaposition: *lopia wheloni* (the child's body), *mia korua* (my heart).
+The registry keeps *nolika whila* (animal hair, fur) and *mirae phialu* (eye-water, tears). A breath is *whunei*'s event noun, a cut is *kati*'s. In *lopia lea wheloni*, the child's body, *lea* tells you whose body.
 
 The map stops before named vessels, nerves, glands, and the finer structures of each organ. The Medical module adds words for care and clinical relations; exact biomedical nomenclature keeps its source identity. Sexual and reproductive anatomy has a separate scenario-led vocabulary effort because it must work for self-description, consent, health, and varied bodies rather than treating one body as the unnamed standard.
 
@@ -163,8 +163,8 @@ Several ordinary acts need no clinical detour. Two take the person or thing at t
 | *pumari* | suck | drinking or swallowing |
 
 ```
-nolika mia manuwhe lisaku.
-animal 1SG hand lick.
+nolika mia lea manuwhe lisaku.
+animal 1SG GEN hand lick.
 (The animal licks my hand.)
 ```
 
@@ -181,8 +181,8 @@ Five others are usually intransitive:
 The ordinary event-noun rule applies to all five verbs. Causes stay in their own clauses. A swollen joint may follow an injury or inflammation, but *murase* reports the change before deciding why it happened.
 
 ```
-mia kiparu murase.
-1SG joint swell.
+mia lea kiparu murase.
+1SG GEN joint swell.
 (My joint swells.)
 ```
 
@@ -199,8 +199,8 @@ medicine 1SG heal.
 Recovery ends where it began, in the ordinary words:
 
 ```
-mia wheloni therilu.
-1SG body rest.
+mia lea wheloni therilu.
+1SG GEN body rest.
 (My body rests.)
 ```
 

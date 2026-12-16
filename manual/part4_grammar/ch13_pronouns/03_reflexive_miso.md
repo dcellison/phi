@@ -30,9 +30,9 @@ With a plural subject, **miso** returns the action to each acting member. Action
 
 Before a noun it marks the thing as the subject's own:
 
-**shia miso whomu to nila.** — They saw their own home.
+**shia miso lea whomu to nila.** — They saw their own home.
 
-A plain **shia** in that place would point at someone else's home. Most of the time context already supplies the owner and nothing needs adding. **miso** is for the sentence where two people are in the room and the owner is the point.
+Change **miso lea** to **hia lea** and the home belongs to the other person. Most of the time context already supplies the owner and nothing needs adding. **miso** is for the sentence where two people are in the room and the owner is the point.
 
 ## Sound family
 

@@ -17,8 +17,8 @@ The parent's first clause marks the departure as complete with `ki` and its sour
 Specific evidence points to `ke`; a background pattern points to `ho`.
 
 ```
-shia to ke whepu. mia shia whiru ma nila.
-3SG PST INFER go. 1SG 3SG basket NEG see.
+shia to ke whepu. mia shia lea whiru ma nila.
+3SG PST INFER go. 1SG 3SG GEN basket NEG see.
 (I infer that they left. I do not see their basket.)
 
 shia to ho whepu.

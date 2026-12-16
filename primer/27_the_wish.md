@@ -28,7 +28,7 @@
 ## III
 
 > **wheo sha su thia hiso ruela phelu sho haolu.**
-> **phao sha su thia whomu whireo turema sho haolu.**
+> **phao sha su thia kau whomu whireo turema sho haolu.**
 
 | new word | say it | it means |
 |---|---|---|

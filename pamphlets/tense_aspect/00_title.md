@@ -24,8 +24,8 @@ This pamphlet assumes the particle system in manual chapter 9 and the sentence p
 1. The verb at rest
 2. Looking back: `to`
 3. Looking forward: `so`
-4. Within and whole: `si` and `ki`
-5. The edges: `pa` and `te`
+4. Within and whole: `hu` and `ki`
+5. The edges: `pa` and `tu`
 6. The pattern: `ro`
 7. The ten combinations
 8. The day around the verb

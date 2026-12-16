@@ -38,7 +38,7 @@ For each sentence, answer both questions: when, and what view.
 
 1. `mia theo.`
 2. `mia to theo.`
-3. `mia so si theo.`
+3. `mia so hu theo.`
 4. `misheko ro nulae.`
 
 Answers: 1 Present, no view chosen; the bare verb is a whole present claim. 2 Past, no view chosen; `to` moves the reading back and says nothing else about it. 3 Future, in progress: at some coming moment, the reading will be underway. 4 Present, recurring: the cat's sleeping is a standing pattern, and part 6 makes that cat famous.

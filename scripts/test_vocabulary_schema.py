@@ -221,12 +221,12 @@ class VocabularySchemaTests(unittest.TestCase):
 
     def test_slot_1_metadata_matches_canonical_categories(self):
         expected = {
-            # hu, the verb opener, is entered in the tense place and claims no time.
-            "tense": {"to", "so", "hu"},
-            "aspect": {"ki", "si", "pa", "te", "ro"},
+            # te, the verb opener, is entered in the tense place and claims no time.
+            "tense": {"to", "so", "te"},
+            "aspect": {"ki", "hu", "pa", "tu", "ro"},
             "voice": {"se", "ka"},
             "evidentiality": {"hi", "ke", "ti", "ho"},
-            "modality": {"po", "na"},
+            "modality": {"po", "ku"},
             "negation": {"ma"},
         }
         actual = {rank: set() for rank in expected}
@@ -718,7 +718,7 @@ class VocabularySchemaTests(unittest.TestCase):
         self.assertNotIn("[", opened)
         self.assertIn("karami", validate_examples.phi_tokens(opened))
         nested = validate_examples.open_phi_brackets(
-            "[whu ku miso [whu roe kema phoa] lo miona kema theomi] miona", words
+            "[whu na miso [whu roe kema phoa] lo miona kema theomi] miona", words
         )
         self.assertNotIn("[", nested)
         pattern = "[operand 1] nela [operand 2] sholei."

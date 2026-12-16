@@ -11,11 +11,11 @@ silawho ta thewhaki terura phelu.
 village one electricity system hold.
 (The village has a single electrical system.)
 
-ha terura ku phialu keli nela kuremi keli lorea.
+ha terura na phialu keli nela kuremi keli lorea.
 PROX system OBJ water device COORD grind device connect.
 (This system connects the water pump and the mill.)
 
-phialu keli lue phitura kau whalo lopha ku phialu kolame. kuremi keli ku napuro kuremi.
+phialu keli lue phitura kau whalo lopha na phialu kolame. kuremi keli na napuro kuremi.
 water device ABL well ALL large vessel OBJ water carry. grind device OBJ grain grind.
 (The pump carries water from the well to a large vessel. The mill grinds grain.)
 ```
@@ -23,19 +23,19 @@ water device ABL well ALL large vessel OBJ water carry. grind device OBJ grain g
 ---
 
 ```
-ha keloi lorui ru sukaro nai.
-PROX summer afternoon INTS hot be.
+ha keloi lea lorui ru sukaro nai.
+PROX summer GEN afternoon INTS hot be.
 (This summer afternoon is very hot.)
 
 phialu keli nela kuremi keli nuawhe kelitho.
 water device COORD grind device together function.
 (The pump and the mill run together.)
 
-ha takori nela terura henora sharoi. ha takori ku terura pushali.
-PROX load COORD system capacity exceed. PROX load OBJ system overload.
+ha takori nela terura lea henora sharoi. ha takori na terura pushali.
+PROX load COORD system GEN capacity exceed. PROX load OBJ system overload.
 (This load is greater than the system's capacity, and it overloads the system.)
 
-lo luma kerui te nai. seluwhe sute.
+lo luma kerui tu nai. seluwhe sute.
 PL lamp bright CESS be. outage happen.
 (The lamps stop shining. There is an outage.)
 ```
@@ -43,11 +43,11 @@ PL lamp bright CESS be. outage happen.
 ---
 
 ```
-theluo ku terura nilaki. shia mua ta monaki ku kiphira hekawhi.
+theluo na terura nilaki. shia mua ta monaki na kiphira hekawhi.
 steward OBJ system inspect. 3SG LOC one component OBJ fault find.
 (The steward inspects the system and finds a fault in one component.)
 
-theluo sha takori ku ha monaki to pushali. ha monaki to thonuki sho haolu.
+theluo sha takori na ha monaki to pushali. ha monaki to thonuki sho haolu.
 steward QUOT.COMP load OBJ PROX component PST overload. PROX component PST fail QUOT.COMP.CLOSE speak.
 (The steward says, "The load overloaded this component. This component failed.")
 
@@ -59,15 +59,15 @@ steward PROX component repair.
 ---
 
 ```
-telo sha mia mua theli kelua ku kuremi keli so pumi sho haolu.
+telo sha mia mua theli kelua na kuremi keli so pumi sho haolu.
 farmer QUOT.COMP 1SG LOC EACH morning OBJ grind device FUT use QUOT.COMP.CLOSE speak.
 (The farmer says, "I will use the mill every morning.")
 
-wheo sha mia mua theli lorui ku phialu keli so pumi sho haolu.
+wheo sha mia mua theli lorui na phialu keli so pumi sho haolu.
 elder QUOT.COMP 1SG LOC EACH afternoon OBJ water device FUT use QUOT.COMP.CLOSE speak.
 (The elder says, "I will use the pump every afternoon.")
 
-theluo ku ta kirowhi luma sotira.
+theluo na ta kirowhi luma sotira.
 steward OBJ one signal lamp hang.
 (The steward hangs a signal lamp.)
 
@@ -79,7 +79,7 @@ COND load COORD capacity exceed. signal lamp red HAB become.
 ---
 
 ```
-kirowhi luma mua howhai ku rulo ma nai. lo luma kerui nai.
+kirowhi luma mua howhai na rulo ma nai. lo luma kerui nai.
 signal lamp LOC evening OBJ red NEG be. PL lamp bright be.
 (In the evening the signal lamp is not red, and the lamps are bright.)
 ```

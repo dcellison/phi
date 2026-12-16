@@ -15,8 +15,8 @@ hemilo nia norupe nai.
 honey ON spoon be.
 (The honey is on the spoon.)
 
-mia hemilo palo. hemilo nia mia thumai nai.
-1SG honey touch. honey ON 1SG finger be.
+mia hemilo palo. hemilo nia mia lea thumai nai.
+1SG honey touch. honey ON 1SG GEN finger be.
 (I touch the honey. The honey is on my finger.)
 ```
 
@@ -103,8 +103,8 @@ tomae whirua nai.
 floor wet be.
 (The floor is wet.)
 
-miona nia tomae thalo. shia paloi reshi roke. shia lepa.
-person ON floor walk. 3SG foot fast move. 3SG fall.
+miona nia tomae thalo. shia lea paloi reshi roke. shia lepa.
+person ON floor walk. 3SG GEN foot fast move. 3SG fall.
 (A person walks on the floor. Their foot moves quickly, and they fall.)
 ```
 
@@ -119,8 +119,8 @@ kirua nia keloa ruela nai.
 sand ON rough path be.
 (Sand is on the rough path.)
 
-miona nia ruela thalo. shia paloi reshi roke. shia lepa.
-person ON path walk. 3SG foot fast move. 3SG fall.
+miona nia ruela thalo. shia lea paloi reshi roke. shia lepa.
+person ON path walk. 3SG GEN foot fast move. 3SG fall.
 (A person walks on the path. Their foot moves quickly, and they fall.)
 ```
 
@@ -135,8 +135,8 @@ loesi nia tenoa nai.
 oil ON tool be.
 (Oil is on the tool.)
 
-mia tenoa phelu. tenoa mua mia manuwhe reshi roke. tenoa mue mia manuwhe lepa.
-1SG tool hold. tool LOC 1SG hand fast move. tool OUT.OF 1SG hand fall.
+mia tenoa phelu. tenoa mua mia lea manuwhe reshi roke. tenoa mue mia manuwhe lepa.
+1SG tool hold. tool LOC 1SG GEN hand fast move. tool OUT.OF 1SG hand fall.
 (I hold the tool. It moves quickly in my hand. It falls out of my hand.)
 ```
 
@@ -200,8 +200,8 @@ These sentences work because `kerithe` (ice), `phialu` (water), and `therapi` (b
 The analytical vocabulary can report a change while leaving the same gap:
 
 ```
-ha muralo mirela helui.
-PROX material state change.
+ha muralo lea mirela helui.
+PROX material GEN state change.
 (This material's state changes.)
 ```
 
@@ -434,7 +434,7 @@ whethaki phialu whosanu.
 towel water absorb.
 (The towel absorbs water.)
 
-muila phialu si whosanu.
+muila phialu hu whosanu.
 earth water IPFV absorb.
 (The earth is absorbing water.)
 ```
@@ -482,8 +482,8 @@ Scientific density adds a defined relation among magnitudes and a method of meas
 Phi uses `pamolu` (weight) for that magnitude:
 
 ```
-shia ha molupa pamolu masue.
-3SG PROX box weight measure.
+shia ha molupa lea pamolu masue.
+3SG PROX box GEN weight measure.
 (They measure this box's weight.)
 
 ha ri themo whiru pamolu kolo nai.

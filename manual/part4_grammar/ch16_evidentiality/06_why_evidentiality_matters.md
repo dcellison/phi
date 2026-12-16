@@ -34,8 +34,8 @@ thia hina thesori phelu.
 ```
 
 ```
-mia shia whiru to hi nila.
-1SG 3SG basket PST DIR see.
+mia shia lea whiru to hi nila.
+1SG 3SG GEN basket PST DIR see.
 (I saw their basket.)
 ```
 

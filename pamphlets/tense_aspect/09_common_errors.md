@@ -20,26 +20,26 @@ An unmarked verb is present, always. A clause whose translation is past carries 
 
 "Have seen" completes at the present, and the present is unmarked, so the form is bare `ki`: `mia ki nila.` The rule is one line: tense sets the reference moment, `ki` completes at it. Bare `ki`, have done; `to ki`, had done; `so ki`, will have done. English's three constructions are one particle wearing three tenses.
 
-### Error 4: `si` handed a habit
+### Error 4: `hu` handed a habit
 
-**Wrong for the meaning:** `misheko si nulae.` intended as "the cat sleeps, as cats do."
+**Wrong for the meaning:** `misheko hu nulae.` intended as "the cat sleeps, as cats do."
 
-That sentence is grammatical and means the cat is sleeping right now, mid-nap. The standing pattern takes `ro`: `misheko ro nulae.` `si` looks inside one occasion; `ro` looks across many. Ask which claim is yours before the particle leaves your mouth.
+That sentence is grammatical and means the cat is sleeping right now, mid-nap. The standing pattern takes `ro`: `misheko ro nulae.` `hu` looks inside one occasion; `ro` looks across many. Ask which claim is yours before the particle leaves your mouth.
 
 ### Error 5: two views stacked
 
-**Wrong:** `*lopia pa si whilie.` intended as "the child begins to be playing."
+**Wrong:** `*lopia pa hu whilie.` intended as "the child begins to be playing."
 
-The aspect rank seats one particle per clause. Two views take two clauses, each one clean: `lopia pa whilie. lopia si whilie.` The beginning is one claim, the flow is another, and the sequence of sentences carries what the stack cannot.
+The aspect rank seats one particle per clause. Two views take two clauses, each one clean: `lopia pa whilie. lopia hu whilie.` The beginning is one claim, the flow is another, and the sequence of sentences carries what the stack cannot.
 
 ### Error 6: aspect before tense
 
-**Wrong:** `*mia si to theo.`
+**Wrong:** `*mia hu to theo.`
 
-The Slot 1 order is fixed: tense, then aspect. `mia to si theo.` Point first, then focus. The order is the same in all ten combinations, which is why part 7's table can be drilled to reflex; nothing in it ever rearranges.
+The Slot 1 order is fixed: tense, then aspect. `mia to hu theo.` Point first, then focus. The order is the same in all ten combinations, which is why part 7's table can be drilled to reflex; nothing in it ever rearranges.
 
-### Error 7: `te` read as `ki`
+### Error 7: `tu` read as `ki`
 
-**Wrong for the meaning:** taking `mia te theo.` as "I finished the book."
+**Wrong for the meaning:** taking `mia tu theo.` as "I finished the book."
 
-`te` says the reading ceased; the book may lie open at its middle. Completion is a separate claim with its own particle. A day can honestly contain both, `mia to te theo.` at dusk and `mia to ki theo.` when the last page turned, and Phi keeps the two honest by keeping them apart.
+`tu` says the reading ceased; the book may lie open at its middle. Completion is a separate claim with its own particle. A day can honestly contain both, `mia to tu theo.` at dusk and `mia to ki theo.` when the last page turned, and Phi keeps the two honest by keeping them apart.

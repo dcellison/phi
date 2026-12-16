@@ -25,8 +25,8 @@ PROX book
 ```
 
 ```
-mia shelu
-1SG book
+mia lea shelu
+1SG GEN book
 (my book)
 ```
 

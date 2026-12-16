@@ -43,8 +43,8 @@ PL person cooperate.
 Worth survives the refusal intact, carved into two honest words. *rolia* (worth) is inherent, what a being has by being. *sone* (value) is a verb, so valuing is visibly something someone does to a thing, never a property the thing carries alone:
 
 ```
-mia thia rolia nila.
-1SG 2SG worth see.
+mia thia lea rolia nila.
+1SG 2SG GEN worth see.
 (I see your worth.)
 ```
 

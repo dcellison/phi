@@ -212,6 +212,8 @@ def validate(data, root: Path = ROOT) -> list[str]:
             errors.append("every document entry must be an object")
             continue
         path = document.get("path")
+        if "grammar" in document and document["grammar"] != "D243":
+            errors.append(f"{path}: unrecognized earlier grammar")
         status = document.get("status")
         if status not in STATUSES:
             errors.append(f"{path}: invalid status {status!r}")

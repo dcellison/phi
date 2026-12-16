@@ -42,7 +42,7 @@ These pairs make the fixed order audible:
 
 **mia to ki nila.** — I had seen.
 
-**mia to si nila.** — I was seeing.
+**mia to hu nila.** — I was seeing.
 
 **nophi to se kealo.** — The story was created.
 
@@ -52,7 +52,7 @@ These pairs make the fixed order audible:
 
 **mia to ma nila.** — I did not see.
 
-The longer **mia to si ke po ma nila.** uses five ranks: past, ongoing, inferred, possible, and negated. Such a stack is grammatical, but it is not a target to collect. It belongs only to an event that truly needs all five distinctions.
+The longer **mia to hu ke po ma nila.** uses five ranks: past, ongoing, inferred, possible, and negated. Such a stack is grammatical, but it is not a target to collect. It belongs only to an event that truly needs all five distinctions.
 
 ## Slot 0 with Slot 1
 

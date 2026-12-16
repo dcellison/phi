@@ -23,8 +23,8 @@ thia hina nila.
 2SG what see.
 (What do you see?)
 
-thia nomei hina nai.
-2SG name what be.
+thia lea nomei hina nai.
+2SG GEN name what be.
 (What is your name?)
 ```
 

@@ -22,7 +22,7 @@ Phi also places the verb last. In `mia thia lothea`, "I love you," the speaker a
 
 Phi does not begin from the claim that English is broken. It begins with places where a designed language can make a mindful choice easier to reach than a careless one.
 
-Possession is one. English uses the same possessive for a tool, a body part, a piece of land, and a person you love. Phi also permits a possessor before a noun, so it keeps the distinction alive in the words instead: `mia melu`, "my friend," names a chosen relation, and nothing in the dictionary lets a friend shade into property. `panuri`, "resource," names something treated as available for a purpose, so that treating a living thing that way stays visible as something someone is doing rather than what the thing simply is.
+Possession is one. English uses the same possessive for a tool, a body part, a piece of land, and a person you love. Phi also permits a possessor before a noun, so it keeps the distinction alive in the words instead: `mia lea melu`, "my friend," names a chosen relation, and nothing in the dictionary lets a friend shade into property. `panuri`, "resource," names something treated as available for a purpose, so that treating a living thing that way stays visible as something someone is doing rather than what the thing simply is.
 
 Disagreement is another. English reaches easily for the language of winning an argument. Phi's peace-linguistic vocabulary is built so that the easy words for disagreement identify positions, reasons, harms, and repairs rather than opponents. Speakers can still quarrel; the language just declines to set the table for it.
 

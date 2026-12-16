@@ -12,7 +12,7 @@ Phi distinguishes five vowels. Each has the same target wherever it occurs:
 | e | /e̞/ | Spanish *mesa*, held pure |
 | i | /i/ | mach**i**ne |
 | o | /o̞/ | Spanish *poco*, held pure |
-| u | /u/ | fl**u**te |
+| u | /u/ | fl**u**tu |
 
 The **a** row uses a mouth position because English keywords move with the accent. Open the jaw comfortably and keep the tongue low near the centre, without rounding the lips.
 

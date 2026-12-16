@@ -13,10 +13,10 @@ Read each sentence and name the occupied ranks.
 ```
 1. mia to ki nila.
 2. nophi to se kealo.
-3. shia to si ke thalo.
+3. shia to hu ke thalo.
 4. pheralu so ho lepa.
 5. mia lopia to ka ma nulae.
-6. mia to si ke po ma nila.
+6. mia to hu ke po ma nila.
 ```
 
 Answers: 1 tense and aspect. 2 tense and voice. 3 tense, aspect, and evidentiality. 4 tense and evidentiality. 5 tense, voice, and negation. 6 tense, aspect, evidentiality, modality, and negation.
@@ -32,7 +32,7 @@ Begin with `lopia nulae.` (The child sleeps.) Add only what each step requests.
 3. Mark the claim as inferred rather than directly perceived.
 4. Instead infer that the child was not sleeping at that point.
 
-Answers: 1 `lopia to nulae.` 2 `lopia to si nulae.` 3 `lopia to si ke nulae.` 4 `lopia to si ke ma nulae.` In the final sentence, `ma` remains last in the block and negates the sleeping predicate. The past, ongoing viewpoint, and inferential source remain part of the claim.
+Answers: 1 `lopia to nulae.` 2 `lopia to hu nulae.` 3 `lopia to hu ke nulae.` 4 `lopia to hu ke ma nulae.` In the final sentence, `ma` remains last in the block and negates the sleeping predicate. The past, ongoing viewpoint, and inferential source remain part of the claim.
 
 ### Why fixed order matters
 
@@ -49,6 +49,6 @@ Each sentence is mis-stacked. Repair it and name the displaced rank.
 1. `mia ma to nila.`
 2. `shia hi to whepu.`
 3. `pheralu ho so lepa.`
-4. `mia lopia na ka whilie.`
+4. `mia lopia ku ka whilie.`
 
-Answers: 1 `mia to ma nila.` Negation followed tense. 2 `shia to hi whepu.` Evidentiality followed tense. 3 `pheralu so ho lepa.` Evidentiality followed future tense. 4 `mia lopia ka na whilie.` Voice preceded modality.
+Answers: 1 `mia to ma nila.` Negation followed tense. 2 `shia to hi whepu.` Evidentiality followed tense. 3 `pheralu so ho lepa.` Evidentiality followed future tense. 4 `mia lopia ka ku whilie.` Voice preceded modality.

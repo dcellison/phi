@@ -9,7 +9,7 @@ For each sentence, name the role of every pronoun.
 1. `thia mia nila.`
 2. `mia lo thia whaline.`
 3. `thia seu mia shua.`
-4. `mia lohau whelao nai.`
+4. `mia lea lohau whelao nai.`
 5. `lo mia lo shia nila.`
 
 ## Part B: Build the clause

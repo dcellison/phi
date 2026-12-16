@@ -41,8 +41,8 @@ Phi keeps no separate stock of given names. The dictionary itself is the name-bo
 A person may instead assemble or adapt one name-form without creating a lexicon entry:
 
 ```
-mia nomei ne samira nai.
-1SG name NAME samira be.
+mia lea nomei ne samira nai.
+1SG GEN name NAME samira be.
 (My name is samira.)
 ```
 
@@ -57,8 +57,8 @@ The charter is deliberately narrow: one token, two, three, or four syllables, or
 A speaker may preserve an existing name in its own language and script outside the Phi passage, choose a single Phi-form onym, use both in their appropriate media, or decline adaptation. Source name outside Phi: `Amina`.
 
 ```
-mia nomei ne hamina nai.
-1SG name NAME hamina be.
+mia lea nomei ne hamina nai.
+1SG GEN name NAME hamina be.
 (My Phi-form name is hamina.)
 ```
 

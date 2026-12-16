@@ -66,11 +66,11 @@ The reference centre may be physical or conversational. Context decides whether 
 
 The broad noun-phrase order is:
 
-**[Possessor] [Quantifier] [Deictic] [Number or lo] [Classifier] [Descriptors] [Noun]**
+**[Possessor lea] [Quantifier] [Deictic] [Number or lo] [Classifier] [Descriptors] [Noun]**
 
 The quantity positions are alternatives, so a phrase will not fill all of them. A classifier appears only after a numeral or **ria**.
 
-**mia ha serao shelu** — this old book of mine
+**mia lea ha serao shelu** — this old book of mine
 
 **sheloi whelao melu** — many good friends
 
@@ -84,6 +84,6 @@ one three-group beautiful garden
 
 Every adjective also licenses its quality noun without changing form. **thua** is fair and fairness; **whesoma** is mutual and mutuality; **siloma** is simple and simplicity. The lexicon records the adjective once, while grammar supplies the noun use.
 
-The reverse bridge is ordinary noun modification. A noun before another noun can identify an owner, source, kind, direction, or association: **nitho ruela** is the north path, **shiro whomu** a tree house, and **tanure ruela** a dangerous path, literally a danger path. Meaning and context choose the relation.
+A noun before another noun can describe a kind. **nitho ruela** is the north path, **shiro whomu** a tree house. A possessor takes **lea** before the whole description.
 
 One word keeps one lexical class. Position and the quality-noun rule let it work beyond that home without turning every noun into an adjective or every adjective into two dictionary entries.

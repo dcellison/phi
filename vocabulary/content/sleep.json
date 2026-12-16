@@ -15,14 +15,14 @@
   ],
   "description": "A person or animal who 'nulae' is in the recurring bodily state of sleep, with less waking awareness and responsiveness. Sleep can be deep or light, peaceful or troubled, refreshing or inadequate; none of those qualities is built into the verb.",
   "articulatory_notes": "The tongue tip rests against the backs of the upper teeth for voiced dental 'n' while the voice passes through the nose, and the syllable opens into high back rounded 'u'. The tongue tip touches the alveolar ridge for voiced 'l' while air passes along the sides of the tongue, and the syllable opens into stressed open central unrounded 'a'. True-mid front unrounded 'e' takes a syllable of its own, with no glide across the 'a.e' hiatus.",
-  "usage_notes": "Dreaming and resting have their own words; 'nulae' names the sleeping state. Habitual 'ro' can describe a sleep pattern, imperfective 'si' a sleep in progress, and causative 'ka' putting someone to sleep. Negated 'nulae' can report wakefulness when no separate noun is needed.",
+  "usage_notes": "Dreaming and resting have their own words; 'nulae' names the sleeping state. Habitual 'ro' can describe a sleep pattern, imperfective 'hu' a sleep in progress, and causative 'ka' putting someone to sleep. Negated 'nulae' can report wakefulness when no separate noun is needed.",
   "examples": [
     {
-      "phi": "misheko si nulae.",
+      "phi": "misheko hu nulae.",
       "translation": "The cat is sleeping."
     },
     {
-      "phi": "whomu maeli nai. lopia si ke nulae.",
+      "phi": "whomu maeli nai. lopia hu ke nulae.",
       "translation": "The home is quiet. The child is sleeping, I infer."
     }
   ],

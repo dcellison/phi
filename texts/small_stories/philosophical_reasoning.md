@@ -31,7 +31,7 @@ thunai sha ha ruela teku nai. theula teku ruela whelao nai. thelao ha ruela whel
 student QUOT.COMP PROX path short be. UNIV short path good be. CONS PROX path good be QUOT.COMP.CLOSE speak.
 (The student says, "This path is short. Every short path is good. Therefore this path is good.")
 
-thunai lue ri mothime ku remuma kethira.
+thunai lue ri mothime na remuma kethira.
 student ABL two premise OBJ conclusion infer.
 (The student infers a conclusion from two premises.)
 ```
@@ -43,8 +43,8 @@ thonua sha ha themone kithela nai. whekai mia nu ri mothime whamoi sho haolu.
 scholar QUOT.COMP PROX argument valid be. CONTR 1SG ORD two premise doubt QUOT.COMP.CLOSE speak.
 (The scholar says, "This argument is valid. But I doubt the second premise.")
 
-thonua sha mia ta teku ruela sano. shia ratenu nai nela ku shurano ma nai. shia whelao ma nai. shia ku nu ri mothime phiwheki nai sho haolu.
-scholar QUOT.COMP 1SG one short path know. 3SG steep be COORD OBJ safe NEG be. 3SG good NEG be. 3SG OBJ ORD two premise counterexample be QUOT.COMP.CLOSE speak.
+thonua sha mia ta teku ruela sano. shia ratenu nai nela na shurano ma nai. shia whelao ma nai. shia na nu ri mothime lea phiwheki nai sho haolu.
+scholar QUOT.COMP 1SG one short path know. 3SG steep be COORD OBJ safe NEG be. 3SG good NEG be. 3SG OBJ ORD two premise GEN counterexample be QUOT.COMP.CLOSE speak.
 (The scholar says, "I know a short path. It is steep, and it is not safe. It is not good. It is a counterexample to the second premise.")
 ```
 
@@ -67,11 +67,11 @@ scholar QUOT.COMP PL premise consistent be COORD PROX argument valid be. CONTR 1
 ---
 
 ```
-lo shia mua ha ruela thalo. luphore pai ruela hu shena selu.
+lo shia mua ha ruela thalo. luphore pai ruela te shena selu.
 PL 3SG LOC PROX path walk. river NEAR path PRED calm flow.
 (They walk along this path. Near the path, the river flows calmly.)
 
-thonua sha ha ruela mua ha philo ku shurano nai. thelao ha ruela mua ha philo ku whelao nai sho haolu.
+thonua sha ha ruela mua ha philo na shurano nai. thelao ha ruela mua ha philo na whelao nai sho haolu.
 scholar QUOT.COMP PROX path LOC PROX day OBJ safe be. CONS PROX path LOC PROX day OBJ good be QUOT.COMP.CLOSE speak.
 (The scholar says, "This path is safe today. Therefore this path is good today.")
 ```

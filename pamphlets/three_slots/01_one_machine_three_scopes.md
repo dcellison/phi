@@ -43,6 +43,6 @@ POL Q 1SG PROX PL friend FUT POT see.
 
 ### Practice: sort by scope
 
-Assign each particle to Slot 0, 1, or 2, then state what its scope is: `ma`, `re`, `lo`, `so`, `ne`, `pi`, `ki`, `ru`, `lu`, `se`, `nu`, `ho`, `me`, `na`, `ha`.
+Assign each particle to Slot 0, 1, or 2, then state what its scope is: `ma`, `re`, `lo`, `so`, `ne`, `pi`, `ki`, `ru`, `lu`, `se`, `nu`, `ho`, `me`, `ku`, `ha`.
 
 Answers: 1, 0, 2, 1, 2, 0, 1, 2, 0, 1, 2, 1, 2, 1, 2. When a particle is unfamiliar, return to scope: utterance, verb phrase, or constituent.

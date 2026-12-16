@@ -11,6 +11,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import phi_editions
 from phi_sentence_validator import Lexicon, PhiParser
 from validate_sentences import (
     ASSERTED_DOC_ROOTS,
@@ -46,6 +47,63 @@ class SentenceParserTest(unittest.TestCase):
         self.assertIn(code, codes, f"{text}\n{rendered}")
         return result
 
+    def test_earlier_editions_keep_their_roles_and_possessors(self):
+        earlier = Path(sorted(phi_editions.EARLIER)[0])
+        line = "tu mia ku thia shelu hu si theo. she ku tu sho te na nulae."
+        self.assertEqual("si mia na thia shelu te hu theo. she ku tu sho tu ku nulae.",
+                         phi_editions.validation_text(earlier, line))
+        self.assertEqual(line, phi_editions.validation_text(Path("new.md"), line))
+        parser = PhiParser(self.lexicon, bare_possessors=True)
+        self.assertTrue(parser.parse("mia na thia shelu theo.").ok)
+        self.assertFalse(parser.parse("mia na thia lea shelu theo.").ok)
+
+    def test_linked_phrases_and_optional_openers(self):
+        for text in (
+            "mia thia lothea.",
+            "si mia na thia te lothea.",
+            "mia thia lea rilano thekao.",
+            "lopia phialu milau.",
+            "mia lea melu lea shelu ha nai.",
+            "mia na thia lea ha serao shelu theo.",
+            "ne sulae lea whomu mioru nai.",
+            "mia na whu thia to kealo te theo.",
+            "phao lea whu mia to nila shelu ha nai.",
+            "na melu lea phao to nila.",
+            "no thia lea shelu theo.",
+            "pi no na thia lea ha lesawhi lea norui solae.",
+            "mia tha thia mia lea nophi shane tho ma lesawhi.",
+            "lo miona riso lea lo remo sheluo.",
+            "lopia napa whiru kolame.",
+            "mia te hu theo.",
+            "mia to tu theo.",
+            "mia ku theo.",
+        ):
+            with self.subTest(text=text):
+                self.assertValid(text)
+
+    def test_genitive_needs_two_sides_inside_a_phrase(self):
+        for text in (
+            "lea melu shua.", "mia lea shua.", "mia lea to shua.",
+            "mia na lea shelu theo.", "mia lea na shelu theo.",
+            "mia lea lea shelu theo.", "mia mua lea whomu menui.",
+            "mia lea lo to shua.", "mia te lea melu shua.",
+            "mia tha lea melu shua tho sano.",
+        ):
+            with self.subTest(text=text):
+                self.assertInvalid(text, "PHS146")
+        self.assertInvalid("mia na thia shelu theo.", "PHS147")
+        self.assertInvalid("mia melu shua.", "PHS147")
+        self.assertInvalid("mia thia rilano thekao.", "PHS147")
+        self.assertValid("mia thia nophi ka theo.")
+        self.assertInvalid("mia lohau whelao nai.", "PHS147")
+        self.assertInvalid("mia phao na wherule nai.", "PHS147")
+        self.assertValid("mia lohau nai.")
+        self.assertValid("mia melu theomi.")
+        self.assertValid("mia lea phao lea kimopa.", fragments=True)
+        self.assertValid("mia lea lopia to ke nulae.")
+        self.assertInvalid("mia lopia to ke nulae.", "PHS147")
+        self.assertValid("mia lea lohau whelao nai.")
+
     def test_basic_predicate_frames(self):
         for text in (
             "lopia thalo.",
@@ -76,7 +134,7 @@ class SentenceParserTest(unittest.TestCase):
 
     def test_slot_one_order_and_manner(self):
         for text in (
-            "mia to si ke po ma shelomu.",
+            "mia to hu ke po ma shelomu.",
             "lopia se ka nulae.",
             "shia to shena nela kiro haolu.",
             "nophi to se ko kawhera.",
@@ -247,7 +305,7 @@ class SentenceParserTest(unittest.TestCase):
     def test_slot_one_errors(self):
         self.assertInvalid("mia ma to nila.", "PHS100")
         self.assertInvalid("mia to so nila.", "PHS101")
-        self.assertInvalid("mia ki si nila.", "PHS101")
+        self.assertInvalid("mia ki hu nila.", "PHS101")
         self.assertInvalid("mia ka se nulae.", "PHS101")
 
     def test_slot_zero_errors(self):
@@ -294,7 +352,7 @@ class SentenceParserTest(unittest.TestCase):
 
     def test_a_word_beside_itself_is_reported_and_an_opener_clears_it(self):
         for text, word in (
-            ("shia shia whomu to nila.", "shia"),
+            ("shia shia lea whomu to nila.", "shia"),
             ("whu naphe naphe howhela.", "naphe"),
             ("mia tha tha shia so ma shua tho po nai tho remo.", "tha"),
             ("mia remo remo.", "remo"),
@@ -302,14 +360,14 @@ class SentenceParserTest(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertAdvisories(text, [("PHL007", word)])
         for text in (
-            "shia miso whomu to nila.",
-            "whu naphe ku naphe howhela.",
-            "mia tha tu tha shia so ma shua tho po nai tho remo.",
-            "mia remo hu remo.",
-            "whu tu whu mia lothea miona to kealo nophi mioru nai.",
-            "ne tupiwha ku tupiwha nai.",
-            "mia phao tenere ha whomu to lorima.",
-            "whu mia melu phelu melu to shua.",
+            "shia miso lea whomu to nila.",
+            "whu naphe na naphe howhela.",
+            "mia tha si tha shia so ma shua tho po nai tho remo.",
+            "mia remo te remo.",
+            "whu si whu mia lothea miona to kealo nophi mioru nai.",
+            "ne tupiwha na tupiwha nai.",
+            "mia lea phao lea tenere ha whomu to lorima.",
+            "mia lea melu lea melu to shua.",
         ):
             with self.subTest(text=text):
                 result = self.assertValid(text)
@@ -321,36 +379,36 @@ class SentenceParserTest(unittest.TestCase):
                 self.assertNotIn("PHL007", [item.code for item in result.advisories])
 
     def test_tu_opens_the_subject_and_its_clause(self):
-        self.assertValid("tu lopia to nila.")
-        self.assertValid("pheo melu to kamo tu lo mia to nuola.")
-        self.assertValid("lao pheralu tu ruela whirua nai.")
-        self.assertValid("whu tu mia nila miona shua.")
-        self.assertValid("tu phao ku lopia shelu theo.")
-        self.assertValid("lu tu pheralu lepa. tu lo mia so thalo.")
-        self.assertValid("su tu lo mia thalo.")
+        self.assertValid("si lopia to nila.")
+        self.assertValid("pheo melu to kamo si lo mia to nuola.")
+        self.assertValid("lao pheralu si ruela whirua nai.")
+        self.assertValid("whu si mia nila miona shua.")
+        self.assertValid("si phao na lopia lea shelu theo.")
+        self.assertValid("lu si pheralu lepa. si lo mia so thalo.")
+        self.assertValid("su si lo mia thalo.")
         # The subject is the first phrase of its clause.
-        self.assertInvalid("lopia tu shelu theo.", "PHS122")
-        self.assertInvalid("mua whomu tu lopia nai.", "PHS122")
-        self.assertInvalid("tu lopia tu shelu theo.", "PHS122")
+        self.assertInvalid("lopia si shelu theo.", "PHS122")
+        self.assertInvalid("mua whomu si lopia nai.", "PHS122")
+        self.assertInvalid("si lopia si shelu theo.", "PHS122")
         # It needs a subject after it, and a command has none to open.
-        self.assertInvalid("tu to nila.", "PHS122")
-        self.assertInvalid("tu ku lopia nila.", "PHS122")
-        self.assertInvalid("no tu lopia shua.", "PHS123")
+        self.assertInvalid("si to nila.", "PHS122")
+        self.assertInvalid("si na lopia nila.", "PHS122")
+        self.assertInvalid("no si lopia shua.", "PHS123")
 
     def test_hu_opens_the_verb_phrase_in_the_tense_place(self):
-        self.assertValid("shia hu whelao thumela.")
-        self.assertValid("mia whu thia to kealo hu theo.")
-        self.assertValid("shia hu si theo.")
-        self.assertValid("no hu whelao thumela.")
-        self.assertValid("lila mia shonela tu mia hu theo.")
+        self.assertValid("shia te whelao thumela.")
+        self.assertValid("mia whu thia to kealo te theo.")
+        self.assertValid("shia te hu theo.")
+        self.assertValid("no te whelao thumela.")
+        self.assertValid("lila mia shonela si mia te theo.")
         # It takes the place of to or so and heads the stack.
-        self.assertInvalid("shia hu to theo.", "PHS101")
-        self.assertInvalid("shia to hu theo.", "PHS101")
-        self.assertInvalid("shia si hu theo.", "PHS100")
-        self.assertInvalid("hu shia thalo.", "PHS102")
-        # An adjective before hu is an object by the speaker's choice, so the
+        self.assertInvalid("shia te to theo.", "PHS101")
+        self.assertInvalid("shia to te theo.", "PHS101")
+        self.assertInvalid("shia hu te theo.", "PHS100")
+        self.assertInvalid("te shia thalo.", "PHS102")
+        # An adjective before te is an object by the speaker's choice, so the
         # manner advisory that follows to or so stays silent.
-        result = self.assertValid("shia whelao hu thumela.")
+        result = self.assertValid("shia whelao te thumela.")
         self.assertEqual([], [item.code for item in result.advisories])
         result = self.assertValid("shia whelao to thumela.")
         self.assertEqual(["PHL001"], [item.code for item in result.advisories])
@@ -551,7 +609,7 @@ class SentenceParserTest(unittest.TestCase):
             "mia nela thia kau silawho whepu.",
             "thia misa mua thepalu lopia nila.",
             "melu shelu seu lopia loa.",
-            "mia melu mua whomu nai.",
+            "mia lea melu mua whomu nai.",
             "mia pheo ri philo so shua.",
             "mia nosa kau silawho whepu.",
             "lo mia whireo philo kau moriwhe kerime so whepu.",
@@ -571,11 +629,11 @@ class SentenceParserTest(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertAdvisories(text, [("PHL002", word)])
         for text in (
-            "telo mua howhai kau koshira ku ta kolupe phialu kolame.",
+            "telo mua howhai kau koshira na ta kolupe phialu kolame.",
             "telo theli philo kau koshira whepu.",
             "phao lopia mua whomu shelu theo.",
             "lopia lue phitura phialu kolame.",
-            "wheo tha kowhela seu theli whomuri ku ri kolupe phialu phanuli tho repora.",
+            "wheo tha kowhela seu theli whomuri na ri kolupe phialu phanuli tho repora.",
             "ri himo shonui mua koma nai.",
         ):
             with self.subTest(text=text):
@@ -614,9 +672,9 @@ class SentenceParserTest(unittest.TestCase):
 
     def test_reflexive_and_reciprocal_beyond_the_object(self):
         for text in (
-            "shia miso whomu to nila.",
+            "shia miso lea whomu to nila.",
             "shia neo miso to nila.",
-            "lo miona riso lo remo sheluo.",
+            "lo miona riso lea lo remo sheluo.",
             "lo miona lue riso to shonela.",
             "thiku ne tupiwha to nulae.",
         ):
@@ -674,14 +732,14 @@ class SentenceParserTest(unittest.TestCase):
 
     def test_until_stands_over_a_clause_or_a_noun_phrase(self):
         for text in (
-            "tei pheralu to te lepa lo mia mua whomu to manolu.",
+            "tei pheralu to tu lepa lo mia mua whomu to manolu.",
             "tei thia so shua mia so hasi.",
             "tei phao to turema lopia nia whelina to whilie.",
             "lopia tei norawhi whilie.",
             "tei norawhi whilie.",
             "mia tei thia shua so hasi.",
             "melu tei nosa ma kamo.",
-            "lopia tei nosa si nulae.",
+            "lopia tei nosa hu nulae.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
@@ -693,12 +751,12 @@ class SentenceParserTest(unittest.TestCase):
             "shia to ture hola.",
             "mia ture lopha rinu.",
             "mia phoe nosa ki nuola.",
-            "lopia mua ha whomu to te menui.",
+            "lopia mua ha whomu to tu menui.",
             "me ko lopia ha shelu po theo.",
             "me ko phao ha shelu ma shelomu.",
             "mia hasumi ma milau thona phialu milau.",
             "li ne samira kau kowhela to ma shua.",
-            "whau melu to kamo lo mia to si nuola.",
+            "whau melu to kamo lo mia to hu nuola.",
             "pheo melu to kamo lo mia pheo mu thimu to whepu.",
             "mia lue ra philo tei nosa shia ma nila.",
             "shai pheralu po lepa lo mia so thalo.",
@@ -723,41 +781,41 @@ class SentenceParserTest(unittest.TestCase):
 
     def test_object_particle_opens_the_object_phrase(self):
         for text in (
-            "phao ku lopia shelu theo.",
-            "phao lopia ku shelu theo.",
-            "ku lopia to nila.",
-            "whu ku mia nila miona shua.",
-            "phao lopia ku shelu ka theo.",
-            "mia ku me lopia shelu to theo.",
-            "shia ku whelao thumela.",
-            "mia seu melu ku shelu to loa.",
-            "mia ku tha shia shua tho sano.",
-            # ku opens the complement of nai or kelu (canon, extended 2026-12-07).
-            "mia phao ku telo nai.",
-            "mia ku phao telo nai.",
-            "shia mirae ku palowhe kerou to nai.",
-            "mia melu ku wherule to kelu.",
-            "mia norola ku hiso ka kelu.",
-            "ku telo nai.",
-            "mia phao ku wherule nai.",
-            # The causative seam: a clause of its own, or ku on the one made to act.
-            "phao tha lopia melu ku shelu theo tho pilewha.",
-            "phao lopia tha melu ku sulai kelu tho to pilewha.",
-            "wheo ku melu lopia ka nulae.",
+            "phao na lopia lea shelu theo.",
+            "phao lea lopia na shelu theo.",
+            "na lopia to nila.",
+            "whu na mia nila miona shua.",
+            "phao lopia na shelu ka theo.",
+            "mia na me lopia shelu to theo.",
+            "shia na whelao thumela.",
+            "mia seu melu na shelu to loa.",
+            "mia na tha shia shua tho sano.",
+            # na opens the complement of nai or kelu (canon, extended 2026-12-07).
+            "mia lea phao na telo nai.",
+            "mia na phao lea telo nai.",
+            "shia lea mirae na palowhe kerou to nai.",
+            "mia lea melu na wherule to kelu.",
+            "mia norola na hiso ka kelu.",
+            "na telo nai.",
+            "mia lea phao na wherule nai.",
+            # The causative seam: a clause of its own, or na on the one made to act.
+            "phao tha lopia melu na shelu theo tho pilewha.",
+            "phao lopia tha melu na sulai kelu tho to pilewha.",
+            "wheo na melu lopia ka nulae.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
         for text, code in (
-            ("mia me ku shelu theo.", "PHS111"),
-            ("mia ku shelu seu melu to loa.", "PHS118"),
-            ("mia mua ku whomu nulae.", "PHS118"),
-            ("mia ku shelu ku norola phelu.", "PHS118"),
-            ("mia ku to nila.", "PHS118"),
-            ("mia to ku shelu theo.", "PHS118"),
-            ("mia ku mua whomu nai.", "PHS118"),
-            ("mia ku to nai.", "PHS118"),
-            ("mia phao ku telo ku wherule nai.", "PHS118"),
-            ("ku shelu se theo.", "PHS119"),
+            ("mia me na shelu theo.", "PHS111"),
+            ("mia na shelu seu melu to loa.", "PHS118"),
+            ("mia mua na whomu nulae.", "PHS118"),
+            ("mia na shelu na norola phelu.", "PHS118"),
+            ("mia na to nila.", "PHS118"),
+            ("mia to na shelu theo.", "PHS118"),
+            ("mia na mua whomu nai.", "PHS118"),
+            ("mia na to nai.", "PHS118"),
+            ("mia lea phao na telo na wherule nai.", "PHS118"),
+            ("na shelu se theo.", "PHS119"),
         ):
             with self.subTest(text=text):
                 self.assertInvalid(text, code)
@@ -765,8 +823,8 @@ class SentenceParserTest(unittest.TestCase):
     def test_the_other_pronoun_stands_wherever_shia_stands(self):
         for text in (
             "wheo seu lopia to haolu. hia to hola.",
-            "shia hia whomu to nila.",
-            "shia ku hia to naphe.",
+            "shia hia lea whomu to nila.",
+            "shia na hia to naphe.",
             "shia roa hia to pa rato.",
             "lo hia to whepu.",
             "shia tha ne lopia hia phelona tho to sano.",
@@ -779,9 +837,9 @@ class SentenceParserTest(unittest.TestCase):
             "ha to whepu.",
             "lo ha to whepu.",
             "lo ra mua whomu to nai.",
-            "ha ku lopia to nila.",
-            "lo ha ku lopia nila.",
-            "ne tupiwha ku ha to nila.",
+            "ha na lopia to nila.",
+            "lo ha na lopia nila.",
+            "ne tupiwha na ha to nila.",
             "ha ra to nila.",
             "ra me lopia to nila.",
         ):
@@ -789,8 +847,8 @@ class SentenceParserTest(unittest.TestCase):
                 self.assertValid(text)
         for text, code in (
             ("lo ha melu to whepu.", "PHS111"),
-            ("me ku lopia nila.", "PHS111"),
-            ("mia ku to nila.", "PHS118"),
+            ("me na lopia nila.", "PHS111"),
+            ("mia na to nila.", "PHS118"),
         ):
             with self.subTest(text=text):
                 self.assertInvalid(text, code)
@@ -801,20 +859,20 @@ class SentenceParserTest(unittest.TestCase):
             "lo ha mioru nai.",
             "lo ha towhe nai.",
             "lo ha reshi shua.",
-            "mia ku lo ha nila.",
-            "tu lo ha to shua.",
+            "mia na lo ha nila.",
+            "si lo ha to shua.",
             "me lo ha to shua.",
             "li lo ra to shua.",
             "su lo mia lo ha ru thape.",
-            "su lo mia ku lo ha ru thape.",
+            "su lo mia na lo ha ru thape.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
         for text, code in (
             ("lo ha mioru peloru nai.", "PHS111"),
             ("lo ha shelu nai.", "PHS111"),
-            ("mia ku lo ha shelu nila.", "PHS111"),
-            ("mia me ku lo ha nila.", "PHS111"),
+            ("mia na lo ha shelu nila.", "PHS111"),
+            ("mia me na lo ha nila.", "PHS111"),
         ):
             with self.subTest(text=text):
                 self.assertInvalid(text, code)
@@ -843,28 +901,29 @@ class SentenceParserTest(unittest.TestCase):
     def test_a_time_phrase_may_have_an_owner(self):
         # Canon, Temporal distance, widened 2026-12-10.
         for text in (
-            "mia pheo mia lopia thimu to whepu.",
-            "mia pheo thia holia so shua.",
-            "mia pheo wheo holia so shua.",
-            "mia pheo ne sulae holia so shua.",
-            "mia pheo ne samira holia so shua.",
+            "mia pheo mia lea lopia thimu to whepu.",
+            "mia pheo thia lea holia so shua.",
+            "mia pheo wheo lea holia so shua.",
+            "mia pheo ne sulae lea holia so shua.",
+            "mia pheo ne samira lea holia so shua.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
-        for text in ("mia pheo nurome so shua.", "mia pheo ha so shua."):
+        for text in ("mia pheo nurome so shua.", "mia pheo ha so shua.",
+                     "mia pheo thia holia so shua.", "mia pheo ne samira holia so shua."):
             with self.subTest(text=text):
                 self.assertInvalid(text, "PHS062")
 
     def test_ku_after_the_stranded_preposition_of_a_relative_clause(self):
         # Canon, Oblique relative gaps, extended 2026-12-10.
         for text in (
-            "whu mia roe ku wholea kati kiru tisole nai.",
-            "whu mia seu ku shelu to loa miona shua.",
+            "whu mia roe na wholea kati kiru tisole nai.",
+            "whu mia seu na shelu to loa miona shua.",
             "whu mia roe wholea kati kiru tisole nai.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
-        self.assertInvalid("mia roe ku wholea kati.", "PHS118")
+        self.assertInvalid("mia roe na wholea kati.", "PHS118")
 
     def test_the_degree_of_a_comparison(self):
         # Canon, Slot 2 nests: ru mo and la mo are fixed pairs.
@@ -908,7 +967,7 @@ class SentenceParserTest(unittest.TestCase):
         for text in ("no thia theo.", "no lo thia whepu.", "pi no lo thia shua."):
             with self.subTest(text=text):
                 self.assertValid(text)
-        self.assertInvalid("no tu thia theo.", "PHS123")
+        self.assertInvalid("no si thia theo.", "PHS123")
 
     def test_the_modal_adjective_frame_takes_nai_or_kelu(self):
         for text in (
@@ -930,7 +989,7 @@ class SentenceParserTest(unittest.TestCase):
                 self.assertInvalid(text, "PHS087")
         for text in (
             "shia sha no whepu sho to haolu.",
-            "shia tha mia na whepu tho to haolu.",
+            "shia tha mia ku whepu tho to haolu.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
@@ -956,15 +1015,15 @@ class SentenceParserTest(unittest.TestCase):
         self.assertValid("kona melu. lu pheralu lepa. no whepu.")
 
     def test_an_object_on_an_intransitive_verb_is_advised(self):
-        self.assertAdvisories("mia ku lopia nulae.", [("PHL006", "ku")])
+        self.assertAdvisories("mia na lopia nulae.", [("PHL006", "na")])
         self.assertAdvisories("lopia to se nulae.", [("PHL006", "se")])
-        self.assertAdvisories("mia ku lopia ka nulae.", [])
-        self.assertAdvisories("mia ku lopia nila.", [])
+        self.assertAdvisories("mia na lopia ka nulae.", [])
+        self.assertAdvisories("mia na lopia nila.", [])
         self.assertAdvisories("wholea to se thape.", [])
 
     def test_a_marked_object_is_not_a_manner_candidate(self):
         self.assertAdvisories("shia whelao to thumela.", [("PHL001", "whelao")])
-        self.assertAdvisories("shia ku whelao to thumela.", [])
+        self.assertAdvisories("shia na whelao to thumela.", [])
 
     def test_also_and_only_stand_outside_the_slot_one_block(self):
         for text in (
@@ -986,7 +1045,7 @@ class SentenceParserTest(unittest.TestCase):
 
     def test_a_feeling_of_ones_own_is_not_witnessed(self):
         for text in (
-            "mia ku siora phaelo.",
+            "mia na siora phaelo.",
             "mia kipona ke phaelo.",
             "mia kipona ti phaelo.",
             "shia kipona hi phaelo.",
@@ -999,9 +1058,9 @@ class SentenceParserTest(unittest.TestCase):
                 self.assertValid(text)
         for text in (
             "mia kipona hi phaelo.",
-            "mia ku siora hi phaelo.",
+            "mia na siora hi phaelo.",
             "lo mia kipona to hi phaelo.",
-            "tu mia kipona hi phaelo.",
+            "si mia kipona hi phaelo.",
             "re thia kipona hi phaelo.",
         ):
             with self.subTest(text=text):
@@ -1011,7 +1070,7 @@ class SentenceParserTest(unittest.TestCase):
         for text in (
             "su shea shua.",
             "su pheralu pheo teku shemu lepa.",
-            "su pheralu te lepa.",
+            "su pheralu tu lepa.",
             "su pheralu ma lepa.",
             "su whu mia to nila miona towhe nai.",
             "su mia tha shia to shua tho sano.",
@@ -1031,8 +1090,8 @@ class SentenceParserTest(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertInvalid(text, "PHS125")
         for text in (
-            "no si theo.",
-            "no hu whepu.",
+            "no hu theo.",
+            "no te whepu.",
             "no pheo teku shemu whepu.",
             "shia sha no whepu sho to haolu.",
             "no shia tha mia to whepu tho shane.",
@@ -1053,11 +1112,11 @@ class SentenceParserTest(unittest.TestCase):
 
     def test_wordings_of_the_remaining_edges_parse(self):
         for text in (
-            "whu ku whu mia to nila lohau phelu miona shua.",
+            "whu na whu mia to nila lohau phelu miona shua.",
             "mia sha lia sho phelui nela sha mea sho phelui to thekiro.",
             "mia shao themo whiru phelu.",
             "wheo seu lopia to haolu. pheo hia to hola wheo to whepu.",
-            "mia sheo thia lopia lothea ku lopia mo lothea.",
+            "mia sheo thia lopia lothea na lopia mo lothea.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
@@ -1067,7 +1126,7 @@ class SentenceParserTest(unittest.TestCase):
             "lila mia to shonela mia theo.": "PHS132",
             "miso shua.": "PHS133",
             "riso shua.": "PHS133",
-            "miso whomu whalo nai.": "PHS133",
+            "miso lea whomu whalo nai.": "PHS133",
             "lo miona lo riso remo sheluo.": "PHS133",
             "li ta lopia shua.": "PHS134",
             "mia lipha nila.": "PHS135",
@@ -1079,18 +1138,18 @@ class SentenceParserTest(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertInvalid(text, code)
         for text in (
-            "whu tu mia nulae miona shua.",
-            "whu tu mia ku shelu loa miona shua.",
+            "whu si mia nulae miona shua.",
+            "whu si mia na shelu loa miona shua.",
         ):
             with self.subTest(text=text):
                 self.assertFalse(self.parser.parse(text).ok)
         for text in (
             "lila mia shonela mia theo.",
-            "shia miso whomu to nila.",
+            "shia miso lea whomu to nila.",
             "no miso sawha.",
             "whu miso sawha miona shua.",
-            "shia tha ku miso whethalu whori tho to hi mesatu.",
-            "lo miona riso lo remo sheluo.",
+            "shia tha na miso lea whethalu whori tho to hi mesatu.",
+            "lo miona riso lea lo remo sheluo.",
             "li shia sano.",
             "li nosa mia theo.",
             "mia ri himo melu nila.",
@@ -1099,9 +1158,9 @@ class SentenceParserTest(unittest.TestCase):
             "thia misa nulae.",
             "misa thia nila.",
             "mia ri ko shelu rinu.",
-            "whu tu mia nila miona shua.",
-            "whu tu mia mua to thalo shelira mioru nai.",
-            "whu mia roe ku wholea kati kiru tisole nai.",
+            "whu si mia nila miona shua.",
+            "whu si mia mua to thalo shelira mioru nai.",
+            "whu mia roe na wholea kati kiru tisole nai.",
             "kona ni moli. mia thia lothea.",
             "ne sa samira shua.",
         ):
@@ -1132,7 +1191,7 @@ class SentenceParserTest(unittest.TestCase):
             "pheralu to hi lepa.",
             "lo mia riso lothea.",
             "mia nela thia riso lothea.",
-            "lo miona riso lo remo sheluo.",
+            "lo miona riso lea lo remo sheluo.",
             "mia kipona phaelo.",
             "kipona nai.",
             "ha kipona nai.",
@@ -1185,7 +1244,7 @@ class SentenceParserTest(unittest.TestCase):
             ("no lao pheralu lepa so manolu.", "PHS125"),
             ("no shelu theo nela hi whepu.", "PHS124"),
             ("su shia shua nela ke hola.", "PHS124"),
-            ("no shelu theo nela tu thia whepu.", "PHS123"),
+            ("no shelu theo nela si thia whepu.", "PHS123"),
             ("re thia hina nila nela shia whepu.", "PHS055"),
             ("re lao pheralu lepa thia kua whepu.", "PHS055"),
         ):
@@ -1236,7 +1295,7 @@ class SentenceParserTest(unittest.TestCase):
 
     def test_a_clause_after_a_coordinator_may_share_its_subject(self):
         for text in (
-            "shia to shua nela miso whomu to nila.",
+            "shia to shua nela miso lea whomu to nila.",
             "shia melu ma theomi thona miso theomi.",
             "lo lopia to whilie nela riso to naphe.",
             "mia hasumi ma milau thona phialu milau.",
@@ -1289,7 +1348,7 @@ class SentenceParserTest(unittest.TestCase):
 
     def test_the_canon_bars_see_past_one_more_word(self):
         for text, code in (
-            ("mia ku kipona nai.", "PHS140"),
+            ("mia na kipona nai.", "PHS140"),
             ("mia ru nuhe nai.", "PHS140"),
             ("lo mia kipona nai.", "PHS140"),
             ("ne sulae nuhe nai.", "PHS140"),
@@ -1308,7 +1367,7 @@ class SentenceParserTest(unittest.TestCase):
         for text in (
             # there is pain, with or without an opener or a plural
             "kipona nai.",
-            "tu kipona nai.",
+            "si kipona nai.",
             "lo kipona nai.",
             "lo nuhe mua mia nai.",
             "thia shea ho nai.",
@@ -1323,7 +1382,7 @@ class SentenceParserTest(unittest.TestCase):
             "lo mia riso lothea.",
             "no lo thia riso naphe.",
             # a stranded preposition before another adjunct
-            "whu tu mia nua melu mua to thalo shelira mioru nai.",
+            "whu si mia nua melu mua to thalo shelira mioru nai.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
@@ -1352,7 +1411,7 @@ class SentenceParserTest(unittest.TestCase):
         # a second time noun belongs to the phrase, and a noun for a person
         # is not a time
         for text in (
-            "mua mia lopia thimu mua ha whomu to menui.",
+            "mua mia lea lopia thimu mua ha whomu to menui.",
             "sui sherome mosha nulae.",
         ):
             with self.subTest(text=text):
@@ -1381,22 +1440,22 @@ class SentenceParserTest(unittest.TestCase):
 
     def test_ku_opens_what_a_passive_causative_keeps(self):
         for text in (
-            "lopia ku shelu se ka theo.",
-            "ne lopia ku ralu to se ka kelu.",
+            "lopia na shelu se ka theo.",
+            "ne lopia na ralu to se ka kelu.",
             "lopia shelu se ka theo.",
             "lopia se ka nulae.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
         # a plain passive has made its object the subject
-        self.assertInvalid("shelu ku lopia se theo.", "PHS119")
+        self.assertInvalid("shelu na lopia se theo.", "PHS119")
 
     def test_a_command_takes_no_modal(self):
         for text in (
             "no ma whepu.",
             "no wheshoru ma phaelo.",
             "no lopia ka nulae.",
-            "no te thilou.",
+            "no tu thilou.",
             "thia po whepu.",
             "thia lila whepu ralu nai.",
         ):
@@ -1404,9 +1463,9 @@ class SentenceParserTest(unittest.TestCase):
                 self.assertValid(text)
         for text in (
             "no po whepu.",
-            "no na whepu.",
+            "no ku whepu.",
             "no shelu theo nela po whepu.",
-            "pi no na shua.",
+            "pi no ku shua.",
         ):
             with self.subTest(text=text):
                 self.assertInvalid(text, "PHS142")
@@ -1445,7 +1504,7 @@ class SentenceParserTest(unittest.TestCase):
             "whu lopia hasi miona ha nai.",
             "whu mia thalo shelira whalo nai.",
             "whu lo lopia thalo ruela mioru nai.",
-            "whu tu lopia hasi miona ha nai.",
+            "whu si lopia hasi miona ha nai.",
         ):
             with self.subTest(text=text):
                 self.assertInvalid(text, "PHS137")
@@ -1453,18 +1512,18 @@ class SentenceParserTest(unittest.TestCase):
     def test_a_stranded_preposition_is_the_last_adjunct(self):
         for text in (
             "mia whu mia mua to thalo shelira lothea.",
-            "whu mia roe ku wholea kati kiru serao nai.",
-            "whu tu mia nua melu mua to thalo shelira mioru nai.",
-            "whu phenori seu miona mua ku karami loa punoa whalo nai.",
-            "whu lo miona ku mo sukima ka phaelo keiro whalo nai.",
+            "whu mia roe na wholea kati kiru serao nai.",
+            "whu si mia nua melu mua to thalo shelira mioru nai.",
+            "whu phenori seu miona mua na karami loa punoa whalo nai.",
+            "whu lo miona na mo sukima ka phaelo keiro whalo nai.",
             "mia lue phou shoeka shua.",
         ):
             with self.subTest(text=text):
                 self.assertValid(text)
         for text in (
-            "whu tu mia mua nua melu to thalo shelira mioru nai.",
-            "whu phenori mua seu miona ku karami loa punoa whalo nai.",
-            "whu mia ku shelu theo miona ha nai.",
+            "whu si mia mua nua melu to thalo shelira mioru nai.",
+            "whu phenori mua seu miona na karami loa punoa whalo nai.",
+            "whu mia na shelu theo miona ha nai.",
         ):
             with self.subTest(text=text):
                 self.assertInvalid(text, "PHS137")
@@ -1473,8 +1532,8 @@ class SentenceParserTest(unittest.TestCase):
         for text in (
             "tha pheralu ma lepa tho po nai.",
             "mua nosa tha pheralu ma lepa tho po nai.",
-            "mia tha tu tha shia so ma shua tho po nai tho remo.",
-            "ha ku tha lo sila liona tho porua nai.",
+            "mia tha si tha shia so ma shua tho po nai tho remo.",
+            "ha na tha lo sila liona tho porua nai.",
             "mia tha pheralu so lepa tho sano.",
         ):
             with self.subTest(text=text):
@@ -1482,7 +1541,7 @@ class SentenceParserTest(unittest.TestCase):
         for text in (
             "ha porua tha lo sila liona tho nai.",
             "shia tha pheralu so lepa tho ma nai.",
-            "tu ha porua phe lo sila liona pho nai.",
+            "si ha porua phe lo sila liona pho nai.",
         ):
             with self.subTest(text=text):
                 self.assertInvalid(text, "PHS144")
@@ -1501,11 +1560,11 @@ class SentenceParserTest(unittest.TestCase):
             "whalo theru whomu ha nai.",
             "shiro mioru nela whalo nai.",
             "shia rashowhe nela kesu nai.",
-            "mia ku lopia to ka sheramu whepu.",
-            "nu ri keiro ku mawha soliru liona nai.",
+            "mia na lopia to ka sheramu whepu.",
+            "nu ri keiro na mawha soliru liona nai.",
             "ha moenu whu se nila senalu mioru nai.",
             "shia me tha pheralu so lepa tho sano.",
-            "mia roe kiru nela suro ku wholea kati.",
+            "mia roe kiru nela suro na wholea kati.",
             "shia li whirona po nai.",
         ):
             with self.subTest(text=text):
@@ -1524,7 +1583,7 @@ class SentenceParserTest(unittest.TestCase):
             "phao nela lopia riso lothea.",
             "mia lo melu riso lothea.",
             "lo miona lue riso to shonela.",
-            "mia tha lo lopia ku riso nila tho pilewha.",
+            "mia tha lo lopia na riso nila tho pilewha.",
             # a feeling begins with pa phaelo, and shea is a condition too
             "mia kipona pa phaelo.",
             "mia shea kelu.",
@@ -1541,15 +1600,15 @@ class SentenceParserTest(unittest.TestCase):
             "mia li ha ri shelu theo.",
             # under ka the head of a relative clause still has a role
             "whu mia ka nulae lopia ha nai.",
-            "whu lopia ku shelu ka theo phao ha nai.",
-            "whu tu phao ku shelu ka theo lopia ha nai.",
-            # hu opens the verb phrase after a stranded preposition
-            "whu mia mua hu sheramu thalo shelira whalo nai.",
+            "whu lopia na shelu ka theo phao ha nai.",
+            "whu si phao na shelu ka theo lopia ha nai.",
+            # te opens the verb phrase after a stranded preposition
+            "whu mia mua te sheramu thalo shelira whalo nai.",
             # a quotation names an event noun, and a question frame holds a question
             "sha lia sho remo whelao nai.",
             "mia phe shia so shua pho to thilou.",
             "misa thia nila.",
-            "lila mia tei pheralu lumae mua whomu manolu mia nuola pilewha.",
+            "lila mia tei pheralu lea lumae mua whomu manolu mia nuola pilewha.",
         )
         for text in valid:
             with self.subTest(text=text):
@@ -1571,7 +1630,7 @@ class SentenceParserTest(unittest.TestCase):
             ("shia tha lu pheralu lepa. no whepu tho to haolu.", "PHS087"),
             ("mia whu so hi shua miona to nila.", "PHS138"),
             ("whu mia mua sheramu thalo shelira whalo nai.", "PHS137"),
-            ("lila mia tei pheralu to te lepa mua whomu manolu mia nuola pilewha.", "PHS132"),
+            ("lila mia tei pheralu to tu lepa mua whomu manolu mia nuola pilewha.", "PHS132"),
             ("himo shua.", "PHS135"),
             ("mia li ri shelu theo.", "PHS134"),
         )

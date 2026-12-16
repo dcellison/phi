@@ -81,8 +81,8 @@ What **lu** does not do is report one thing that happened once. *When the friend
 Polite wording does not supply consent. Phi has a direct verb for a freely given answer to a particular act:
 
 ```
-pi re mia thia wheloni po palo.
-POL Q 1SG 2SG body POT touch.
+pi re mia thia lea wheloni po palo.
+POL Q 1SG 2SG GEN body POT touch.
 (May I touch your body?)
 ```
 
