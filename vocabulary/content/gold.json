@@ -17,7 +17,7 @@
   "usage_notes": "One gold sample can take optional 'themo'. Purity and provenance describe the metal; a currency system must supply any monetary role.",
   "examples": [
     {
-      "phi": "solai keluo nai.",
+      "phi": "solai ku keluo nai.",
       "translation": "Gold is metal."
     }
   ],

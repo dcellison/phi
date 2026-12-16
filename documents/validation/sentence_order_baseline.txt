@@ -274,6 +274,7 @@ PHL005	lu	texts/velveteen_rabbit.md	1	lu ne lopia kau wheli lokue to whepu.
 PHL005	lu	texts/velveteen_rabbit.md	1	lu ne lopia ne tupiwha noshi to phelu.
 PHL005	lu	texts/velveteen_rabbit.md	1	lu ne tupiwha ra to ma nai.
 PHL005	lu	texts/velveteen_rabbit.md	1	lu shia kau wheli lokue to se whapho.
+PHL006	mia	texts/news_from_nowhere/chapter_02.md	1	re mia mia riola sola thia riola so pilu.
 PHL006	mia	texts/news_from_nowhere/chapter_03.md	1	shia mia lo haolu to la therua hasi.
 PHL007	mia	texts/news_from_nowhere/chapter_02.md	1	re mia mia riola sola thia riola so pilu.
 PHL007	mia	texts/news_from_nowhere/chapter_03.md	1	ha heruna kema kaelo whinu seu mia mia lopia thimu lo thorui philo to ka halemu.

@@ -778,7 +778,7 @@
 | `selomi` | weave | the established extension from interlaced thread to a story woven from events |
 | `seniku` | smile | a visible facial expression interpreted within an interaction |
 | `sepho` | send | sending a message, letter, or other communicative object |
-| `seroha` | flattering | speech sweetened to please or to win someone over |
+| `seroha` | flattering | speech sweeter than its facts |
 | `shalori` | represent | speaking on behalf of another party within a stated matter |
 | `shane` | tell | an account directed to a listener |
 | `shanewhi` | notify | information formally directed from a source to a recipient |
@@ -1430,7 +1430,7 @@
 | `parelu` | deserve | deservingness distinguished from inherent worth and rights |
 | `peloma` | harmful | damage, suffering, or lost capacity as grounds for evaluating conduct and conditions |
 | `peshu` | lie | knowing deception distinguished from an honest mistake |
-| `phenale` | kind | benevolent regard visible in conduct towards another person |
+| `phenale` | kind | conduct that takes another person's wellbeing seriously |
 | `phenima` | thoughtful | attention to another person's likely needs or experience before action |
 | `ralu` | free | freedom considered in relation to coercion and imposed restraint |
 | `renoa` | liberate | an imposed constraint removed so that another person's course opens |
@@ -1439,7 +1439,7 @@
 | `ruesha` | compassionate | a response that treats suffering as a reason for concern and possible care |
 | `sekuna` | accuse | holding someone to answer for what was done |
 | `serathi` | principled | fidelity between ethical commitment and conduct when the commitment is tested |
-| `seroha` | flattering | praise used to move a person, apart from whether it is true |
+| `seroha` | flattering | praise that goes beyond the facts |
 | `sharino` | conscience | moral self-appraisal of intended or completed conduct |
 | `sherelo` | right (normative) | a claim that can place a duty or limit on conduct |
 | `soaru` | apologize | taking responsibility before the person who was harmed |

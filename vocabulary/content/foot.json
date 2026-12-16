@@ -13,8 +13,8 @@
   "usage_notes": "'paloi' denotes no unit of length. An English measurement in feet stays in a stated source unit or is converted explicitly.",
   "examples": [
     {
-      "phi": "lo paloi muila palo.",
-      "translation": "The feet touch the earth."
+      "phi": "lo paloi nia muila nai.",
+      "translation": "The feet are on the earth."
     }
   ],
   "pillars": {

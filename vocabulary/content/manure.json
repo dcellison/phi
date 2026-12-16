@@ -17,8 +17,8 @@
   "usage_notes": "Use 'lomathu' for animal dung handled as land material. 'mokathi' remains the direct bodily noun. 'morume muila' (rotted earth) is compost, which need not contain dung. State the animal source and the material's condition when either matters.",
   "examples": [
     {
-      "phi": "ha lomathu ha kosha panoru.",
-      "translation": "This manure supports this field."
+      "phi": "mia nia kosha ku lomathu to thinu.",
+      "translation": "I put manure on the field."
     }
   ],
   "pillars": {

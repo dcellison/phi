@@ -17,7 +17,7 @@
   "usage_notes": "The noun names the person in the role. The people, matter, procedure, confidentiality, and possible outcomes belong in the surrounding account. 'thorae' (facilitator) supports a group process more generally, while a mediator works between stated parties whose positions remain their own.",
   "examples": [
     {
-      "phi": "thereo lo miona sheluo.",
+      "phi": "thereo ku lo miona sheluo.",
       "translation": "The mediator listens to the people."
     }
   ],

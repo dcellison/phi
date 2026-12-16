@@ -20,6 +20,10 @@
     {
       "phi": "shia ha thekamu phoa.",
       "translation": "They perform this intervention."
+    },
+    {
+      "phi": "shia ha peshiro thekamu.",
+      "translation": "They intervene in this infection."
     }
   ],
   "semantic_domains": {

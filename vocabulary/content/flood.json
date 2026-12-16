@@ -8,7 +8,7 @@
     "whe"
   ],
   "pos": "verb",
-  "valency": "transitive",
+  "valency": "both",
   "search_terms": [
     "overflow",
     "inundate",
@@ -19,7 +19,7 @@
   "usage_notes": "The verb may be intransitive or take the flooded place as its object. As an event noun, it refers to a flood. Water source and place locate a particular event. Period, extent, and consequence complete the account. Warning classes and mapped boundaries retain their exact source definitions.",
   "examples": [
     {
-      "phi": "luphore kosha to phaluwhe.",
+      "phi": "luphore ku kosha to phaluwhe.",
       "translation": "The river flooded the field."
     }
   ],

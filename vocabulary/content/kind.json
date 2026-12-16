@@ -18,7 +18,7 @@
   "usage_notes": "The quality-noun rule supplies kindness. Before a verb, 'phenale' describes the manner of the act, which keeps one considerate response from becoming a permanent claim about the actor's character.",
   "examples": [
     {
-      "phi": "shia phenale lonae.",
+      "phi": "shia hu phenale lonae.",
       "translation": "They respond kindly."
     }
   ],
@@ -29,6 +29,6 @@
   "semantic_domains": {
     "communication": "consideration made audible in a reply or choice of words",
     "community": "benevolent regard expressed through conduct towards another person",
-    "ethics": "benevolent regard visible in conduct towards another person"
+    "ethics": "conduct that takes another person's wellbeing seriously"
   }
 }
